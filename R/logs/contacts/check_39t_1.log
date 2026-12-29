@@ -1,0 +1,119 @@
+Sun Dec 27 13:40:24 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_39t.R
+1bf91a00c4ea57b62c195d8ac243efed989e4e03fc40f769b01843bea4008634  verification/contacts/check_39t.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     mark   regime partition   boot_med
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.08467515
+     mark   regime partition   boot_med
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.08516203
+     mark   regime partition    boot_lo
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.05497093
+     mark   regime partition   boot_lo
+   <char>   <char>    <char>     <num>
+1: K119ub shortcis fixedctrl 0.0556463
+     mark   regime partition   boot_hi
+   <char>   <char>    <char>     <num>
+1: K119ub shortcis fixedctrl 0.1156858
+     mark   regime partition   boot_hi
+   <char>   <char>    <char>     <num>
+1: K119ub shortcis fixedctrl 0.1180287
+     mark   regime partition   boot_med
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.08254932
+     mark   regime partition  boot_med
+   <char>   <char>    <char>     <num>
+1: K119ub shortcis fixedctrl 0.0825397
+     mark   regime partition    boot_lo
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.06588766
+     mark   regime partition    boot_lo
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.06571929
+     mark   regime partition    boot_hi
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.09772615
+     mark   regime partition    boot_hi
+   <char>   <char>    <char>      <num>
+1: K119ub shortcis fixedctrl 0.09704291
+                           stage fields      largest failures
+                          <char>  <int>        <num>    <int>
+  1:           adult_K119ub_ctrl      1 0.000000e+00        0
+  2: adult_K119ub_ctrl quantiles      1 0.000000e+00        0
+  3:            adult_K119ub_mut      1 0.000000e+00        0
+  4:  adult_K119ub_mut quantiles      1 0.000000e+00        0
+  5:           adult_K27me3_ctrl      1 0.000000e+00        0
+ ---                                                         
+157:                 comparison      15 7.993606e-15        0
+158:           comparison _adult     15 7.993606e-15        0
+159:            Figure 4D and 4E     10 0.000000e+00        0
+160:                         F3F      6 8.049117e-16        0
+161:                         F3G      6 6.106227e-16        0
+                        stage    field     n missing abs_tol rel_tol
+                       <char>   <char> <int>   <int>   <num>   <num>
+1: adult _shortcis lab scores boot_med     6       0   1e-10   1e-10
+2: adult _shortcis lab scores  boot_lo     6       0   1e-10   1e-10
+3: adult _shortcis lab scores  boot_hi     6       0   1e-10   1e-10
+4:   P13 _shortcis lab scores boot_med     6       0   1e-10   1e-10
+5:   P13 _shortcis lab scores  boot_lo     6       0   1e-10   1e-10
+6:   P13 _shortcis lab scores  boot_hi     6       0   1e-10   1e-10
+       max_abs different failures   row                    record
+         <num>     <int>    <int> <int>                    <char>
+1: 0.008147409         6        6     1 K119ub|shortcis|fixedctrl
+2: 0.009344604         6        6     1 K119ub|shortcis|fixedctrl
+3: 0.007506578         6        6     1 K119ub|shortcis|fixedctrl
+4: 0.005924118         6        6     1 K119ub|shortcis|fixedctrl
+5: 0.006095395         6        6     1 K119ub|shortcis|fixedctrl
+6: 0.012302970         6        6     1 K119ub|shortcis|fixedctrl
+Error in write_comparisons(tests, "39t.tsv") : 
+  Unresolved comparison in 39t.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_39t.R"
+	User time (seconds): 6.03
+	System time (seconds): 0.65
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 430076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 331505
+	Voluntary context switches: 1908
+	Involuntary context switches: 36
+	Swaps: 0
+	File system inputs: 1400
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 13:40:31 UTC 2026

@@ -1,0 +1,61 @@
+Sun Dec 27 14:52:43 UTC 2026
+ Rscript verification/rna/check_29m14_m15.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+24 rule summaries and 10014 changed locus records exact
+          table  field rows checked missing_disagreement outside decision
+rates     rates change 1224     952                    0       0        3
+means     means change  576     448                    0       0        0
+effects effects change  648     504                    0       0        9
+             max_abs largest_key example_key       current     reference  pass
+rates   2.012279e-13         875         679 -9.714451e-17  4.857226e-16 FALSE
+means   1.036682e-11         410         410 -5.186962e-13 -1.088551e-11  TRUE
+effects 9.676704e-13         482         330  0.000000e+00 -1.731948e-14 FALSE
+     first  other    population  method         measure   table      pilot
+    <char> <char>        <char>  <char>          <char>  <char>      <num>
+ 1:   gain   loss           all context me1_mut_below25   rates -0.1129640
+ 2:   gain   loss           all   start me1_mut_below25   rates -0.1147389
+ 3:   gain   loss unique_coding context me1_mut_below25   rates -0.1079054
+ 4:   gain   loss           all context            <NA> effects -1.1440902
+ 5:   gain   loss           all context            <NA> effects  1.6886679
+ 6:   gain   loss           all   start            <NA> effects  1.7943978
+ 7:   gain   loss unique_coding context            <NA> effects -1.0781832
+ 8:   gain   loss unique_coding context            <NA> effects  1.7217514
+ 9:   gain   loss unique_coding context            <NA> effects  1.7751451
+10:   gain   loss unique_coding context            <NA> effects  1.6941855
+11:   gain   loss unique_coding   start            <NA> effects -1.0890481
+12:   gain   loss unique_coding   start            <NA> effects  1.7749747
+         final observed_shift expected_shift   mark   mode   scale
+         <num>          <num>          <num> <char> <char>  <char>
+ 1: -0.1129640  -9.714451e-17   4.857226e-16   <NA>   <NA>    <NA>
+ 2: -0.1147389  -4.163336e-17   1.804112e-16   <NA>   <NA>    <NA>
+ 3: -0.1079054  -2.775558e-17   6.938894e-17   <NA>   <NA>    <NA>
+ 4: -1.1440902   0.000000e+00  -1.731948e-14  adult  map30 meanlog
+ 5:  1.6886679   0.000000e+00  -4.218847e-15    me1 unique meanlog
+ 6:  1.7943978  -6.661338e-16   3.552714e-15    me1  map30   ratio
+ 7: -1.0781832   8.881784e-16  -8.881784e-16  adult unique meanlog
+ 8:  1.7217514   2.220446e-16  -5.773160e-15    me1  map30 meanlog
+ 9:  1.7751451   0.000000e+00   5.551115e-15    me1 unique   ratio
+10:  1.6941855   0.000000e+00  -3.330669e-15    me1 unique meanlog
+11: -1.0890481   2.220446e-16  -1.776357e-15  adult unique meanlog
+12:  1.7749747  -2.220446e-16   5.773160e-15    me1 unique   ratio
+              comparison
+                  <char>
+ 1:                 <NA>
+ 2:                 <NA>
+ 3:                 <NA>
+ 4:                  mut
+ 5: mutant_minus_control
+ 6: mutant_minus_control
+ 7:                  mut
+ 8: mutant_minus_control
+ 9: mutant_minus_control
+10: mutant_minus_control
+11:                  mut
+12: mutant_minus_control
+Warning message:
+Secondary shifts have sign differences. See 29m14_sign_changes.tsv. 
+
+TRUE 
+  55 
+55 field comparisons in 3 tables
+Sun Dec 27 14:52:45 UTC 2026

@@ -1,0 +1,52 @@
+Mon Dec 28 23:59:16 UTC 2026
+ Rscript 65_gst_exposure/section_65ge06_measured_widths.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+       significant
+wider    FALSE   TRUE
+  FALSE 139822   5265
+  TRUE     248      4
+        gene assigned gene_row peak_row overlap_bp clean same width  gain
+98     Kcnb2    Kcnb2       19    49603        603  TRUE TRUE   603 FALSE
+292  Arhgef4  Arhgef4       47    92875        755  TRUE TRUE   755 FALSE
+3259   Ush2a    Ush2a      490    19816        679  TRUE TRUE   679 FALSE
+4228    Mpp4     Mpp4      616    88173        726  TRUE TRUE   726 FALSE
+5758   Inava    Inava      808    60657        777  TRUE TRUE   777 FALSE
+6229  Brinp2   Brinp2      857   153801        734  TRUE TRUE   734 FALSE
+         gene chrom     start       end nearest n gain n401 gain401
+919      Ufc1  chr1 171288562 171295023   62760 1    0    0       0
+1910  Dnajc24  chr2 105966708 106003548  114999 1    0    0       0
+2352     Shc1  chr3  89418442  89430026   48460 1    0    0       0
+3138    L1td1  chr4  98726733  98738479  143391 1    0    0       0
+7074   Nlrp10  chr7 108921851 108930177  123082 1    0    0       0
+10194  Kcnj16 chr11 110968032 111027967  194637 1    0    0       0
+      edge_opposed
+919           TRUE
+1910          TRUE
+2352         FALSE
+3138         FALSE
+7074         FALSE
+10194        FALSE
+              label assignments gain_assignments genes gene_gains joint_gain
+1      all observed       84870             1579 14562        574        298
+2 only exact 401 bp       84715             1578 14555        574        298
+  others joint_other
+1  13988        4398
+2  13981        4396
+
+	Mantel-Haenszel chi-squared test without continuity correction
+
+data:  common
+Mantel-Haenszel X-squared = 61.177, df = 1, p-value = 5.217e-15
+alternative hypothesis: true common odds ratio is not equal to 1
+95 percent confidence interval:
+ 1.759134 2.587871
+sample estimates:
+common odds ratio 
+         2.133639 
+
+  eligible common shared_groups gain_pct other_pct     odds       lo       hi
+1    14562  11756            74 50.82945  32.92032 2.133639 1.759134 2.587871
+  chi_square            p
+1   61.17672 5.217496e-15
+Saved every local assignment and the common odds check in 65_gst_exposure/tables 
+Mon Dec 28 23:59:22 UTC 2026

@@ -1,0 +1,83 @@
+Tue Dec 29 03:27:51 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_gene_discussion/section_97g06_accessible_positions.R
+f1dc3a8fe1845caceda0c23143e2eb9e7474826212815f874ebf4446ec53c8b5  97_gene_discussion/section_97g06_accessible_positions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+2351 genes before and 645 after fixing support
+    chrom  gene               gene_id    arm ATAC_sites all_sites       all
+   <char> <int>                <char> <char>      <int>     <int>     <num>
+1:   chr1    30 ENSMUSG00000025931.15 inside         72       132  2.778190
+2:   chr1    30 ENSMUSG00000025931.15   rest         22       482 -5.210397
+3:   chr1    55 ENSMUSG00000037408.10 inside         24        79  4.823436
+4:   chr1    55 ENSMUSG00000037408.10   rest         15       438 -2.187988
+5:   chr1    62 ENSMUSG00000026113.17 inside         35        70  1.190136
+6:   chr1    62 ENSMUSG00000026113.17   rest         60      1114 -1.439226
+        ATAC
+       <num>
+1: 1.7124234
+2: 4.6481073
+3: 0.4079861
+4: 1.3309553
+5: 0.1785714
+6: 3.3247765
+Key: <selection>
+   selection        arm genes     effect          lo         hi
+      <char>     <char> <int>      <num>       <num>      <num>
+1:      ATAC     inside   645  0.4590286  0.29604824  0.6220090
+2:      ATAC       rest   645  0.3377689  0.20846099  0.4670768
+3:      ATAC difference   645  0.1212598 -0.09856993  0.3410894
+4:       all     inside   645  0.4534630  0.27049723  0.6364288
+5:       all       rest   645 -1.6364701 -1.77912893 -1.4938112
+6:       all difference   645  2.0899331  1.92153163  2.2583345
+Key: <arm>
+          arm      ATAC       all       change
+       <char>     <num>     <num>        <num>
+1: difference 0.1212598  2.089933 -1.968673331
+2:     inside 0.4590286  0.453463  0.005565602
+3:       rest 0.3377689 -1.636470  1.974238934
+Saved the two definitions on identical gene support in 97_gene_discussion/tables 
+	Command being timed: "Rscript 97_gene_discussion/section_97g06_accessible_positions.R"
+	User time (seconds): 0.49
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 111612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32971
+	Voluntary context switches: 29
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:27:52 UTC 2026

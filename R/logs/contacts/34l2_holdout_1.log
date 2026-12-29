@@ -1,0 +1,107 @@
+Sun Dec 27 09:15:54 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34l2_age_prediction.R
+090dee1d6c54bae578a4838ab2b7d13733655de18292d8bd95ba8efa8bbe72e0  34_regional/section_34l2_age_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+87797 eligible bins
+                   model1               model2    delta_q2         p025
+                   <char>               <char>       <num>        <num>
+ 1:          early_static          early_local 0.022473766 0.0193645432
+ 2:           early_local            early_map 0.056493784 0.0488620097
+ 3:             early_DNA        early_DNA_map 0.042452063 0.0364552702
+ 4:             early_map        early_DNA_map 0.059227530 0.0529855896
+ 5:             early_PC1             both_PC1 0.080801697 0.0651355116
+ 6:             adult_PC1             both_PC1 0.090558062 0.0799692635
+ 7:               current        current_early 0.014656016 0.0106074902
+ 8:               current        current_adult 0.048837240 0.0399250066
+ 9:         current_early         current_both 0.038428947 0.0307350240
+10:         current_adult         current_both 0.004247724 0.0024743349
+11: current_early_history current_both_history 0.035626130 0.0289477912
+12: current_adult_history current_both_history 0.001912124 0.0009301934
+           p975 chrom_better
+          <num>        <int>
+ 1: 0.025206249           19
+ 2: 0.063320015           19
+ 3: 0.047831631           19
+ 4: 0.065389210           19
+ 5: 0.096000364           19
+ 6: 0.101718318           19
+ 7: 0.018494768           18
+ 8: 0.059069729           19
+ 9: 0.046710719           19
+10: 0.006127860           18
+11: 0.042935360           19
+12: 0.002932848           15
+genic 47020 bins
+intergenic 40777 bins
+persistent_me3 6825 bins
+marked_AB 1366 bins
+never_me3 75673 bins
+unmarked_AB 4290 bins
+non_switch 81447 bins
+   model1 model2     n     delta_q2          p025        p975 chrom_better
+   <char> <char> <int>        <num>         <num>       <num>        <int>
+1:  early   both 87797 0.0041015693  0.0023803394 0.005842058           18
+2:  adult   both 87797 0.0004303275 -0.0004187080 0.001247600           10
+3:  early   both 87797 0.0229248613  0.0181084253 0.028181649           19
+4:  adult   both 87797 0.0025566009  0.0017306240 0.003457010           19
+5:  early   both 87797 0.0052981044  0.0037192908 0.006947439           18
+6:  adult   both 87797 0.0004648584 -0.0002887528 0.001208962           11
+7:  early   both 87797 0.0248024452  0.0194695421 0.030438664           19
+8:  adult   both 87797 0.0026605939  0.0018434221 0.003526277           19
+   chrom_total  outcome test_batch control_batch
+         <int>   <char>      <int>         <int>
+1:          19    total          1             2
+2:          19    total          1             2
+3:          19 fraction          1             2
+4:          19 fraction          1             2
+5:          19    total          2             1
+6:          19    total          2             1
+7:          19 fraction          2             1
+8:          19 fraction          2             1
+Saved age comparisons and all held-out errors in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34l2_age_prediction.R"
+	User time (seconds): 22.00
+	System time (seconds): 1.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1215884
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 531417
+	Voluntary context switches: 1873
+	Involuntary context switches: 59
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:16:17 UTC 2026

@@ -1,0 +1,38 @@
+# Rscript verification/rna/check_29t15.R
+# Match actual weighted coordinates in the gene and image spaces.
+source("verification/rna/takei_checks.R")
+source("29_takei/gene_images.R")
+coverage <- readRDS(file.path(transfer,"gene_coverage.rds"))
+missing <- fread(file.path(transfer,"missing_from_first_gene_roster.tsv"))
+old <- fread(file.path(takei_replay,"history/missing_gene_ids.tsv"))
+stopifnot(identical(missing$gid,old$gid))
+print(missing)
+coordinates <- Matrix::summary(coverage$body)
+setDT(coordinates)
+setorder(coordinates,i,j)
+checks <- mappings <- list()
+for (mode in c("median","fraction")) {
+  stage <- paste0("genes_",mode)
+  reference <- read_npz(file.path(takei_replay,stage,"probe_weights.npz"))
+  target <- data.table(i=reference$i+1L,j=reference$j+1L,x=reference$x)
+  setorder(target,i,j)
+  stopifnot(nrow(coordinates)==nrow(target),all(target$i==coordinates$i),all(target$j==coordinates$j))
+  mappings[[mode]] <- data.table(mode=mode,nonzeros=nrow(target),largest=max(abs(coordinates$x-target$x)))
+  name <- paste0("gene_",mode,"_")
+  for (suffix in c("support.tsv","weights.tsv.gz","values.tsv.gz","effects.tsv.gz")) {
+    file <- paste0(name,suffix)
+    checks[[file]] <- takei_table(file,atol=1e-10,rtol=1e-10,signed=c("effect","chr_low","chr_high"))
+  }
+  earlier <- read_parquet(file.path(image_archive,paste0("genes_",mode,".parquet")))
+  current <- fread(file.path(transfer,paste0("takei_",name,"values.tsv.gz")),na.strings="NA")
+  checks[[paste(mode,"binary")]] <- compare_sheet(as.data.frame(current),earlier,paste(mode,"binary"),atol=1e-10,rtol=1e-10)
+  draws <- chromosome_draws(coverage$genes$chrom)
+  confirmed <- check_multinomial(draws,stage,878839L)
+  hashes <- fread(file.path(takei_replay,stage,"draws.tsv"))
+  stopifnot(confirmed$changed==0,all(hashes$sha==confirmed$digest))
+}
+audit <- rbindlist(mappings)
+print(audit)
+stopifnot(max(audit$largest)<1e-15)
+write_precise(audit,"verification/rna/29t15_mapping.tsv")
+write_checks(do.call(rbind,unname(checks)),"verification/rna/29t15.tsv")

@@ -1,0 +1,75 @@
+S1
+	Biological replicate	Technical replicate	Median depth (genomic)	Median depth (CpG; stranded)
+Nanopore PromethION	CBM2	(1/2)	29	15
+		(2/2)	33	17
+	CBM3	(1/2)	32	16
+		(2/2)	29	16
+TAB-seq	1	(1/1)	6	3
+	2	(1/1)	8	3
+	3	(1/1)	8	3
+oxBS-seq	1	(1/1)	16	6
+	2	(1/1)	5	2
+
+S2
+	Biological replicate	Technical replicate	Total CpG base-calls	Percentage detected as modified (%)
+				5mC	5hmC
+Nanopore PromethION	CBM2	(1/2)	389,659,851	62.8	9.6
+		(2/2)	442,519,412	62.6	9.6
+	CBM3	(1/2)	446,149,544	60.3	10.0
+		(2/2)	436,343,532	60.5	10.4
+TAB-seq	(1/3)	(1/1)	71,651,039	NA	11.6
+	(2/3)	(1/1)	77,410,573	NA	11.0
+	(3/3)	(1/1)	86,804,432	NA	11.8
+oxBS-seq	(1/2)	(1/1)	163,400,082	68.8	NA
+	(2/2)	(1/1)	50,089,062	66.3	NA
+
+S3
+	5mC	5hmC
+	Median (Z)	Mean (%)	Median (%)	Variance (%)	Median (Z)	Mean (%)	Median (%)	Variance (%)
+3UTR	0.42	64.5	74.3	8.1	-0.21	11.6	8.5	1.2
+5UTR	-1.49	7.8	0.0	4.5	-0.88	1.8	0.0	0.4
+CGI	-1.77	6.7	0.0	4.1	-0.86	1.6	0.0	0.3
+Exon	0.11	51.5	64.4	13.8	-0.49	8.7	4.9	1.2
+Genic	0.08	59.2	70.5	10.5	-0.22	11.7	7.7	1.5
+Intergenic	0.34	68.0	77.8	7.6	-0.44	8.2	5.1	0.9
+Intron	0.33	61.2	71.6	9.4	-0.21	12.5	8.5	1.6
+Promoter	-1.49	13.0	0.0	6.8	-0.88	3.3	0.0	0.6
+Sea	0.36	68.4	77.3	6.9	-0.27	10.5	6.8	1.3
+Shelf	0.06	59.7	68.8	8.9	-0.12	12.5	8.6	1.5
+Shore	-1.35	32.0	17.6	11.4	-0.53	8.9	3.8	1.4
+
+S4
+Feature type	Spearman correlation ρ	Number of features compared (n)
+Intron	0.863	91,415
+Exon	0.85	28,742
+Promoter	0.747	8,371
+3UTR	0.859	8,243
+5UTR	0.761	877
+Whole gene body	0.977	19,190
+
+S5
+Chromosome	Start	End	ICR Cluster	Expressed allele
+chr2	174135847	174142870	Nespas-Gnasxl	M
+chr2	174167880	174171044	Gnas1A	M
+chr6	4745996	4749542	Peg10	M
+chr6	30733719	30740906	Mest	M
+chr7	6730075	6734545	Peg3	M
+chr7	59649823	59657730	Snrpn	M
+chr7	142130545	142137800	H19	P
+chr7	142848568	142850642	Kcnq1ot1	M
+chr9	89756317	89765880	Rasgrf1	P
+chr10	12965635	12968069	Zac1	M
+chr11	11975032	11980194	Grb10	M
+chr11	22921532	22924921	U2af1-rs1	M
+chr12	109494035	109494599	Dlk1-Gtl2	P
+chr17	12959887	12962154	Igf2r	M
+chr18	13104910	13108093	Impact	M
+
+S6
+Dyad pattern	Point-Biserial Correlation (rpb) 	Number of dyads compared (n)
+C:C	-0.32	5,167,962
+5mC:5mC	0.25	1,945,330
+5hmC:5hmC	0.04	256,189
+C:5mC	0.06	341,956
+C:5hmC	0.01	201,858
+5mC:5hmC	0.11	806,327

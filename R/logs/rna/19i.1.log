@@ -1,0 +1,34 @@
+Sat Dec 26 12:26:49 UTC 2026
+Rscript 19_long_genes/section_19i_flanks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+98 shared panel genes, 11 additional at 25 kb
+     valid
+      FALSE TRUE
+  Brd     5   60
+  Etv     1   32
+     valid
+      FALSE TRUE
+  Brd     3   62
+  Etv     1   32
+Error in `tidyr::pivot_wider()`:
+! Names must be unique.
+✖ These names are duplicated:
+  * "flank" at locations 2 and 6.
+ℹ Use argument `names_repair` to specify repair strategy.
+Backtrace:
+     ▆
+  1. ├─tidyr::pivot_wider(...)
+  2. └─tidyr:::pivot_wider.data.frame(d[c(key, "region", estimate)], names_from = region, values_from = all_of(estimate))
+  3.   └─tidyr::pivot_wider_spec(...)
+  4.     ├─tidyr:::wrap_error_names(...)
+  5.     │ └─base::withCallingHandlers(...)
+  6.     └─vctrs::vec_cbind(...)
+  7.       └─vctrs (local) `<fn>`()
+  8.         └─vctrs:::validate_unique(names = names, arg = arg, call = call)
+  9.           └─vctrs:::stop_names_must_be_unique(names, arg, call = call)
+ 10.             └─vctrs:::stop_names(...)
+ 11.               └─vctrs:::stop_vctrs(...)
+ 12.                 └─rlang::abort(message, class = c(class, "vctrs_error"), ..., call = call)
+Execution halted

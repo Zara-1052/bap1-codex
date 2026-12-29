@@ -1,0 +1,81 @@
+Sun Dec 27 16:06:20 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 38_gene_contacts/section_38s2_chemistry_figure.R
+f53a037c5cb169edf625fcdaa10339b9575193bb8044a56169f47849453948cc  38_gene_contacts/section_38s2_chemistry_figure.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    stage  where     n     effect         lo         hi
+   <char> <char> <int>      <num>      <num>      <num>
+1:    P12 inside  2351  0.1680827  0.1393685  0.1967969
+2:  adult inside  2351  0.3570044  0.2588659  0.4551429
+3:    P12   rest  2351  0.1633009  0.1446606  0.1819411
+4:  adult   rest  2351 -1.3609507 -1.4491473 -1.2727541
+What a pool interval would show for the age difference
+         method         P12    adult     P12_se P12_df estimate       lo
+         <char>       <num>    <num>      <num>  <int>    <num>    <num>
+1:     original 0.004781834 1.717955 0.02508669      3 1.713173 1.482417
+2: sex_adjusted 0.004781834 1.717955 0.02176599      5 1.713173 1.480912
+         hi  pool_df
+      <num>    <num>
+1: 1.943929 3.647235
+2: 1.945434 3.499114
+Key: <arm>
+      arm         F         H  H_amount H_composition        M         T
+   <char>     <num>     <num>     <num>         <num>    <num>     <num>
+1: inside -2.391815  0.375512 0.8354352    -0.4599232 1.418393 1.7966423
+2:   rest -1.886237 -1.336562 0.1711508    -1.5077131 1.744552 0.4098897
+Key: <n, metric>
+       n metric difference    inside      rest
+   <int> <char>      <num>     <num>     <num>
+1:  2351      H  1.7179551 0.3570044 -1.360951
+2:  2351      M -0.4096812 1.3581031  1.767784
+3:  2351      T  1.3090009 1.7176239  0.408623
+        label     n  estimate          lo        hi
+       <char> <int>     <num>       <num>     <num>
+1: same_genes   645 2.0899331  1.92153163 2.2583345
+2:       ATAC   645 0.1212598 -0.09856993 0.3410894
+Saved 38_gene_contacts/figures/gene_chemistry.pdf and all plotting measurements in 38_gene_contacts/tables/synthesis 
+	Command being timed: "Rscript 38_gene_contacts/section_38s2_chemistry_figure.R"
+	User time (seconds): 1.86
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 164252
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45848
+	Voluntary context switches: 65
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:06:22 UTC 2026

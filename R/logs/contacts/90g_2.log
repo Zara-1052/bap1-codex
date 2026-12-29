@@ -1,0 +1,134 @@
+Mon Dec 28 21:19:59 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90g_pool_comparison.R
+9579d0a613fcb01a5dd487241c6e34d441a349d8ea699661fa33b8a4c7107205  90_genotype/section_90g_pool_comparison.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   window      pos  ctrl   own            library flank_ratio   relative
+   <char>    <int> <int> <int>             <char>       <num>      <num>
+1:   core 31254839    38     0 evoC-Bap1-mut-F-B2   0.2402491 0.00000000
+2:   core 31254846    34     0 evoC-Bap1-mut-F-B2   0.2402491 0.00000000
+3:   core 31255693    53     1 evoC-Bap1-mut-F-B2   0.2402491 0.07853483
+4:   core 31256606    49     1 evoC-Bap1-mut-F-B2   0.2402491 0.08494584
+5:   core 31255532    45     1 evoC-Bap1-mut-F-B2   0.2402491 0.09249658
+   leave_out
+       <num>
+1: 0.2986031
+2: 0.2979554
+3: 0.2987766
+4: 0.2981232
+5: 0.2974726
+              library positions observed    median      mean leave_min
+               <char>     <int>    <int>     <num>     <num>     <num>
+1:    evoC-Bap1-mut-F        38       33 0.1886400 0.1964269 0.1805540
+2: evoC-Bap1-mut-F-B2        38       36 0.2973104 0.2979045 0.2852485
+3:    evoC-Bap1-mut-M        38       35 0.2085658 0.1947677 0.1800526
+4: evoC-Bap1-mut-M-B2        38       38 0.1999874 0.2127485 0.2114478
+   leave_max      full
+       <num>     <num>
+1: 0.1924128 0.1862292
+2: 0.2991183 0.2925611
+3: 0.1913406 0.1852625
+4: 0.2227553 0.2183189
+        region distinct_positions
+        <char>              <int>
+1:       flank                339
+2: core_EMspan                 24
+3: core_3prime                 14
+Key: <library, label>
+               library   label core_3prime core_EMspan flank   ctrl
+                <char>  <char>       <num>       <num> <int> <lgcl>
+1:    evoC-Bap1-ctrl-F control   1.0811858   0.9998252  4457   TRUE
+2: evoC-Bap1-ctrl-F-B2 control   0.7379624   0.9184963  5011   TRUE
+3:    evoC-Bap1-ctrl-M control   1.4400548   0.9049876  3959   TRUE
+4: evoC-Bap1-ctrl-M-B2 control   0.8777392   1.1636954  5520   TRUE
+5:     evoC-Bap1-mut-F  mutant   0.2824696   0.1435462  5580  FALSE
+6:  evoC-Bap1-mut-F-B2  mutant   0.3679024   0.2591468  4552  FALSE
+7:     evoC-Bap1-mut-M  mutant   0.2181014   0.1706983  5119  FALSE
+8:  evoC-Bap1-mut-M-B2  mutant   0.1746333   0.2376937  5453  FALSE
+   core_EMspan_n core_3prime_n
+           <int>         <int>
+1:           306           144
+2:           323           121
+3:           251           159
+4:           421           153
+5:            55            48
+6:            81            51
+7:            60            34
+8:            89            29
+Key: <sample>
+                sample em_sample           tags      evoc        em
+                <char>    <char>         <char>     <num>     <num>
+1:    evoC-Bap1-ctrl-F   ctrl_F1 3398,3379,3138 1.0244955 0.8439606
+2: evoC-Bap1-ctrl-F-B2   ctrl_F2 3197,3192,3196 0.8610880 1.0248714
+3:    evoC-Bap1-ctrl-M   ctrl_M1 3139,3147,3387 1.0573432 1.0403081
+4: evoC-Bap1-ctrl-M-B2   ctrl_M2 3200,3202,3238 1.0707158 1.1210474
+5:     evoC-Bap1-mut-F    mut_F1 3380,3388,3381 0.1862292 0.1817331
+6:  evoC-Bap1-mut-F-B2    mut_F2 3193,3198,3194 0.2925611 0.1519529
+7:     evoC-Bap1-mut-M    mut_M1 3391,3392,3386 0.1852625 0.2136949
+8:  evoC-Bap1-mut-M-B2    mut_M2 3201,3203,3237 0.2183189 0.1933738
+   log_difference shared_log_difference          z
+            <num>                 <num>      <num>
+1:     0.19384981            0.16947474  1.3643746
+2:    -0.17412564           -0.10958453 -1.2520366
+3:     0.01624248           -0.13935098  0.1088410
+4:    -0.04593601            0.03733727 -0.3257274
+5:     0.02443940           -0.23588222  0.1294744
+6:     0.65510262            0.53382403  2.7293135
+7:    -0.14277528           -0.22465132 -0.6038037
+8:     0.12133173            0.20635766  0.6920290
+Key: <sample>
+                                  prep_name
+                                     <char>
+1: 260221 index 21 Bap1 Math1 mut4 H3K36me2
+                             submitted_label             sample em_sample
+                                      <char>             <char>    <char>
+1: 260221 index 21 Bap1 Math1 ctrl4 H3K36me2 evoC-Bap1-mut-F-B2    mut_F2
+   intact_above_interval het_above_em
+                  <lgcl>       <lgcl>
+1:                  TRUE         TRUE
+Saved matched-pool checks in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90g_pool_comparison.R"
+	User time (seconds): 0.58
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.67
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 137932
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37740
+	Voluntary context switches: 30
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 39712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:20:00 UTC 2026

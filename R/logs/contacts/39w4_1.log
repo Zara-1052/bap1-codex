@@ -1,0 +1,102 @@
+Sun Dec 27 17:46:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_trans/section_39w4_zhao_contrasts.R
+d3c98d87f1a957ae58aea6e6c4017eff99c8ba4a4540a3689359d361740483a8  39_trans/section_39w4_zhao_contrasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+$P13_ctrl
+[1] 0.6980772 0.6404577 0.6133461
+
+$P13_mut
+[1] 0.5228674 0.5623035 0.5794945
+
+$adult_ctrl
+[1] 1.296799 1.247249 1.289808
+
+$adult_mut
+[1] 1.188555 1.166231 1.182453
+
+      age mutant log2_difference extreme
+   <char> <char>           <num>  <lgcl>
+1:    P13  1,2,3      0.09573855    TRUE
+2:    P13  4,5,6     -0.09573855    TRUE
+3:  adult  1,2,3      0.09887224    TRUE
+4:  adult  4,5,6     -0.09887224    TRUE
+            contrast    log2_diff         se       df       pct     pct_lo
+              <char>        <num>      <num>    <num>     <num>      <num>
+1:   P13 mut vs ctrl -0.095738548 0.03008485 3.497252 -6.420693 -11.987706
+2: adult mut vs ctrl -0.098872236 0.01685585 2.715820 -6.623737 -10.238710
+3: ctrl adult vs P13  0.627324977 0.02939183 3.338942 54.469818  45.290045
+4:  mut adult vs P13  0.624191289 0.01803714 2.616357 54.134657  47.602865
+5:       interaction -0.003133688 0.03448504 5.357668 -0.216975  -6.049651
+       pct_hi gm_before gm_after allocation_p  alloc
+        <num>     <num>    <num>        <num> <char>
+1: -0.5015511  1.569850 1.469055          0.1   2/20
+2: -2.8631766  2.424945 2.264323          0.1   2/20
+3: 64.2295907  1.569850 2.424945           NA   <NA>
+4: 60.9554976  1.469055 2.264323           NA   <NA>
+5:  5.9778079        NA       NA           NA   <NA>
+     mask   kind   panel     metric        contrast   log2_diff         se
+   <char> <char>  <char>     <char>          <char>       <num>      <num>
+1: merged    raw enhxenh preference P13 mut vs ctrl -0.09261612 0.04318797
+2: merged    bal enhxenh preference P13 mut vs ctrl -0.09573855 0.03008485
+         df       pct    pct_lo     pct_hi gm_before gm_after allocation_p
+      <num>     <num>     <num>      <num>     <num>    <num>        <num>
+1: 2.676361 -6.217940 -15.32298  3.8661344  1.484876 1.392547          0.1
+2: 3.497252 -6.420693 -11.98771 -0.5015511  1.569850 1.469055          0.1
+    alloc
+   <char>
+1:   2/20
+2:   2/20
+                  library preference preference_pct_change
+                   <char>      <num>                 <num>
+1:          adult_ctrl_M1   2.456832            0.00000000
+2:          adult_ctrl_M2   2.373883            0.00000000
+3:          adult_ctrl_M3   2.444955            0.00000000
+4: adult_ctrl_M2_ds_to_M1   2.372652           -0.05184671
+5: adult_ctrl_M3_ds_to_M1   2.444192           -0.03120872
+Saved all library and chromosome sensitivities in 39_trans/tables/zhao 
+	Command being timed: "Rscript 39_trans/section_39w4_zhao_contrasts.R"
+	User time (seconds): 1.81
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 104768
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32273
+	Voluntary context switches: 30
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:46:47 UTC 2026

@@ -1,0 +1,167 @@
+Tue Dec 29 01:43:13 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q34_label_evidence.R
+c004610525d4bd52f440b023a161a9bde175b9962f9cf61d7b29747d2234892b  94_claims/section_94q34_label_evidence.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 6
+  rechecked measurements consistent imprecise sparse discordant
+  <lgl>            <int>      <int>     <int>  <int>      <int>
+1 FALSE               18         14         0      4          0
+2 TRUE                50         47         3      0          0
+          assay stage        library   label n_mice                     call
+1   nuclear_RNA adult RNAseqLateMut1  mutant      1 consistent_low_precision
+2   nuclear_RNA adult RNAseqLateMut2  mutant      1 consistent_low_precision
+3   nuclear_RNA adult RNAseqLateMut7  mutant      1 consistent_low_precision
+4 pilot_WGBS_CG adult      ctrl_3139 control      1                   sparse
+5 pilot_WGBS_CG adult      ctrl_3200 control      1                   sparse
+6 pilot_WGBS_CG adult       mut_3201  mutant      1                   sparse
+7 pilot_WGBS_CG adult       mut_3391  mutant      1                   sparse
+  rechecked
+1      TRUE
+2      TRUE
+3      TRUE
+4     FALSE
+5     FALSE
+6     FALSE
+7     FALSE
+                      library      mark   stage label
+1                   ATAC_mut1      ATAC   adult   mut
+2          H2AK119ubLateCtrl3 H2AK119ub   adult  ctrl
+3           H2AK119ubLateMut2 H2AK119ub   adult   mut
+4 H3K27ac_260812_i18_Bap1_mut   H3K27ac unknown   mut
+                                       earlier
+1                        MISMATCH_corroborated
+2                        MISMATCH_corroborated
+3                                   consistent
+4 MISMATCH_bap1_cross_cohort_cre_uninformative
+                              recorded changed                      revision
+1                MISMATCH_corroborated   FALSE                          same
+2 recorded_cre_positive_intact_control    TRUE              recorded control
+3                    unresolved_sparse    TRUE              recorded control
+4         intact_signal_tissue_unknown    TRUE separate tissue qualification
+                                        earlier
+1  MISMATCH_bap1_cross_cohort_cre_uninformative
+2                         MISMATCH_corroborated
+3                         MISMATCH_corroborated
+4    bap1_disagrees_cre_agrees_or_uninformative
+5                                    consistent
+6                                    consistent
+7                       consistent_cross_cohort
+8     cre_marker_opposite_label_bap1_unresolved
+9                          no_same_mark_control
+10                                 reference_wt
+11                      unresolved_cross_cohort
+12                            unresolved_sparse
+                                     recorded   n
+1                intact_signal_tissue_unknown   1
+2                       MISMATCH_corroborated   1
+3        recorded_cre_positive_intact_control   1
+4  bap1_disagrees_cre_agrees_or_uninformative   4
+5                                  consistent 153
+6                           unresolved_sparse   1
+7                     consistent_cross_cohort   1
+8   cre_marker_opposite_label_bap1_unresolved   3
+9                        no_same_mark_control   2
+10                               reference_wt   8
+11                    unresolved_cross_cohort   1
+12                          unresolved_sparse  72
+                lib1            lib2 nonB6_either dose_discordant
+1 H2AK119ubLateCtrl4 RNAseqLateCtrl7           35               2
+2 H2AK119ubLateCtrl3 RNAseqLateCtrl6           40               3
+3 H2AK119ubLateCtrl3 RNAseqLateCtrl7           49              25
+4 H2AK119ubLateCtrl4 RNAseqLateCtrl6           46              25
+  metadata_compatible genetic_match
+1                TRUE          TRUE
+2                TRUE          TRUE
+3                TRUE         FALSE
+4                TRUE         FALSE
+# A tibble: 4 × 5
+  public_name           input    spots first_control in_SNP_panel
+  <chr>                 <int>    <int> <lgl>         <lgl>       
+1 H2AK119ubLateCtrl3 49325100 49863000 TRUE          TRUE        
+2 H2AK119ubLateCtrl4 45260474 46082773 FALSE         TRUE        
+3 H3K27me3LateCtrl2  24554433 24731389 TRUE          FALSE       
+4 H3K4me3Ctrl2       12716065 12866068 FALSE         FALSE       
+                                        bam paired_inputs
+1 sorted_H2AZ_ctrl_1_late_aligned_reads.bam      24796593
+                                                   file
+1 240725-index-17-BAP1-P51-ctrl-1-H2AZ_S13_L007.bowtie2
+# A tibble: 9 × 6
+  assay         group      unit                     libraries   low  high
+  <chr>         <chr>      <chr>                        <int> <dbl> <dbl>
+1 H2AK119ubLate flagged    unique fragment midpoint         1 150.  150. 
+2 H2AK119ubLate mut        unique fragment midpoint         6  92.8 154. 
+3 H2AK119ubLate other_ctrl unique fragment midpoint         5  18.7  26.9
+4 H2AZ          flagged    laboratory BAM reads             1  72.6  72.6
+5 H2AZ          mut        laboratory BAM reads             5  90.3 155. 
+6 H2AZ          other_ctrl laboratory BAM reads             4  30.4  47.4
+7 H3K27me3Late  flagged    unique fragment midpoint         1 939.  939. 
+8 H3K27me3Late  mut        unique fragment midpoint         4 469.  755. 
+9 H3K27me3Late  other_ctrl unique fragment midpoint         3  91.1  95.1
+          library raw distinct  flowcell lane spots distinct_frag reads
+1 RNAseqLateCtrl6  40       28 22N3YNLT3    7    22            17    40
+2 RNAseqLateCtrl7   0        0 22N3YNLT3    7     0             0     0
+  R1_sense R1_anti R2_sense R2_anti unplaced tiles first last
+1        0      18       22       0        0    16     0 1032
+2        0       0        0       0        0     0    NA   NA
+  reads_with_5prime_extra reads_with_3prime_extra input_pairs
+1                       4                       4    18246926
+2                       0                       0    17513205
+  distinct_per_million ctrl6_relative
+1            0.9316638              1
+2            0.0000000             NA
+# A tibble: 3 × 7
+  group      atoh1_ratio_low atoh1_ratio_high relative_cre_low relative_cre_high
+  <chr>                <dbl>            <dbl>            <dbl>             <dbl>
+1 controls              2.77             4.23            0                0.0110
+2 mut1                  5.08             5.08            0.315            0.315 
+3 other_mut…           11.2             14.9             0.714            1.16  
+# ℹ 2 more variables: intermediate_low <dbl>, intermediate_high <dbl>
+Saved genotype and donor comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q34_label_evidence.R"
+	User time (seconds): 0.90
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 120356
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36064
+	Voluntary context switches: 29
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:43:14 UTC 2026

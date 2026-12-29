@@ -1,0 +1,103 @@
+Sat Dec 26 15:14:40 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_33i2.R
+b8b1d120b168e6840e2145eb923d258cc3bbefcfb4930949a5c6f9e68d571634  verification/contacts/check_33i2.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   cohort       model       rho
+   <char>      <char>     <num>
+1:  early PC1_context 0.1553075
+   cohort       model       rho
+   <char>      <char>     <num>
+1:  early PC1_context 0.1553074
+   cohort       model auc_higher
+   <char>      <char>      <num>
+1: switch PC1_context  0.5925826
+   cohort       model auc_higher
+   <char>      <char>      <num>
+1: switch PC1_context  0.5925836
+                                  stage fields      largest failures
+                                 <char>  <int>        <num>    <int>
+ 1:            pc_chrom_early_ridge.tsv      7 4.379721e-09        0
+ 2:             pc_chrom_early_tree.tsv      7 4.769166e-09        0
+ 3:           pc_chrom_pooled_ridge.tsv      7 4.983587e-10        0
+ 4:            pc_chrom_pooled_tree.tsv      7 4.954597e-10        0
+ 5:           pc_chrom_switch_ridge.tsv      7 2.120132e-09        0
+ 6:            pc_chrom_switch_tree.tsv      7 2.120132e-09        0
+ 7:  pc_coefficients_early_ridge.tsv.gz      4 4.632349e-11        0
+ 8: pc_coefficients_pooled_ridge.tsv.gz      4 4.816751e-11        0
+ 9: pc_coefficients_switch_ridge.tsv.gz      4 4.906167e-11        0
+10:            pc_delta_early_ridge.tsv      8 4.746045e-11        0
+11:             pc_delta_early_tree.tsv      8 4.813855e-11        0
+12:           pc_delta_pooled_ridge.tsv      8 4.498496e-11        0
+13:            pc_delta_pooled_tree.tsv      8 4.614323e-11        0
+14:           pc_delta_switch_ridge.tsv      8 4.274459e-11        0
+15:            pc_delta_switch_tree.tsv      8 4.873835e-11        0
+16:         pc_early_measures_early.tsv      7 4.941398e-10        0
+17:        pc_early_measures_pooled.tsv      7 4.907936e-10        0
+18:        pc_early_measures_switch.tsv      7 4.795551e-10        0
+19:                  pc_model_ridge.tsv      9 1.703757e-06        3
+20:                   pc_model_tree.tsv      9 4.989148e-11        0
+21:        pc_scores_early_ridge.tsv.gz     24 3.333338e-10        0
+22:         pc_scores_early_tree.tsv.gz     24 3.333338e-10        0
+23:       pc_scores_pooled_ridge.tsv.gz     24 3.333336e-10        0
+24:        pc_scores_pooled_tree.tsv.gz     24 3.333336e-10        0
+25:       pc_scores_switch_ridge.tsv.gz     24 4.940299e-10        0
+26:        pc_scores_switch_tree.tsv.gz     24 3.333336e-10        0
+                                  stage fields      largest failures
+                stage      field     n missing abs_tol rel_tol      max_abs
+               <char>     <char> <int>   <int>   <num>   <num>        <num>
+1: pc_model_ridge.tsv        rho    39       0   1e-09   5e-10 1.703757e-06
+2: pc_model_ridge.tsv auc_higher    39       0   1e-09   5e-10 1.078644e-06
+   different failures   row             record
+       <int>    <int> <int>             <char>
+1:        39        2    13  early|PC1_context
+2:        39        1    39 switch|PC1_context
+Error in write_comparisons(checks, "33i2.tsv") : 
+  Unresolved comparison in 33i2.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_33i2.R"
+	User time (seconds): 1.37
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 130488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45421
+	Voluntary context switches: 27
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 1064
+	File system outputs: 35656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 15:14:42 UTC 2026

@@ -1,0 +1,27 @@
+The 19 fresh chromosome measurements completed in 21b.2.log. Rerun the last block only after making the median column double.
++ Rscript -e 'library(data.table);setDTthreads(1L);source("21_variant/arm_measurements.R");focus<-"";qc<-"21_variant/tables/arms";out<-"21_variant/tables";chromosomes<-paste0("chr",1:19);lines<-readLines("21_variant/section_21b_arms.R");eval(parse(text=lines[grep("^# Keep chromosome-level",lines):length(lines)]))'
+Key: <band>
+     band reference      n chromosomes median eligible eligible5    lo    hi
+    <int>    <char>  <int>       <int>  <num>    <int>     <int> <int> <int>
+ 1:     0   lineage 183570          19      3   106085     48637     1   400
+ 2:     0      atac  69391          19      4    49106     32018     1   400
+ 3:     0        ub  40580          19      4    26715     15750     1   400
+ 4:     1   lineage 183570          19      4   133651     81738   201   800
+ 5:     1      atac  69391          19      5    55770     39943   201   800
+ 6:     1        ub  40580          19      5    32744     23359   201   800
+ 7:     2   lineage 183570          19     11   177983    166505   501  2000
+ 8:     2      atac  69391          19     13    67687     64901   501  2000
+ 9:     2        ub  40580          19     13    39632     37629   501  2000
+10:     3   lineage 182459          19     23   180251    179492  2001  5000
+11:     3      atac  69050          19     25    68128     67938  2001  5000
+12:     3        ub  40391          19     24    39984     39864  2001  5000
+13:     4   lineage 179535          19     63   177762    177729  5001 12500
+14:     4      atac  68034          19     65    67234     67229  5001 12500
+15:     4        ub  39812          19     62    39456     39449  5001 12500
+16:     5   lineage 165725          19    337   163626    163626 12501 50000
+17:     5      atac  62957          19    352    62055     62055 12501 50000
+18:     5        ub  36781          19    333    36363     36362 12501 50000
+Saved support and single-window checks in 21_variant/tables/arms 
++ rc=0
++ set +x
+status=0

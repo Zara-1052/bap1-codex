@@ -1,0 +1,114 @@
+Mon Dec 28 21:49:05 UTC 2026
+ Rscript 65_gst_runs/section_65gc04_strength.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+[1] "names for current but not for target"
+[1] "names for current but not for target"
+# A tibble: 10 × 11
+   P90_strength_decile genotype     n mean_S  mean_D mean_W    slope        r
+                 <int> <chr>    <int>  <dbl>   <dbl>  <dbl>    <dbl>    <dbl>
+ 1                   1 ctrl      3439   2.52 -0.190  -0.752 -0.00805 -0.00613
+ 2                   2 ctrl      3590   3.09 -0.147  -0.712 -0.0408  -0.0301 
+ 3                   3 ctrl      3332   3.38 -0.113  -0.612 -0.0635  -0.0461 
+ 4                   4 ctrl      3309   3.62 -0.112  -0.533  0.0613   0.0427 
+ 5                   5 ctrl      3349   3.86 -0.0824 -0.393  0.241    0.163  
+ 6                   6 ctrl      3386   4.15  0.0359 -0.103  0.463    0.326  
+ 7                   7 ctrl      3408   4.49  0.274   0.279  0.610    0.453  
+ 8                   8 ctrl      3404   4.88  0.617   0.724  0.657    0.527  
+ 9                   9 ctrl      3391   5.39  1.07    1.20   0.658    0.564  
+10                  10 ctrl      3401   6.51  2.00    2.04   0.702    0.694  
+   n_D_gt1 W_pos_at_D_gt1 W_pos_decile_baseline
+     <int>          <dbl>                 <dbl>
+ 1      25          0.08                  0.103
+ 2      21          0.143                 0.127
+ 3      30          0.167                 0.177
+ 4      34          0.353                 0.212
+ 5      46          0.652                 0.283
+ 6     131          0.794                 0.440
+ 7     384          0.880                 0.636
+ 8     945          0.960                 0.805
+ 9    1862          0.981                 0.913
+10    3010          0.995                 0.978
+[1] "names for current but not for target"
+[1] "names for current but not for target"
+# A tibble: 10 × 11
+   P90_strength_decile genotype     n mean_S  mean_D  mean_W slope     r n_D_gt1
+                 <int> <chr>    <int>  <dbl>   <dbl>   <dbl> <dbl> <dbl>   <int>
+ 1                   1 mut       3303   2.59 -0.214  -0.268  0.271 0.160       6
+ 2                   2 mut       3330   3.20 -0.163  -0.0211 0.418 0.238      23
+ 3                   3 mut       3259   3.55 -0.0305  0.245  0.637 0.382      94
+ 4                   4 mut       3216   3.84  0.164   0.618  0.775 0.527     285
+ 5                   5 mut       3275   4.14  0.474   1.07   0.718 0.577     686
+ 6                   6 mut       3273   4.43  0.816   1.46   0.622 0.595    1255
+ 7                   7 mut       3263   4.73  1.19    1.88   0.615 0.603    1934
+ 8                   8 mut       3270   5.08  1.53    2.23   0.579 0.601    2515
+ 9                   9 mut       3276   5.55  2.01    2.66   0.561 0.618    3002
+10                  10 mut       3270   6.55  3.00    3.51   0.691 0.733    3233
+   W_pos_at_D_gt1 W_pos_decile_baseline
+            <dbl>                 <dbl>
+ 1          1                     0.346
+ 2          1                     0.483
+ 3          0.989                 0.616
+ 4          0.986                 0.771
+ 5          0.996                 0.899
+ 6          0.997                 0.963
+ 7          0.999                 0.992
+ 8          1.000                 0.997
+ 9          1                     0.997
+10          1                     0.998
+  genotype sign minimum_abs_D     n replicated      rate   matched   overall
+1     ctrl    1             1  6488       6223 0.9591554 0.8841115 0.4664648
+2     ctrl    1             2  2120       2116 0.9981132 0.9583289 0.4664648
+3     ctrl   -1             1   849        726 0.8551237 0.7444562 0.5335352
+4     ctrl   -1             2    13         13 1.0000000 0.8831279 0.5335352
+5      mut    1             1 13033      13018 0.9988491 0.9792116 0.8053460
+6      mut    1             2  6150       6150 1.0000000 0.9936817 0.8053460
+7      mut   -1             1   342        228 0.6666667 0.4901807 0.1946540
+8      mut   -1             2     3          3 1.0000000 0.6082379 0.1946540
+  genotype  proxy         r     slope
+1     ctrl    P90 0.3554235 0.4481462
+2     ctrl all 15 0.6416052 0.8383478
+3      mut    P90 0.5225687 0.6157516
+4      mut all 15 0.7360719 0.8537826
+   genotype comparison
+1      ctrl        p90
+2      ctrl     sep_12
+3      ctrl     sep_34
+4      ctrl        p13
+5      ctrl        p12
+6      ctrl          C
+7       mut        p90
+8       mut     sep_12
+9       mut     sep_34
+10      mut        p13
+11      mut        p12
+12      mut          C
+                                                      positive
+1                                                     P90ctrl1
+2                                                  adult_ctrl1
+3                                                  adult_ctrl3
+4                                                    P13_ctrl1
+5                                                    P12_ctrl1
+6  adult_ctrl1+adult_ctrl2+adult_ctrl3+adult_ctrl4+adult_ctrl5
+7                                                     P90_mut1
+8                                                   adult_mut1
+9                                                   adult_mut3
+10                                                    P13_mut1
+11                                                    P12_mut1
+12      adult_mut1+adult_mut2+adult_mut3+adult_mut4+adult_mut5
+            negative     n      median        sd     r_with_D
+1           P90ctrl2 34009 -0.30966673 1.0033101 -0.286665261
+2        adult_ctrl2 34009  0.46169893 0.9348757  0.264212223
+3        adult_ctrl4 34009 -0.13776207 0.6668266  0.135574692
+4          P13_ctrl2 34009  0.12613843 1.0502221 -0.026743441
+5          P12_ctrl2 34009  0.21428472 0.5326978 -0.070201190
+6  P90ctrl1+P90ctrl2 34009 -0.26971187 0.8382879 -0.476619674
+7           P90_mut2 32735 -0.01325055 0.9161133  0.225732364
+8         adult_mut2 32735  0.29477199 1.0814250  0.567209857
+9         adult_mut4 32735  0.11792489 0.6898917  0.382195720
+10          P13_mut2 32735  0.34449740 1.0839969 -0.061466849
+11          P12_mut2 32735  0.09308672 0.6681525  0.006931074
+12 P90_mut1+P90_mut2 32735 -0.28585679 0.6717046 -0.444154565
+Saved screening, sign, and strength comparisons in 65_gst_runs/tables 
+Mon Dec 28 21:49:28 UTC 2026

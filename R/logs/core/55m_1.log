@@ -1,0 +1,51 @@
+Sat Dec 26 16:55:23 UTC 2026
+Rscript 55_regulatory/section_55m_pair_support.R
+30f6cdf8f2fb68823da112ef09439706e593bec0fbc2af72491a8aede1494a13  55_regulatory/section_55m_pair_support.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 5
+  target  rows worse before after
+  <chr>  <int> <int>  <dbl> <dbl>
+1 adult     16     4   36.6  35.8
+2 adulth    16     0   29.1  27.1
+3 p12       16     6   34.2  34.1
+4 p12h      16     0   12.1  10.6
+# A tibble: 6 × 8
+  early adult sex   arm   flag      windows weighted_positive positive
+  <int> <int> <chr> <chr> <chr>       <int>             <dbl>    <int>
+1     1     1 F     Ac    flag_k4      6066           0.0679       388
+2     1     1 F     KR    flag_k4      3042           1           3042
+3     1     1 F     Ac    flag_ring    6066           0.163        813
+4     1     1 F     KR    flag_ring    3042           1           3042
+5     1     1 F     Ac    flag_atac    6066           0.00846       63
+6     1     1 F     KR    flag_atac    3042           0.209        692
+11 2433 pairs, 978 both signs, 48 reversed
+12 2328 pairs, 920 both signs, 38 reversed
+21 2418 pairs, 962 both signs, 50 reversed
+22 2333 pairs, 944 both signs, 42 reversed
+Saved caliper checks and plot points in 55_regulatory/audit and 55_regulatory/tables 
+	Command being timed: "Rscript 55_regulatory/section_55m_pair_support.R"
+	User time (seconds): 3.66
+	System time (seconds): 0.53
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 802052
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 206770
+	Voluntary context switches: 29
+	Involuntary context switches: 11
+	Swaps: 0
+	File system inputs: 216
+	File system outputs: 1424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 16:55:27 UTC 2026

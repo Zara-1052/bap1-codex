@@ -1,0 +1,79 @@
+Sun Dec 27 14:18:51 UTC 2026
+Rscript 81_joint_sites/section_81d_panel_eligibility.R
+4225aa684d085c90fe9fe2488342e5fcd4dcddd2235a9bff72e94ca9c00ac206  81_joint_sites/section_81d_panel_eligibility.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   site group chrom    start         w11F
+1    17    Ac  chr1  6825000 3.659852e-05
+3    66    KR  chr1 13314000 6.115039e-04
+5   107    KR  chr1 14757500 1.458486e-04
+6   127    KR  chr1 16294000 5.257897e-05
+7   142    Ac  chr1 18639500 4.888559e-05
+11  199    Ac  chr1 23062000 2.461931e-04
+  column early_screen adult_screen sex            P12_control
+1   w11F            1            1   F evoC-Bap1-P12-ctrl-F-2
+             P12_mutant       adult_control       adult_mutant
+1 evoC-Bap1-P12-mut-F-2 evoC-Bap1-ctrl-F-B2 evoC-Bap1-mut-F-B2
+# A tibble: 6 × 3
+  comparison group    rows
+  <chr>      <chr>   <int>
+1 original   Ac       8613
+2 original   KR       3715
+3 raw_U      Ac       2833
+4 raw_U      KR        785
+5 ring       R_below   715
+6 ring       R_gain    164
+    panel     n
+1 element 19105
+2    ring   879
+3  window 12328
+             mask  rows
+main         main 13221
+distal     distal  7646
+promoter promoter  4939
+single     single 11423
+one_peak one_peak  6559
+strict     strict  7117
+full         full 18343
+any           any 18343
+multi       multi 12724
+windows   windows 12871
+chosen     chosen 12872
+profiles profiles 12457
+          row chrom    start      end  panel
+117058 144805 chr18 45657500 45658000 window
+# A tibble: 6 × 6
+  comparison group   sites windows chosen profiles
+  <chr>      <chr>   <int>   <dbl>  <dbl>    <dbl>
+1 original   Ac       8613   0.977  0.977    0.943
+2 original   KR       3715   0.973  0.973    0.949
+3 raw_U      Ac       2833   0.964  0.964    0.926
+4 raw_U      KR        785   0.969  0.969    0.938
+5 ring       R_below   715   0.964  0.964    0.937
+6 ring       R_gain    164   0.990  0.990    0.938
+32312 rows saved with ten measured profiles under 81_joint_sites/selected 
+	Command being timed: "Rscript 81_joint_sites/section_81d_panel_eligibility.R"
+	User time (seconds): 49.70
+	System time (seconds): 1.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 783416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 388389
+	Voluntary context switches: 2078
+	Involuntary context switches: 195
+	Swaps: 0
+	File system inputs: 1106088
+	File system outputs: 240632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 14:19:41 UTC 2026

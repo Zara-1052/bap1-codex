@@ -1,0 +1,67 @@
+Sun Dec 27 14:33:53 UTC 2026
+Rscript 82_spatial_matches/section_82c_four_responses.R
+215c49a6363103287ac681f22d67d6a63f722456337a575a11ace6305dce571f  82_spatial_matches/section_82c_four_responses.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 6
+  group       n  core   mid outer control_ac
+  <chr>   <int> <dbl> <dbl> <dbl>      <dbl>
+1 A         265 10.4   78.5  74.3       3.82
+2 U         625  4.73  67.2  78.9       4.46
+3 both     2028 11.3   81.2  82.1       4.51
+4 neither   484  7.11  68.5  74.2       4.29
+# A tibble: 4 × 5
+  group       n  mass effective maximum
+  <chr>   <int> <dbl>     <dbl>   <dbl>
+1 A         265     1      101.  0.0330
+2 U         625     1      186.  0.0210
+3 both     2028     1      317.  0.0163
+4 neither   484     1      182.  0.0210
+Iterations 269 gradient 1.395376e-06 
+   row   group     weight
+1 2169       A 0.03296034
+2 2983       A 0.03211513
+3 4364       A 0.02227621
+4 7337       A 0.02150834
+5 2027 neither 0.02104096
+6 5926       U 0.02099892
+                term gap_before   gap_after           A           U        both
+1           outer_gc  1.2915296 0.005683291  0.45627213  0.45265281  0.45063684
+2              midpT  0.4039219 0.005348857 -0.06093468 -0.05558583 -0.06013682
+3            full_ac  0.6169634 0.005054854 -0.22715664 -0.22261515 -0.22210178
+4           outeraT2  0.6311681 0.004873740 -0.23735956 -0.23977150 -0.23924001
+5 outer_adult_k36me2  0.9384284 0.004821067 -0.22247149 -0.22189366 -0.22080977
+6              midaT  0.6517238 0.004710671 -0.04170530 -0.04607013 -0.04517739
+      neither
+1  0.45632013
+2 -0.05786582
+3 -0.22447689
+4 -0.23489776
+5 -0.22563084
+6 -0.04641597
+Saved weights and balance for 50 covariates in 82_spatial_matches/tables 
+	Command being timed: "Rscript 82_spatial_matches/section_82c_four_responses.R"
+	User time (seconds): 4.19
+	System time (seconds): 0.50
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 308512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 245378
+	Voluntary context switches: 1884
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 14:33:58 UTC 2026

@@ -1,0 +1,87 @@
+Sun Dec 27 15:14:50 UTC 2026
+Rscript 84_spatial_recount/section_84h_held_dates.R
+f13f1b9088b3679e1955bfe70019e4f38a140150237144540d34ddea5b41eefd  84_spatial_recount/section_84h_held_dates.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 9
+  group       n   ess largest core_adult mid_adult outer_adult mid_ub mid_ac
+  <chr>   <dbl> <dbl>   <dbl>      <dbl>     <dbl>       <dbl>  <dbl>  <dbl>
+1 A        411.  98.8  0.0376       5.24      4.82       1.86   0.352 -0.923
+2 U        723. 142.   0.0327       1.46      3.37       1.51   0.706 -0.295
+3 both    2232. 317.   0.0211       4.97      6.03       2.85   0.861 -1.00 
+4 neither  695. 183.   0.0232       1.79      2.20       0.614  0.276 -0.187
+  rot fold core_adult mid_adult outer_adult    mid_ub      mid_ac
+1   0    0 -0.4564290  1.175569    1.111111 0.3847632 -0.08058190
+2   0    1  0.2121781  1.390524    1.031894 0.3845299 -0.08358709
+3   1    0 -0.4661235  1.206375    1.147046 0.3905568 -0.24545560
+4   1    1  0.1505246  1.432191    1.065685 0.3905746 -0.24043794
+5   2    0 -0.4420364  1.133542    1.081431 0.3433680 -0.07753236
+6   2    1  0.1120402  1.390885    1.016893 0.3514085 -0.07952581
+# A tibble: 14 × 9
+   variant      contrast core_adult mid_adult outer_adult mid_ub  mid_ac mid_CAC
+   <chr>        <chr>         <dbl>     <dbl>       <dbl>  <dbl>   <dbl>   <dbl>
+ 1 original     U_vs_ne…    -0.326      1.17        0.900  0.430 -0.108     2.04
+ 2 original     both_vs…    -0.264      1.21        0.982  0.509 -0.0782    3.85
+ 3 plot_multip… U_vs_ne…    -0.165      1.48        1.15   0.481 -0.199     3.20
+ 4 plot_multip… both_vs…    -0.215      1.06        1.17   0.571 -0.112     4.18
+ 5 rank         U_vs_ne…    -0.293      1.26        0.867  0.385 -0.140     2.10
+ 6 rank         both_vs…    -0.0977     1.07        0.835  0.444 -0.0962    3.19
+ 7 rank_per_li… U_vs_ne…    -0.301      1.26        0.857  0.383 -0.141     2.10
+ 8 rank_per_li… both_vs…    -0.145      1.04        0.830  0.444 -0.0965    3.20
+ 9 rank_plot_m… U_vs_ne…    -0.303      1.26        0.862  0.383 -0.139     2.10
+10 rank_plot_m… both_vs…    -0.124      1.00        0.828  0.444 -0.0934    3.16
+11 shared_cont… U_vs_ne…    -0.568      1.21        1.04   0.461 -0.116     2.32
+12 shared_cont… both_vs…     0.152      1.35        1.10   0.543 -0.100     4.08
+13 spatially_d… U_vs_ne…    -0.111      0.922       0.935  0.467 -0.0968    2.22
+14 spatially_d… both_vs…    -0.608      1.27        1.08   0.552 -0.0676    3.91
+# ℹ 1 more variable: mid_k36me2 <dbl>
+      contrast core_adult_low core_adult_high core_adult_positive mid_adult_low
+1       A_vs_U      2.2399775       5.4020054                  24     1.0138862
+2 A_vs_neither      2.3738573       4.1774301                  24     1.9218243
+3 U_vs_neither     -1.3764785       0.7266109                   6     0.6838127
+4    both_vs_A     -0.8669156       0.2691614                   6     0.3204300
+5    both_vs_U      1.9043019       4.6034051                  24     2.2696718
+  mid_adult_high mid_adult_positive outer_adult_low outer_adult_high
+1       2.067964                 24      0.09498352        0.6186216
+2       3.248018                 24      0.90000791        1.5220344
+3       1.449166                 24      0.57462361        1.1235051
+4       1.934310                 24      0.55565716        1.4832849
+5       3.146512                 24      1.10267254        1.6702834
+  outer_adult_positive   mid_ub_low mid_ub_high mid_ub_positive mid_ac_low
+1                   24 -0.433504077  -0.2360162               0 -0.8987427
+2                   24  0.007226528   0.2069455              24 -0.9921716
+3                   24  0.347388262   0.5584904              24 -0.2440449
+4                   24  0.437905679   0.6257322              24 -0.2023417
+5                   24  0.094301753   0.2202391              24 -1.0264367
+  mid_ac_high mid_ac_positive
+1 -0.49524973               0
+2 -0.59681413               0
+3  0.07888689               2
+4  0.02159144               2
+5 -0.53950271               0
+120 test-date contrasts and 35 model averages in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84h_held_dates.R"
+	User time (seconds): 0.93
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 120040
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35950
+	Voluntary context switches: 30
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:14:51 UTC 2026

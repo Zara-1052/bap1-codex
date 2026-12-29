@@ -1,0 +1,114 @@
+Sun Dec 27 11:58:35 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/chromatin/replay_29k13.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+source /data2/codex/research/code/core/common.py acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464
+source /data2/codex/research/code/core/measure.py 9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c
+source /data2/codex/research/code/core/regions.py 6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd
+source /data2/codex/research/code/core/track_catalog.py 77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e
+source /data2/codex/research/investigations/polycomb/code/helpers.py 1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7
+source /data2/codex/research/investigations/polycomb/code/anchors.py 1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76
+source /data2/codex/research/investigations/polycomb/code/neighborhood.py e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80
+source /data2/codex/research/investigations/polycomb/code/screen.py 44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08
+source /data2/codex/research/investigations/polycomb/code/models.py 844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910
+source /data2/codex/research/investigations/polycomb/code/branches.py dcea0bb855b89ea6b25ebd9eb8de90dfa10ba26cc5753fdc844b34ebbff9b997
+source /data2/codex/research/investigations/polycomb/code/forecast.py e871b4a4892c99e2de9c2fc7400bf1960d3f2a56fa0e6141a32a26456dee97b3
+source /data2/codex/research/investigations/polycomb/code/k36split.py e08ebc81329b1287e9e26e1d7d23b8c9d32d97ae8f97205b883fb00f6b6f2b4d
+source /data2/codex/research/investigations/polycomb/code/gene_units.py f80348944543b0a483b2c6d200f38a030bf886919d2d2775b0929a2d411ff8e8
+source /data2/codex/research/investigations/polycomb/code/count_validation.py 537a85bd0c37a279f2189a3e3ecc5036f70a1db2b9b157a6b5073e1aae1f6685
+verified inputs training k36me2 90
+verified inputs training k36me3 270
+                score       mode    n   rho  ess_upper  ess_lower  ratioD  ratio_low  ratio_high  me3_d  rna_held  sum_d
+             k36me2_d        loc 3907 1.000    507.152    453.199  -1.075     -1.456      -0.693 -0.421    -0.220  0.005
+             k36me2_d expression 3907 1.000    411.965    376.267  -0.953     -1.351      -0.555 -0.268    -0.267  0.002
+         k36me2_ratio        loc 3907 0.996    475.695    425.785  -1.129     -1.522      -0.735 -0.436    -0.197  0.003
+         k36me2_ratio expression 3907 0.996    379.158    353.288  -1.043     -1.458      -0.627 -0.276    -0.246  0.001
+          k36me2_rank        loc 3907 0.911    573.013    581.589  -0.871     -1.227      -0.514 -0.353    -0.248  0.004
+          k36me2_rank expression 3907 0.911    474.475    489.508  -0.806     -1.180      -0.432 -0.234    -0.250  0.001
+     k36me2_six_ratio        loc 3823 0.779    612.153    565.784  -0.925     -1.264      -0.587 -0.320    -0.126  0.005
+     k36me2_six_ratio expression 3823 0.779    537.883    517.836  -0.780     -1.103      -0.457 -0.203    -0.152  0.003
+       k36me2_six_log        loc 3823 0.776    602.889    551.754  -0.951     -1.309      -0.593 -0.332    -0.129  0.004
+       k36me2_six_log expression 3823 0.776    525.694    505.047  -0.802     -1.141      -0.463 -0.214    -0.153  0.002
+         k36me2_all_d        loc 3907 0.985    485.435    413.107  -1.073     -1.425      -0.720 -0.444    -0.226  0.003
+         k36me2_all_d expression 3907 0.985    378.736    333.257  -0.941     -1.314      -0.569 -0.281    -0.269  0.001
+    k36me2_nos8_ratio        loc 3823 0.777    636.983    591.481  -0.893     -1.258      -0.527 -0.284    -0.160  0.001
+    k36me2_nos8_ratio expression 3823 0.777    583.022    560.557  -0.752     -1.087      -0.416 -0.186    -0.179 -0.000
+      k36me2_nos8_log        loc 3823 0.773    638.134    587.306  -0.884     -1.241      -0.527 -0.274    -0.150  0.001
+      k36me2_nos8_log expression 3823 0.773    589.600    558.745  -0.756     -1.087      -0.425 -0.182    -0.167 -0.000
+k36me2full_nos8_ratio        loc 3819 0.952    506.165    449.290  -1.145     -1.549      -0.741 -0.426    -0.210  0.001
+k36me2full_nos8_ratio expression 3819 0.952    409.002    389.013  -1.073     -1.513      -0.634 -0.281    -0.253 -0.001
+             k36me3_d        loc 3907 1.000    755.835    778.494   0.420      0.149       0.690  0.080     0.160 -0.001
+             k36me3_d expression 3907 1.000    728.409    747.072   0.385      0.126       0.644  0.078     0.203 -0.001
+         k36me3_ratio        loc 3907 0.982    747.672    780.342   0.441      0.178       0.705  0.092     0.151 -0.000
+         k36me3_ratio expression 3907 0.982    718.290    747.498   0.397      0.146       0.648  0.092     0.193 -0.001
+          k36me3_rank        loc 3907 0.942    803.484    810.637   0.384      0.114       0.654  0.089     0.141 -0.001
+          k36me3_rank expression 3907 0.942    788.117    794.057   0.347      0.092       0.603  0.078     0.172 -0.001
+     k36me3_six_ratio        loc  912 0.771    147.342    153.621   0.610      0.302       0.919  0.107     0.191 -0.003
+     k36me3_six_ratio expression  912 0.771    137.039    144.722   0.564      0.250       0.878  0.090     0.222 -0.005
+       k36me3_six_log        loc  912 0.755    159.437    164.018   0.673      0.395       0.950  0.146     0.203 -0.002
+       k36me3_six_log expression  912 0.755    146.931    152.717   0.610      0.347       0.873  0.113     0.239 -0.004
+verified inputs holdout k36me2 388
+verified inputs holdout k36me3 568
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+                score       mode   n   rho  ess_upper  ess_lower  ratioD  ratio_low  ratio_high  me3_d  rna_held  sum_d
+             k36me2_d        loc 845 1.000     90.099     84.919  -0.886     -1.118      -0.654 -0.290    -0.294  0.002
+             k36me2_d expression 845 1.000     76.959     70.106  -0.623     -0.902      -0.345 -0.179    -0.330 -0.002
+         k36me2_ratio        loc 845 0.997     88.374     86.884  -0.888     -1.138      -0.638 -0.302    -0.308  0.002
+         k36me2_ratio expression 845 0.997     75.248     72.411  -0.612     -0.904      -0.319 -0.187    -0.330 -0.003
+          k36me2_rank        loc 845 0.918    112.346    123.432  -0.610     -0.796      -0.424 -0.214    -0.280  0.009
+          k36me2_rank expression 845 0.918     99.462    103.056  -0.463     -0.665      -0.262 -0.119    -0.282  0.005
+     k36me2_six_ratio        loc 825 0.788    124.101    134.296  -0.814     -1.028      -0.601 -0.255    -0.172  0.000
+     k36me2_six_ratio expression 825 0.788    112.300    113.774  -0.664     -0.871      -0.458 -0.161    -0.181  0.002
+       k36me2_six_log        loc 825 0.781    121.714    126.892  -0.778     -0.990      -0.566 -0.246    -0.170 -0.000
+       k36me2_six_log expression 825 0.781    108.399    107.644  -0.617     -0.834      -0.400 -0.149    -0.201  0.001
+         k36me2_all_d        loc 845 0.985     92.605     81.767  -0.936     -1.182      -0.689 -0.302    -0.305  0.002
+         k36me2_all_d expression 845 0.985     77.013     67.993  -0.610     -0.855      -0.366 -0.167    -0.320 -0.003
+    k36me2_nos8_ratio        loc 825 0.781    135.119    137.633  -0.699     -0.878      -0.521 -0.203    -0.165  0.000
+    k36me2_nos8_ratio expression 825 0.781    125.255    122.025  -0.587     -0.744      -0.430 -0.134    -0.170  0.002
+      k36me2_nos8_log        loc 825 0.778    131.460    132.313  -0.603     -0.800      -0.406 -0.174    -0.152  0.002
+      k36me2_nos8_log expression 825 0.778    118.740    115.833  -0.471     -0.671      -0.272 -0.092    -0.180  0.003
+k36me2full_nos8_ratio        loc 821 0.950     97.958     95.315  -0.909     -1.144      -0.673 -0.266    -0.282  0.001
+k36me2full_nos8_ratio expression 821 0.950     85.188     80.219  -0.677     -0.828      -0.526 -0.158    -0.295  0.000
+             k36me3_d        loc 845 1.000    147.356    156.786   0.585      0.296       0.873  0.084     0.166  0.001
+             k36me3_d expression 845 1.000    135.691    149.423   0.535      0.249       0.820  0.075     0.178 -0.001
+         k36me3_ratio        loc 845 0.982    143.720    152.577   0.600      0.312       0.887  0.092     0.137 -0.002
+         k36me3_ratio expression 845 0.982    132.424    143.293   0.531      0.261       0.800  0.085     0.160 -0.003
+          k36me3_rank        loc 845 0.916    168.614    171.912   0.423      0.151       0.695  0.065     0.083 -0.002
+          k36me3_rank expression 845 0.916    160.533    168.080   0.476      0.188       0.763  0.082     0.071 -0.002
+     k36me3_six_ratio        loc 189 0.785     21.038     21.109   0.859      0.245       1.474  0.076     0.071 -0.006
+       k36me3_six_log        loc 189 0.785     19.867     18.971   0.801      0.045       1.558  0.082     0.098 -0.014
+verified inputs all k36me2 686
+verified inputs all k36me3 866
+                score       mode    n   rho  ess_upper  ess_lower  ratioD  ratio_low  ratio_high  me3_d  rna_held  sum_d
+             k36me2_d        loc 4752 1.000    611.693    547.637  -1.052     -1.388      -0.716 -0.408    -0.228  0.004
+             k36me2_d expression 4752 1.000    506.756    459.668  -0.933     -1.277      -0.590 -0.264    -0.275  0.002
+         k36me2_ratio        loc 4752 0.997    575.518    520.438  -1.079     -1.425      -0.732 -0.416    -0.216  0.002
+         k36me2_ratio expression 4752 0.997    473.306    438.563  -0.992     -1.346      -0.637 -0.267    -0.267  0.000
+          k36me2_rank        loc 4752 0.913    688.710    709.904  -0.834     -1.151      -0.517 -0.332    -0.250  0.005
+          k36me2_rank expression 4752 0.913    580.411    600.950  -0.806     -1.143      -0.469 -0.228    -0.246  0.002
+     k36me2_six_ratio        loc 4648 0.782    740.823    704.907  -0.876     -1.183      -0.570 -0.306    -0.134  0.003
+     k36me2_six_ratio expression 4648 0.782    660.040    646.698  -0.740     -1.024      -0.457 -0.198    -0.156  0.002
+       k36me2_six_log        loc 4648 0.777    733.746    685.199  -0.897     -1.218      -0.576 -0.315    -0.139  0.002
+       k36me2_six_log expression 4648 0.777    650.241    628.230  -0.760     -1.056      -0.464 -0.205    -0.162  0.001
+         k36me2_all_d        loc 4752 0.985    587.023    502.186  -1.045     -1.349      -0.740 -0.432    -0.240  0.003
+         k36me2_all_d expression 4752 0.985    468.861    409.200  -0.933     -1.252      -0.613 -0.281    -0.280 -0.000
+    k36me2_nos8_ratio        loc 4648 0.778    782.755    742.937  -0.834     -1.147      -0.521 -0.267    -0.161  0.001
+    k36me2_nos8_ratio expression 4648 0.778    725.402    704.263  -0.702     -0.980      -0.424 -0.176    -0.179 -0.000
+      k36me2_nos8_log        loc 4648 0.775    780.463    732.706  -0.820     -1.125      -0.514 -0.258    -0.153  0.001
+      k36me2_nos8_log expression 4648 0.775    724.953    696.327  -0.691     -0.958      -0.425 -0.169    -0.171 -0.000
+k36me2full_nos8_ratio        loc 4640 0.952    616.089    552.264  -1.117     -1.489      -0.746 -0.407    -0.220  0.001
+k36me2full_nos8_ratio expression 4640 0.952    512.294    477.967  -1.063     -1.456      -0.670 -0.276    -0.260 -0.001
+             k36me3_d        loc 4752 1.000    920.461    955.274   0.456      0.188       0.724  0.083     0.163 -0.001
+             k36me3_d expression 4752 1.000    887.345    919.153   0.440      0.178       0.701  0.085     0.203 -0.001
+         k36me3_ratio        loc 4752 0.982    903.807    952.790   0.470      0.207       0.733  0.090     0.145 -0.001
+         k36me3_ratio expression 4752 0.982    866.802    914.333   0.438      0.185       0.691  0.093     0.187 -0.001
+          k36me3_rank        loc 4752 0.938    985.947   1001.008   0.397      0.131       0.664  0.086     0.136 -0.001
+          k36me3_rank expression 4752 0.938    970.506    986.956   0.382      0.126       0.639  0.083     0.162 -0.001
+     k36me3_six_ratio        loc 1101 0.773    181.008    188.183   0.693      0.370       1.016  0.113     0.189 -0.003
+     k36me3_six_ratio expression 1101 0.773    168.058    180.013   0.630      0.328       0.933  0.099     0.225 -0.006
+       k36me3_six_log        loc 1101 0.760    194.286    200.690   0.729      0.444       1.014  0.149     0.183 -0.002
+       k36me3_six_log expression 1101 0.760    177.788    188.972   0.662      0.410       0.914  0.126     0.228 -0.005
+captured 894 comparisons with 1401038 selected sites
+Sun Dec 27 11:59:39 UTC 2026
+status=0

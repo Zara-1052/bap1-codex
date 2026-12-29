@@ -1,0 +1,74 @@
+Sat Dec 26 13:23:12 UTC 2026
+Rscript verification/rna/check_18m.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+   13    38 
+                             table    field  rows checked missing_disagreement
+10    tile_balanced_effects.tsv.gz  control  4320    4170                    0
+11    tile_balanced_effects.tsv.gz   mutant  4320    4164                    0
+12    tile_balanced_effects.tsv.gz   effect  4320    4164                    0
+13    tile_balanced_effects.tsv.gz       lo  4320    4164                    0
+14    tile_balanced_effects.tsv.gz       hi  4320    4164                    0
+25      tile_balanced_pairs.tsv.gz ess_test 30240   30240                    0
+26      tile_balanced_pairs.tsv.gz  ess_ref 30240   30240                    0
+29      tile_balanced_pairs.tsv.gz     ctrl 30240   29100                    0
+30      tile_balanced_pairs.tsv.gz      mut 30240   29136                    0
+31      tile_balanced_pairs.tsv.gz   effect 30240   29082                    0
+40 tile_balance_diagnostics.tsv.gz ess_test 13944   13944                    0
+41 tile_balance_diagnostics.tsv.gz  ess_ref 13944   13944                    0
+   outside decision      max_abs
+10      40        0 2.449895e-07
+11      41        0 2.027193e-07
+12      28        0 4.227027e-08
+13      26        0 8.463678e-08
+14      17        0 4.474540e-08
+25      60        0 5.143256e-07
+26     120        0 1.314122e-06
+29      59        0 1.706321e-06
+30      52        0 1.412383e-06
+31      42        0 2.939377e-07
+40      32        0 5.143256e-07
+41      64        0 1.314122e-06
+                                                                                  largest_key
+10   11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both_minus_neither|frag
+11   11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both_minus_neither|frag
+12   11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both_minus_neither|frag
+13   11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both_minus_neither|frag
+14  11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|neither|junction_logmean
+25               11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both|frag
+26               11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both|frag
+29 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both_minus_neither|frag
+30 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both_minus_neither|frag
+31 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both_minus_neither|frag
+40                      11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|gc
+41                      11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|gc
+                                                                                  example_key
+10                 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both|frag
+11                 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both|frag
+12                 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both|frag
+13                 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both|frag
+14           11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|both|focal_diff
+25               11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both|frag
+26               11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both|frag
+29 11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|2|both_minus_neither|frag
+30               11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both|frag
+31               11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|both|frag
+40                      11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|gc
+41                      11|loss|distal_intergenic_2kb|both_minus_neither|add_control_RNA|3|gc
+               current           reference  pass
+10   4.778103798172863    4.77810369550941 FALSE
+11   4.832020788041391   4.832020711056962 FALSE
+12 0.05391698986852849 0.05391701554755102 FALSE
+13  -1.435529363658814  -1.435529309918217 FALSE
+14 0.11433686102127533 0.11433685921163583 FALSE
+25   41.07908523311609   41.07908574744174 FALSE
+26   214.3997456636373  214.39974697775895 FALSE
+29  0.2984373388586441 0.29843734021919577 FALSE
+30   5.620519023590417   5.620518487051488 FALSE
+31 -1.5820317812606426  -1.582031602307433 FALSE
+40   41.07908523311609   41.07908574744174 FALSE
+41   214.3997456636373  214.39974697775895 FALSE
+Error in write_checks(checks, file.path(v, "18m.tsv")) : 
+  Inspect differences in verification/rna/18m.tsv
+Execution halted

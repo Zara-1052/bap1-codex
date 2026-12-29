@@ -1,0 +1,42 @@
+Tue Dec 29 05:21:14 UTC 2026
+Rscript 64_atac/historical/section_64e6_input_count.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     group library    bytes first_four_bytes sidecar
+1  control   ctrl1     4096         00051607    TRUE
+2  control   ctrl3     4096         00051607    TRUE
+3  control   ctrl4     4096         00051607    TRUE
+4  control   ctrl5     4096         00051607    TRUE
+5  control   ctrl6     4096         00051607    TRUE
+6  control   ctrl1  9199827         63687231   FALSE
+7  control   ctrl3  7055697         63687231   FALSE
+8  control   ctrl4  7250383         63687231   FALSE
+9  control   ctrl5  6766146         63687231   FALSE
+10 control   ctrl6  7710323         63687231   FALSE
+11  mutant    mut1     4096         00051607    TRUE
+12  mutant    mut2     4096         00051607    TRUE
+13  mutant    mut3     4096         00051607    TRUE
+14  mutant    mut4     4096         00051607    TRUE
+15  mutant    mut5     4096         00051607    TRUE
+16  mutant    mut6     4096         00051607    TRUE
+17  mutant    mut1 10433597         63687231   FALSE
+18  mutant    mut2  9411474         63687231   FALSE
+19  mutant    mut3  8637184         63687231   FALSE
+20  mutant    mut4  7635571         63687231   FALSE
+21  mutant    mut5  7812295         63687231   FALSE
+22  mutant    mut6  8282490         63687231   FALSE
+    group expected before after
+1 control        5     10     5
+2  mutant        6     12     6
+Historical condition FALSE after removing sidecars TRUE 
+    rid   chr     start       end
+32   31 chr11  33203452  33203925
+51   50  chr7  48785286  48785554
+73   72  chr7  63816073  63816238
+76   75  chr7  46613294  46613494
+92   91  chr3 140933200 140933477
+110 109 chr11  33202339  33202657
+  inputs has_ctrl2 contained tested
+1     11     FALSE     61606  75867
+2     12      TRUE     75867  75867
+14261 additional full intervals covered after restoring control 2. Saved results in 64_atac/historical 
+Tue Dec 29 05:21:15 UTC 2026

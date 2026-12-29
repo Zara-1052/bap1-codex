@@ -1,0 +1,87 @@
+Sun Dec 27 16:21:28 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38v2_mutant_selection.R
+f6cc6f717b7fe130cb95ce1c26a47f5dda1a7f1f23b32c00c9743083a11e7182  38_gene_contacts/section_38v2_mutant_selection.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+310233 of 311244 triplets survive
+       same    other
+      <num>    <num>
+1: 3.116326 3.025707
+2: 2.531838 3.025707
+3: 2.101608 2.399024
+4: 2.023104 2.454282
+5: 2.193251 2.399024
+6: 2.135858 2.454282
+other_1.0 41195 triplets in 1391 genes
+other_1.5 14300 triplets in 449 genes
+    chrom center  same other focal partner    id ctrl_P13_same ctrl_P13_other
+   <char>  <int> <int> <int> <int>   <int> <int>         <num>          <num>
+1:   chr1  10431 10427 10435    99     706    45     0.7951566       1.360187
+   ctrl_adult_same ctrl_adult_other mut_P13_same mut_P13_other mut_adult_same
+             <num>            <num>        <num>         <num>          <num>
+1:       0.8850123         1.630693    0.8119213      1.286654      0.8497643
+   mut_adult_other
+             <num>
+1:        1.469757
+   condition  rows genes target   rho_same  rho_other    rho_gap     closer
+      <char> <int> <int> <char>      <num>      <num>      <num>      <num>
+1: other_1.0 41195  1391      F 0.43338957 0.26065229  0.1727373 0.52717916
+2: other_1.0 41195  1391      T 0.06480977 0.11808067 -0.0532709 0.48607663
+3: other_1.0 41195  1391    F-T 0.36857980 0.14257162  0.2260082 0.04110253
+4: other_1.5 14300   449      F 0.38218524 0.21880613  0.1633791 0.53259554
+5: other_1.5 14300   449      T 0.02648688 0.16199741 -0.1355105 0.47432960
+6: other_1.5 14300   449    F-T 0.35569836 0.05680871  0.2988896 0.05826594
+            lo          hi
+         <num>       <num>
+1:  0.13243747  0.21303708
+2: -0.09075117 -0.01579062
+3:  0.17914052  0.27287582
+4:  0.06891572  0.25784251
+5: -0.21778872 -0.05323234
+6:  0.19723791  0.40054138
+Saved all four-group assignments and chromosome-specific rank differences in 38_gene_contacts/tables/synthesis 
+	Command being timed: "Rscript 38_gene_contacts/section_38v2_mutant_selection.R"
+	User time (seconds): 5.64
+	System time (seconds): 0.20
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 307324
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 87979
+	Voluntary context switches: 28
+	Involuntary context switches: 15
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3584
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:21:34 UTC 2026

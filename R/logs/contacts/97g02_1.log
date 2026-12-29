@@ -1,0 +1,110 @@
+Tue Dec 29 03:25:19 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_gene_discussion/section_97g02_two_slopes.R
+a287c2f7704b5f5d5f0a833cb515e9e86320ea16085694ba7d391664216ce4d3  97_gene_discussion/section_97g02_two_slopes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <ranking, fifth, stage, condition>
+   ranking fifth  stage condition genes pools   overall      high       low
+    <char> <int> <char>    <char> <int> <int>     <num>     <num>     <num>
+1:    ac20     1    P12   control   584     4  4.985408  5.090441  5.038516
+2:    ac20     1    P12    mutant   584     4  5.300519  5.404506  5.363368
+3:    ac20     1  adult   control   584     4  7.760909  8.389535  7.628428
+4:    ac20     1  adult    mutant   584     4  8.164327  8.843224  8.079063
+5:    ac20     5    P12   control   584     4  8.210713  9.792995  6.331575
+6:    ac20     5    P12    mutant   584     4  8.218856  9.773123  6.391288
+7:    ac20     5  adult   control   584     4 24.911898 26.331927 20.082117
+8:    ac20     5  adult    mutant   584     4 22.630627 25.466111 17.424097
+    local_gap
+        <num>
+1: 0.05192468
+2: 0.04113806
+3: 0.76110729
+4: 0.76416039
+5: 3.46141990
+6: 3.38183555
+7: 6.24981058
+8: 8.04201376
+   fifth genes   overall      high       low local_gap
+   <int> <int>     <num>     <num>     <num>     <num>
+1:     1   584  7.828097  8.432563  7.698518 0.7340455
+2:     2   585  9.032144 10.702916  8.447709 2.2552076
+3:     3   584 14.507428 18.321916 12.548137 5.7737787
+4:     4   585 19.519359 24.684256 15.516706 9.1675500
+5:     5   584 25.272184 26.610847 20.475099 6.1357480
+Between-gene gap 17.44409 
+Within top genes 6.135748 
+   ranking contrast  stage   control    mutant       change
+    <char>   <char> <char>     <num>     <num>        <num>
+1:    ac20  between    P12  3.225304  2.918336 -0.306968110
+2:    ac20  between  adult 17.150989 14.466301 -2.684688226
+3:    ac20   fifth5    P12  3.461420  3.381836 -0.079584348
+4:    ac20   fifth5  adult  6.249811  8.042014  1.792203178
+5:    ac20    other    P12  1.208603  1.213091  0.004487964
+6:    ac20    other  adult  4.451887  4.444565 -0.007322106
+Key: <ranking, contrast, sex, batch>
+   ranking contrast    sex batch  control   mutant difference
+    <char>   <char> <char> <int>    <num>    <num>      <num>
+1:    ac20   fifth5 female     1 6.135748 8.103012   1.967264
+2:    ac20   fifth5 female     2 6.362304 8.224936   1.862632
+3:    ac20   fifth5   male     1 6.167007 7.862713   1.695706
+4:    ac20   fifth5   male     2 6.334183 7.977393   1.643210
+     ranking contrast       stage     estimate       df          lo         hi
+      <char>   <char>      <char>        <num>    <num>       <num>      <num>
+ 1: P21ratio   fifth5         P12 -0.009058082 5.000000 -0.07259756 0.05448140
+ 2: P21ratio   fifth5       adult  1.061128484 3.000000  0.90382021 1.21843676
+ 3: P21ratio   fifth5 interaction  1.070186566 4.518425  0.92344426 1.21692888
+ 4: P21ratio    other         P12 -0.005857278 5.000000 -0.04199378 0.03027923
+ 5: P21ratio    other       adult  0.119968159 3.000000  0.06519817 0.17473815
+ 6: P21ratio    other interaction  0.125825437 6.581000  0.07259358 0.17905729
+ 7:     ac20   fifth5         P12 -0.079584348 5.000000 -0.25585682 0.09668812
+ 8:     ac20   fifth5       adult  1.792203178 3.000000  1.55419773 2.03020863
+ 9:     ac20   fifth5 interaction  1.871787526 7.137752  1.63279413 2.11078092
+10:     ac20    other         P12  0.004487964 5.000000 -0.09213241 0.10110834
+11:     ac20    other       adult -0.007322106 3.000000 -0.03138166 0.01673745
+12:     ac20    other interaction -0.011810070 5.398015 -0.10821938 0.08459924
+Saved all pool measurements and the two-scale contrasts in 97_gene_discussion/tables 
+	Command being timed: "Rscript 97_gene_discussion/section_97g02_two_slopes.R"
+	User time (seconds): 0.56
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 117420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36300
+	Voluntary context switches: 27
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 27840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:25:19 UTC 2026

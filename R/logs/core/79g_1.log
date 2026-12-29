@@ -1,0 +1,103 @@
+Sun Dec 27 14:01:45 UTC 2026
+Rscript 79_same_sites/section_79g_transferred_effects.R
+767083eb68866e519f0f9b5debc1667eea8b77a236b348d997452cb46d607cc9  79_same_sites/section_79g_transferred_effects.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  sites windows original_windows      mass retained_window_ess
+1  3611    2047             3042 0.6463126            1402.303
+       site chrom    start       weight
+426.1    66  chr1 13314000 6.115039e-04
+1001    204  chr1 23320500 6.730780e-04
+1200    317  chr1 25312000 1.630088e-04
+1643.1  460  chr1 34536000 3.080935e-05
+1643.3  462  chr1 34537000 5.253293e-05
+1799    575  chr1 35992500 2.423198e-04
+    chrom     pos0 site         A     original       shared
+286  chr1 14757896  107 0.0000000 0.0001458486 7.292431e-05
+287  chr1 14757965  107 0.7433083 0.0001458486 7.292431e-05
+         plus    minus       plus      minus      plus      minus
+[1,] 40.00000 20.00000  -2.500000  30.000000 -16.66667  10.389610
+[2,] 25.00000 33.33333  41.666667  41.666667 -40.00000  -2.853261
+[3,] 42.85714  0.00000 -22.857143   7.692308 -15.71429  -9.615385
+[4,] 25.00000 20.00000  -8.333333 -20.000000   0.00000 -14.285714
+[5,] 23.07692 41.66667 -23.076923 -26.282051   0.00000 -50.000000
+[6,] 42.85714 50.00000 -14.285714 -35.714286 -35.04274  -1.666667
+      T_d_mean EM_d_mean T_d_slope EM_d_slope
+full -9.493139 -9.166835 -1.905858  -2.157829
+chr1 -9.279173 -9.155268 -1.695532  -2.071800
+chr2 -9.796286 -9.236422 -2.057261  -2.117218
+11 F 12 transferred populations
+11 M 12 transferred populations
+12 F 12 transferred populations
+12 M 12 transferred populations
+21 F 12 transferred populations
+21 M 12 transferred populations
+22 M 12 transferred populations
+22 F 12 transferred populations
+# A tibble: 12 × 7
+   mode   arm   label  min_sites max_sites min_mass max_mass
+   <chr>  <chr> <chr>      <int>     <int>    <dbl>    <dbl>
+ 1 common Ac    all         5994      6282    0.618    0.650
+ 2 common Ac    strong      1341      1418    0.182    0.208
+ 3 common KR    all         3366      3581    0.609    0.633
+ 4 common KR    strong       764       813    0.210    0.221
+ 5 core   Ac    all         6074      6378    0.634    0.656
+ 6 core   Ac    strong      1358      1436    0.202    0.217
+ 7 core   KR    all         3395      3611    0.630    0.654
+ 8 core   KR    strong       770       821    0.210    0.223
+ 9 raw    Ac    all         7057      7220    0.632    0.637
+10 raw    Ac    strong      1584      1643    0.201    0.206
+11 raw    KR    all         3587      3715    0.668    0.672
+12 raw    KR    strong       808       850    0.228    0.231
+   mode         arm label       item       value         lo          hi
+1  core          KR   all   T_d_mean  -9.2930352 -10.407322  -8.1787483
+2  core          KR   all  EM_d_mean  -9.2039710 -10.074630  -8.3333119
+3  core          KR   all  T_d_slope  -1.6660750  -2.138817  -1.1933330
+4  core          KR   all EM_d_slope  -1.9551209  -2.410449  -1.4997924
+5  core          Ac   all   T_d_mean   4.1103736   3.467698   4.7530495
+6  core          Ac   all  EM_d_mean   4.0284965   3.447698   4.6092946
+7  core          Ac   all  T_d_slope  -0.9420511  -1.369374  -0.5147281
+8  core          Ac   all EM_d_slope  -1.1939744  -1.486257  -0.9016914
+9  core KR_minus_Ac   all   T_d_mean -13.4034087 -14.474766 -12.3320519
+10 core KR_minus_Ac   all  EM_d_mean -13.2324675 -14.101380 -12.3635551
+11 core KR_minus_Ac   all  T_d_slope  -0.7240240  -1.274934  -0.1731143
+12 core KR_minus_Ac   all EM_d_slope  -0.7611465  -1.381049  -0.1412443
+            M1          M2          F1          F2
+1   -9.6294595  -8.2749673  -9.6939872  -9.5737268
+2   -9.2945217  -8.8553398  -9.6120990  -9.0539235
+3   -1.6370889  -1.6653783  -1.6388645  -1.7229685
+4   -1.9920742  -2.1535522  -1.6479023  -2.0269550
+5    3.1883068   4.2080106   4.1891590   4.8560178
+6    3.4633749   4.1995028   4.0673651   4.3837434
+7   -1.1838804  -1.0535160  -0.3404796  -1.1903282
+8   -1.7063493  -1.0258143  -0.7683583  -1.2753757
+9  -12.8177663 -12.4829778 -13.8831462 -14.4297446
+10 -12.7578966 -13.0548426 -13.6794641 -13.4376669
+11  -0.4532084  -0.6118623  -1.2983849  -0.5326403
+12  -0.2857249  -1.1277378  -0.8795439  -0.7515793
+540 estimates and 295739 site memberships in 79_same_sites/tables 
+	Command being timed: "Rscript 79_same_sites/section_79g_transferred_effects.R"
+	User time (seconds): 11.49
+	System time (seconds): 4.03
+	Percent of CPU this job got: 160%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1460644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1644886
+	Voluntary context switches: 648
+	Involuntary context switches: 27
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 14:01:54 UTC 2026

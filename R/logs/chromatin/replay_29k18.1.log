@@ -1,0 +1,122 @@
+Sun Dec 27 12:03:38 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/chromatin/replay_29k18.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/statsmodels/genmod/families/links.py:203: RuntimeWarning: overflow encountered in exp
+  t = np.exp(-z)
+source /data2/codex/research/code/core/common.py acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464
+source /data2/codex/research/code/core/measure.py 9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c
+source /data2/codex/research/code/core/regions.py 6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd
+source /data2/codex/research/code/core/track_catalog.py 77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e
+source /data2/codex/research/investigations/polycomb/code/helpers.py 1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7
+source /data2/codex/research/investigations/polycomb/code/anchors.py 1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76
+source /data2/codex/research/investigations/polycomb/code/neighborhood.py e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80
+source /data2/codex/research/investigations/polycomb/code/screen.py 44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08
+source /data2/codex/research/investigations/polycomb/code/models.py 844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910
+source /data2/codex/research/investigations/polycomb/code/branches.py dcea0bb855b89ea6b25ebd9eb8de90dfa10ba26cc5753fdc844b34ebbff9b997
+source /data2/codex/research/investigations/polycomb/code/forecast.py e871b4a4892c99e2de9c2fc7400bf1960d3f2a56fa0e6141a32a26456dee97b3
+source /data2/codex/research/investigations/polycomb/code/k36split.py e08ebc81329b1287e9e26e1d7d23b8c9d32d97ae8f97205b883fb00f6b6f2b4d
+source /data2/codex/research/investigations/polycomb/code/gene_units.py f80348944543b0a483b2c6d200f38a030bf886919d2d2775b0929a2d411ff8e8
+source /data2/codex/research/investigations/polycomb/code/genes_link.py de156c8288e11e1d425089775c56325e8a4873a8882745587c9e9898f3af684e
+source /data2/codex/research/investigations/polycomb/code/external_response.py ca0156991ed0e4b0f6e6c59238e68f573bf290cbf9d08447b33f02716153b344
+source /data2/codex/research/investigations/polycomb/code/joint.py 4bec552371675fb3587b855d80d2b8f4f420aa393fdfff7758cb2de4980fa636
+source /data2/codex/research/investigations/polycomb/code/events.py 7b534ab3a855ac88bd261829a759ea6240d00673adfa89cb3f9c7211f3d409ac
+source /data2/codex/research/investigations/polycomb/code/k36_six.py 8e810e50c47a024addf3dacf99ee6c75203c865dae99fb58d601d7eb360366f2
+selection        rule   subset  events_case  n_case  events_other  n_other     rr
+     all6     initial training           35     557             8     3350 26.313
+     all6     initial  holdout            6     106             5      739  8.366
+     all6     initial      all           41     663            13     4089 19.451
+     all6 reestimated training           35     587             8     3320 24.744
+     all6 reestimated  holdout            6     113             5      732  7.773
+     all6 reestimated      all           41     700            13     4052 18.256
+    males     initial training           32     528            11     3379 18.617
+    males     initial  holdout            7     109             4      736 11.817
+    males     initial      all           39     637            15     4115 16.796
+    males reestimated training           32     581            11     3326 16.653
+    males reestimated  holdout            7     121             4      724 10.471
+    males reestimated      all           39     702            15     4050 15.000
+  females     initial training           34     595             9     3312 21.029
+  females     initial  holdout            7     109             4      736 11.817
+  females     initial      all           41     704            13     4048 18.135
+  females reestimated training           33     586            10     3321 18.702
+  females reestimated  holdout            7     107             4      738 12.070
+  females reestimated      all           40     693            14     4059 16.735
+starting all
+starting training
+starting holdout
+                           chosen   held  other_held    me3  held_RNA
+scope    mark   selection                                            
+all      k36me2 balanced    0.695  0.407      -0.089 -0.227    -0.234
+                females     0.710  0.507      -0.091 -0.430    -0.225
+                males       0.659  0.498      -0.088 -0.355    -0.210
+         k36me3 balanced    0.634  0.126      -0.080  0.066     0.124
+                females     0.523  0.152      -0.082  0.068     0.104
+                males       0.594  0.130      -0.082  0.073     0.102
+holdout  k36me2 balanced    0.666  0.376      -0.073 -0.173    -0.263
+                females     0.670  0.443      -0.015 -0.297    -0.277
+                males       0.629  0.482      -0.109 -0.277    -0.254
+         k36me3 balanced    0.601  0.084      -0.061  0.059     0.074
+                females     0.511  0.129      -0.065  0.090     0.069
+                males       0.570  0.062      -0.029  0.022     0.095
+training k36me2 balanced    0.698  0.409      -0.092 -0.233    -0.224
+                females     0.718  0.524      -0.108 -0.455    -0.213
+                males       0.666  0.503      -0.097 -0.366    -0.213
+         k36me3 balanced    0.638  0.133      -0.082  0.063     0.132
+                females     0.526  0.156      -0.089  0.063     0.112
+                males       0.598  0.144      -0.093  0.084     0.103
+scope                  contrast  upper_ess  lower_ess   outcome  estimate  lower  upper  pairs  minimum  maximum
+  all           k36me2_balanced   1085.863    951.094 me3_local    -0.834 -1.149 -0.520      4   -1.062   -0.668
+  all           k36me2_balanced   1085.863    951.094  rna_held    -0.234 -0.272 -0.196      4   -0.267   -0.211
+  all              k36me2_males    663.038    609.803 me3_local    -0.950 -1.281 -0.620      4   -1.153   -0.747
+  all              k36me2_males    663.038    609.803  rna_held    -0.210 -0.263 -0.157      4   -0.240   -0.178
+  all            k36me2_females    595.261    515.347 me3_local    -1.051 -1.386 -0.715      4   -1.278   -0.816
+  all            k36me2_females    595.261    515.347  rna_held    -0.225 -0.262 -0.189      4   -0.249   -0.196
+  all           k36me3_balanced   2158.864   2204.537 me3_local     0.359  0.160  0.559      4    0.218    0.487
+  all           k36me3_balanced   2158.864   2204.537  rna_held     0.124  0.092  0.157      4    0.100    0.149
+  all              k36me3_males    860.467    901.089 me3_local     0.414  0.142  0.687      4    0.210    0.601
+  all              k36me3_males    860.467    901.089  rna_held     0.102  0.054  0.150      4    0.076    0.143
+  all            k36me3_females   1090.309   1093.916 me3_local     0.400  0.186  0.615      4    0.245    0.525
+  all            k36me3_females   1090.309   1093.916  rna_held     0.104  0.096  0.111      4    0.098    0.109
+  all        joint_all6_initial    222.986    245.337 me3_local     1.460  1.056  1.864      4    1.152    1.693
+  all        joint_all6_initial    222.986    245.337  rna_held     0.078  0.021  0.134      4    0.046    0.119
+  all    joint_all6_reestimated    231.494    250.930 me3_local     1.458  1.047  1.868      4    1.144    1.707
+  all    joint_all6_reestimated    231.494    250.930  rna_held     0.077  0.020  0.135      4    0.043    0.124
+  all joint_females_reestimated    222.255    239.239 me3_local     1.483  1.134  1.833      4    1.199    1.709
+  all joint_females_reestimated    222.255    239.239  rna_held     0.085 -0.008  0.178      4   -0.002    0.121
+  all   joint_males_reestimated    282.705    289.779 me3_local     1.363  1.009  1.718      4    1.115    1.557
+  all   joint_males_reestimated    282.705    289.779  rna_held     0.047  0.012  0.083      4    0.025    0.075
+                                   batch1_female  batch1_male  batch2_female  batch2_male  batch1  batch2
+contrast                  mark_cg                                                                        
+joint_all6_initial        hmc             -0.014       -0.009         -0.009       -0.009  -0.011  -0.009
+                          mc               0.008        0.005          0.000        0.001   0.007   0.000
+                          sum             -0.006       -0.004         -0.009       -0.008  -0.005  -0.008
+joint_all6_reestimated    hmc             -0.013       -0.008         -0.008       -0.008  -0.010  -0.008
+                          mc               0.009        0.005          0.001        0.001   0.007   0.001
+                          sum             -0.004       -0.003         -0.007       -0.007  -0.004  -0.007
+joint_females_reestimated hmc             -0.011       -0.008         -0.009       -0.008  -0.010  -0.009
+                          mc               0.008        0.008          0.001        0.003   0.008   0.002
+                          sum             -0.003       -0.001         -0.008       -0.005  -0.002  -0.007
+joint_males_reestimated   hmc             -0.009       -0.006         -0.008       -0.007  -0.008  -0.008
+                          mc               0.008        0.007          0.003        0.003   0.007   0.003
+                          sum             -0.001        0.000         -0.005       -0.004  -0.000  -0.005
+k36me2_balanced           hmc              0.004        0.003          0.004        0.004   0.004   0.004
+                          mc              -0.003       -0.001         -0.001       -0.003  -0.002  -0.002
+                          sum              0.001        0.002          0.003        0.001   0.002   0.002
+k36me2_females            hmc              0.007        0.005          0.005        0.005   0.006   0.005
+                          mc               0.000        0.001          0.003        0.000   0.001   0.002
+                          sum              0.007        0.006          0.008        0.005   0.007   0.007
+k36me2_males              hmc              0.001        0.001          0.000        0.001   0.001   0.001
+                          mc              -0.001        0.001          0.002       -0.000  -0.000   0.001
+                          sum             -0.000        0.002          0.002        0.001   0.001   0.001
+k36me3_balanced           hmc              0.001        0.000          0.001        0.001   0.001   0.001
+                          mc              -0.003       -0.003         -0.003       -0.003  -0.003  -0.003
+                          sum             -0.002       -0.003         -0.002       -0.002  -0.002  -0.002
+k36me3_females            hmc              0.000       -0.000          0.001        0.001   0.000   0.001
+                          mc              -0.002       -0.002         -0.003       -0.002  -0.002  -0.003
+                          sum             -0.002       -0.002         -0.002       -0.002  -0.002  -0.002
+k36me3_males              hmc              0.003        0.002          0.002        0.003   0.003   0.002
+                          mc              -0.003       -0.003         -0.002       -0.000  -0.003  -0.001
+                          sum              0.000       -0.001          0.000        0.003  -0.000   0.001
+captured 240 comparisons, 372130 selected sites
+Sun Dec 27 12:04:03 UTC 2026
+status=0

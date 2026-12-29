@@ -1,0 +1,65 @@
+Sun Dec 27 13:23:43 UTC 2026
+ Rscript 65_histones/03_adult/section_65n4_read_one_validation.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘Rsamtools’ was built under R version 4.4.3 
+    sid
+1 ctrl1
+8  mut4
+6  mut3
+                                                                                                                      bam
+1       /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam
+8 /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260430_index_10_Bap1Math1_adult_mut_RING1B_S40_L002_aligned_reads.bam
+6       /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam
+                            sheet   sid   variant   n max auc maxregion
+1             Ring1B_instance.csv ctrl1   all_dup   0   0   0         0
+2             Ring1B_instance.csv ctrl1 all_dedup   0   0   0         0
+3             Ring1B_instance.csv ctrl1 lt120_dup   0   0   0         0
+4             Ring1B_instance.csv  mut3   all_dup 200 200 199       175
+5             Ring1B_instance.csv  mut3 all_dedup 200   0   0       136
+6             Ring1B_instance.csv  mut3 lt120_dup 200   0   0        64
+7             Ring1B_instance.csv ctrl4   all_dup 200 200 200       173
+8             Ring1B_instance.csv ctrl4 all_dedup 200   0   0       136
+9             Ring1B_instance.csv ctrl4 lt120_dup 200   1   0        91
+10 P12_K119ubsamples_instance.csv  mut2   all_dup 200 198 194       127
+11 P12_K119ubsamples_instance.csv  mut2 all_dedup 200  34   2       113
+12 P12_K119ubsamples_instance.csv  mut2 lt120_dup 200   0   0        45
+13 P12_K119ubsamples_instance.csv ctrl3   all_dup 200 196 193       143
+14 P12_K119ubsamples_instance.csv ctrl3 all_dedup 200   0   0       108
+15 P12_K119ubsamples_instance.csv ctrl3 lt120_dup 200   0   0        37
+   endpoints any_max recovered lost
+1          0       0         0    0
+2          0       0         0    0
+3          0       0         0    0
+4        200     200        25    0
+5         88     158         4   52
+6         12      73         1   53
+7        200     200        27    0
+8        104     161         6   38
+9         23     103         0   68
+10       196     198        70    1
+11       104     179        27   36
+12        12      81         0   33
+13       196     198        53    0
+14        87     154        10   31
+15         6      60         0   31
+    sid columns   variant   n hits
+1  mut4       3 all_dedup 200    0
+2 ctrl1       3 all_dedup 200    0
+3  mut3       6 all_dedup 200  200
+4  mut4       3   all_dup 200    0
+5 ctrl1       3   all_dup 200    0
+6  mut3       6   all_dup 200  200
+7  mut4       3 lt120_dup 200    0
+8 ctrl1       3 lt120_dup 200    0
+9  mut3       6 lt120_dup 200    3
+                 sheet  sid
+10 Ring1B_instance.csv mut3
+                                                              library columns
+10 sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads       6
+    line draw chrom    start      end  auc mx       rs       re variant pairs
+10 11395    9  chr3 19566943 19567596 6666 20 19567110 19567167 all_dup    72
+   height area complete endpoints any_max    first     last
+10     20 6666    FALSE      TRUE    TRUE 19567110 19567167
+Saved two read-one comparisons and one tied maximum in 65_histones/03_adult/tables 
+Sun Dec 27 13:23:56 UTC 2026

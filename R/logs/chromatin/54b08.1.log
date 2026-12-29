@@ -1,0 +1,59 @@
+Tue Dec 29 01:56:51 UTC 2026
+Rscript 54_biochemical_review/section_54b08_chemical_contrasts.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       group     measure    estimate min_n max_n
+1       gain high_change  -3.5726239 20797 21849
+2       gain  low_change  -0.3677499 20797 21849
+3       gain  gap_change  -3.2048740 20797 21849
+4 gain_Aclow high_change   5.3743724  1769  1823
+5 gain_Aclow  low_change   6.6147315  1769  1823
+6 gain_Aclow  gap_change  -1.2403592  1769  1823
+7    gain_KR high_change -13.8615797   941   992
+8    gain_KR  low_change  -9.4423365   941   992
+9    gain_KR  gap_change  -4.4192432   941   992
+         M1        M2        F1        F2
+1 -1.524212 -1.474819 -1.429663 -1.505847
+# A tibble: 8 × 5
+  effect     chemical favored  other  gap_pp
+  <chr>      <chr>      <dbl>  <dbl>   <dbl>
+1 adult_ctrl T         76.7   68.9    7.79  
+2 adult_mut  T         73.8   69.1    4.69  
+3 adult_ctrl M         52.1   50.8    1.26  
+4 adult_mut  M         50.9   51.8   -0.891 
+5 adult_ctrl H         24.5   17.9    6.59  
+6 adult_mut  H         22.8   17.2    5.62  
+7 adult_ctrl untyped    0.126  0.185 -0.0589
+8 adult_mut  untyped    0.119  0.164 -0.0444
+# A tibble: 6 × 4
+  group      rule   min_sites max_sites
+  <chr>      <chr>      <int>     <int>
+1 gain       all1       18464     19440
+2 gain       joint1     18355     19320
+3 gain_Aclow all1        1596      1654
+4 gain_Aclow joint1      1584      1643
+5 gain_KR    all1         814       856
+6 gain_KR    joint1       808       850
+# A tibble: 12 × 8
+   group                    rule  chemical     value deleted    se     lo     hi
+   <chr>                    <chr> <chr>        <dbl>   <int> <dbl>  <dbl>  <dbl>
+ 1 gain                     all1  H          -0.838       19 0.111 -1.07  -0.605
+ 2 gain                     all1  M          -2.28        19 0.142 -2.58  -1.98 
+ 3 gain                     all1  M_minus_h… -0.728       19 0.116 -0.972 -0.484
+ 4 gain_Aclow               all1  H           0.519       19 0.511 -0.556  1.59 
+ 5 gain_Aclow               all1  M          -1.87        19 0.410 -2.73  -1.00 
+ 6 gain_Aclow               all1  M_minus_h… -1.24        19 0.427 -2.13  -0.338
+ 7 gain_KR                  all1  H          -2.51        19 0.569 -3.71  -1.32 
+ 8 gain_KR                  all1  M          -1.82        19 0.628 -3.14  -0.502
+ 9 gain_KR                  all1  M_minus_h…  0.347       19 0.577 -0.866  1.56 
+10 gain_KR_minus_gain_Aclow all1  H          -3.03        19 0.894 -4.91  -1.15 
+11 gain_KR_minus_gain_Aclow all1  M           0.0455      19 0.942 -1.93   2.02 
+12 gain_KR_minus_gain_Aclow all1  M_minus_h…  1.58        19 0.891 -0.289  3.45 
+# A tibble: 1 × 8
+  group rule   chemical        value deleted    se     lo    hi
+  <chr> <chr>  <chr>           <dbl>   <int> <dbl>  <dbl> <dbl>
+1 gain  joint1 evoC_minus_EM -0.0481      19 0.113 -0.285 0.189
+Saved 48 estimates in 54_biochemical_review/tables 
+The shared EM and evoC adults count once for biological replication.
+Tue Dec 29 01:56:52 UTC 2026
+status=0

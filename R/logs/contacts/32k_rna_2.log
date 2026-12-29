@@ -1,0 +1,318 @@
+Sat Dec 26 14:25:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 32_promoters/section_32k_rna_prediction.R
+d43c51d1050d75d3259ec608b16e2fd3bf93bc9f822e6538d42efae9491c4f69  32_promoters/section_32k_rna_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   audit_primary genes testable
+          <lgcl> <int>    <int>
+1:          TRUE 10324    10324
+2:         FALSE    85       25
+ [1] "local_length"           "local_close"            "local_shares"          
+ [4] "local_ctcf"             "local_k4"               "local_elements"        
+ [7] "local_tss_ac"           "local_tss_dac"          "local_flank_ac"        
+[10] "local_flank_dac"        "local_tss_atac"         "local_tss_datac"       
+[13] "local_flank_atac"       "local_flank_datac"      "local_ATAC_ctrl"       
+[16] "local_ATAC_change"      "local_ATAC_n"           "local_H3K27ac_ctrl"    
+[19] "local_H3K27ac_change"   "local_H3K27ac_n"        "local_H2AK119ub_ctrl"  
+[22] "local_H2AK119ub_change" "local_H2AK119ub_n"      "local_H3K27me3_ctrl"   
+[25] "local_H3K27me3_change"  "local_H3K27me3_n"       "local_Ring1B_ctrl"     
+[28] "local_Ring1B_change"    "local_Ring1B_n"        
+      name  chrom     tss    adult_lfc    predicted
+    <char> <char>   <num>        <num>        <num>
+1:    Xkr4   chr1 3671498  0.573696911  0.464528152
+2:  Mrpl15   chr1 4785739  0.045490487 -0.012188156
+3:   Tcea1   chr1 4857813  0.035575399 -0.114010235
+4:   Rgs20   chr1 5070285 -0.235213075 -0.042844210
+5: Atp6v1h   chr1 5070017  0.093026613  0.008566573
+6:  Rb1cc1   chr1 6206196  0.005436548 -0.124551831
+pilot ridge 7483 held-out genes
+                   model n_genes n_chrom        q2       rho         r
+                  <char>   <int>   <int>     <num>     <num>     <num>
+ 1:             promoter    7483      14 0.4605945 0.5334831 0.6786728
+ 2:               linear    7483      14 0.4783118 0.5558665 0.6916132
+ 3:           preference    7483      14 0.4808531 0.5576833 0.6934542
+ 4:           remodeling    7483      14 0.4780809 0.5549795 0.6914517
+ 5:                 both    7483      14 0.4802933 0.5568387 0.6930572
+ 6:                 body    7483      14 0.5449361 0.6178360 0.7382208
+ 7:        body_contacts    7483      14 0.5456720 0.6175194 0.7387303
+ 8:          compartment    7483      14 0.5458318 0.6180938 0.7388286
+ 9: compartment_contacts    7483      14 0.5460644 0.6179112 0.7389970
+10:           background    7483      14 0.5469471 0.6202811 0.7395945
+11:      background_pref    7483      14 0.5482328 0.6205048 0.7404719
+12:       background_dyn    7483      14 0.5478828 0.6203785 0.7402296
+13:                  all    7483      14 0.5489359 0.6206698 0.7409501
+          mae      rmse
+        <num>     <num>
+ 1: 0.1640614 0.2455247
+ 2: 0.1617792 0.2414588
+ 3: 0.1614508 0.2408699
+ 4: 0.1618188 0.2415122
+ 5: 0.1615003 0.2409998
+ 6: 0.1507100 0.2255141
+ 7: 0.1507147 0.2253317
+ 8: 0.1505952 0.2252920
+ 9: 0.1506555 0.2252344
+10: 0.1503970 0.2250153
+11: 0.1503979 0.2246957
+12: 0.1504280 0.2247828
+13: 0.1504564 0.2245208
+       model1          model2     n      delta_q2          p025        p975
+       <char>          <char> <int>         <num>         <num>       <num>
+1:     linear      preference  7483  0.0025413286 -0.0000963833 0.004853787
+2:     linear      remodeling  7483 -0.0002308839 -0.0020329036 0.001251062
+3:     linear            both  7483  0.0019815201 -0.0011320909 0.004802664
+4:     linear            body  7483  0.0666243249  0.0572089028 0.074863629
+5: background background_pref  7483  0.0012857273 -0.0006298534 0.002875825
+6: background  background_dyn  7483  0.0009357637 -0.0007498731 0.002430918
+7: background             all  7483  0.0019888317 -0.0002918531 0.003844153
+   chrom_better chrom_total
+          <int>       <int>
+1:           10          14
+2:            9          14
+3:            8          14
+4:           14          14
+5:           11          14
+6:            7          14
+7:            9          14
+reserved ridge 2841 held-out genes
+                   model n_genes n_chrom        q2       rho         r
+                  <char>   <int>   <int>     <num>     <num>     <num>
+ 1:             promoter    2841       5 0.4384786 0.5376283 0.6658202
+ 2:               linear    2841       5 0.4694026 0.5638497 0.6870683
+ 3:           preference    2841       5 0.4684873 0.5664408 0.6863481
+ 4:           remodeling    2841       5 0.4687924 0.5639274 0.6867274
+ 5:                 both    2841       5 0.4680487 0.5662662 0.6860961
+ 6:                 body    2841       5 0.5457313 0.6327854 0.7405323
+ 7:        body_contacts    2841       5 0.5448394 0.6335094 0.7399798
+ 8:          compartment    2841       5 0.5472405 0.6328584 0.7414915
+ 9: compartment_contacts    2841       5 0.5465582 0.6337142 0.7410923
+10:           background    2841       5 0.5477929 0.6358549 0.7417619
+11:      background_pref    2841       5 0.5472178 0.6358765 0.7414009
+12:       background_dyn    2841       5 0.5469109 0.6359122 0.7412674
+13:                  all    2841       5 0.5464989 0.6359324 0.7410020
+          mae      rmse
+        <num>     <num>
+ 1: 0.1670824 0.2520072
+ 2: 0.1631658 0.2449697
+ 3: 0.1631280 0.2451809
+ 4: 0.1631745 0.2451105
+ 5: 0.1630921 0.2452820
+ 6: 0.1498868 0.2266659
+ 7: 0.1497898 0.2268883
+ 8: 0.1495671 0.2262891
+ 9: 0.1494374 0.2264595
+10: 0.1495264 0.2261510
+11: 0.1495690 0.2262947
+12: 0.1497806 0.2263714
+13: 0.1498541 0.2264743
+       model1          model2     n      delta_q2         p025         p975
+       <char>          <char> <int>         <num>        <num>        <num>
+1:     linear      preference  2841 -0.0009152905 -0.002826279 0.0012812264
+2:     linear      remodeling  2841 -0.0006101090 -0.003820786 0.0012421704
+3:     linear            both  2841 -0.0013538625 -0.005212691 0.0013869265
+4:     linear            body  2841  0.0763287739  0.062430251 0.1067867380
+5: background background_pref  2841 -0.0005750812 -0.001985004 0.0009378697
+6: background  background_dyn  2841 -0.0008820167 -0.003845838 0.0012694265
+7: background             all  2841 -0.0012939568 -0.004781545 0.0013874605
+   chrom_better chrom_total
+          <int>       <int>
+1:            3           5
+2:            2           5
+3:            3           5
+4:            5           5
+5:            3           5
+6:            1           5
+7:            2           5
+full ridge 10324 held-out genes
+                   model n_genes n_chrom        q2       rho         r
+                  <char>   <int>   <int>     <num>     <num>     <num>
+ 1:             promoter   10324      19 0.4561270 0.5339359 0.6753763
+ 2:               linear   10324      19 0.4785291 0.5578133 0.6917586
+ 3:           preference   10324      19 0.4805647 0.5605507 0.6932295
+ 4:           remodeling   10324      19 0.4783717 0.5575119 0.6916457
+ 5:                 both   10324      19 0.4802330 0.5601514 0.6929917
+ 6:                 body   10324      19 0.5481870 0.6228374 0.7403989
+ 7:        body_contacts   10324      19 0.5490201 0.6234493 0.7409640
+ 8:          compartment   10324      19 0.5493346 0.6232216 0.7411740
+ 9: compartment_contacts   10324      19 0.5498741 0.6238223 0.7415407
+10:           background   10324      19 0.5508286 0.6260381 0.7421844
+11:      background_pref   10324      19 0.5518837 0.6268960 0.7428972
+12:       background_dyn   10324      19 0.5514283 0.6262839 0.7425892
+13:                  all   10324      19 0.5523690 0.6270236 0.7432248
+          mae      rmse
+        <num>     <num>
+ 1: 0.1646662 0.2471084
+ 2: 0.1621338 0.2419657
+ 3: 0.1617220 0.2414930
+ 4: 0.1621393 0.2420022
+ 5: 0.1617570 0.2415701
+ 6: 0.1502389 0.2252258
+ 7: 0.1501232 0.2250181
+ 8: 0.1500917 0.2249396
+ 9: 0.1500003 0.2248049
+10: 0.1498074 0.2245664
+11: 0.1496998 0.2243025
+12: 0.1498593 0.2244165
+13: 0.1497646 0.2241811
+       model1          model2     n      delta_q2          p025        p975
+       <char>          <char> <int>         <num>         <num>       <num>
+1:     linear      preference 10324  0.0020355506  0.0002702172 0.003670000
+2:     linear      remodeling 10324 -0.0001574109 -0.0014343872 0.000854080
+3:     linear            both 10324  0.0017039005 -0.0005124409 0.003576741
+4:     linear            body 10324  0.0696579245  0.0617899628 0.078992312
+5: background background_pref 10324  0.0010551030 -0.0003739255 0.002362865
+6: background  background_dyn 10324  0.0005996964 -0.0006460934 0.001664101
+7: background             all 10324  0.0015403571 -0.0003108091 0.003077867
+   chrom_better chrom_total
+          <int>       <int>
+1:           13          19
+2:           10          19
+3:           12          19
+4:           19          19
+5:           13          19
+6:            9          19
+7:           14          19
+reserved tree 2841 held-out genes
+                   model n_genes n_chrom        q2       rho         r
+                  <char>   <int>   <int>     <num>     <num>     <num>
+ 1:             promoter    2841       5 0.4574703 0.5518544 0.6810442
+ 2:               linear    2841       5 0.4822318 0.5763296 0.6982586
+ 3:           preference    2841       5 0.4808682 0.5818085 0.6972667
+ 4:           remodeling    2841       5 0.4847001 0.5816450 0.7005885
+ 5:                 both    2841       5 0.4802748 0.5847852 0.6970735
+ 6:                 body    2841       5 0.5645874 0.6467025 0.7548160
+ 7:        body_contacts    2841       5 0.5629471 0.6434098 0.7536243
+ 8:          compartment    2841       5 0.5666361 0.6459482 0.7563391
+ 9: compartment_contacts    2841       5 0.5629174 0.6431031 0.7536754
+10:           background    2841       5 0.5638534 0.6445476 0.7547637
+11:      background_pref    2841       5 0.5644766 0.6448911 0.7550007
+12:       background_dyn    2841       5 0.5662819 0.6429470 0.7565599
+13:                  all    2841       5 0.5641085 0.6465684 0.7547299
+          mae      rmse
+        <num>     <num>
+ 1: 0.1584214 0.2477089
+ 2: 0.1550027 0.2419900
+ 3: 0.1546475 0.2423085
+ 4: 0.1545888 0.2414125
+ 5: 0.1544461 0.2424469
+ 6: 0.1406047 0.2219117
+ 7: 0.1415037 0.2223293
+ 8: 0.1404868 0.2213891
+ 9: 0.1408904 0.2223369
+10: 0.1407699 0.2220987
+11: 0.1406293 0.2219400
+12: 0.1405878 0.2214795
+13: 0.1409474 0.2220337
+       model1          model2     n      delta_q2          p025        p975
+       <char>          <char> <int>         <num>         <num>       <num>
+1:     linear      preference  2841 -0.0013635924 -0.0067322646 0.008684456
+2:     linear      remodeling  2841  0.0024683056  0.0003619984 0.005864617
+3:     linear            both  2841 -0.0019569959 -0.0046055215 0.002709061
+4:     linear            body  2841  0.0823555943  0.0685457866 0.100323341
+5: background background_pref  2841  0.0006231396 -0.0028735040 0.007186713
+6: background  background_dyn  2841  0.0024284235  0.0002972779 0.004755344
+7: background             all  2841  0.0002550486 -0.0024645867 0.005308764
+   chrom_better chrom_total
+          <int>       <int>
+1:            2           5
+2:            3           5
+3:            2           5
+4:            5           5
+5:            3           5
+6:            4           5
+7:            3           5
+full tree 10324 held-out genes
+                   model n_genes n_chrom        q2       rho         r
+                  <char>   <int>   <int>     <num>     <num>     <num>
+ 1:             promoter   10324      19 0.4792329 0.5521906 0.6923682
+ 2:               linear   10324      19 0.5051527 0.5696791 0.7110962
+ 3:           preference   10324      19 0.5045438 0.5710799 0.7107560
+ 4:           remodeling   10324      19 0.5035961 0.5692737 0.7099994
+ 5:                 both   10324      19 0.5026473 0.5688758 0.7093574
+ 6:                 body   10324      19 0.5728633 0.6335443 0.7571311
+ 7:        body_contacts   10324      19 0.5736931 0.6345895 0.7577493
+ 8:          compartment   10324      19 0.5731778 0.6335928 0.7573059
+ 9: compartment_contacts   10324      19 0.5742089 0.6341668 0.7580521
+10:           background   10324      19 0.5721018 0.6345946 0.7567100
+11:      background_pref   10324      19 0.5735008 0.6361126 0.7576812
+12:       background_dyn   10324      19 0.5716056 0.6345983 0.7563737
+13:                  all   10324      19 0.5733644 0.6355769 0.7575565
+          mae      rmse
+        <num>     <num>
+ 1: 0.1567052 0.2418024
+ 2: 0.1536124 0.2357080
+ 3: 0.1534908 0.2358530
+ 4: 0.1537004 0.2360785
+ 5: 0.1536593 0.2363040
+ 6: 0.1417134 0.2189890
+ 7: 0.1413292 0.2187762
+ 8: 0.1415981 0.2189083
+ 9: 0.1413019 0.2186438
+10: 0.1413775 0.2191841
+11: 0.1412236 0.2188255
+12: 0.1413940 0.2193111
+13: 0.1412197 0.2188605
+       model1          model2     n      delta_q2          p025         p975
+       <char>          <char> <int>         <num>         <num>        <num>
+1:     linear      preference 10324 -0.0006089272 -0.0033490194  0.002089068
+2:     linear      remodeling 10324 -0.0015566364 -0.0036595123  0.000286461
+3:     linear            both 10324 -0.0025054634 -0.0048012688 -0.000376736
+4:     linear            body 10324  0.0677105510  0.0563227084  0.079342434
+5: background background_pref 10324  0.0013989586 -0.0012497762  0.003851047
+6: background  background_dyn 10324 -0.0004962130 -0.0024702966  0.001310269
+7: background             all 10324  0.0012625434 -0.0009629593  0.003555061
+   chrom_better chrom_total
+          <int>       <int>
+1:            9          19
+2:            8          19
+3:            8          19
+4:           19          19
+5:           11          19
+6:            8          19
+7:           11          19
+Saved the promoter prediction comparisons in 32_promoters/tables/models 
+	Command being timed: "Rscript 32_promoters/section_32k_rna_prediction.R"
+	User time (seconds): 239.95
+	System time (seconds): 3.52
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:03.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 572300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1185636
+	Voluntary context switches: 2345
+	Involuntary context switches: 421
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 33176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:29:47 UTC 2026

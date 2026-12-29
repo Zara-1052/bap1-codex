@@ -1,0 +1,36 @@
+Sun Dec 27 14:50:23 UTC 2026
+ Rscript 29_marker/historical/section_29m14_changed_calls.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     mark condition  class     n released pilot final released_only   new
+   <char>    <char> <char> <int>    <int> <int> <int>         <int> <int>
+1:     ub      ctrl   gain   441      197   212   212             7    22
+2:     ub      ctrl  other 18853     6940  7177  7146           382   588
+3:     ub      ctrl   loss   339      229   236   235             6    12
+4:     ub       mut   gain   441      199   203   203             0     4
+5:     ub       mut  other 18853     6447  6676  6639             0   192
+6:     ub       mut   loss   339      269   279   278             0     9
+   removed_from_pilot pilot_changed_bp released_changed_bp
+                <int>            <int>               <int>
+1:                  0                0                 192
+2:                 31               42                6317
+3:                  1                1                 231
+4:                  0                0                  76
+5:                 37               40                2735
+6:                  1                1                 219
+       n newly_supported changed_direction changed_interval largest_change
+   <int>           <int>             <int>            <int>          <num>
+1:  1224             272                 1                3    0.007877069
+       n newly_supported changed_direction changed_interval largest_change
+   <int>           <int>             <int>            <int>          <num>
+1:   576             128                 0                1      0.0838469
+       n newly_supported changed_direction changed_interval largest_change
+   <int>           <int>             <int>            <int>          <num>
+1:   648             144                 0                0     0.01644862
+              measure ratio_pilot ratio_final ratio_low_final ratio_high_final
+               <char>       <num>       <num>           <num>            <num>
+1: same_adult_mut_any   0.3451343   0.3482265       0.2265833        0.4743784
+2:    same_ac_mut_any   0.9583049   0.9599684       0.8657993        1.0655126
+3:    same_ub_mut_any   0.9274160   0.9314084       0.8168540        1.0420148
+4:      same_mut_none   1.4142867   1.3943161       1.1691024        1.6030545
+Saved every changed interval and all comparable or newly supported estimates in 29_marker/historical 
+Sun Dec 27 14:50:24 UTC 2026

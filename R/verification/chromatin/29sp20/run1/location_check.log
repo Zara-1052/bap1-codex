@@ -1,0 +1,26 @@
+sites inside one coding gene in vM25 2087
+sites inside one coding gene in vM10 2047
+same IDs and strand 2024 of 2026
+one high-acetylation site per gene 949
+modeled at both ages 938
+species {10090: 112257, 10092: 17, 10091: 13, 39442: 13, 57486: 13}
+gene info 109fadf90f3ea07a1480a683c84c8ed4ee67892734d0aa90e2c4f69f4580a234
+complete numeric identifiers 24100 unique public Ensembl links 34616 present 23310
+n 760 disjoint promoter 716 full body 638 disjoint body >=5 kb 739 intersection 701
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/chromatin/replay_29sp20.py", line 69, in replay
+    getattr(module,entry)()
+  File "/data2/bap1-r/work/chromatin/panel29_r5xklqb0/location_check/gene_locations.py", line 114, in run
+    d,raw,meta,profiles,masks=prepare()
+                              ^^^^^^^^^
+  File "/data2/bap1-r/work/chromatin/panel29_r5xklqb0/location_check/gene_locations.py", line 34, in prepare
+    profiles={'local':loc[cols],'tss':q[cols],'interior':interior[cols],'whole':whole[cols]}
+                                                         ~~~~~~~~^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4119, in __getitem__
+    indexer = self.columns._get_indexer_strict(key, "columns")[1]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['adult_k36me2_ctrl_main_4', 'adult_k36me2_mut_main_4'] not in index"

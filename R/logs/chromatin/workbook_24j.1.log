@@ -1,0 +1,61 @@
+Mon Dec 28 23:11:13 UTC 2026
+BAP1_PEAK_START=workbook  Rscript 24_scale/section_24j_heldout_density.R
+    chrom    start      end    nb first_density decile
+   <char>    <int>    <int> <int>         <num>  <int>
+1:   chr1  4505806  4509111    67    0.04133923      5
+2:   chr1 12416012 12420248    85    0.03575777      5
+3:   chr1 19118312 19120538    45    0.03425812      5
+Dates used only for assigning density 2023-09-27 2024-01-03 
+2024-07-25 2025-05-14 
+-0.4189011 -0.4403303 
+Date-averaged effect -0.4296157 
+share trained on 2023-09-27+2024-01-03 tested on 2024-07-25 2025-05-14 
+share trained on 2023-09-27+2024-07-25 tested on 2024-01-03 2025-05-14 
+share trained on 2023-09-27+2025-05-14 tested on 2024-01-03 2024-07-25 
+share trained on 2024-01-03+2024-07-25 tested on 2023-09-27 2025-05-14 
+share trained on 2024-01-03+2025-05-14 tested on 2023-09-27 2024-07-25 
+share trained on 2024-07-25+2025-05-14 tested on 2023-09-27 2024-01-03 
+midpoint trained on 2023-09-27+2024-01-03 tested on 2024-07-25 2025-05-14 
+midpoint trained on 2023-09-27+2024-07-25 tested on 2024-01-03 2025-05-14 
+midpoint trained on 2023-09-27+2025-05-14 tested on 2024-01-03 2024-07-25 
+midpoint trained on 2024-01-03+2024-07-25 tested on 2023-09-27 2025-05-14 
+midpoint trained on 2024-01-03+2025-05-14 tested on 2023-09-27 2024-07-25 
+midpoint trained on 2024-07-25+2025-05-14 tested on 2023-09-27 2024-01-03 
+fragcount trained on 2023-09-27+2024-01-03 tested on 2024-07-25 2025-05-14 
+fragcount trained on 2023-09-27+2024-07-25 tested on 2024-01-03 2025-05-14 
+fragcount trained on 2023-09-27+2025-05-14 tested on 2024-01-03 2024-07-25 
+fragcount trained on 2024-01-03+2024-07-25 tested on 2023-09-27 2025-05-14 
+fragcount trained on 2024-01-03+2025-05-14 tested on 2023-09-27 2024-07-25 
+fragcount trained on 2024-07-25+2025-05-14 tested on 2023-09-27 2024-01-03 
+   decile n_splits    ros_me3    ros_quiet       diff   diff_min   diff_max
+    <int>    <int>      <num>        <num>      <num>      <num>      <num>
+1:      4        6 -0.5502111 -0.216657358 -0.3335537 -0.4199899 -0.2353990
+2:      5        6 -0.4716309 -0.098265612 -0.3733652 -0.4314845 -0.3101048
+3:      6        6 -0.3550504  0.003492305 -0.3585428 -0.4002201 -0.3002643
+       scale                         group     mean_n mean_effect    minimum
+      <char>                        <char>      <num>       <num>      <num>
+ 1: midpoint                           all 15000.0000  -0.1831331 -0.2142121
+ 2: midpoint                       strict5 13813.0000  -0.2385154 -0.2762826
+ 3: midpoint               strict_ctrlonly 14883.0000  -0.1875290 -0.2196939
+ 4: midpoint                    other_only 14136.0000  -0.1984963 -0.2348900
+ 5: midpoint              heldout_mutpeaks 13779.6667  -0.2490192 -0.2904543
+ 6: midpoint near_selection_date_mut_peaks   356.3333   0.5943366  0.5365953
+ 7: midpoint       removed_by_outcome_sets  1070.0000   0.1988515  0.1548382
+ 8: midpoint              touch_ub_outcome   444.0000   0.4726344  0.4028134
+ 9: midpoint                       only_ub   323.0000   0.5029458  0.4290866
+10: midpoint            other_only_removed   743.0000  -0.1455484 -0.1705892
+       maximum
+         <num>
+ 1: -0.1520541
+ 2: -0.2007481
+ 3: -0.1553641
+ 4: -0.1621027
+ 5: -0.2103583
+ 6:  0.6489526
+ 7:  0.2428647
+ 8:  0.5424553
+ 9:  0.5768050
+10: -0.1205075
+Saved held-out effects, selection masks and support in 23_peak_coordinates/tables/24_scale/heldout 
+Mon Dec 28 23:11:21 UTC 2026
+status=0

@@ -1,0 +1,81 @@
+Mon Dec 28 22:54:51 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92e4_mask_losses.R
+84a1922e9e85cb07abceb22f1d101b6555f7e06526201d2a507b40f8ba561822  92_provenance/section_92e4_mask_losses.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   version      quiet   me3_only me3_only_minus_quiet
+    <char>      <num>      <num>                <num>
+1:    orig -0.1639476 -0.1645528        -0.0006051482
+2:   nocre -0.1664041 -0.1640630         0.0023411953
+   version      quiet   me3_only me3_only_minus_quiet
+    <char>      <num>      <num>                <num>
+1:    orig -0.1639476 -0.1645528        -0.0006051482
+2:   nocre -0.1637378 -0.1648187        -0.0010808667
+                     region  chrom   bins quiet_bp
+                     <char> <char>  <num>    <num>
+1:              Atoh1_locus   chr6    200     8450
+2:  Math1cre_insertion_site   chr8   3500   125200
+3: Math1cre_haplotype_block   chr8 260000  7319400
+   genotype mean_removed
+     <char>        <num>
+1:     ctrl  0.005039498
+2:      mut  0.005402809
+Key: <class>
+                   class        nocre       withcre shift_nocre_minus_withcre
+                  <fctr>        <num>         <num>                     <num>
+ 1:          quiet_inter -0.129821993 -0.1264854618             -0.0033365312
+ 2:          quiet_genic -0.211370517 -0.2101205798             -0.0012499368
+ 3:                flank  0.161918844  0.1614290017              0.0004898422
+ 4:             ub_other  0.199148883  0.1986590411              0.0004898422
+ 5:               active  0.330073051  0.3295832086              0.0004898422
+ 6:             bivalent -0.153922115 -0.1544119577              0.0004898422
+ 7:             me3_only -0.164062954 -0.1645527965              0.0004898422
+ 8:                quiet -0.166404150 -0.1639476482             -0.0024565013
+ 9:            quiet_far -0.264390079 -0.2431778233             -0.0212122558
+10: me3_only_minus_quiet  0.002341195 -0.0006051482              0.0029463435
+Saved both masks and separate far-quiet counts in 92_provenance/tables/compartment 
+	Command being timed: "Rscript 92_provenance/section_92e4_mask_losses.R"
+	User time (seconds): 0.73
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 106808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32990
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 12416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:54:52 UTC 2026

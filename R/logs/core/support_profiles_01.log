@@ -1,0 +1,62 @@
+Sat Dec 26 10:09:10 UTC 2026
+Rscript 05_support/section_05c_coverage_profiles.R
+72c0f161aaa1a5134f21b492850679e7eff4a90904e6425e29d29e6b606e0e64  05_support/section_05c_coverage_profiles.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   gene chrom stage                 sample    start      end ref observed
+1 Rims1  chr1   P12 evoC-Bap1-P12-ctrl-F-1 21909854 21924854  82       82
+2 Rims1  chr1   P12 evoC-Bap1-P12-ctrl-F-1 21924854 21939854  77       77
+3 Rims1  chr1   P12 evoC-Bap1-P12-ctrl-F-1 21939854 21954854  69       69
+4 Rims1  chr1   P12 evoC-Bap1-P12-ctrl-F-1 21954854 21969854 247      235
+5 Rims1  chr1   P12 evoC-Bap1-P12-ctrl-F-1 21969854 21984854  79       79
+6 Rims1  chr1   P12 evoC-Bap1-P12-ctrl-F-1 21984854 21999854 125       81
+       pct
+1 100.0000
+2 100.0000
+3 100.0000
+4  95.1417
+5 100.0000
+6  64.8000
+# A tibble: 3 × 3
+  gene  stage     n
+  <chr> <chr> <int>
+1 Rims1 P12       2
+2 Rims1 adult     2
+3 Rims1 pilot     2
+# A tibble: 6 × 12
+  unit  direction panel positions all_records records_with_CG any_base_overlap
+  <chr> <chr>     <chr> <chr>           <int>           <int>            <int>
+1 gene  na        all   entire          20741           20714              250
+2 gene  na        all   in_FIX            250             250              250
+3 gene  na        all   outside         20491           20464                0
+4 gene  na        clean entire          19047           19021              228
+5 gene  na        clean in_FIX            228             228              228
+6 gene  na        clean outside         18819           18793                0
+# ℹ 5 more variables: no_shared <int>, no_depth3 <int>, fewer_than_half <int>,
+#   at_least_one <int>, adult_ten_none <int>
+Saved profiles and feature denominators in 05_support/tables and figure in 05_support/figures 
+	Command being timed: "Rscript 05_support/section_05c_coverage_profiles.R"
+	User time (seconds): 11.21
+	System time (seconds): 1.44
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 897344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 663239
+	Voluntary context switches: 49
+	Involuntary context switches: 58
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 10:09:22 UTC 2026

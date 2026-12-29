@@ -1,0 +1,133 @@
+Sat Dec 26 09:37:30 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/home/ubuntu/miniconda3/envs/diffHiC/bin:/home/ubuntu/miniconda3/envs/diffHiC/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 30_loops/section_30d_current.R
+8f67192d147fbb49d44d2c6001ae6f28636f9dd12b3dbf536b7023c9519d7948  30_loops/section_30d_current.R
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffHiC/lib/libopenblasp-r0.3.34.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.5.3
+        (Intercept) genotypemut
+ctrl_M1           1           0
+ctrl_M2           1           0
+ctrl_M3           1           0
+mut_M1            1           1
+mut_M2            1           1
+mut_M3            1           1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+edgeR 4.8.2 
+     [,1] [,2] [,3]
+[1,]    3    4    1
+[2,]    1    6    4
+[3,]    4    0    2
+     chr1  start1    end1   chr2  start2    end2 resolution    age source_row
+   <char>   <int>   <int> <char>   <int>   <int>      <int> <char>      <int>
+1:   chr1 4515000 4520000   chr1 4765000 4770000       5000  adult          1
+   ctrl_M1 ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3
+     <num>   <num>   <num>  <num>  <num>  <num>
+1:      25      46      44     45     45     62
+     chr1    start1      end1   chr2    start2      end2 resolution    age
+   <char>     <int>     <int> <char>     <int>     <int>      <int> <char>
+1:   chr2  23435000  23440000   chr2  23550000  23555000       5000  adult
+2:   chr5 131770000 131775000   chr5 132540000 132545000       5000  adult
+   source_row ctrl_M1 ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3
+        <int>   <num>   <num>   <num>  <num>  <num>  <num>
+1:       8695     103     123      12      6      9      9
+2:      12900      61      10      15      9     10      8
+        group lib.size norm.factors
+ctrl_M1  ctrl  2118925    1.0013489
+ctrl_M2  ctrl  2815228    1.0006059
+ctrl_M3  ctrl  3071402    0.9951200
+mut_M1    mut  2428372    1.0039051
+mut_M2    mut  2591620    1.0008022
+mut_M3    mut  2465724    0.9982404
+     chr1  start1    end1   chr2  start2    end2 resolution    age source_row
+   <char>   <int>   <int> <char>   <int>   <int>      <int> <char>      <int>
+1:   chr1 4515000 4520000   chr1 4765000 4770000       5000  adult          1
+   ctrl_M1 ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3     logFC   logCPM        F
+     <num>   <num>   <num>  <num>  <num>  <num>     <num>    <num>    <num>
+1:      25      46      44     45     45     62 0.4964933 4.171502 6.011055
+      PValue       FDR       direction
+       <num>     <num>          <char>
+1: 0.0191857 0.1015347 non_significant
+       age    kb   mask n_input missing masked   low tested    up  down
+    <char> <int> <char>   <int>   <int>  <int> <int>  <int> <int> <int>
+ 1:  adult     5    lab   17494       0    377     2  17115  1329   957
+ 2:  adult     5    bed   17494       0    375     2  17117  1328   955
+ 3:  adult    10    lab    8285       0    284     5   7996   847   569
+ 4:  adult    10    bed    8285       0    282     5   7998   847   568
+ 5:  adult    25    lab   13565       0    620     1  12944  1957  1399
+ 6:  adult    25    bed   13565       0    613     1  12951  1957  1400
+ 7:    P13     5    lab   15707       0     74     1  15632    40    28
+ 8:    P13     5    bed   15707       0     72     1  15634    40    28
+ 9:    P13    10    lab    9372       0     60     0   9312    95    59
+10:    P13    10    bed    9372       0     59     0   9313    95    59
+11:    P13    25    lab   14045       0    130     0  13915   120   124
+12:    P13    25    bed   14045       0    126     0  13919   120   124
+           bcv
+         <num>
+ 1: 0.05344546
+ 2: 0.05345711
+ 3: 0.04796154
+ 4: 0.04796451
+ 5: 0.04608003
+ 6: 0.04607139
+ 7: 0.06502175
+ 8: 0.06502082
+ 9: 0.06165949
+10: 0.06166201
+11: 0.05995751
+12: 0.05996629
+      age   mask tested gained  lost
+   <char> <char>  <int>  <int> <int>
+1:  adult    lab  38055   4133  2925
+2:  adult    bed  38066   4132  2923
+3:    P13    lab  38859    255   211
+4:    P13    bed  38866    255   211
+Saved tests, inclusion flags and TMM factors for both coordinate versions in 30_loops/tables 
+	Command being timed: "Rscript 30_loops/section_30d_current.R"
+	User time (seconds): 36.99
+	System time (seconds): 0.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 414508
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 28
+	Minor (reclaiming a frame) page faults: 118975
+	Voluntary context switches: 216
+	Involuntary context switches: 53
+	Swaps: 0
+	File system inputs: 53944
+	File system outputs: 29672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 09:38:07 UTC 2026

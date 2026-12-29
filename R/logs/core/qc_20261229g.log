@@ -1,0 +1,91 @@
++ date -u
+Tue Dec 29 05:11:43 UTC 2026
++ python3 -B verification/core/combine.py
+core 207
+contacts 1469
+rna 1603
+chromatin 1705
+dna 50
+external 1249
+Combined records match verification/coverage.tsv
+3212 inventoried programs 463 additional sources 6283 roles
+Counter({'matched': 3226, 'verified': 1280, 'corrected': 341, 'historical_matched': 167, 'infrastructure': 165, 'partial': 124, 'sensitivity': 121, 'reproduced historical stop': 97, 'matched from retained inputs': 88, 'historical error': 78, 'retained_tool': 72, 'historical failure': 69, 'duplicate': 64, 'historical': 52, 'input_missing': 40, 'superseded': 29, 'retained tool': 28, 'version change': 25, 'numerical difference': 21, 'verified downstream': 20, 'qualification': 20, 'matched with gap': 16, 'correction': 15, 'verified with numerical differences': 15, 'matched downstream': 14, 'retained renderer': 12, 'regenerated draws': 11, 'verified with differences': 10, 'supplied upstream': 9, 'documented': 9, 'missing upstream': 8, 'independent redraw': 6, 'matched with version changes': 5, 'extension': 5, 'verified sensitivity': 4, 'blocked': 4, 'decimal parsing difference': 3, 'inferred': 3, 'rounding': 2, 'protocol': 1, 'retained': 1, 'deferred': 1, 'version difference': 1, 'historical stop': 1})
++ /data2/codex/work/environments/astra/bin/python -B verification/core/embedded.py
+Marked locations 1100 files 554 by use Counter({'notebook copy': 547, 'direct': 427, 'preparation duplicate': 126})
+Direct locations 427 in 213 records including 3 with joint reviews
+Distinct roles Counter({'reproduction commands': 106, 'commands': 26, 'historical instructions': 15, 'scientific calculation': 11, 'environment': 10, 'calculation': 8, 'embedded calculation': 3, 'scientific checkpoints': 3, 'receipt': 2, 'historical commands': 2, 'historical reproduction commands': 2, 'execution checks': 2, 'input identity': 2, 'roster check': 2, 'source extraction': 2, 'rendered command': 1, 'rendered calculation': 1, 'reference protocol': 1, 'renderer': 1, 'sample selection': 1, 'failed invocation': 1, 'input selection': 1, 'input validation': 1, 'earlier program': 1, 'format conversion': 1, 'path revision': 1, 'environment and commands': 1, 'input verification': 1, 'scientific verification': 1, 'historical failure': 1, 'historical roster check': 1, 'roster and reproduction commands': 1, 'coordinate identity': 1, 'historical verification commands': 1, 'partial reconstruction': 1})
+HTML excerpts 208 agreement Counter({(True, True): 187, (False, True): 21})
++ /data2/codex/work/environments/astra/bin/python -B verification/core/history/resolve.py
+Distinct digests by evidence. A digest may occur under several names.
+same bytes in research 251
+verified lab input 7
+verified reconstruction 17
+reachable Git blob 38
+different lab revision 1
+same path 1338
+hash only 167
+replay copy 27
+Missing exact identity 168
+Without a current source link 0
+Different lab revisions 1
+77 of 77 earlier program objects separately reviewed
++ bash /data2/bap1-r/work/core/run.sh parse_20261229g_1 verification/core/parse_sections.R
++ bash /data2/bap1-r/work/core/run.sh map_4 verification/core/build_index.R
++ python3 -B verification/core/checkpoint.py 20261229g
++ cat logs/core/checkpoint_20261229g.log
+chromatin 1705 study records
+contacts 1469 study records
+core 207 study records
+dna 50 study records
+external 1249 study records
+rna 1603 study records
+Central table missing 0 first None
+Central table extra 0 first None
+Source programs 3212 represented 3212 pending 0
+Roles 6283 partial 124 additional named sources 463
+Unresolved literal references 0 first five []
+Guide files 248 checked locations 19229 unresolved 0 []
+Numbered chapters 182 unlinked from root []
+Symlinks 0
++ /data2/codex/work/environments/astra/bin/python -B -u verification/core/check_map.py
+6283 roles checked against the TSV, 15849 distinct path targets
+Page SHA-256 ccc0d34346c24e0226b028a2b1d8d2ac80daba63ad34faad09e55a0a2e929852
+Private QA directory /data2/bap1-r/work/core/map_test_c4x_uxau
+*** You are running in headless mode.
+[GFX1-]: glxtest: cannot access /sys/bus/pci
+[GFX1-]: glxtest: Unable to open a connection to the X server
+[GFX1-]: No GPUs detected via PCI
+[Child 168, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 168, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 168, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 168, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 168, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 168, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 168, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+PASS local navigation, filters, examples, path labels and width 1360
+*** You are running in headless mode.
+[GFX1-]: glxtest: cannot access /sys/bus/pci
+[GFX1-]: glxtest: Unable to open a connection to the X server
+[GFX1-]: No GPUs detected via PCI
+[Child 346, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 346, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 346, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 346, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 346, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 346, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 346, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+PASS local navigation, filters, examples, path labels and width 900
+*** You are running in headless mode.
+[GFX1-]: glxtest: cannot access /sys/bus/pci
+[GFX1-]: glxtest: Unable to open a connection to the X server
+[GFX1-]: No GPUs detected via PCI
+[Child 523, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 523, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 523, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 523, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 523, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 523, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+[Child 523, Main Thread] WARNING: JSWindowActorChild::SendRawMessage (Conduits, ConduitClosed) not sent: !CanSend() || !mManager || !mManager->CanSend(): file /build/firefox-DxjVTE/firefox-113.0.2+build1/dom/ipc/jsactor/JSWindowActorChild.cpp:57
+PASS local navigation, filters, examples, path labels and width 390
++ date -u
+Tue Dec 29 05:12:00 UTC 2026

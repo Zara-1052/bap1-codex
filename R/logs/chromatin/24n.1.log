@@ -1,0 +1,234 @@
+Sat Dec 26 11:54:45 UTC 2026
+Rscript 24_scale/section_24n_diffbind.R
+DiffBind 3.16.0 
+$config
+$config$AnalysisMethod
+[1] "DESeq2"
+
+$config$doBlacklist
+[1] TRUE
+
+$config$doGreylist
+[1] TRUE
+
+$config$bUsePval
+[1] FALSE
+
+$config$th
+[1] 0.05
+
+
+$constants
+     DESeq2       edgeR     default     library lib_default        full 
+   "DESeq2"  "edgeRGLM"   "default"       "lib"   "default"      "full" 
+
+$normalize
+$normalize$DBA
+
+
+$normalize$method
+DBA$config$AnalysisMethod
+
+$normalize$normalize
+DBA_NORM_DEFAULT
+
+$normalize$library
+DBA_LIBSIZE_DEFAULT
+
+$normalize$background
+[1] FALSE
+
+$normalize$spikein
+[1] FALSE
+
+$normalize$offsets
+[1] FALSE
+
+$normalize$libFun
+mean
+
+$normalize$bRetrieve
+[1] FALSE
+
+$normalize$...
+
+
+
+$analysis
+$analysis$method
+DBA$config$AnalysisMethod
+
+$analysis$bBlacklist
+DBA$config$doBlacklist
+
+$analysis$bGreylist
+DBA$config$doGreylist
+
+$analysis$bReduceObjects
+[1] TRUE
+
+
+$count
+$count$summits
+[1] 200
+
+$count$filter
+[1] 1
+
+$count$bRemoveDuplicates
+[1] FALSE
+
+$count$minCount
+[1] 0
+
+$count$score
+DBA_SCORE_NORMALIZED
+
+$count$bScaleControl
+[1] TRUE
+
+$count$bSubControl
+is.null(DBA$greylist)
+
+
+function (pv, method = DBA_ALL_METHODS, libSizes = PV_LIBSIZE_FULL, 
+    normalize = PV_NORM_DEFAULT, filter = 0, filterFun = max, 
+    background = FALSE, offsets = FALSE, spikein = FALSE, libFun = PV_NORM_LIBFUN, 
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+                libSizes <- DBA_LIBSIZE_BACKGROUND
+            libSizes <- DBA_LIBSIZE_BACKGROUND
+        norm$filter.val <- PV_DEFAULT_FILTER
+        if (normalize == PV_NORM_DEFAULT) {
+                normalize <- PV_NORM_TMM
+                  normalize <- PV_NORM_LIB
+                  normalize <- PV_NORM_RLE
+                normalize <- PV_NORM_TMM
+                normalize <- PV_NORM_RLE
+        if (normalize == DBA_NORM_TMM || normalize == DBA_NORM_RLE || 
+                if (libSizes == DBA_LIBSIZE_FULL) {
+                  libSizes <- DBA_LIBSIZE_PEAKREADS
+        norm$lib.method <- PV_LIBSIZE_USER
+        if (libSizes == PV_LIBSIZE_FULL) {
+        else if (libSizes == PV_LIBSIZE_PEAKREADS) {
+        else if (libSizes == PV_LIBSIZE_CHRREADS) {
+        if (normalize == PV_NORM_LIB) {
+        else if (normalize == PV_NORM_TMM) {
+            norm$norm.calc <- "edgeR/TMM"
+            norm <- pv.normfacsTMM(pv, norm = norm, method = method, 
+        else if (normalize == PV_NORM_RLE) {
+            norm$norm.calc <- "DESeq2/RLE"
+            norm <- pv.normfacsRLE(pv, norm = norm, method = method, 
+    }
+    else if (is(offsets, "matrix")) {
+        doOffsets <- TRUE
+    }
+    else if (is(offsets, "SummarizedExperiment")) {
+        if ("offsets" %in% names(assays(offsets))) {
+            offsets <- assay(offsets, "offsets")
+            doOffsets <- TRUE
+        }
+        else {
+            stop("No assay named offsets in passes SummarizedExperiment", 
+                call. = FALSE)
+        }
+    }
+    else {
+        stop("offsets must be a logical, matrix, or SummarizedExperiment", 
+            call. = FALSE)
+    }
+    if (dobackground) {
+        norm.background <- pv.getBackground(pv, background, spikein)
+        binned <- norm.background$binned
+        bin.size <- norm.background$bin.size
+        back.calc <- norm.background$back.calc
+    }
+    else {
+        binned <- pv$norm$background$binned
+        bin.size <- pv$norm$background$bin.size
+        back.calc <- pv$norm.background$back.calc
+    }
+    if (length(normalize) == 1) {
+        if (normalize == PV_NORM_DEFAULT) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                if (norm$lib.method != "Reads in peaks") {
+                  normalize <- PV_NORM_LIB
+                }
+                else {
+                  normalize <- PV_NORM_RLE
+                }
+            }
+        }
+        else if (normalize == PV_NORM_NATIVE) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                normalize <- PV_NORM_RLE
+            }
+        }
+        if (normalize == DBA_NORM_TMM || normalize == DBA_NORM_RLE || 
+            doOffsets == TRUE) {
+            if (is(libSizes, "character")) {
+                if (libSizes == DBA_LIBSIZE_FULL) {
+                  libSizes <- DBA_LIBSIZE_PEAKREADS
+                }
+            }
+        }
+        norm$lib.method <- libSizes
+        norm$background <- FALSE
+    fragmentSize = DBA$config$fragmentSize, summits = 200, filter = 1, 
+    if (is.logical(summits)) {
+        if (summits == FALSE) {
+            DBA$summits = NULL
+            summits <- -1
+            summits <- 0
+        if (is.null(peaks) && missing(summits)) {
+            summits <- -1
+        else if (is.null(peaks) && summits == 0) {
+            summits <- -1
+    if ((summits > -1) && missing(peaks) && !is.null(DBA$summits)) {
+        if (DBA$summits == 0) {
+            if (summits != DBA$summits) {
+                stop("Can not change value of summits. Re-run from peaks.")
+                if (summits != -1) {
+                  if (summits > 0) {
+                    res <- pv.Recenter(DBA, summits, 1:length(DBA$peaks), 
+                      summits = 0, minMappingQuality = mapQCth, 
+                    res$summits <- summits
+            summits = summits, minMappingQuality = mapQCth, minCount = minCount, 
+        if (summits != -1) {
+            res$summits <- summits
+    summits, minMappingQuality = 0, maxGap = -1, bRecentered = FALSE, 
+    if (is.logical(summits) && summits == FALSE) {
+        summits <- -1
+    if (summits != -1) {
+                summits <- -1
+                message("Computing summits...")
+        if (is.logical(summits) && summits == TRUE) {
+            summits = 0
+        if (summits > 0) {
+                readFormat, summits, fragments, minMappingQuality, 
+                  summits, fragments, minMappingQuality, minCount, 
+            if (summits != -1) {
+                  cont$rpkm, cont$counts, cond$summits, cond$heights)
+            res <- pv.Recenter(pv, summits, (numpeaks - numAdded + 
+                summits = 0, bRecentered = TRUE, minMappingQuality = minMappingQuality, 
+                     study  rows width_min width_max    up down median_fold
+1     H2AK119ub_adult_BAP1 37228       401       401  6726  477   0.1046148
+2  H2AK119ub_adult_BAP1_v2 40659       401       401 10068 1632   0.1164938
+3  H2AK119ub_adult_BAP1_v3 33093       401       401  6164 1250   0.1027444
+4     H2AK119ub_K27me3only 13706       401       401    47  114  -0.1045950
+5 H2AK119ub_v3_BAP1_K27me3 13692       401       401   203  554  -0.1047257
+  median_concentration_difference  negative sign_agreement
+1                       0.1687638 0.3715483      0.9833459
+2                       0.1484010 0.3848594      0.9841855
+3                       0.1419636 0.3913516      0.9817182
+4                      -0.2467032 0.7232599      0.9830001
+5                      -0.2022950 0.6810546      0.9774321
+Saved defaults, sign checks and release summaries in 24_scale/tables/diffbind 
+Sat Dec 26 11:55:00 UTC 2026
+status=0

@@ -1,0 +1,52 @@
+Sun Dec 27 17:09:09 UTC 2026
+ Rscript verification/rna/replay_65p_inputs.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+handoff ../reviews/audit_methylation/correct_gene_handoff.R feb5ad3e930acc29999c950273e98e186aeedb0c1e29693bca1d827fd1399e5c 
+GST assigned symbols 21195
+DNA interval records 20991, coordinated 6597, ambiguous-symbol records 42
+DNA unique symbols 20949, coordinated 6580. Both assays measured 16886
+                                         population
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+ GST and CG measured, unique paired symbol interval
+                        comparison a_and_b a_only b_only neither     n       OR
+ GST nearest gain x CG coordinated      48     48   6014   10776 16886 1.791658
+     Any GST gain x CG coordinated     790    769   5272   10055 16886 1.959296
+         Neuronal x CG coordinated    1441   2504   4621    8320 16886 1.036164
+       Neuronal x GST nearest gain      31   3914     65   12876 16886 1.568900
+     CI_lo    CI_hi      p_value
+ 1.1739908 2.734545 5.272304e-03
+ 1.7619433 2.178710 6.759092e-36
+ 0.9613595 1.116497 3.529765e-01
+ 0.9868545 2.446038 5.186752e-02
+[1] "59_quadrant_master_corrected.tsv.gz"       
+[2] "60_gst_profiles_corrected.tsv"             
+[3] "74_exclusive_overlap_corrected.tsv"        
+[4] "74_measured_gene_universe_corrected.tsv.gz"
+[5] "74_pairwise_associations_corrected.tsv"    
+[6] "cg_coordination_interval_calls.tsv.gz"     
+[7] "cg_coordination_unique_symbols.tsv.gz"     
+[8] "cg_multilocus_symbols.tsv"                 
+[9] "mecp2_gene_level_all_assigned.tsv.gz"      
+states ../reviews/opus_audit/meth_result5/code/classify_states.R a0639d2c2d26052a7336f0a3bc1a4b0add4232fc04983b24de1d484a746cc15f 
+Start 2026-12-27 17:09:37 UTC 
+Peaks: ctcf=32487 h3k27ac=15105 h3k27me3=15809 h3k4me1=113781 h3k4me3=6581 bivalent=318 
+Gene bodies: mc 20969 dedup genes (10775 sig), hmc 20969 dedup genes (11484 sig)
+                   Hypermethylated Hypomethylated    chromatin_state
+Active_Promoter               4562            344    Active_Promoter
+Repressed_Promoter              97           1621 Repressed_Promoter
+Bivalent_Promoter               54             59  Bivalent_Promoter
+Polycomb                         1             14           Polycomb
+Active_Enhancer                 32              3    Active_Enhancer
+Poised_Enhancer                 23             13    Poised_Enhancer
+Unmarked                      2744           1208           Unmarked
+Gene bodies with distance_to_tss <= 2 kb: 20274 of 20969 (distance 0: 20181)
+prom mc: 20417 records, 1692 sig, distance<=2kb 20410
+prom hmc: 20417 records, 430 sig, distance<=2kb 20410
+tss mc: 14165 records, 192 sig, distance<=2kb 14157
+tss hmc: 14165 records, 31 sig, distance<=2kb 14157
+Error in close.connection(file) : invalid connection
+Calls: eval -> eval -> write.table -> close -> close.connection
+In addition: There were 12 warnings (use warnings() to see them)
+Execution halted

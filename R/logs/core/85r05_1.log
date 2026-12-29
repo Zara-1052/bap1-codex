@@ -1,0 +1,112 @@
+Sun Dec 27 15:49:16 UTC 2026
+Rscript 85_region_review/section_85r05_disjoint_DNA.R
+990ca10f9fcd32115b84dccdb9cec7a5c52157ecd3e347d2ac9b54b0c583c2ad  85_region_review/section_85r05_disjoint_DNA.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+[1] "adult_k36me2_meanrank" "adult_k36me3_meanrank" "adult_k36me2_response"
+[4] "adult_k36me3_response"
+  chrom   start     end  emseq_CAC   wgbs_CAC        F_T     F_share       F1_T
+1  chr1 3025000 3050000  0.1736111 -0.6578947 -1.5299057  0.09377255 -1.9365491
+2  chr1 3050000 3075000 -0.3424658  0.0000000 -0.0610905 -0.02304267  0.3290273
+3  chr1 3075000 3100000 -0.5094726  0.0000000  0.1873960 -0.22536848 -0.7060893
+4  chr1 3125000 3150000  0.1082250 -0.7352941 -1.6999044  0.19393132 -1.6348125
+5  chr1 3150000 3175000  0.9459037  1.0819328 -0.4736900  0.40222053 -2.1024282
+6  chr1 3175000 3200000 -0.3472222  3.5714286 -0.4937288  1.31314683 -0.4800464
+    F1_share
+1 -0.9030097
+2  0.3760349
+3 -0.6589716
+4 -0.2133480
+5  0.1590004
+6  1.0970062
+[1] "emseq_CAC" "wgbs_CAC" 
+standard all 85645 observations and 14 models
+   outcome      comparison     n    before     after        delta    genome_lo
+1      F_T              Ub 85645 0.4108571 0.4374753 0.0266181308 0.0221963058
+2      F_T Ub_after_pilots 85645 0.4466625 0.4620899 0.0154274164 0.0125073228
+3      F_T pilots_after_Ub 85645 0.4374753 0.4620899 0.0246146239 0.0209101327
+4      F_T merged_after_Ub 85645 0.4374753 0.5205284 0.0830531724 0.0727506709
+5  F_share              Ub 85645 0.6756770 0.6772853 0.0016082481 0.0006802054
+6  F_share Ub_after_pilots 85645 0.6768815 0.6780436 0.0011621480 0.0003807870
+7  F_share pilots_after_Ub 85645 0.6772853 0.6780436 0.0007583319 0.0002219262
+8  F_share merged_after_Ub 85645 0.6772853 0.6793296 0.0020443344 0.0006532252
+9      M_T              Ub 85645 0.3838367 0.4120125 0.0281758107 0.0244590577
+10     M_T Ub_after_pilots 85645 0.4226542 0.4387662 0.0161119879 0.0137391911
+11     M_T pilots_after_Ub 85645 0.4120125 0.4387662 0.0267537570 0.0226912962
+12     M_T merged_after_Ub 85645 0.4120125 0.5025681 0.0905556379 0.0798009461
+13 M_share              Ub 85645 0.6559964 0.6582634 0.0022670260 0.0012819654
+14 M_share Ub_after_pilots 85645 0.6576616 0.6593185 0.0016569143 0.0008150672
+15 M_share pilots_after_Ub 85645 0.6582634 0.6593185 0.0010550643 0.0004661710
+16 M_share merged_after_Ub 85645 0.6582634 0.6605860 0.0023225643 0.0008511417
+     genome_hi better  setting cohort
+1  0.031039956     18 standard    all
+2  0.018347510     18 standard    all
+3  0.028319115     19 standard    all
+4  0.093355674     19 standard    all
+5  0.002536291     17 standard    all
+6  0.001943509     16 standard    all
+7  0.001294738     16 standard    all
+8  0.003435444     16 standard    all
+9  0.031892564     19 standard    all
+10 0.018484785     18 standard    all
+11 0.030816218     19 standard    all
+12 0.101310330     19 standard    all
+13 0.003252087     17 standard    all
+14 0.002498761     16 standard    all
+15 0.001643958     16 standard    all
+16 0.003793987     17 standard    all
+standard local 85050 observations and 14 models
+remove_K36 all 85645 observations and 14 models
+remove_K36 local 85050 observations and 14 models
+    outcome      comparison     n    before     after        delta    genome_lo
+1      F1_T              Ub 85645 0.3260634 0.3616617 0.0355982981 0.0301857895
+2      F1_T Ub_after_pilots 85645 0.3630320 0.3846175 0.0215854303 0.0180215240
+3      F1_T pilots_after_Ub 85645 0.3616617 0.3846175 0.0229557924 0.0190803927
+4  F1_share              Ub 85645 0.6233875 0.6262384 0.0028509748 0.0020536260
+5  F1_share Ub_after_pilots 85645 0.6247760 0.6269292 0.0021531702 0.0014673724
+6  F1_share pilots_after_Ub 85645 0.6262384 0.6269292 0.0006907597 0.0001635641
+7      F1_T              Ub 85050 0.3084164 0.3367886 0.0283722024 0.0247627812
+8      F1_T Ub_after_pilots 85050 0.3382350 0.3561463 0.0179112418 0.0154959459
+9      F1_T pilots_after_Ub 85050 0.3367886 0.3561463 0.0193576643 0.0162812241
+10 F1_share              Ub 85050 0.5371572 0.5410782 0.0039209815 0.0027729802
+11 F1_share Ub_after_pilots 85050 0.5385210 0.5416989 0.0031779319 0.0022095963
+12 F1_share pilots_after_Ub 85050 0.5410782 0.5416989 0.0006207585 0.0001815743
+     genome_hi better    setting cohort
+1  0.041010807     19 remove_K36    all
+2  0.025149337     19 remove_K36    all
+3  0.026831192     19 remove_K36    all
+4  0.003648324     18 remove_K36    all
+5  0.002838968     18 remove_K36    all
+6  0.001217955     14 remove_K36    all
+7  0.031981624     19 remove_K36  local
+8  0.020326538     19 remove_K36  local
+9  0.022434104     19 remove_K36  local
+10 0.005068983     19 remove_K36  local
+11 0.004146268     19 remove_K36  local
+12 0.001059943     14 remove_K36  local
+156 prediction gains saved in 85_region_review/tables 
+	Command being timed: "Rscript 85_region_review/section_85r05_disjoint_DNA.R"
+	User time (seconds): 29.05
+	System time (seconds): 6.83
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1878624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2774066
+	Voluntary context switches: 1973
+	Involuntary context switches: 105
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:49:52 UTC 2026

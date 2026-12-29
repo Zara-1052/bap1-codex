@@ -1,0 +1,78 @@
+Tue Dec 29 03:28:14 UTC 2026
+Rscript 97_meeting/section_97mt05_shared_positions.R
+b2cb91db47023476384b7c9fc8eda8751883c44c7d0c5030ec5e6433336d9c6f  97_meeting/section_97mt05_shared_positions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 11 × 5
+   assignment profile     core outer adjusted
+   <chr>      <chr>      <dbl> <dbl>    <dbl>
+ 1 w11F       P7       -0.675  -7.26     6.58
+ 2 w11F       P21      -0.532  -7.69     7.15
+ 3 w11F       Granule  -0.456  -6.46     6.00
+ 4 w11F       weeks7a  -0.385  -6.15     5.77
+ 5 w11F       weeks7b  -0.143  -6.11     5.97
+ 6 w11F       weeks79a -0.198  -5.91     5.71
+ 7 w11F       weeks79b -0.0366 -5.78     5.74
+ 8 w11F       P12_C    -0.676  -8.43     7.75
+ 9 w11F       adult_C   0.798  -5.92     6.72
+10 w11F       P12_M     2.33   -7.47     9.80
+11 w11F       adult_M  16.1    -4.11    20.2 
+# A tibble: 11 × 8
+   profile     core outer adjusted assignments allowed external plotted
+   <chr>      <dbl> <dbl>    <dbl>       <int> <lgl>   <lgl>    <chr>  
+ 1 Granule  -0.232  -5.62     5.38           8 TRUE    TRUE     Granule
+ 2 P12_C    -0.387  -7.60     7.21           8 TRUE    FALSE    P12_C  
+ 3 P12_M     2.43   -6.79     9.22           8 FALSE   FALSE    P12_M  
+ 4 P21      -0.416  -6.90     6.48           8 TRUE    TRUE     P21    
+ 5 P7       -0.641  -6.70     6.06           8 TRUE    TRUE     P7     
+ 6 adult_C   0.517  -5.15     5.67           8 TRUE    FALSE    adult_C
+ 7 adult_M  15.5    -3.49    19.0            8 FALSE   FALSE    adult_M
+ 8 weeks79a -0.0186 -5.14     5.12           8 TRUE    TRUE     weeks79
+ 9 weeks79b -0.0931 -5.02     4.93           8 TRUE    TRUE     weeks79
+10 weeks7a   0.160  -5.38     5.54           8 TRUE    TRUE     weeks7 
+11 weeks7b  -0.0335 -5.35     5.32           8 TRUE    TRUE     weeks7 
+# A tibble: 8 × 7
+  assignment early adult minimum maximum permitted excess
+  <chr>      <dbl> <dbl>   <dbl>   <dbl>     <dbl>  <dbl>
+1 w11F        2.05  13.5    5.71    7.75      2.04   11.5
+2 w11M        2.56  13.9    5.23    7.44      2.21   11.7
+3 w12F        2.14  13.8    3.96    6.71      2.75   11.0
+4 w12M        2.31  12.9    4.71    7.01      2.30   10.6
+5 w21F        1.50  13.6    5.34    7.72      2.39   11.2
+6 w21M        2.34  13.5    4.93    7.26      2.33   11.2
+7 w22F        1.18  13.3    4.33    7.02      2.70   10.6
+8 w22M        2.01  12.4    4.67    6.77      2.09   10.3
+               term  estimate        lo        hi resamples
+early         early  2.011368  1.294683  2.725522      5000
+adult         adult 13.363837 12.222721 14.520945      5000
+permitted permitted  2.349803  1.669043  4.830442      5000
+excess       excess 11.014034  8.740949 11.874745      5000
+  metric     n       slope   fraction fraction_lo fraction_hi
+1  total 87779 -0.04159467 0.01119551 0.002514602  0.01987642
+2  share 87611 -0.18006251 0.46485309 0.445327238  0.48437894
+Saved normal profiles, exchange limits and the distinct 25 kb projection in 97_meeting/tables 
+	Command being timed: "Rscript 97_meeting/section_97mt05_shared_positions.R"
+	User time (seconds): 1.31
+	System time (seconds): 0.10
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 153752
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 44303
+	Voluntary context switches: 28
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 03:28:16 UTC 2026

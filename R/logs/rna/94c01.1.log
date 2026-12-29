@@ -1,0 +1,100 @@
+Tue Dec 29 00:28:43 UTC 2026
+ Rscript 94_chipseeker/section_94c01_peak_releases.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+  seqnames    start      end width strand Peak_Chr Peak_Start Peak_End
+1     chr6 51851480 51851880   401      *     chr6   51839735 51855094
+2     chr1 23446127 23446527   401      *     chr1   23443204 23448253
+       Conc  Conc_mut Conc_ctrl     Fold      p.value          FDR
+1 10.318315 10.836848  9.501013 1.325286 3.575155e-86 1.479828e-81
+2  9.109252  9.750943  7.924311 1.792597 4.581510e-84 9.481892e-80
+         annotation geneChr geneStart  geneEnd geneLength geneStrand geneId
+1 Distal Intergenic       6  51859104 51871929      12826          2  54353
+2 Distal Intergenic       1  23370268 23397541      27274          2  70155
+          transcriptId distanceToTSS            ENSEMBL SYMBOL
+1 ENSMUST00000205174.1         20049 ENSMUSG00000059182  Skap2
+2 ENSMUST00000188677.1        -48586 ENSMUSG00000026158 Ogfrl1
+                                GENENAME sheet_row
+1 src family associated phosphoprotein 2         2
+2   opioid growth factor receptor-like 1         3
+
+     down invariant        up 
+     5095     19566     16710 
+      Peak_Chr Peak_Start  Peak_End     start       end       Fold
+21862    chr19   53140063  53143344  53143320  53143720 0.33757913
+24969    chr10   68134599  68134921  68134540  68134940 0.37748470
+25114     chr1  135972363 135972436 135972192 135972592 0.45866853
+35792     chr4   35365028  35365121  35364899  35365299 0.13893363
+39096    chr19   56343565  56343566  56343365  56343765 0.05796281
+40550     chr9   99480080  99480349  99479990  99480390 0.01891046
+adult_H2AK119ub 41371 tested, 16710 up and 5095 down
+adult_H3K27ac 25664 tested, 5076 up and 6706 down
+adult_H3K27me3 18321 tested, 2293 up and 4810 down
+adult_ATAC 75658 tested, 9262 up and 4159 down
+P12_H2AK119ub 39315 tested, 2567 up and 270 down
+P12_H3K27ac 29280 tested, 1703 up and 5013 down
+P12_H3K27me3 25872 tested, 3192 up and 7144 down
+              set               label  rows fdr_up fdr_down no_summit
+           <char>              <char> <int>  <int>    <int>     <int>
+ 1:    B_workbook     adult_H2AK119ub 41371  16710     5095        NA
+ 2:    B_workbook       adult_H3K27ac 25664   5076     6706        NA
+ 3:    B_workbook      adult_H3K27me3 18321   2293     4810        NA
+ 4:    B_workbook          adult_ATAC 75658   9262     4159        NA
+ 5:    B_workbook       P12_H2AK119ub 39315   2567      270        NA
+ 6:    B_workbook         P12_H3K27ac 29280   1703     5013        NA
+ 7:    B_workbook        P12_H3K27me3 25872   3192     7144        NA
+ 8:  A_summits200  adult_H2AK119ub_v2 40659  10068     1632        NA
+ 9:  A_summits200  adult_H2AK119ub_v3 33093   6164     1250        NA
+10:  A_summits200       adult_H3K27ac 25257   3328     5408        NA
+11:  A_summits200      adult_H3K27me3 17609   1373     1563        NA
+12:  A_summits200    P12_H3K27ac_0805 29913    320     1445        NA
+13:  A_summits200    P12_H3K27ac_0514 28831    280      816        NA
+14:  A_summits200 P12_H3K27me3_0805CT 25494   1594     1913        NA
+15:  A_summits200  P12_H2AK119ub_0805 39455      6        0        NA
+16: B_text_export     adult_H2AK119ub 41392  16715     5097        21
+17: B_text_export       adult_H3K27ac 25669   5077     6706         3
+18: B_text_export      adult_H3K27me3 18324   2293     4811         3
+19: B_text_export          adult_ATAC 75867   9263     4159       209
+       gen               label     n positive  zero disagrees disagrees_called
+    <char>              <char> <int>    <int> <int>     <int>            <int>
+ 1:      B     adult_H2AK119ub 41371    25816     0       144                0
+ 2:      B       adult_H3K27ac 25664    13363     0        54                0
+ 3:      B      adult_H3K27me3 18321     5722     0        36                0
+ 4:      B          adult_ATAC 75658    52736     0       705                0
+ 5:      B       P12_H2AK119ub 39315    24909     0       454                0
+ 6:      B         P12_H3K27ac 29280    11145     0       101                0
+ 7:      B        P12_H3K27me3 25872     8150     0        47                0
+ 8:      A  adult_H2AK119ub_v2 40659    25406     0       643                0
+ 9:      A  adult_H2AK119ub_v3 33093    20287     0       605                0
+10:      A       adult_H3K27ac 25257    13028     0       221                0
+11:      A      adult_H3K27me3 17609     6509     0       198                0
+12:      A    P12_H3K27ac_0805 29913    11970     0       331                0
+13:      A    P12_H3K27ac_0514 28831    14687     0       290                0
+14:      A P12_H3K27me3_0805CT 25494     9295     0       173                0
+15:      A  P12_H2AK119ub_0805 39455    23891     0      1389                0
+16:      T     adult_H2AK119ub 41392    25827     0       146                0
+17:      T       adult_H3K27ac 25669    13365     0        56                0
+18:      T      adult_H3K27me3 18324     5723     0        36                0
+19:      T          adult_ATAC 75867    52822     0       715                0
+    max_abs_difference         r
+                 <num>     <num>
+ 1:          1.2671773 0.9984953
+ 2:          0.8306417 0.9981096
+ 3:          1.3301141 0.9967302
+ 4:          2.1939285 0.9692091
+ 5:          1.6311776 0.9703163
+ 6:          1.0634396 0.9869598
+ 7:          2.3021967 0.9902564
+ 8:          1.5692526 0.9933132
+ 9:          1.8702369 0.9891678
+10:          1.2559408 0.9941570
+11:          2.0078746 0.9829603
+12:          1.6203719 0.9557033
+13:          2.4042048 0.9684293
+14:          2.1796806 0.9842603
+15:          2.7711380 0.9503177
+16:          1.2671773 0.9984537
+17:          0.8306417 0.9981046
+18:          1.3301141 0.9967298
+19:          2.1939285 0.9668730
+Saved 19 input releases in 94_chipseeker/inputs and all sheet identities in 94_chipseeker/tables 
+Tue Dec 29 00:29:16 UTC 2026

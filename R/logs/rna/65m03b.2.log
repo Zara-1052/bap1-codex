@@ -1,0 +1,59 @@
+Sun Dec 27 16:46:46 UTC 2026
+Rscript 65_methylation_context/section_65m03b_compact_models.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         
+           asin edgeR percent
+  hmc     20109 20109   20109
+  mc      20109 20109   20109
+  modc    20109 20109   20109
+  share   19580 19580   19580
+  typed   20109     0   20109
+  untyped 20109     0   20109
+                  context chrom_class   row mark  method                  beta
+14581...229875  promoters        auto  1844   mc percent -0.097656250000000014
+17104...401313        tss        auto  1593   mc percent -0.195312500000000028
+113996...412026       tss        auto 12306   mc percent  0.097656250000000028
+6788...441062         tss        auto   569  hmc percent  0.195312500000000028
+113996...452799       tss        auto 12306  hmc percent  0.097656250000000028
+121728...453859       tss        auto 13366  hmc percent -0.195312500000000028
+                after_first                direct            after_both
+14581...229875  -0.09765625 -0.097656300000000001 -0.097656199999999999
+17104...401313  -0.19531250 -0.195312999999999987 -0.195312000000000013
+113996...412026  0.09765625  0.097656300000000001  0.097656199999999999
+6788...441062    0.19531250  0.195312999999999987  0.195312000000000013
+113996...452799  0.09765625  0.097656300000000001  0.097656199999999999
+121728...453859 -0.19531250 -0.195312999999999987 -0.195312000000000013
+       after
+before   FALSE   TRUE
+  FALSE 990897      0
+  TRUE       0 144237
+# A tibble: 9 × 8
+  mark  method  n_here n_astra delta_max_abs_diff calls_here calls_astra
+  <chr> <chr>    <int>   <int>              <dbl>      <int>       <int>
+1 hmc   asin     20109   20109           4.62e-14      10375       10375
+2 hmc   edgeR    20109   20109           4.62e-14      10458       10458
+3 hmc   percent  20109   20109           4.62e-14       9533        9533
+4 mc    asin     20109   20109           4.97e-14       8371        8371
+5 mc    edgeR    20109   20109           4.97e-14       8366        8366
+6 mc    percent  20109   20109           4.97e-14       8081        8081
+7 modc  asin     20109   20109           4.97e-14       4393        4393
+8 modc  edgeR    20109   20109           4.97e-14       4505        4505
+9 modc  percent  20109   20109           4.97e-14       3965        3965
+# ℹ 1 more variable: call_disagreements <int>
+# A tibble: 9 × 8
+  mark  method  n_here n_astra delta_max_abs_diff calls_here calls_astra
+  <chr> <chr>    <int>   <int>              <dbl>      <int>       <int>
+1 hmc   asin     20109   20109          0.0000471      10375       10375
+2 hmc   edgeR    20109   20109          0.0000471      10458       10458
+3 hmc   percent  20109   20109          0.0000471       9533        9533
+4 mc    asin     20109   20109          0.0000498       8371        8371
+5 mc    edgeR    20109   20109          0.0000498       8366        8366
+6 mc    percent  20109   20109          0.0000498       8081        8081
+7 modc  asin     20109   20109          0.0000499       4393        4393
+8 modc  edgeR    20109   20109          0.0000499       4505        4505
+9 modc  percent  20109   20109          0.0000499       3965        3965
+# ℹ 1 more variable: call_disagreements <int>
+Saved full and compact gene comparisons in 65_methylation_context/tables 
+Sun Dec 27 16:47:20 UTC 2026

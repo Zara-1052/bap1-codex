@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_71.py", line 37, in stop
+    call()
+  File "verification/external/iterations/71/panels.py", line 45, in genes
+    g=g.merge(expressed(),on='name',how='left',validate='one_to_one')
+              ^^^^^^^^^^^
+  File "verification/external/iterations/71/panels.py", line 37, in expressed
+    print(out.loc[['Tet1','Tet2','Tet3','Calb1','Gpr63','Grid2','Fbxw11','Maco1']].to_string())
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1192, in __getitem__
+    return self._getitem_axis(maybe_callable, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1421, in _getitem_axis
+    return self._getitem_iterable(key, axis=axis)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1361, in _getitem_iterable
+    keyarr, indexer = self._get_listlike_indexer(key, axis)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexing.py", line 1559, in _get_listlike_indexer
+    keyarr, indexer = ax._get_indexer_strict(key, axis_name)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6212, in _get_indexer_strict
+    self._raise_if_missing(keyarr, indexer, axis_name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 6264, in _raise_if_missing
+    raise KeyError(f"{not_found} not in index")
+KeyError: "['Maco1'] not in index"

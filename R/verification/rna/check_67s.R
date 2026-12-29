@@ -1,0 +1,36 @@
+# From research/R after replay_67_background.py   Rscript verification/rna/check_67s.R
+source("verification/rna/snp_checks.R")
+root <- "67_snp_blocks/strain"
+replay <- "verification/rna/iterations/67_background"
+checks <- list()
+x <- read67("background.tsv",root)
+old <- read67("me1_background.tsv",review67)
+fields <- intersect(names(x),names(old))
+checks$reported <- compare_sheet(display67(x[fields],5L),old[fields],"background summaries",atol=0,rtol=0)
+stopifnot(all(x$reads>=x$b6win_reads),all(x$alt_all>=x$b6win_alt))
+counts <- read67("site_multiplicity.tsv",root)
+y <- read67("bounds.tsv",replay)
+checks$options <- compare_sheet(counts[names(y)],y,"site-count possibilities",key=c("lib","three"))
+matches <- subset(counts,matches)
+stopifnot(nrow(matches)==24L,!anyDuplicated(matches$lib))
+x <- with(matches,data.frame(lib,distinct_alt_sites_b6win=one+two+three,max_alt_at_one_site=maximum,
+                              b6win_alt=one+2*two+3*three,top1pct_site_share_of_alt=share))
+checks$top <- compare_sheet(display67(x,5L),old[names(x)],"top observations",key="lib",atol=0,rtol=0)
+x <- read67("k6_2mb.tsv",root)
+y <- read67("k6.tsv",replay)
+checks$k6 <- compare_sheet(x,y,"2 Mb k6 sensitivity",key=c("lib","chrom","bin"))
+profiles <- read67("me1_strain.tsv",root)
+checks$profiles <- compare_sheet(profiles,read67("profile.tsv",replay),"site panel rates",key=c("lib","sites"))
+checks$release <- release67("me1_strain.tsv",profiles,review67,digits=5L)
+pooled <- read67("pooled_profiles.tsv",root)
+checks$pool <- compare_sheet(pooled,read67("pooled.tsv",replay),"genotype and collection groups",key=c("group","sites"))
+record <- read67("printed.tsv",replay)
+rounded <- pooled[names(record)]
+rounded$pct <- round(rounded$pct,3L)
+checks$printed <- compare_sheet(rounded,record,"printed pooled results",key=c("group","sites"),atol=0,rtol=0)
+lanes <- read67("lanes.tsv",root)
+same <- subset(lanes,grepl("22N537LT3:7",instrument_run_flowcell_lane))
+print(same)
+stopifnot(sum(same$assay=="H3K27me1")==4L,
+  setequal(subset(same,assay=="H2AK119ub")$lib,c("H2AK119ubLateCtrl3","H2AK119ubLateCtrl4","H2AK119ubLateMut4")))
+write_checks(do.call(rbind,checks),"verification/rna/67s.tsv")

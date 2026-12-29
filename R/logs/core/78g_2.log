@@ -1,0 +1,167 @@
+Sun Dec 27 12:46:04 UTC 2026
+Rscript 78_cortical_tet/section_78g_chip_split.R
+2033c5ea7c08aa1e1a008d00460d88a2ace1499681d6eaf110d260d33936270b  78_cortical_tet/section_78g_chip_split.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   test_fold   key number half     use
+1          0 Hxd_h      1    0    test
+2          0 Hxd_h      2    0    test
+3          0 Hxd_h      3    0    test
+4          0 Hxd_h      4    0    test
+5          0 Hxd_h      5    1   train
+6          0 Hxd_h      6   NA exclude
+7          0 Hxd_h      7    1   train
+8          0 Hxd_h      8   NA exclude
+9          0  AK_h      1    0    test
+10         0  AK_h      2    1   train
+11         0  AK_h      3    0    test
+12         0  AK_h      4    1   train
+             Probe_ID chrom     start training_H stratum
+15337 cg38362869_BC21  chr2  49734548       -2.8       0
+19246 cg38855418_TC21  chr2 118638406       -2.8       0
+21342 cg39084120_BC21  chr2 147738589       -2.8       0
+21401 cg39088759_TC21  chr2 148409477       -2.8       0
+31631 cg40175821_TC21  chr3 108722777       -2.8       0
+32193 cg40269008_BC21  chr3 122904240       -2.8       0
+  assay n_mut n_ctrl     effect         lo         hi
+1    KO     4      4 -0.1609690 -0.3679460 0.04600805
+2   Hxd     4      4  0.0557455 -0.1440444 0.25553536
+3    AK     2      2 -1.8661440 -3.9940095 0.26172153
+   test_fold   key number half     use
+1          1 Hxd_h      1    0   train
+2          1 Hxd_h      2    0   train
+3          1 Hxd_h      3    0   train
+4          1 Hxd_h      4    0   train
+5          1 Hxd_h      5    1    test
+6          1 Hxd_h      6   NA exclude
+7          1 Hxd_h      7    1    test
+8          1 Hxd_h      8   NA exclude
+9          1  AK_h      1    0   train
+10         1  AK_h      2    1    test
+11         1  AK_h      3    0   train
+12         1  AK_h      4    1    test
+              Probe_ID chrom     start training_H stratum
+72805  cg44550392_BC21  chr7  48388999       -2.5       0
+77795  cg45063757_TC21  chr7 120203823       -2.5       0
+90699  cg46368937_BC21  chr8 126944852       -2.5       0
+96616  cg46941236_TC21  chr9  71806606       -2.5       0
+131134 cg31225548_TC21 chr13   4771377       -2.5       0
+143525 cg32670646_BC21 chr14  73142650       -2.5       0
+  assay n_mut n_ctrl      effect         lo          hi
+1    KO     4      4 -0.24971179 -0.4241615 -0.07526212
+2   Hxd     2      4 -0.02355579 -0.2042586  0.15714698
+3    AK     2      2 -1.69534671 -2.1147468 -1.27594659
+   test_fold train_score assay n_each      effect      lower       upper
+1          0          KO    KO  35459 -1.54769665 -1.9509074 -1.14448590
+2          0          KO   Hxd  35459 -1.30558912 -1.9864591 -0.62471911
+3          0          KO    AK  35459 -0.22667024 -1.0928736  0.63953317
+4          0         Hxd    KO  35459 -2.34239092 -2.8629031 -1.82187878
+5          0         Hxd   Hxd  35459 -1.38252879 -1.7987699 -0.96628767
+6          0         Hxd    AK  35459 -0.24584168 -0.3777090 -0.11397432
+7          0          AK    KO  35459 -0.16096897 -0.3679460  0.04600805
+8          0          AK   Hxd  35459  0.05574550 -0.1440444  0.25553536
+9          0          AK    AK  35459 -1.86614400 -3.9940095  0.26172153
+10         1          KO    KO  35448 -1.56714990 -2.6027090 -0.53159083
+11         1          KO   Hxd  35448 -2.69347741 -8.8439233  3.45696844
+12         1          KO    AK  35448 -0.39771073 -0.8332409  0.03781943
+13         1         Hxd    KO  35448 -2.00271644 -2.4411932 -1.56423966
+14         1         Hxd   Hxd  35448 -2.06015001 -3.5418774 -0.57842260
+15         1         Hxd    AK  35448 -0.07782667 -0.1719905  0.01633715
+16         1          AK    KO  35448 -0.24971179 -0.4241615 -0.07526212
+17         1          AK   Hxd  35448 -0.02355579 -0.2042586  0.15714698
+18         1          AK    AK  35448 -1.69534671 -2.1147468 -1.27594659
+162 held-out comparisons in 78_cortical_tet/documented 
+   test_fold   key number half     use
+1          0 Hxd_h      1    0    test
+2          0 Hxd_h      2    0    test
+3          0 Hxd_h      3    0    test
+4          0 Hxd_h      4    0    test
+5          0 Hxd_h      5    1   train
+6          0 Hxd_h      6   NA exclude
+7          0 Hxd_h      7    1   train
+8          0 Hxd_h      8   NA exclude
+9          0  AK_h      1    0    test
+10         0  AK_h      2    1   train
+11         0  AK_h      3    0    test
+12         0  AK_h      4    1   train
+             Probe_ID chrom     start training_H stratum
+15337 cg38362869_BC21  chr2  49734548       -2.8       0
+19246 cg38855418_TC21  chr2 118638406       -2.8       0
+21342 cg39084120_BC21  chr2 147738589       -2.8       0
+21401 cg39088759_TC21  chr2 148409477       -2.8       0
+31631 cg40175821_TC21  chr3 108722777       -2.8       0
+32193 cg40269008_BC21  chr3 122904240       -2.8       0
+  assay n_mut n_ctrl      effect         lo        hi
+1    KO     4      4 -0.16089177 -0.3671337 0.0453502
+2   Hxd     4      4  0.05580858 -0.1433407 0.2549579
+3    AK     2      2 -1.86582614 -4.0006577 0.2690054
+   test_fold   key number half     use
+1          1 Hxd_h      1    0   train
+2          1 Hxd_h      2    0   train
+3          1 Hxd_h      3    0   train
+4          1 Hxd_h      4    0   train
+5          1 Hxd_h      5    1    test
+6          1 Hxd_h      6   NA exclude
+7          1 Hxd_h      7    1    test
+8          1 Hxd_h      8   NA exclude
+9          1  AK_h      1    0   train
+10         1  AK_h      2    1    test
+11         1  AK_h      3    0   train
+12         1  AK_h      4    1    test
+              Probe_ID chrom     start training_H stratum
+72805  cg44550392_BC21  chr7  48388999       -2.5       0
+77795  cg45063757_TC21  chr7 120203823       -2.5       0
+90699  cg46368937_BC21  chr8 126944852       -2.5       0
+96616  cg46941236_TC21  chr9  71806606       -2.5       0
+131134 cg31225548_TC21 chr13   4771377       -2.5       0
+143525 cg32670646_BC21 chr14  73142650       -2.5       0
+  assay n_mut n_ctrl      effect         lo          hi
+1    KO     4      4 -0.24986312 -0.4232641 -0.07646218
+2   Hxd     2      4 -0.02227813 -0.2017973  0.15724108
+3    AK     2      2 -1.69521922 -2.1099346 -1.28050379
+   test_fold train_score assay n_each      effect      lower       upper
+1          0          KO    KO  35454 -1.54765677 -1.9508367 -1.14447687
+2          0          KO   Hxd  35454 -1.30543100 -1.9865499 -0.62431209
+3          0          KO    AK  35454 -0.22511705 -1.0565717  0.60633759
+4          0         Hxd    KO  35454 -2.34241391 -2.8626672 -1.82216062
+5          0         Hxd   Hxd  35454 -1.38343337 -1.7997152 -0.96715152
+6          0         Hxd    AK  35454 -0.24355926 -0.3669694 -0.12014913
+7          0          AK    KO  35454 -0.16089177 -0.3671337  0.04535020
+8          0          AK   Hxd  35454  0.05580858 -0.1433407  0.25495788
+9          0          AK    AK  35454 -1.86582614 -4.0006577  0.26900545
+10         1          KO    KO  35444 -1.56617279 -2.6002876 -0.53205802
+11         1          KO   Hxd  35444 -2.69268891 -8.8551436  3.46976574
+12         1          KO    AK  35444 -0.39751016 -0.8750324  0.08001210
+13         1         Hxd    KO  35444 -2.00309862 -2.4408479 -1.56534931
+14         1         Hxd   Hxd  35444 -2.05951705 -3.5394926 -0.57954152
+15         1         Hxd    AK  35444 -0.07582665 -0.1909367  0.03928343
+16         1          AK    KO  35444 -0.24986312 -0.4232641 -0.07646218
+17         1          AK   Hxd  35444 -0.02227813 -0.2017973  0.15724108
+18         1          AK    AK  35444 -1.69521922 -2.1099346 -1.28050379
+162 held-out comparisons in 78_cortical_tet/historical 
+There were 32 warnings (use warnings() to see them)
+	Command being timed: "Rscript 78_cortical_tet/section_78g_chip_split.R"
+	User time (seconds): 37.70
+	System time (seconds): 0.76
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1237808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 321088
+	Voluntary context switches: 76
+	Involuntary context switches: 51
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 50208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 12:46:42 UTC 2026

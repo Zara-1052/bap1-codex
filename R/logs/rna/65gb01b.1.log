@@ -1,0 +1,34 @@
+Mon Dec 28 21:31:42 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_runs/section_65gb01b_overlap_requirement.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+
+ FALSE   TRUE 
+173223  36804 
+  chrom     start       end strict_support merged_start merged_end
+1  chr6  59422527  59422963              7     59422348   59422963
+2  chr3 140967883 140969063              5    140967883  140969476
+3  chr2 137978846 137979613              9    137978220  137979613
+4  chr1 187829387 187831506              7    187829239  187831506
+5 chr13  94359829  94360940              9     94357914   94360940
+6 chr13 117021450 117024081              9    117021050  117024081
+  merged_support extra_left extra_right
+1              8        179           0
+2              6          0         413
+3             10        626           0
+4              8        148           0
+5             14       1915           0
+6             10        400           0
+        merge      n aug_match aug_unmatched percent_kept median_width feb_in
+1    touching 210147     36750            54     17.48776          681 202514
+2 overlapping 210027     36804             0     17.52346          681 202514
+# A tibble: 4 × 5
+  merge       in_aug regions median_width median_support
+  <chr>       <lgl>    <int>        <dbl>          <dbl>
+1 overlapping FALSE   173223          590              2
+2 overlapping TRUE     36804         1546              8
+3 touching    FALSE   173397          591              2
+4 touching    TRUE     36750         1547              8
+Saved the membership of both merge rules in 65_gst_runs/tables 
+Mon Dec 28 21:31:50 UTC 2026

@@ -1,0 +1,91 @@
+Sat Dec 26 14:01:00 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 32_promoters/section_32f_candidates.R
+bed419b70fb4254e4fc8db5478037766278c3a5de6aaf7747e2a7b0917253846  32_promoters/section_32f_candidates.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom    start      end      tss strand    name    ac_wt    ac_ko
+   <char>    <num>    <num>    <num> <char>  <char>    <num>    <num>
+1:   chr9 34485893 35036716 34485893      + Kirrel3 1201.857 1025.014
+WT maximum activity discrepancy using six-digit RPM 1.997811e-06 
+KO maximum activity discrepancy using six-digit RPM 6.207535e-06 
+        class     N
+       <char> <int>
+1:      genic 38966
+2:   promoter 27768
+3: intergenic 17951
+    chrom     start       end strand      name         Ensembl_ID    symbol
+   <char>     <num>     <num> <char>    <char>             <char>    <char>
+1:   chr1  30940301  30949770      -    Ptp4a1 ENSMUSG00000117310    Ptp4a1
+2:   chr1  34678187  34813309      +   Arhgef4 ENSMUSG00000037509   Arhgef4
+3:   chr1  93478963  93510260      +   Septin2 ENSMUSG00000026276   Septin2
+4:   chr1 117603877 117606484      + Zfp813-ps ENSMUSG00000107979 Zfp813-ps
+5:   chr1 133309826 133329901      +   Gm28040 ENSMUSG00000098306   Gm28040
+6:   chr1 133619861 133661380      -   Zc3h11a ENSMUSG00000102976   Zc3h11a
+        class eligible     N
+       <char>   <lgcl> <int>
+1:      genic    FALSE 10531
+2:      genic     TRUE 28435
+3:   promoter    FALSE 26740
+4: intergenic     TRUE 16067
+5: intergenic    FALSE  1884
+6:   promoter     TRUE  1028
+P13 15220 released genes, fold vs normalized mean correlation 0.9985536 
+P13 13790 matched symbols
+adult 16572 released genes, fold vs normalized mean correlation 0.9893849 
+adult 14581 matched symbols
+                                       step     n
+                                     <char> <num>
+1:                         shared ABC genes 28217
+2:                            has adult RNA 14581
+3:                           protein coding 13739
+4:                                autosomal 13250
+5:          unique symbol and GENCODE locus 13234
+6: TSS +/- 7.5 kb clean and gene avoids Cre 12736
+7:                     adult baseMean >= 20 10409
+1401 genes share a primary 5 kb TSS bin
+Saved gene eligibility, candidate activities and transcript-start windows in 32_promoters/tables 
+	Command being timed: "Rscript 32_promoters/section_32f_candidates.R"
+	User time (seconds): 22.22
+	System time (seconds): 1.16
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1207080
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 457
+	Minor (reclaiming a frame) page faults: 562477
+	Voluntary context switches: 2769
+	Involuntary context switches: 46
+	Swaps: 0
+	File system inputs: 275648
+	File system outputs: 47064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:01:24 UTC 2026

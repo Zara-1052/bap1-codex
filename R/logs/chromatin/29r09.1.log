@@ -1,0 +1,47 @@
+Sun Dec 27 12:15:00 UTC 2026
+Rscript 29_raw/section_29r09_ring_risk.R
+              model      feature n_new n_rest n_positive_new n_positive_rest
+             <char>       <char> <int>  <int>          <num>           <num>
+1: independent_ctrl    ring_gain    54   4698             19              75
+2: independent_ctrl reproducible    54   4698             17              36
+3: independent_ctrl       ring_d    54   4698             NA              NA
+    ess_new ess_rest     max_smd       new       rest    effect relative
+      <num>    <num>       <num>     <num>      <num>     <num>    <num>
+1: 44.67611 205.3686 7.96585e-15 0.3177067 0.07812370 0.2395830 4.066714
+2: 44.67611 205.3686 7.96585e-15 0.2734748 0.05585116 0.2176237 4.896493
+3: 44.67611 205.3686 7.96585e-15 0.5726042 0.13158171 0.4410225       NA
+               model      feature  ess_new   ess_rest       new        rest
+              <char>       <char>    <num>      <num>     <num>       <num>
+ 1:              raw    ring_gain 54.00000 4698.00000 0.3518519 0.015964240
+ 2:              raw reproducible 54.00000 4698.00000 0.3148148 0.007662835
+ 3:           simple    ring_gain 50.47175  390.20120 0.3610251 0.044648580
+ 4:           simple reproducible 50.47175  390.20120 0.3167282 0.013995668
+ 5:          context    ring_gain 45.48412  241.04513 0.3267864 0.063367501
+ 6:          context reproducible 45.48412  241.04513 0.2812073 0.039841617
+ 7: independent_ctrl    ring_gain 44.67611  205.36862 0.3177067 0.078123701
+ 8: independent_ctrl reproducible 44.67611  205.36862 0.2734748 0.055851165
+ 9:     baseline_me3    ring_gain 40.37567  133.12593 0.3277385 0.062921446
+10:     baseline_me3 reproducible 40.37567  133.12593 0.2866482 0.047613856
+11:         plus_K36    ring_gain 32.61172   78.76688 0.2137665 0.049649191
+12:         plus_K36 reproducible 32.61172   78.76688 0.1784158 0.020482415
+13:     control_only    ring_gain 47.02768  198.73452 0.3385827 0.036889732
+14:     control_only reproducible 47.02768  198.73452 0.2954555 0.029875309
+     relative relative_low relative_high
+        <num>        <num>         <num>
+ 1: 22.040000   14.5874367      33.30000
+ 2: 41.083333   23.4405225      72.00523
+ 3:  8.085925    3.2000669      20.43150
+ 4: 22.630446    5.6656313      90.39365
+ 5:  5.157003    1.8975927      14.01496
+ 6:  7.058129    0.9840907      50.62256
+ 7:  4.066714    0.9667573      17.10684
+ 8:  4.896493    0.2966157      80.83067
+ 9:  5.208694    1.1930333      22.74076
+10:  6.020270    0.6690681      54.17034
+11:  4.305539    0.3573787      51.87120
+12:  8.710683    0.8545216      88.79354
+13:  9.178238    1.2958465      65.00774
+14:  9.889623    0.5291026     184.85002
+Saved 112 risk and continuous contrasts under 29_raw/tables 
+Sun Dec 27 12:15:04 UTC 2026
+status=0

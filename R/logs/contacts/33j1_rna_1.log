@@ -1,0 +1,122 @@
+Sat Dec 26 15:14:26 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33j1_locus_rna.R
+7551b657baaa140e3602f45ba0ef44326ce29524d1a3b479ecee0d30efca03d7  33_compartments/section_33j1_locus_rna.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Control RNA age fold versus young/adult normalized counts, r = 0.9634103 
+Warning messages:
+1: In release_precision(fread(file.path(out, "original_loci_check.tsv.gz"),  :
+  NAs introduced by coercion
+2: In release_precision(fread(file.path(out, "original_loci_check.tsv.gz"),  :
+  NAs introduced by coercion
+3: In release_precision(fread(file.path(out, "original_loci_check.tsv.gz"),  :
+  NAs introduced by coercion
+4: In release_precision(fread(file.path(out, "original_loci_check.tsv.gz"),  :
+  NAs introduced by coercion
+5: In release_precision(fread(file.path(out, "original_loci_check.tsv.gz"),  :
+  NAs introduced by coercion
+815 labels, 472 RNA rows and 325 RNA genes
+    chrom  b100   gene        dpc    grp log2FoldChange         padj
+   <char> <int> <char>      <num> <char>          <num>        <num>
+1:   chr2  1732 Pmepa1 0.43066667   held       1.349981 1.060067e-23
+2:   chr2  1733 Pmepa1 0.05866667    mid       1.349981 1.060067e-23
+    group rna_rows up_rows unique_genes up_genes down_genes mean_weighted
+   <char>    <int>   <int>        <int>    <int>      <int>         <num>
+1:    all      472      58          325       37         12    0.14076082
+2:  flips      119       6           94        5          5    0.01741183
+3:   held      189      39          132       25          2    0.24548853
+4:    mid      164      13          133       10          5    0.10957176
+   mean_distinct
+           <num>
+1:   0.128241761
+2:   0.005265942
+3:   0.245466559
+4:   0.099831188
+    class all_labels with_rna
+   <char>      <int>    <int>
+1: higher        210      118
+2: middle        202      121
+3:  lower        167       86
+                 cohort         rna gene_labels     n         mean      median
+                 <char>      <char>       <int> <int>        <num>       <num>
+1:        all adult RNA control_age       16572 16555 -0.005027442  0.03122413
+2: original gene labels control_age         579   325 -0.502032132 -0.39371163
+3:               higher control_age         210   118 -0.724639993 -0.66129008
+4:               middle control_age         202   121 -0.476242026 -0.30460021
+5:                lower control_age         167    86 -0.232879519 -0.21545528
+6:             any_held control_age         228   132 -0.670307002 -0.62623010
+7:             all_held control_age         200   110 -0.612788868 -0.62623010
+8:                 in_A control_age         164    92 -0.551535706 -0.50737503
+9:          genotype_up control_age          37    37 -0.914593315 -0.68065487
+   negative positive negative_q05 positive_q05 negative_q005 positive_q005
+      <int>    <int>        <int>        <int>         <int>         <int>
+1:     7965     8590         4964         4976          4098          3880
+2:      214      111          161           61           148            46
+3:       84       34           65           22            61            16
+4:       80       41           61           22            55            16
+5:       50       36           35           17            32            14
+6:       91       41           70           27            66            21
+7:       77       33           59           22            55            16
+8:       63       29           47           21            43            15
+9:       29        8           22            3            21             3
+   negative_q05_half positive_q05_half
+               <int>             <int>
+1:              3676              3609
+2:               143                47
+3:                60                17
+4:                52                18
+5:                31                12
+6:                65                22
+7:                54                17
+8:                42                17
+9:                20                 3
+   cohort minimum maximum
+   <char>   <int>   <int>
+1:    all     118     157
+2: higher      54      71
+Saved locus, label and adult-control comparisons in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33j1_locus_rna.R"
+	User time (seconds): 4.22
+	System time (seconds): 0.56
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 385916
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 274118
+	Voluntary context switches: 1920
+	Involuntary context switches: 33
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 20712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:14:31 UTC 2026

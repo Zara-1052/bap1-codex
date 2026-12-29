@@ -1,0 +1,3351 @@
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  953G   71G  94% /data2/codex/research/R
++ date -u
+Sun Dec 27 10:18:50 UTC 2026
++ Rscript 67_snp_blocks/section_67a_reference_files.R
+                                   filename present actual_bytes actual_md5
+1   129S1_SvImJ.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+2  129P2_OlaHsd.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+3  129S5SvEvBrd.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+4     C57BL_6NJ.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+5     C57BL_10J.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+6        FVB_NJ.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+7       BALB_cJ.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+8        DBA_2J.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+9         CBA_J.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+10      C3H_HeJ.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+11          A_J.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+12        AKR_J.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+13   NOD_ShiLtJ.mgp.v5.snps.dbSNP142.vcf.gz   FALSE           NA       <NA>
+   verified
+1     FALSE
+2     FALSE
+3     FALSE
+4     FALSE
+5     FALSE
+6     FALSE
+7     FALSE
+8     FALSE
+9     FALSE
+10    FALSE
+11    FALSE
+12    FALSE
+13    FALSE
+2318784029 compressed bytes in 13 files. Verified 0 in /data2/bap1-r/work/rna/mgp 
+Saved the reference list to 67_snp_blocks/mgp_files.tsv 
++ cp 67_snp_blocks/mgp_files.tsv /data2/codex/research/R/verification/rna/iterations/67_connected/mgp_files.tsv
++ date -u
+Sun Dec 27 10:18:50 UTC 2026
++ Rscript 67_snp_blocks/section_67b_libraries.R
+              library trimmed_pairs mouse_sub_pairs
+24 H2AK119ubLateCtrl1       3919614          979904
+23 H2AK119ubLateCtrl2       3946451          986613
+22 H2AK119ubLateCtrl3       3955616          988904
+21 H2AK119ubLateCtrl4       3926079          981520
+20 H2AK119ubLateCtrl5       3954644          988661
+19 H2AK119ubLateCtrl6       3952183          988046
+                                md5
+24 90d30fb0494bb241304ca12b565aaae9
+23 3cc4a9d33b56dde6879624ded3e89d35
+22 edc777b4726601f68d6d7fcefbe18261
+21 d4371ffd9cf35e67493f0e27272a8106
+20 b02f7a9f1054b9517e4a934a456a16da
+19 441d0e5267b52e46a4c4e9c08b98b4f7
+, , depth = full
+
+                 genotype
+assay             ctrl mut wt_development
+  ATAC               6   6              0
+  DevWT_H2AK119ub    0   0              4
+  H2AK119ub          0   0              0
+  H3K27ac            0   0              0
+  H3K27me1           0   0              0
+  H3K27me3           0   0              0
+  RING1B             4   4              0
+  RNA                7   7              0
+
+, , depth = subsampled
+
+                 genotype
+assay             ctrl mut wt_development
+  ATAC               0   0              0
+  DevWT_H2AK119ub    0   0              0
+  H2AK119ub          6   6              0
+  H3K27ac            1   1              0
+  H3K27me1           4   4              0
+  H3K27me3           1   1              0
+  RING1B             0   0              0
+  RNA                0   0              0
+
+                     lib           assay
+37           Ring1Bctrl1          RING1B
+38            Ring1Bmut1          RING1B
+39           Ring1Bctrl2          RING1B
+40            Ring1Bmut2          RING1B
+41           Ring1Bctrl3          RING1B
+42            Ring1Bmut3          RING1B
+43           Ring1Bctrl4          RING1B
+44            Ring1Bmut4          RING1B
+59 DevWT_H2AK119ub_late1 DevWT_H2AK119ub
+60 DevWT_H2AK119ub_late2 DevWT_H2AK119ub
+61 DevWT_H2AK119ub_late3 DevWT_H2AK119ub
+62 DevWT_H2AK119ub_late4 DevWT_H2AK119ub
+         lib deleted_segment_reads flank_reads      ratio
+1  ATACctrl1                   104         727 0.14305365
+2  ATACctrl2                   111        1156 0.09602076
+3  ATACctrl3                   114         428 0.26635514
+4  ATACctrl4                    50         419 0.11933174
+5  ATACctrl5                    48         367 0.13079019
+6  ATACctrl6                    24         466 0.05150215
+7   ATACmut1                    71        1074 0.06610801
+8   ATACmut2                    26         775 0.03354839
+9   ATACmut3                     6         476 0.01260504
+10  ATACmut4                    12         466 0.02575107
+11  ATACmut5                    15         360 0.04166667
+12  ATACmut6                     6         412 0.01456311
+Saved 62 libraries and 38 index summaries to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:19:09 UTC 2026
++ Rscript 67_snp_blocks/section_67c_unmapped_reads.R
+Initial Cre words 48 verification words 2860 Bap1 neighborhood words 89156 
+ATACctrl3 unplaced 17352300 all unmapped 18248274 Cre 0 0 
+ATACctrl2 unplaced 22787484 all unmapped 24211326 Cre 0 0 
+ATACctrl4 unplaced 12172362 all unmapped 13180144 Cre 2 2 
+ATACctrl1 unplaced 38230364 all unmapped 39710141 Cre 1 4 
+ATACctrl5 unplaced 10922812 all unmapped 11789490 Cre 0 0 
+ATACctrl6 unplaced 11324054 all unmapped 12146502 Cre 0 0 
+ATACmut2 unplaced 13857008 all unmapped 14718951 Cre 199 295 
+ATACmut3 unplaced 9883390 all unmapped 10453556 Cre 144 190 
+ATACmut4 unplaced 10944334 all unmapped 11809280 Cre 152 205 
+ATACmut5 unplaced 11799294 all unmapped 12944192 Cre 91 123 
+ATACmut6 unplaced 12326340 all unmapped 13387111 Cre 139 152 
+ATACmut1 unplaced 50736062 all unmapped 54760897 Cre 133 183 
+          measure      mut1 ref_median      low      high   relative
+1 per_M_autosomal 2.2057881   6.997151 4.995928  8.145712 0.31524089
+2  per_M_unmapped 3.3418006  17.359229 9.502331 20.042189 0.19250858
+3      per_k_chrY 0.2220796   2.248645 1.278666  3.803066 0.09876149
+Saved both read definitions in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:24:42 UTC 2026
++ Rscript 67_snp_blocks/section_67e_retained_positions.R
+  chrom     pos1 ref_base
+1 chr14 27439674        G
+2 chr14 28413905        A
+3 chr14 29620450        C
+4 chr14 30407439        C
+5 chr14 34425557        C
+6 chr14 34492342        A
+7 chr14 36928300        T
+ATACctrl2 used 43360346 alignments at 3 positions
+ATACctrl1 used 43053068 alignments at 5 positions
+ATACmut1 used 56599306 alignments at 2 positions
+ATACmut2 used 27618896 alignments at 1 positions
+Ring1Bctrl1 used 26901972 alignments at 3 positions
+ATACctrl3 used 22691224 alignments at 1 positions
+ATACctrl4 used 16129464 alignments at 2 positions
+Ring1Bctrl3 used 13378906 alignments at 2 positions
+ATACmut6 used 16476764 alignments at 1 positions
+Ring1Bmut1 used 14835846 alignments at 1 positions
+DevWT_H2AK119ub_late3 used 29309428 alignments at 2 positions
+ATACmut5 used 15849948 alignments at 2 positions
+ATACctrl6 used 17019358 alignments at 0 positions
+ATACmut4 used 15917870 alignments at 0 positions
+Ring1Bctrl2 used 18140060 alignments at 1 positions
+ATACctrl5 used 14710692 alignments at 0 positions
+DevWT_H2AK119ub_late1 used 24523242 alignments at 4 positions
+RNAseqLateMut2 used 26155576 alignments at 3 positions
+DevWT_H2AK119ub_late2 used 24660064 alignments at 5 positions
+RNAseqLateMut3 used 22961154 alignments at 3 positions
+ATACmut3 used 19827672 alignments at 1 positions
+RNAseqLateCtrl2 used 21470744 alignments at 3 positions
+Ring1Bmut2 used 11607268 alignments at 0 positions
+DevWT_H2AK119ub_late4 used 17217388 alignments at 2 positions
+RNAseqLateMut6 used 18248042 alignments at 3 positions
+RNAseqLateMut7 used 16204586 alignments at 1 positions
+RNAseqLateCtrl7 used 16288152 alignments at 2 positions
+Ring1Bmut3 used 11741402 alignments at 0 positions
+RNAseqLateCtrl3 used 15834902 alignments at 1 positions
+RNAseqLateMut5 used 15623884 alignments at 2 positions
+RNAseqLateCtrl6 used 15779130 alignments at 3 positions
+RNAseqLateCtrl1 used 15630282 alignments at 2 positions
+RNAseqLateCtrl5 used 15006176 alignments at 3 positions
+RNAseqLateMut1 used 15168922 alignments at 2 positions
+RNAseqLateMut4 used 14520442 alignments at 1 positions
+Ring1Bmut4 used 7213962 alignments at 1 positions
+RNAseqLateCtrl4 used 13132286 alignments at 1 positions
+Ring1Bctrl4 used 7347192 alignments at 3 positions
+H2AK119ubLateCtrl6 used 1801768 alignments at 1 positions
+H2AK119ubLateMut6 used 1833652 alignments at 0 positions
+H2AK119ubLateMut5 used 1826892 alignments at 0 positions
+H2AK119ubLateCtrl5 used 1779510 alignments at 0 positions
+H3K27me3LateCtrl1 used 1840370 alignments at 0 positions
+H3K27me3LateMut1 used 1843378 alignments at 0 positions
+H3K27me1LateCtrl3 used 1442428 alignments at 1 positions
+H3K27me1LateCtrl4 used 1395194 alignments at 0 positions
+H3K27me1LateMut3 used 1403128 alignments at 2 positions
+H3K27me1LateMut1 used 1273718 alignments at 0 positions
+H3K27acLateMut1 used 1842842 alignments at 1 positions
+H3K27me1LateCtrl1 used 1311050 alignments at 0 positions
+H2AK119ubLateCtrl2 used 1778668 alignments at 1 positions
+H3K27me1LateMut4 used 1388148 alignments at 0 positions
+H3K27me1LateCtrl2 used 1399348 alignments at 0 positions
+H3K27me1LateMut2 used 1367988 alignments at 0 positions
+H3K27acLateCtrl1 used 1776982 alignments at 1 positions
+H2AK119ubLateMut2 used 1809366 alignments at 1 positions
+H2AK119ubLateMut4 used 1754124 alignments at 0 positions
+H2AK119ubLateMut1 used 1784304 alignments at 1 positions
+H2AK119ubLateCtrl3 used 1671500 alignments at 1 positions
+H2AK119ubLateCtrl4 used 1703788 alignments at 0 positions
+H2AK119ubLateMut3 used 1713446 alignments at 1 positions
+H2AK119ubLateCtrl1 used 1729122 alignments at 0 positions
+         genotype     pos1 ref non_reference other
+1            ctrl 27439674  27             0     0
+2             mut 27439674  21             0     0
+3  wt_development 27439674   1             0     0
+4            ctrl 28413905   1             4     0
+5             mut 28413905   0             3     0
+6  wt_development 28413905   9             1     0
+7            ctrl 29620450   1             5     0
+8             mut 29620450   0             1     0
+9  wt_development 29620450   0             0     0
+10           ctrl 30407439   0             8     0
+11            mut 30407439   0             8     0
+12 wt_development 30407439   9             0     0
+13           ctrl 34425557   0             9     0
+14            mut 34425557   0             8     0
+15 wt_development 34425557   2             0     0
+16           ctrl 34492342   0             0     0
+17            mut 34492342   0             3     0
+18 wt_development 34492342   0             0     0
+19           ctrl 36928300   1            11     0
+20            mut 36928300   0             6     0
+21 wt_development 36928300   3             3     0
+1509157240 records measured in 62 libraries. Saved to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:31:45 UTC 2026
++ Rscript 67_snp_blocks/section_67e2_pileup.R
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateCtrl1 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateCtrl2 1 bases, 1 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateCtrl3 1 bases, 1 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateCtrl4 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateCtrl5 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateCtrl6 1 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateMut1 1 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateMut2 1 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateMut3 1 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateMut4 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateMut5 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H2AK119ubLateMut6 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27acLateCtrl1 3 bases, 3 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27acLateMut1 1 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateCtrl1 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateCtrl2 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateCtrl3 1 bases, 1 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateCtrl4 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateMut1 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateMut2 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateMut3 2 bases, 1 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me1LateMut4 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me3LateCtrl1 0 bases, 0 reference
+[bam_sort_core] merging from 0 files and 2 in-memory blocks...
+[mpileup] 1 samples in 1 input files
+H3K27me3LateMut1 0 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACctrl1 9 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACctrl2 3 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACctrl3 1 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACctrl4 2 bases, 1 reference
+[mpileup] 1 samples in 1 input files
+ATACctrl5 0 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACctrl6 0 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACmut1 3 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACmut2 2 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACmut3 1 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACmut4 0 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+ATACmut5 2 bases, 1 reference
+[mpileup] 1 samples in 1 input files
+ATACmut6 2 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl1 3 bases, 1 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bmut1 9 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl2 5 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bmut2 0 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl3 12 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bmut3 0 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl4 9 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+Ring1Bmut4 5 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl1 2 bases, 1 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl2 15 bases, 11 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl3 1 bases, 0 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl4 1 bases, 1 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl5 4 bases, 2 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl6 10 bases, 8 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl7 4 bases, 3 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut1 7 bases, 6 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut2 8 bases, 5 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut3 7 bases, 5 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut4 1 bases, 1 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut5 8 bases, 6 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut6 12 bases, 2 reference
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut7 4 bases, 4 reference
+[mpileup] 1 samples in 1 input files
+DevWT_H2AK119ub_late1 9 bases, 6 reference
+[mpileup] 1 samples in 1 input files
+DevWT_H2AK119ub_late2 14 bases, 14 reference
+[mpileup] 1 samples in 1 input files
+DevWT_H2AK119ub_late3 6 bases, 6 reference
+[mpileup] 1 samples in 1 input files
+DevWT_H2AK119ub_late4 3 bases, 1 reference
+       pos1       genotype non_reference ref
+1  28413905           ctrl             5   1
+2  29620450           ctrl             6   1
+3  30407439           ctrl            17   0
+4  34425557           ctrl            11   0
+5  34492342           ctrl             0   0
+6  28413905            mut             3   0
+7  29620450            mut             1   0
+8  30407439            mut            17   0
+9  34425557            mut             9   0
+10 34492342            mut             3   0
+11 28413905 wt_development             2  10
+12 29620450 wt_development             0   0
+13 30407439 wt_development             0  11
+14 34425557 wt_development             0   2
+15 34492342 wt_development             0   0
+434 library and position comparisons saved in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:33:54 UTC 2026
++ Rscript 67_snp_blocks/section_67g2_retained_scores.R
+                    lib chrom mb het_vs_B6 hom_vs_het state
+1146 H2AK119ubLateCtrl1  chr8 43  -40.7900  -158.7000    B6
+1147 H2AK119ubLateCtrl1  chr8 45    0.0000     0.0000    B6
+1148 H2AK119ubLateCtrl1  chr8 46    0.0000     0.0000    B6
+1149 H2AK119ubLateCtrl1  chr8 47    0.0000     0.0000    B6
+1150 H2AK119ubLateCtrl1  chr8 48    0.0000     0.0000    B6
+1151 H2AK119ubLateCtrl1  chr8 49   -2.5460    -3.7570    B6
+1152 H2AK119ubLateCtrl1  chr8 50   -5.4100    -7.9830    B6
+1153 H2AK119ubLateCtrl1  chr8 51   -2.5460    -3.7570    B6
+1154 H2AK119ubLateCtrl1  chr8 52   -0.6365    -0.9391    B6
+
+    B6    het    hom 
+146901   5676    897 
+     unrepresented
+      FALSE TRUE
+  het   524   53
+  hom   126    4
+Saved 707 blocks aggregated from rounded fields in 67_snp_blocks/from_scores 
++ date -u
+Sun Dec 27 10:34:03 UTC 2026
++ Rscript 67_snp_blocks/section_67h_animals.R
+       H2AK119ubLateCtrl1 H2AK119ubLateCtrl2 H2AK119ubLateCtrl3
+chr1:3                  0                  0                  0
+chr1:4                 NA                 NA                 NA
+chr1:5                 NA                 NA                  0
+chr1:6                 NA                  0                  0
+chr1:7                  0                  0                  0
+chr1:8                  0                  0                  0
+       H2AK119ubLateCtrl4 H2AK119ubLateCtrl5 H2AK119ubLateCtrl6
+chr1:3                  0                  0                  0
+chr1:4                 NA                 NA                 NA
+chr1:5                  0                 NA                  0
+chr1:6                  0                  0                  0
+chr1:7                  0                  0                  0
+chr1:8                  0                  0                  0
+2051 measured and 1937 confident coordinates in any library
+                lib1            lib2 joint_confident_windows nonB6_either
+1 H2AK119ubLateCtrl3 RNAseqLateCtrl6                     807           40
+  dose_discordant disc_frac_of_nonB6 carrier_discordant
+1               3              0.075                  3
+        discordant_windows
+1 chr1:88,chr12:12,chr7:52
+                  lib1              lib2 dose_discordant nonB6_either
+72  H2AK119ubLateCtrl2  H3K27acLateCtrl1               1           52
+422  H2AK119ubLateMut2  H3K27me3LateMut1               1           48
+82  H2AK119ubLateCtrl2 H3K27me3LateCtrl1               2           56
+412  H2AK119ubLateMut2   H3K27acLateMut1               2           42
+725    H3K27acLateMut1  H3K27me3LateMut1               2           40
+227 H2AK119ubLateCtrl4   RNAseqLateCtrl7               2           35
+168 H2AK119ubLateCtrl3   RNAseqLateCtrl6               3           40
+676   H3K27acLateCtrl1 H3K27me3LateCtrl1               3           38
+561  H2AK119ubLateMut4    RNAseqLateMut7               3           37
+508  H2AK119ubLateMut3    RNAseqLateMut6               3           34
+473  H2AK119ubLateMut3  H3K27me1LateMut4               2           22
+    metadata_compatible
+72                 TRUE
+422                TRUE
+82                 TRUE
+412                TRUE
+725                TRUE
+227                TRUE
+168                TRUE
+676                TRUE
+561                TRUE
+508                TRUE
+473               FALSE
+   animal                                             libraries n_libraries
+18    A18 H2AK119ubLateCtrl2,H3K27acLateCtrl1,H3K27me3LateCtrl1           3
+19    A19                    H2AK119ubLateCtrl3,RNAseqLateCtrl6           2
+20    A20                    H2AK119ubLateCtrl4,RNAseqLateCtrl7           2
+24    A24    H2AK119ubLateMut2,H3K27acLateMut1,H3K27me3LateMut1           3
+25    A25                      H2AK119ubLateMut3,RNAseqLateMut6           2
+26    A26                      H2AK119ubLateMut4,RNAseqLateMut7           2
+   genotype                     assays collection_dates sexes nonB6_windows
+18     ctrl H2AK119ub,H3K27ac,H3K27me3       2024-01-03  male           104
+19     ctrl              H2AK119ub,RNA       2024-07-25  male            80
+20     ctrl              H2AK119ub,RNA       2024-07-25  male            65
+24      mut H2AK119ub,H3K27ac,H3K27me3       2024-01-03  male            82
+25      mut              H2AK119ub,RNA       2024-07-25  male            79
+26      mut              H2AK119ub,RNA       2024-07-25  male            72
+
+          ctrl            mut wt_development 
+            25             25              4 
+54 ties broken by library order
+Saved 1891 library comparisons and 54 putative animals to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:34:09 UTC 2026
++ Rscript 67_snp_blocks/section_67h2_thresholds.R
+  mb measured_before measured_after
+1 44               2              0
+2 45              49              4
+3 46              62              0
+4 47              62              0
+5 48              59              0
+6 49              57             37
+                       support threshold guard matches links animals multi
+shared 0.02 FALSE       shared      0.02 FALSE       1     1      61     1
+shared 0.02 TRUE        shared      0.02  TRUE       1     1      61     1
+shared 0.07 FALSE       shared      0.07 FALSE       6     6      57     3
+shared 0.07 TRUE        shared      0.07  TRUE       6     6      57     3
+shared 0.1 FALSE        shared      0.10 FALSE      11    11      53     6
+shared 0.1 TRUE         shared      0.10  TRUE      11    10      54     6
+all_union 0.02 FALSE all_union      0.02 FALSE       1     1      61     1
+all_union 0.02 TRUE  all_union      0.02  TRUE       1     1      61     1
+all_union 0.07 FALSE all_union      0.07 FALSE       6     6      57     3
+all_union 0.07 TRUE  all_union      0.07  TRUE       6     6      57     3
+all_union 0.1 FALSE  all_union      0.10 FALSE      11    11      53     6
+all_union 0.1 TRUE   all_union      0.10  TRUE      11    10      54     6
+                     conflicts
+shared 0.02 FALSE            0
+shared 0.02 TRUE             0
+shared 0.07 FALSE            0
+shared 0.07 TRUE             0
+shared 0.1 FALSE             0
+shared 0.1 TRUE              0
+all_union 0.02 FALSE         0
+all_union 0.02 TRUE          0
+all_union 0.07 FALSE         0
+all_union 0.07 TRUE          0
+all_union 0.1 FALSE          0
+all_union 0.1 TRUE           0
+                     lib altered measured_altered singletons15 singletons40
+1     H2AK119ubLateCtrl1      11                5            1            0
+2     H2AK119ubLateCtrl2       9                5            1            0
+4     H2AK119ubLateCtrl4       6                3            0            0
+5     H2AK119ubLateCtrl5       4                3            0            0
+6     H2AK119ubLateCtrl6      26                7            3            0
+8      H2AK119ubLateMut2      11                5            1            0
+9      H2AK119ubLateMut3       1                1            1            0
+10     H2AK119ubLateMut4       4                2            1            1
+11     H2AK119ubLateMut5      19               12            1            0
+12     H2AK119ubLateMut6      16                8            0            0
+13      H3K27acLateCtrl1       8                2            1            1
+15     H3K27me1LateCtrl1      29                9            0            0
+16     H3K27me1LateCtrl2      18                6            0            0
+17     H3K27me1LateCtrl3       4                3            2            0
+18     H3K27me1LateCtrl4       8                7            4            2
+19      H3K27me1LateMut1      22               10            3            1
+20      H3K27me1LateMut2       3                2            0            0
+21      H3K27me1LateMut3       5                4            4            3
+22      H3K27me1LateMut4      16                6            1            0
+23     H3K27me3LateCtrl1      12                7            2            0
+24      H3K27me3LateMut1       6                2            0            0
+25             ATACctrl1       9                4            9            5
+26             ATACctrl2       3                3            3            1
+27             ATACctrl3       2                2            4            2
+28             ATACctrl4       1                1            4            3
+30             ATACctrl6       1                1            2            1
+31              ATACmut1       7                6           12            7
+32              ATACmut2       5                5            7            4
+33              ATACmut3       4                3            5            3
+34              ATACmut4       2                2            5            3
+35              ATACmut5       2                1            2            0
+36              ATACmut6       1                1            1            0
+37           Ring1Bctrl1       5                1            2            1
+38            Ring1Bmut1       5                2            5            4
+40            Ring1Bmut2       4                1            1            1
+41           Ring1Bctrl3       2                2            2            0
+43           Ring1Bctrl4       5                5            9            4
+44            Ring1Bmut4      12                6            2            0
+45       RNAseqLateCtrl1       4                3            8            4
+46       RNAseqLateCtrl2      19               10           10            2
+47       RNAseqLateCtrl3       8                6            8            3
+48       RNAseqLateCtrl4      14                5           12            5
+49       RNAseqLateCtrl5       8                7            9            3
+50       RNAseqLateCtrl6      13                5            8            4
+51       RNAseqLateCtrl7       6                4           11            5
+52        RNAseqLateMut1       9                7            9            3
+53        RNAseqLateMut2      13               10           19            7
+54        RNAseqLateMut3      15               12           15            5
+55        RNAseqLateMut4       9                4           10            4
+56        RNAseqLateMut5      16                7            7            3
+57        RNAseqLateMut6      11                8            6            4
+58        RNAseqLateMut7       8                5            8            4
+59 DevWT_H2AK119ub_late1      22                7           10            7
+60 DevWT_H2AK119ub_late2       6                4            6            5
+61 DevWT_H2AK119ub_late3      11                2           10            9
+62 DevWT_H2AK119ub_late4       1                1            9            8
+Saved depth, linking and switch sensitivities in 67_snp_blocks/earlier 
++ date -u
+Sun Dec 27 10:34:18 UTC 2026
++ Rscript 67_snp_blocks/section_67i_genotype_scan.R
+1988 tested of 2051 measurable windows
+       genotype
+carrier ctrl mut
+  FALSE   24   3
+  TRUE     1  22
+          1%           5%          50% 
+0.0002506566 0.0014415472 0.0222655313 
+       
+chrom   FALSE TRUE
+  chr1    169    0
+  chr10    67    0
+  chr11   103    0
+  chr12    99    0
+  chr13    93    0
+  chr14    87    0
+  chr15    83    0
+  chr16    66    0
+  chr17    83    0
+  chr18    76    0
+  chr19    50    0
+  chr2    133    0
+  chr3    141    0
+  chr4    127    0
+  chr5    123    0
+  chr6    107    0
+  chr7    116    0
+  chr8     66   33
+  chr9    101    0
+  chrX     65    0
+     chrom mb n_mut n_ctrl mut_carriers ctrl_carriers mut_hom ctrl_hom
+1816  chr8 57    25     25           22             1       0        0
+1818  chr8 61    25     25           22             1       0        0
+1760  chr8 64    25     25           21             1       0        0
+1815  chr8 56    25     25           21             1       0        0
+1817  chr8 60    25     25           21             1       0        0
+1756  chr8 58    23     25           19             1       0        0
+     mean_dose_mut mean_dose_ctrl    p_carrier p_hom p_mannwhitney
+1816      0.880000           0.04 1.069942e-09     1  3.916763e-09
+1818      0.880000           0.04 1.069942e-09     1  3.916763e-09
+1760      0.840000           0.04 7.178606e-09     1  1.807545e-08
+1815      0.840000           0.04 7.178606e-09     1  1.807545e-08
+1817      0.840000           0.04 7.178606e-09     1  1.807545e-08
+1756      0.826087           0.04 1.650820e-08     1  5.072272e-08
+     p_carrier_fwer_perm
+1816         0.000999001
+1818         0.000999001
+1760         0.000999001
+1815         0.000999001
+1817         0.000999001
+1756         0.000999001
+       
+        FALSE
+  FALSE  1983
+  TRUE      5
+Saved 1988 animal tests and 11745 library contrasts in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:34:24 UTC 2026
++ Rscript 67_snp_blocks/section_67j_intervals.R
+         group chrom start_mb end_mb n_windows
+1       fwer05  chr8       32     44        12
+2       fwer05  chr8       49     52         3
+3       fwer05  chr8       54     72        18
+4         core  chr8       49     51         2
+5         core  chr8       54     55         1
+6         core  chr8       56     62         6
+7         core  chr8       64     65         1
+8         core  chr8       68     69         1
+chr8 core_span  chr8       49     69        20
+     chrom    Start      End   Name
+9836  chr8 33386324 33417466   Purg
+9837  chr8 33516737 33585581  Tex15
+9838  chr8 33599624 33619440 Ppp2cb
+9839  chr8 33652522 33698162    Gsr
+9840  chr8 33731832 33777172 Gtf2e2
+9841  chr8 34115029 34125181 Mboat4
+full 214 unique gene names
+     chrom    Start      End   Name
+9879  chr8 53511726 53523420    Aga
+9880  chr8 54077605 54187095  Vegfc
+9881  chr8 54529579 54587874   Asb5
+9882  chr8 54600780 54610097 Spata4
+9883  chr8 54954842 55060870  Gpm6a
+9884  chr8 55940459 56130069  Glra3
+core 56 unique gene names
+                 group chrom start_mb end_mb n_windows
+4       ATAC|ctrl_more  chr7       93     97         4
+5       ATAC|ctrl_more  chr7      102    106         4
+7       ATAC|ctrl_more  chr7      125    129         4
+10       ATAC|mut_more  chr8       22     27         5
+11       ATAC|mut_more  chr8       32     44        12
+12       ATAC|mut_more  chr8       49     52         3
+13       ATAC|mut_more  chr8       53     72        19
+14       ATAC|mut_more  chr9       78     81         3
+18       ATAC|mut_more  chr9       94     97         3
+21 H2AK119ub|ctrl_more  chr6       73     76         3
+25  H2AK119ub|mut_more  chr8       32     44        12
+28  H2AK119ub|mut_more  chr8       56     62         6
+29  H2AK119ub|mut_more  chr8       64     67         3
+30  H2AK119ub|mut_more  chr8       68     72         4
+36  H3K27me1|ctrl_more  chr7       83     86         3
+38  H3K27me1|ctrl_more  chr7       89    105        16
+40  H3K27me1|ctrl_more  chr7      112    115         3
+42  H3K27me1|ctrl_more  chr8       22     27         5
+43  H3K27me1|ctrl_more  chr8       29     32         3
+49   H3K27me1|mut_more  chr8       32     44        12
+52   H3K27me1|mut_more  chr8       56     67        11
+54    RING1B|ctrl_more  chr5      106    113         7
+55    RING1B|ctrl_more  chr5      116    131        15
+57    RING1B|ctrl_more  chr5      137    142         5
+58    RING1B|ctrl_more  chr6       73     77         4
+59    RING1B|ctrl_more  chr7       83     90         7
+61     RING1B|mut_more  chr7       97    102         5
+62     RING1B|mut_more  chr8       31     44        13
+65     RING1B|mut_more  chr8       69     72         3
+72        RNA|mut_more  chr8       54     59         5
+73        RNA|mut_more  chr8       60     72        12
+Saved 9 scan regions and 73 assay runs to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:34:25 UTC 2026
++ Rscript 67_snp_blocks/section_67j2_rna_enrichment.R
+         ambiguous
+unmatched FALSE  TRUE
+    FALSE 14483    14
+    TRUE   1207     0
+Adult 18079 and P12 14497 nonmissing adjusted tests
+        gene_symbol chrom    start      end   baseMean log2FoldChange
+25258          Comp  chr8 70373547 70382065   51.80453      2.1977077
+25240        Hapln4  chr8 70083528 70090862  572.14187      0.8646308
+25065        Galnt7  chr8 57523827 57653032  326.80108     -0.7290448
+25263         Crlf1  chr8 70493157 70504081   15.48418      4.0158184
+25071 RP23-383A10.1  chr8 57641517 57643822   91.03437     -0.9627888
+25025         Gpm6a  chr8 54954842 55060871 4130.32514      0.4405405
+              padj
+25258 4.240080e-15
+25240 8.081152e-15
+25065 9.530491e-15
+25263 2.622043e-09
+25071 1.198783e-07
+25025 1.943643e-07
+        gene_symbol chrom    start      end   baseMean log2FoldChange
+25065        Galnt7  chr8 57523827 57653032  326.80108     -0.7290448
+25071 RP23-383A10.1  chr8 57641517 57643822   91.03437     -0.9627888
+25025         Gpm6a  chr8 54954842 55060871 4130.32514      0.4405405
+25073 RP23-383A10.9  chr8 57651756 57663430   85.55120     -1.0218721
+25061         Sap30  chr8 57482706 57487860   20.83436     -1.3025300
+25031  RP24-258B3.3  chr8 55073248 55077134  227.25743      0.4899054
+              padj
+25065 9.530491e-15
+25071 1.198783e-07
+25025 1.943643e-07
+25073 1.342745e-05
+25061 3.996948e-04
+25031 1.632965e-03
+       gene_symbol chrom    start      end   baseMean log2FoldChange
+7392       Galntl6  chr8 57774051 58912640 3228.69364     -1.4912333
+7364 4930555F03Rik  chr8 49370885 49521095  238.87469     -1.1353805
+7302         Dusp4  chr8 34807296 34819894  305.03595     -0.6867256
+7393      BC030500  chr8 58911754 58914298   36.17049     -1.3120217
+7435         Lpar2  chr8 69822428 69831102   24.89352      1.7649399
+7312          Dlc1  chr8 36567750 36953143 1073.31354     -0.4756308
+             padj
+7392 6.063365e-24
+7364 5.133425e-19
+7302 2.125978e-07
+7393 2.581674e-06
+7435 3.598437e-06
+7312 1.189330e-03
+       gene_symbol chrom    start      end    baseMean log2FoldChange
+7392       Galntl6  chr8 57774051 58912640  3228.69364     -1.4912333
+7364 4930555F03Rik  chr8 49370885 49521095   238.87469     -1.1353805
+7393      BC030500  chr8 58911754 58914298    36.17049     -1.3120217
+7375          Asb5  chr8 54529579 54587842   100.12619      0.5751919
+7389        Galnt7  chr8 57523827 57653032  2157.28164     -0.6122928
+7416          Psd3  chr8 67689081 68062286 11710.63782     -0.3360262
+             padj
+7392 6.063365e-24
+7364 5.133425e-19
+7393 2.581674e-06
+7375 1.256461e-03
+7389 2.828860e-03
+7416 2.162859e-02
+              dataset tested_inside sig_inside tested_outside sig_outside
+adult_full adult_full           234         19          17845        1524
+adult_core adult_core            84         11          17995        1532
+p12_full     p12_full           161         19          14336        1499
+p12_core     p12_core            43          6          14454        1512
+           frac_sig_inside frac_sig_outside odds_ratio  p_fisher
+adult_full      0.08119658       0.08540207  0.9464048 0.9065036
+adult_core      0.13095238       0.08513476  1.6192729 0.1652557
+p12_full        0.11801242       0.10456194  1.1458484 0.6035657
+p12_core        0.13953488       0.10460772  1.3880309 0.4499740
+           sig_inside_down sig_inside_up conditional_or        lo       hi
+adult_full              11             8      0.9464055 0.5571386 1.519904
+adult_core               8             3      1.6192084 0.7727486 3.079114
+p12_full                11             8      1.1458252 0.6680418 1.863040
+p12_core                 5             1      1.3879893 0.4780140 3.324518
+Saved the historical and independent interval comparisons in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:34:27 UTC 2026
++ Rscript 67_snp_blocks/section_67j3_ub_peak_sets.R
+ earlier  rounded assembly 
+2475.000 2463.000 2462.745 
+                            peaks interval n_inside per_mb_inside n_outside
+supplied full up               up     full      226     6.8484848     16334
+supplied core up               up     core      102     5.1000000     16458
+supplied full down           down     full       20     0.6060606      4988
+supplied core down           down     core        3     0.1500000      5005
+supplied full invariant invariant     full      145     4.3939394     19139
+supplied core invariant invariant     core       29     1.4500000     19255
+                        per_mb_outside
+supplied full up              6.688780
+supplied core up              6.703870
+supplied full down            2.042588
+supplied core down            2.038697
+supplied full invariant       7.837428
+supplied core invariant       7.843177
+0 midpoint megabase changes on restoring the left base
+2192 occupied autosomal windows saved in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:34:27 UTC 2026
++ Rscript 67_snp_blocks/section_67j5_peak_resampling.R
+     chrom mb down invariant up  n  up_share
+2005  chr8 49    0         2  1  3 0.3333333
+2006  chr8 50    0         0  4  4 1.0000000
+2007  chr8 52    0         0  4  4 1.0000000
+2008  chr8 53    0         0  6  6 1.0000000
+2009  chr8 54    0         0  9  9 1.0000000
+2010  chr8 55    0         1  0  1 0.0000000
+2011  chr8 56    0         3  2  5 0.4000000
+2012  chr8 57    3         4 26 33 0.7878788
+2013  chr8 58    0         2  4  6 0.6666667
+2014  chr8 60    0         2  7  9 0.7777778
+2015  chr8 61    0         2  5  7 0.7142857
+2016  chr8 62    0         1  0  1 0.0000000
+2017  chr8 64    0         2 17 19 0.8947368
+2018  chr8 65    0         2  0  2 0.0000000
+2019  chr8 66    0         2  1  3 0.3333333
+2020  chr8 67    0         1 15 16 0.9375000
+2021  chr8 68    0         5  1  6 0.1666667
+46 to 69 20 matched of 20 occupied windows
+49 to 69 17 matched of 17 occupied windows
+32 to 44 11 matched of 11 occupied windows
+69 to 72 3 matched of 3 occupied windows
+  lo hi occupied matched  up   n      share reference_up reference_n
+1 46 69       20      20 128 180 0.71111111        16248       40343
+2 49 69       17      17 102 134 0.76119403        16248       40343
+3 32 44       11      11 126 181 0.69613260        16248       40343
+4 69 72        3       3   8  86 0.09302326        16248       40343
+  reference_share      mean      lower     upper      p
+1       0.4027464 0.4897556 0.31839836 0.6649099 0.0050
+2       0.4027464 0.4999388 0.30299131 0.7132616 0.0055
+3       0.4027464 0.4200557 0.19230769 0.6666667 0.0140
+4       0.4027464 0.4474662 0.08045977 0.8235294 0.9710
+Saved occupied-window draws and enclosing regions to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:34:30 UTC 2026
++ SNP_ANALYSIS=67_snp_blocks/earlier/all_union
++ Rscript 67_snp_blocks/section_67i_genotype_scan.R
+2474 tested of 2518 measurable windows
+       genotype
+carrier ctrl mut
+  FALSE   24   3
+  TRUE     1  22
+          1%           5%          50% 
+0.0003628557 0.0015571280 0.0215534598 
+       
+chrom   FALSE TRUE
+  chr1    193    0
+  chr10   106    0
+  chr11   119    0
+  chr12   116    0
+  chr13   116    0
+  chr14   122    0
+  chr15   101    0
+  chr16    93    0
+  chr17    89    0
+  chr18    87    0
+  chr19    59    0
+  chr2    174    0
+  chr3    156    0
+  chr4    152    0
+  chr5    147    0
+  chr6    145    0
+  chr7    141    0
+  chr8     84   39
+  chr9    120    0
+  chrX    115    0
+     chrom mb n_mut n_ctrl mut_carriers ctrl_carriers mut_hom ctrl_hom
+2158  chr8 46    25     25           24             1       2        0
+2159  chr8 47    25     25           24             1       2        0
+2160  chr8 48    23     25           22             1       1        0
+2161  chr8 49    22     23           21             1       2        0
+2169  chr8 57    25     25           22             1       0        0
+2173  chr8 61    25     25           22             1       0        0
+     mean_dose_mut mean_dose_ctrl    p_carrier     p_hom p_mannwhitney
+2158      1.040000     0.04000000 9.904232e-12 0.4897959  2.363017e-10
+2159      1.040000     0.04000000 9.904232e-12 0.4897959  2.363017e-10
+2160      1.000000     0.04000000 2.829668e-11 0.4791667  4.768513e-10
+2161      1.045455     0.04347826 1.287434e-10 0.2333333  2.803668e-09
+2169      0.880000     0.04000000 1.069942e-09 1.0000000  3.916763e-09
+2173      0.880000     0.04000000 1.069942e-09 1.0000000  3.916763e-09
+     p_carrier_fwer_perm
+2158         0.000999001
+2159         0.000999001
+2160         0.000999001
+2161         0.000999001
+2169         0.000999001
+2173         0.000999001
+       
+        FALSE
+  FALSE  2471
+  TRUE      3
+Saved 2474 animal tests and 15531 library contrasts in 67_snp_blocks/earlier/all_union 
++ date -u
+Sun Dec 27 10:34:36 UTC 2026
++ SNP_ANALYSIS=67_snp_blocks/earlier/all_union
++ Rscript 67_snp_blocks/section_67j_intervals.R
+         group chrom start_mb end_mb n_windows
+1       fwer05  chr8       32     44        12
+2       fwer05  chr8       45     72        27
+3         core  chr8       46     52         6
+4         core  chr8       53     62         9
+5         core  chr8       64     66         2
+6         core  chr8       68     69         1
+chr8 core_span  chr8       46     69        23
+     chrom    Start      End   Name
+9836  chr8 33386324 33417466   Purg
+9837  chr8 33516737 33585581  Tex15
+9838  chr8 33599624 33619440 Ppp2cb
+9839  chr8 33652522 33698162    Gsr
+9840  chr8 33731832 33777172 Gtf2e2
+9841  chr8 34115029 34125181 Mboat4
+full 250 unique gene names
+     chrom    Start      End   Name
+9868  chr8 45999302 46029476 Lrp2bp
+9869  chr8 46151770 46195589 Cfap97
+9870  chr8 46471036 46536050  Acsl1
+9871  chr8 46552027 46580006  Cenpu
+9872  chr8 46617290 46639688  Casp3
+9873  chr8 46739731 46847457   Irf2
+core 78 unique gene names
+                 group chrom start_mb end_mb n_windows
+2       ATAC|ctrl_more  chr7       93     97         4
+3       ATAC|ctrl_more  chr7      102    106         4
+5       ATAC|ctrl_more  chr7      125    129         4
+8        ATAC|mut_more  chr8       22     27         5
+9        ATAC|mut_more  chr8       32     44        12
+10       ATAC|mut_more  chr8       45     72        27
+11       ATAC|mut_more  chr9       78     81         3
+13       ATAC|mut_more  chr9       91     97         6
+15 H2AK119ub|ctrl_more  chr6       73     76         3
+18  H2AK119ub|mut_more  chr8       32     44        12
+19  H2AK119ub|mut_more  chr8       45     55        10
+20  H2AK119ub|mut_more  chr8       56     62         6
+21  H2AK119ub|mut_more  chr8       63     72         9
+24  H3K27me1|ctrl_more  chr6       73     76         3
+25  H3K27me1|ctrl_more  chr7       83     88         5
+26  H3K27me1|ctrl_more  chr7       89    111        22
+27  H3K27me1|ctrl_more  chr7      112    115         3
+29  H3K27me1|ctrl_more  chr8       22     28         6
+30  H3K27me1|ctrl_more  chr8       29     32         3
+36   H3K27me1|mut_more  chr8       32     44        12
+37   H3K27me1|mut_more  chr8       46     49         3
+38   H3K27me1|mut_more  chr8       51     55         4
+39   H3K27me1|mut_more  chr8       56     62         6
+40   H3K27me1|mut_more  chr8       63     69         6
+41    RING1B|ctrl_more  chr5      106    113         7
+42    RING1B|ctrl_more  chr5      116    133        17
+43    RING1B|ctrl_more  chr5      137    142         5
+44    RING1B|ctrl_more  chr6       73     77         4
+45    RING1B|ctrl_more  chr7       83     90         7
+47     RING1B|mut_more  chr7       97    102         5
+48     RING1B|mut_more  chr8       31     44        13
+49     RING1B|mut_more  chr8       45     50         5
+51     RING1B|mut_more  chr8       69     72         3
+55        RNA|mut_more  chr8       45     51         6
+56        RNA|mut_more  chr8       54     59         5
+58        RNA|mut_more  chr8       63     72         9
+Saved 7 scan regions and 58 assay runs to 67_snp_blocks/earlier/all_union 
++ date -u
+Sun Dec 27 10:34:37 UTC 2026
++ SNP_ANALYSIS=67_snp_blocks/earlier/all_union
++ Rscript 67_snp_blocks/section_67j2_rna_enrichment.R
+         ambiguous
+unmatched FALSE  TRUE
+    FALSE 14483    14
+    TRUE   1207     0
+Adult 18079 and P12 14497 nonmissing adjusted tests
+        gene_symbol chrom    start      end   baseMean log2FoldChange
+25258          Comp  chr8 70373547 70382065   51.80453      2.1977077
+25240        Hapln4  chr8 70083528 70090862  572.14187      0.8646308
+25065        Galnt7  chr8 57523827 57653032  326.80108     -0.7290448
+25263         Crlf1  chr8 70493157 70504081   15.48418      4.0158184
+25071 RP23-383A10.1  chr8 57641517 57643822   91.03437     -0.9627888
+25025         Gpm6a  chr8 54954842 55060871 4130.32514      0.4405405
+              padj
+25258 4.240080e-15
+25240 8.081152e-15
+25065 9.530491e-15
+25263 2.622043e-09
+25071 1.198783e-07
+25025 1.943643e-07
+        gene_symbol chrom    start      end   baseMean log2FoldChange
+25065        Galnt7  chr8 57523827 57653032  326.80108     -0.7290448
+25071 RP23-383A10.1  chr8 57641517 57643822   91.03437     -0.9627888
+25025         Gpm6a  chr8 54954842 55060871 4130.32514      0.4405405
+25073 RP23-383A10.9  chr8 57651756 57663430   85.55120     -1.0218721
+25061         Sap30  chr8 57482706 57487860   20.83436     -1.3025300
+25031  RP24-258B3.3  chr8 55073248 55077134  227.25743      0.4899054
+              padj
+25065 9.530491e-15
+25071 1.198783e-07
+25025 1.943643e-07
+25073 1.342745e-05
+25061 3.996948e-04
+25031 1.632965e-03
+       gene_symbol chrom    start      end   baseMean log2FoldChange
+7392       Galntl6  chr8 57774051 58912640 3228.69364     -1.4912333
+7364 4930555F03Rik  chr8 49370885 49521095  238.87469     -1.1353805
+7362         Tenm3  chr8 48227681 48844026 2107.86492     -0.7779149
+7302         Dusp4  chr8 34807296 34819894  305.03595     -0.6867256
+7393      BC030500  chr8 58911754 58914298   36.17049     -1.3120217
+7435         Lpar2  chr8 69822428 69831102   24.89352      1.7649399
+             padj
+7392 6.063365e-24
+7364 5.133425e-19
+7362 7.282302e-09
+7302 2.125978e-07
+7393 2.581674e-06
+7435 3.598437e-06
+       gene_symbol chrom    start      end   baseMean log2FoldChange
+7392       Galntl6  chr8 57774051 58912640 3228.69364     -1.4912333
+7364 4930555F03Rik  chr8 49370885 49521095  238.87469     -1.1353805
+7362         Tenm3  chr8 48227681 48844026 2107.86492     -0.7779149
+7393      BC030500  chr8 58911754 58914298   36.17049     -1.3120217
+7345         Acsl1  chr8 46471036 46536051  790.39248     -0.3169350
+7358      AA386476  chr8 47675390 47685239   35.85732     -0.9569126
+             padj
+7392 6.063365e-24
+7364 5.133425e-19
+7362 7.282302e-09
+7393 2.581674e-06
+7345 1.028708e-04
+7358 5.611600e-04
+              dataset tested_inside sig_inside tested_outside sig_outside
+adult_full adult_full           270         22          17809        1521
+adult_core adult_core           106         14          17973        1529
+p12_full     p12_full           192         25          14305        1493
+p12_core     p12_core            66         12          14431        1506
+           frac_sig_inside frac_sig_outside odds_ratio   p_fisher
+adult_full      0.08148148       0.08540626  0.9499692 0.91269585
+adult_core      0.13207547       0.08507205  1.6365911 0.11256532
+p12_full        0.13020833       0.10436910  1.2846377 0.23585692
+p12_core        0.18181818       0.10435867  1.9071861 0.06512591
+           sig_inside_down sig_inside_up conditional_or        lo       hi
+adult_full              12            10       0.949970 0.5827539 1.476543
+adult_core               9             5       1.636526 0.8588932 2.896196
+p12_full                17             8       1.284612 0.8053350 1.971175
+p12_core                11             1       1.907180 0.9263740 3.619329
+Saved the historical and independent interval comparisons in 67_snp_blocks/earlier/all_union 
++ date -u
+Sun Dec 27 10:34:38 UTC 2026
++ SNP_ANALYSIS=67_snp_blocks/earlier/all_union
++ Rscript 67_snp_blocks/section_67j3_ub_peak_sets.R
+ earlier  rounded assembly 
+2475.000 2463.000 2462.745 
+                            peaks interval n_inside per_mb_inside n_outside
+supplied full up               up     full      273     7.0000000     16287
+supplied core up               up     core      128     5.5652174     16432
+supplied full down           down     full       24     0.6153846      4984
+supplied core down           down     core        6     0.2608696      5002
+supplied full invariant invariant     full      166     4.2564103     19118
+supplied core invariant invariant     core       46     2.0000000     19238
+                        per_mb_outside
+supplied full up              6.685961
+supplied core up              6.701468
+supplied full down            2.045977
+supplied core down            2.039967
+supplied full invariant       7.848112
+supplied core invariant       7.845840
+0 midpoint megabase changes on restoring the left base
+2192 occupied autosomal windows saved in 67_snp_blocks/earlier/all_union 
++ date -u
+Sun Dec 27 10:34:39 UTC 2026
++ Rscript 67_snp_blocks/section_67p2_regional_calls.R
+            lib chrom mb   a   nn     nq nalt    n     alt_frac het_expect
+2420 Ring1Bmut1  chr8 50   0  529  288.5    0  677 0.0000000000  0.2726843
+2429 Ring1Bmut1  chr8 61   0 2330 1419.0    0 2371 0.0000000000  0.3045064
+2430 Ring1Bmut1  chr8 62 231  568  384.3  231  575 0.4066901408  0.3382923
+2431 Ring1Bmut1  chr8 63 248  476  301.6  248  476 0.5210084034  0.3168067
+2432 Ring1Bmut1  chr8 64   1 1388  882.3    1 1398 0.0007204611  0.3178314
+               r    call
+2420 0.000000000      B6
+2429 0.000000000      B6
+2430 1.202185792 carrier
+2431 1.644562334 carrier
+2432 0.002266803      B6
+first library-window measurements
+       call
+chrom   ambiguous  B6 carrier unmeasured
+  chr14         0   0       0         28
+  chr8         29 442     548        326
+s11 library-window measurements
+       call
+chrom   ambiguous  B6 carrier unmeasured
+  chr14         0   0       0         28
+  chr8         29 442     548        326
+k6 library-window measurements
+       call
+chrom   ambiguous  B6 carrier unmeasured
+  chr14         6 177       0          3
+  chr8         46 960     979        403
+Saved regional calls in 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:34:39 UTC 2026
++ Rscript 67_snp_blocks/section_67p3_animal_tables.R
+                   lib animal genotype  nn         r    call  tied chosen
+1907   RNAseqLateCtrl6    A19     ctrl 142 0.9861592 carrier FALSE   TRUE
+1117 H2AK119ubLateMut4    A26      mut  27 1.0431484 carrier FALSE  FALSE
+1074 H2AK119ubLateMut3    A25      mut  21 0.5606167 carrier FALSE  FALSE
+  mut_carrier mut_B6 mut_ambig mut_ambig_libs ctrl_carrier ctrl_B6 ctrl_ambig
+1          17      3         1       ATACmut1            1      19          0
+  ctrl_ambig_libs                      mut_B6_libs ctrl_carrier_libs
+1                 Ring1Bmut1,Ring1Bmut2,Ring1Bmut3   RNAseqLateCtrl6
+  fisher_p_ambig_as_noncarrier fisher_p_ambig_dropped
+1                 7.182134e-07            4.05538e-07
+       
+        FALSE TRUE
+  FALSE    91  838
+  TRUE      2    0
+   mb mut_carrier mut_B6 mut_ambig ctrl_carrier ctrl_B6 ctrl_ambig
+8  35          23      1         1           11      14          0
+30 57          13      3         1            1      17          0
+33 60          10      3         1            0      11          0
+34 61           0      2         1            0       5          0
+37 64           0      0         0            0       0          0
+42 69          10      1         0            4       7          0
+   fisher_p_ambig_as_noncarrier
+8                  5.772021e-04
+30                 2.007794e-05
+33                 5.451609e-04
+34                 1.000000e+00
+37                           NA
+42                 2.373581e-02
+       
+        FALSE TRUE
+  FALSE    91  838
+  TRUE      2    0
+   mb mut_carrier mut_B6 mut_ambig ctrl_carrier ctrl_B6 ctrl_ambig
+8  35          23      1         1           11      14          0
+30 57          13      3         1            1      17          0
+33 60          10      3         1            0      11          0
+34 61           0      2         1            0       5          0
+37 64           0      0         0            0       0          0
+42 69          10      1         0            4       7          0
+   fisher_p_ambig_as_noncarrier
+8                  5.772021e-04
+30                 2.007794e-05
+33                 5.451609e-04
+34                 1.000000e+00
+37                           NA
+42                 2.373581e-02
+       
+        FALSE TRUE
+  FALSE   187 1643
+   mb mut_carrier mut_B6 mut_ambig ctrl_carrier ctrl_B6 ctrl_ambig
+8  35          23      1         1           11      14          0
+30 57          17      3         1            1      19          0
+33 60          20      3         1            1      23          0
+34 61          21      3         1            1      22          1
+37 64          20      4         1            1      23          1
+42 69          24      0         1           11      14          0
+   fisher_p_ambig_as_noncarrier
+8                  5.772021e-04
+30                 7.182134e-07
+33                 2.303892e-08
+34                 7.178606e-09
+37                 3.983220e-08
+42                 1.019213e-04
+         version mb target mut_carrier mut_other ctrl_carrier ctrl_other
+first.24   first 57   TRUE          -9         1            0         -7
+first.28   first 61   TRUE         -22         0           -1        -19
+s11.24       s11 57   TRUE          -9         1            0         -7
+s11.28       s11 61   TRUE         -22         0           -1        -19
+k6.24         k6 57   TRUE          -5         1            0         -5
+k6.28         k6 61   TRUE          -1         1            0         -1
+         largest_difference within_one
+first.24                  9      FALSE
+first.28                 22      FALSE
+s11.24                    9      FALSE
+s11.28                   22      FALSE
+k6.24                     5      FALSE
+k6.28                     1       TRUE
+Saved both treatment rules for ambiguous observations to 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:34:43 UTC 2026
++ Rscript 67_snp_blocks/section_67p4_call_agreement.R
+      version represented original independent ambiguous jointly_scored
+first   first        2542     1996         927        27            927
+s11       s11        2542     1996         927        27            927
+k6         k6        2542     1996        1709        44           1709
+      agreements  fraction
+first        926 0.9989213
+s11          926 0.9989213
+k6          1704 0.9970743
+                      lib mb nn  alt_frac    call shared_site_reads
+k6.289           ATACmut1 67 67 0.1343284 carrier                58
+k6.1153 H2AK119ubLateMut6 56 25 0.0000000      B6                31
+k6.1409 H3K27me1LateCtrl4 63 37 0.3243243 carrier                27
+k6.1615 H3K27me3LateCtrl1 62 39 0.3333333 carrier                39
+k6.1651  H3K27me3LateMut1 56 26 0.0000000      B6                51
+        shared_site_alt_frac dose
+k6.289               0.13390    0
+k6.1153              0.06452    1
+k6.1409              0.44440    0
+k6.1615              0.30770    0
+k6.1651              0.01961    1
+Saved all compared and excluded windows in 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:34:43 UTC 2026
++ Rscript 67_snp_blocks/section_67p5_atac_flanks.R
+    interval   ATACmut1 ATACmut2_6_pooled ratio_mut1_to_mut2_6
+1 chr8:49-52         NA                NA                   NA
+2 chr8:54-58 0.07729032         0.4253198           0.18172286
+3 chr8:58-62 0.04544950         0.5372108           0.08460273
+4 chr8:64-69 0.06248254         0.3453376           0.18093178
+5 chr8:34-37 0.13414926         0.4758491           0.28191552
+6 chr8:62-64         NA                NA                   NA
+7 chr8:69-72 0.04452055         0.3659574           0.12165499
+    interval   ATACmut1 ATACmut2_6_pooled ratio_mut1_to_mut2_6
+1 chr8:49-52         NA                NA                   NA
+2 chr8:54-58 0.07729032         0.4253198           0.18172286
+3 chr8:58-62 0.04544950         0.5372108           0.08460273
+4 chr8:64-69 0.06248254         0.3453376           0.18093178
+5 chr8:34-37 0.13414926         0.4758491           0.28191552
+6 chr8:62-64         NA                NA                   NA
+7 chr8:69-72 0.04452055         0.3659574           0.12165499
+         lib  a  nn       nq nalt   n   interval   fraction
+1   ATACmut1 24 551 300.4910   24 551 chr8:49-52 0.04355717
+2   ATACmut2 18  73  39.8155   18  73 chr8:49-52 0.24657534
+3   ATACmut3 18  43  23.4520   18  43 chr8:49-52 0.41860465
+4   ATACmut4 24  66  35.9975   24  66 chr8:49-52 0.36363636
+5   ATACmut5 15  66  36.0010   15  66 chr8:49-52 0.22727273
+6   ATACmut6 42  96  52.3600   42  96 chr8:49-52 0.43750000
+7  ATACctrl1  0 304 165.8170    0 304 chr8:49-52 0.00000000
+8  ATACctrl2  0 175  95.4510    0 175 chr8:49-52 0.00000000
+9  ATACctrl3  0  89  48.5500    0  89 chr8:49-52 0.00000000
+10 ATACctrl4  0 130  70.9100    0 130 chr8:49-52 0.00000000
+11 ATACctrl5  0  58  31.6350    0  58 chr8:49-52 0.00000000
+12 ATACctrl6  0  65  35.4560    0  65 chr8:49-52 0.00000000
+    interval   ATACmut1 ATACmut2_6_pooled ratio_mut1_to_mut2_6
+1 chr8:49-52 0.04355717         0.3401163            0.1280655
+2 chr8:54-58 0.06119347         0.2980967            0.2052806
+3 chr8:58-62 0.05331275         0.3816910            0.1396752
+4 chr8:64-69 0.06500552         0.3671207            0.1770685
+5 chr8:34-37 0.12493173         0.4747693            0.2631420
+6 chr8:62-64 0.28486395         0.4190141            0.6798434
+7 chr8:69-72 0.20551965         0.4371284            0.4701585
+Saved the seven regional ATAC comparisons in 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:34:44 UTC 2026
++ Rscript 67_snp_blocks/section_67j4_ub_libraries.R
+   up_core49_69   up_flank32_44  up_ref_outside inv_ref_outside 
+            102             126           16248           19111 
+   up_core49_69   up_flank32_44  up_ref_outside inv_ref_outside 
+              0               0               0               0 
+H2AK119ubLateCtrl2 17131517 distinct high-quality templates, 121 added memberships
+H2AK119ubLateCtrl3 17368201 distinct high-quality templates, 125 added memberships
+H2AK119ubLateCtrl1 27336093 distinct high-quality templates, 185 added memberships
+H2AK119ubLateCtrl5 14533092 distinct high-quality templates, 100 added memberships
+H2AK119ubLateCtrl6 12908821 distinct high-quality templates, 71 added memberships
+H2AK119ubLateCtrl4 16932039 distinct high-quality templates, 122 added memberships
+H2AK119ubLateMut2 14937770 distinct high-quality templates, 112 added memberships
+H2AK119ubLateMut5 13603840 distinct high-quality templates, 107 added memberships
+H2AK119ubLateMut1 17703158 distinct high-quality templates, 133 added memberships
+H2AK119ubLateMut3 23896058 distinct high-quality templates, 184 added memberships
+H2AK119ubLateMut6 11095099 distinct high-quality templates, 79 added memberships
+H2AK119ubLateMut4 20146909 distinct high-quality templates, 169 added memberships
+                  metric                     group    original   corrected
+17 up_core49_69_over_inv           carrier control 0.003400974 0.003400875
+18 up_core49_69_over_inv                      ctrl 0.003756758 0.003756753
+19 up_core49_69_over_inv                       mut 0.007138895 0.007138872
+20 up_core49_69_over_inv mutant_minus_all_controls 0.003441434 0.003441431
+      difference
+17 -9.930807e-08
+18 -5.028350e-09
+19 -2.298642e-08
+20 -2.244783e-09
+Saved both fragment assignments and all library values in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:35:15 UTC 2026
++ Rscript 67_snp_blocks/section_67k_boundary_check.R
+142 overlapping genes and 142 extra eligible positions
+ATACmut4 used 102860 alignments at 53 positions
+ATACmut3 used 126686 alignments at 58 positions
+ATACmut2 used 174264 alignments at 60 positions
+ATACmut6 used 107486 alignments at 51 positions
+ATACmut5 used 104088 alignments at 54 positions
+Ring1Bmut1 used 136872 alignments at 59 positions
+Ring1Bmut3 used 108516 alignments at 58 positions
+Ring1Bmut4 used 71016 alignments at 37 positions
+Ring1Bmut2 used 103888 alignments at 58 positions
+
+FALSE  TRUE 
+  141     1 
+    chrom     pos0 reference A   C   G   T ref largest_alt possible
+80   chr8 53511725         G 0  80 140   0 140          80     TRUE
+43   chr8 47533662         C 0 619   3   0 619           3    FALSE
+142  chr8 68793927         T 0   0   3 575 575           3    FALSE
+33   chr8 45975526         C 0 319   0   2 319           2    FALSE
+57   chr8 57511905         C 0 250   1   1 250           1    FALSE
+1    chr8 45336715         A 0   0   0   0   0           0    FALSE
+Saved gene and nucleotide checks to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:35:28 UTC 2026
++ Rscript 67_snp_blocks/section_67k2_boundary_effect.R
+  chrom     pos0 reference A  C   G T ref largest_alt possible
+1  chr8 53511725         G 0 80 140 0 140          80     TRUE
+               gene_id gene_symbol    start      end extended core
+1 ENSMUSG00000031521.5         Aga 53511726 53523421     TRUE TRUE
+               gene_id symbol     pos0        library overlaps possible_reads
+1 ENSMUSG00000031521.5    Aga 53511725 RNAseqLateMut1        0              0
+2 ENSMUSG00000031521.5    Aga 53511725 RNAseqLateMut2        0              0
+3 ENSMUSG00000031521.5    Aga 53511725 RNAseqLateMut3        0              0
+4 ENSMUSG00000031521.5    Aga 53511725 RNAseqLateMut4        0              0
+5 ENSMUSG00000031521.5    Aga 53511725 RNAseqLateMut5        0              0
+6 ENSMUSG00000031521.5    Aga 53511725 RNAseqLateMut6        0              0
+7 ENSMUSG00000031521.5    Aga 53511725 RNAseqLateMut7        0              0
+     start      end reported historical_candidates corrected_candidates
+1 49000000 69000000       10                     1                    0
+2 44000000 69000000       16                     1                    0
+  possible_extra_DNA_among_reported possible_extra_RNA
+1                                 0                  0
+2                                 0                  0
+Neither span can lose a reported RNA observation or alter a reported gene's donor-site count
++ date -u
+Sun Dec 27 10:35:31 UTC 2026
++ Rscript 67_snp_blocks/section_67k3_carrier_controls.R
+    start_mb end_mb             lib run_accession genotype windows mean_dose
+45        49     69 RNAseqLateCtrl1   SRR37101610     ctrl      18 0.1111111
+46        49     69 RNAseqLateCtrl2   SRR37101609     ctrl      19 0.0000000
+47        49     69 RNAseqLateCtrl3   SRR37101593     ctrl      19 0.0000000
+48        49     69 RNAseqLateCtrl4   SRR37101582     ctrl      19 0.0000000
+49        49     69 RNAseqLateCtrl5   SRR37101571     ctrl      19 0.0000000
+50        49     69 RNAseqLateCtrl6   SRR37101560     ctrl      18 1.0000000
+51        49     69 RNAseqLateCtrl7   SRR37101549     ctrl      19 0.1052632
+52        49     69  RNAseqLateMut1   SRR37101538      mut      20 1.0000000
+53        49     69  RNAseqLateMut2   SRR37101527      mut      17 1.0000000
+54        49     69  RNAseqLateMut3   SRR37101516      mut      19 1.0000000
+55        49     69  RNAseqLateMut4   SRR37101608      mut      18 1.0000000
+56        49     69  RNAseqLateMut5   SRR37101602      mut      19 1.0000000
+57        49     69  RNAseqLateMut6   SRR37101601      mut      19 1.0000000
+58        49     69  RNAseqLateMut7   SRR37101600      mut      19 1.0000000
+451       44     69 RNAseqLateCtrl1   SRR37101610     ctrl      22 0.1363636
+461       44     69 RNAseqLateCtrl2   SRR37101609     ctrl      23 0.0000000
+471       44     69 RNAseqLateCtrl3   SRR37101593     ctrl      23 0.0000000
+481       44     69 RNAseqLateCtrl4   SRR37101582     ctrl      23 0.0000000
+491       44     69 RNAseqLateCtrl5   SRR37101571     ctrl      23 0.0000000
+501       44     69 RNAseqLateCtrl6   SRR37101560     ctrl      22 1.0000000
+511       44     69 RNAseqLateCtrl7   SRR37101549     ctrl      24 0.1666667
+521       44     69  RNAseqLateMut1   SRR37101538      mut      24 1.0000000
+531       44     69  RNAseqLateMut2   SRR37101527      mut      21 1.0000000
+541       44     69  RNAseqLateMut3   SRR37101516      mut      23 1.0000000
+551       44     69  RNAseqLateMut4   SRR37101608      mut      22 1.0000000
+561       44     69  RNAseqLateMut5   SRR37101602      mut      23 1.0000000
+571       44     69  RNAseqLateMut6   SRR37101601      mut      23 1.0000000
+581       44     69  RNAseqLateMut7   SRR37101600      mut      23 1.0000000
+    measured depth_dose carrier depth_carrier
+45        15  0.1333333   FALSE         FALSE
+46        16  0.0000000   FALSE         FALSE
+47        16  0.0000000   FALSE         FALSE
+48        13  0.0000000   FALSE         FALSE
+49        15  0.0000000   FALSE         FALSE
+50        16  1.0000000    TRUE          TRUE
+51        16  0.1250000   FALSE         FALSE
+52        15  1.0000000    TRUE          TRUE
+53        16  1.0000000    TRUE          TRUE
+54        16  1.0000000    TRUE          TRUE
+55        15  1.0000000    TRUE          TRUE
+56        15  1.0000000    TRUE          TRUE
+57        16  1.0000000    TRUE          TRUE
+58        16  1.0000000    TRUE          TRUE
+451       15  0.1333333   FALSE         FALSE
+461       17  0.0000000   FALSE         FALSE
+471       16  0.0000000   FALSE         FALSE
+481       13  0.0000000   FALSE         FALSE
+491       16  0.0000000   FALSE         FALSE
+501       16  1.0000000    TRUE          TRUE
+511       16  0.1250000   FALSE         FALSE
+521       15  1.0000000    TRUE          TRUE
+531       16  1.0000000    TRUE          TRUE
+541       17  1.0000000    TRUE          TRUE
+551       15  1.0000000    TRUE          TRUE
+561       16  1.0000000    TRUE          TRUE
+571       16  1.0000000    TRUE          TRUE
+581       16  1.0000000    TRUE          TRUE
+                    gene_id   gene_symbol chrom    start      end matches
+25065 ENSMUSG00000031608.13        Galnt7  chr8 57523827 57653032       1
+25071  ENSMUSG00000109585.1 RP23-383A10.1  chr8 57641517 57643822       1
+25025  ENSMUSG00000031517.8         Gpm6a  chr8 54954842 55060871       1
+25073  ENSMUSG00000110419.1 RP23-383A10.9  chr8 57651756 57663430       1
+25061  ENSMUSG00000031609.3         Sap30  chr8 57482706 57487860       1
+25031  ENSMUSG00000110249.1  RP24-258B3.3  chr8 55073248 55077134       1
+25072  ENSMUSG00000110289.1 RP23-383A10.7  chr8 57650888 57652359       1
+25069  ENSMUSG00000109852.1 RP23-383A10.3  chr8 57626082 57627487       1
+25143  ENSMUSG00000053626.5          Tll1  chr8 64014930 64206271       1
+25108  ENSMUSG00000109693.1 RP23-238C13.3  chr8 61075364 61077046       1
+25147  ENSMUSG00000037852.8           Cpe  chr8 64592541 64693054       1
+RNAseqLateCtrl1 RNAseqLateCtrl2 RNAseqLateCtrl3 RNAseqLateCtrl4 RNAseqLateCtrl5 
+       456.3642        487.5005        428.8773        407.7514        323.1113 
+RNAseqLateCtrl6 RNAseqLateCtrl7  RNAseqLateMut1  RNAseqLateMut2  RNAseqLateMut3 
+       356.8014        387.0518        299.9048        278.0902        288.7908 
+ RNAseqLateMut4  RNAseqLateMut5  RNAseqLateMut6  RNAseqLateMut7 
+       262.7046        208.2620        197.6217        192.3832 
+                       gene mean_noncarrier_ctrl           carrier_ctrl
+Galnt7               Galnt7            415.10941  RNAseqLateCtrl6:356.8
+RP23-383A10.1 RP23-383A10.1            121.02254  RNAseqLateCtrl6:113.2
+Gpm6a                 Gpm6a           3373.32745 RNAseqLateCtrl6:4464.8
+RP23-383A10.9 RP23-383A10.9            123.74271   RNAseqLateCtrl6:60.5
+Sap30                 Sap30             30.11887   RNAseqLateCtrl6:26.0
+RP24-258B3.3   RP24-258B3.3            175.60150  RNAseqLateCtrl6:267.6
+RP23-383A10.7 RP23-383A10.7             69.94485   RNAseqLateCtrl6:68.1
+RP23-383A10.3 RP23-383A10.3             64.88514   RNAseqLateCtrl6:55.1
+Tll1                   Tll1            424.48819  RNAseqLateCtrl6:395.4
+RP23-238C13.3 RP23-238C13.3             49.12839   RNAseqLateCtrl6:37.4
+Cpe                     Cpe           1539.08043 RNAseqLateCtrl6:1604.0
+              carrier_ctrl_over_noncarrier_log2 mut_over_noncarrier_ctrl_log2
+Galnt7                              -0.21837032                    -0.7500179
+RP23-383A10.1                       -0.09608734                    -0.9612130
+Gpm6a                                0.40441802                     0.4880949
+RP23-383A10.9                       -1.03210035                    -1.1337568
+Sap30                               -0.21485641                    -1.3102802
+RP24-258B3.3                         0.60754337                     0.5979100
+RP23-383A10.7                       -0.03935493                    -0.7452229
+RP23-383A10.3                       -0.23554569                    -0.7745175
+Tll1                                -0.10251673                    -0.3249244
+RP23-238C13.3                       -0.39299618                    -0.7118649
+Cpe                                  0.05960375                     0.2263587
+              noncarrier_ctrl_range
+Galnt7                  323.1-487.5
+RP23-383A10.1           110.8-129.8
+Gpm6a                 2853.4-4917.9
+RP23-383A10.9            96.6-143.0
+Sap30                     21.4-39.6
+RP24-258B3.3            134.6-228.9
+RP23-383A10.7             58.1-87.5
+RP23-383A10.3             34.9-93.1
+Tll1                    380.9-496.5
+RP23-238C13.3             43.9-60.0
+Cpe                   1388.7-1644.2
+                       gene mean_noncarrier_ctrl           carrier_ctrl
+Galnt7               Galnt7            415.10941  RNAseqLateCtrl6:356.8
+RP23-383A10.1 RP23-383A10.1            121.02254  RNAseqLateCtrl6:113.2
+Gpm6a                 Gpm6a           3373.32745 RNAseqLateCtrl6:4464.8
+RP23-383A10.9 RP23-383A10.9            123.74271   RNAseqLateCtrl6:60.5
+Sap30                 Sap30             30.11887   RNAseqLateCtrl6:26.0
+RP24-258B3.3   RP24-258B3.3            175.60150  RNAseqLateCtrl6:267.6
+RP23-383A10.7 RP23-383A10.7             69.94485   RNAseqLateCtrl6:68.1
+RP23-383A10.3 RP23-383A10.3             64.88514   RNAseqLateCtrl6:55.1
+Tll1                   Tll1            424.48819  RNAseqLateCtrl6:395.4
+RP23-238C13.3 RP23-238C13.3             49.12839   RNAseqLateCtrl6:37.4
+Cpe                     Cpe           1539.08043 RNAseqLateCtrl6:1604.0
+              carrier_ctrl_over_noncarrier_log2 mut_over_noncarrier_ctrl_log2
+Galnt7                              -0.21837032                    -0.7500179
+RP23-383A10.1                       -0.09608734                    -0.9612130
+Gpm6a                                0.40441802                     0.4880949
+RP23-383A10.9                       -1.03210035                    -1.1337568
+Sap30                               -0.21485641                    -1.3102802
+RP24-258B3.3                         0.60754337                     0.5979100
+RP23-383A10.7                       -0.03935493                    -0.7452229
+RP23-383A10.3                       -0.23554569                    -0.7745175
+Tll1                                -0.10251673                    -0.3249244
+RP23-238C13.3                       -0.39299618                    -0.7118649
+Cpe                                  0.05960375                     0.2263587
+              noncarrier_ctrl_range
+Galnt7                  323.1-487.5
+RP23-383A10.1           110.8-129.8
+Gpm6a                 2853.4-4917.9
+RP23-383A10.9            96.6-143.0
+Sap30                     21.4-39.6
+RP24-258B3.3            134.6-228.9
+RP23-383A10.7             58.1-87.5
+RP23-383A10.3             34.9-93.1
+Tll1                    380.9-496.5
+RP23-238C13.3             43.9-60.0
+Cpe                   1388.7-1644.2
+The carrier-control comparison is descriptive. Its one animal also carries Cre. Saved to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:35:33 UTC 2026
++ Rscript 67_snp_blocks/section_67k4_candidate_sites.R
+ATACmut2 used 8470 alignments at 155829 positions
+ATACmut2 used 10180 alignments at 189643 positions
+ATACmut2 used 15189 alignments at 188553 positions
+ATACmut3 used 6040 alignments at 123822 positions
+ATACmut3 used 7674 alignments at 163130 positions
+ATACmut3 used 11002 alignments at 150532 positions
+ATACmut4 used 4978 alignments at 119322 positions
+ATACmut4 used 6435 alignments at 168836 positions
+ATACmut5 used 5066 alignments at 127671 positions
+ATACmut4 used 8913 alignments at 159420 positions
+ATACmut5 used 6303 alignments at 171409 positions
+ATACmut5 used 8750 alignments at 171959 positions
+ATACmut6 used 5146 alignments at 136984 positions
+ATACmut6 used 6379 alignments at 171116 positions
+ATACmut6 used 9222 alignments at 175148 positions
+Ring1Bmut1 used 5172 alignments at 174728 positions
+Ring1Bmut1 used 6828 alignments at 205902 positions
+Ring1Bmut1 used 4922 alignments at 149185 positions
+Ring1Bmut2 used 3838 alignments at 133947 positions
+Ring1Bmut2 used 4960 alignments at 155258 positions
+Ring1Bmut2 used 3916 alignments at 130853 positions
+Ring1Bmut3 used 5571 alignments at 222702 positions
+Ring1Bmut3 used 4393 alignments at 186848 positions
+Ring1Bmut3 used 4378 alignments at 173724 positions
+Ring1Bmut4 used 2878 alignments at 124429 positions
+Ring1Bmut4 used 3308 alignments at 142982 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 44   1000000 1000000 2921488  488801   32899          1
+  positions_with_candidate
+1                        1
+  mb positions    acgt   bases covered depth10 candidates
+1 45   1000000 1000000 3622620  566125   47926          2
+  positions_with_candidate
+1                        2
+Ring1Bmut4 used 2736 alignments at 119140 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 46   1000000 1000000 3880688  492273   49972          7
+  positions_with_candidate
+1                        7
+ATACmut2 used 7356 alignments at 203084 positions
+ATACmut2 used 13062 alignments at 206054 positions
+ATACmut2 used 3618 alignments at 131337 positions
+ATACmut3 used 5774 alignments at 176261 positions
+ATACmut4 used 4440 alignments at 162347 positions
+ATACmut3 used 2696 alignments at 106531 positions
+ATACmut3 used 9360 alignments at 175253 positions
+ATACmut4 used 7754 alignments at 166032 positions
+ATACmut5 used 4848 alignments at 186445 positions
+ATACmut4 used 2358 alignments at 103102 positions
+ATACmut6 used 4888 alignments at 190463 positions
+ATACmut5 used 2490 alignments at 116224 positions
+ATACmut6 used 2610 alignments at 123345 positions
+ATACmut5 used 7638 alignments at 179950 positions
+ATACmut6 used 7834 alignments at 192964 positions
+Ring1Bmut1 used 5358 alignments at 196920 positions
+Ring1Bmut1 used 12512 alignments at 254144 positions
+Ring1Bmut2 used 3856 alignments at 146575 positions
+Ring1Bmut1 used 6030 alignments at 163440 positions
+Ring1Bmut2 used 9604 alignments at 193284 positions
+Ring1Bmut2 used 4692 alignments at 132645 positions
+Ring1Bmut3 used 4588 alignments at 205157 positions
+Ring1Bmut4 used 3514 alignments at 153083 positions
+Ring1Bmut3 used 5058 alignments at 205819 positions
+Ring1Bmut3 used 7756 alignments at 256453 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 49   1000000 1000000 2112367  552156   23224         21
+  positions_with_candidate
+1                       21
+Ring1Bmut4 used 3146 alignments at 134813 positions
+Ring1Bmut4 used 4112 alignments at 164894 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 47   1000000 1000000 3921425  528515   56330         40
+  positions_with_candidate
+1                       40
+  mb positions    acgt   bases covered depth10 candidates
+1 48   1000000 1000000 4264652  641644   56415         52
+  positions_with_candidate
+1                       52
+ATACmut2 used 3344 alignments at 108213 positions
+ATACmut2 used 1632 alignments at 63373 positions
+ATACmut2 used 2362 alignments at 69053 positions
+ATACmut3 used 2466 alignments at 87314 positions
+ATACmut3 used 1200 alignments at 47671 positions
+ATACmut4 used 2088 alignments at 84998 positions
+ATACmut4 used 978 alignments at 46212 positions
+ATACmut3 used 1624 alignments at 51517 positions
+ATACmut5 used 1148 alignments at 55175 positions
+ATACmut6 used 1166 alignments at 58056 positions
+ATACmut5 used 2238 alignments at 93859 positions
+ATACmut4 used 1368 alignments at 47480 positions
+ATACmut6 used 2254 alignments at 97235 positions
+ATACmut5 used 1424 alignments at 54350 positions
+Ring1Bmut1 used 2248 alignments at 100409 positions
+ATACmut6 used 1532 alignments at 55083 positions
+Ring1Bmut1 used 4354 alignments at 168876 positions
+Ring1Bmut2 used 1474 alignments at 71715 positions
+Ring1Bmut1 used 3092 alignments at 120426 positions
+Ring1Bmut3 used 2512 alignments at 118652 positions
+Ring1Bmut2 used 2260 alignments at 83721 positions
+Ring1Bmut2 used 3508 alignments at 132217 positions
+Ring1Bmut3 used 2500 alignments at 110419 positions
+Ring1Bmut4 used 2020 alignments at 90507 positions
+Ring1Bmut3 used 4030 alignments at 177606 positions
+Ring1Bmut4 used 1984 alignments at 88025 positions
+  mb positions    acgt  bases covered depth10 candidates
+1 51   1000000 1000000 965676  336531    2719          2
+  positions_with_candidate
+1                        2
+Ring1Bmut4 used 3036 alignments at 131897 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 52   1000000 1000000 1257817  323327    7792          1
+  positions_with_candidate
+1                        1
+  mb positions    acgt   bases covered depth10 candidates
+1 50   1000000 1000000 1865350  490905   16191          7
+  positions_with_candidate
+1                        7
+ATACmut2 used 3282 alignments at 98388 positions
+ATACmut2 used 6728 alignments at 116580 positions
+ATACmut2 used 2178 alignments at 55385 positions
+ATACmut3 used 2390 alignments at 80481 positions
+ATACmut3 used 1560 alignments at 39781 positions
+ATACmut4 used 2062 alignments at 80250 positions
+ATACmut3 used 4620 alignments at 88166 positions
+ATACmut4 used 1260 alignments at 42204 positions
+ATACmut5 used 2186 alignments at 90270 positions
+ATACmut4 used 3986 alignments at 99946 positions
+ATACmut6 used 2106 alignments at 87482 positions
+ATACmut5 used 4092 alignments at 104888 positions
+ATACmut5 used 1448 alignments at 47821 positions
+Ring1Bmut1 used 3632 alignments at 143743 positions
+ATACmut6 used 1433 alignments at 50768 positions
+Ring1Bmut1 used 1752 alignments at 71159 positions
+ATACmut6 used 4176 alignments at 102535 positions
+Ring1Bmut2 used 1266 alignments at 54151 positions
+Ring1Bmut2 used 2720 alignments at 110125 positions
+Ring1Bmut3 used 1812 alignments at 82646 positions
+Ring1Bmut4 used 1336 alignments at 60266 positions
+Ring1Bmut1 used 5202 alignments at 169053 positions
+Ring1Bmut3 used 3506 alignments at 161131 positions
+Ring1Bmut4 used 2480 alignments at 111958 positions
+  mb positions   acgt  bases covered depth10 candidates
+1 55   1000000 778000 891917  232211    9714          2
+  positions_with_candidate
+1                        2
+Ring1Bmut2 used 3894 alignments at 129697 positions
+Ring1Bmut3 used 4026 alignments at 167688 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 53   1000000 1000000 1604357  434457   14905         12
+  positions_with_candidate
+1                       12
+Ring1Bmut4 used 2702 alignments at 121250 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 54   1000000 1000000 2532451  449662   31707         24
+  positions_with_candidate
+1                       24
+ATACmut2 used 3282 alignments at 96335 positions
+ATACmut3 used 2256 alignments at 72051 positions
+ATACmut4 used 2050 alignments at 77871 positions
+ATACmut2 used 13034 alignments at 165970 positions
+ATACmut5 used 2184 alignments at 88329 positions
+ATACmut6 used 2226 alignments at 87460 positions
+ATACmut2 used 3186 alignments at 93574 positions
+ATACmut3 used 9518 alignments at 135958 positions
+Ring1Bmut1 used 5692 alignments at 142967 positions
+ATACmut3 used 2246 alignments at 70229 positions
+ATACmut4 used 7004 alignments at 135367 positions
+ATACmut4 used 1788 alignments at 67114 positions
+Ring1Bmut2 used 4222 alignments at 110426 positions
+ATACmut5 used 6780 alignments at 140463 positions
+ATACmut5 used 1936 alignments at 77065 positions
+Ring1Bmut3 used 4214 alignments at 166913 positions
+ATACmut6 used 1984 alignments at 78146 positions
+Ring1Bmut4 used 2702 alignments at 114430 positions
+ATACmut6 used 7592 alignments at 153738 positions
+Ring1Bmut1 used 4466 alignments at 155456 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 56   1000000 1000000 2028869  422832   21409         12
+  positions_with_candidate
+1                       12
+Ring1Bmut2 used 3482 alignments at 126746 positions
+Ring1Bmut3 used 3604 alignments at 151348 positions
+Ring1Bmut1 used 26330 alignments at 238036 positions
+Ring1Bmut4 used 2470 alignments at 111991 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 58   1000000 1000000 1703054  415803   18723          0
+  positions_with_candidate
+1                        0
+ATACmut2 used 1264 alignments at 49277 positions
+Ring1Bmut2 used 20920 alignments at 202621 positions
+ATACmut3 used 928 alignments at 37531 positions
+ATACmut4 used 928 alignments at 43503 positions
+ATACmut5 used 904 alignments at 44315 positions
+Ring1Bmut3 used 11976 alignments at 227459 positions
+ATACmut6 used 870 alignments at 43221 positions
+Ring1Bmut1 used 1812 alignments at 85694 positions
+Ring1Bmut4 used 6586 alignments at 164306 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 57   1000000 1000000 8051183  500012  101803         45
+  positions_with_candidate
+1                       45
+Ring1Bmut2 used 1184 alignments at 55381 positions
+Ring1Bmut3 used 2050 alignments at 96558 positions
+Ring1Bmut4 used 1656 alignments at 76172 positions
+ATACmut2 used 8034 alignments at 110506 positions
+ATACmut3 used 5706 alignments at 88321 positions
+  mb positions    acgt  bases covered depth10 candidates
+1 59   1000000 1000000 776158  277953    1203          0
+  positions_with_candidate
+1                        0
+ATACmut4 used 4846 alignments at 92735 positions
+ATACmut5 used 4732 alignments at 97530 positions
+ATACmut6 used 4858 alignments at 100839 positions
+Ring1Bmut1 used 4062 alignments at 125494 positions
+ATACmut2 used 6588 alignments at 168043 positions
+Ring1Bmut2 used 2956 alignments at 92684 positions
+ATACmut3 used 5150 alignments at 144857 positions
+Ring1Bmut3 used 3586 alignments at 142005 positions
+ATACmut2 used 1840 alignments at 67860 positions
+Ring1Bmut4 used 2156 alignments at 95154 positions
+ATACmut4 used 4438 alignments at 145834 positions
+ATACmut3 used 1362 alignments at 50452 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 60   1000000 1000000 2538661  377779   24463         10
+  positions_with_candidate
+1                       10
+ATACmut5 used 4372 alignments at 153176 positions
+ATACmut4 used 1168 alignments at 52013 positions
+ATACmut6 used 4428 alignments at 153743 positions
+ATACmut5 used 1492 alignments at 68379 positions
+ATACmut6 used 1502 alignments at 68342 positions
+Ring1Bmut1 used 4022 alignments at 147898 positions
+Ring1Bmut1 used 2008 alignments at 94355 positions
+Ring1Bmut2 used 1352 alignments at 66645 positions
+Ring1Bmut2 used 3010 alignments at 114974 positions
+Ring1Bmut3 used 2438 alignments at 112977 positions
+Ring1Bmut3 used 4448 alignments at 198813 positions
+Ring1Bmut4 used 1838 alignments at 83591 positions
+  mb positions    acgt  bases covered depth10 candidates
+1 62   1000000 1000000 984166  325289    5034          4
+  positions_with_candidate
+1                        4
+Ring1Bmut4 used 2972 alignments at 131584 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 61   1000000 1000000 2406570  535734   24450         21
+  positions_with_candidate
+1                       21
+ATACmut2 used 1716 alignments at 58785 positions
+ATACmut3 used 1360 alignments at 49606 positions
+ATACmut4 used 1150 alignments at 50170 positions
+ATACmut5 used 1172 alignments at 55358 positions
+ATACmut6 used 1176 alignments at 55825 positions
+Ring1Bmut1 used 2044 alignments at 94828 positions
+Ring1Bmut2 used 1334 alignments at 62550 positions
+Ring1Bmut3 used 2270 alignments at 104161 positions
+Ring1Bmut4 used 1932 alignments at 80916 positions
+ATACmut2 used 2260 alignments at 74190 positions
+  mb positions    acgt  bases covered depth10 candidates
+1 63   1000000 1000000 937676  308613    4314          7
+  positions_with_candidate
+1                        7
+ATACmut3 used 1752 alignments at 66203 positions
+ATACmut2 used 14686 alignments at 161404 positions
+ATACmut4 used 1528 alignments at 63995 positions
+ATACmut3 used 10986 alignments at 127054 positions
+ATACmut5 used 1666 alignments at 71693 positions
+ATACmut6 used 1606 alignments at 69831 positions
+ATACmut4 used 7822 alignments at 127541 positions
+Ring1Bmut1 used 2258 alignments at 87372 positions
+Ring1Bmut2 used 1690 alignments at 66485 positions
+ATACmut5 used 7766 alignments at 132116 positions
+Ring1Bmut3 used 2550 alignments at 116165 positions
+ATACmut6 used 8078 alignments at 141206 positions
+Ring1Bmut4 used 1890 alignments at 85767 positions
+ATACmut2 used 3282 alignments at 93878 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 65   1000000 1000000 1093792  332865    7378          5
+  positions_with_candidate
+1                        5
+Ring1Bmut1 used 5514 alignments at 172674 positions
+ATACmut3 used 2462 alignments at 76409 positions
+ATACmut4 used 2072 alignments at 76024 positions
+Ring1Bmut2 used 4450 alignments at 148073 positions
+Ring1Bmut3 used 4408 alignments at 173579 positions
+ATACmut5 used 2334 alignments at 91348 positions
+Ring1Bmut4 used 2604 alignments at 116776 positions
+ATACmut6 used 2386 alignments at 95573 positions
+  mb positions   acgt   bases covered depth10 candidates
+1 64   1000000 996000 3960036  466824   48265         31
+  positions_with_candidate
+1                       31
+Ring1Bmut1 used 2896 alignments at 111414 positions
+Ring1Bmut2 used 1944 alignments at 80993 positions
+Ring1Bmut3 used 3096 alignments at 139018 positions
+Ring1Bmut4 used 2238 alignments at 98221 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 66   1000000 1000000 1443513  400464   11826          8
+  positions_with_candidate
+1                        8
+ATACmut2 used 7618 alignments at 129959 positions
+ATACmut3 used 5422 alignments at 107807 positions
+ATACmut4 used 4328 alignments at 101505 positions
+ATACmut2 used 6440 alignments at 147456 positions
+ATACmut5 used 4516 alignments at 118705 positions
+ATACmut3 used 4640 alignments at 116999 positions
+ATACmut6 used 4732 alignments at 121043 positions
+Ring1Bmut1 used 4554 alignments at 153530 positions
+ATACmut4 used 3878 alignments at 117518 positions
+ATACmut5 used 4164 alignments at 131579 positions
+Ring1Bmut2 used 3394 alignments at 118143 positions
+ATACmut6 used 4282 alignments at 140094 positions
+Ring1Bmut3 used 3716 alignments at 156429 positions
+Ring1Bmut4 used 2542 alignments at 111763 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 67   1000000 1000000 2568960  407083   37200         11
+  positions_with_candidate
+1                       11
+Ring1Bmut1 used 3618 alignments at 144006 positions
+Ring1Bmut2 used 2632 alignments at 105574 positions
+Ring1Bmut3 used 3824 alignments at 169447 positions
+Ring1Bmut4 used 2608 alignments at 116467 positions
+  mb positions    acgt   bases covered depth10 candidates
+1 68   1000000 1000000 2205995  480981   24081         42
+  positions_with_candidate
+1                       42
+   mb positions    acgt   bases covered depth10 candidates
+1  44   1000000 1000000 2921488  488801   32899          1
+2  45   1000000 1000000 3622620  566125   47926          2
+3  46   1000000 1000000 3880688  492273   49972          7
+4  47   1000000 1000000 3921425  528515   56330         40
+5  48   1000000 1000000 4264652  641644   56415         52
+6  49   1000000 1000000 2112367  552156   23224         21
+7  50   1000000 1000000 1865350  490905   16191          7
+8  51   1000000 1000000  965676  336531    2719          2
+9  52   1000000 1000000 1257817  323327    7792          1
+10 53   1000000 1000000 1604357  434457   14905         12
+11 54   1000000 1000000 2532451  449662   31707         24
+12 55   1000000  778000  891917  232211    9714          2
+13 56   1000000 1000000 2028869  422832   21409         12
+14 57   1000000 1000000 8051183  500012  101803         45
+15 58   1000000 1000000 1703054  415803   18723          0
+16 59   1000000 1000000  776158  277953    1203          0
+17 60   1000000 1000000 2538661  377779   24463         10
+18 61   1000000 1000000 2406570  535734   24450         21
+19 62   1000000 1000000  984166  325289    5034          4
+20 63   1000000 1000000  937676  308613    4314          7
+21 64   1000000  996000 3960036  466824   48265         31
+22 65   1000000 1000000 1093792  332865    7378          5
+23 66   1000000 1000000 1443513  400464   11826          8
+24 67   1000000 1000000 2568960  407083   37200         11
+25 68   1000000 1000000 2205995  480981   24081         42
+   positions_with_candidate
+1                         1
+2                         2
+3                         7
+4                        40
+5                        52
+6                        21
+7                         7
+8                         2
+9                         1
+10                       12
+11                       24
+12                        2
+13                       12
+14                       45
+15                        0
+16                        0
+17                       10
+18                       21
+19                        4
+20                        7
+21                       31
+22                        5
+23                        8
+24                       11
+25                       42
+      pos0 ref alt dna_ref dna_alt dna_alt_frac
+1 44955223   A   T       9       3    0.2500000
+3 45736941   G   T       7       3    0.3000000
+2 45763288   T   G       9       3    0.2500000
+4 46499732   G   A      15      11    0.4230769
+7 46921881   T   C       7       3    0.3000000
+5 46935962   G   A       5       7    0.5833333
+367 possible allele choices before strain-panel filters saved to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:36:45 UTC 2026
++ Rscript 67_snp_blocks/section_67k5_rna_bounds.R
+RNAseqLateMut1 used 282438 alignments at 55 positions
+RNAseqLateMut2 used 472061 alignments at 95 positions
+RNAseqLateMut3 used 437836 alignments at 111 positions
+RNAseqLateMut4 used 264101 alignments at 74 positions
+RNAseqLateMut5 used 290322 alignments at 68 positions
+RNAseqLateMut6 used 344396 alignments at 94 positions
+RNAseqLateMut7 used 309572 alignments at 74 positions
+             lib rna_ref rna_alt
+1 RNAseqLateMut1     121     104
+2 RNAseqLateMut2     204     160
+3 RNAseqLateMut3     245     138
+4 RNAseqLateMut4     166     103
+5 RNAseqLateMut5     140     130
+6 RNAseqLateMut6     153     155
+7 RNAseqLateMut7     133     125
+  start_mb end_mb     pos0 ref alt dna_ref dna_alt dna_alt_frac rna_ref rna_alt
+1       49     69 49015364   C   T       8       4    0.3333333       1       0
+2       49     69 49015626   C   T       7       3    0.3000000       0       0
+3       49     69 49060755   T   C       3       7    0.7000000       0       0
+4       49     69 49383298   G   A       5       8    0.6153846       1       0
+5       49     69 49673777   G   C       0      11    1.0000000       1       0
+6       49     69 49675005   A   G       3      12    0.8000000       0       0
+  rna_reads
+1         1
+2         0
+3         0
+4         1
+5         1
+6         0
+, , can_reach_20 = FALSE
+
+        repaired
+start_mb FALSE TRUE
+      44   121  121
+      49    85   85
+
+, , can_reach_20 = TRUE
+
+        repaired
+start_mb FALSE TRUE
+      44    21   21
+      49    13   13
+
+       start_mb end_mb repaired               gene_id   gene_symbol    start
+250182       49     69     TRUE  ENSMUSG00000054408.9         Spcs3 54520432
+250192       49     69     TRUE  ENSMUSG00000031519.3          Asb5 54529579
+250222       49     69     TRUE ENSMUSG00000039375.16         Wdr17 54629054
+250252       49     69     TRUE  ENSMUSG00000031517.8         Gpm6a 54954842
+250602       49     69     TRUE  ENSMUSG00000031610.3         Scrg1 57455922
+250652       49     69     TRUE ENSMUSG00000031608.13        Galnt7 57523827
+250732       49     69     TRUE  ENSMUSG00000110419.1 RP23-383A10.9 57651756
+250772       49     69     TRUE  ENSMUSG00000096914.3       Galntl6 57774051
+251112       49     69     TRUE  ENSMUSG00000031642.9        Sh3rf1 61223871
+251432       49     69     TRUE  ENSMUSG00000053626.5          Tll1 64014930
+251472       49     69     TRUE  ENSMUSG00000037852.8           Cpe 64592541
+251952       49     69     TRUE ENSMUSG00000030465.18          Psd3 67689081
+252062       49     69     TRUE ENSMUSG00000031864.15        Ints10 68793928
+            end alleles positions with_rna upper_reads can_reach_20
+250182 54529998       4         4        4          79         TRUE
+250192 54587842       3         3        2          23         TRUE
+250222 54887184       8         8        8          41         TRUE
+250252 55060871       1         1        1          39         TRUE
+250602 57477585       4         4        4          30         TRUE
+250652 57653032       2         2        2          42         TRUE
+250732 57663430       2         2        2          42         TRUE
+250772 58912640      20        20       17          22         TRUE
+251112 61396071      13        13        8          29         TRUE
+251432 64206271      14        14       14         245         TRUE
+251472 64693054      12        12       12         666         TRUE
+251952 68062286      10        10        9         265         TRUE
+252062 68829410       6         6        6         189         TRUE
+A sufficient upper bound does not establish membership. Saved bounds in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:36:58 UTC 2026
++ Rscript 67_snp_blocks/section_67k6_panel_alleles.R
+
+TRUE 
+ 367 
+  start_mb end_mb sites donor_sites dna_alt_frac rna_reads rna_alt
+1       49     69   265         265    0.3770716      1754     799
+2       44     69   367         367    0.3970195      2077     915
+Set ASE_INPUT to 67_snp_blocks/alleles_from_candidates for the corresponding test in 67k8
++ date -u
+Sun Dec 27 10:37:00 UTC 2026
++ Rscript 67_snp_blocks/section_67k7_recover_reads.R
+  reads displayed solutions alt
+1    39    0.6154         1  24
+   start_mb end_mb          gene reads displayed solutions alt
+1        49     69           all  1548    0.4981         1 771
+2        49     69         Gpm6a    39    0.6154         1  24
+3        49     69          Tll1   208    0.4567         1  95
+4        49     69           Cpe   666    0.5030         1 335
+5        49     69          Psd3   265    0.4830         1 128
+6        49     69        Ints10    78    0.5641         1  44
+7        49     69        Sh3rf1    29    0.6552         1  19
+8        49     69         Wdr17    41    0.5854         1  24
+9        49     69         Spcs3    79    0.4557         1  36
+10       49     69         Scrg1    30    0.4667         1  14
+11       49     69          Asb5    23    0.3043         1   7
+12       44     69           all  1825    0.4860         1 887
+13       44     69         Gpm6a    39    0.6154         1  24
+14       44     69          Tll1   208    0.4567         1  95
+15       44     69      Trappc11   124    0.4274         1  53
+16       44     69           Cpe   666    0.5030         1 335
+17       44     69          Psd3   265    0.4830         1 128
+18       44     69         Stox2    21    0.4286         1   9
+19       44     69        Ints10    78    0.5641         1  44
+20       44     69          Dctd    25    0.2000         1   5
+21       44     69        Sh3rf1    29    0.6552         1  19
+22       44     69         Wdr17    41    0.5854         1  24
+23       44     69         Spcs3    79    0.4557         1  36
+24       44     69        Rwdd4a    31    0.2903         1   9
+25       44     69          Ing2    21    0.3333         1   7
+26       44     69         Scrg1    30    0.4667         1  14
+27       44     69 4930448N21Rik    29    0.5862         1  17
+28       44     69          Asb5    23    0.3043         1   7
+Conditional RNA numerators saved to 67_snp_blocks/alleles_from_summary 
++ date -u
+Sun Dec 27 10:37:01 UTC 2026
++ Rscript 67_snp_blocks/section_67k8_allelic_balance.R
+  start_mb end_mb rna_reads rna_alt
+1       49     69      1548     771
+2       44     69      1825     887
+     gene    start      end    baseMean       log2FC         padj donor_sites
+1   Gpm6a 54954842 55060871 4130.325145  0.440540472 1.943643e-07           1
+2    Tll1 64014930 64206271  379.607301 -0.310333023 1.467111e-02          11
+3     Cpe 64592541 64693054 1674.445746  0.213601827 3.713568e-02          12
+4    Psd3 67689081 68062286 2930.330329 -0.184029405 1.154228e-01          10
+5  Ints10 68793928 68829410  564.906159  0.107406873 6.202897e-01           3
+6  Sh3rf1 61223871 61396071   76.479792 -0.133997952 8.285302e-01          13
+7   Wdr17 54629054 54887184   93.941525 -0.152710073 8.431506e-01           8
+8   Spcs3 54520432 54529998  231.498954  0.063762562 8.644605e-01           4
+9   Scrg1 57455922 57477585   23.588436  0.006854557 9.955931e-01           4
+10   Asb5 54529579 54587842    1.181239 -1.448391404           NA           3
+   rna_reads rna_alt_frac dna_alt_frac  p_vs_span span_rna_alt_frac
+1         39    0.6153846       0.3000 0.15238229          0.498062
+2        208    0.4567308       0.4207 0.23916385          0.498062
+3        666    0.5030030       0.4629 0.81619671          0.498062
+4        265    0.4830189       0.3217 0.66726977          0.498062
+5         78    0.5641026       0.2589 0.25885174          0.498062
+6         29    0.6551724       0.4888 0.09750631          0.498062
+7         41    0.5853659       0.3764 0.27823128          0.498062
+8         79    0.4556962       0.3776 0.50015206          0.498062
+9         30    0.4666667       0.3810 0.85556810          0.498062
+10        23    0.3043478       0.4528 0.09319585          0.498062
+            gene    start      end    baseMean       log2FC         padj
+1          Gpm6a 54954842 55060871 4130.325145  0.440540472 1.943643e-07
+2           Tll1 64014930 64206271  379.607301 -0.310333023 1.467111e-02
+3       Trappc11 47490114 47533470  324.884889  0.340142769 2.192088e-02
+4            Cpe 64592541 64693054 1674.445746  0.213601827 3.713568e-02
+5           Psd3 67689081 68062286 2930.330329 -0.184029405 1.154228e-01
+6          Stox2 47180047 47352348 1241.342634  0.131649385 2.054049e-01
+7         Ints10 68793928 68829410  564.906159  0.107406873 6.202897e-01
+8           Dctd 48099091 48153233   12.262238 -0.452214933 7.757071e-01
+9         Sh3rf1 61223871 61396071   76.479792 -0.133997952 8.285302e-01
+10         Wdr17 54629054 54887184   93.941525 -0.152710073 8.431506e-01
+11         Spcs3 54520432 54529998  231.498954  0.063762562 8.644605e-01
+12        Rwdd4a 47533663 47552955   80.786199 -0.094220131 9.025559e-01
+13          Ing2 47667177 47675556   48.443793 -0.048846716 9.577127e-01
+14         Scrg1 57455922 57477585   23.588436  0.006854557 9.955931e-01
+15 4930448N21Rik 47294271 47446362    2.343801 -0.752684804           NA
+16          Asb5 54529579 54587842    1.181239 -1.448391404           NA
+   donor_sites rna_reads rna_alt_frac dna_alt_frac   p_vs_span
+1            1        39    0.6153846       0.3000 0.111751437
+2           11       208    0.4567308       0.4207 0.406040034
+3            2       124    0.4274194       0.5165 0.208733918
+4           12       666    0.5030030       0.4629 0.393825468
+5           10       265    0.4830189       0.3217 0.951030714
+6            1        21    0.4285714       0.5000 0.666241475
+7            3        78    0.5641026       0.2589 0.175487796
+8           14        25    0.2000000       0.5258 0.004426384
+9           13        29    0.6551724       0.4888 0.093029001
+10           8        41    0.5853659       0.3764 0.214776180
+11           4        79    0.4556962       0.3776 0.652948177
+12           5        31    0.2903226       0.5063 0.031391847
+13           2        21    0.3333333       0.4500 0.192879138
+14           4        30    0.4666667       0.3810 0.857218591
+15          18        29    0.5862069       0.4757 0.353458343
+16           3        23    0.3043478       0.4528 0.096060955
+   span_rna_alt_frac
+1          0.4860274
+2          0.4860274
+3          0.4860274
+4          0.4860274
+5          0.4860274
+6          0.4860274
+7          0.4860274
+8          0.4860274
+9          0.4860274
+10         0.4860274
+11         0.4860274
+12         0.4860274
+13         0.4860274
+14         0.4860274
+15         0.4860274
+16         0.4860274
+                       start_mb end_mb repaired   gene           p nominal
+ase_chr8_core_44_69.8        44     69    FALSE   Dctd 0.004426384    TRUE
+ase_chr8_core_44_69.12       44     69    FALSE Rwdd4a 0.031391847    TRUE
+                                q within_span
+ase_chr8_core_44_69.8  0.07082215       FALSE
+ase_chr8_core_44_69.12 0.25113478       FALSE
+Saved 26 gene-by-span tests to 67_snp_blocks/alleles_from_summary 
++ date -u
+Sun Dec 27 10:37:02 UTC 2026
++ ASE_INPUT=67_snp_blocks/alleles_from_candidates
++ Rscript 67_snp_blocks/section_67k8_allelic_balance.R
+  start_mb end_mb sites donor_sites dna_alt_frac rna_reads rna_alt
+1       49     69   265         265    0.3770716      1754     799
+2       44     69   367         367    0.3970195      2077     915
+            gene    start      end    baseMean       log2FC         padj
+6         Galnt7 57523827 57653032  326.801083 -0.729044819 9.530491e-15
+4          Gpm6a 54954842 55060871 4130.325145  0.440540472 1.943643e-07
+7  RP23-383A10.9 57651756 57663430   85.551199 -1.021872114 1.342745e-05
+10          Tll1 64014930 64206271  379.607301 -0.310333023 1.467111e-02
+11           Cpe 64592541 64693054 1674.445746  0.213601827 3.713568e-02
+12          Psd3 67689081 68062286 2930.330329 -0.184029405 1.154228e-01
+8        Galntl6 57774051 58912640   34.642826 -0.332020036 6.107696e-01
+13        Ints10 68793928 68829410  564.906159  0.107406873 6.202897e-01
+9         Sh3rf1 61223871 61396071   76.479792 -0.133997952 8.285302e-01
+3          Wdr17 54629054 54887184   93.941525 -0.152710073 8.431506e-01
+1          Spcs3 54520432 54529998  231.498954  0.063762562 8.644605e-01
+5          Scrg1 57455922 57477585   23.588436  0.006854557 9.955931e-01
+2           Asb5 54529579 54587842    1.181239 -1.448391404           NA
+   donor_sites rna_reads rna_alt_frac dna_alt_frac    p_vs_span
+6            2        42    0.7619048    0.4387097 7.065212e-05
+4            1        39    0.6153846    0.3000000 5.322796e-02
+7            2        42    0.7619048    0.4387097 7.065212e-05
+10          14       245    0.3877551    0.4125561 3.427653e-02
+11          12       666    0.5030030    0.4629049 1.424157e-02
+12          10       265    0.4830189    0.3216783 3.880512e-01
+8           20        22    0.1818182    0.2832930 9.775853e-03
+13           6       189    0.2328042    0.2816901 2.779061e-10
+9           13        29    0.6551724    0.4888476 3.911355e-02
+3            8        41    0.5853659    0.3764434 1.162886e-01
+1            4        79    0.4556962    0.3775811 1.000000e+00
+5            4        30    0.4666667    0.3809524 1.000000e+00
+2            3        23    0.3043478    0.4527629 2.082232e-01
+   span_rna_alt_frac
+6          0.4555302
+4          0.4555302
+7          0.4555302
+10         0.4555302
+11         0.4555302
+12         0.4555302
+8          0.4555302
+13         0.4555302
+9          0.4555302
+3          0.4555302
+1          0.4555302
+5          0.4555302
+2          0.4555302
+            gene    start      end    baseMean       log2FC         padj
+6         Galnt7 57523827 57653032  326.801083 -0.729044819 9.530491e-15
+4          Gpm6a 54954842 55060871 4130.325145  0.440540472 1.943643e-07
+7  RP23-383A10.9 57651756 57663430   85.551199 -1.021872114 1.342745e-05
+10          Tll1 64014930 64206271  379.607301 -0.310333023 1.467111e-02
+11           Cpe 64592541 64693054 1674.445746  0.213601827 3.713568e-02
+12          Psd3 67689081 68062286 2930.330329 -0.184029405 1.154228e-01
+8        Galntl6 57774051 58912640   34.642826 -0.332020036 6.107696e-01
+13        Ints10 68793928 68829410  564.906159  0.107406873 6.202897e-01
+9         Sh3rf1 61223871 61396071   76.479792 -0.133997952 8.285302e-01
+3          Wdr17 54629054 54887184   93.941525 -0.152710073 8.431506e-01
+1          Spcs3 54520432 54529998  231.498954  0.063762562 8.644605e-01
+5          Scrg1 57455922 57477585   23.588436  0.006854557 9.955931e-01
+2           Asb5 54529579 54587842    1.181239 -1.448391404           NA
+   donor_sites rna_reads rna_alt_frac dna_alt_frac    p_vs_span
+6            2        42    0.7619048    0.4387097 7.065212e-05
+4            1        39    0.6153846    0.3000000 5.322796e-02
+7            2        42    0.7619048    0.4387097 7.065212e-05
+10          14       245    0.3877551    0.4125561 3.427653e-02
+11          12       666    0.5030030    0.4629049 1.424157e-02
+12          10       265    0.4830189    0.3216783 3.880512e-01
+8           20        22    0.1818182    0.2832930 9.775853e-03
+13           6       189    0.2328042    0.2816901 2.779061e-10
+9           13        29    0.6551724    0.4888476 3.911355e-02
+3            8        41    0.5853659    0.3764434 1.162886e-01
+1            4        79    0.4556962    0.3775811 1.000000e+00
+5            4        30    0.4666667    0.3809524 1.000000e+00
+2            3        23    0.3043478    0.4527629 2.082232e-01
+   span_rna_alt_frac
+6          0.4555302
+4          0.4555302
+7          0.4555302
+10         0.4555302
+11         0.4555302
+12         0.4555302
+8          0.4555302
+13         0.4555302
+9          0.4555302
+3          0.4555302
+1          0.4555302
+5          0.4555302
+2          0.4555302
+            gene    start      end     baseMean       log2FC         padj
+14        Galnt7 57523827 57653032  326.8010834 -0.729044819 9.530491e-15
+12         Gpm6a 54954842 55060871 4130.3251450  0.440540472 1.943643e-07
+15 RP23-383A10.9 57651756 57663430   85.5511991 -1.021872114 1.342745e-05
+18          Tll1 64014930 64206271  379.6073014 -0.310333023 1.467111e-02
+5       Trappc11 47490114 47533470  324.8848885  0.340142769 2.192088e-02
+19           Cpe 64592541 64693054 1674.4457458  0.213601827 3.713568e-02
+20          Psd3 67689081 68062286 2930.3303292 -0.184029405 1.154228e-01
+1         Sorbs2 45507787 45827906  738.3541922 -0.252863772 1.302612e-01
+3          Stox2 47180047 47352348 1241.3426340  0.131649385 2.054049e-01
+16       Galntl6 57774051 58912640   34.6428255 -0.332020036 6.107696e-01
+21        Ints10 68793928 68829410  564.9061590  0.107406873 6.202897e-01
+8           Dctd 48099091 48153233   12.2622376 -0.452214933 7.757071e-01
+17        Sh3rf1 61223871 61396071   76.4797923 -0.133997952 8.285302e-01
+11         Wdr17 54629054 54887184   93.9415250 -0.152710073 8.431506e-01
+9          Spcs3 54520432 54529998  231.4989542  0.063762562 8.644605e-01
+6         Rwdd4a 47533663 47552955   80.7861990 -0.094220131 9.025559e-01
+7           Ing2 47667177 47675556   48.4437926 -0.048846716 9.577127e-01
+13         Scrg1 57455922 57477585   23.5884364  0.006854557 9.955931e-01
+2       Sorbs2os 45723324 45819297    0.8193652 -0.746015118           NA
+4  4930448N21Rik 47294271 47446362    2.3438015 -0.752684804           NA
+10          Asb5 54529579 54587842    1.1812392 -1.448391404           NA
+   donor_sites rna_reads rna_alt_frac dna_alt_frac    p_vs_span
+14           2        42    0.7619048    0.4387097 3.107282e-05
+12           1        39    0.6153846    0.3000000 3.504991e-02
+15           2        42    0.7619048    0.4387097 3.107282e-05
+18          14       245    0.3877551    0.4125561 1.075193e-01
+5            2       124    0.4274194    0.5164835 7.868887e-01
+19          12       666    0.5030030    0.4629049 1.355748e-03
+20          10       265    0.4830189    0.3216783 1.735139e-01
+1            2        28    0.0000000    0.2727273 1.560966e-07
+3            1        21    0.4285714    0.5000000 1.000000e+00
+16          20        22    0.1818182    0.2832930 1.673986e-02
+21           6       189    0.2328042    0.2816901 4.184718e-09
+8           14        25    0.2000000    0.5258065 1.544242e-02
+17          13        29    0.6551724    0.4888476 2.408669e-02
+11           8        41    0.5853659    0.3764434 8.233779e-02
+9            4        79    0.4556962    0.3775811 8.211500e-01
+6            5        31    0.2903226    0.5062972 1.047342e-01
+7            2        21    0.3333333    0.4500000 3.837063e-01
+13           4        30    0.4666667    0.3809524 8.547237e-01
+2            2        28    0.0000000    0.2727273 1.560966e-07
+4           19        29    0.5862069    0.4724292 1.349961e-01
+10           3        23    0.3043478    0.4527629 2.129720e-01
+   span_rna_alt_frac
+14         0.4405392
+12         0.4405392
+15         0.4405392
+18         0.4405392
+5          0.4405392
+19         0.4405392
+20         0.4405392
+1          0.4405392
+3          0.4405392
+16         0.4405392
+21         0.4405392
+8          0.4405392
+17         0.4405392
+11         0.4405392
+9          0.4405392
+6          0.4405392
+7          0.4405392
+13         0.4405392
+2          0.4405392
+4          0.4405392
+10         0.4405392
+            gene    start      end     baseMean       log2FC         padj
+14        Galnt7 57523827 57653032  326.8010834 -0.729044819 9.530491e-15
+12         Gpm6a 54954842 55060871 4130.3251450  0.440540472 1.943643e-07
+15 RP23-383A10.9 57651756 57663430   85.5511991 -1.021872114 1.342745e-05
+18          Tll1 64014930 64206271  379.6073014 -0.310333023 1.467111e-02
+5       Trappc11 47490114 47533470  324.8848885  0.340142769 2.192088e-02
+19           Cpe 64592541 64693054 1674.4457458  0.213601827 3.713568e-02
+20          Psd3 67689081 68062286 2930.3303292 -0.184029405 1.154228e-01
+1         Sorbs2 45507787 45827906  738.3541922 -0.252863772 1.302612e-01
+3          Stox2 47180047 47352348 1241.3426340  0.131649385 2.054049e-01
+16       Galntl6 57774051 58912640   34.6428255 -0.332020036 6.107696e-01
+21        Ints10 68793928 68829410  564.9061590  0.107406873 6.202897e-01
+8           Dctd 48099091 48153233   12.2622376 -0.452214933 7.757071e-01
+17        Sh3rf1 61223871 61396071   76.4797923 -0.133997952 8.285302e-01
+11         Wdr17 54629054 54887184   93.9415250 -0.152710073 8.431506e-01
+9          Spcs3 54520432 54529998  231.4989542  0.063762562 8.644605e-01
+6         Rwdd4a 47533663 47552955   80.7861990 -0.094220131 9.025559e-01
+7           Ing2 47667177 47675556   48.4437926 -0.048846716 9.577127e-01
+13         Scrg1 57455922 57477585   23.5884364  0.006854557 9.955931e-01
+2       Sorbs2os 45723324 45819297    0.8193652 -0.746015118           NA
+4  4930448N21Rik 47294271 47446362    2.3438015 -0.752684804           NA
+10          Asb5 54529579 54587842    1.1812392 -1.448391404           NA
+   donor_sites rna_reads rna_alt_frac dna_alt_frac    p_vs_span
+14           2        42    0.7619048    0.4387097 3.107282e-05
+12           1        39    0.6153846    0.3000000 3.504991e-02
+15           2        42    0.7619048    0.4387097 3.107282e-05
+18          14       245    0.3877551    0.4125561 1.075193e-01
+5            2       124    0.4274194    0.5164835 7.868887e-01
+19          12       666    0.5030030    0.4629049 1.355748e-03
+20          10       265    0.4830189    0.3216783 1.735139e-01
+1            2        28    0.0000000    0.2727273 1.560966e-07
+3            1        21    0.4285714    0.5000000 1.000000e+00
+16          20        22    0.1818182    0.2832930 1.673986e-02
+21           6       189    0.2328042    0.2816901 4.184718e-09
+8           14        25    0.2000000    0.5258065 1.544242e-02
+17          13        29    0.6551724    0.4888476 2.408669e-02
+11           8        41    0.5853659    0.3764434 8.233779e-02
+9            4        79    0.4556962    0.3775811 8.211500e-01
+6            5        31    0.2903226    0.5062972 1.047342e-01
+7            2        21    0.3333333    0.4500000 3.837063e-01
+13           4        30    0.4666667    0.3809524 8.547237e-01
+2            2        28    0.0000000    0.2727273 1.560966e-07
+4           19        29    0.5862069    0.4724292 1.349961e-01
+10           3        23    0.3043478    0.4527629 2.129720e-01
+   span_rna_alt_frac
+14         0.4405392
+12         0.4405392
+15         0.4405392
+18         0.4405392
+5          0.4405392
+19         0.4405392
+20         0.4405392
+1          0.4405392
+3          0.4405392
+16         0.4405392
+21         0.4405392
+8          0.4405392
+17         0.4405392
+11         0.4405392
+9          0.4405392
+6          0.4405392
+7          0.4405392
+13         0.4405392
+2          0.4405392
+4          0.4405392
+10         0.4405392
+                           start_mb end_mb repaired          gene            p
+ase_chr8_core.1                  49     69    FALSE        Galnt7 7.065212e-05
+ase_chr8_core.3                  49     69    FALSE RP23-383A10.9 7.065212e-05
+ase_chr8_core.4                  49     69    FALSE          Tll1 3.427653e-02
+ase_chr8_core.5                  49     69    FALSE           Cpe 1.424157e-02
+ase_chr8_core.7                  49     69    FALSE       Galntl6 9.775853e-03
+ase_chr8_core.8                  49     69    FALSE        Ints10 2.779061e-10
+ase_chr8_core.9                  49     69    FALSE        Sh3rf1 3.911355e-02
+ase_chr8_core_BED.1              49     69     TRUE        Galnt7 7.065212e-05
+ase_chr8_core_BED.3              49     69     TRUE RP23-383A10.9 7.065212e-05
+ase_chr8_core_BED.4              49     69     TRUE          Tll1 3.427653e-02
+ase_chr8_core_BED.5              49     69     TRUE           Cpe 1.424157e-02
+ase_chr8_core_BED.7              49     69     TRUE       Galntl6 9.775853e-03
+ase_chr8_core_BED.8              49     69     TRUE        Ints10 2.779061e-10
+ase_chr8_core_BED.9              49     69     TRUE        Sh3rf1 3.911355e-02
+ase_chr8_core_44_69.1            44     69    FALSE        Galnt7 3.107282e-05
+ase_chr8_core_44_69.2            44     69    FALSE         Gpm6a 3.504991e-02
+ase_chr8_core_44_69.3            44     69    FALSE RP23-383A10.9 3.107282e-05
+ase_chr8_core_44_69.6            44     69    FALSE           Cpe 1.355748e-03
+ase_chr8_core_44_69.8            44     69    FALSE        Sorbs2 1.560966e-07
+ase_chr8_core_44_69.10           44     69    FALSE       Galntl6 1.673986e-02
+ase_chr8_core_44_69.11           44     69    FALSE        Ints10 4.184718e-09
+ase_chr8_core_44_69.12           44     69    FALSE          Dctd 1.544242e-02
+ase_chr8_core_44_69.13           44     69    FALSE        Sh3rf1 2.408669e-02
+ase_chr8_core_44_69.19           44     69    FALSE      Sorbs2os 1.560966e-07
+ase_chr8_core_44_69_BED.1        44     69     TRUE        Galnt7 3.107282e-05
+ase_chr8_core_44_69_BED.2        44     69     TRUE         Gpm6a 3.504991e-02
+ase_chr8_core_44_69_BED.3        44     69     TRUE RP23-383A10.9 3.107282e-05
+ase_chr8_core_44_69_BED.6        44     69     TRUE           Cpe 1.355748e-03
+ase_chr8_core_44_69_BED.8        44     69     TRUE        Sorbs2 1.560966e-07
+ase_chr8_core_44_69_BED.10       44     69     TRUE       Galntl6 1.673986e-02
+ase_chr8_core_44_69_BED.11       44     69     TRUE        Ints10 4.184718e-09
+ase_chr8_core_44_69_BED.12       44     69     TRUE          Dctd 1.544242e-02
+ase_chr8_core_44_69_BED.13       44     69     TRUE        Sh3rf1 2.408669e-02
+ase_chr8_core_44_69_BED.19       44     69     TRUE      Sorbs2os 1.560966e-07
+                           nominal            q within_span
+ase_chr8_core.1               TRUE 3.061592e-04        TRUE
+ase_chr8_core.3               TRUE 3.061592e-04        TRUE
+ase_chr8_core.4               TRUE 7.263944e-02       FALSE
+ase_chr8_core.5               TRUE 3.702808e-02        TRUE
+ase_chr8_core.7               TRUE 3.177152e-02        TRUE
+ase_chr8_core.8               TRUE 3.612780e-09        TRUE
+ase_chr8_core.9               TRUE 7.263944e-02       FALSE
+ase_chr8_core_BED.1           TRUE 3.061592e-04        TRUE
+ase_chr8_core_BED.3           TRUE 3.061592e-04        TRUE
+ase_chr8_core_BED.4           TRUE 7.263944e-02       FALSE
+ase_chr8_core_BED.5           TRUE 3.702808e-02        TRUE
+ase_chr8_core_BED.7           TRUE 3.177152e-02        TRUE
+ase_chr8_core_BED.8           TRUE 3.612780e-09        TRUE
+ase_chr8_core_BED.9           TRUE 7.263944e-02       FALSE
+ase_chr8_core_44_69.1         TRUE 1.305059e-04        TRUE
+ase_chr8_core_44_69.2         TRUE 7.360482e-02       FALSE
+ase_chr8_core_44_69.3         TRUE 1.305059e-04        TRUE
+ase_chr8_core_44_69.6         TRUE 4.745117e-03        TRUE
+ase_chr8_core_44_69.8         TRUE 1.092676e-06        TRUE
+ase_chr8_core_44_69.10        TRUE 4.394213e-02        TRUE
+ase_chr8_core_44_69.11        TRUE 8.787907e-08        TRUE
+ase_chr8_core_44_69.12        TRUE 4.394213e-02        TRUE
+ase_chr8_core_44_69.13        TRUE 5.620227e-02       FALSE
+ase_chr8_core_44_69.19        TRUE 1.092676e-06        TRUE
+ase_chr8_core_44_69_BED.1     TRUE 1.305059e-04        TRUE
+ase_chr8_core_44_69_BED.2     TRUE 7.360482e-02       FALSE
+ase_chr8_core_44_69_BED.3     TRUE 1.305059e-04        TRUE
+ase_chr8_core_44_69_BED.6     TRUE 4.745117e-03        TRUE
+ase_chr8_core_44_69_BED.8     TRUE 1.092676e-06        TRUE
+ase_chr8_core_44_69_BED.10    TRUE 4.394213e-02        TRUE
+ase_chr8_core_44_69_BED.11    TRUE 8.787907e-08        TRUE
+ase_chr8_core_44_69_BED.12    TRUE 4.394213e-02        TRUE
+ase_chr8_core_44_69_BED.13    TRUE 5.620227e-02       FALSE
+ase_chr8_core_44_69_BED.19    TRUE 1.092676e-06        TRUE
+Saved 68 gene-by-span tests to 67_snp_blocks/alleles_from_candidates 
++ date -u
+Sun Dec 27 10:37:03 UTC 2026
++ Rscript 67_snp_blocks/section_67k9_predict_rna.R
+            gene donor_sites dna_alt_frac
+1          Gpm6a           1       0.3000
+2           Tll1          11       0.4207
+3            Cpe          12       0.4629
+4           Psd3          10       0.3217
+5         Ints10           3       0.2589
+6         Sh3rf1          13       0.4888
+7          Wdr17           8       0.3764
+8          Spcs3           4       0.3776
+9          Scrg1           4       0.3810
+10          Asb5           3       0.4528
+11         Gpm6a           1       0.3000
+12          Tll1          11       0.4207
+13      Trappc11           2       0.5165
+14           Cpe          12       0.4629
+15          Psd3          10       0.3217
+16         Stox2           1       0.5000
+17        Ints10           3       0.2589
+18          Dctd          14       0.5258
+19        Sh3rf1          13       0.4888
+20         Wdr17           8       0.3764
+21         Spcs3           4       0.3776
+22        Rwdd4a           5       0.5063
+23          Ing2           2       0.4500
+24         Scrg1           4       0.3810
+25 4930448N21Rik          18       0.4757
+26          Asb5           3       0.4528
+    gene start_mb
+165 Tll1       49
+                                                                                                 sites
+165 64029615,64086790,64086833,64107197,64107294,64107608,64107747,64152794,64160966,64174076,64205098
+    dna_ref dna_alt  fraction compatible rna_reads rna_alt
+165     241     175 0.4206731       TRUE       208      95
+            gene start_mb choices compatible required_sites observed_sites
+1          Gpm6a       49       1          1              1              1
+2           Tll1       49     364          1             11             11
+3            Cpe       49       1          1             12             12
+4           Psd3       49       1          1             10             10
+5         Ints10       49      20          3              1              3
+6         Sh3rf1       49       1          1             13             13
+7          Wdr17       49       1          1              8              8
+8          Spcs3       49       1          1              4              4
+9          Scrg1       49       1          1              4              4
+10          Asb5       49       1          1              3              3
+11         Gpm6a       44       1          1              1              1
+12          Tll1       44     364          1             11             11
+13      Trappc11       44       1          1              2              2
+14           Cpe       44       1          1             12             12
+15          Psd3       44       1          1             10             10
+16         Stox2       44       1          1              1              1
+17        Ints10       44      20          3              1              3
+18          Dctd       44       1          1             14             14
+19        Sh3rf1       44       1          1             13             13
+20         Wdr17       44       1          1              8              8
+21         Spcs3       44       1          1              4              4
+22        Rwdd4a       44       1          1              5              5
+23          Ing2       44       1          1              2              2
+24         Scrg1       44       1          1              4              4
+25 4930448N21Rik       44      19          1             18             18
+26          Asb5       44       1          1              3              3
+   low_reads high_reads low_alt high_alt
+1         39         39      24       24
+2        208        208      95       95
+3        666        666     335      335
+4        265        265     128      128
+5         74         81      20       44
+6         29         29      19       19
+7         41         41      24       24
+8         79         79      36       36
+9         30         30      14       14
+10        23         23       7        7
+11        39         39      24       24
+12       208        208      95       95
+13       124        124      53       53
+14       666        666     335      335
+15       265        265     128      128
+16        21         21       9        9
+17        74         81      20       44
+18        25         25       5        5
+19        29         29      19       19
+20        41         41      24       24
+21        79         79      36       36
+22        31         31       9        9
+23        21         21       7        7
+24        30         30      14       14
+25        29         29      17       17
+26        23         23       7        7
+24 unique DNA-compatible assignments of 26 saved to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:04 UTC 2026
++ Rscript 67_snp_blocks/section_67k10_selection_effect.R
+  start_mb end_mb donor_sites_panel rna_reads_panel rna_alt_panel
+1       44     69               322            1825           887
+2       49     69               226            1548           771
+  donor_sites_all rna_reads_all rna_alt_all extra_sites extra_reads extra_ALT
+1             367          2077         915          45         252        28
+2             265          1754         799          39         206        28
+  extra_fraction
+1      0.1111111
+2      0.1359223
+, , nominal_all = FALSE
+
+        nominal_panel
+start_mb FALSE TRUE <NA>
+    44      10    1    0
+    49       6    0    0
+    <NA>     0    0    0
+
+, , nominal_all = TRUE
+
+        nominal_panel
+start_mb FALSE TRUE <NA>
+    44       4    1    5
+    49       4    0    3
+    <NA>     0    0    0
+
+, , nominal_all = NA
+
+        nominal_panel
+start_mb FALSE TRUE <NA>
+    44       0    0    0
+    49       0    0    0
+    <NA>     0    0    0
+
+
+FALSE  TRUE 
+  348    19 
+    start_mb end_mb     pos0 ref alt dna_ref dna_alt dna_alt_frac rna_ref
+126       44     69 57651987   G   C      78      60    0.4347826      10
+128       44     69 57651987   G   C      78      60    0.4347826      10
+129       44     69 57652800   A   C       9       8    0.4705882       0
+130       44     69 57652800   A   C       9       8    0.4705882       0
+    rna_alt rna_reads masked_N genes   gene_symbol               gene_id strand
+126       4        14    FALSE     3        Galnt7 ENSMUSG00000031608.13      -
+128       4        14    FALSE     3 RP23-383A10.9  ENSMUSG00000110419.1      +
+129      28        28    FALSE     2        Galnt7 ENSMUSG00000031608.13      -
+130      28        28    FALSE     2 RP23-383A10.9  ENSMUSG00000110419.1      +
+            gene    carrier        low       high mutant_mean inside
+1         Galnt7  356.80141  323.11135  487.50045   246.82247   TRUE
+2  RP23-383A10.1  113.22468  110.81653  129.78934    62.16019   TRUE
+3          Gpm6a 4464.78404 2853.38428 4917.85854  4731.40047   TRUE
+4  RP23-383A10.9   60.50990   96.62554  142.96902    56.39295  FALSE
+5          Sap30   25.95138   21.43363   39.58313    12.14521   TRUE
+6   RP24-258B3.3  267.55742  134.63514  228.88307   265.77680  FALSE
+7  RP23-383A10.7   68.06263   58.13299   87.46676    41.72740   TRUE
+8  RP23-383A10.3   55.11108   34.90749   93.10129    37.93082   TRUE
+9           Tll1  395.37117  380.91417  496.46931   338.88599   TRUE
+10 RP23-238C13.3   37.41354   43.87207   60.04343    29.99437  FALSE
+11           Cpe 1603.99803 1388.70679 1644.23543  1800.53712   TRUE
+Saved the two span comparisons and the shared-site assignments to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:08 UTC 2026
++ Rscript 67_snp_blocks/section_67k11_observation_units.R
+Warning messages:
+1: package ‘GenomicAlignments’ was built under R version 4.4.3 
+2: package ‘matrixStats’ was built under R version 4.4.3 
+3: package ‘Rsamtools’ was built under R version 4.4.3 
+
+FALSE  TRUE 
+  348    19 
+             lib alignment             template second     pos0 base   alt
+1 RNAseqLateMut1    332512  SRR37101538.4547613   TRUE 44955223    A FALSE
+2 RNAseqLateMut1    332515  SRR37101538.7269652  FALSE 44955223    A FALSE
+3 RNAseqLateMut1    332517 SRR37101538.15347864  FALSE 44955223    A FALSE
+4 RNAseqLateMut1    340993 SRR37101538.10324172   TRUE 45736941    G FALSE
+5 RNAseqLateMut1    340994 SRR37101538.12542835   TRUE 45736941    G FALSE
+6 RNAseqLateMut1    340995 SRR37101538.18702286   TRUE 45736941    G FALSE
+  quality masked_N  cigar
+1      40    FALSE 1S100M
+2      40    FALSE 100M1S
+3      40    FALSE 100M1S
+4      40    FALSE   101M
+5      40    FALSE 1S100M
+6      40    FALSE 1S100M
+         observations alt alignments templates
+all              2077 915       1923      1840
+masked             16   0          1         1
+unmasked         2061 915       1922      1839
+Saved alignment and template support in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:22 UTC 2026
++ Rscript 67_snp_blocks/section_67k12_mask_and_depth.R
+
+FALSE  <NA> 
+  180     0 
+           gene start_mb     unit units reference alternate mixed count
+3 4930448N21Rik       44 template    19         7        12     0    19
+   fraction meets_depth
+3 0.6315789       FALSE
+    gene start_mb             unit units reference alternate mixed count
+10   Cpe       44 site_observation   666       331       335     0   666
+11   Cpe       44        alignment   659       327       332     0   659
+12   Cpe       44         template   657       325       332     0   657
+13   Cpe       49 site_observation   666       331       335     0   666
+14   Cpe       49        alignment   659       327       332     0   659
+15   Cpe       49         template   657       325       332     0   657
+16  Dctd       44 site_observation    25        20         5     0    25
+17  Dctd       44        alignment    23        18         5     0    23
+18  Dctd       44         template    21        16         5     0    21
+19 Gpm6a       44 site_observation    39        15        24     0    39
+20 Gpm6a       44        alignment    39        15        24     0    39
+21 Gpm6a       44         template    39        15        24     0    39
+22 Gpm6a       49 site_observation    39        15        24     0    39
+23 Gpm6a       49        alignment    39        15        24     0    39
+24 Gpm6a       49         template    39        15        24     0    39
+64  Tll1       44 site_observation   208       113        95     0   208
+65  Tll1       44        alignment   206       113        93     0   206
+66  Tll1       44         template   203       111        92     0   203
+67  Tll1       49 site_observation   208       113        95     0   208
+68  Tll1       49        alignment   206       113        93     0   206
+69  Tll1       49         template   203       111        92     0   203
+    fraction meets_depth
+10 0.5030030        TRUE
+11 0.5037936        TRUE
+12 0.5053272        TRUE
+13 0.5030030        TRUE
+14 0.5037936        TRUE
+15 0.5053272        TRUE
+16 0.2000000        TRUE
+17 0.2173913        TRUE
+18 0.2380952        TRUE
+19 0.6153846        TRUE
+20 0.6153846        TRUE
+21 0.6153846        TRUE
+22 0.6153846        TRUE
+23 0.6153846        TRUE
+24 0.6153846        TRUE
+64 0.4567308        TRUE
+65 0.4514563        TRUE
+66 0.4532020        TRUE
+67 0.4567308        TRUE
+68 0.4514563        TRUE
+69 0.4532020        TRUE
+, , nominal = FALSE
+
+        masked_ref_lost
+start_mb  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16
+      44 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14 14
+      49 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10 10
+
+, , nominal = TRUE
+
+        masked_ref_lost
+start_mb  0  1  2  3  4  5  6  7  8  9 10 11 12 13 14 15 16
+      44  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2  2
+      49  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+The range bounds possible losses and need not be attainable at every count. Saved in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:23 UTC 2026
++ Rscript 67_snp_blocks/section_67k13_span_bounds.R
+    start_mb end_mb     pos0 ref alt dna_ref dna_alt dna_alt_frac rna_ref
+103       49     69 57652800   A   C       9       8    0.4705882       0
+267       44     69 45736941   G   T       7       3    0.3000000      25
+470       44     69 57652800   A   C       9       8    0.4705882       0
+    rna_alt rna_reads in_unreported_gene excluded_by_gene
+103      28        28               TRUE             TRUE
+267       0        25               TRUE             TRUE
+470      28        28               TRUE             TRUE
+  start_mb assignment rna_reads rna_alt
+1       44   excluded       201      28
+2       49   excluded       176      28
+3       44   included      1797     887
+4       49   included      1528     771
+5       44    unknown        79       0
+6       49    unknown        50       0
+  start_mb      unit  n.1  n.2      p0.1      p0.2
+1       44 alignment 1733 1750 0.4857143 0.4904789
+2       49 alignment 1475 1492 0.4993298 0.5050847
+3       44  template 1669 1687 0.4902193 0.4955063
+4       49  template 1444 1462 0.5013680 0.5076177
+                    start_mb   gene      unit reads observed_alt      min_p
+44.Dctd.alignment         44   Dctd alignment    23            5 0.01093696
+44.Gpm6a.alignment        44  Gpm6a alignment    39           24 0.11154410
+49.Gpm6a.alignment        49  Gpm6a alignment    39           24 0.15332229
+44.Rwdd4a.alignment       44 Rwdd4a alignment    29            9 0.06278191
+44.Dctd.template          44   Dctd  template    21            5 0.02672914
+44.Gpm6a.template         44  Gpm6a  template    39           24 0.14881561
+49.Gpm6a.template         49  Gpm6a  template    39           24 0.19965659
+44.Rwdd4a.template        44 Rwdd4a  template    27            9 0.12248425
+                         max_p     min_q     max_q ever_nominal always_nominal
+44.Dctd.alignment   0.01133317 0.1749913 0.1813306         TRUE           TRUE
+44.Gpm6a.alignment  0.14887153 0.3705260 0.3792861        FALSE          FALSE
+49.Gpm6a.alignment  0.20049854 0.4208532 0.5168683        FALSE          FALSE
+44.Rwdd4a.alignment 0.06447766 0.3705260 0.3792861        FALSE          FALSE
+44.Dctd.template    0.02719855 0.3949786 0.4079783         TRUE           TRUE
+44.Gpm6a.template   0.15079412 0.3949786 0.4361945        FALSE          FALSE
+49.Gpm6a.template   0.20162706 0.4991415 0.5040676        FALSE          FALSE
+44.Rwdd4a.template  0.12400149 0.3949786 0.4361945        FALSE          FALSE
+Saved conditional ranges for 51 gene-by-span and unit comparisons in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:23 UTC 2026
++ /home/ubuntu/miniconda3/envs/cleave/bin/Rscript 67_snp_blocks/section_67l_dosage_image.R
+   chrom length first    mid marker
+1   chr1    196     0   98.0     NA
+2   chr2    183   196  287.5     NA
+3   chr3    160   379  459.0     NA
+4   chr4    157   539  617.5     NA
+5   chr5    152   696  772.0     NA
+6   chr6    150   848  923.0     NA
+7   chr7    146   998 1071.0     NA
+8   chr8    130  1144 1209.0  49.70
+9   chr9    125  1274 1336.5     NA
+10 chr10    131  1399 1464.5     NA
+11 chr11    122  1530 1591.0     NA
+12 chr12    121  1652 1712.5     NA
+13 chr13    121  1773 1833.5     NA
+14 chr14    125  1894 1956.5  31.25
+15 chr15    104  2019 2071.0     NA
+16 chr16     99  2123 2172.5     NA
+17 chr17     95  2222 2269.5     NA
+18 chr18     91  2317 2362.5     NA
+19 chr19     62  2408 2439.0     NA
+20  chrX    171  2470 2555.5     NA
+                 lib     assay genotype collection_date
+1 H2AK119ubLateCtrl1 H2AK119ub     ctrl      2023-09-27
+2 H2AK119ubLateCtrl2 H2AK119ub     ctrl      2024-01-03
+3 H2AK119ubLateCtrl3 H2AK119ub     ctrl      2024-07-25
+4 H2AK119ubLateCtrl4 H2AK119ub     ctrl      2024-07-25
+5 H2AK119ubLateCtrl5 H2AK119ub     ctrl      2025-05-14
+6 H2AK119ubLateCtrl6 H2AK119ub     ctrl      2025-05-14
+                       label row
+1 H2AK119ubLateCtrl1  (ctrl)   1
+2 H2AK119ubLateCtrl2  (ctrl)   2
+3 H2AK119ubLateCtrl3  (ctrl)   3
+4 H2AK119ubLateCtrl4  (ctrl)   4
+5 H2AK119ubLateCtrl5  (ctrl)   5
+6 H2AK119ubLateCtrl6  (ctrl)   6
+       
+present  FALSE   TRUE
+  FALSE      0  10268
+  TRUE  105835  47639
+Saved 163742 display cells in 67_snp_blocks/tables and dosage images in 67_snp_blocks/figures 
++ date -u
+Sun Dec 27 10:37:27 UTC 2026
++ Rscript 67_snp_blocks/section_67l2_ring_break.R
+            dose
+lib           0  1 <NA>
+  Ring1Bmut1 16  2    1
+  Ring1Bmut2 16  2    1
+  Ring1Bmut3 16  2    1
+  <NA>        0  0    0
+           lib mb chrom primary genotype inside_claim prose_dose shared_reads
+106 Ring1Bmut1 62  chr8    TRUE      mut         TRUE          0          176
+107 Ring1Bmut1 63  chr8    TRUE      mut         TRUE          0          157
+129 Ring1Bmut2 62  chr8    TRUE      mut         TRUE          0           93
+130 Ring1Bmut2 63  chr8    TRUE      mut         TRUE          0          126
+152 Ring1Bmut3 62  chr8    TRUE      mut         TRUE          0          158
+153 Ring1Bmut3 63  chr8    TRUE      mut         TRUE          0          133
+    dose disagrees   a  nn    nq     ratio decision
+106    1      TRUE 231 568 384.3 1.2021858  carrier
+107    1      TRUE 248 476 301.6 1.6445623  carrier
+129    1      TRUE  57 260 182.2 0.6256861  carrier
+130    1      TRUE 141 314 195.1 1.4454126  carrier
+152    1      TRUE  61 258 176.9 0.6896552  carrier
+153    1      TRUE  96 231 144.7 1.3268832  carrier
+   chrom mb cohort measured_mut carrier_mut measured_ctrl carrier_ctrl
+1   chr8 49 August            3           3             3            0
+2   chr8 49    all            4           4             4            0
+3   chr8 50 August            3           0             3            0
+4   chr8 50    all            4           1             4            0
+25  chr8 61 August            3           0             3            0
+26  chr8 61    all            4           1             4            0
+27  chr8 62 August            3           3             3            0
+28  chr8 62    all            4           4             4            0
+29  chr8 63 August            3           3             3            0
+30  chr8 63    all            4           4             4            0
+31  chr8 64 August            3           0             3            0
+32  chr8 64    all            4           1             4            0
+41  chr8 69 August            3           3             3            0
+42  chr8 69    all            4           4             4            1
+   perfect_separation animal_mut tested_mut animal_ctrl tested_ctrl
+1                TRUE         17         18           1          14
+2                TRUE         17         18           1          14
+3               FALSE         17         21           1          22
+4               FALSE         17         21           1          22
+25              FALSE         22         25           1          25
+26              FALSE         22         25           1          25
+27               TRUE         19         19           5          21
+28               TRUE         19         19           5          21
+29               TRUE         20         21           5          24
+30               TRUE         20         21           5          24
+31              FALSE         21         25           1          25
+32              FALSE         21         25           1          25
+41               TRUE         25         25          11          25
+42              FALSE         25         25          11          25
+                              control_carriers     fisher_p  adjusted_p
+1                                          A19 5.366587e-07 0.000999001
+2                                          A19 5.366587e-07 0.000999001
+3                                          A19 2.306450e-07 0.000999001
+4                                          A19 2.306450e-07 0.000999001
+25                                         A19 1.069942e-09 0.000999001
+26                                         A19 1.069942e-09 0.000999001
+27                         A02,A03,A19,A20,A37 3.391772e-07 0.000999001
+28                         A02,A03,A19,A20,A37 3.391772e-07 0.000999001
+29                         A02,A03,A19,A20,A37 4.023353e-07 0.000999001
+30                         A02,A03,A19,A20,A37 4.023353e-07 0.000999001
+31                                         A19 7.178606e-09 0.000999001
+32                                         A19 7.178606e-09 0.000999001
+41 A02,A03,A04,A19,A20,A29,A30,A31,A32,A37,A50 9.505615e-06 0.000999001
+42 A02,A03,A04,A19,A20,A29,A30,A31,A32,A37,A50 9.505615e-06 0.000999001
+  chrom mb lab_sites lab_significant dna_screen dna_selected
+1  chr8 62         0               0          0            0
+2  chr8 63         0               0          0            0
+6 measured library-window exceptions in 2 Mb. Results saved in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:28 UTC 2026
++ Rscript 67_snp_blocks/section_67l3_focus_regions.R
+                 measured
+assay             FALSE TRUE
+  ATAC               12    0
+  DevWT_H2AK119ub     4    0
+  H2AK119ub           0   12
+  H3K27ac             2    0
+  H3K27me1            0    8
+  H3K27me3            2    0
+  RING1B              8    0
+  RNA                14    0
+                  lib     assay genotype       date  sex cre_pairs_spike
+3  H2AK119ubLateCtrl3 H2AK119ub     ctrl 2024-07-25 male             230
+31           ATACmut1      ATAC      mut 2025-03-10 male              NA
+38         Ring1Bmut1    RING1B      mut       <NA> <NA>              NA
+50    RNAseqLateCtrl6       RNA     ctrl 2024-07-25 male              NA
+   chr8_30_43_mean_dose chr8_30_43_hom_windows chr8_30_43_windows
+3             0.8461538                      0                 13
+31            0.3076923                      0                 13
+38            1.0769231                      2                 13
+50            0.9166667                      0                 12
+   chr8_49_creins_mean_dose chr8_49_creins_hom_windows chr8_49_creins_windows
+3                         1                          0                      1
+31                        0                          0                      1
+38                        1                          0                      1
+50                        1                          0                      1
+   chr8_64_72_mean_dose chr8_64_72_hom_windows chr8_64_72_windows
+3                 1.000                      0                  7
+31                0.500                      0                  8
+38                0.375                      0                  8
+50                1.000                      0                  8
+   chr14_31_bap1_mean_dose chr14_31_bap1_hom_windows chr14_31_bap1_windows
+3                       NA                         0                     0
+31                      NA                         0                     0
+38                      NA                         0                     0
+50                      NA                         0                     0
+   chr14_26_36_mean_dose chr14_26_36_hom_windows chr14_26_36_windows
+3                      0                       0                   4
+31                     0                       0                   5
+38                     0                       0                   5
+50                     0                       0                   5
+                   cross_genotype
+metadata_compatible FALSE
+              FALSE     1
+              TRUE     10
+   mb carriers missing
+1  49       17       7
+2  50       17       4
+3  51       13       8
+4  52        0      24
+5  53        8      13
+6  54       20       1
+7  55       13       8
+8  56       21       0
+9  57       22       0
+10 58       19       2
+11 59       16       5
+12 60       21       0
+13 61       22       0
+14 62       19       6
+15 63       20       4
+16 64       21       0
+17 65       16       4
+18 66       19       1
+19 67       13       8
+20 68       20       0
+                                                  noncarriers
+1                                                    ATACmut1
+2                   ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+3                   ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+4                                                    ATACmut1
+5                   ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+6                   ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+7                   ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+8                   ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+9                            Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+10                  ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+11                  ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+12                  ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+13                           Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+14                                                           
+15                                           H3K27me1LateMut4
+16          H3K27me1LateMut4;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+17 ATACmut1;H3K27me1LateMut4;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+18 ATACmut1;H3K27me1LateMut4;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+19                  ATACmut1;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+20 ATACmut1;H3K27me1LateMut4;Ring1Bmut1;Ring1Bmut2;Ring1Bmut3
+Saved 310 library-region measurements in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:28 UTC 2026
++ Rscript 67_snp_blocks/section_67l4_gene_families.R
+       retain
+family  FALSE TRUE
+  Esp       0   16
+  Hox       0   39
+  Mup       2   20
+  Olfr     35 1102
+  Scgb      5   29
+  Skint     4    7
+  Vmn1r    10  219
+  Vmn2r    15  107
+      family chrom  mb n_genes frac_colony_libs_nonB6 libs_scored
+13457    Hox chr11  96      10                      0          54
+17236    Hox chr15 102       8                      0          57
+17244    Hox chr15 103       1                      0          53
+1485     Hox  chr2  74       9                      0          55
+7270     Hox  chr6  52      11                      0          47
+      family chrom  mb n_genes frac_colony_libs_nonB6 libs_scored
+6775   Vmn1r  chr6  57      19                    NaN           0
+6787   Vmn1r  chr6  58       6                    NaN           0
+6803   Vmn1r  chr6  66       8                    NaN           0
+7739   Vmn1r  chr7  11       5                    NaN           0
+7838   Vmn1r  chr7  21      19                    NaN           0
+7845   Vmn1r  chr7  22      22                    NaN           0
+12154  Vmn2r chr10  79       4                    NaN           0
+12920  Vmn2r chr10 130       4                    NaN           0
+7014   Vmn2r  chr6 123       7                    NaN           0
+8705   Vmn2r  chr7   9       7                    NaN           0
+8023   Vmn2r  chr7  42       5                    NaN           0
+12400   Olfr chr10 129      51                    NaN           0
+12423   Olfr chr10 130       8                    NaN           0
+13077   Olfr chr11  51       3                    NaN           0
+17760   Olfr chr16  19       8                    NaN           0
+20039   Olfr chr19  13      34                    NaN           0
+6700    Olfr  chr6  42      13                    NaN           0
+8384    Olfr  chr7 108      34                    NaN           0
+8558    Olfr  chr7 140      19                    NaN           0
+10762   Olfr  chr9  18       6                    NaN           0
+10766   Olfr  chr9  19      21                    NaN           0
+     family chrom  mb n_genes frac_colony_libs_nonB6 libs_scored p_carrier
+6280  Vmn2r  chr5 108       3             0.22413793          58    0.5202
+5673  Vmn2r  chr5 109       7             0.20833333          48    0.2806
+8211  Vmn2r  chr7  85       8             0.52272727          44    0.2271
+8218  Vmn2r  chr7  86       5             0.42857143          35    0.1756
+8212   Olfr  chr7  86      15             0.42857143          35    0.1756
+8287   Olfr  chr7 102      33             0.50000000          58    0.5721
+8304   Olfr  chr7 103      53             0.49090909          55    0.5639
+8333   Olfr  chr7 104      27             0.48648649          37    0.7395
+8349   Olfr  chr7 105      16             0.51282051          39    0.7524
+8365   Olfr  chr7 106      20             0.46808511          47    0.1292
+8369   Olfr  chr7 107      14             0.50000000          58    0.5721
+4844    Mup  chr4  62       3             0.01818182          55    1.0000
+     mut_carriers n_mut ctrl_carriers n_ctrl
+6280            5    25             8     25
+5673            3    22             7     22
+8211            9    21            14     22
+8218            5    17            10     18
+8212            5    17            10     18
+8287           11    25            14     25
+8304           10    24            13     24
+8333            8    18             9     17
+8349            9    19            11     20
+8365            7    21            13     22
+8369           11    25            14     25
+4844            1    24             0     23
+Saved 116 family-window comparisons in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:29 UTC 2026
++ Rscript 67_snp_blocks/section_67l6_extent.R
+        lib nonB6_mb hom_mb measured_mb depth assay
+1 ATACctrl1       84     19        1923  full  ATAC
+2 ATACctrl2      108      1        1895  full  ATAC
+3 ATACctrl3       88      1        1885  full  ATAC
+4 ATACctrl4       47      4        1871  full  ATAC
+5 ATACctrl5       49     20        1866  full  ATAC
+6 ATACctrl6       47      0        1864  full  ATAC
+              group  n median_nonB6 min max median_hom median_measured
+1 full-depth colony 34           69  42 122        3.5          1866.0
+2             DevWT  4          142 131 182       68.5          1910.5
+3 subsampled colony 24           76  20 172        4.0          1535.5
+           version         donor blocks
+1  rounded_windows         CBA_J    100
+6  rounded_windows        FVB_NJ     89
+2  rounded_windows        DBA_2J     73
+7  rounded_windows   129S1_SvImJ     73
+5  rounded_windows    NOD_ShiLtJ     68
+3  rounded_windows       BALB_cJ     62
+4  rounded_windows         AKR_J     56
+11 rounded_windows       C3H_HeJ     47
+8  rounded_windows  129P2_OlaHsd     36
+16 rounded_windows           A_J     23
+10 rounded_windows  129S5SvEvBrd     21
+13 rounded_windows BALB_cJ/AKR_J     11
+                        version blocks libraries windows median_main_share
+rounded_windows rounded_windows    699        62       4            0.6029
+released_blocks released_blocks    699        62       4            0.6029
+                              version state blocks prob     alt        off
+rounded_windows hom.1 rounded_windows   hom     88  0.1 0.78138 0.00063606
+rounded_windows hom.2 rounded_windows   hom     88  0.5 0.97375 0.00450200
+rounded_windows hom.3 rounded_windows   hom     88  0.9 0.99863 0.07926400
+rounded_windows het.1 rounded_windows   het    397  0.1 0.29142 0.00041060
+rounded_windows het.2 rounded_windows   het    397  0.5 0.41410 0.00435900
+rounded_windows het.3 rounded_windows   het    397  0.9 0.48384 0.02472200
+released_blocks hom.1 released_blocks   hom     88  0.1 0.78138 0.00063603
+released_blocks hom.2 released_blocks   hom     88  0.5 0.97370 0.00450200
+released_blocks hom.3 released_blocks   hom     88  0.9 0.99863 0.07927800
+released_blocks het.1 released_blocks   het    397  0.1 0.29142 0.00041060
+released_blocks het.2 released_blocks   het    397  0.5 0.41410 0.00435900
+released_blocks het.3 released_blocks   het    397  0.9 0.48384 0.02471200
+Saved genome extent and donor comparisons in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:29 UTC 2026
++ Rscript 67_snp_blocks/section_67l7_carrier_cases.R
+          lib1       lib2 joint_confident_windows nonB6_either dose_discordant
+120 Ring1Bmut2 Ring1Bmut3                    1749          100              48
+145 Ring1Bmut1 Ring1Bmut3                    1780           62              31
+646 Ring1Bmut1 Ring1Bmut2                    1748          106              78
+    disc_frac_of_nonB6
+120          0.4800000
+145          0.5000000
+646          0.7358491
+   animal                                             libraries n_libraries
+18    A18 H2AK119ubLateCtrl2,H3K27acLateCtrl1,H3K27me3LateCtrl1           3
+19    A19                    H2AK119ubLateCtrl3,RNAseqLateCtrl6           2
+20    A20                    H2AK119ubLateCtrl4,RNAseqLateCtrl7           2
+24    A24    H2AK119ubLateMut2,H3K27acLateMut1,H3K27me3LateMut1           3
+25    A25                      H2AK119ubLateMut3,RNAseqLateMut6           2
+26    A26                      H2AK119ubLateMut4,RNAseqLateMut7           2
+   genotype                     assays collection_dates sexes nonB6_windows
+18     ctrl H2AK119ub,H3K27ac,H3K27me3       2024-01-03  male           104
+19     ctrl              H2AK119ub,RNA       2024-07-25  male            80
+20     ctrl              H2AK119ub,RNA       2024-07-25  male            65
+24      mut H2AK119ub,H3K27ac,H3K27me3       2024-01-03  male            82
+25      mut              H2AK119ub,RNA       2024-07-25  male            79
+26      mut              H2AK119ub,RNA       2024-07-25  male            72
+      chrom mb                  case mut_carriers n_mut ctrl_carriers n_ctrl
+mut    chr8 57           as measured           22    25             1     25
+mut1   chr8 49           as measured           17    18             1     14
+mut2   chr8 34           as measured           24    25            11     25
+mut3   chr8 35           as measured           24    25            11     25
+mut4   chr8 36           as measured           24    25            11     25
+mut5   chr8 69           as measured           25    25            11     25
+mut6   chr8 61           as measured           22    25             1     25
+mut7   chr8 64           as measured           21    25             1     25
+mut8   chr8 57     one August mutant           22    23             1     25
+mut9   chr8 57 mixture as noncarrier           21    25             1     25
+mut11  chr8 61 mixture as noncarrier           21    25             1     25
+mut21  chr8 64 mixture as noncarrier           20    25             1     25
+                 p
+mut   1.069942e-09
+mut1  5.366587e-07
+mut2  1.019213e-04
+mut3  1.019213e-04
+mut4  1.019213e-04
+mut5  9.505615e-06
+mut6  1.069942e-09
+mut7  7.178606e-09
+mut8  2.829668e-11
+mut9  7.178606e-09
+mut11 7.178606e-09
+mut21 3.983220e-08
+Each row is a separate nominal comparison. The 67i scan keeps all original calls. Saved in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:29 UTC 2026
++ Rscript 67_snp_blocks/section_67m2_flanking_alleles.R
+      pos1 ref_base  A C  G  T alternate_seen
+1 28413905        A 10 8  0  0              C
+2 34492342        A  0 0  0  3              T
+3 29620450        C  0 1  0  6              T
+4 30407439        C  0 9  0 16              T
+5 34425557        C  0 2  0 17              T
+6 27439674        G  0 0 49  0               
+7 36928300        T 20 0  0  4              A
+       pos1       genotype non_reference ref
+1  27439674           ctrl             0  27
+2  28413905           ctrl             4   1
+3  29620450           ctrl             5   1
+4  30407439           ctrl             8   0
+5  34425557           ctrl             9   0
+6  34492342           ctrl             0   0
+7  36928300           ctrl            11   1
+8  27439674            mut             0  21
+9  28413905            mut             3   0
+10 29620450            mut             1   0
+11 30407439            mut             8   0
+12 34425557            mut             8   0
+13 34492342            mut             3   0
+14 36928300            mut             6   0
+15 27439674 wt_development             0   1
+16 28413905 wt_development             1   9
+17 29620450 wt_development             0   0
+18 30407439 wt_development             0   9
+19 34425557 wt_development             0   2
+20 34492342 wt_development             0   0
+21 36928300 wt_development             3   3
+          method       genotype non_reference ref total all_nonref libraries
+1 alignment keys           ctrl            26   2    28         12        14
+2        mpileup           ctrl            39   2    41         12        14
+3 alignment keys            mut            23   0    23         17        17
+4        mpileup            mut            33   0    33         17        17
+5 alignment keys wt_development             1  20    21          1         4
+6        mpileup wt_development             2  23    25          1         4
+           method genotype                lib non_reference ref all_nonref
+27 alignment keys     ctrl H2AK119ubLateCtrl2             0   1      FALSE
+28        mpileup     ctrl H2AK119ubLateCtrl2             0   1      FALSE
+59 alignment keys     ctrl    RNAseqLateCtrl6             0   1      FALSE
+60        mpileup     ctrl    RNAseqLateCtrl6             0   1      FALSE
+   total
+27     1
+28     1
+59     1
+60     1
+                
+                 FALSE TRUE
+  ctrl              20    9
+  mut               19   10
+  wt_development     4    0
+Saved the seven-position evidence and both five-position comparisons in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:30 UTC 2026
++ Rscript 67_snp_blocks/section_67m3_background.R
+        lib       a   n max_error  alt_frac       low      high genotype
+1 ATACctrl1 512.471 920    0.0385 0.5570337 0.5569918 0.5570755     ctrl
+2 ATACctrl2 335.370 694    0.0240 0.4832421 0.4832075 0.4832767     ctrl
+3 ATACctrl3 302.330 532    0.0200 0.5682895 0.5682519 0.5683271     ctrl
+4 ATACctrl4 200.397 368    0.0165 0.5445571 0.5445122 0.5446019     ctrl
+5 ATACctrl5 196.910 337    0.0205 0.5843027 0.5842418 0.5843635     ctrl
+6 ATACctrl6 177.480 332    0.0215 0.5345783 0.5345136 0.5346431     ctrl
+                                         version       genotype libraries
+released_library.ctrl           released_library           ctrl        29
+released_library.mut            released_library            mut        29
+released_library.wt_development released_library wt_development         4
+rounded_bins.ctrl                   rounded_bins           ctrl        29
+rounded_bins.mut                    rounded_bins            mut        29
+rounded_bins.wt_development         rounded_bins wt_development         4
+                                     mean    minimum   maximum
+released_library.ctrl           0.5433862 0.33330000 0.6757000
+released_library.mut            0.5082621 0.25000000 0.6449000
+released_library.wt_development 0.1212650 0.08076000 0.1449000
+rounded_bins.ctrl               0.5433866 0.33333333 0.6756757
+rounded_bins.mut                0.5082550 0.25000000 0.6448521
+rounded_bins.wt_development     0.1212632 0.08076286 0.1448664
+                          version n_mut n_ctrl statistic          p
+released_library released_library    29     29       296 0.05380657
+rounded_bins         rounded_bins    29     29       296 0.05380657
+   chrom genotype       a   n  fraction
+2  chr10     ctrl 176.667 492 0.3590793
+26 chr14      mut 399.693 504 0.7930417
+        genotype      a   n  fraction
+1           ctrl 59.000  88 0.6704545
+2            mut 37.704 105 0.3590857
+3 wt_development  0.000  40 0.0000000
+Saved pooled and library-level B6N comparisons to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:30 UTC 2026
++ Rscript 67_snp_blocks/section_67m4_bap1_power.R
+                  lib genotype sites_with_reads reads alt_reads
+23  H3K27me3LateCtrl1     ctrl               27    28         0
+24   H3K27me3LateMut1      mut               29    29         0
+1  H2AK119ubLateCtrl1     ctrl               42    43         0
+7   H2AK119ubLateMut1      mut               43    46         0
+15  H3K27me1LateCtrl1     ctrl               44    48         0
+   shared_site_reads_w30_31 dose_w30_31 measured carriers
+23                       19     0.0,nan        1        0
+24                       16     0.0,nan        1        0
+1                        61     0.0,nan        1        0
+7                        68     0.0,nan        1        0
+15                       92     0.0,nan        1        0
+   
+     0
+  1 62
+                   method libraries       min_library minimum median
+deduplicated deduplicated        62 H3K27me3LateCtrl1      28  642.5
+pileup             pileup        62  H3K27me3LateMut1      29 1002.0
+             non_reference reads     fraction
+deduplicated            12 38435 0.0003122154
+pileup                  11 52218 0.0002106553
+            group  n          low        high    low_oth   high_oth
+ATACmut1 ATACmut1  1 0.0023098169 0.002309817 0.00071760 0.00071760
+me1           me1  8 0.0085192517 0.028283903 0.00012766 0.00034156
+other       other 53 0.0002023259 0.001384358 0.00017881 0.00082561
+         max_depth_change
+ATACmut1     3.793200e-06
+me1          2.523363e-04
+other        3.487591e-05
+Raw site-level support requires all of 67d/f. Library-level comparisons saved in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:31 UTC 2026
++ Rscript 67_snp_blocks/section_67m5_local_resolution.R
+   mb contains_exon libraries all_depth   all_alt shared_depth measured b6
+1  26         FALSE        62      5365   3.96038         5119       50 50
+2  27         FALSE        62     51998  32.11480        50767       62 62
+3  28         FALSE        62     43480  26.55560        41740       62 62
+4  29         FALSE        62     50780  47.43480        49783       62 62
+5  30         FALSE        62     51843  39.80920        50593       62 62
+6  31          TRUE        62     30678  11.28570            0        0  0
+7  32         FALSE        62     42152   9.83330            0        0  0
+8  33         FALSE        62    207376  54.48300            0        0  0
+9  34         FALSE        62    190234  51.00800            0        0  0
+10 35         FALSE        62     97401  39.00000            0        0  0
+11 36         FALSE        62     94586 106.01400            0        0  0
+   non_b6
+1       0
+2       0
+3       0
+4       0
+5       0
+6       0
+7       0
+8       0
+9       0
+10      0
+11      0
+           sample condition age_days  sex floxed_exons_depth other_exons_depth
+5 RNAseqLateCtrl6      ctrl       50 male           12.44266          13.80603
+  floxed_vs_other_depth junction_5_to_13_unique_BAM_reads
+5             0.9012484                                 0
+  junction_5_to_13_distinct_BAM_fragments animal                 ub cre_pairs
+5                                       0    A19 H2AK119ubLateCtrl3       230
+  nearby_REF nearby_nonREF              group
+5          1             0 linked Cre control
+                                group libraries       low      high junctions
+linked Cre control linked Cre control         1 0.9012484 0.9012484         0
+mutant                         mutant         7 0.3177618 0.6445706        36
+other control           other control         6 1.0312765 1.6020109         0
+                   unique_fragments
+linked Cre control                0
+mutant                           33
+other control                     0
+Saved locus resolution and cross-assay sample summaries in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:37:32 UTC 2026
++ Rscript 67_snp_blocks/section_67q_genome_calls.R
+
+ ambiguous         B6    carrier unmeasured 
+      1197      88741       4417      23129 
+      chrom mb a nn nq        lib                   r      call animal genotype
+71205 chr13 22 8 56 40 Ring1Bmut1 0.39999999999999997 ambiguous    A51      mut
+                    ratio alternative
+71205 0.40000000000000002     carrier
+Saved 117484 original and alternate assignments to 67_snp_blocks/genome 
++ date -u
+Sun Dec 27 10:37:35 UTC 2026
++ Rscript 67_snp_blocks/section_67q2_genetic_distance.R
+                lib1            lib2 joint carrier_either discordant
+1 H2AK119ubLateCtrl3 RNAseqLateCtrl6  1157             49          5
+   animal               lib1              lib2 joint carrier_either discordant
+1     A18 H2AK119ubLateCtrl2  H3K27acLateCtrl1  1024             60          2
+2     A18 H2AK119ubLateCtrl2 H3K27me3LateCtrl1  1143             61          0
+3     A18   H3K27acLateCtrl1 H3K27me3LateCtrl1   882             47          0
+4     A19 H2AK119ubLateCtrl3   RNAseqLateCtrl6  1157             49          5
+5     A20 H2AK119ubLateCtrl4   RNAseqLateCtrl7  1154             46          3
+6     A24  H2AK119ubLateMut2   H3K27acLateMut1   961             37          0
+7     A24  H2AK119ubLateMut2  H3K27me3LateMut1  1109             48          2
+8     A24    H3K27acLateMut1  H3K27me3LateMut1   895             35          2
+9     A25  H2AK119ubLateMut3    RNAseqLateMut6  1168             49          7
+10    A26  H2AK119ubLateMut4    RNAseqLateMut7  1154             44          3
+                   lib1              lib2 carrier_either discordant       frac
+1762    RNAseqLateCtrl6    RNAseqLateMut6             63          5 0.07936508
+1763    RNAseqLateCtrl6    RNAseqLateMut7             64          6 0.09375000
+951  H2AK119ubLateCtrl3 H2AK119ubLateMut3             51          5 0.09803922
+952  H2AK119ubLateCtrl3 H2AK119ubLateMut4             50          7 0.14000000
+      gt1 gt2
+1762 ctrl mut
+1763 ctrl mut
+951  ctrl mut
+952  ctrl mut
+historical 1891 eligible library comparisons saved to 67_snp_blocks/genome/historical 
+                lib1            lib2 joint carrier_either discordant
+1 H2AK119ubLateCtrl3 RNAseqLateCtrl6  1157             49          5
+   animal               lib1              lib2 joint carrier_either discordant
+1     A18 H2AK119ubLateCtrl2  H3K27acLateCtrl1  1024             60          2
+2     A18 H2AK119ubLateCtrl2 H3K27me3LateCtrl1  1143             61          0
+3     A18   H3K27acLateCtrl1 H3K27me3LateCtrl1   882             47          0
+4     A19 H2AK119ubLateCtrl3   RNAseqLateCtrl6  1157             49          5
+5     A20 H2AK119ubLateCtrl4   RNAseqLateCtrl7  1154             46          3
+6     A24  H2AK119ubLateMut2   H3K27acLateMut1   961             37          0
+7     A24  H2AK119ubLateMut2  H3K27me3LateMut1  1109             48          2
+8     A24    H3K27acLateMut1  H3K27me3LateMut1   895             35          2
+9     A25  H2AK119ubLateMut3    RNAseqLateMut6  1168             49          7
+10    A26  H2AK119ubLateMut4    RNAseqLateMut7  1154             44          3
+                   lib1              lib2 carrier_either discordant       frac
+1762    RNAseqLateCtrl6    RNAseqLateMut6             63          5 0.07936508
+1763    RNAseqLateCtrl6    RNAseqLateMut7             64          6 0.09375000
+951  H2AK119ubLateCtrl3 H2AK119ubLateMut3             51          5 0.09803922
+952  H2AK119ubLateCtrl3 H2AK119ubLateMut4             50          7 0.14000000
+      gt1 gt2
+1762 ctrl mut
+1763 ctrl mut
+951  ctrl mut
+952  ctrl mut
+ratio 1891 eligible library comparisons saved to 67_snp_blocks/genome/ratio 
++ date -u
+Sun Dec 27 10:37:41 UTC 2026
++ Rscript 67_snp_blocks/section_67q3_genome_scan.R
+       
+        ambiguous B6 carrier
+  FALSE         1 62       3
+  TRUE          0 35       1
+      
+status  0  1 <NA>
+  ctrl 23  1    1
+  mut   4 21    0
+  <NA>  0  0    0
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+3.402e-05 7.742e-03 1.678e-02 2.317e-02 3.444e-02 1.324e-01 
+       
+        FALSE TRUE <NA>
+  chr1    161    0   11
+  chr10    60    0    8
+  chr11    99    0    5
+  chr12    96    0    4
+  chr13    80    0    8
+  chr14    82    0    4
+  chr15    76    0    7
+  chr16    65    0    3
+  chr17    80    0    3
+  chr18    74    0    2
+  chr19    49    0    2
+  chr2    130    0    3
+  chr3    137    0    6
+  chr4    119    0   13
+  chr5    120    0    5
+  chr6     97    0   15
+  chr7    109    0    6
+  chr8     60   28    9
+  chr9    101    0    1
+     chrom  mb n_mut n_ctrl mut_carriers ctrl_carriers          p fwer_perm
+1306  chr4  58    25     25           22            15 0.05067104 0.9203980
+1705  chr7  94    15     18            3            10 0.07244200 0.9502488
+1307  chr4  59    25     25           19            12 0.07920689 0.9651741
+1501  chr5 140    14     14            3             8 0.12011187 0.9900498
+1695  chr7  84    24     21            8            12 0.13966340 1.0000000
+1700  chr7  89    25     25            8            14 0.15364730 1.0000000
+1696  chr7  85    21     18           11            14 0.17988957 1.0000000
+1503  chr5 142    19     21            4             9 0.18613963 1.0000000
+1447  chr5  79    10     11            0             3 0.21428571 1.0000000
+1482  chr5 118    25     25            5            10 0.21653422 1.0000000
+       
+        FALSE <NA>
+  FALSE  1823    0
+  <NA>      0  115
+historical 1823 tested windows saved in 67_snp_blocks/genome/historical 
+       
+        ambiguous B6 carrier
+  FALSE         1 62       3
+  TRUE          0 35       1
+      
+status  0  1 <NA>
+  ctrl 23  1    1
+  mut   4 21    0
+  <NA>  0  0    0
+     Min.   1st Qu.    Median      Mean   3rd Qu.      Max. 
+3.402e-05 7.742e-03 1.678e-02 2.317e-02 3.444e-02 1.324e-01 
+       
+        FALSE TRUE <NA>
+  chr1    161    0   11
+  chr10    60    0    8
+  chr11    99    0    5
+  chr12    96    0    4
+  chr13    80    0    8
+  chr14    82    0    4
+  chr15    76    0    7
+  chr16    65    0    3
+  chr17    80    0    3
+  chr18    74    0    2
+  chr19    49    0    2
+  chr2    130    0    3
+  chr3    137    0    6
+  chr4    119    0   13
+  chr5    120    0    5
+  chr6     97    0   15
+  chr7    109    0    6
+  chr8     60   28    9
+  chr9    101    0    1
+     chrom  mb n_mut n_ctrl mut_carriers ctrl_carriers          p fwer_perm
+1306  chr4  58    25     25           22            15 0.05067104 0.9203980
+1705  chr7  94    15     18            3            10 0.07244200 0.9502488
+1307  chr4  59    25     25           19            12 0.07920689 0.9651741
+1501  chr5 140    14     14            3             8 0.12011187 0.9900498
+1695  chr7  84    24     21            8            12 0.13966340 1.0000000
+1700  chr7  89    25     25            8            14 0.15364730 1.0000000
+1696  chr7  85    21     18           11            14 0.17988957 1.0000000
+1503  chr5 142    19     21            4             9 0.18613963 1.0000000
+1447  chr5  79    10     11            0             3 0.21428571 1.0000000
+1482  chr5 118    25     25            5            10 0.21653422 1.0000000
+       
+        FALSE <NA>
+  FALSE  1823    0
+  <NA>      0  115
+ratio 1823 tested windows saved in 67_snp_blocks/genome/ratio 
++ date -u
+Sun Dec 27 10:37:49 UTC 2026
++ Rscript 67_snp_blocks/section_67q4_measured_regions.R
+Error in file(file, "rt") : cannot open the connection
+Calls: subset -> read.delim -> read.table -> file
+In addition: Warning message:
+In file(file, "rt") :
+  cannot open file '67_snp_blocks/tables/cre_exclusions.tsv': No such file or directory
+Execution halted

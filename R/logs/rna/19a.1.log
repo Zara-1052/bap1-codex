@@ -1,0 +1,70 @@
+Sat Dec 26 11:59:59 UTC 2026
+Rscript 19_long_genes/section_19a_long_genes.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+[1] gid         panel       all_symbols
+<0 rows> (or 0-length row.names)
+           
+            antisense lincRNA processed_transcript protein_coding
+  both_down         0       0                    0              8
+  Brd               1       2                    0             77
+  Etv               2       2                    0             41
+  Etv_up            4       5                    4            127
+  opposite          0       0                    0              4
+  other            43     139                   44           2072
+           
+            sense_intronic sense_overlapping  TEC
+  both_down              0                 0    0
+  Brd                    0                 0    0
+  Etv                    0                 0    0
+  Etv_up                 1                 1    0
+  opposite               0                 0    0
+  other                  0                 3    3
+           
+            transcribed_processed_pseudogene transcribed_unprocessed_pseudogene
+  both_down                                0                                  0
+  Brd                                      0                                  0
+  Etv                                      0                                  0
+  Etv_up                                   0                                  0
+  opposite                                 0                                  0
+  other                                    2                                  2
+           
+            unitary_pseudogene unprocessed_pseudogene
+  both_down                  0                      0
+  Brd                        0                      0
+  Etv                        0                      0
+  Etv_up                     0                      0
+  opposite                   0                      0
+  other                      1                      6
+     name                gid panel length
+1 Gm38112 ENSMUSG00000102938   Brd   2942
+      panel                gid    name                 tx source_name
+1 brd4_loss ENSMUSG00000102938 Gm38112 ENSMUST00000193117       Ralyl
+  same_symbol chrom    start      end chrom_gene start_gene end_gene  width
+1       FALSE  chr3 13471681 14181972       chr3   13471654 13474596 710291
+  length common    fraction
+1   2942   2915 0.004103952
+19_long_genes/tables/gene_identity.tsv.gz 604 rows, 16 columns
+Warning message:
+In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr9
+  - in 'y': chrX
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+# A tibble: 6 × 7
+  panel         n early adult normal   cre artifact
+  <chr>     <int> <int> <int>  <int> <int>    <int>
+1 Brd          80    80    80     78     0       23
+2 Etv          45    44    41     45     0        7
+3 Etv_up      142   137   132    139     1       24
+4 both_down     8     8     8      8     0        2
+5 opposite      4     4     4      4     0        1
+6 other      2315  2114  2075   2221     9      495
+19_long_genes/tables/genes.tsv.gz 2594 rows, 51 columns
+P13 2538 genes with at least half covered
+adult 2538 genes with at least half covered
+19_long_genes/tables/pc1.tsv.gz 2594 rows, 15 columns
+There were 12 warnings (use warnings() to see them)
+Sat Dec 26 12:00:07 UTC 2026

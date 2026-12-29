@@ -1,0 +1,68 @@
+Tue Dec 29 01:58:52 UTC 2026
+Rscript 54_biochemical_review/section_54b09b_linked_controls.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            file n_match    group    n first_only other_only both neither
+1      dukatz_r1      10 strong_A 7865       4062        289 1434    2080
+2      dukatz_r2      10 strong_A 7942       3696        434 1634    2178
+3 dukatz_control      10 strong_A 7236         15         13    0    7208
+  discordant favored_percent         gap
+1       4351        93.35785 47.97202797
+2       4130        89.49153 41.07277764
+3         28        53.57143  0.02763958
+            file reads repeated      A      C      G      T unique_22mers
+1      dukatz_r1 38811        6 205495 222806 123378 224541         38808
+2      dukatz_r2 39116       22 207700 223681 123798 227141         39105
+3 dukatz_control 34820       38 182305 201670 112518 199907         34801
+  missing unmatched nominal_left nominal_right
+1      67        67        20943         20044
+2      68        65        19389         21401
+3      80        77           85            72
+            file flank reads left_C right_C published_C published_reads
+1      dukatz_r1    10 38811  19205   19140       19273           39109
+2      dukatz_r2    10 39116  17893   20426       20569           39395
+3 dukatz_control    10 34820     77      68          68           35037
+  denominator_change left_change right_change left_matches right_matches
+1               -298         -68         -133        FALSE         FALSE
+2               -279       -2676         -143        FALSE         FALSE
+3               -217           9            0        FALSE         FALSE
+Matching count and denominator on either side for 0 of 33 choices
+                
+                 both observed neither observed partner absent word absent
+  dukatz_control          3939                3             77          77
+  dukatz_r1               3962                0             67          67
+  dukatz_r2               3963                3             65          65
+            file     word
+1 dukatz_control AAGCGAGG
+2      dukatz_r1 AAGCGGGA
+3 dukatz_control AAGCGGGC
+4      dukatz_r1 ACGCGGCG
+5      dukatz_r1 AGACGAGG
+6 dukatz_control AGACGGAG
+           first         second       level   difference
+1      dukatz_r1      dukatz_r1 1.000000000  1.000000000
+2      dukatz_r2      dukatz_r1 0.969157900  0.980205614
+3 dukatz_control      dukatz_r1 0.005252858 -0.010313070
+4      dukatz_r1      dukatz_r2 0.969157900  0.980205614
+5      dukatz_r2      dukatz_r2 1.000000000  1.000000000
+6 dukatz_control      dukatz_r2 0.023436415 -0.003371995
+7      dukatz_r1 dukatz_control 0.005252858 -0.010313070
+8      dukatz_r2 dukatz_control 0.023436415 -0.003371995
+9 dukatz_control dukatz_control 1.000000000  1.000000000
+            file             scope  rows n_design_rows removed           D1
+1      dukatz_r1 no_repeated_22mer 38805         38805       6  3.911617261
+2      dukatz_r1          balanced 38103          3962     708  3.926922231
+3      dukatz_r2 no_repeated_22mer 39094         39094      22  3.578710119
+4      dukatz_r2          balanced 38409          3963     707  3.457907353
+5 dukatz_control no_repeated_22mer 34782         34782      38 -0.009652359
+6 dukatz_control          balanced 33948          3939     872  0.053641006
+  strong_A_gap_pp gap_change_pp
+1     47.97202797   0.000000000
+2     51.82731462   3.855286648
+3     41.06827916  -0.004498474
+4     46.29450950   5.221731865
+5      0.05535566   0.027716080
+6     -0.11713601  -0.144775587
+Saved 12288 assay-by-word records in 54_biochemical_review/tables 
+Tue Dec 29 01:58:56 UTC 2026
+status=0

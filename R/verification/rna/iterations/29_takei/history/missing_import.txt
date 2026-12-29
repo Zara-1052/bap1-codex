@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/rna/replay_29_takei.py", line 96, in <module>
+    try:first.main()
+        ^^^^^^^^^^^^
+  File "/data2/bap1-r/work/rna/panel29_piml5krz/prior_takei_association_first.py", line 132, in main
+    d=effects(supported(load_profile(v)))
+                        ^^^^^^^^^^^^^^^
+  File "/data2/bap1-r/work/rna/panel29_piml5krz/prior_takei_association_first.py", line 36, in load_profile
+    assert hash_file(src)==v.loc[v.path.map(lambda f:Path(f).name==src.name),field].item()
+           ^^^^^^^^^
+NameError: name 'hash_file' is not defined

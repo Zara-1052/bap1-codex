@@ -1,0 +1,69 @@
+Sun Dec 27 11:21:37 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36g3_timing.R
+58801bc91acfda7481c90c3c8048a5d8381b4692b77c086168a201f0f2d36850  36_architecture/section_36g3_timing.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    assay   time adult_assay  bins         r       rho
+   <char> <char>      <char> <int>     <num>     <num>
+1:     pc  early         hmc  1690 0.5119536 0.5584069
+2:     pc  adult         hmc  1690 0.6055756 0.5142862
+   target background without   with        Q2        gain        chr_lo
+   <char>     <char>  <char> <char>     <num>       <num>         <num>
+1:    hmc   no_other   adult   both 0.5029036 0.071838139  0.0489450404
+2:    hmc     static   adult   both 0.6476443 0.005804537  0.0002430202
+3:    hmc        P12   adult   both 0.7088289 0.005400726 -0.0001119179
+4:    hmc      adult   adult   both 0.7830973 0.006778336  0.0027713841
+5:    hmc   combined   adult   both 0.8342575 0.001110240 -0.0002627228
+        chr_hi n_better
+         <num>    <int>
+1: 0.099047615       18
+2: 0.011986838       14
+3: 0.010799265       15
+4: 0.011249689       17
+5: 0.002547132       13
+Saved 108 timing comparisons in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36g3_timing.R"
+	User time (seconds): 9.96
+	System time (seconds): 0.55
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 368484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 288941
+	Voluntary context switches: 1862
+	Involuntary context switches: 275
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:21:47 UTC 2026

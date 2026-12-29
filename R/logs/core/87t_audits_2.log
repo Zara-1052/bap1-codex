@@ -1,0 +1,313 @@
+Sun Dec 27 16:48:44 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_87t_audits.py
+4d2fc98a985de0b0e5c042cd0418d448b64aadb0e71f41a37b5b49bf47677746  verification/external/replay_87t_audits.py
+/data2/codex/research/reviews/opus_audit/astra_timing/code/count.py a6d2947e00098c7d1415e7594227d1cb4c2f6e22c4ecbc4b314b43d56db10eee
+Reproduced count attempt 1, observed order {('P12', 'ctrl'): 4, ('P12', 'mut'): 4, ('adult', 'ctrl'): 5, ('adult', 'mut'): 5}
+/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vestimate.py 5529bf2ae646f8ccfb79267a1f3a52d577616b898c8a23477692afe3aea5d191
+Reproduced vestimate attempt 1 AttributeError("'bool' object has no attribute 'astype'")
+/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vestimate.py 5529bf2ae646f8ccfb79267a1f3a52d577616b898c8a23477692afe3aea5d191
+2026-12-27T16:48:46Z start
+2026-12-27T16:48:46Z identity
+  panel  sites  missing_in_auditor  equal_values  total_values
+  frank  10510                   0        189180        189180
+history  18781                   0        338058        338058
+2026-12-27T16:48:46Z library totals equal to auditor: True
+2026-12-27T16:48:46Z library totals equal to Astra unique column: True
+2026-12-27T16:48:46Z frag_RoM separation (min mut - max ctrl, max mut - min ctrl) {'P12': (np.float64(0.127), np.float64(0.56)), 'adult': (np.float64(-0.847), np.float64(-0.124))}
+2026-12-27T16:48:46Z frag_MoL_p1 separation (min mut - max ctrl, max mut - min ctrl) {'P12': (np.float64(0.126), np.float64(0.52)), 'adult': (np.float64(-1.016), np.float64(-0.104))}
+2026-12-27T16:48:46Z track_RoM_zero separation (min mut - max ctrl, max mut - min ctrl) {'P12': (np.float64(0.123), np.float64(0.553)), 'adult': (np.float64(-0.832), np.float64(-0.125))}
+2026-12-27T16:48:46Z track_RoM_covered separation (min mut - max ctrl, max mut - min ctrl) {'P12': (np.float64(0.123), np.float64(0.553)), 'adult': (np.float64(-0.832), np.float64(-0.125))}
+2026-12-27T16:48:46Z frank
+                                      contrast  delta    se     df     lo     hi
+                       frag_RoM|collection|P12  0.355 0.069  5.000  0.177  0.533
+                     frag_RoM|collection|adult -0.518 0.071  6.000 -0.690 -0.345
+           frag_RoM|collection|adult_minus_P12 -0.873 0.099 10.941 -1.090 -0.655
+                            frag_RoM|welch|P12  0.355 0.070  5.990  0.184  0.526
+                          frag_RoM|welch|adult -0.518 0.094  5.829 -0.749 -0.286
+                frag_RoM|welch|adult_minus_P12 -0.873 0.117 10.835 -1.131 -0.614
+         frag_RoM|joint_pooled|adult_minus_P12 -0.873 0.100 11.000 -1.093 -0.652
+                    frag_MoL_p1|collection|P12  0.315 0.057  5.000  0.167  0.462
+                  frag_MoL_p1|collection|adult -0.513 0.066  6.000 -0.673 -0.352
+        frag_MoL_p1|collection|adult_minus_P12 -0.828 0.087 10.981 -1.020 -0.636
+                         frag_MoL_p1|welch|P12  0.315 0.064  5.955  0.158  0.472
+                       frag_MoL_p1|welch|adult -0.513 0.116  7.257 -0.785 -0.240
+             frag_MoL_p1|welch|adult_minus_P12 -0.828 0.133 11.094 -1.119 -0.536
+      frag_MoL_p1|joint_pooled|adult_minus_P12 -0.828 0.089 11.000 -1.024 -0.631
+                 track_RoM_zero|collection|P12  0.352 0.069  5.000  0.175  0.529
+               track_RoM_zero|collection|adult -0.508 0.069  6.000 -0.678 -0.339
+     track_RoM_zero|collection|adult_minus_P12 -0.861 0.098 10.922 -1.076 -0.646
+                      track_RoM_zero|welch|P12  0.352 0.068  6.000  0.186  0.518
+                    track_RoM_zero|welch|adult -0.508 0.092  5.376 -0.740 -0.277
+          track_RoM_zero|welch|adult_minus_P12 -0.861 0.114 10.137 -1.115 -0.607
+   track_RoM_zero|joint_pooled|adult_minus_P12 -0.861 0.099 11.000 -1.078 -0.643
+              track_RoM_covered|collection|P12  0.352 0.069  5.000  0.175  0.529
+            track_RoM_covered|collection|adult -0.508 0.069  6.000 -0.678 -0.339
+  track_RoM_covered|collection|adult_minus_P12 -0.861 0.098 10.922 -1.076 -0.646
+                   track_RoM_covered|welch|P12  0.352 0.068  6.000  0.186  0.518
+                 track_RoM_covered|welch|adult -0.508 0.092  5.376 -0.740 -0.277
+       track_RoM_covered|welch|adult_minus_P12 -0.861 0.114 10.137 -1.115 -0.607
+track_RoM_covered|joint_pooled|adult_minus_P12 -0.861 0.099 11.000 -1.078 -0.643
+2026-12-27T16:48:46Z kappa
+               series  ctrl_P12  ctrl_adult  eff_P12  eff_adult  kappa_P12  se_P12  kappa_adult  se_adult  kappa_diff  diff_se   z_lo   z_hi  satt_df   t_lo   t_hi  interaction  pred_common_mean_kappa  algebraic_gap
+             frag_RoM    -1.160       2.893    0.355     -0.518      0.306   0.052        0.179     0.031       0.127    0.061  0.008  0.247    8.586 -0.012  0.266       -0.873                  -0.983          0.110
+          frag_MoL_p1    -1.103       2.542    0.315     -0.513      0.285   0.050        0.202     0.043       0.084    0.066 -0.045  0.212   11.530 -0.060  0.227       -0.828                  -0.888          0.060
+       track_RoM_zero    -1.133       2.901    0.352     -0.508      0.311   0.051        0.175     0.031       0.136    0.060  0.018  0.253    8.655 -0.001  0.272       -0.861                  -0.981          0.120
+frag_RoM_farflank_sub    -1.892       3.558    0.413     -0.872      0.219   0.049        0.245     0.034      -0.026    0.060 -0.144  0.091   10.643 -0.159  0.106       -1.285                  -1.263         -0.022
+frag_local_enrichment    -1.085       0.765    0.129     -0.386      0.119   0.034        0.504     0.078      -0.386    0.085 -0.551 -0.220    7.426 -0.583 -0.188       -0.515                  -0.576          0.062
+2026-12-27T16:48:46Z kappa LOO range
+                         min    max
+series                             
+frag_MoL_p1            0.052  0.122
+frag_RoM               0.099  0.170
+frag_RoM_farflank_sub -0.057  0.011
+2026-12-27T16:48:46Z readable autosomal bp (lab masked reference): 1348436804 vs full length 2462745373
+2026-12-27T16:48:47Z sweep
+  lam  valid  bg_per_site_median  early_mean_min  kappa_P12  kappa_adult   diff  diff_se   t_lo  t_hi  eff_P12  eff_adult
+0.000   True               0.000           4.832      0.306        0.179  0.127    0.061 -0.012 0.266    0.355     -0.518
+0.025   True               0.199           4.685      0.306        0.180  0.126    0.061 -0.012 0.265    0.358     -0.526
+0.050   True               0.397           4.538      0.306        0.181  0.125    0.061 -0.013 0.263    0.360     -0.535
+0.075   True               0.596           4.390      0.305        0.182  0.124    0.061 -0.014 0.262    0.363     -0.544
+0.100   True               0.794           4.243      0.305        0.183  0.122    0.060 -0.015 0.260    0.366     -0.554
+0.125   True               0.993           4.096      0.305        0.184  0.121    0.060 -0.016 0.259    0.368     -0.564
+0.150   True               1.192           3.949      0.304        0.185  0.120    0.060 -0.017 0.257    0.371     -0.575
+0.175   True               1.390           3.801      0.304        0.186  0.118    0.060 -0.019 0.255    0.374     -0.586
+0.200   True               1.589           3.654      0.304        0.187  0.117    0.060 -0.020 0.253    0.377     -0.598
+0.225   True               1.788           3.507      0.304        0.189  0.115    0.060 -0.021 0.251    0.380     -0.611
+0.250   True               1.986           3.359      0.303        0.190  0.113    0.060 -0.023 0.250    0.383     -0.624
+0.275   True               2.185           3.212      0.303        0.192  0.111    0.060 -0.025 0.248    0.386     -0.639
+0.300   True               2.383           3.065      0.303        0.193  0.109    0.060 -0.027 0.245    0.389     -0.654
+0.325   True               2.582           2.918      0.302        0.195  0.107    0.060 -0.029 0.243    0.392     -0.670
+0.350   True               2.781           2.770      0.302        0.197  0.105    0.060 -0.031 0.241    0.395     -0.687
+0.375   True               2.979           2.623      0.302        0.199  0.103    0.060 -0.033 0.239    0.398     -0.706
+0.400   True               3.178           2.476      0.301        0.201  0.100    0.061 -0.036 0.236    0.402     -0.726
+0.425   True               3.376           2.328      0.301        0.204  0.097    0.061 -0.039 0.234    0.405     -0.748
+0.450   True               3.575           2.181      0.301        0.206  0.094    0.061 -0.042 0.231    0.408     -0.772
+0.475   True               3.774           2.034      0.300        0.209  0.091    0.062 -0.046 0.228    0.412     -0.798
+0.500   True               3.972           1.887      0.300        0.213  0.088    0.062 -0.050 0.225    0.416     -0.826
+0.525   True               4.171           1.739      0.300        0.216  0.084    0.063 -0.055 0.222    0.419     -0.858
+0.550   True               4.370           1.592      0.300        0.220  0.079    0.063 -0.060 0.219    0.423     -0.893
+0.575   True               4.568           1.445      0.299        0.225  0.074    0.064 -0.066 0.215    0.427     -0.932
+0.600   True               4.767           1.297      0.299        0.230  0.069    0.065 -0.073 0.212    0.431     -0.976
+0.625   True               4.965           1.150      0.299        0.236  0.063    0.066 -0.082 0.208    0.435     -1.027
+0.650   True               5.164           1.003      0.298        0.242  0.056    0.068 -0.091 0.203    0.439     -1.085
+0.675   True               5.363           0.855      0.298        0.250  0.048    0.069 -0.103 0.199    0.443     -1.154
+0.700   True               5.561           0.708      0.298        0.259  0.038    0.072 -0.117 0.194    0.447     -1.237
+0.725   True               5.760           0.561      0.297        0.271  0.027    0.074 -0.135 0.188    0.451     -1.340
+0.750   True               5.958           0.414      0.297        0.285  0.012    0.078 -0.158 0.182    0.456     -1.474
+0.775   True               6.157           0.266      0.297        0.305 -0.008    0.084 -0.192 0.176    0.460     -1.661
+0.800   True               6.356           0.119      0.296        0.337 -0.041    0.094 -0.253 0.171    0.465     -1.975
+0.825  False                 NaN          -0.028        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+0.850  False                 NaN          -0.176        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+0.875  False                 NaN          -0.323        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+0.900  False                 NaN          -0.470        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+0.925  False                 NaN          -0.617        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+0.950  False                 NaN          -0.765        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+0.975  False                 NaN          -0.912        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+1.000  False                 NaN          -1.059        NaN          NaN    NaN      NaN    NaN   NaN      NaN        NaN
+2026-12-27T16:48:47Z far-flank per 1001 bp / readable-territory uniform expectation, per library: {'H3K27acEarlyCtrl1': np.float64(1.15), 'H3K27acEarlyCtrl2': np.float64(1.16), 'H3K27acEarlyCtrl3': np.float64(1.27), 'H3K27acEarlyCtrl4': np.float64(1.29), 'H3K27acEarlyMut1': np.float64(1.16), 'H3K27acEarlyMut2': np.float64(1.13), 'H3K27acEarlyMut3': np.float64(1.24), 'H3K27acEarlyMut4': np.float64(1.26), 'H3K27acLateCtrl1': np.float64(1.49), 'H3K27acLateCtrl2': np.float64(1.42), 'H3K27acLateCtrl3': np.float64(1.46), 'H3K27acLateCtrl4': np.float64(1.6), 'H3K27acLateCtrl5': np.float64(1.64), 'H3K27acLateMut1': np.float64(1.63), 'H3K27acLateMut2': np.float64(1.4), 'H3K27acLateMut3': np.float64(1.29), 'H3K27acLateMut4': np.float64(1.64), 'H3K27acLateMut5': np.float64(1.54)}
+2026-12-27T16:48:47Z flank-only and enrichment effects
+                                     contrast  delta    se     df     lo     hi
+                 far_flank_RoM|collection|P12  0.226 0.035  5.000  0.136  0.317
+               far_flank_RoM|collection|adult -0.132 0.077  6.000 -0.321  0.058
+     far_flank_RoM|collection|adult_minus_P12 -0.358 0.085  8.316 -0.553 -0.163
+   far_flank_RoM|joint_pooled|adult_minus_P12 -0.358 0.092 11.000 -0.560 -0.157
+              local_enrichment|collection|P12  0.129 0.039  5.000  0.029  0.229
+            local_enrichment|collection|adult -0.386 0.022  6.000 -0.439 -0.332
+  local_enrichment|collection|adult_minus_P12 -0.515 0.045  7.962 -0.618 -0.411
+local_enrichment|joint_pooled|adult_minus_P12 -0.515 0.043 11.000 -0.609 -0.421
+2026-12-27T16:48:47Z history
+   est    arm                                    contrast  delta    se     df     lo     hi
+   RoM  Frank                history_Frank|collection|P12 -0.065 0.012  5.000 -0.096 -0.034
+   RoM  Frank              history_Frank|collection|adult -0.220 0.023  6.000 -0.275 -0.165
+   RoM  Frank    history_Frank|collection|adult_minus_P12 -0.155 0.026  9.035 -0.213 -0.097
+   RoM  Frank  history_Frank|joint_pooled|adult_minus_P12 -0.155 0.027 11.000 -0.215 -0.095
+   RoM   Zhao                 history_Zhao|collection|P12  0.174 0.007  5.000  0.156  0.193
+   RoM   Zhao               history_Zhao|collection|adult  0.275 0.023  6.000  0.220  0.330
+   RoM   Zhao     history_Zhao|collection|adult_minus_P12  0.101 0.024  7.183  0.045  0.156
+   RoM   Zhao   history_Zhao|joint_pooled|adult_minus_P12  0.101 0.026 11.000  0.044  0.157
+   RoM direct               history_direct|collection|P12 -0.239 0.013  5.000 -0.273 -0.205
+   RoM direct             history_direct|collection|adult -0.495 0.042  6.000 -0.598 -0.391
+   RoM direct   history_direct|collection|adult_minus_P12 -0.255 0.044  7.148 -0.360 -0.151
+   RoM direct history_direct|joint_pooled|adult_minus_P12 -0.255 0.048 11.000 -0.362 -0.149
+MoL_p1  Frank                history_Frank|collection|P12 -0.038 0.012  5.000 -0.068 -0.008
+MoL_p1  Frank              history_Frank|collection|adult -0.270 0.020  6.000 -0.319 -0.222
+MoL_p1  Frank    history_Frank|collection|adult_minus_P12 -0.233 0.023  9.512 -0.284 -0.181
+MoL_p1  Frank  history_Frank|joint_pooled|adult_minus_P12 -0.233 0.024 11.000 -0.286 -0.179
+MoL_p1   Zhao                 history_Zhao|collection|P12  0.193 0.012  5.000  0.162  0.224
+MoL_p1   Zhao               history_Zhao|collection|adult  0.182 0.019  6.000  0.134  0.230
+MoL_p1   Zhao     history_Zhao|collection|adult_minus_P12 -0.011 0.023  9.732 -0.062  0.040
+MoL_p1   Zhao   history_Zhao|joint_pooled|adult_minus_P12 -0.011 0.024 11.000 -0.064  0.042
+MoL_p1 direct               history_direct|collection|P12 -0.231 0.020  5.000 -0.282 -0.179
+MoL_p1 direct             history_direct|collection|adult -0.452 0.032  6.000 -0.532 -0.373
+MoL_p1 direct   history_direct|collection|adult_minus_P12 -0.222 0.038  9.717 -0.307 -0.137
+MoL_p1 direct history_direct|joint_pooled|adult_minus_P12 -0.222 0.040 11.000 -0.310 -0.133
+2026-12-27T16:48:48Z chromosome jackknife
+   arm            term    full  jk_se  drop_min  drop_max most_influential  influence  jk_se_without_most_influential
+ Frank             P12 -0.0649 0.0175   -0.0750   -0.0584             chr1     0.1806                          0.0143
+ Frank           adult -0.2199 0.0308   -0.2331   -0.2040             chr6    -0.2851                          0.0264
+ Frank adult_minus_P12 -0.1549 0.0321   -0.1677   -0.1406             chr3    -0.2579                          0.0286
+  Zhao             P12  0.1742 0.0229    0.1619    0.1840             chr6     0.2210                          0.0193
+  Zhao           adult  0.2747 0.0415    0.2524    0.2898             chr6     0.4019                          0.0349
+  Zhao adult_minus_P12  0.1005 0.0306    0.0852    0.1119             chr9     0.2755                          0.0265
+direct             P12 -0.2391 0.0344   -0.2590   -0.2204             chr1     0.3576                          0.0281
+direct           adult -0.4946 0.0652   -0.5177   -0.4564             chr6    -0.6870                          0.0528
+direct adult_minus_P12 -0.2555 0.0534   -0.2743   -0.2361             chr6    -0.3491                          0.0497
+2026-12-27T16:48:48Z adult arm jackknife correlation Frank vs Zhao: -0.619
+2026-12-27T16:48:52Z 10 Mb block jackknife SE (P12, adult, adult-P12): [0.0317 0.0585 0.0488] blocks 253
+2026-12-27T16:48:52Z done
+/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vloo.py 07ccbbd7544d2a892adb1252bbbd2dff6805ed8a65a6abd8e1cabc86cc22464f
+series           frank_RoM  history_direct_RoM
+P12         min      0.315              -0.251
+            max      0.402              -0.232
+adult       min     -0.564              -0.523
+            max     -0.467              -0.466
+interaction min     -0.920              -0.284
+            max     -0.822              -0.227
+int_hi      min     -0.709              -0.192
+            max     -0.611              -0.116
+adult_hi    min     -0.377              -0.431
+            max     -0.294              -0.355
+/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vcap.py cb0f8072364b76d2182d39485a636f3ff346b1e041d581048451f16aeca2d1ec
+           sample stage   gt  core_early  core_late  far_early  far_late
+H3K27acEarlyCtrl1   P12 ctrl       4.774      2.145      1.182     1.118
+H3K27acEarlyCtrl2   P12 ctrl       4.555      2.112      1.187     1.144
+H3K27acEarlyCtrl3   P12 ctrl       4.588      2.170      1.287     1.258
+H3K27acEarlyCtrl4   P12 ctrl       5.276      2.145      1.357     1.235
+ H3K27acEarlyMut1   P12  mut       3.930      2.356      1.066     1.238
+ H3K27acEarlyMut2   P12  mut       3.720      2.162      1.069     1.180
+ H3K27acEarlyMut3   P12  mut       3.866      2.306      1.164     1.303
+ H3K27acEarlyMut4   P12  mut       4.438      2.292      1.227     1.298
+ H3K27acLateCtrl1 adult ctrl       0.896      7.177      0.526     2.355
+ H3K27acLateCtrl2 adult ctrl       0.820      6.381      0.522     2.233
+ H3K27acLateCtrl3 adult ctrl       0.890      6.176      0.577     2.262
+ H3K27acLateCtrl4 adult ctrl       1.106      7.713      0.571     2.533
+ H3K27acLateCtrl5 adult ctrl       1.074      8.065      0.547     2.624
+  H3K27acLateMut1 adult  mut       1.120      7.129      0.539     2.616
+  H3K27acLateMut2 adult  mut       1.025      5.410      0.576     2.136
+  H3K27acLateMut3 adult  mut       1.045      4.654      0.601     1.916
+  H3K27acLateMut4 adult  mut       1.397      7.118      0.594     2.593
+  H3K27acLateMut5 adult  mut       1.384      6.842      0.594     2.399
+per-library cap (min density / uniform): {'H3K27acEarlyCtrl1': 1.118, 'H3K27acEarlyCtrl2': 1.144, 'H3K27acEarlyCtrl3': 1.258, 'H3K27acEarlyCtrl4': 1.235, 'H3K27acEarlyMut1': 1.066, 'H3K27acEarlyMut2': 1.069, 'H3K27acEarlyMut3': 1.164, 'H3K27acEarlyMut4': 1.227, 'H3K27acLateCtrl1': 0.526, 'H3K27acLateCtrl2': 0.522, 'H3K27acLateCtrl3': 0.577, 'H3K27acLateCtrl4': 0.571, 'H3K27acLateCtrl5': 0.547, 'H3K27acLateMut1': 0.539, 'H3K27acLateMut2': 0.576, 'H3K27acLateMut3': 0.601, 'H3K27acLateMut4': 0.594, 'H3K27acLateMut5': 0.594}
+overall uniform-background cap lambda = 0.522 set by H3K27acLateCtrl2 far_early
+sweep row nearest the cap (at or below):
+ lam  valid  bg_per_site_median  early_mean_min  kappa_P12  kappa_adult  diff  diff_se  t_lo  t_hi  eff_P12  eff_adult
+ 0.5   True               3.972           1.886        0.3        0.213 0.088    0.062 -0.05 0.225    0.416     -0.826
+/data2/codex/research/reviews/opus_audit/astra_timing/verify/code/vcre.py fbc20924e50e69d378cc18cde54661f0101b35fbce199410b52d781b24f250d7
+weighted sites in Cre regions (+/-10 kb): 0 Frank weight share high/low [0.0, 0.0] Zhao [0.0, 0.0]
+all P12 -0.239 adult -0.495
+no Cre regions P12 -0.239 adult -0.495
+no chr6 P12 -0.220 adult -0.456
+no chr8 P12 -0.232 adult -0.473
+chr6 sites with weight: 997
+/data2/codex/research/reviews/opus_audit/astra_timing/code/groups.py 3dad1038ae5633512e509e7d053b5335882713affb9d3fe87985f81cc15028db
+                                    check        value
+    frank_early_rederived_equals_ac_class         True
+     frank_late_rederived_equals_ac_class         True
+frank_distal_equals_tss_gt2kb_and_not_cgi         True
+               frank_early_clean_distal_n         4986
+                frank_late_clean_distal_n         5524
+      frank_early_any_replicate_P7_only_n        12796
+      frank_late_any_replicate_P60_only_n        10216
+                 mid_bin_equals_d8_decile          1.0
+        Frank_given_Zhao_groups_identical         True
+                  Frank_given_Zhao_n_high         7298
+                   Frank_given_Zhao_n_low         7219
+         Frank_raw_weight_support_matches         True
+     Frank_all_measured_same_sites_as_raw         True
+              Frank_all_measured_ess_high  3033.597179
+               Frank_all_measured_ess_low  2887.934864
+        Zhao_given_Frank_groups_identical         True
+                  Zhao_given_Frank_n_high         7300
+                   Zhao_given_Frank_n_low         7219
+          Zhao_raw_weight_support_matches         True
+      Zhao_all_measured_same_sites_as_raw         True
+               Zhao_all_measured_ess_high  2714.643729
+                Zhao_all_measured_ess_low  2537.316037
+ zhao_pseudocount frank_score  n_strata_given  term  delta     lo     hi  n_frank_high  n_zhao_high  high_retained_Frank  high_retained_Zhao
+             0.01  Frank_pc05               5 adult -0.613 -0.772 -0.454          7300         7300                0.759               0.774
+             0.01  Frank_pc05              10 adult -0.639 -0.809 -0.468          7303         7300                0.964               0.964
+             0.01  Frank_pc05              20 adult -0.657 -0.835 -0.479          7400         7400                0.861               0.871
+             0.01       Frank               5 adult -0.609 -0.765 -0.454          7300         7300                0.758               0.778
+             0.01       Frank              10 adult -0.637 -0.804 -0.471          7303         7300                0.977               0.976
+             0.01       Frank              20 adult -0.654 -0.829 -0.479          7400         7400                0.865               0.873
+             0.01  Frank_pc25               5 adult -0.589 -0.736 -0.443          7300         7300                0.755               0.766
+             0.01  Frank_pc25              10 adult -0.623 -0.780 -0.465          7303         7300                0.949               0.944
+             0.01  Frank_pc25              20 adult -0.638 -0.802 -0.475          7400         7400                0.858               0.857
+             0.05  Frank_pc05               5 adult -0.614 -0.773 -0.454          7300         7300                0.766               0.773
+             0.05  Frank_pc05              10 adult -0.636 -0.807 -0.465          7298         7300                0.982               0.980
+             0.05  Frank_pc05              20 adult -0.652 -0.831 -0.473          7400         7400                0.870               0.873
+             0.05       Frank               5 adult -0.610 -0.767 -0.454          7300         7300                0.765               0.778
+             0.05       Frank              10 adult -0.635 -0.802 -0.467          7298         7300                1.000               1.000
+             0.05       Frank              20 adult -0.645 -0.820 -0.469          7400         7400                0.873               0.877
+             0.05  Frank_pc25               5 adult -0.593 -0.741 -0.444          7300         7300                0.761               0.766
+             0.05  Frank_pc25              10 adult -0.621 -0.780 -0.463          7298         7300                0.964               0.959
+             0.05  Frank_pc25              20 adult -0.638 -0.802 -0.473          7400         7400                0.868               0.862
+             0.25  Frank_pc05               5 adult -0.612 -0.773 -0.451          7300         7300                0.753               0.772
+             0.25  Frank_pc05              10 adult -0.646 -0.822 -0.471          7300         7300                0.940               0.934
+             0.25  Frank_pc05              20 adult -0.658 -0.839 -0.478          7400         7400                0.850               0.857
+             0.25       Frank               5 adult -0.605 -0.764 -0.447          7300         7300                0.754               0.776
+             0.25       Frank              10 adult -0.646 -0.818 -0.474          7300         7300                0.949               0.946
+             0.25       Frank              20 adult -0.656 -0.834 -0.478          7400         7400                0.855               0.862
+             0.25  Frank_pc25               5 adult -0.591 -0.741 -0.441          7300         7300                0.750               0.766
+             0.25  Frank_pc25              10 adult -0.629 -0.789 -0.470          7300         7300                0.926               0.922
+             0.25  Frank_pc25              20 adult -0.647 -0.815 -0.480          7400         7400                0.853               0.852
+2026-12-27T16:48:57Z done groups
+/data2/codex/research/reviews/opus_audit/astra_timing/code/tracks.py 5c1ee2b404f252b7bc1dd2f176848b2f546ba3ce6f4f652f4ccf66ea74bda254
+/data2/codex/research/R/verification/external/replay_87t_audits.py:32: DeprecationWarning: This process (pid=7) is multi-threaded, use of fork() may lead to deadlocks in the child.
+  pid=os.fork()
+2 H3K27acEarlyCtrl3
+3 H3K27acEarlyCtrl4
+0 H3K27acEarlyCtrl1
+1 H3K27acEarlyCtrl2
+7 H3K27acEarlyMut4
+6 H3K27acEarlyMut3
+4 H3K27acEarlyMut1
+5 H3K27acEarlyMut2
+11 H3K27acLateCtrl4
+10 H3K27acLateCtrl3
+8 H3K27acLateCtrl1
+9 H3K27acLateCtrl2
+15 H3K27acLateMut3
+14 H3K27acLateMut2
+12 H3K27acLateCtrl5
+13 H3K27acLateMut1
+16 H3K27acLateMut4
+17 H3K27acLateMut5
+2026-12-27T16:49:24Z track means written
+adjust                                          collection                    unadjusted                   
+term                                                   P12  adult interaction        P12  adult interaction
+analysis                              estimator                                                            
+frank_late_early                      MoL_p0.25      0.276 -0.525      -0.801      0.276 -0.525      -0.801
+                                      MoL_p1         0.249 -0.388      -0.637      0.249 -0.388      -0.637
+                                      RoM            0.352 -0.508      -0.861      0.352 -0.508      -0.861
+history_all_measured_Frank_minus_Zhao MoL_p0.25     -0.235 -0.459      -0.224     -0.235 -0.459      -0.224
+                                      MoL_p1        -0.202 -0.424      -0.222     -0.202 -0.424      -0.222
+                                      RoM           -0.229 -0.490      -0.261     -0.229 -0.490      -0.261
+history_raw_Frank_minus_Zhao          MoL_p0.25     -0.291 -0.708      -0.418     -0.291 -0.708      -0.418
+                                      MoL_p1        -0.264 -0.650      -0.385     -0.264 -0.650      -0.385
+                                      RoM           -0.308 -0.633      -0.324     -0.308 -0.633      -0.324
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_87t_audits.py"
+	User time (seconds): 97.95
+	System time (seconds): 2.58
+	Percent of CPU this job got: 246%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 560004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 182699
+	Voluntary context switches: 5534
+	Involuntary context switches: 202
+	Swaps: 0
+	File system inputs: 1012848
+	File system outputs: 31968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 27 16:49:25 UTC 2026
+exit 0

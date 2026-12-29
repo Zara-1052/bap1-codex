@@ -1,0 +1,97 @@
+Sun Dec 27 11:25:08 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36h3_development_ratios.R
+ffe63e521011075730fdb571c8374866bbb68d29f6ea127d97a87542aa74b084  36_architecture/section_36h3_development_ratios.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                         track  stage    sex  batch condition
+                        <char> <char> <char> <char>    <char>
+ 1: evoC-Bap1-P12-ctrl-F-1_hmc    P12 female      3      ctrl
+ 2: evoC-Bap1-P12-ctrl-F-2_hmc    P12 female      3      ctrl
+ 3: evoC-Bap1-P12-ctrl-M-1_hmc    P12   male      3      ctrl
+ 4: evoC-Bap1-P12-ctrl-M-2_hmc    P12   male      3      ctrl
+ 5:  evoC-Bap1-P12-mut-F-1_hmc    P12 female      3       mut
+ 6:  evoC-Bap1-P12-mut-F-2_hmc    P12 female      3       mut
+ 7:  evoC-Bap1-P12-mut-M-1_hmc    P12   male      3       mut
+ 8:  evoC-Bap1-P12-mut-M-2_hmc    P12   male      3       mut
+ 9:       evoC-Bap1-ctrl-F_hmc  adult female      1      ctrl
+10:    evoC-Bap1-ctrl-F-B2_hmc  adult female      2      ctrl
+11:       evoC-Bap1-ctrl-M_hmc  adult   male      1      ctrl
+12:    evoC-Bap1-ctrl-M-B2_hmc  adult   male      2      ctrl
+13:        evoC-Bap1-mut-F_hmc  adult female      1       mut
+14:     evoC-Bap1-mut-F-B2_hmc  adult female      2       mut
+15:        evoC-Bap1-mut-M_hmc  adult   male      1       mut
+16:     evoC-Bap1-mut-M-B2_hmc  adult   male      2       mut
+  P12 adult   HiC 
+   36    16    20 
+     match      assay       age_c        age_m     ratio     lib_lo    lib_hi
+    <char>     <char>       <num>        <num>     <num>      <num>     <num>
+ 1:    mid         pc   0.7478111   0.79954101 1.0691751  0.9437294 1.1991479
+ 2:    mid    transAB   1.0659525   1.03662926 0.9724910  0.7500409 1.3080859
+ 3:    mid  raw_color 568.2345777 573.60586573 1.0094526  0.7299117 1.4318880
+ 4:    mid   u10_near  -0.3509693  -0.27158670 0.7738189  0.6193925 0.9507974
+ 5:    mid  u10_trans  -0.5332197  -0.49632272 0.9308034  0.7913568 1.0741219
+ 6:    mid trans_near   0.1822504   0.22473602 1.2331170  0.9506054 1.5666234
+ 7:    mid      share  -6.0725035  -4.93950316 0.8134212  0.6530409 0.9812427
+ 8:    mid        hmc   2.4635120   1.76095419 0.7148145  0.6798981 0.7526406
+ 9:    mid         mc  -2.8661066  -1.82487807 0.6367098  0.5775697 0.7007280
+10:    mid   fraction   3.2346210   2.28825322 0.7074255  0.6717853 0.7459021
+11:    mid      total  -0.4025946  -0.06392388 0.1587798 -0.1004907 0.4334918
+        chr_lo    chr_hi sign_change
+         <num>     <num>       <num>
+ 1:  1.0265726 1.1142185      0.0000
+ 2:  0.9441615 1.0093088      0.0000
+ 3:  0.9841809 1.0402228      0.0000
+ 4:  0.6672898 0.8632390      0.0000
+ 5:  0.8818189 0.9931451      0.0000
+ 6:  1.1438124 1.3564013      0.0000
+ 7:  0.7418530 0.8857567      0.0000
+ 8:  0.6738013 0.7513338      0.0000
+ 9:  0.5906565 0.6785824      0.0000
+10:  0.6726419 0.7385314      0.0000
+11: -3.0136875 0.5906100      0.0086
+Saved ratios, exact assignments and arm-specific effects in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36h3_development_ratios.R"
+	User time (seconds): 4.96
+	System time (seconds): 0.60
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 390796
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 264202
+	Voluntary context switches: 1738
+	Involuntary context switches: 72
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:25:14 UTC 2026

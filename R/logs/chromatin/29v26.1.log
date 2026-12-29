@@ -1,0 +1,72 @@
+Sun Dec 27 15:40:56 UTC 2026
+Rscript 29_visibility/section_29v26_recheck_endpoint.R
+  collection2024-01-03 collection2024-07-25 collection2025-04-01 mutationTRUE
+1                    1                    0                    0            0
+2                    0                    1                    0            0
+3                    0                    0                    1            0
+4                    0                    0                    1            0
+5                    1                    0                    0            1
+6                    0                    1                    0            1
+7                    0                    0                    1            1
+8                    0                    0                    1            1
+attr(,"assign")
+[1] 1 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$collection
+[1] "contr.treatment"
+
+attr(,"contrasts")$mutation
+[1] "contr.treatment"
+
+     control mutant
+[1,]       1      0
+[2,]       1      0
+[3,]       1      0
+[4,]       1      0
+[5,]       0      1
+[6,]       0      1
+[7,]       0      1
+[8,]       0      1
+         group     n increase decrease no_direction untested below above
+        <char> <int>    <int>    <int>        <int>    <int> <int> <int>
+1:         all  4752     1897       13         2760       82  4444    81
+2:   low_gains  1685     1685        0            0        0  1685     0
+3:  three_mark    44       21        0           23        0    44     0
+4: other_genes   716      158        5          530       23   676     8
+5:   new_peaks    54       53        0            1        0     0    49
+   uncertain
+       <int>
+1:       145
+2:         0
+3:         0
+4:         9
+5:         5
+Saved separate model and calibration checks in 29_visibility/tables 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2    tools_4.4.2       R.methodsS3_1.8.2 grid_4.4.2       
+[5] locfit_1.5-9.12   R.utils_2.13.0    R.oo_1.27.1       lattice_0.22-7   
+[9] statmod_1.5.0    
+Sun Dec 27 15:41:00 UTC 2026
+status=0

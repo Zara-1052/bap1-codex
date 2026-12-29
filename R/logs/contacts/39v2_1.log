@@ -1,0 +1,130 @@
+Sun Dec 27 13:44:42 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=4;  Rscript 39_trans/section_39v2_trans_pileups.R
+495c2f93e6a36db198e033cca0fbf803d6733289b0b9a84b15bf25ca5185f7d5  39_trans/section_39v2_trans_pileups.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <tp, mark, bin_id>
+Empty data.table (0 rows and 5 cols): tp,mark,bin_id,interval,start
+adult_mut through 50 of 185 blocks
+adult_ctrl through 50 of 196 blocks
+P13_mut through 50 of 272 blocks
+P13_ctrl through 50 of 272 blocks
+P13_ctrl through 100 of 272 blocks
+P13_mut through 100 of 272 blocks
+adult_mut through 100 of 185 blocks
+adult_ctrl through 100 of 196 blocks
+P13_mut through 150 of 272 blocks
+P13_ctrl through 150 of 272 blocks
+adult_mut through 150 of 185 blocks
+adult_ctrl through 150 of 196 blocks
+        tp   cond   mark toppct n_anchors   pairs  mean_oe
+    <char> <char> <char>  <num>     <int>   <num>    <num>
+ 1:  adult    mut K119ub    0.1        70    2275 5.212203
+ 2:  adult    mut K119ub    0.5       267   33463 2.530108
+ 3:  adult    mut K119ub    2.0       620  181028 1.977688
+ 4:  adult    mut K119ub    5.0       929  406704 1.776332
+ 5:  adult    mut K119ub   20.0      1382  901039 1.555121
+ 6:  adult    mut K27me3    0.1        64    1882 3.471719
+ 7:  adult    mut K27me3    0.5       242   27425 2.200743
+ 8:  adult    mut K27me3    2.0       541  137843 1.454008
+ 9:  adult    mut K27me3    5.0       855  344927 1.246263
+10:  adult    mut K27me3   20.0      1397  921721 1.124855
+11:  adult    mut RING1B    0.1        73    2402 6.982921
+12:  adult    mut RING1B    0.5       266   32956 2.219045
+13:  adult    mut RING1B    2.0       735  254187 1.459202
+14:  adult    mut RING1B    5.0      1198  676125 1.603762
+15:  adult    mut RING1B   20.0      1525 1094854 1.548601
+Saved adult_mut 17 by 17 pileups in 39_trans/tables/saddle 
+        tp   cond   mark toppct n_anchors   pairs   mean_oe
+    <char> <char> <char>  <num>     <int>   <num>     <num>
+ 1:  adult   ctrl K119ub    0.1        70    2275  7.722227
+ 2:  adult   ctrl K119ub    0.5       267   33463  2.974152
+ 3:  adult   ctrl K119ub    2.0       620  181028  1.994656
+ 4:  adult   ctrl K119ub    5.0       929  406704  1.727295
+ 5:  adult   ctrl K119ub   20.0      1382  901039  1.514676
+ 6:  adult   ctrl K27me3    0.1        64    1882  5.733119
+ 7:  adult   ctrl K27me3    0.5       242   27425  2.823386
+ 8:  adult   ctrl K27me3    2.0       541  137843  1.608408
+ 9:  adult   ctrl K27me3    5.0       855  344927  1.293359
+10:  adult   ctrl K27me3   20.0      1397  921721  1.122987
+11:  adult   ctrl RING1B    0.1        73    2470 11.117138
+12:  adult   ctrl RING1B    0.5       266   33204  2.989717
+13:  adult   ctrl RING1B    2.0       735  254875  1.555726
+14:  adult   ctrl RING1B    5.0      1198  677242  1.649691
+15:  adult   ctrl RING1B   20.0      1525 1097708  1.576073
+Saved adult_ctrl 17 by 17 pileups in 39_trans/tables/saddle 
+P13_mut through 200 of 272 blocks
+P13_ctrl through 200 of 272 blocks
+P13_mut through 250 of 272 blocks
+P13_ctrl through 250 of 272 blocks
+        tp   cond   mark toppct n_anchors   pairs   mean_oe
+    <char> <char> <char>  <num>     <int>   <num>     <num>
+ 1:    P13    mut K119ub    0.1        68    2077  6.593429
+ 2:    P13    mut K119ub    0.5       251   29324  2.802587
+ 3:    P13    mut K119ub    2.0       597  167424  1.680235
+ 4:    P13    mut K119ub    5.0       956  430185  1.429277
+ 5:    P13    mut K119ub   20.0      1458 1001667  1.276077
+ 6:    P13    mut K27me3    0.1        64    1906 12.096858
+ 7:    P13    mut K27me3    0.5       233   25524  4.300849
+ 8:    P13    mut K27me3    2.0       556  145651  1.923594
+ 9:    P13    mut K27me3    5.0       855  344308  1.517358
+10:    P13    mut K27me3   20.0      1368  882637  1.216086
+Saved P13_mut 17 by 17 pileups in 39_trans/tables/saddle 
+        tp   cond   mark toppct n_anchors   pairs   mean_oe
+    <char> <char> <char>  <num>     <int>   <num>     <num>
+ 1:    P13   ctrl K119ub    0.1        68    2141  8.607361
+ 2:    P13   ctrl K119ub    0.5       251   29564  3.575494
+ 3:    P13   ctrl K119ub    2.0       597  167993  1.876936
+ 4:    P13   ctrl K119ub    5.0       956  431093  1.483818
+ 5:    P13   ctrl K119ub   20.0      1458 1003055  1.280402
+ 6:    P13   ctrl K27me3    0.1        64    1906 16.765015
+ 7:    P13   ctrl K27me3    0.5       233   25524  5.562471
+ 8:    P13   ctrl K27me3    2.0       556  145651  2.193671
+ 9:    P13   ctrl K27me3    5.0       855  345122  1.625448
+10:    P13   ctrl K27me3   20.0      1368  883938  1.259546
+Saved P13_ctrl 17 by 17 pileups in 39_trans/tables/saddle 
+	Command being timed: "Rscript 39_trans/section_39v2_trans_pileups.R"
+	User time (seconds): 369.44
+	System time (seconds): 14.85
+	Percent of CPU this job got: 340%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:52.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 810644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5946486
+	Voluntary context switches: 8447
+	Involuntary context switches: 824
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8088
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 13:46:35 UTC 2026

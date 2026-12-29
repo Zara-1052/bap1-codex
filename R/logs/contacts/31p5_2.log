@@ -1,0 +1,95 @@
+Sun Dec 27 14:13:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 31_panels/historical/section_31p5_crosswise_geometry.R
+aeb917abe007626b119d6c335d5f545991078c5097f2f960cd71e416d69b441f  31_panels/historical/section_31p5_crosswise_geometry.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom     start       end
+   <char>     <int>     <int>
+1:   chr5 159325000 159335000
+June bases in inferred randomization and printed effect spaces 168579767 167850602 
+September_A bases in inferred randomization and printed effect spaces 10795143 10795143 
+September_B bases in inferred randomization and printed effect spaces 2381586228 2381586228 
+July6 bases in inferred randomization and printed effect spaces 1566705184 1337938782 
+July7 bases in inferred randomization and printed effect spaces 2462745373 2381586228 
+July14C bases in inferred randomization and printed effect spaces 2381586228 2381586228 
+July14S bases in inferred randomization and printed effect spaces 1533508958 1533508958 
+Key: <archive>
+       archive pairs       max_OR changed_sign
+        <char> <int>        <num>        <int>
+1:     July14C    20 1.280718e-05            0
+2:       July7    26 2.422942e-05            0
+3: September_B    36 6.075656e-06            0
+Key: <archive>
+       archive     n unavailable    bp signs
+        <char> <int>       <int> <int> <int>
+1:     July14C    20          20     0     0
+2:     July14S    90          90     0     0
+3:       July6    49           0    39     6
+4:       July7    26           0    26     1
+5:        June   625           0   474     0
+6: September_A    36           0     0     0
+7: September_B    36           0     0     0
+   archive               QuerySet           TargetSet            permuted
+    <char>                 <char>              <char>              <char>
+1:    June        K4me3_consensus      adult_K27ac_up      adult_K27ac_up
+2:    June              K4me3_mut      adult_K27ac_up      adult_K27ac_up
+3:    June H2AK119ub_up@adult_DPA     adult_K27me3_up     adult_K27me3_up
+4:    June               ATAC_mut ATAC_down@adult_DPA ATAC_down@adult_DPA
+                    other stored_ratio aligned_ratio          p        Padj
+                   <char>        <num>         <num>      <num>       <num>
+1:        K4me3_consensus  0.011942807  -0.002438336 0.49625037 0.498693730
+2:              K4me3_mut  0.006272672  -0.008000839 0.45965403 0.481884058
+3: H2AK119ub_up@adult_DPA -0.134357863   0.156263994 0.07899210 0.083544839
+4:               ATAC_mut  0.043603520  -0.260785457 0.00009999 0.000116171
+     raw_global switched call_changed
+          <num>   <lgcl>       <lgcl>
+1: 0.4986438655     TRUE        FALSE
+2: 0.4633609220     TRUE        FALSE
+3: 0.0835364856     TRUE        FALSE
+4: 0.0001134188     TRUE        FALSE
+Saved 882 published comparisons and their alternatives in 31_panels/historical/crosswise 
+	Command being timed: "Rscript 31_panels/historical/section_31p5_crosswise_geometry.R"
+	User time (seconds): 49.33
+	System time (seconds): 0.46
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 647516
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 194184
+	Voluntary context switches: 27
+	Involuntary context switches: 97
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:14:25 UTC 2026

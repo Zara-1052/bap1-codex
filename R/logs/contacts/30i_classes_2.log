@@ -1,0 +1,100 @@
+Sat Dec 26 10:04:22 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 30_loops/section_30i_loop_classes.R
+a5130c7cfdce237c5ff5a2c9b390146803855a46f5946b570ee35e73b64e1c99  30_loops/section_30i_loop_classes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   cluster   chr1   start1     end1   chr2   start2     end2 resolution
+     <int> <char>    <int>    <int> <char>    <int>    <int>      <int>
+1:      75  chr14 70780000 70785000  chr14 72185000 72190000       5000
+         direction     logFC       FDR anchor1_type anchor2_type anchor1_ac
+            <char>     <num>     <num>       <char>       <char>     <lgcl>
+1: non_significant 0.3502768 0.2233313     Polycomb     Polycomb      FALSE
+   anchor2_ac both_CTCF enh_enh pro_pro pro_enh polycomb_polycomb loop_id
+       <lgcl>    <lgcl>  <lgcl>  <lgcl>  <lgcl>            <lgcl>  <char>
+1:      FALSE      TRUE   FALSE   FALSE   FALSE              TRUE loop_71
+     rule
+   <char>
+1: finest
+       
+        down_in_mutant non_significant up_in_mutant
+  FALSE           2909           30775         3885
+  TRUE              14             236          247
+    hits     n comparison_hits comparison_n      pct comparison_pct   log2OR
+   <num> <num>           <num>        <num>    <num>          <num>    <num>
+1:   247   497            3885        37569 49.69819       10.34097 3.098531
+         lo       hi
+      <num>    <num>
+1: 2.695814 3.501716
+             rule              class loops gained  lost below_cutoff both_CTCF
+           <char>             <char> <int>  <int> <int>        <int>     <int>
+1:         finest Polycomb– Polycomb   497    247    14          236       311
+2:     historical Polycomb– Polycomb   531    289    15          227       344
+3:      singleton Polycomb– Polycomb   308    161    10          137       178
+4:        cluster Polycomb– Polycomb   527    281    15          231       340
+5: old_choice_bed Polycomb– Polycomb   531    289    15          227       344
+6:            lab Polycomb– Polycomb   497    247    14          236       311
+7:   pre_revision Polycomb– Polycomb   542    290    16          236       346
+     OR_lost     fisher_p
+       <num>        <num>
+1: 0.3453550 5.739693e-06
+2: 0.2822190 6.191759e-09
+3: 0.3481565 2.145093e-04
+4: 0.2818384 6.154638e-09
+5: 0.2823991 6.170756e-09
+6: 0.3449883 5.747470e-06
+7: 0.2953080 9.139856e-09
+             rule  arms unique_intervals gain_loss gain_other loss_other
+           <char> <int>            <int>     <int>      <int>      <int>
+1:         finest 76132            49655       216       2405       2198
+2:     historical 76106            48204       343       2876       2667
+3:      singleton 44774            31158       166       1417       1317
+4:        cluster 76138            48494       302       2762       2658
+5: old_choice_bed 76128            48211       343       2875       2668
+6:            lab 76110            49645       216       2406       2198
+7:   pre_revision 76106            48204       343       2876       2667
+Saved arm composition, loop class effects and the class_effects.pdf figure
+	Command being timed: "Rscript 30_loops/section_30i_loop_classes.R"
+	User time (seconds): 14.57
+	System time (seconds): 1.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 759148
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 456910
+	Voluntary context switches: 1701
+	Involuntary context switches: 95
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 249816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 10:04:37 UTC 2026

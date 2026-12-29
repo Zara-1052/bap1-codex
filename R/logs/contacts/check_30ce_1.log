@@ -1,0 +1,112 @@
+Sat Dec 26 09:59:37 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_30ce.R
+7a4b80064f6bd9cf19dbc35132854f04237efe5da81744949d569aea67814f45  verification/contacts/check_30ce.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    sample    kb   max_error
+    <char> <int>       <num>
+1: ctrl_M1    25 3.45608e-11
+    sample    kb max_error
+    <char> <int>     <int>
+1: ctrl_M1    25         0
+    sample    kb exact
+    <char> <int> <int>
+1: ctrl_M1     5    45
+    sample    kb exact
+    <char> <int> <int>
+1: ctrl_M1     5   818
+                                  stage fields      largest failures
+                                 <char>  <int>        <num>    <int>
+ 1:                        test screens     10 0.000000e+00        0
+ 2:                VC and raw residuals      7 7.216450e-16        0
+ 3:           adult pre-bivalent source     12 0.000000e+00        0
+ 4:                        adult refits     27 0.000000e+00        0
+ 5:                       adult cluster     31 0.000000e+00        0
+ 6:                  adult 5 raw 3 by 3     19 0.000000e+00        0
+ 7:          adult 5 current native RDS     14 0.000000e+00        0
+ 8:       adult 5 historical native RDS     13 0.000000e+00        0
+ 9:         adult 5 version test inputs     14 0.000000e+00        0
+10:                 adult 10 raw 3 by 3     19 0.000000e+00        0
+11:         adult 10 current native RDS     14 0.000000e+00        0
+12:      adult 10 historical native RDS     13 0.000000e+00        0
+13:        adult 10 version test inputs     14 0.000000e+00        0
+14:                 adult 25 raw 3 by 3     19 0.000000e+00        0
+15:         adult 25 current native RDS     14 0.000000e+00        0
+16:      adult 25 historical native RDS     13 0.000000e+00        0
+17:        adult 25 version test inputs     14 0.000000e+00        0
+18:             P13 pre-bivalent source     12 0.000000e+00        0
+19:                          P13 refits     27 0.000000e+00        0
+20:                         P13 cluster     31 0.000000e+00        0
+21:                    P13 5 raw 3 by 3     19 0.000000e+00        0
+22:            P13 5 current native RDS     14 0.000000e+00        0
+23:         P13 5 historical native RDS     13 0.000000e+00        0
+24:           P13 5 version test inputs     14 0.000000e+00        0
+25:                   P13 10 raw 3 by 3     19 0.000000e+00        0
+26:           P13 10 current native RDS     14 0.000000e+00        0
+27:        P13 10 historical native RDS     13 0.000000e+00        0
+28:          P13 10 version test inputs     14 0.000000e+00        0
+29:                   P13 25 raw 3 by 3     19 0.000000e+00        0
+30:           P13 25 current native RDS     14 0.000000e+00        0
+31:        P13 25 historical native RDS     13 0.000000e+00        0
+32:          P13 25 version test inputs     14 0.000000e+00        0
+33: P13 chr8 identical VC normalization      7          Inf       20
+34:                edgeR version source     13 5.107026e-15        0
+35:               edgeR version earlier     13 3.552741e-15        0
+                                  stage fields      largest failures
+                                 stage     field     n missing abs_tol rel_tol
+                                <char>    <char> <int>   <int>   <num>   <num>
+1: P13 chr8 identical VC normalization max_error    18       0   1e-11       0
+2: P13 chr8 identical VC normalization     exact    18       0   0e+00       0
+       max_abs different failures   row     record
+         <num>     <int>    <int> <int>     <char>
+1: 3.45608e-11        18        2     3 ctrl_M1|25
+2:         Inf        18       18     1  ctrl_M1|5
+Error in write_comparisons(checks, "30ce_native_and_refits.tsv") : 
+  Unresolved comparison in 30ce_native_and_refits.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_30ce.R"
+	User time (seconds): 14.50
+	System time (seconds): 1.04
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 539984
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 158
+	Minor (reclaiming a frame) page faults: 228398
+	Voluntary context switches: 300
+	Involuntary context switches: 155
+	Swaps: 0
+	File system inputs: 94480
+	File system outputs: 899160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 09:59:54 UTC 2026

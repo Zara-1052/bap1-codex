@@ -1,0 +1,76 @@
+Tue Dec 29 02:43:00 UTC 2026
+Rscript 97_conference/section_97cf04_rna_and_accessibility.R
+42b1baf08bab77d9da8bb7f2b68d6824a757b5ffafec08d6bef354d0841653d7  97_conference/section_97cf04_rna_and_accessibility.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  quadrant in_plot    n
+1       Q1   FALSE  411
+2       Q2   FALSE 1255
+3       Q3   FALSE  116
+4       Q4   FALSE  628
+5       Q4    TRUE 5961
+  gene points_M  points_H combined_pct    log2FC         padj
+1 Syt1 17.31383 -14.96533     32.27916 -2.493288 1.558422e-31
+           gene quadrant combined_pct log2FC
+1 0610010F05Rik       Q4     3.124625     NA
+2 1110032A03Rik       Q4     3.297699     NA
+3 1110051M20Rik       Q4     3.910150     NA
+4 1500011B03Rik       Q4     7.175432     NA
+5 1700003F12Rik       Q4    13.859607     NA
+6 1700014D04Rik       Q4     5.042038     NA
+     n        rho            p       slope intercept
+1 5961 -0.2487424 9.361645e-85 -0.03583187 0.1270151
+        eligibility    n
+1      equal counts  140
+2 no assigned peaks 7677
+3           nonzero 2958
+              analysis    n       odds      lower      upper             p
+1                  RNA 1475 0.03491706 0.02500000 0.04816643 6.561490e-136
+2 ATAC v320 as_printed 2960 0.09476040 0.07650851 0.11668821 9.065211e-151
+3 ATAC v321 as_printed 2958 0.09496242 0.07667081 0.11693963 1.985108e-150
+4 ATAC v322 as_printed 2957 0.09506374 0.07675193 0.11706575 3.940937e-150
+5        ATAC v321 BED 2958 0.09496242 0.07667081 0.11693963 1.985108e-150
+              analysis    M other observed  expected observed_over_expected
+1                  RNA down  down       63  264.4169              0.2382601
+2                  RNA   up  down      900  698.5831              1.2883221
+3                  RNA down    up      342  140.5831              2.4327257
+4                  RNA   up    up      170  371.4169              0.4577066
+5 ATAC v321 as_printed down  down      129  450.1744              0.2865556
+6 ATAC v321 as_printed   up  down      938  616.8256              1.5206893
+7 ATAC v321 as_printed down    up     1119  797.8256              1.4025622
+8 ATAC v321 as_printed   up    up      772 1093.1744              0.7062002
+  printed_expected historical_label corrected_label
+1              264          OR 0.24        O/E 0.24
+2              699          OR 1.29        O/E 1.29
+3              141          OR 2.43        O/E 2.43
+4              371          OR 0.46        O/E 0.46
+5              450          OR 0.29        O/E 0.29
+6              617          OR 1.52        O/E 1.52
+7              798          OR 1.40        O/E 1.40
+8             1093          OR 0.71        O/E 0.71
+Saved adult RNA and accessibility comparisons in 97_conference/tables 
+	Command being timed: "Rscript 97_conference/section_97cf04_rna_and_accessibility.R"
+	User time (seconds): 3.07
+	System time (seconds): 0.12
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 174988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 59798
+	Voluntary context switches: 29
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 35648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:43:03 UTC 2026

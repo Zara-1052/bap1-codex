@@ -1,0 +1,93 @@
+Tue Dec 29 03:06:35 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_contact_discussion/section_97d02_local_prediction.R
+b25ea51e5093e307db66033d102dd74d8aadd59e2ca86f73113c9da97b4a8071  97_contact_discussion/section_97d02_local_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            sample control assigned_here effective
+1  RNAseqLateCtrl1    TRUE       2937951   8851578
+2  RNAseqLateCtrl2    TRUE       4053885  11916992
+3  RNAseqLateCtrl3    TRUE       3317473   9703334
+4  RNAseqLateCtrl4    TRUE       2510278   7777841
+5  RNAseqLateCtrl5    TRUE       2853563   8912956
+6  RNAseqLateCtrl6    TRUE       3268901   9796127
+7  RNAseqLateCtrl7    TRUE       3221573   9316244
+8   RNAseqLateMut1   FALSE       2990127   8674227
+9   RNAseqLateMut2   FALSE       4958480  14422605
+10  RNAseqLateMut3   FALSE       5200067  14929440
+11  RNAseqLateMut4   FALSE       2978896   8784324
+12  RNAseqLateMut5   FALSE       3091111   9558414
+13  RNAseqLateMut6   FALSE       3843548  11316936
+14  RNAseqLateMut7   FALSE       3509045   9902185
+6512 bins with zero control fragments
+# A tibble: 6 × 7
+     start control_count   RNA within_RNA    ac20     T1 within_T1
+     <int>         <dbl> <dbl>      <dbl>   <dbl>  <dbl>     <dbl>
+1 34490000          6946  6.70       2.12 -0.0807  7.89    6.01   
+2 34495000          4786  6.16       1.57 -1.15    3.87    1.98   
+3 34500000          5998  6.48       1.89 -2.62    2.10    0.220  
+4 34505000          3974  5.88       1.30 -3.12    1.89    0.00480
+5 34510000          5687  6.42       1.84 -3.22   -1.29   -3.17   
+6 34515000          5382  6.33       1.75 -3.01    0.384  -1.50   
+   level outcome        test units genes denominator baseline_sse expanded_sse
+1 within      T1 external_ac 62567  2922    14965.04     13666.87     11397.87
+       gain percentage_points
+1 0.1516198          15.16198
+          test outcome genes percentage_points
+1      lab_RNA      T1  2922       0.017295796
+2       lab_ac      T1  2922       7.580526808
+3  external_ac      T1  2922      15.161979215
+4      granule      T1  2922       0.000000000
+5     external      T1  2922      15.161979215
+6      lab_RNA      T2  2922       0.008438438
+7       lab_ac      T2  2922       7.657776882
+8  external_ac      T2  2922      16.367599629
+9      granule      T2  2922       0.000000000
+10    external      T2  2922      16.367599629
+Saved measured RNA and improvements over the P12 model in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d02_local_prediction.R"
+	User time (seconds): 4.44
+	System time (seconds): 0.20
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 327424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 88343
+	Voluntary context switches: 97
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 35560
+	File system outputs: 17296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:06:40 UTC 2026

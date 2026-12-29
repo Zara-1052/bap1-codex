@@ -1,0 +1,220 @@
+Sat Dec 26 11:28:13 UTC 2026
+Rscript 16_external_rna/section_16k_count_models.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+    run_accession condition rep
+85    SRR39685792   control   1
+86    SRR39685790   control   2
+87    SRR39685788   control   3
+88    SRR39685787   control   4
+89    SRR39685786   control   5
+90    SRR39685784   control   6
+91    SRR39685783   control   7
+92    SRR39685780 perturbed   1
+93    SRR39685765 perturbed   2
+94    SRR39685778 perturbed   3
+95    SRR39685776 perturbed   4
+96    SRR39685775 perturbed   5
+97    SRR39685773 perturbed   6
+98    SRR39685772 perturbed   7
+99    SRR39685771 perturbed   8
+100   SRR39685789 perturbed   9
+101   SRR39685770 perturbed  10
+102   SRR39685769 perturbed  11
+                      SRR39685792 SRR39685790 SRR39685788 SRR39685787
+ENSMUSG00000032446.14         483         353         613         779
+ENSMUSG00000004151.16        1863        5494        8099       10096
+ENSMUSG00000021901.10         786         383         703         954
+ENSMUSG00000024002.16        1605        1912        1630        2429
+                      SRR39685786 SRR39685784 SRR39685783 SRR39685780
+ENSMUSG00000032446.14         481         265        1070         190
+ENSMUSG00000004151.16        6079        3436        9060        6162
+ENSMUSG00000021901.10         572         346         557         533
+ENSMUSG00000024002.16        1518         997        1566         918
+                      SRR39685765 SRR39685778 SRR39685776 SRR39685775
+ENSMUSG00000032446.14         365         196         341         421
+ENSMUSG00000004151.16        8805        7012        6798        7245
+ENSMUSG00000021901.10         700         578         575         407
+ENSMUSG00000024002.16         547         763        1011        1552
+                      SRR39685773 SRR39685772 SRR39685771 SRR39685789
+ENSMUSG00000032446.14         496         414         189         300
+ENSMUSG00000004151.16        9272       10003        9392        7652
+ENSMUSG00000021901.10         985        1039         901         924
+ENSMUSG00000024002.16         494        1150         812         737
+                      SRR39685770 SRR39685769
+ENSMUSG00000032446.14         192         138
+ENSMUSG00000004151.16        4759        4760
+ENSMUSG00000021901.10         402         385
+ENSMUSG00000024002.16         632         727
+    (Intercept) conditionperturbed
+85            1                  0
+86            1                  0
+87            1                  0
+88            1                  0
+89            1                  0
+90            1                  0
+91            1                  0
+92            1                  1
+93            1                  1
+94            1                  1
+95            1                  1
+96            1                  1
+97            1                  1
+98            1                  1
+99            1                  1
+100           1                  1
+101           1                  1
+102           1                  1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$condition
+[1] "contr.treatment"
+
+                                    gene_id       logFC   logCPM           LR
+ENSMUSG00000032446.14 ENSMUSG00000032446.14 -1.10289329 5.426421 24.497257329
+ENSMUSG00000004151.16 ENSMUSG00000004151.16  0.09963180 9.516119  0.226364713
+ENSMUSG00000021901.10 ENSMUSG00000021901.10 -0.01354405 6.067947  0.008444348
+ENSMUSG00000024002.16 ENSMUSG00000024002.16 -1.07469587 6.988554 29.193039385
+                            PValue          FDR    QL_logFC        QL_F
+ENSMUSG00000032446.14 7.441569e-07 2.339978e-04 -1.10467478 27.06691699
+ENSMUSG00000004151.16 6.342325e-01 9.201472e-01  0.09953983  0.24886529
+ENSMUSG00000021901.10 9.267829e-01 9.850127e-01 -0.01381744  0.01060592
+ENSMUSG00000024002.16 6.551414e-08 2.934041e-05 -1.07722778 32.22943120
+                         QL_PValue      QL_FDR control_CPM perturbed_CPM
+ENSMUSG00000032446.14 2.767459e-05 0.007622917    63.55352      29.58895
+ENSMUSG00000004151.16 6.225793e-01 0.896356567   701.34799     751.50536
+ENSMUSG00000021901.10 9.188612e-01 0.979082944    67.23851      66.61869
+ENSMUSG00000024002.16 8.614407e-06 0.003440874   186.72073      88.68038
+                      mean_logCPM_difference n_control n_perturbed
+ENSMUSG00000032446.14            -1.09464027         7          11
+ENSMUSG00000004151.16             0.23686956         7          11
+ENSMUSG00000021901.10            -0.02278664         7          11
+ENSMUSG00000024002.16            -1.15029575         7          11
+               gene_id
+1 ENSMUSG00000102693.1
+2 ENSMUSG00000064842.1
+3 ENSMUSG00000102851.1
+4 ENSMUSG00000103025.1
+5 ENSMUSG00000089699.1
+6 ENSMUSG00000103147.1
+2026-12-26 11:28:22 exon etv1 
+2026-12-26 11:28:27 exon etv1_all12 
+2026-12-26 11:28:34 exon top1_2b 
+2026-12-26 11:28:38 exon top1_2b_all12 
+2026-12-26 11:28:45 exon top1_2b_alt_fingerprint 
+2026-12-26 11:28:50 exon top1_2b_metadata_last6 
+2026-12-26 11:28:54 exon fans_top_ctrl_minus_etv1_ctrl 
+2026-12-26 11:28:59 exon slc8a1_all12 
+2026-12-26 11:29:25 body etv1 
+2026-12-26 11:29:29 body etv1_all12 
+2026-12-26 11:29:36 body top1_2b 
+2026-12-26 11:29:41 body top1_2b_all12 
+2026-12-26 11:29:47 body top1_2b_alt_fingerprint 
+2026-12-26 11:29:51 body top1_2b_metadata_last6 
+2026-12-26 11:29:56 body fans_top_ctrl_minus_etv1_ctrl 
+2026-12-26 11:30:00 body slc8a1_all12 
+2026-12-26 11:30:26 introns etv1 
+2026-12-26 11:30:28 introns etv1_all12 
+2026-12-26 11:30:31 introns top1_2b 
+2026-12-26 11:30:33 introns top1_2b_all12 
+2026-12-26 11:30:35 introns top1_2b_alt_fingerprint 
+2026-12-26 11:30:37 introns top1_2b_metadata_last6 
+2026-12-26 11:30:39 introns fans_top_ctrl_minus_etv1_ctrl 
+2026-12-26 11:30:40 introns slc8a1_all12 
+                                                folder
+1                          16_external_rna/models/exon
+2                          16_external_rna/models/exon
+3                          16_external_rna/models/exon
+4                          16_external_rna/models/exon
+5                          16_external_rna/models/exon
+6                          16_external_rna/models/exon
+7                          16_external_rna/models/exon
+8                          16_external_rna/models/exon
+9                          16_external_rna/models/exon
+10                         16_external_rna/models/exon
+11           16_external_rna/models/exon_nominal_block
+12    16_external_rna/models/implementation_check/exon
+13                         16_external_rna/models/body
+14                         16_external_rna/models/body
+15                         16_external_rna/models/body
+16                         16_external_rna/models/body
+17                         16_external_rna/models/body
+18                         16_external_rna/models/body
+19                         16_external_rna/models/body
+20                         16_external_rna/models/body
+21                         16_external_rna/models/body
+22           16_external_rna/models/body_nominal_block
+23    16_external_rna/models/implementation_check/body
+24                      16_external_rna/models/introns
+25                      16_external_rna/models/introns
+26                      16_external_rna/models/introns
+27                      16_external_rna/models/introns
+28                      16_external_rna/models/introns
+29                      16_external_rna/models/introns
+30                      16_external_rna/models/introns
+31                      16_external_rna/models/introns
+32                      16_external_rna/models/introns
+33        16_external_rna/models/introns_nominal_block
+34 16_external_rna/models/implementation_check/introns
+                        contrast tested excluded n_lrt_q01 n_ql_q01
+1                           brd4  14779    33661       124       58
+2                           etv1  12794    35646       381      383
+3                     etv1_all12  13522    34918       563      550
+4                        top1_2b  12468    35972        30       27
+5                  top1_2b_all12  13336    35104        94       40
+6        top1_2b_alt_fingerprint  12460    35980        32       42
+7         top1_2b_metadata_last6  12564    35876         6        4
+8  fans_top_ctrl_minus_etv1_ctrl  12832    35608        77       69
+9                   slc8a1_all12  14888    33552       150       55
+10              etv1_provisional  12794    35646       381      383
+11              etv1_provisional  14761    33679       481      520
+12              etv1_provisional  12975    35465       108      123
+13                          etv1  12857    35583       537      457
+14                    etv1_all12  13369    35071       796      720
+15                       top1_2b  12463    35977        89       23
+16                 top1_2b_all12  13119    35321       301      172
+17       top1_2b_alt_fingerprint  12483    35957        84       31
+18        top1_2b_metadata_last6  12528    35912        54        9
+19 fans_top_ctrl_minus_etv1_ctrl  12813    35627       220       84
+20                  slc8a1_all12  14424    34016       139       32
+21              etv1_provisional  12857    35583       537      457
+22              etv1_provisional  14583    33857       760      681
+23              etv1_provisional  12972    35468       231      159
+24                          etv1   4962     1946       317      266
+25                    etv1_all12   5081     1827       477      414
+26                       top1_2b   4859     2049        47        6
+27                 top1_2b_all12   5023     1885       200       88
+28       top1_2b_alt_fingerprint   4864     2044        44       11
+29        top1_2b_metadata_last6   4879     2029        38       10
+30 fans_top_ctrl_minus_etv1_ctrl   4953     1955       108       26
+31                  slc8a1_all12   5330     1578        33        2
+32              etv1_provisional   4962     1946       317      266
+33              etv1_provisional   5333     1575       459      374
+34              etv1_provisional   4973     1935       123       72
+Saved 34 models under 16_external_rna/models 
+Sat Dec 26 11:30:51 UTC 2026

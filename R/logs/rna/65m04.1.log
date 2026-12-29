@@ -1,0 +1,69 @@
+Sun Dec 27 16:41:00 UTC 2026
+ Rscript 65_methylation_context/section_65m04_islands_tss.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         
+          FALSE  TRUE
+  islands  6815  8724
+  tss      7000 13581
+1 2064 intervals, 38 different site counts
+2 3128 intervals, 45 different site counts
+3 1682 intervals, 22 different site counts
+4 2405 intervals, 31 different site counts
+5 2280 intervals, 18 different site counts
+6 1860 intervals, 18 different site counts
+7 3211 intervals, 44 different site counts
+8 1925 intervals, 45 different site counts
+9 2059 intervals, 35 different site counts
+10 1795 intervals, 22 different site counts
+11 2941 intervals, 41 different site counts
+12 1260 intervals, 14 different site counts
+13 1436 intervals, 14 different site counts
+14 1434 intervals, 13 different site counts
+15 1471 intervals, 21 different site counts
+16 1122 intervals, 14 different site counts
+17 1834 intervals, 23 different site counts
+18 970 intervals, 12 different site counts
+19 1243 intervals, 11 different site counts
+# A tibble: 4 × 15
+  context rule       annotated_auto_unique untested untested_pct
+  <chr>   <chr>                      <int>    <int>        <dbl>
+1 islands total                      15539     6815         43.9
+2 tss     total                      20581     7000         34.0
+3 islands classified                 15539     6815         43.9
+4 tss     classified                 20581     7000         34.0
+  tested_but_no_passing_cpg untested_with_passing_cpg site_count_match_pct
+                      <int>                     <int>                <dbl>
+1                         0                        15                 96.6
+2                         0                        12                 98.8
+3                         0                         0                100.0
+4                         0                         0                100.0
+  ref_cpg_tested used_cpg_tested used_pct median_ref_cpg_tested
+           <int>           <int>    <dbl>                 <dbl>
+1         602208           99160     16.5                    53
+2         224043           74283     33.2                    12
+3         602208           98834     16.4                    53
+4         224043           74110     33.1                    12
+  median_used_cpg_tested median_depth_untested tested
+                   <dbl>                 <dbl>  <int>
+1                      8                  4.62   8724
+2                      4                  4.19  13581
+3                      8                  4.62   8724
+4                      4                  4.19  13581
+  context chrom    start      end tested bed_num_contexts original classified
+1 islands     1  4496947  4497608   TRUE               12       13         12
+2 islands     1  9545269  9546268   TRUE               30       48         30
+3 islands     1 16656764 16657043   TRUE                9       10          9
+4 islands     1 18058035 18058896   TRUE                6        7          6
+5 islands     1 21961003 21962124   TRUE                2        3          2
+6 islands     1 42694733 42695261   TRUE               14       15         14
+  difference
+1         -1
+2        -18
+3         -1
+4         -1
+5         -1
+6         -1
+Saved both denominators and every distinct coordinate in 65_methylation_context/tables 
+Sun Dec 27 16:43:33 UTC 2026

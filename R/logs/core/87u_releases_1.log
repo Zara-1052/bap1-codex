@@ -1,0 +1,113 @@
+Sun Dec 27 17:01:00 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_87u_releases.py
+372f7d2ed99db4aaf4328d59cb42452bbe239164771da3fd8138f4ce66ccf818  verification/external/replay_87u_releases.py
+README.md: OK
+decision.md: OK
+geography.md: OK
+methods.md: OK
+register.md: OK
+sensitivity.md: OK
+code/bounds.py: OK
+code/check.py: OK
+code/common.py: OK
+code/curves.py: OK
+code/figures.py: OK
+code/geography.py: OK
+code/history.py: OK
+code/integrity.py: OK
+code/matrix.py: OK
+code/replay.sh: OK
+code/run_stage.sh: OK
+code/sensitivity.py: OK
+code/sources.py: OK
+code/transfer.py: OK
+results/age_reference.tsv: OK
+results/amounts.tsv: OK
+results/amounts_library.tsv: OK
+results/common_slope.tsv: OK
+results/context.tsv: OK
+results/curve_fits.tsv: OK
+results/decile_libraries.tsv.gz: OK
+results/deciles.tsv: OK
+results/figure_deciles.tsv: OK
+results/flank_subtraction.tsv: OK
+results/geography.tsv: OK
+results/geography_libraries.tsv: OK
+results/held_controls.tsv: OK
+results/history.tsv: OK
+results/history_check_lp.tsv: OK
+results/history_genomic.tsv: OK
+results/history_intervals.tsv: OK
+results/history_libraries.tsv: OK
+results/history_omit.tsv: OK
+results/history_pooled.tsv: OK
+results/libraries.tsv: OK
+results/matrix.parquet: OK
+results/quintiles.tsv: OK
+results/rank_contrasts.tsv: OK
+results/rank_library_intervals.tsv: OK
+results/specificity.tsv: OK
+results/specificity_balance.tsv: OK
+results/thinning.tsv.gz: OK
+results/training.tsv: OK
+results/transfer.tsv: OK
+results/transfer_summary.tsv: OK
+results/zhao_reference.tsv: OK
+figures/curves.pdf: OK
+figures/curves.png: OK
+figures/history.pdf: OK
+figures/history.png: OK
+../../investigations/development/results/frank_sites.tsv.gz: OK
+../../investigations/nuclear/results/normal_lineage_scores.tsv.gz: OK
+../../investigations/nuclear/results/history_access_controls.tsv.gz: OK
+../../investigations/nuclear/results/history_weights.parquet: OK
+../../investigations/nuclear/results/temporal_split_weights.parquet: OK
+../../investigations/fragments/results/public_metadata.tsv: OK
+../../investigations/temporal_order/results/libraries.tsv: OK
+../opus_audit/fix_rerun/results/fragments_validation.tsv: OK
+../opus_audit/astra_timing/results/counts/counts_unique.tsv.gz: OK
+../opus_audit/astra_timing/results/counts/libraries.tsv: OK
+../opus_audit/astra_timing/results/estimates/library_values.tsv: OK
+../../investigations/nuclear/results/history_repeated_balance.tsv: OK
+../../investigations/nuclear/results/history_repeated_weights.parquet: OK
+../../investigations/nuclear/results/history_balances.tsv.gz: OK
+All three pre-analysis note hashes match. The first path uses the workspace root.
+143 local links verified, including retained section anchors
+All numeric tables and rendered PNGs appear in the replay record.
+1 ["TypeError: dict() got multiple values for keyword argument 'lo'", 'UTC end 2026-12-27T17:01:06+00:00 exit 0']
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_87u_releases.py", line 54, in <module>
+    old=replay("initial",logs/"replay_first.sh.source")
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/R/verification/external/replay_87u_releases.py", line 52, in replay
+    shutil.copytree(target/"logs",out/name)
+  File "/data2/codex/work/environments/astra/lib/python3.12/shutil.py", line 598, in copytree
+    with os.scandir(src) as itr:
+         ^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/data2/bap1-r/work/core/limits_replay/initial/logs'
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_87u_releases.py"
+	User time (seconds): 5.21
+	System time (seconds): 0.21
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 348760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 67441
+	Voluntary context switches: 160
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 30072
+	File system outputs: 22240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+Sun Dec 27 17:01:06 UTC 2026
+exit 1

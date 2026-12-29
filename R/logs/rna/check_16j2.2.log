@@ -1,0 +1,32 @@
+Tue Dec 29 05:17:45 UTC 2026
+Rscript verification/rna/check_16j2.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  panel selection n_genes all_controls_complete
+1  etv1 all_genes     773                  TRUE
+                                                                                   controls
+1 embedded_ctrl1;embedded_ctrl2;embedded_ctrl3;embedded_ctrl4;embedded_ctrl5;embedded_ctrl6
+                                                                                          treated
+1 embedded_etv1_1;embedded_etv1_2;embedded_etv1_3;embedded_etv1_4;embedded_etv1_5;embedded_etv1_6
+  mean_control_corr second_subset_score mean_treated_corr effect_pearson
+1                 1           0.6632857                 1      0.9993456
+  effect_spearman effect_sign_agreement
+1       0.9995259                     1
+Constructed controls and treatments recovered from 924 candidate subsets.
+  n_genes subsets mean_control_correlation effect_pearson old_guard new_guard
+1     773     924                        1      0.9993456     FALSE      TRUE
+  maximum_log_cpm_error max_edgeR_difference
+1          2.664535e-15            0.2402315
+Earlier stopping panel top1_2b
+  measure             alternative maximum_error       r_error
+1    exon top1_2b_alt_fingerprint             0  0.000000e+00
+2    body top1_2b_alt_fingerprint             0  0.000000e+00
+3 introns top1_2b_alt_fingerprint             0  0.000000e+00
+4    exon  top1_2b_metadata_last6             0  0.000000e+00
+5    body  top1_2b_metadata_last6             0 -1.110223e-16
+6 introns  top1_2b_metadata_last6             0  1.110223e-16
+7    exon           top1_2b_all12             0  0.000000e+00
+8    body           top1_2b_all12             0  0.000000e+00
+9 introns           top1_2b_all12             0 -2.220446e-16
+Tue Dec 29 05:17:54 UTC 2026

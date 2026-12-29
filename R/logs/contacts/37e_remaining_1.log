@@ -1,0 +1,197 @@
+Sat Dec 26 13:16:21 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export HIC_NUCLEAR_STUDIES=public_common HIC_NUCLEAR_SAMPLES=d14_ctrl_NovaXP_setA,d14_etv1KD_NovaXP_setA,d8_brd4KD,d8_top1-2bKD,d14_brd4KD_NovaXP_setB;  Rscript 37_nuclear/section_37e_partner_counts.R
+d9c61261758ea5f6f837b7b9b30795eb086b7cbc52d65f00d334c4b252f8c489  37_nuclear/section_37e_partner_counts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘Matrix’ was built under R version 4.4.3 
+    chrom    start      end
+   <char>    <int>    <int>
+1:   chr1 22625000 22650000
+         enh         gene           ac          lab          hgd       strong 
+     0.60000      0.00000      0.98348      1.00000      0.00000      0.00000 
+        weak           NC     etv_loss     etv_gain etv1_tx_loss etv1_tx_gain 
+     0.60000      0.00000      0.08352      0.00000      0.00000      0.00000 
+brd4_tx_loss          all 
+     0.00000      1.00000 
+d14_ctrl_NovaXP_setA 1 26286549 retained upper trans pixels
+d14_ctrl_NovaXP_setA 2 22562675 retained upper trans pixels
+d14_ctrl_NovaXP_setA 3 17206278 retained upper trans pixels
+d14_ctrl_NovaXP_setA 4 19273385 retained upper trans pixels
+d14_ctrl_NovaXP_setA 5 19026635 retained upper trans pixels
+d14_ctrl_NovaXP_setA 6 14092974 retained upper trans pixels
+d14_ctrl_NovaXP_setA 7 13756900 retained upper trans pixels
+d14_ctrl_NovaXP_setA 8 10950231 retained upper trans pixels
+d14_ctrl_NovaXP_setA 9 11314087 retained upper trans pixels
+d14_ctrl_NovaXP_setA 10 8373632 retained upper trans pixels
+d14_ctrl_NovaXP_setA 11 8593834 retained upper trans pixels
+d14_ctrl_NovaXP_setA 12 6385088 retained upper trans pixels
+d14_ctrl_NovaXP_setA 13 5251890 retained upper trans pixels
+d14_ctrl_NovaXP_setA 14 4054318 retained upper trans pixels
+d14_ctrl_NovaXP_setA 15 3446575 retained upper trans pixels
+d14_ctrl_NovaXP_setA 16 2517215 retained upper trans pixels
+d14_ctrl_NovaXP_setA 17 1526288 retained upper trans pixels
+d14_ctrl_NovaXP_setA 18 611155 retained upper trans pixels
+d14_ctrl_NovaXP_setA 19 0 retained upper trans pixels
+    chrom    start      end   enh raw_observed_enh raw_expected_enh
+   <char>    <int>    <int> <num>            <num>            <num>
+1:   chr1 22625000 22650000   0.6            115.8         35.21218
+   raw_conditional_enh balanced_oe_enh
+                 <num>           <num>
+1:             77.8408        3.909502
+                 sample     n bin_size    pixels      total       cis     trans
+                 <char> <int>    <int>     <num>      <num>     <num>     <num>
+1: d14_ctrl_NovaXP_setA 88023    25000 404049570 1058755258 779081285 279673973
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:       225241760            229609897
+Saved 37_nuclear/tables/network/public_common/d14_ctrl_NovaXP_setA.rds 88023 eligible bins
+d14_etv1KD_NovaXP_setA 1 30208803 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 2 26120938 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 3 19780587 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 4 21935607 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 5 21260340 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 6 16011079 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 7 15773687 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 8 12323786 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 9 12971104 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 10 9598119 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 11 9641613 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 12 7147396 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 13 5838649 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 14 4531854 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 15 3784092 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 16 2780747 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 17 1659796 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 18 688199 retained upper trans pixels
+d14_etv1KD_NovaXP_setA 19 0 retained upper trans pixels
+                   sample     n bin_size    pixels      total       cis
+                   <char> <int>    <int>     <num>      <num>     <num>
+1: d14_etv1KD_NovaXP_setA 88023    25000 442379385 1063227650 731380237
+       trans valid_trans_raw valid_trans_balanced
+       <num>           <num>                <num>
+1: 331847413       266701553            273804760
+Saved 37_nuclear/tables/network/public_common/d14_etv1KD_NovaXP_setA.rds 88023 eligible bins
+d8_brd4KD 1 9071487 retained upper trans pixels
+d8_brd4KD 2 8122178 retained upper trans pixels
+d8_brd4KD 3 5903038 retained upper trans pixels
+d8_brd4KD 4 6443440 retained upper trans pixels
+d8_brd4KD 5 6370159 retained upper trans pixels
+d8_brd4KD 6 4862257 retained upper trans pixels
+d8_brd4KD 7 4554703 retained upper trans pixels
+d8_brd4KD 8 3877633 retained upper trans pixels
+d8_brd4KD 9 3930745 retained upper trans pixels
+d8_brd4KD 10 2951292 retained upper trans pixels
+d8_brd4KD 11 3006336 retained upper trans pixels
+d8_brd4KD 12 2113172 retained upper trans pixels
+d8_brd4KD 13 1771572 retained upper trans pixels
+d8_brd4KD 14 1425867 retained upper trans pixels
+d8_brd4KD 15 1117416 retained upper trans pixels
+d8_brd4KD 16 805740 retained upper trans pixels
+d8_brd4KD 17 496479 retained upper trans pixels
+d8_brd4KD 18 210459 retained upper trans pixels
+d8_brd4KD 19 0 retained upper trans pixels
+      sample     n bin_size    pixels     total       cis    trans
+      <char> <int>    <int>     <num>     <num>     <num>    <num>
+1: d8_brd4KD 88023    25000 154495268 286078569 204686728 81391841
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:        68285141             70079426
+Saved 37_nuclear/tables/network/public_common/d8_brd4KD.rds 88023 eligible bins
+d8_top1-2bKD 1 7876291 retained upper trans pixels
+d8_top1-2bKD 2 7163561 retained upper trans pixels
+d8_top1-2bKD 3 5056138 retained upper trans pixels
+d8_top1-2bKD 4 5567574 retained upper trans pixels
+d8_top1-2bKD 5 5524532 retained upper trans pixels
+d8_top1-2bKD 6 4241738 retained upper trans pixels
+d8_top1-2bKD 7 3935191 retained upper trans pixels
+d8_top1-2bKD 8 3361772 retained upper trans pixels
+d8_top1-2bKD 9 3469289 retained upper trans pixels
+d8_top1-2bKD 10 2575453 retained upper trans pixels
+d8_top1-2bKD 11 2619221 retained upper trans pixels
+d8_top1-2bKD 12 1812275 retained upper trans pixels
+d8_top1-2bKD 13 1502825 retained upper trans pixels
+d8_top1-2bKD 14 1186836 retained upper trans pixels
+d8_top1-2bKD 15 963508 retained upper trans pixels
+d8_top1-2bKD 16 702240 retained upper trans pixels
+d8_top1-2bKD 17 427483 retained upper trans pixels
+d8_top1-2bKD 18 180125 retained upper trans pixels
+d8_top1-2bKD 19 0 retained upper trans pixels
+         sample     n bin_size    pixels     total       cis    trans
+         <char> <int>    <int>     <num>     <num>     <num>    <num>
+1: d8_top1-2bKD 88023    25000 138654971 266826653 196438018 70388635
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:        59127179             60272727
+Saved 37_nuclear/tables/network/public_common/d8_top1-2bKD.rds 88023 eligible bins
+d14_brd4KD_NovaXP_setB 1 20284225 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 2 17438430 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 3 13352641 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 4 14860428 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 5 14502905 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 6 10910657 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 7 10656251 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 8 8556109 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 9 8712395 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 10 6398982 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 11 6533492 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 12 4951508 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 13 4144266 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 14 3173548 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 15 2617308 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 16 1918666 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 17 1182162 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 18 460134 retained upper trans pixels
+d14_brd4KD_NovaXP_setB 19 0 retained upper trans pixels
+                   sample     n bin_size    pixels     total       cis
+                   <char> <int>    <int>     <num>     <num>     <num>
+1: d14_brd4KD_NovaXP_setB 88023    25000 337965285 860792634 642314488
+       trans valid_trans_raw valid_trans_balanced
+       <num>           <num>                <num>
+1: 218478146       173909461            177029113
+Saved 37_nuclear/tables/network/public_common/d14_brd4KD_NovaXP_setB.rds 88023 eligible bins
+	Command being timed: "Rscript 37_nuclear/section_37e_partner_counts.R"
+	User time (seconds): 666.96
+	System time (seconds): 165.24
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 13:52.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7477420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 77695752
+	Voluntary context switches: 3980
+	Involuntary context switches: 2455
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 532664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 13:30:13 UTC 2026

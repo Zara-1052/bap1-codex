@@ -1,0 +1,30 @@
+Sun Dec 27 15:15:18 UTC 2026
+ Rscript verification/rna/check_29r04_r10.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+         panel models  genes native historical   native_max historical_max
+        <char>  <int>  <int>  <int>      <int>        <num>          <num>
+1:      models     96 136800    121          0 5.542233e-12   5.551115e-17
+2: sensitivity    320 338200    749          0 8.239631e-12   3.552714e-15
+   largest_changed
+             <num>
+1:    3.231542e-16
+2:    9.400298e-15
+         panel requests maximum_native maximum_historical changed
+        <char>    <int>          <num>              <num>   <int>
+1:      models       96   5.350538e-17       0.000000e+00       0
+2: sensitivity      320   1.723881e-16       2.168404e-19       6
+                  table            field  rows outside decision      max_abs
+33       tables/effects       n_negative    96      13        0 6.000000e+00
+34       tables/effects       n_positive    96      15        0 7.000000e+00
+35       tables/effects    negative_mass    96      15        0 4.062689e-03
+53         tables/genes local_difference 11440       0       32 1.748601e-13
+128 tables/distribution       n_negative   320     101        0 7.000000e+00
+129 tables/distribution       n_positive   320     105        0 5.000000e+00
+130 tables/distribution    negative_mass   320     130        0 7.139984e-03
+Warning message:
+Exact native gene directions differ. See 29r_directions.tsv. 
+
+TRUE 
+ 244 
+244 field comparisons in 16 tables
+Sun Dec 27 15:15:25 UTC 2026

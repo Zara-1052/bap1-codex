@@ -1,0 +1,16 @@
+# Rscript verification/contacts/check_92o_alignment.R
+source("verification/contacts/compare.R")
+base <- Sys.getenv("BAP1_ORIGIN_TEST")
+stopifnot(dir.exists(base))
+inputs <- sub("^[a-f0-9]+  ","",readLines("verification/contacts/92o_alignment_start.sha256"))
+produced <- setdiff(list.files(base,recursive=TRUE),inputs)
+produced <- produced[startsWith(produced,"91_alignment/")]
+stopifnot(all(file.exists(produced)),sum(grepl("/filters/",produced))==75L,sum(grepl("/fits/.*[.]rds$",produced))==42L)
+hash <- function(f) digest::digest(file=f,algo="sha256")
+a <- vapply(produced,hash,character(1))
+b <- vapply(file.path(base,produced),hash,character(1))
+result <- data.table(path=produced,old=unname(a),fresh=unname(b),identical=unname(a==b))
+print(result[identical==FALSE])
+write_precise(result,"verification/contacts/92o_alignment.tsv")
+stopifnot(all(result$identical))
+cat("All checked",nrow(result),"91 default outputs are byte-identical\n")

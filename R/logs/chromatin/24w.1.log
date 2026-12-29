@@ -1,0 +1,241 @@
+Sat Dec 26 17:19:42 UTC 2026
+Rscript 24_offsets/section_24w_offset_evidence.R
+              set_id membership   p99_min   p99_max  rel_spread identical_p99
+              <char>     <char>     <num>     <num>       <num>        <lgcl>
+ 1:           P12_k4        own  77.90640  93.55850 0.200909028         FALSE
+ 2:       adult_atac        own  12.35280  20.36290 0.648444010         FALSE
+ 3:       adult_ctcf        own   6.99000   8.07000 0.154506432         FALSE
+ 4: adult_gst_250724        own  10.32000  11.06000 0.071705499         FALSE
+ 5: adult_gst_260404        own  10.18000  10.29000 0.010805467         FALSE
+ 6:     adult_k27me1        own  18.55000  19.23000 0.036657700         FALSE
+ 7:         adult_k4        own 163.98000 165.66000 0.010245201         FALSE
+ 8:  gst_260404_all6      joint   7.44000   9.58000 0.287634388         FALSE
+ 9:         proxy_ac      proxy  50.56000  51.63000 0.021162968         FALSE
+10:       proxy_atac      proxy  20.05000  20.56000 0.025436421         FALSE
+11:     proxy_k27me1      proxy  18.55000  19.23000 0.036657700         FALSE
+12:     proxy_k36me3      proxy   7.31167   7.89167 0.079325300         FALSE
+13:         proxy_k4      proxy 163.98000 165.66000 0.010245201         FALSE
+14:        proxy_me3      proxy  26.95000  27.16000 0.007792174          TRUE
+15:      proxy_mecp2      proxy   6.78500   7.61500 0.122328658         FALSE
+16:         proxy_ub      proxy   8.82000   9.04000 0.024943342         FALSE
+17:          proxy_z      proxy  34.01000  34.58000 0.016759881         FALSE
+    same_rounded on_grid     n
+          <lgcl>  <lgcl> <int>
+ 1:        FALSE   FALSE     2
+ 2:        FALSE   FALSE    12
+ 3:        FALSE    TRUE     4
+ 4:        FALSE    TRUE     4
+ 5:        FALSE    TRUE     2
+ 6:        FALSE    TRUE     2
+ 7:        FALSE    TRUE     2
+ 8:        FALSE    TRUE     6
+ 9:        FALSE    TRUE     2
+10:        FALSE    TRUE     2
+11:        FALSE    TRUE     2
+12:        FALSE   FALSE     2
+13:        FALSE    TRUE     2
+14:        FALSE    TRUE     2
+15:        FALSE   FALSE     2
+16:        FALSE    TRUE     2
+17:        FALSE    TRUE     2
+                                                                                                                                               label
+                                                                                                                                              <char>
+ 1:                                                                                 not applied: RPKM-like values; two control reference tracks only
+ 2:                                                                                   not applied: RPKM-like values (integer multiples), p99 unequal
+ 3:                                            applied in joint run: ctcf_NEB + ctcf_PCI (one run per preparation pair) (p99 unequal on this subset)
+ 4:                                                                               applied in joint run: gst_adult_all16 (p99 unequal on this subset)
+ 5:                                                                               applied in joint run: gst_adult_all16 (p99 unequal on this subset)
+ 6:                                                                        rnorm output (0.01 grid) of an unidentified run; p99 unequal on this pair
+ 7:                                                                        rnorm output (0.01 grid) of an unidentified run; p99 unequal on this pair
+ 8:                                                                              alternative membership tested and rejected (P12 7.44 vs adult 9.58)
+ 9:                                              ctrl byte-identical to adult H3K27ac Ctrl1; mut = Mut1 x 0.9724 (another 2-dp run); both 2024-01-03
+10:                                       ATACctrl2 x 0.5986 and ATACmut2 x 0.6209 (2-dp grid: a percentile run the plotted ATAC tracks did not get)
+11:                                                                         the manifest adult_k27me1 pair (same files); 2-dp grid, run unidentified
+12:                                            mean of the 6 rnorm replicates per genotype (0.01/6 grid; totals equal to 1e-6, code/proxy_totals.py)
+13:                                     the manifest adult_k4 pair (same files); ctrl = /media/rs_256/pearson_corr/H3K4me3230927ctrlRnormTogether.bw
+14:                                                               mut = plotted H3K27me3mut2 x 0.9832; ctrl matches no plotted replicate (r <= 0.82)
+15: mean of the 8 ctrl / 8 mut adult GST tracks of the 16-track run, incl. the 260404 pair (0.01/8 grid; totals equal to 1e-6, code/proxy_totals.py)
+16:                                  byte-identical to adult H2AK119ub Ctrl4 (2024-07-25) and Mut2 (2024-01-03) of the 12-track run; cross-date pair
+17:                                                                           H2A.Z late ctrl_1 x 1.2474 and mut_1 x 1.2137 (2-dp grid; another run)
+     set_id               track     kind
+     <char>              <char>   <char>
+1: adult_ub adult_ub_ctrl_all_1 2dp_grid
+2: adult_ub adult_ub_ctrl_all_2 2dp_grid
+3: adult_ub adult_ub_ctrl_all_3 2dp_grid
+4: adult_ub adult_ub_ctrl_all_4 2dp_grid
+5: adult_ub  adult_ub_mut_all_1 2dp_grid
+6: adult_ub  adult_ub_mut_all_2 2dp_grid
+7: adult_ub  adult_ub_mut_all_3 2dp_grid
+8: adult_ub  adult_ub_mut_all_4 2dp_grid
+          proxy condition        candidate     n proxy_total mean_total
+         <char>    <char>           <char> <int>       <num>      <num>
+1:  proxy_mecp2      ctrl  gst_adult_all16     8  2614336002 2614336006
+2:  proxy_mecp2      ctrl adult_gst_250917     5  2614336002 2748106768
+3:  proxy_mecp2      ctrl          P13_gst     5  2614336002 2733113987
+4: proxy_k36me3      ctrl     adult_k36me3     6  2457936930 2457936925
+5:  proxy_mecp2       mut  gst_adult_all16     8  2258655808 2258655842
+6:  proxy_mecp2       mut adult_gst_250917     5  2258655808 2485055645
+7:  proxy_mecp2       mut          P13_gst     5  2258655808 2835083881
+8: proxy_k36me3       mut     adult_k36me3     6  2151798043 2151798019
+       ratio
+       <num>
+1: 1.0000000
+2: 0.9513226
+3: 0.9565412
+4: 1.0000000
+5: 1.0000000
+6: 0.9088955
+7: 0.7966804
+8: 1.0000000
+                 track    role                                        copy_path
+                <char>  <char>                                           <char>
+1:  adult_ub_mut_all_2 plotted    /data2/rs_256/hic/ref_bigwigs/H2AK119ubMut.bw
+2:  adult_ub_mut_all_2 plotted  /data2/codex/repos/sdsc/bigwigs/H2AK119ubMut.bw
+3:  adult_ub_mut_all_2    base    /data2/rs_256/hic/ref_bigwigs/H2AK119ubMut.bw
+4:  adult_ub_mut_all_2    base  /data2/codex/repos/sdsc/bigwigs/H2AK119ubMut.bw
+5: adult_ub_ctrl_all_4 plotted   /data2/rs_256/hic/ref_bigwigs/H2AK119ubCtrl.bw
+6: adult_ub_ctrl_all_4 plotted /data2/codex/repos/sdsc/bigwigs/H2AK119ubCtrl.bw
+7: adult_ub_ctrl_all_4    base   /data2/rs_256/hic/ref_bigwigs/H2AK119ubCtrl.bw
+8: adult_ub_ctrl_all_4    base /data2/codex/repos/sdsc/bigwigs/H2AK119ubCtrl.bw
+              proxy
+             <char>
+ 1:    MeCP2Ctrl.bw
+ 2:     MeCP2Mut.bw
+ 3:  H3K27me3Mut.bw
+ 4:   H3K27acMut.bw
+ 5:      H2AzMut.bw
+ 6:     H2AzCtrl.bw
+ 7:      ATACmut.bw
+ 8:     ATACctrl.bw
+ 9: H3K27me3Ctrl.bw
+10:  H3K36me3Mut.bw
+11: H3K36me3Ctrl.bw
+                                                                                    candidate
+                                                                                       <char>
+ 1:                                                                              MeCP2Ctrl.bw
+ 2:                                                                               MeCP2Mut.bw
+ 3:                                                                           H3K27me3mut2.bw
+ 4:                                                                            H3K27acMut1.bw
+ 5:                                    sorted_H2AZ_mut_1_late_aligned_reads.bam_norm_rnorm.bw
+ 6:                                   sorted_H2AZ_ctrl_1_late_aligned_reads.bam_norm_rnorm.bw
+ 7:                                                                               ATACmut2.bw
+ 8:                                                                              ATACctrl2.bw
+ 9:                                                                          H3K27me3ctrl3.bw
+10:  sorted_260221_index_38_Bap1_Math1_mut1_H3K36me3_S15_L003_aligned_reads.bam_norm_rnorm.bw
+11: sorted_260221_index_37_Bap1_Math1_ctrl1_H3K36me3_S14_L003_aligned_reads.bam_norm_rnorm.bw
+            r ratio_median frac_within_1pct
+        <num>        <num>            <num>
+ 1: 1.0000000    1.0000000       1.00000000
+ 2: 1.0000000    1.0000000       1.00000000
+ 3: 0.9999979    0.9831932       1.00000000
+ 4: 0.9999907    0.9723662       1.00000000
+ 5: 0.9994825    1.2137220       1.00000000
+ 6: 0.9994397    1.2473868       1.00000000
+ 7: 0.9953700    0.6208761       1.00000000
+ 8: 0.9942503    0.5985553       1.00000000
+ 9: 0.8592346    0.8623025       0.07601971
+10: 0.7874185    0.6780459       0.01307002
+11: 0.7837854    0.6627558       0.01131376
+                     set_id offset_pooled offset_paired_mean
+                     <char>         <num>              <num>
+ 1:                  P12_ac   0.076115006         0.07524582
+ 2:                 P12_gst   0.022338422         0.02233842
+ 3:                  P12_k4            NA                 NA
+ 4:                 P12_me3   0.282364154         0.30388286
+ 5:                  P12_ub  -0.170284042        -0.17524173
+ 6:                 P13_gst   0.052845790         0.05284579
+ 7:                adult_ac   0.203910513         0.15159525
+ 8:              adult_atac   0.010694721         0.01013554
+ 9:              adult_ctcf  -0.374375901        -0.37674715
+10:        adult_gst_250724  -0.065020670        -0.06502067
+11:        adult_gst_250917  -0.145159900        -0.14515990
+12:        adult_gst_260404  -0.758763808        -0.75876381
+13:            adult_k27me1   0.214126379                 NA
+14:            adult_k36me2  -0.048927926                 NA
+15:            adult_k36me3  -0.191905230                 NA
+16:                adult_k4  -0.014151851                 NA
+17:               adult_me3   0.215184941         0.23636639
+18:              adult_ring   0.095574493                 NA
+19:                adult_ub  -0.248843035        -0.27647473
+20:                 adult_z  -0.220875125                 NA
+21:               adult_zac  -0.037553621                 NA
+22:               adult_zub  -0.285415715                 NA
+23:                 early_z   0.070442630                 NA
+24:               early_zac   0.461403208                 NA
+25:               early_zub  -0.246879414                 NA
+26:       extra_EZH2_260430  -0.168506463        -0.16850646
+27:       extra_EZH2_260522  -0.002593310        -0.00259331
+28: extra_H3K4me3pAG_260404            NA                 NA
+29:     extra_JARID2_260430  -0.183582593        -0.18358259
+30:     extra_JARID2_260522   0.112211852         0.11221185
+31:     extra_RING1B_260430   0.116101379         0.11610138
+32:     extra_RING1B_260522   0.052528717         0.05252872
+33:      extra_SUZ12_260430  -0.412778323        -0.41277832
+34:      extra_SUZ12_260522   0.055807181         0.05580718
+35:                ctcf_NEB  -0.448923376        -0.44892338
+36:                ctcf_PCI  -0.304570915        -0.30457092
+37:         gst_260404_all6  -0.222803656        -0.22280366
+38:         gst_adult_all16  -0.210980115        -0.32298146
+39:                proxy_ac  -0.087218344                 NA
+40:              proxy_atac   0.035785013                 NA
+41:            proxy_k27me1   0.214126379                 NA
+42:            proxy_k36me3  -0.191905217                 NA
+43:                proxy_k4  -0.014151851                 NA
+44:               proxy_me3  -0.008692944                 NA
+45:             proxy_mecp2  -0.210980135                 NA
+46:                proxy_ub  -0.153181291                 NA
+47:                 proxy_z  -0.543056439                 NA
+                     set_id offset_pooled offset_paired_mean
+    offset_median_based pooled_leave_one_out_min pooled_leave_one_out_max
+                  <num>                    <num>                    <num>
+ 1:         0.008307997              0.007250012               0.11428855
+ 2:         0.022338422             -0.020721245               0.06672292
+ 3:                  NA                       NA                       NA
+ 4:         0.291295267              0.175783994               0.42579204
+ 5:        -0.164264056             -0.241657640              -0.10885068
+ 6:         0.081802263              0.040119839               0.07377272
+ 7:         0.168460701              0.101227379               0.27022773
+ 8:         0.027302690             -0.005378046               0.03112493
+ 9:        -0.374375901             -0.460304395              -0.29327898
+10:        -0.065020670             -0.194051484               0.07669401
+11:        -0.071320136             -0.162260404              -0.10032473
+12:        -0.758763808                       NA                       NA
+13:         0.214126379                       NA                       NA
+14:        -0.048989428             -0.061853153              -0.03674352
+15:        -0.223526498             -0.243332406              -0.15311770
+16:        -0.014151851                       NA                       NA
+17:         0.124149474              0.127977050               0.26752375
+18:        -0.063654897             -0.084420788               0.20575058
+19:        -0.235464373             -0.279603696              -0.21622814
+20:        -0.258170554             -0.292318571              -0.13522310
+21:        -0.061157090             -0.110745564               0.03532832
+22:        -0.286060390             -0.300853805              -0.27064478
+23:         0.225614018             -0.052703628               0.32799735
+24:        -0.003463049             -0.169568263               0.65934302
+25:        -0.138802636             -0.430215386              -0.01934669
+26:        -0.168506463                       NA                       NA
+27:        -0.002593310             -0.175669507               0.15192579
+28:                  NA                       NA                       NA
+29:        -0.183582593                       NA                       NA
+30:         0.112211852              0.106202679               0.11819610
+31:         0.116101379                       NA                       NA
+32:         0.052528717             -0.093732643               0.18531740
+33:        -0.412778323                       NA                       NA
+34:         0.055807181             -0.071524828               0.19547503
+35:        -0.448923376                       NA                       NA
+36:        -0.304570915                       NA                       NA
+37:        -0.025284133             -0.309637657              -0.06794720
+38:        -0.215741396             -0.278032108              -0.15369406
+39:        -0.087218344                       NA                       NA
+40:         0.035785013                       NA                       NA
+41:         0.214126379                       NA                       NA
+42:        -0.191905217                       NA                       NA
+43:        -0.014151851                       NA                       NA
+44:        -0.008692944                       NA                       NA
+45:        -0.210980135                       NA                       NA
+46:        -0.153181291                       NA                       NA
+47:        -0.543056439                       NA                       NA
+    offset_median_based pooled_leave_one_out_min pooled_leave_one_out_max
+Saved final scale estimates in 24_offsets/tables 
+Sat Dec 26 17:19:43 UTC 2026
+status=0

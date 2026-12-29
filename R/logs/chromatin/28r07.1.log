@@ -1,0 +1,50 @@
+Sun Dec 27 10:22:44 UTC 2026
+Rscript 28_redteam/section_28r07_digestion_pairs.R
+Key: <date>
+          date               mut     i               ctrl     j   d_sub
+        <char>            <char> <int>             <char> <int>   <num>
+ 1: 2023-09-27 H2AK119ubLateMut1    31 H2AK119ubLateCtrl1    37 -0.1339
+ 2: 2024-01-03 H2AK119ubLateMut2    30 H2AK119ubLateCtrl2    36  0.0784
+ 3: 2024-07-25 H2AK119ubLateMut4    28 H2AK119ubLateCtrl4    34 -0.0614
+ 4: 2024-07-25 H2AK119ubLateMut4    28 H2AK119ubLateCtrl3    35 -0.0335
+ 5: 2024-07-25 H2AK119ubLateMut3    29 H2AK119ubLateCtrl4    34 -0.0644
+ 6: 2024-07-25 H2AK119ubLateMut3    29 H2AK119ubLateCtrl3    35 -0.0365
+ 7: 2025-05-14 H2AK119ubLateMut6    26 H2AK119ubLateCtrl6    32 -0.0063
+ 8: 2025-05-14 H2AK119ubLateMut6    26 H2AK119ubLateCtrl5    33 -0.1424
+ 9: 2025-05-14 H2AK119ubLateMut5    27 H2AK119ubLateCtrl6    32  0.0806
+10: 2025-05-14 H2AK119ubLateMut5    27 H2AK119ubLateCtrl5    33 -0.0555
+Key: <date>
+         date               mut               ctrl   d_sub all_elements_all
+       <char>            <char>             <char>   <num>            <num>
+1: 2025-05-14 H2AK119ubLateMut6 H2AK119ubLateCtrl6 -0.0063        0.3155189
+   top_minus_bottom_all all_elements_mono top_minus_bottom_mono
+                  <num>             <num>                 <num>
+1:            0.6882787         0.3416849             0.7364173
+   fractions               measure          r intercept      slope
+      <char>                <char>      <num>     <num>      <num>
+1: displayed      all_elements_all  0.5521390 0.4078313  0.7237354
+2: displayed  top_minus_bottom_all  0.7200837 0.6863621  0.5653271
+3: displayed     all_elements_mono  0.5672363 0.4519504  0.7940364
+4: displayed top_minus_bottom_mono -0.2728158 0.7439458 -0.1383017
+5:     exact      all_elements_all  0.5521701 0.4078644  0.7238272
+6:     exact  top_minus_bottom_all  0.7200677 0.6863863  0.5653544
+7:     exact     all_elements_mono  0.5672929 0.4519880  0.7941717
+8:     exact top_minus_bottom_mono -0.2727797 0.7439404 -0.1382931
+Empty data.table (0 rows and 4 cols): decile,date,log2_ratio,change
+Key: <date>
+         date measurement  sub_ctrl   sub_mut median_ctrl median_mut
+       <char>      <char>     <num>     <num>       <num>      <num>
+1: 2023-09-27       exact 0.5627161 0.4287618        95.0        135
+2: 2024-01-03       exact 0.2483451 0.3267316       157.0        147
+3: 2024-07-25       exact 0.3343638 0.2853697       143.5        147
+4: 2025-05-14       exact 0.2620611 0.2311197       158.0        158
+   sub_diff_mut_minus_ctrl median_diff pooled_log2
+                     <num>       <num>       <num>
+1:             -0.13395434        40.0   0.2301762
+2:              0.07838649       -10.0   0.5650888
+3:             -0.04899415         3.5   0.4224156
+4:             -0.03094141         0.0   0.3309199
+Descriptive date correlation 0.9392673 
+Saved same-date contrasts under 28_redteam/tables 
+Sun Dec 27 10:22:44 UTC 2026
+status=0

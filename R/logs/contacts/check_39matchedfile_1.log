@@ -1,0 +1,57 @@
+Sun Dec 27 13:14:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=2;  Rscript verification/contacts/check_39matchedfile.R
+a9095b2f4c4c7a9a35eaf849ee80a99ef700b837ebaeb7f7855217c2122ef27d  verification/contacts/check_39matchedfile.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+In parallel::mclapply(ids, check_file, mc.cores = workers, mc.preschedule = FALSE) :
+  4 function calls resulted in an error
+Error: Failed map adult_ctrl Error in FUN(X[[i]], ...) : 
+  all(y$right == b$matched_bias_written[y$j]) is not TRUE
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_39matchedfile.R"
+	User time (seconds): 30.94
+	System time (seconds): 5.22
+	Percent of CPU this job got: 305%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1817476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1928565
+	Voluntary context switches: 1997
+	Involuntary context switches: 81
+	Swaps: 0
+	File system inputs: 1807616
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 13:14:32 UTC 2026

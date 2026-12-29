@@ -1,0 +1,24 @@
+Tue Dec 29 03:30:46 UTC 2026
+RETICULATE_USE_MANAGED_VENV=no UV_OFFLINE=1 RETICULATE_PYTHON=/data2/codex/work/environments/astra/bin/python Rscript verification/rna/check_97ex1416.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Error in `filter()`:
+ℹ In argument: `balance %in% status$balance`.
+Caused by error in `status$balance`:
+! $ operator is invalid for atomic vectors
+Backtrace:
+     ▆
+  1. ├─... %>% ...
+  2. ├─dplyr::filter(., mark == "pooled", balance %in% status$balance)
+  3. ├─dplyr:::filter.data.frame(., mark == "pooled", balance %in% status$balance)
+  4. │ └─dplyr:::filter_rows(.data, dots, by)
+  5. │   └─dplyr:::filter_eval(...)
+  6. │     ├─base::withCallingHandlers(...)
+  7. │     └─mask$eval_all_filter(dots, env_filter)
+  8. │       └─dplyr (local) eval()
+  9. ├─balance %in% status$balance
+ 10. └─base::.handleSimpleError(...)
+ 11.   └─dplyr (local) h(simpleError(msg, call))
+ 12.     └─rlang::abort(message, class = error_class, parent = parent, call = error_call)
+Execution halted

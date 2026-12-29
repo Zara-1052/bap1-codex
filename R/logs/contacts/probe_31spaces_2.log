@@ -1,0 +1,140 @@
+Sun Dec 27 14:04:39 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/probe_31spaces.R
+16d14c09f9a2db3b627b58f7fc9efc290a9a490d43885f0a43d1d312882fd184  verification/contacts/probe_31spaces.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+function (A, min.dist = 1) 
+{
+    if (!hasArg(A)) 
+        stop("A is missing")
+    if (!is.numeric(min.dist)) 
+        stop("min.dist must be numeric")
+    A <- toGRanges(A)
+    return(GenomicRanges::reduce(A, min.gapwidth = min.dist))
+}
+June generated pool 77259 bases 170508470 
+             source              target n_query n_target     mean        sd
+             <char>              <char>   <int>    <int>    <num>     <num>
+1: adult_K27ac_down    adult_K27ac_down    5340     5340 385.2223 18.360822
+2: adult_K27ac_down      adult_K27ac_up    5340     3282 236.2631 14.652793
+3: adult_K27ac_down   adult_K27me3_down    5340     1554 110.4847 10.084420
+4: adult_K27ac_down     adult_K27me3_up    5340     1371  98.6440  9.402005
+5: adult_K27ac_down ATAC_down@adult_DPA    5340     3683 217.0581 14.641235
+6: adult_K27ac_down   ATAC_up@adult_DPA    5340     7470 466.3255 21.328208
+   effective predicted
+       <num>     <num>
+1:  74023.75  369.0910
+2:  74179.51  226.8458
+3:  75108.68  107.4096
+4:  74217.79   94.7610
+5:  90608.09  254.5622
+6:  85540.68  516.3127
+stored merged length 
+               77259 
+July6 generated pool 6903 bases 1452210544 
+                source              target n_query n_target      mean        sd
+                <char>              <char>   <int>    <int>     <num>     <num>
+1: adult_down_boundary adult_down_boundary    2237     2237  379.2206 21.867075
+2: adult_down_boundary    adult_down_loops    2237     5624 1434.4508 83.252761
+3: adult_down_boundary   adult_up_boundary    2237     2585  445.2384 24.095444
+4: adult_down_boundary      adult_up_loops    2237     6836 1743.3959 81.704895
+5: adult_down_boundary           TADs_down    2237      182   46.4297  6.229859
+6: adult_down_boundary      TADs_invariant    2237     2735  697.9944 24.129161
+   effective  predicted
+       <num>      <num>
+1: 13195.931  724.92670
+2:  8770.526 1822.52470
+3: 12987.750  837.70028
+4:  8771.463 2215.28785
+5:  8768.827   58.97928
+6:  8765.393  886.30958
+stored merged length 
+                6903 
+  seqnames   start     end width strand
+1     chr1 3350001 3375000 25000      *
+2     chr1 3510001 3520000 10000      *
+3     chr1 3650001 3690000 40000      *
+4     chr1 3830001 3840000 10000      *
+July14S generated pool 17393 bases 1535391903 
+             source                   target n_query n_target       mean
+             <char>                   <char>   <int>    <int>      <num>
+1: adult_K27ac_down      adult_down_boundary    5310     2201   902.0716
+2: adult_K27ac_down         adult_down_loops    5310     5606  2297.2703
+3: adult_K27ac_down adult_invariant_boundary    5310    18508  7583.7385
+4: adult_K27ac_down    adult_invariant_loops    5310    41200 16884.1072
+5: adult_K27ac_down        adult_up_boundary    5310     2551  1044.8087
+6: adult_K27ac_down           adult_up_loops    5310     6781  2777.2755
+          sd effective  predicted
+       <num>     <num>      <num>
+1:  27.44687  12956.08   671.9548
+2:  93.53759  12957.93  1711.4851
+3: 141.37903  12958.98  5650.4042
+4: 359.48649  12957.27 12578.1636
+5:  30.80575  12964.87   778.8081
+6:  93.83785  12964.90  2070.2070
+stored merged length 
+               17393 
+September_A generated pool 26015 bases 10795143 
+            source          target n_query n_target      mean        sd
+            <char>          <char>   <int>    <int>     <num>     <num>
+1: DevControl_down DevControl_down    7869     7869 2380.3340 33.770465
+2: DevControl_down   DevControl_up    7869     6164 1864.1892 31.728042
+3: DevControl_down  GenoEarly_down    7869      269   81.4023  7.563966
+4: DevControl_down    GenoEarly_up    7869     2540  768.6282 22.046927
+5: DevControl_down   GenoLate_down    7869     1600  483.8658 17.812662
+6: DevControl_down     GenoLate_up    7869     9900 2994.5778 35.960232
+   effective  predicted
+       <num>      <num>
+1:  26013.64 2380.20992
+2:  26019.10 1864.48264
+3:  26003.70   81.36694
+4:  26003.81  768.29752
+5:  26020.44  483.96694
+6:  26014.72 2994.54545
+stored merged length 
+               26015 
+	Command being timed: "Rscript verification/contacts/probe_31spaces.R"
+	User time (seconds): 11.86
+	System time (seconds): 0.57
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 972596
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 260924
+	Voluntary context switches: 32
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:04:52 UTC 2026

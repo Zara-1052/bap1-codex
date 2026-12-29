@@ -1,0 +1,66 @@
+Tue Dec 29 02:14:48 UTC 2026
+Rscript 96_gene_development/section_96gd01_fixed_fifths.R
+a9393805f51ae010b70d8298b5afa8d6fa54da9b53ac197ea77990002f1779ed  96_gene_development/section_96gd01_fixed_fifths.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+71200 grid positions, 8633 excluded before ranking
+# A tibble: 5 × 8
+   gene positions score gene_rank upper tail_size gene_id               name  
+  <int>     <int> <dbl>     <int> <lgl>     <int> <chr>                 <chr> 
+1  5698        12 -2.98      2336 FALSE         2 ENSMUSG00000005514.14 Por   
+2 12789        83 -2.98      2337 FALSE        16 ENSMUSG00000036264.9  Fstl4 
+3    96        34 -2.98      2338 FALSE         6 ENSMUSG00000026109.14 Tmeff2
+4 14551        10 -2.98      2339 TRUE          2 ENSMUSG00000020658.10 Efr3b 
+5 14360        11 -2.98      2340 TRUE          2 ENSMUSG00000021048.7  Mthfd1
+# A tibble: 2 × 4
+  upper genes  bins per_tail
+  <lgl> <int> <int>    <int>
+1 FALSE  2338 49158     8901
+2 TRUE    584 13409     2441
+# A tibble: 3 × 4
+  side   tied_top tied_bottom     n
+  <chr>  <lgl>    <lgl>       <int>
+1 high   FALSE    FALSE        2441
+2 low    FALSE    FALSE        2441
+3 middle FALSE    FALSE        8527
+# A tibble: 5 × 10
+  name    gene_id          chrom  start     n    ac20 from_top from_bottom side 
+  <chr>   <chr>            <chr>  <int> <int>   <dbl>    <int>       <int> <chr>
+1 Kirrel3 ENSMUSG00000032… chr9  3.49e7    40  0.631         1         109 high 
+2 Kirrel3 ENSMUSG00000032… chr9  3.49e7    44  0.115         2         108 high 
+3 Kirrel3 ENSMUSG00000032… chr9  3.45e7    33 -0.0807        3         107 high 
+4 Kirrel3 ENSMUSG00000032… chr9  3.50e7    71 -0.133         4         106 high 
+5 Kirrel3 ENSMUSG00000032… chr9  3.49e7    48 -0.282         5         105 high 
+# ℹ 1 more variable: weight_in_gene <dbl>
+# A tibble: 3 × 4
+  mark            high     low high_minus_low
+  <chr>          <dbl>   <dbl>          <dbl>
+1 d_adult_ac   -2.65    1.27           -3.92 
+2 d_adult_atac  0.0121 -0.0936          0.106
+3 d_adult_ub    4.52   -3.05            7.57 
+Saved gene and interval ranks, including unused positions, under 96_gene_development/tables 
+	Command being timed: "Rscript 96_gene_development/section_96gd01_fixed_fifths.R"
+	User time (seconds): 2.25
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 197092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 55551
+	Voluntary context switches: 31
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:14:50 UTC 2026

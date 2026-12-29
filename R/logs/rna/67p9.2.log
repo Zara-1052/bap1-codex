@@ -1,0 +1,57 @@
+Sun Dec 27 09:59:56 UTC 2026
+Rscript 67_snp_blocks/section_67p9_region_choice.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+           rule       lo      hi       bp already_flagged outside_list
+1  initial_core 49000000 6.9e+07 20000000          175000     19825000
+2 minority_core 47500000 6.9e+07 21500000          175000     21325000
+3 extended_test 44000000 6.9e+07 25000000          175000     24825000
+4   review_flag 30000000 7.2e+07 42000000        13175000     28825000
+                                        assay          rule inside hits outside
+initial_core.adult                      adult  initial_core     84   11   17995
+initial_core.adult_H2AK119ub  adult_H2AK119ub  initial_core    134  102   40718
+initial_core.p12                          p12  initial_core     43    6   14454
+minority_core.adult                     adult minority_core     92   14   17987
+minority_core.adult_H2AK119ub adult_H2AK119ub minority_core    161  118   40691
+minority_core.p12                         p12 minority_core     52   10   14445
+extended_test.adult                     adult extended_test    118   15   17961
+extended_test.adult_H2AK119ub adult_H2AK119ub extended_test    220  158   40632
+extended_test.p12                         p12 extended_test     73   12   14424
+review_flag.adult                       adult   review_flag    277   25   17802
+review_flag.adult_H2AK119ub   adult_H2AK119ub   review_flag    509  312   40343
+review_flag.p12                           p12   review_flag    198   26   14299
+                              other_hits flagged extra_hits sample_or
+initial_core.adult                  1532       0         11  1.619273
+initial_core.adult_H2AK119ub       16458       2        101  4.698551
+initial_core.p12                    1512       0          6  1.388031
+minority_core.adult                 1529       0         14  1.931982
+minority_core.adult_H2AK119ub      16442       2        117  4.047182
+minority_core.p12                   1508       0         10  2.042598
+extended_test.adult                 1528       0         15  1.566201
+extended_test.adult_H2AK119ub      16402       2        157  3.764627
+extended_test.p12                   1506       0         12  1.687414
+review_flag.adult                   1518      58         19  1.064214
+review_flag.adult_H2AK119ub        16248     204        165  2.348634
+review_flag.p12                     1492      41         18  1.297548
+                              conditional_or        lo       hi            p
+initial_core.adult                  1.619220 0.7727297 3.078990 1.652557e-01
+initial_core.adult_H2AK119ub        4.698380 3.1293883 7.229141 8.867352e-17
+initial_core.p12                    1.387995 0.4780147 3.324851 4.499740e-01
+minority_core.adult                 1.931890 1.0072751 3.448887 3.617427e-02
+minority_core.adult_H2AK119ub       4.047047 2.8302457 5.883468 5.968518e-17
+minority_core.p12                   2.042466 0.9118605 4.147442 6.342445e-02
+extended_test.adult                 1.566154 0.8437806 2.713594 1.331513e-01
+extended_test.adult_H2AK119ub       3.764507 2.7874623 5.138597 5.463685e-21
+extended_test.p12                   1.687340 0.8249753 3.174169 1.206473e-01
+review_flag.adult                   1.064210 0.6734495 1.614281 7.449309e-01
+review_flag.adult_H2AK119ub         2.348584 1.9563584 2.824855 3.320358e-21
+review_flag.p12                     1.297522 0.8212464 1.975377 2.409435e-01
+     assay       id chrom    start      end positive      mid listed
+9153 adult Trappc11  chr8 47490114 47533470     TRUE 47511792  FALSE
+9156 adult AA386476  chr8 47675390 47685239     TRUE 47680314  FALSE
+9160 adult    Tenm3  chr8 48227681 48844026     TRUE 48535854  FALSE
+     initial_core minority_core extended_test review_flag
+9153        FALSE          TRUE          TRUE        TRUE
+9156        FALSE          TRUE          TRUE        TRUE
+9160        FALSE          TRUE          TRUE        TRUE
+Saved the four interval definitions and all support rows to 67_snp_blocks/regional 
+Sun Dec 27 09:59:57 UTC 2026

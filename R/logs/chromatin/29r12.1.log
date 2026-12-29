@@ -1,0 +1,113 @@
+Sun Dec 27 12:20:46 UTC 2026
+Rscript 29_raw/section_29r12_me3_normalization.R
+     stage   mode                key    depth      tmm historical
+    <char> <char>             <char>    <int>    <num>      <num>
+ 1:  early  map30 H3K27me3EarlyCtrl1 12501322 17639425   10890287
+ 2:  early  map30  H3K27me3EarlyMut1 12206013 17643649    9575942
+ 3:  early  map30 H3K27me3EarlyCtrl2 15109839 17810819   15302730
+ 4:  early  map30  H3K27me3EarlyMut2  6887051  7536326    6665607
+ 5:  early  map30 H3K27me3EarlyCtrl3 12235540  8753529   14082267
+ 6:  early  map30  H3K27me3EarlyMut3 10084317  9987784    9857587
+ 7:  early  map30 H3K27me3EarlyCtrl4 10032172  6278301   12580159
+ 8:  early  map30  H3K27me3EarlyMut4  7098107  6084421    7510543
+ 9:  early unique H3K27me3EarlyCtrl1 11745181 16430100   10246347
+10:  early unique  H3K27me3EarlyMut1 11348551 16273888    8836299
+11:  early unique H3K27me3EarlyCtrl2 14091300 16558063   14382487
+12:  early unique  H3K27me3EarlyMut2  6172461  6686070    5922201
+13:  early unique H3K27me3EarlyCtrl3  9344309  6836050   10810366
+14:  early unique  H3K27me3EarlyMut3  7735330  7655774    7520255
+15:  early unique H3K27me3EarlyCtrl4  7127034  4521532    9024306
+16:  early unique  H3K27me3EarlyMut4  5254041  4479669    5546188
+    historical_disjoint median_ref median_disjoint
+                  <num>      <int>           <int>
+ 1:            10808096        116             115
+ 2:             9586311        102             102
+ 3:            15319301        163             163
+ 4:             6672824         71              71
+ 5:            14097516        150             150
+ 6:             9868261        105             105
+ 7:            12593781        134             134
+ 8:             7518675         80              80
+ 9:            10284338        109             109
+10:             8869062         94              94
+11:            14341463        153             152
+12:             5944159         63              63
+13:            10850449        115             115
+14:             7453786         80              79
+15:             8963414         96              95
+16:             5566752         59              59
+     stage   mode reference     n quantile    cutoff
+    <char> <char>    <char> <int>    <num>     <num>
+ 1:  early  map30   primary 11393     0.05 0.2642990
+ 2:  early  map30   primary 11393     0.10 0.3428183
+ 3:  early  map30   primary 11393     0.25 0.5460841
+ 4:  early  map30   primary 11393     0.50 1.0032943
+ 5:  early  map30  disjoint 11303     0.05 0.2646763
+ 6:  early  map30  disjoint 11303     0.10 0.3434779
+ 7:  early  map30  disjoint 11303     0.25 0.5473341
+ 8:  early  map30  disjoint 11303     0.50 1.0046065
+ 9:  early unique   primary 11393     0.05 0.2629310
+10:  early unique   primary 11393     0.10 0.3435854
+11:  early unique   primary 11393     0.25 0.5449819
+12:  early unique   primary 11393     0.50 1.0008792
+13:  early unique  disjoint 11303     0.05 0.2638519
+14:  early unique  disjoint 11303     0.10 0.3445991
+15:  early unique  disjoint 11303     0.25 0.5471086
+16:  early unique  disjoint 11303     0.50 1.0037338
+     stage   mode         key    depth      tmm historical historical_disjoint
+    <char> <char>      <char>    <int>    <num>      <num>               <num>
+ 1:  adult  map30 SRR37101551  6063331  6116687    6593621             6572597
+ 2:  adult  map30 SRR37101546  6357786  6734190    5444274             5426915
+ 3:  adult  map30 SRR37101550 11074757  8527265   13308226            13326092
+ 4:  adult  map30 SRR37101545 10261584  9427585    9920677             9949345
+ 5:  adult  map30 SRR37101548 15733555 15709891   17603153            17607325
+ 6:  adult  map30 SRR37101544 13482675 12412802   13308226            13326092
+ 7:  adult  map30 SRR37101547  8480388  9662919    8650347             8683064
+ 8:  adult  map30 SRR37101543  8477748 10707835    6956573             6934392
+ 9:  adult unique SRR37101551  5346771  5323057    5810776             5797397
+10:  adult unique SRR37101546  5597843  5830728    4781784             4770775
+11:  adult unique SRR37101550  8322767  6720675    9987270            10024666
+12:  adult unique SRR37101545  6027048  5518761    5931833             5918176
+13:  adult unique SRR37101548 14601227 14857780   16221748            16305179
+14:  adult unique SRR37101544 12388221 11177609   12166311            12198690
+15:  adult unique SRR37101547  7944323  9111914    8110874             8092200
+16:  adult unique SRR37101543  7984189  9888259    6537122             6522072
+    median_ref median_disjoint
+         <int>           <int>
+ 1:        109             109
+ 2:         90              90
+ 3:        220             221
+ 4:        164             165
+ 5:        291             292
+ 6:        220             221
+ 7:        143             144
+ 8:        115             115
+ 9:         96              96
+10:         79              79
+11:        165             166
+12:         98              98
+13:        268             270
+14:        201             202
+15:        134             134
+16:        108             108
+     stage   mode reference     n quantile    cutoff
+    <char> <char>    <char> <int>    <num>     <num>
+ 1:  adult  map30   primary 11393     0.05 0.4328143
+ 2:  adult  map30   primary 11393     0.10 0.5157761
+ 3:  adult  map30   primary 11393     0.25 0.6980789
+ 4:  adult  map30   primary 11393     0.50 1.0101891
+ 5:  adult  map30  disjoint 11303     0.05 0.4348498
+ 6:  adult  map30  disjoint 11303     0.10 0.5161836
+ 7:  adult  map30  disjoint 11303     0.25 0.6978731
+ 8:  adult  map30  disjoint 11303     0.50 1.0093817
+ 9:  adult unique   primary 11393     0.05 0.4340789
+10:  adult unique   primary 11393     0.10 0.5171804
+11:  adult unique   primary 11393     0.25 0.6977181
+12:  adult unique   primary 11393     0.50 1.0081114
+13:  adult unique  disjoint 11303     0.05 0.4358722
+14:  adult unique  disjoint 11303     0.10 0.5187824
+15:  adult unique  disjoint 11303     0.25 0.6990266
+16:  adult unique  disjoint 11303     0.50 1.0092363
+Saved exposure scales and reference distributions under 29_raw/tables/precision 
+Sun Dec 27 12:20:54 UTC 2026
+status=0

@@ -1,0 +1,43 @@
+Tue Dec 29 02:27:30 UTC 2026
+Rscript 97_chromatin_discussion/section_97c01_percentile_shift.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    lib p99_input p99_plotted multiplier measured_ratio chr19_median
+1 Ctrl5   13.1623        8.49  0.6450240      0.6454552    0.6457862
+2 Ctrl6   14.8600        8.49  0.5713324      0.5714130    0.5715569
+3  Mut5   15.7400        8.49  0.5393901      0.5393724    0.5395627
+4  Mut6   17.2135        8.49  0.4932175      0.4935319    0.4937997
+       scope     source    control     mutant  log2_ratio      pooled
+1      T_all percentile 2073621346 1805010304 -0.20014540 -0.20025744
+2      T_all rpkm_input 3414416276 3498510661  0.03510193  0.03457646
+3 T_readable percentile 2042042654 1777547160 -0.20012517 -0.20023079
+4 T_readable rpkm_input 3362456696 3445237205  0.03508763  0.03455549
+     percent added_log2
+1 -12.953717 -0.2352473
+2   2.462921  0.0000000
+3 -12.952496 -0.2352128
+4   2.461906  0.0000000
+# A tibble: 4 × 6
+  date       n_ctrl n_mut offset ratio_of_means percent
+  <chr>       <int> <int>  <dbl>          <dbl>   <dbl>
+1 2023-09-27      1     1 -0.299         -0.299   -18.7
+2 2024-01-03      1     1 -0.435         -0.435   -26.0
+3 2024-07-25      2     2 -0.170         -0.172   -11.1
+4 2025-05-14      2     2 -0.200         -0.200   -13.0
+Equal-date mean -0.275773 log2, equivalent to -17.399%
+# A tibble: 2 × 4
+  type      observed per_fragment per_coverage
+  <chr>        <dbl>        <dbl>        <dbl>
+1 frag_all    -0.276       -0.273       -0.239
+2 frag_q30u   -0.276       -0.275       -0.245
+# A tibble: 4 × 6
+  peak_start genotype me3_percent_min me3_percent_max gain_percent_min
+  <chr>      <chr>              <dbl>           <dbl>            <dbl>
+1 as_read    ctrl                27.6            38.8             17.2
+2 as_read    mut                 15.2            21.3             41.7
+3 workbook   ctrl                27.6            38.8             17.2
+4 workbook   mut                 15.2            21.3             41.7
+# ℹ 1 more variable: gain_percent_max <dbl>
+Saved 12 library identities, dates, denominators and tail fractions in 97_chromatin_discussion/tables 
+Tue Dec 29 02:27:31 UTC 2026
+status=0

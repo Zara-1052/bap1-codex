@@ -1,0 +1,70 @@
+Tue Dec 29 01:44:06 UTC 2026
+ Rscript 69_granule_dna/section_69gd02_observed_ranges.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+           run channel stage   first     last
+1  SRR38318573      BS    P7       1  8000000
+2  SRR38318574      BS    P7       1  8000000
+5  SRR38318577      BS   P21       1  8000000
+6  SRR38318578      BS   P21       1  8000000
+3  SRR38318575    OxBS    P7       1  8000000
+4  SRR38318576    OxBS    P7       1  8000000
+7  SRR38318579    OxBS   P21       1  8000000
+8  SRR38318580    OxBS   P21       1  8000000
+11 SRR38318573      BS    P7 8000001 16000000
+21 SRR38318574      BS    P7 8000001 16000000
+ [1] "/home/ubuntu/miniconda3/bin/conda"                                   
+ [2] "run"                                                                 
+ [3] "--no-capture-output"                                                 
+ [4] "--prefix"                                                            
+ [5] "/home/ubuntu/miniconda3/envs/te_analysis"                            
+ [6] "vdb-dump"                                                            
+ [7] "https://sra-pub-run-odp.s3.amazonaws.com/sra/SRR38318573/SRR38318573"
+ [8] "-T"                                                                  
+ [9] "SEQUENCE"                                                            
+[10] "-f"                                                                  
+[11] "tab"                                                                 
+[12] "-I"                                                                  
+[13] "-R"                                                                  
+[14] "1-8000000"                                                           
+[15] "-C"                                                                  
+[16] "READ,(INSDC:quality:text:phred_33)QUALITY"                           
+[17] "--output-buffer-size"                                                
+[18] "8388608"                                                             
+[19] "--disable-multithreading"                                            
+          run first    last   pairs measured conflict overlap disagree  events
+1 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+2 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+3 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+4 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+5 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+6 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+7 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+8 SRR38318573     1 8000000 8000000  2182808    14409 1006680       12 4926679
+  mate block centered  exact paired
+1    1     0  1111523 976382 741489
+2    1     1  1060851 914743 701591
+3    1     2   949313 793259 616571
+4    1     3   806945 648158 517885
+5    2     0  1042385 883394 713387
+6    2     1   956858 785216 658866
+7    2     2   822399 650695 568160
+8    2     3   674589 503791 452930
+      sample stage chemical    pairs   events overlap disagree conflict
+1 GSM9705185   P21       BS 48000000 25137717 4739369      103    77985
+2 GSM9705183    P7       BS 48000000 30971318 6565356       58    95877
+3 GSM9705186   P21     OxBS 48000000 23336731 6230792       62    82571
+4 GSM9705184    P7     OxBS 48000000 26139008 6665853       46    88001
+Saved first_three, 24 ranges, 192000000 paired spots and 105584774 events in 69_granule_dna/tables
+      sample stage chemical    pairs   events  overlap disagree conflict
+1 GSM9705185   P21       BS 96000000 50931190  9668545      214   161644
+2 GSM9705183    P7       BS 96000000 62721351 13383898      109   197729
+3 GSM9705186   P21     OxBS 96000000 47092931 12639839      115   169270
+4 GSM9705184    P7     OxBS 96000000 53646631 13859217       94   188248
+Saved first_six, 48 ranges, 384000000 paired spots and 214392103 events in 69_granule_dna/tables
+      sample stage chemical     pairs    events  overlap disagree conflict
+1 GSM9705185   P21       BS 281041659 140383102 25589240      550   415935
+2 GSM9705183    P7       BS 247369206 151851134 31137188      270   445841
+3 GSM9705186   P21     OxBS 222831401 103749436 26894137      281   348619
+4 GSM9705184    P7     OxBS 462061809 248603227 62383787      478   826275
+Saved all, 155 ranges, 1213304075 paired spots and 644586899 events in 69_granule_dna/tables
+Tue Dec 29 01:44:39 UTC 2026

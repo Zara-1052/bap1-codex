@@ -1,0 +1,74 @@
+Sun Dec 27 18:03:27 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_trans/section_39q1b_reported_bias.R
+25f59314fbaf9beb475a304749f7ef4ded62e57d072c09a418b9e6bfc68c7ffb  39_trans/section_39q1b_reported_bias.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+[1] 220.6323 285.7618 335.9381
+   finite     n median_after
+   <lgcl> <int>        <num>
+1:  FALSE  1127           NA
+2:   TRUE 23512     1.011991
+           id  bins omitted_ones discarded      p05   median      p95 positive
+       <char> <int>        <int>     <int>    <num>    <num>    <num>    <int>
+1:   P13_ctrl 24639         1118     23521 225.7462 326.2857 390.8084    24034
+2:    P13_mut 24639         1112     23527 223.8597 331.6240 397.7198    24032
+3: adult_ctrl 24639         1127     23512 220.6323 285.7618 335.9381    24033
+4:  adult_mut 24639         1178     23461 213.6868 273.7813 320.4572    24036
+   possible_pairs observed_pairs  contacts        prior possible_prior
+            <num>          <int>     <int>        <num>          <num>
+1:      272660931      173017819 397638809 5.779752e-09   3.667559e-09
+2:      272616742      172306148 402582817 5.803623e-09   3.668153e-09
+3:      272637324      122820041 227688806 8.141994e-09   3.667876e-09
+4:      272706486      115987609 209416504 8.621611e-09   3.666946e-09
+    depth_prior
+          <num>
+1: 2.514845e-09
+2: 2.483961e-09
+3: 4.391959e-09
+4: 4.775173e-09
+Saved the initial bias and trans-pair diagnostics in 39_trans/tables 
+	Command being timed: "Rscript 39_trans/section_39q1b_reported_bias.R"
+	User time (seconds): 0.54
+	System time (seconds): 0.12
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 140972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39676
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 10456
+	File system outputs: 38368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 18:03:28 UTC 2026

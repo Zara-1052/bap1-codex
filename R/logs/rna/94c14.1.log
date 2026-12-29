@@ -1,0 +1,44 @@
+Tue Dec 29 00:45:04 UTC 2026
+ Rscript 94_chipseeker/section_94c14_robustness.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+, , point_reversal = FALSE
+
+        resolved_alt
+resolved FALSE TRUE
+   FALSE   288   28
+   TRUE     50  960
+
+, , point_reversal = TRUE
+
+        resolved_alt
+resolved FALSE TRUE
+   FALSE    88    4
+   TRUE     10    0
+
+    alt_geometry alt_tss alt_chromset           stat          label category
+190     fullpeak    1000    chr1-19,X down_minus_inv adult_H3K27me3 Exon/UTR
+194     fullpeak    1000      chr1-19 down_minus_inv adult_H3K27me3 Exon/UTR
+198     fullpeak    3000    chr1-19,X down_minus_inv adult_H3K27me3 Exon/UTR
+202     fullpeak    3000      chr1-19 down_minus_inv adult_H3K27me3 Exon/UTR
+402     fullpeak    3000    chr1-19,X down_minus_inv    P12_H3K27ac Exon/UTR
+406     fullpeak    3000      chr1-19 down_minus_inv    P12_H3K27ac Exon/UTR
+            lab      lab_lo        lab_hi         alt       alt_lo     alt_hi
+190 -0.01186966 -0.02354469 -0.0001946334 0.009426737 -0.009313177 0.02816665
+194 -0.01186966 -0.02354469 -0.0001946334 0.009580852 -0.009274534 0.02843624
+198 -0.01186966 -0.02354469 -0.0001946334 0.010475746 -0.007295269 0.02824676
+202 -0.01186966 -0.02354469 -0.0001946334 0.010970415 -0.006888635 0.02882946
+402 -0.01711613 -0.02581637 -0.0084158917 0.005335642 -0.007157414 0.01782870
+406 -0.01711613 -0.02581637 -0.0084158917 0.004723796 -0.007793446 0.01724104
+    available resolved resolved_alt point_reversal  flip lost
+190      TRUE     TRUE        FALSE           TRUE FALSE TRUE
+194      TRUE     TRUE        FALSE           TRUE FALSE TRUE
+198      TRUE     TRUE        FALSE           TRUE FALSE TRUE
+202      TRUE     TRUE        FALSE           TRUE FALSE TRUE
+402      TRUE     TRUE        FALSE           TRUE FALSE TRUE
+406      TRUE     TRUE        FALSE           TRUE FALSE TRUE
+  original resolved tested available lost resolved_flip point_reversal
+1       84       60   1428      1428   60             0            102
+  resolved_to_opposite_point
+1                         10
+Saved all alternatives and 60 changes in the historical display in 94_chipseeker/tables 
+Tue Dec 29 00:45:05 UTC 2026

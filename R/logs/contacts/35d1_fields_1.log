@@ -1,0 +1,84 @@
+Sun Dec 27 10:33:17 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 35_partners/section_35d1_response_pairs.R
+689e5c1c3e442f5086702aa2b415fd2a6e548df59717656915b3667403dd3af9  35_partners/section_35d1_response_pairs.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom   start    total_b1   total_b2 nulltotal_b1 nulltotal_b2
+   <char>   <int>       <num>      <num>        <num>        <num>
+1:   chr1 3000000 -0.12212347 -1.3274331   -0.2123888   -0.3451327
+2:   chr1 3025000 -0.49519227  0.5778841   -1.5503204   -1.5092954
+3:   chr1 3050000  0.06711296 -0.1874330    0.1446521   -0.2136367
+Empty data.table (0 rows and 7 cols): name,Ensembl_ID,chrom,strand,tss,boundary...
+Warning messages:
+1: In `[.data.table`(lookup, index, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+2: In `[.data.table`(lookup, index, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+10409 genes in 8791 measured positions
+     chrom  bins   RNA RNA_first domains low_CpG
+    <char> <int> <int>     <int>   <int>   <int>
+ 1:   chr1  7498   581       581     371    1110
+ 2:  chr10  4543   458       458     262     394
+ 3:  chr11  4449   709       709     239     285
+ 4:  chr12  4239   344       344     221     453
+ 5:  chr13  4470   357       357     238     326
+ 6:  chr14  4232   321       321     182     466
+ 7:  chr15  3516   350       350     209     368
+ 8:  chr16  3510   283       283     180     300
+ 9:  chr17  3456   393       393     175     368
+10:  chr18  3112   254       254     181     249
+11:  chr19  2093   272       272     113      88
+12:   chr2  6290   697       697     417     581
+13:   chr3  5576   444       444     322     731
+14:   chr4  5775   604       604     371     729
+15:   chr5  5748   637       637     295     571
+16:   chr6  5468   491       491     304     664
+17:   chr7  5038   635       635     333     514
+18:   chr8  4415   436       436     220     421
+19:   chr9  4369   525       525     243     305
+Saved paired responses, boundary choices and the RNA crosswalk in 35_partners/tables 
+	Command being timed: "Rscript 35_partners/section_35d1_response_pairs.R"
+	User time (seconds): 7.53
+	System time (seconds): 0.93
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 910008
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5
+	Minor (reclaiming a frame) page faults: 432513
+	Voluntary context switches: 1952
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 1168
+	File system outputs: 45776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 10:33:26 UTC 2026

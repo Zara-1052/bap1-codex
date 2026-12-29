@@ -1,0 +1,48 @@
+Tue Dec 29 01:51:44 UTC 2026
+Rscript 54_biochemical_review/section_54b06_common_scale.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 4
+  group      rule  min_sites max_sites
+  <chr>      <chr>     <int>     <int>
+1 gain_Aclow all1       1889      1950
+2 gain_Aclow all3       1769      1823
+3 gain_Aclow all5       1500      1552
+4 gain_KR    all1       1033      1098
+5 gain_KR    all3        941       992
+6 gain_KR    all5        763       801
+# A tibble: 2 × 5
+  group      ctrl_mean mut_mean ctrl_gap mut_gap
+  <chr>          <dbl>    <dbl>    <dbl>   <dbl>
+1 gain_Aclow      73.4     78.6     4.38    2.82
+2 gain_KR         63.9     52.1     7.59    3.17
+  between    low_ac   high_KR 
+2.7955618 0.6424801 0.4183105 
+           full     chr1     chr2     chr3
+M1     2.795562 2.803740 2.845796 2.845096
+M2     2.547396 2.570640 2.600696 2.564282
+F1     3.037937 3.054125 3.116366 3.077217
+F2     2.659251 2.683522 2.734418 2.715500
+pooled 2.746851 2.764872 2.810870 2.786385
+  rule                       measure     pooled     chr_lo     chr_hi
+1 all3      ctrl_mean_Aclow_minus_KR 10.1018982  7.9800857 12.2237107
+2 all3       mut_mean_Aclow_minus_KR 27.7484083 25.6827853 29.8140312
+3 all3                  beta_between  2.7468509  2.3018088  3.1918930
+4 all3               beta_gain_Aclow  0.7257324  0.6373681  0.8140967
+5 all3 beta_between_minus_gain_Aclow  2.0211185  1.5351032  2.5071339
+6 all3                  beta_gain_KR  0.4322829  0.3612655  0.5033003
+7 all3    beta_between_minus_gain_KR  2.3145680  1.8455733  2.7835627
+8 all3           beta_Aclow_minus_KR  0.2934494  0.2165537  0.3703451
+          M1         M2         F1         F2
+1  9.4919102 11.0031793  9.1807351 10.7317683
+2 26.5352213 28.0294521 27.8904968 28.5384629
+3  2.7955618  2.5473957  3.0379372  2.6592508
+4  0.6424801  0.7185523  0.7563370  0.7866254
+5  2.1530816  1.8288435  2.2816002  1.8726254
+6  0.4183105  0.4927166  0.4121483  0.3986692
+7  2.3772512  2.0546791  2.6257889  2.2605816
+8  0.2241696  0.2258356  0.3441887  0.3879562
+Saved 24 chromosome intervals in 54_biochemical_review/tables 
+A site-specific shift or a change of cell composition can evade this test.
+Tue Dec 29 01:51:46 UTC 2026
+status=0

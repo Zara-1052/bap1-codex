@@ -1,0 +1,137 @@
+Sat Dec 26 09:57:16 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 31_panels/section_31c_early.R
+f37248ab8e37d96d6c39402c269ae8fb490b75fd156b0b6d28498538427aa781  31_panels/section_31c_early.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       in_A
+        FALSE  TRUE
+  FALSE  4013 22959
+  TRUE    102  1592
+    hits     n comparison_hits comparison_n      pct comparison_pct   log2OR
+   <num> <num>           <num>        <num>    <num>          <num>    <num>
+1:  1592  1694           22959        26972 93.97875       85.12161 1.441439
+         lo       hi matched_hits matched_n matched_expected matched_log2_ratio
+      <num>    <num>        <num>     <num>            <num>              <num>
+1: 1.009659 1.853992         1592      1694         1452.504          0.1322983
+   matched_lo matched_hi
+        <num>      <num>
+1:   1.066576   1.127109
+    chrom     start       end     up   down source_row
+   <char>     <num>     <num> <lgcl> <lgcl>      <int>
+1:   chr5 131585311 131587465   TRUE  FALSE         26
+          query       target  hits     n      log2OR matched_log2ratio
+         <char>       <char> <num> <num>       <num>             <num>
+ 1:    K27ac_up   A_cmpt_P13  1592  1694  1.44143914       0.132298344
+ 2:    K27ac_up   B_cmpt_P13   100  1694 -1.46321490      -1.267663685
+ 3:    K27ac_up   PC1_up_P13   152  1694  0.54792013       0.663536638
+ 4:    K27ac_up PC1_down_P13   411  1694 -0.57477414      -0.339131994
+ 5:  K27ac_down   A_cmpt_P13  3934  4945 -0.77175258      -0.118571357
+ 6:  K27ac_down   B_cmpt_P13  1007  4945  0.77421826       0.588372455
+ 7:  K27ac_down   PC1_up_P13   404  4945  0.44527513       0.294065700
+ 8:  K27ac_down PC1_down_P13  1451  4945 -0.20417116      -0.197494052
+ 9:   K27me3_up   A_cmpt_P13  2309  3145 -0.21476957      -0.030962796
+10:   K27me3_up   B_cmpt_P13   833  3145  0.21134669       0.081512053
+11:   K27me3_up   PC1_up_P13   556  3145 -1.60503497      -1.141311543
+12:   K27me3_up PC1_down_P13   622  3145  1.30348060       1.097193724
+13: K27me3_down   A_cmpt_P13  5368  7040  0.04226666       0.009438853
+14: K27me3_down   B_cmpt_P13  1675  7040 -0.03190133      -0.016178592
+15: K27me3_down   PC1_up_P13  3822  7040  1.47372377       0.844548204
+16: K27me3_down PC1_down_P13   237  7040 -2.12134803      -1.933418868
+17:   K119ub_up   A_cmpt_P13  1339  2540 -1.28784668      -0.481092871
+18:   K119ub_up   B_cmpt_P13  1210  2540  1.30408250       0.846338053
+19:   K119ub_up   PC1_up_P13   287  2540 -1.42080046      -1.173239639
+20:   K119ub_up PC1_down_P13   712  2540  1.20318242       0.866124851
+21: K119ub_down   A_cmpt_P13   257   269  3.02847817       0.401247643
+22: K119ub_down   B_cmpt_P13    12   269 -3.03400971      -2.645424424
+23: K119ub_down   PC1_up_P13   130   269  1.53797056       1.147482168
+24: K119ub_down PC1_down_P13     6   269 -2.88956260      -2.821040991
+25:      DEG_up   A_cmpt_P13   334   447 -0.64224133      -0.134605985
+26:      DEG_up   B_cmpt_P13   140   447  0.65066178       0.409085644
+27:      DEG_up   PC1_up_P13    78   447  1.14531902       0.840221703
+28:      DEG_up PC1_down_P13   174   447 -0.44778169      -0.266490480
+29:    DEG_down   A_cmpt_P13   793   998 -0.24757319       0.009990791
+30:    DEG_down   B_cmpt_P13   310   998  0.66141581       0.090264945
+31:    DEG_down   PC1_up_P13   125   998  0.57920672      -0.282605734
+32:    DEG_down PC1_down_P13   460   998 -0.01184613       0.015517693
+          query       target  hits     n      log2OR matched_log2ratio
+    changed_sign
+          <lgcl>
+ 1:         TRUE
+ 2:        FALSE
+ 3:        FALSE
+ 4:        FALSE
+ 5:        FALSE
+ 6:        FALSE
+ 7:        FALSE
+ 8:        FALSE
+ 9:         TRUE
+10:        FALSE
+11:        FALSE
+12:        FALSE
+13:         TRUE
+14:        FALSE
+15:        FALSE
+16:        FALSE
+17:        FALSE
+18:        FALSE
+19:        FALSE
+20:        FALSE
+21:        FALSE
+22:        FALSE
+23:        FALSE
+24:        FALSE
+25:        FALSE
+26:        FALSE
+27:        FALSE
+28:        FALSE
+29:         TRUE
+30:        FALSE
+31:        FALSE
+32:         TRUE
+    changed_sign
+Saved the P12 and P13 results in 31_panels/tables and the early_effects.pdf figure
+	Command being timed: "Rscript 31_panels/section_31c_early.R"
+	User time (seconds): 25.02
+	System time (seconds): 1.14
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 661636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5
+	Minor (reclaiming a frame) page faults: 477214
+	Voluntary context switches: 1773
+	Involuntary context switches: 302
+	Swaps: 0
+	File system inputs: 152
+	File system outputs: 3096
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 09:57:43 UTC 2026

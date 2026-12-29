@@ -1,0 +1,23 @@
+Tue Dec 29 05:06:11 UTC 2026
+Rscript verification/rna/check_60h2.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 7
+  group  window_type eligible excluded occurrences all_occurrences slot_mismatch
+  <chr>  <chr>          <int>    <int>       <int>           <int>         <int>
+1 atac_… core            8266        0       79718           79718             0
+2 atac_… flank           8266        0      319602          319602             0
+3 atac_… core            3782        0       21241           21241             0
+4 atac_… flank           3782        0      119850          119850             0
+5 atac_… core           55364        0      554132          554132             0
+6 atac_… flank          55364        0     2127840         2127840             0
+             panel earlier_error weighted_error gap_error max_pool_gap
+1   atac_gain_core             0              0         0 1.037146e-07
+2  atac_gain_flank             0              0         0 1.466537e-07
+3   atac_loss_core             0              0         0 1.320235e-07
+4  atac_loss_flank             0              0         0 1.571719e-07
+5  atac_other_core             0              0         0 9.635613e-08
+6 atac_other_flank             0              0         0 1.499448e-07
+Verified 3222383 peak-dyad memberships and six printed comparisons.
+Tue Dec 29 05:06:35 UTC 2026

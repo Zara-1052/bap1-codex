@@ -1,0 +1,78 @@
+Tue Dec 29 00:14:00 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93c1_nominated_blocks.R
+f660f586444ce6134ce53023a110df7e87bbf140cda8685cc6e19c636b80db39  93_rechecks/section_93c1_nominated_blocks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  split selected control checked
+1     0      1,4     2,5     3,6
+2     1      1,4     2,6     3,5
+3     2      1,5     2,4     3,6
+4     3      1,5     2,6     3,4
+5     4      1,6     2,4     3,5
+6     5      1,6     2,5     3,4
+         key nominations missing internal     fraction
+1 as_ordinal       52236   52200       32 0.0006126043
+2   as_block       52236       0    52236 1.0000000000
+# A tibble: 5 × 5
+  absent supported flagged retain     n
+  <lgl>  <lgl>     <lgl>   <lgl>  <int>
+1 FALSE  FALSE     FALSE   FALSE    412
+2 FALSE  FALSE     TRUE    FALSE     20
+3 FALSE  TRUE      FALSE   FALSE   4820
+4 FALSE  TRUE      FALSE   TRUE   97344
+5 FALSE  TRUE      TRUE    FALSE   1876
+1352 of 1451 genes retained. Mean retained fraction 0.9358751 
+# A tibble: 2 × 7
+  id                 block     n side  control mutant change
+  <chr>              <int> <int> <chr>   <dbl>  <dbl>  <dbl>
+1 ENSMUSG00000051951    16    91 high     12.1   16.5   4.38
+2 ENSMUSG00000051951     2    95 low      10.5   12.7   2.19
+Female batch 1 high minus low share change 2.188348 points
+Saved 194688 gene, assignment and DNA form rows in 93_rechecks/tables/inside 
+	Command being timed: "Rscript 93_rechecks/section_93c1_nominated_blocks.R"
+	User time (seconds): 9.36
+	System time (seconds): 0.15
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 261104
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 73045
+	Voluntary context switches: 31
+	Involuntary context switches: 28
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 60680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:14:10 UTC 2026

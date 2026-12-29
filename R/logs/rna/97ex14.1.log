@@ -1,0 +1,53 @@
+Tue Dec 29 03:26:00 UTC 2026
+ Rscript 97_explanations/section_97ex14_external_deletion.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      label     sample
+1     flox1 GSM1643930
+2     flox2 GSM1643931
+3 deletion1 GSM1643932
+4 deletion2 GSM1643933
+[1] 3429752
+, , m
+
+          plus minus
+flox1        0     1
+flox2        0     0
+deletion1    0     0
+deletion2    0     0
+
+, , n
+
+          plus minus
+flox1        0     1
+flox2        1     0
+deletion1    0     1
+deletion2    0     0
+
+# A tibble: 16 × 6
+   sample    group      screen  dyads  both modified_pct
+   <chr>     <chr>      <chr>   <int> <int>        <dbl>
+ 1 deletion1 gain       11      26528   264         23.0
+ 2 deletion1 gain_Aclow 11       2065    29         19.8
+ 3 deletion1 gain_KR    11       1357    17         10.3
+ 4 deletion1 stable     11     260710  2719         64.5
+ 5 deletion2 gain       11      32063   390         23.7
+ 6 deletion2 gain_Aclow 11       2636    18         21.7
+ 7 deletion2 gain_KR    11       1543    21         14.0
+ 8 deletion2 stable     11     306895  3586         65.3
+ 9 flox1     gain       11      31490   357         58.8
+10 flox1     gain_Aclow 11       2464    16         58.0
+11 flox1     gain_KR    11       1434    15         47.4
+12 flox1     stable     11     316830  3732         69.0
+13 flox2     gain       11      32399   439         56.7
+14 flox2     gain_Aclow 11       2690    34         58.5
+15 flox2     gain_KR    11       1555    14         42.5
+16 flox2     stable     11     319313  3880         68.1
+       group deletion1 deletion2    flox1    flox2  control deletion difference
+1       gain  23.03187  23.53313 58.83472 56.93885 57.88679 23.28250 -34.604284
+2 gain_Aclow  20.50881  22.20233 58.32667 58.85407 58.59037 21.35557 -37.234802
+3    gain_KR  10.76278  14.25531 47.87375 42.47213 45.17294 12.50905 -32.663892
+4     stable  64.62764  65.43856 69.22597 68.28028 68.75313 65.03310  -3.720024
+Saved the external deletion contrasts in 97_explanations/tables 
+Tue Dec 29 03:26:11 UTC 2026

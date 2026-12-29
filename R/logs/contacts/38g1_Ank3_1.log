@@ -1,0 +1,161 @@
+Sat Dec 26 11:14:54 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export GENE_EXAMPLE=Ank3;  Rscript 38_gene_contacts/section_38g1_follow_Kirrel3.R
+432e6a0694e73d95950b1154293b81ddf03ea5bcbcae9be2de61250e497d016a  38_gene_contacts/section_38g1_follow_Kirrel3.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                 gene_id   name row_id  chrom    start      end strand      tss
+                  <char> <char>  <int> <char>    <int>    <int> <char>    <int>
+1: ENSMUSG00000069601.14   Ank3  11831  chr10 69398772 70027438      + 69398772
+   eligible isolated clean_v2
+     <lgcl>   <lgcl>   <lgcl>
+1:     TRUE     TRUE     TRUE
+    chrom    start      end  valid  safe3 safe3_all   bin   body  gene  whole
+   <char>    <int>    <int> <lgcl> <lgcl>    <lgcl> <int> <lgcl> <int> <lgcl>
+1:  chr10 69395000 69400000   TRUE   TRUE      TRUE 13879  FALSE    -1  FALSE
+2:  chr10 69400000 69405000   TRUE   TRUE      TRUE 13880  FALSE    -1  FALSE
+3:  chr10 70025000 70030000   TRUE   TRUE      TRUE 14005  FALSE    -1  FALSE
+       n positive    use   seen
+   <int>   <lgcl> <lgcl> <lgcl>
+1:    38    FALSE  FALSE  FALSE
+2:    66    FALSE  FALSE  FALSE
+3:    41    FALSE  FALSE  FALSE
+   center  same other focal partner inside15  chrom
+    <int> <int> <int> <int>   <int>   <lgcl> <char>
+1:  13881 13893 13869 11831   12307    FALSE  chr10
+2:  13881 13894 13868 11831   12307    FALSE  chr10
+3:  13882 13895 13869 11831   12307    FALSE  chr10
+4:  13882 13896 13868 11831   12307    FALSE  chr10
+5:  13883 13897 13869 11831   12307    FALSE  chr10
+6:  13883 13898 13868 11831   12307    FALSE  chr10
+     tail  bins lowest_score highest_score
+   <char> <int>        <num>         <num>
+1:  Lower    24    -3.548488    -3.3016163
+2: Middle    76    -3.290095    -2.3612636
+3: Higher    24    -2.316523     0.7337082
+    chrom    start  gene      ac20 adult_gc bin_count row_in_gene from_top
+   <char>    <int> <int>     <num>    <num>     <int>       <int>    <int>
+1:  chr10 69435000 11831 -3.301616 10.14547       124           7      101
+2:  chr10 69585000 11831 -2.316523 10.14547       124          37       24
+3:  chr10 69625000 11831 -3.290095 10.14547       124          45      100
+4:  chr10 69850000 11831 -2.361264 10.14547       124          90       25
+   from_bottom   tail      weight
+         <int> <char>       <num>
+1:          24  Lower -0.04166667
+2:         101 Higher  0.04166667
+3:          25 Middle  0.00000000
+4:         100 Middle  0.00000000
+                     failure selected_bin     N
+                      <char>       <lgcl> <int>
+1: Missing released fraction        FALSE    51
+2:    Measured in every pool        FALSE   145
+3: Missing released fraction         TRUE    57
+4:    Measured in every pool         TRUE  7200
+    chrom      pos    start     M     H     T     C offset        sample_id
+   <char>    <int>    <int> <int> <int> <int> <int>  <int>           <char>
+1:  chr10 69705157 69705000     5     4     9     3      8 evoC-Bap1-ctrl-F
+2:  chr10 69705254 69705000     3     1     4     6      8 evoC-Bap1-ctrl-F
+3:  chr10 69705752 69705000     2     1     3     9      8 evoC-Bap1-ctrl-F
+4:  chr10 69705955 69705000     0     0     0    10      8 evoC-Bap1-ctrl-F
+5:  chr10 69705986 69705000     0     0     0     9      8 evoC-Bap1-ctrl-F
+6:  chr10 69705989 69705000     0     0     0     9      8 evoC-Bap1-ctrl-F
+   depth    m_pct     h_pct t_pct
+   <int>    <num>     <num> <num>
+1:    12 41.66667 33.333332    75
+2:    10 30.00000 10.000000    40
+3:    12 16.66667  8.333333    25
+4:    10  0.00000  0.000000     0
+5:     9  0.00000  0.000000     0
+6:     9  0.00000  0.000000     0
+    offset              sample_id     n         M        H         T        F
+     <int>                 <char> <int>     <num>    <num>     <num>    <num>
+ 1:      0 evoC-Bap1-P12-ctrl-F-1    61 11.308762 5.683827 16.992588 33.44886
+ 2:      1 evoC-Bap1-P12-ctrl-F-2    61  7.610551 3.686495 11.351690 32.63238
+ 3:      2 evoC-Bap1-P12-ctrl-M-1    61 10.400776 5.543762 15.972323 34.76904
+ 4:      3 evoC-Bap1-P12-ctrl-M-2    61 10.484453 4.180494 14.664947 28.50671
+ 5:      4  evoC-Bap1-P12-mut-F-1    61 13.618658 5.477984 19.096642 28.68559
+ 6:      5  evoC-Bap1-P12-mut-F-2    61 11.633910 5.944025 17.577934 33.81526
+ 7:      6  evoC-Bap1-P12-mut-M-1    61 10.672708 6.168976 16.841684 36.62921
+ 8:      7  evoC-Bap1-P12-mut-M-2    61 11.397110 6.601170 18.271502 36.67667
+ 9:      8       evoC-Bap1-ctrl-F    61  3.073355 1.789830  4.863185 36.80366
+10:      9    evoC-Bap1-ctrl-F-B2    61  4.052363 3.094326  7.146690 43.29734
+11:     10       evoC-Bap1-ctrl-M    61  4.357628 4.596409  8.954039 51.33337
+12:     11    evoC-Bap1-ctrl-M-B2    61  4.187207 2.798384  6.985591 40.05937
+13:     12        evoC-Bap1-mut-F    61  4.194028 3.586249  7.780277 46.09410
+14:     13     evoC-Bap1-mut-F-B2    61  5.360066 2.898754  8.258821 35.09889
+15:     14        evoC-Bap1-mut-M    61  5.059606 2.852888  7.912493 36.05548
+16:     15     evoC-Bap1-mut-M-B2    61  3.959182 2.941355  6.900537 42.62502
+      tail    sex batch     delta_H
+    <char> <char> <int>       <num>
+ 1:  Lower female     1 -0.80102675
+ 2: Middle female     1 -4.96517088
+ 3: Higher female     1 -1.57320152
+ 4:  Lower female     2 -0.46125422
+ 5: Middle female     2 -4.37481396
+ 6: Higher female     2 -1.30685133
+ 7:  Lower   male     1 -0.08980844
+ 8: Middle   male     1 -3.72395318
+ 9: Higher   male     1 -2.49863509
+10:  Lower   male     2 -0.12172568
+11: Middle   male     2 -3.54921916
+12: Higher   male     2 -1.65992912
+      sex batch          H         F        T        M        S   amount
+   <char> <int>      <num>     <num>    <num>    <num>    <num>    <num>
+1: female     1 -0.7721748 -5.191297 5.535866 6.301793 5.529618 2.523765
+2: female     2 -0.8455971 -5.312084 4.985191 5.853026 5.007429 2.321799
+3:   male     1 -2.4088266 -7.336095 5.129616 7.573585 5.164758 2.246159
+4:   male     2 -1.5382034 -5.797312 5.031396 6.736586 5.198383 2.351334
+   composition
+         <num>
+1:   -3.295940
+2:   -3.167396
+3:   -4.654985
+4:   -3.889537
+         H         F        T        M        S   amount composition
+     <num>     <num>    <num>    <num>    <num>    <num>       <num>
+1: -1.3912 -5.909197 5.170517 6.616248 5.225047 2.360764   -3.751965
+Saved the pool and CpG trail in 38_gene_contacts/examples/Ank3 and the profile in 38_gene_contacts/figures 
+	Command being timed: "Rscript 38_gene_contacts/section_38g1_follow_Kirrel3.R"
+	User time (seconds): 10.11
+	System time (seconds): 1.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1465188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 603631
+	Voluntary context switches: 31
+	Involuntary context switches: 20
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:15:06 UTC 2026

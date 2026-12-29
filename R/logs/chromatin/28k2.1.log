@@ -1,0 +1,61 @@
+Sat Dec 26 15:00:56 UTC 2026
+Rscript 28_specificity/section_28k2_claims.R
+      release n_selected       held quiet_held diff_vs_quiet diff_vs_quiet_min
+       <char>      <num>      <num>      <num>         <num>             <num>
+1:      local        639 -0.6734925 -0.6104372   -0.06305531       -0.13005036
+2:      fixed        639 -0.6734950 -0.6104397   -0.06305531       -0.13005036
+3:  corrected        639 -0.6734950 -0.6071166   -0.06637839       -0.13318148
+4:    float32        639 -0.6762006 -0.6410480   -0.03515257       -0.09538173
+5: width_only        639 -0.6762006 -0.6150382   -0.06116240       -0.12020697
+6:     global        639 -0.6732533 -0.6103419   -0.06291142       -0.12683172
+   diff_vs_quiet_max held_dates_beyond_quiet_of_12 range_sign
+               <num>                         <int>     <char>
+1:       -0.01176101                            10   negative
+2:       -0.01176101                            10   negative
+3:       -0.01742792                            10   negative
+4:        0.03272992                             9      mixed
+5:       -0.01257318                            10   negative
+6:       -0.01721862                            11   negative
+             contrast   table              field  rows estimable
+               <char>  <char>             <char> <int>     <int>
+ 1:        mask_fixed   tails               held   672       672
+ 2:        mask_fixed   tails      diff_vs_quiet   672       672
+ 3:        mask_fixed   bands net_ctrl_frag_frac   336       336
+ 4:        mask_fixed density               held   123       123
+ 5:      mask_redrawn   tails               held   672       672
+ 6:      mask_redrawn   tails      diff_vs_quiet   672       672
+ 7:      mask_redrawn   bands net_ctrl_frag_frac   336       336
+ 8:      mask_redrawn density               held   126       119
+ 9:             width   tails               held   720       720
+10:             width   tails      diff_vs_quiet   720       720
+11:             width   bands net_ctrl_frag_frac   120       120
+12:        cre_filter   tails               held   720       720
+13:        cre_filter   tails      diff_vs_quiet   720       720
+14:        cre_filter   bands net_ctrl_frag_frac   120       120
+15:     density_local density               held    62        61
+16:     density_fixed density               held    62        61
+17: density_corrected density               held    62        60
+18:  density_combined density               held    64        59
+    changed_support different changed_sign max_abs_difference largest_row
+              <int>     <int>        <int>              <num>       <int>
+ 1:               0       461            0       3.514349e-04         154
+ 2:               0       446            0       3.529496e-04         154
+ 3:               0       105            0       3.683918e-03         254
+ 4:               0        74            0       8.277899e-06          17
+ 5:               0       461            0       3.514349e-04         154
+ 6:               0       672           10       6.348770e-02         279
+ 7:               0       320            7       1.506813e-02         203
+ 8:               7       103            1       1.500100e-01          61
+ 9:               0         0            0       0.000000e+00           1
+10:               0       720           97       2.337371e-01         325
+11:               0       120            7       9.245221e-02          93
+12:               0       720            0       5.676233e-03         681
+13:               0       720            6       7.800603e-02         297
+14:               0       120            1       8.083646e-03          50
+15:               1        41            0       5.685412e-02          25
+16:               1        41            0       5.685412e-02          25
+17:               2        40            1       4.094817e-02          46
+18:               5        51            0       1.261821e-01          31
+Saved paired estimates, support and sign changes in 28_specificity/tables/changes 
+Sat Dec 26 15:01:07 UTC 2026
+status=0

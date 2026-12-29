@@ -1,0 +1,104 @@
+Sun Dec 27 13:15:35 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 39_trans/section_39r4_ring_contacts.R
+53d23cca708c375bb792067d695fa8b6d1d20ef874d811eeb518f815c22224a3  39_trans/section_39r4_ring_contacts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       age       policy pairs  ring finite
+    <char>       <char> <int> <int>  <int>
+ 1:  adult       q_file   568   484    484
+ 2:  adult   q_corr_all   463   416    416
+ 3:  adult q_corr_inter   478   429    429
+ 4:  adult  q_corr_once   471   424    424
+ 5:  adult  plus_spline   637   567    567
+ 6:  adult    installed   550   488    488
+ 7:  adult       single   571   508    508
+ 8:  adult    unordered   571   508    508
+ 9:  adult  actual_grid   570   507    507
+10:  adult   trans_only   419   376    376
+11:    P13       q_file  6194  5766   5764
+12:    P13   q_corr_all  4441  4279   4279
+13:    P13 q_corr_inter  4524  4359   4359
+14:    P13  q_corr_once  4478  4316   4316
+15:    P13  plus_spline  5152  4927   4927
+16:    P13    installed  5088  4866   4866
+17:    P13       single  5138  4912   4912
+18:    P13    unordered  5138  4912   4912
+19:    P13  actual_grid  5138  4912   4912
+20:    P13   trans_only  4487  4323   4323
+       age       policy pairs  ring finite
+     chr1      mid1   chr2     mid2 count_wt count_ko    oe_wt     oe_ko
+   <char>     <int> <char>    <int>    <int>    <int>    <num>     <num>
+1:  chr15 103050000  chr19 45250000       59       21 21.48052  9.422407
+2:  chr15 102950000  chr19 45250000       47       16 18.62203  7.623523
+3:  chr14  63250000  chr19 45250000       47       21 29.07351 14.295456
+       ratio      log2
+       <num>     <num>
+1: -1.188861 -1.188861
+2: -1.288481 -1.288481
+3: -1.024149 -1.024149
+      selection n_finite  lost gained fraction_weaker median_unclipped
+         <char>    <int> <int>  <int>           <num>            <num>
+1:          all      488   344    144       0.7049180       -0.5822568
+2:      control      399   344     55       0.8621554       -0.7719604
+3:       mutant      221    78    143       0.3529412        0.1786516
+4: control_only      267   266      1       0.9962547       -1.0578420
+5:  mutant_only       89     0     89       0.0000000        0.8386110
+6:         both      132    78     54       0.5909091       -0.1871125
+          policy n_finite  lost gained fraction_weaker median_log2
+          <char>    <int> <int>  <int>           <num>       <num>
+ 1:       q_file      484   369    115       0.7623967  -0.6627982
+ 2:   q_corr_all      416   315    101       0.7572115  -0.6710464
+ 3: q_corr_inter      429   322    107       0.7505828  -0.6659307
+ 4:  q_corr_once      424   319    105       0.7523585  -0.6661109
+ 5:  plus_spline      567   420    147       0.7407407  -0.6538637
+ 6:    installed      488   344    144       0.7049180  -0.5822568
+ 7:       single      508   357    151       0.7027559  -0.5845032
+ 8:    unordered      508   357    151       0.7027559  -0.5845032
+ 9:  actual_grid      507   357    150       0.7041420  -0.5856283
+10:   trans_only      376   270    106       0.7180851  -0.5822568
+Saved all RING1B changes by ascertainment group in 39_trans/tables 
+	Command being timed: "Rscript 39_trans/section_39r4_ring_contacts.R"
+	User time (seconds): 1.91
+	System time (seconds): 0.09
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 135256
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45245
+	Voluntary context switches: 36
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 45128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 13:15:37 UTC 2026

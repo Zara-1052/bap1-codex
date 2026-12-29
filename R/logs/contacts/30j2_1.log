@@ -1,0 +1,85 @@
+Sun Dec 27 17:06:19 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 30_loops/section_30j2_control_acetylation.R
+d90362e4f92c2c8a1f8d9573e48f51c751a6144fc98563abdd944a358e4d331d  30_loops/section_30j2_control_acetylation.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+         rule  ends loops  chrX
+       <char> <int> <int> <int>
+1:     finest 29236 20208     0
+2: historical 30266 20871     0
+3:        lab 29227 20200     0
+4: mariner_vc 31015 21422   706
+Summary bin width 3589 bp. Next width 14356 bp.
+   width use_summary anchors stored_bp_over_width changed  max_abs
+   <int>      <lgcl>   <int>                <int>   <int>    <num>
+1:  5000       FALSE    8015                 8015       0  0.00000
+2: 10000        TRUE    7091                 7091    7091 19.63627
+3: 25000        TRUE    5848                 5848    5848  9.87459
+    chrom    start      end width use_summary native_mean summary_mean
+   <char>    <int>    <int> <int>      <lgcl>       <num>        <num>
+1:   chr1 73710000 73720000 10000        TRUE     32.0571     12.42083
+   summary_bp summary_area k27ac_bw
+        <num>        <num>    <num>
+1:   22659.35     281447.9 12.42083
+        edition  ends unassigned several matched  chrX
+         <char> <int>      <int>   <int>   <int> <int>
+1:      mariner 31015       2399    8145   28616   664
+2:      earlier 30266       2351    8006   27915     0
+3: earlier_wide 30266        447    9393   29819     0
+4:    later_lab 29227        432    7964   28795     0
+5:       finest 29236        434    7967   28802     0
+         rule  loop_id cluster anchor  chrom   start     end      logFC
+       <char>   <char>   <int>  <int> <char>   <int>   <int>      <num>
+1: mariner_vc loop_654     653      1   chrX 8205000 8210000 0.07213257
+         direction loop_number peaks peak_row k27ac_db k27ac_fold k27ac_bw
+            <char>       <int> <int>    <int>    <num>      <num>    <num>
+1: non_significant         654     1    24748 9.646424 0.01296561  15.9103
+   native_mean use_summary edition
+         <num>      <lgcl>  <char>
+1:     15.9103       FALSE mariner
+Saved five paired measurements and native control signals in 30_loops/tables 
+	Command being timed: "Rscript 30_loops/section_30j2_control_acetylation.R"
+	User time (seconds): 18.04
+	System time (seconds): 1.81
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 903212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 916741
+	Voluntary context switches: 1947
+	Involuntary context switches: 48
+	Swaps: 0
+	File system inputs: 75392
+	File system outputs: 160272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:06:39 UTC 2026

@@ -1,0 +1,76 @@
+Sun Dec 27 13:21:24 UTC 2026
+Rscript 59_masking/section_59k_recount_ub.R
+d0d47232f99d6782e7c7f9c4bcda55c3fa51e0dd076712544f7820b91c208a15  59_masking/section_59k_recount_ub.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Warning message:
+In ifelse(pools$stage == "adult", pools$batch, as.integer(sub(".*-",  :
+  NAs introduced by coercion
+                sample_id stage condition letter number offset
+1  evoC-Bap1-P12-ctrl-F-1   P12   control      F      1      0
+2  evoC-Bap1-P12-ctrl-F-2   P12   control      F      2      1
+3  evoC-Bap1-P12-ctrl-M-1   P12   control      M      1      2
+4  evoC-Bap1-P12-ctrl-M-2   P12   control      M      2      3
+5   evoC-Bap1-P12-mut-F-1   P12    mutant      F      1      4
+6   evoC-Bap1-P12-mut-F-2   P12    mutant      F      2      5
+7   evoC-Bap1-P12-mut-M-1   P12    mutant      M      1      6
+8   evoC-Bap1-P12-mut-M-2   P12    mutant      M      2      7
+9        evoC-Bap1-ctrl-F adult   control      F      1      8
+10    evoC-Bap1-ctrl-F-B2 adult   control      F      2      9
+11       evoC-Bap1-ctrl-M adult   control      M      1     10
+12    evoC-Bap1-ctrl-M-B2 adult   control      M      2     11
+13        evoC-Bap1-mut-F adult    mutant      F      1     12
+14     evoC-Bap1-mut-F-B2 adult    mutant      F      2     13
+15        evoC-Bap1-mut-M adult    mutant      M      1     14
+16     evoC-Bap1-mut-M-B2 adult    mutant      M      2     15
+# A tibble: 1 × 5
+  chrom    start  site arm   total_adult
+  <chr>    <int> <int> <chr>       <dbl>
+1 chr1  23062000   199 Ac          -4.27
+      chrom    start   total9 total13
+983.1  chr1 23062000 39.85886 35.5841
+  study index   set  rows   events   hit max_change_error max_control_error
+1  ub_6   lab   lab 78985 37066615 68440     8.881784e-16      6.661338e-16
+2  ub_6   lab young 78985 22008416 65744     8.881784e-16      6.661338e-16
+3  ub_6   lab older 78985 15058199 66513     8.881784e-16      4.440892e-16
+4  ub_3   lab   lab 38910  9443022 34590     8.881784e-16      4.996004e-16
+5  ub_3  full  full 38910 11164834 34220     6.661338e-16      4.440892e-16
+    tag  scenario group reference         run pair      gt      cpm     norm
+1  ub_6 read_only    KR       lab SRR37101569    6 control 1.627751 12908821
+2  ub_6 read_only    KR       lab SRR37101570    5 control 1.548138 14533092
+3  ub_6 read_only    KR       lab SRR37101572    4 control 1.744769 16932039
+4  ub_6 read_only    KR       lab SRR37101573    3 control 1.609933 17368201
+5  ub_6 read_only    KR       lab SRR37101574    2 control 1.675836 17131517
+6  ub_6 read_only    KR       lab SRR37101575    1 control 1.613867 27336093
+7  ub_6 read_only    KR       lab SRR37101563    6  mutant 2.934932 11095099
+8  ub_6 read_only    KR       lab SRR37101564    5  mutant 2.853748 13603840
+9  ub_6 read_only    KR       lab SRR37101565    4  mutant 2.902567 20146909
+10 ub_6 read_only    KR       lab SRR37101566    3  mutant 2.915680 23896058
+11 ub_6 read_only    KR       lab SRR37101567    2  mutant 3.167631 14937770
+12 ub_6 read_only    KR       lab SRR37101568    1  mutant 2.873450 17703158
+96 library summaries in 59_masking/tables 
+	Command being timed: "Rscript 59_masking/section_59k_recount_ub.R"
+	User time (seconds): 5.03
+	System time (seconds): 0.86
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1174624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 372951
+	Voluntary context switches: 31
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 13:21:30 UTC 2026

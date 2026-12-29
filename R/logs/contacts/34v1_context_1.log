@@ -1,0 +1,90 @@
+Sun Dec 27 09:57:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34v1_context_grid.R
+0f90e350477fe17bcb16dfc490bc80080bec184edc4f1c6ab184b7532f81b689  34_regional/section_34v1_context_grid.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+In `[.data.table`(pilot, , ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+    restriction  context reference_sites shared_sites eligible_sites eligible
+         <char>   <char>           <num>        <num>          <num>    <int>
+ 1:         all      CAC        72093075     66665033       66664904    87793
+ 2:         all       CC       231519477    219863472      219863472    87797
+ 3:         all      CTC        78770869     73383356       73383215    87793
+ 4:         all other_CA       256239751    247933622      247933622    87797
+ 5:         all other_CT       245037606    235195349      235195349    87797
+ 6:         far      CAC        62491139     57466640       57466057    87779
+ 7:         far       CC       198034506    187149267      187149267    87796
+ 8:         far      CTC        68148322     63181696       63181269    87784
+ 9:         far other_CA       226168051    218165647      218165647    87796
+10:         far other_CT       215361761    205979105      205979105    87796
+    excluded
+       <int>
+ 1:        4
+ 2:        0
+ 3:        4
+ 4:        0
+ 5:        0
+ 6:       18
+ 7:        1
+ 8:       13
+ 9:        1
+10:        1
+    chrom    start all_CAC_n all_CAC_base all_CAC_diff far_CAC_n far_CAC_diff
+   <char>    <int>     <num>        <num>        <num>     <num>        <num>
+1:   chr5 95200000        21           NA           NA        21           NA
+   all_CC_diff all_CTC_diff all_other_CA_diff all_other_CT_diff adult_change
+         <num>        <num>             <num>             <num>        <num>
+1:    -1.06836           NA        -0.7891251        -0.9396993   0.04366667
+   adult_ub_response adult_k36me2_response adult_k36me2_meanrank
+               <num>                 <num>                 <num>
+1:        -0.4137082             0.2152677               1.23044
+   adult_k36me2_baseline adult_total_response adult_fraction_response
+                   <num>                <num>                   <num>
+1:              1.122807            0.2096162              -0.3119998
+Saved all context-specific measurements in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34v1_context_grid.R"
+	User time (seconds): 21.35
+	System time (seconds): 1.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 859280
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 435909
+	Voluntary context switches: 1965
+	Involuntary context switches: 85
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 295272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:58:08 UTC 2026

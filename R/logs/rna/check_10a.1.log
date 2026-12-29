@@ -1,0 +1,43 @@
+Sat Dec 26 09:36:00 UTC 2026
+Rscript verification/rna/check_10a.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+
+FALSE  TRUE 
+   10    42 
+                   table                  field rows checked
+41 public_rnaseq_biology              accession   24      24
+42 public_rnaseq_biology              biosample   24      24
+43 public_rnaseq_biology            public_name   24      24
+45 public_rnaseq_biology              condition   24      24
+46 public_rnaseq_biology               age_days   24      24
+47 public_rnaseq_biology                    sex   24      24
+49 public_rnaseq_biology             birth_date   24      24
+50 public_rnaseq_biology        collection_date   24      24
+51 public_rnaseq_biology                 strain   24      24
+52 public_rnaseq_biology number_public_metadata   24      24
+   missing_disagreement outside decision max_abs largest_key example_key
+41                    0       9        0      NA        <NA>           2
+42                    0       9        0      NA        <NA>           2
+43                    0       9        0      NA        <NA>           2
+45                    0       4        0      NA        <NA>           4
+46                    0       6        0       1           2           2
+47                    0       6        0      NA        <NA>           2
+49                    0       6        0      NA        <NA>           2
+50                    0       6        0      NA        <NA>           2
+51                    0       6        0      NA        <NA>           2
+52                    0       9        0       7           9           2
+               current           reference  pass
+41         SRR37101591         SRR37101590 FALSE
+42        SAMN55058488        SAMN55058489 FALSE
+43     RNAseqEarlyMut3     RNAseqEarlyMut4 FALSE
+45                ctrl                 mut FALSE
+46                  12                  11 FALSE
+47              female                male FALSE
+49 2025-08-18T00:00:00 2025-08-26T00:00:00 FALSE
+50          2025-08-30          2025-09-06 FALSE
+51   C57BL/6 x C57BL/7   C57BL/6 x C57BL/6 FALSE
+52                  22                  23 FALSE
+Error in write_checks(checks, "verification/rna/10a.tsv") : 
+  Inspect differences in verification/rna/10a.tsv
+Execution halted
+Sat Dec 26 09:36:02 UTC 2026

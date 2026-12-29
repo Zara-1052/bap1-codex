@@ -1,0 +1,75 @@
+Sun Dec 27 09:38:58 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_34r5.R
+359b423f81ae7aa05bba9da141ac29eae250b777e68001b8270f400b86a8c6db  verification/contacts/check_34r5.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+          field     n  max_change signs
+         <char> <int>       <num> <int>
+1:           q2   315  0.10447370    19
+2:          rho   347  0.10059698    16
+3:     delta_q2   234  0.06242214    47
+4:         p025   234  0.06511053    64
+5:         p975   234  0.08818928    27
+6: chrom_better   234 13.00000000     0
+7:      raw_rho   120  0.08252010     9
+8: residual_rho   120  0.08696866     4
+9:   residual_r   120  0.10335218     4
+                   cohort n_coding n_full coding_only        full         delta
+                   <char>    <int>  <int>       <num>       <num>         <num>
+1:            gene_gap100    22801   4408  0.01990890 0.010327890 -0.0095810070
+2:    no_ATAC_gene_gap100    22801   4408  0.01976859 0.012343202 -0.0074253894
+3: no_ATAC_unmeasured_gap    19104  14320  0.01090889 0.009513373 -0.0013955214
+4:                no_gene    40777  27405  0.01836788 0.017731436 -0.0006364403
+5:         unmeasured_gap    19104  14320  0.01051509 0.009364614 -0.0011504715
+                       stage fields      largest failures
+                      <char>  <int>        <num>    <int>
+1:         final eligibility     14 0.000000e+00        0
+2:   positive control models      5 4.907375e-11        0
+3:    positive control gains      9 4.544679e-11        0
+4: positive control residual      7 4.953475e-11        0
+All checked fields met the specified criteria. See verification/contacts/34r5.tsv
+	Command being timed: "Rscript verification/contacts/check_34r5.R"
+	User time (seconds): 0.99
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 132520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 42314
+	Voluntary context switches: 29
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:38:59 UTC 2026

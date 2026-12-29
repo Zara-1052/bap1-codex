@@ -1,0 +1,150 @@
+Sun Dec 27 09:19:29 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34m2_chromatin_labels.R
+f8e749791a20903350bf8934ab38069478aefcb04d4c411d06dc22d10a7534a6  34_regional/section_34m2_chromatin_labels.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+87797 local and 19470 trans observations
+ub 6 libraries per genotype, rank-change agreement 0.9999983 
+    assay   mode     n  outcome         rho permutations n_abs_ge      r_min
+   <char> <char> <int>   <char>       <num>        <int>    <num>      <num>
+1:     ub    raw 87797    total  0.41951594          924        2  0.2166621
+2:     ub    raw 87797 fraction -0.05397218          924      662 -0.2041416
+3:     ub    raw 87797      hmc  0.02124648          924      798 -0.1521132
+4:     ub    raw 87797       mc  0.30052299          924       96  0.1678763
+        r_max positive pairs
+        <num>    <num> <int>
+1: 0.40968952       36    36
+2: 0.07497597       12    36
+3: 0.12810108       23    36
+4: 0.35793752       36    36
+    assay   mode outcome control mutant       rho
+   <char> <char>  <char>   <int>  <int>     <num>
+1:     ub    raw   total       1      1 0.3649161
+2:     ub    raw   total       1      2 0.3466576
+3:     ub    raw   total       1      3 0.3541794
+4:     ub    raw   total       1      4 0.3602265
+5:     ub    raw   total       1      5 0.3289444
+6:     ub    raw   total       1      6 0.3303586
+k36me2 5 libraries per genotype, rank-change agreement 0.9999994 
+P13 complete
+adult complete
+                      assay   mode         rho permutations n_abs_ge
+                     <char> <char>       <num>        <int>    <num>
+ 1:                      ub    raw -0.05397218          924      662
+ 2:                      ub within  0.09514440          924      310
+ 3:                  k36me2    raw  0.19855052          252       60
+ 4:                  k36me2 within  0.14570057          252        8
+ 5:                 PC1_P13    raw  0.52735696           20        2
+ 6:                 PC1_P13 within  0.31051025           20        2
+ 7:                 PC1_P13   rank  0.50851635           20        2
+ 8:        raw_early_ac_P13    raw  0.68162100           20        2
+ 9:        raw_early_ac_P13 within  0.50831379           20        2
+10:        raw_early_ac_P13   rank  0.56684284           20        2
+11:   balanced_early_ac_P13    raw  0.66363524           20        2
+12:   balanced_early_ac_P13 within  0.50816342           20        2
+13:   balanced_early_ac_P13   rank  0.58234742           20        2
+14:          raw_AoverB_P13    raw  0.50314478           20        6
+15:          raw_AoverB_P13 within  0.40586227           20        2
+16:          raw_AoverB_P13   rank  0.56702738           20        2
+17:      raw_coding_tss_P13    raw  0.18562851           20       12
+18:      raw_coding_tss_P13 within  0.20116503           20        2
+19:      raw_coding_tss_P13   rank  0.26571914           20        2
+20:               PC1_adult    raw  0.43662714           20        2
+21:               PC1_adult within  0.39272896           20        2
+22:               PC1_adult   rank  0.39440886           20        2
+23:      raw_early_ac_adult    raw  0.61309256           20        6
+24:      raw_early_ac_adult within  0.54516553           20        2
+25:      raw_early_ac_adult   rank  0.42680943           20        2
+26: balanced_early_ac_adult    raw  0.59197115           20        8
+27: balanced_early_ac_adult within  0.54502099           20        2
+28: balanced_early_ac_adult   rank  0.43104344           20        2
+29:        raw_AoverB_adult    raw  0.41310526           20       12
+30:        raw_AoverB_adult within  0.52363924           20        2
+31:        raw_AoverB_adult   rank  0.47486715           20        2
+32:    raw_coding_tss_adult    raw  0.36136596           20        8
+33:    raw_coding_tss_adult within  0.35699529           20        2
+34:    raw_coding_tss_adult   rank  0.37877346           20        2
+                      assay   mode         rho permutations n_abs_ge
+           r_min      r_max
+           <num>      <num>
+ 1: -0.204141587 0.07497597
+ 2: -0.006371259 0.20433029
+ 3: -0.081268472 0.33460005
+ 4:  0.063425616 0.15713058
+ 5:  0.422393710 0.52186860
+ 6:  0.259757236 0.29112397
+ 7:  0.400437870 0.50528318
+ 8:  0.274996734 0.66173148
+ 9:  0.399135148 0.43198066
+10:  0.412833633 0.51601635
+11:  0.231529839 0.66586531
+12:  0.402376902 0.43428437
+13:  0.445852653 0.53154345
+14:  0.103798772 0.60833809
+15:  0.335074800 0.35990173
+16:  0.470061794 0.53510257
+17: -0.069152201 0.41789542
+18:  0.123112066 0.17283984
+19:  0.179426500 0.23690425
+20:  0.387254737 0.44064065
+21:  0.358393989 0.39124176
+22:  0.368539685 0.39162323
+23:  0.338734240 0.68400130
+24:  0.460629315 0.51877293
+25:  0.374404231 0.42262816
+26:  0.317472725 0.68096833
+27:  0.463466944 0.51784910
+28:  0.381771732 0.42334321
+29:  0.133208802 0.64189530
+30:  0.460473043 0.50002195
+31:  0.429193727 0.46874343
+32:  0.088777467 0.45782106
+33:  0.259307593 0.31320641
+34:  0.269169754 0.34500099
+           r_min      r_max
+Saved all label tests, pairwise correlations and strata in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34m2_chromatin_labels.R"
+	User time (seconds): 39.55
+	System time (seconds): 1.44
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1234532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 662885
+	Voluntary context switches: 1999
+	Involuntary context switches: 122
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:20:10 UTC 2026

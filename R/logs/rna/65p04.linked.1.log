@@ -1,0 +1,52 @@
+Sun Dec 27 17:50:04 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p04_gene_promoter_states.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    CTCF  H3K27ac H3K27me3  H3K4me1  H3K4me3 Bivalent 
+   32487    15105    15809   113781     6581      318 
+  gene     tx 
+ 24528 142446 
+                    
+gene_state           FALSE TRUE
+  Active_Enhancer       14   35
+  Active_Promoter     1482 4906
+  Bivalent_Promoter     39  113
+  Poised_Enhancer       56   36
+  Polycomb              42   15
+  Repressed_Promoter  1526 1718
+  Unmarked            7035 3952
+           gene   chr    start      end CTCF H3K27ac H3K27me3 H3K4me1 H3K4me3
+1 0610009B22Rik chr11 51685385 51688873    0       0        0       0       0
+2 0610010F05Rik chr11 23564960 23633638    1       0        0       2       0
+3 0610010K14Rik chr11 70235205 70237913    1       1        0       1       0
+  Bivalent gap    state
+1        0   0 Unmarked
+2        0   0 Unmarked
+3        0 162 Unmarked
+     label  rows called unique close distance_zero contains new_width old_width
+1  gene_mc 20969  10775  20969 20274         20181    12222     18281     18281
+2 gene_hmc 20969  11484  20969 20273         20183    12224     18285     18285
+3  prom_mc 20417   1692  20404 20410         20391    11830      1000      1000
+4 prom_hmc 20417    430  20404 20410         20391    11830      1000      1000
+5   tss_mc 14165    192  14153 14157         14150    14150       400       400
+6  tss_hmc 14165     31  14153 14157         14150    14150       400       400
+      label    field     n changed
+1   gene_mc     CTCF 20969       2
+2   gene_mc distance 20969     788
+3  gene_hmc     CTCF 20969       2
+4  gene_hmc distance 20969     786
+5   prom_mc     CTCF 20417       1
+6   prom_mc  H3K27ac 20417       1
+7   prom_mc  H3K4me1 20417       7
+8   prom_mc  H3K4me3 20417       1
+9   prom_mc    state 20417       1
+10 prom_hmc     CTCF 20417       1
+11 prom_hmc  H3K27ac 20417       1
+12 prom_hmc  H3K4me1 20417       7
+13 prom_hmc  H3K4me3 20417       1
+14 prom_hmc    state 20417       1
+15   tss_mc  H3K4me1 14165       2
+16  tss_hmc  H3K4me1 14165       2
+Saved two TSS references and six sets of annotated calls in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:23 UTC 2026

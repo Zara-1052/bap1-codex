@@ -1,0 +1,36 @@
+Tue Dec 29 05:12:03 UTC 2026
+Rscript verification/chromatin/check_21_serialized_history.R
+serialized 76 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+   target version chromosomes    rows fields stored_cells      bytes
+   <char>  <char>       <int>   <int>  <int>        <num>      <num>
+1: anchor     run          19 1524232    244    371912608 2010645498
+2: anchor  number          19 1524232    244    371912608 2010674814
+3:   grid     run          19 1983813    269    533645697 2601895782
+4:   grid  number          19 1983813    269    533645697 2602402329
+   native_changes exact
+            <int> <int>
+1:             10    19
+2:             10    19
+3:            497    19
+4:            499    19
+   target version operation cells      maximum sign_changes
+   <char>  <char>    <char> <int>        <num>        <int>
+1: anchor     run      log2    10 3.725290e-09            0
+2: anchor  number      log2    10 3.725290e-09            0
+3:   grid     run      log2   340 4.656613e-10            0
+4:   grid     run sum order   157 7.629395e-06            1
+5:   grid  number      log2   341 4.656613e-10            0
+6:   grid  number sum order   158 7.629395e-06            1
+   target version  chrom reference center    id  band   quantity     R_native
+   <char>  <char> <char>    <char>  <int> <int> <int>     <char>        <num>
+1:   grid     run   chr3      <NA>     NA    NA    NA e_hmc_ctrl 2.775558e-17
+2:   grid  number   chr3      <NA>     NA    NA    NA e_hmc_ctrl 2.775558e-17
+   ordered_numpy ordered_R        change sign_changed operation    start arm_kb
+           <num>     <num>         <num>       <lgcl>    <char>    <int>  <int>
+1:             0         0 -2.775558e-17         TRUE sum order 33232000      2
+2:             0         0 -2.775558e-17         TRUE sum order 33232000      2
+original_anchor_changes 10 rows, 8 fields, maximum error 0 beyond 0 threshold changes 0 
+original_grid_changes 497 rows, 7 fields, maximum error 0 beyond 0 threshold changes 0 
+Each earlier changed value and its key recovered. Native R estimates are unchanged.
+Tue Dec 29 05:12:03 UTC 2026
+status=0

@@ -1,0 +1,247 @@
+Sat Dec 26 16:17:54 UTC 2026
+Rscript 55_regulatory/section_55b_disjoint_groups.R
+6c429cd5e1812904b13bb1a374df030d94f2c7a7a663d4eebf4a857aa2a8927f  55_regulatory/section_55b_disjoint_groups.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         site chrom     start      k4_d    ring_d       ac_d
+3918     1597  chr1  59309000 0.5223292 0.6652821 -1.8723161
+11533    5623  chr1 137928000 1.4149569 1.0075198 -0.9014111
+14150    6887  chr1 167271000 0.5785807 0.6560649 -0.6642419
+15392.1  7346  chr1 176880000 0.6027542 1.4893520 -0.5088598
+131545   9811  chr2  26298000 1.1209934 0.5609348 -0.8812934
+134397  11809  chr2  38560000 0.7723600 0.5731246 -0.6988868
+       site chrom    start  pred_p12 pred_adult  pred_p12h pred_adulth
+1102    250  chr1 24233500 58.036000   88.10378  4.8164005   16.367846
+1615    443  chr1 34389000 19.765502   81.84481  4.5083556   33.543640
+1643.2  461  chr1 34536500  5.254941   53.36371  0.9560565    6.872152
+1666    477  chr1 34696000 60.430046   78.90552  3.3920534    8.157788
+1796    569  chr1 35958000 73.820303   93.83038  8.8586704   37.858458
+2304.5  990  chr1 38731000 37.532576   80.72758 10.7069312   19.939628
+       total_adult  case cells starting_mass weights
+1102      7.349625 FALSE   479             0       0
+1615      2.505432 FALSE   133             0       0
+1643.2  -36.559231  TRUE    35             0       0
+1666     -3.497345 FALSE   525             0       0
+1796      5.896896 FALSE   623             0       0
+2304.5    1.163010  TRUE   323             0       0
+          site chrom     start pred_p12 pred_adult pred_p12h pred_adulth
+145         17  chr1   6825000 34.74817   58.67899  10.02197    29.97883
+1126       276  chr1  24553500 31.56365   56.97873  10.35034    26.91393
+136127   12671  chr2  60864000 34.04826   54.73898  11.12316    26.70882
+140237   14550  chr2 104320000 31.22192   54.69796  11.51028    25.15998
+147910   18183  chr2 165632500 31.37406   53.53036  12.07886    29.99521
+148692.1 18816  chr2 168587500 37.34745   57.95187  11.56535    27.26943
+         total_adult  case cells starting_mass      weights
+145        16.023190 FALSE   260           0.2 3.659852e-05
+1126       27.980865 FALSE   260           0.2 7.925996e-05
+136127    -19.222324  TRUE   260           1.0 6.153486e-04
+140237     -7.079350  TRUE   260           1.0 1.714206e-04
+147910      4.511105 FALSE   260           0.2 5.213869e-05
+148692.1   23.054245 FALSE   260           0.2 9.367295e-05
+  n_control n_case strata ess_control ess_case  max_weight initial_mass
+1      6066   3042    336    2957.431 2110.503 0.001022526         2138
+  overlap_mass stratum_error max_standardized     gradient variables updates
+1     914.9046  7.612988e-11     8.570097e-07 1.233152e-07        21       4
+     status
+1 supported
+            total_P12_ctrl total_adult_ctrl  total_P12 total_adult
+Ac              29.9647778        63.815618  1.8946511    4.594719
+KR              30.2916782        63.592535 -0.8481751   -8.590001
+KR_minus_Ac      0.3269004        -0.223083 -2.7428262  -13.184719
+            total_interaction   mc_adult  hmc_adult
+Ac                   2.700068   6.388439 -1.7972532
+KR                  -7.741825  -5.781609 -2.7854538
+KR_minus_Ac        -10.441893 -12.170048 -0.9882006
+main 3 KR_vs_Ac core 4 models
+main 1 KR_vs_Ac core 4 models
+main 2 KR_vs_Ac core 4 models
+main 4 KR_vs_Ac core 4 models
+main 5 KR_vs_Ac core 4 models
+main 6 KR_vs_Ac core 4 models
+main 3 KR_vs_Ac common 10 models
+main 1 KR_vs_Ac common 10 models
+main 2 KR_vs_Ac common 10 models
+main 4 KR_vs_Ac common 10 models
+main 6 KR_vs_Ac common 10 models
+main 5 KR_vs_Ac common 10 models
+main 3 KR_vs_Ac atlas 5 models
+main 1 KR_vs_Ac atlas 5 models
+main 6 KR_vs_Ac atlas 5 models
+main 4 KR_vs_Ac atlas 5 models
+main 2 KR_vs_Ac atlas 5 models
+main 5 KR_vs_Ac atlas 5 models
+main 3 KR_vs_Ac regional 4 models
+main 1 KR_vs_Ac regional 4 models
+main 4 KR_vs_Ac regional 4 models
+main 6 KR_vs_Ac regional 4 models
+main 5 KR_vs_Ac regional 4 models
+main 2 KR_vs_Ac regional 4 models
+main 7 KR_vs_Ac core 4 models
+main 8 KR_vs_Ac core 4 models
+main 8 KR_vs_Ac common 10 models
+main 7 KR_vs_Ac common 10 models
+main 8 KR_vs_Ac atlas 5 models
+main 7 KR_vs_Ac atlas 5 models
+main 8 KR_vs_Ac regional 4 models
+main 7 KR_vs_Ac regional 4 models
+  contrast     mode    status  n
+1 KR_vs_Ac    atlas supported 40
+2 KR_vs_Ac   common supported 80
+3 KR_vs_Ac     core supported 32
+4 KR_vs_Ac regional supported 32
+55_regulatory/tables/gain_quadratic_main 552 arm estimates and 0 unsupported comparisons
+pairs 3 K_in_R core 4 models
+pairs 4 K_in_R core 4 models
+pairs 1 K_in_R core 4 models
+pairs 2 K_in_R core 4 models
+pairs 5 K_in_R core 4 models
+pairs 6 K_in_R core 4 models
+pairs 3 K_in_R common 10 models
+pairs 4 K_in_R common 10 models
+pairs 1 K_in_R common 10 models
+pairs 2 K_in_R common 10 models
+pairs 6 K_in_R common 10 models
+pairs 5 K_in_R common 10 models
+pairs 3 R_in_K core 4 models
+pairs 4 R_in_K core 4 models
+pairs 1 R_in_K core 4 models
+pairs 2 R_in_K core 4 models
+pairs 6 R_in_K core 4 models
+pairs 5 R_in_K core 4 models
+pairs 3 R_in_K common 10 models
+pairs 1 R_in_K common 10 models
+pairs 2 R_in_K common 10 models
+pairs 4 R_in_K common 10 models
+pairs 6 R_in_K common 10 models
+pairs 5 R_in_K common 10 models
+pairs 7 K_in_R core 4 models
+pairs 8 K_in_R core 4 models
+pairs 8 K_in_R common 10 models
+pairs 7 K_in_R common 10 models
+pairs 8 R_in_K core 4 models
+pairs 7 R_in_K core 4 models
+pairs 8 R_in_K common 10 models
+pairs 7 R_in_K common 10 models
+  contrast   mode    status  n
+1   K_in_R common supported 80
+2   K_in_R   core supported 32
+3   R_in_K common supported 80
+4   R_in_K   core supported 32
+55_regulatory/tables/gain_quadratic_pairs 672 arm estimates and 0 unsupported comparisons
+others 3 K_no_R core 4 models
+others 4 K_no_R core 4 models
+others 2 K_no_R core 4 models
+others 1 K_no_R core 4 models
+others 6 K_no_R core 4 models
+others 5 K_no_R core 4 models
+others 3 K_no_R common 10 models
+others 4 K_no_R common 10 models
+others 1 K_no_R common 10 models
+others 6 K_no_R common 10 models
+others 2 K_no_R common 10 models
+others 5 K_no_R common 10 models
+others 3 R_no_K core 4 models
+others 4 R_no_K core 4 models
+others 1 R_no_K core 4 models
+others 6 R_no_K core 4 models
+others 2 R_no_K core 4 models
+others 5 R_no_K core 4 models
+others 3 R_no_K common 10 models
+others 4 R_no_K common 10 models
+others 3 Ac_all core 4 models
+others 1 R_no_K common 10 models
+others 4 Ac_all core 4 models
+others 6 R_no_K common 10 models
+others 2 R_no_K common 10 models
+others 5 R_no_K common 10 models
+others 1 Ac_all core 4 models
+others 6 Ac_all core 4 models
+others 2 Ac_all core 4 models
+others 5 Ac_all core 4 models
+others 3 Ac_all common 10 models
+others 4 Ac_all common 10 models
+others 3 Ac_alone core 4 models
+others 4 Ac_alone core 4 models
+others 6 Ac_all common 10 models
+others 1 Ac_all common 10 models
+others 2 Ac_all common 10 models
+others 6 Ac_alone core 4 models
+others 1 Ac_alone core 4 models
+others 5 Ac_all common 10 models
+others 2 Ac_alone core 4 models
+others 5 Ac_alone core 4 models
+others 3 Ac_alone common 10 models
+others 4 Ac_alone common 10 models
+others 3 ATAC_all core 4 models
+others 4 ATAC_all core 4 models
+others 6 Ac_alone common 10 models
+others 1 Ac_alone common 10 models
+others 2 Ac_alone common 10 models
+others 6 ATAC_all core 4 models
+others 5 Ac_alone common 10 models
+others 1 ATAC_all core 4 models
+others 2 ATAC_all core 4 models
+others 5 ATAC_all core 4 models
+others 3 ATAC_all common 10 models
+others 4 ATAC_all common 10 models
+others 7 K_no_R core 4 models
+others 6 ATAC_all common 10 models
+others 1 ATAC_all common 10 models
+others 8 K_no_R core 4 models
+others 2 ATAC_all common 10 models
+others 5 ATAC_all common 10 models
+others 7 K_no_R common 10 models
+others 7 R_no_K core 4 models
+others 8 K_no_R common 10 models
+others 8 R_no_K core 4 models
+others 7 R_no_K common 10 models
+others 8 R_no_K common 10 models
+others 7 Ac_all core 4 models
+others 8 Ac_all core 4 models
+others 7 Ac_all common 10 models
+others 8 Ac_all common 10 models
+others 7 Ac_alone core 4 models
+others 8 Ac_alone core 4 models
+others 7 Ac_alone common 10 models
+others 8 Ac_alone common 10 models
+others 7 ATAC_all core 4 models
+others 8 ATAC_all core 4 models
+others 8 ATAC_all common 10 models
+others 7 ATAC_all common 10 models
+   contrast   mode    status  n
+1  ATAC_all common supported 80
+2  ATAC_all   core supported 32
+3    Ac_all common supported 80
+4    Ac_all   core supported 32
+5  Ac_alone common supported 80
+6  Ac_alone   core supported 32
+7    K_no_R common supported 80
+8    K_no_R   core supported 32
+9    R_no_K common supported 80
+10   R_no_K   core supported 32
+55_regulatory/tables/gain_quadratic_others 1680 arm estimates and 0 unsupported comparisons
+	Command being timed: "Rscript 55_regulatory/section_55b_disjoint_groups.R"
+	User time (seconds): 377.49
+	System time (seconds): 52.61
+	Percent of CPU this job got: 392%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:49.54
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1958672
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25299835
+	Voluntary context switches: 2701
+	Involuntary context switches: 821
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 86976
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 16:19:44 UTC 2026

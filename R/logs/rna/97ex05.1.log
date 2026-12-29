@@ -1,0 +1,63 @@
+Tue Dec 29 03:09:42 UTC 2026
+ Rscript 97_explanations/section_97ex05_spatial_support.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  arm spatial external     n
+1  Ac   FALSE    FALSE   454
+2  Ac    TRUE    FALSE    21
+3  Ac    TRUE     TRUE 12229
+4  KR   FALSE    FALSE   143
+5  KR    TRUE    FALSE     7
+6  KR    TRUE     TRUE  4481
+  assignment arm  site chrom    start      end       weight   ub_log2    row
+1       w11F  Ac 95626 chr12 83209000 83209500 5.599048e-04 0.7966095 114731
+2       w11F  Ac 95642 chr12 83303500 83304000 6.000388e-04 0.7685485 114747
+3       w11F  KR 47508  chr6 72520000 72520500 1.017638e-03 0.5940936  66613
+4       w11M  Ac 20608  chr3 51798000 51798500 3.111055e-05 0.6168242  39713
+5       w11M  Ac 95619 chr12 83171000 83171500 9.017339e-04 0.5426771 114724
+6       w11M  Ac 95626 chr12 83209000 83209500 5.299967e-04 0.7966095 114731
+  clean core  mid outer full region spatial external
+1  TRUE TRUE TRUE  TRUE TRUE   TRUE    TRUE    FALSE
+2  TRUE TRUE TRUE  TRUE TRUE   TRUE    TRUE    FALSE
+3  TRUE TRUE TRUE  TRUE TRUE   TRUE    TRUE    FALSE
+4  TRUE TRUE TRUE  TRUE TRUE   TRUE    TRUE    FALSE
+5  TRUE TRUE TRUE  TRUE TRUE   TRUE    TRUE    FALSE
+6  TRUE TRUE TRUE  TRUE TRUE   TRUE    TRUE    FALSE
+# A tibble: 3 × 5
+  band  windows common_windows within_original within_common
+  <chr>   <int>          <int>           <int>         <int>
+1 core     3494           3486           26823         25292
+2 mid      3494           3486           81151         75698
+3 outer    3494           3486          654176        609303
+  assignment P12_C P12_M adult_C adult_M
+1       w11F    T1    T5      T9     T13
+  windows      mass dyads   ub_log2    P12_C    P12_M  adult_C  adult_M
+1     562 0.9664286  5067 0.7490586 29.16821 29.35676 62.80598 55.08224
+  population arm   ub_log2    P12_C    P12_M  adult_C  adult_M     adult
+1     common  Ac 0.7541395 29.42605 32.36937 64.28436 71.69214  7.407786
+2     common  KR 0.7533707 29.81262 29.94050 63.76695 56.15566 -7.611288
+3    spatial  Ac 0.7540914 29.49808 32.48124 64.24795 71.53866  7.290707
+4    spatial  KR 0.7532505 29.87769 29.98576 63.63307 56.10923 -7.523842
+5  surviving  Ac 0.7541395 29.46350 32.45269 64.23048 71.51927  7.288798
+6  surviving  KR 0.7533707 29.89481 30.00006 63.65252 56.13026 -7.522258
+# A tibble: 10 × 3
+   band   arm    adult
+   <chr>  <chr>  <dbl>
+ 1 core   Ac     7.29 
+ 2 core   KR    -7.52 
+ 3 full   Ac     7.29 
+ 4 full   KR    -7.52 
+ 5 mid    Ac     3.78 
+ 6 mid    KR     0.254
+ 7 outer  Ac     2.88 
+ 8 outer  KR     1.24 
+ 9 region Ac     3.24 
+10 region KR     0.268
+# A tibble: 2 × 4
+  arm   ub_log2 center1k_adult_ub_D center1k_adult_atac_D
+  <chr>   <dbl>               <dbl>                 <dbl>
+1 Ac      0.754               0.754                -0.162
+2 KR      0.753               0.754                 0.357
+Saved spatial and common-reference measurements in 97_explanations/tables 
+Tue Dec 29 03:09:48 UTC 2026

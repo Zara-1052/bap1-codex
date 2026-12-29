@@ -1,0 +1,61 @@
+Mon Dec 28 23:52:37 UTC 2026
+BAP1_QUIET_RELEASE=local,float32 Rscript 23_peak_coordinates/section_23co16_hold_controls.R
+            subset  tmin          cre      ref   rank  tail direction
+            <char> <num>       <char>   <char> <char> <num>    <char>
+1: ub_down_literal    10 cre_excluded local250    raw   0.2      loss
+2: ub_down_literal    10 cre_excluded local250    raw   0.2      loss
+3: ub_down_literal    10 cre_excluded local250    raw   0.2      loss
+4: ub_down_literal    10 cre_excluded local250    raw   0.2      loss
+5: ub_down_literal    10 cre_excluded local250    raw   0.2      loss
+6: ub_down_literal    10 cre_excluded local250    raw   0.2      loss
+                     sel                  held n_selected held_peaks held_quiet
+                  <char>                <char>      <int>      <num>      <num>
+1: 2023-09-27+2024-01-03 2024-07-25+2025-05-14        991 -0.3889934 -0.3680036
+2: 2023-09-27+2024-07-25 2024-01-03+2025-05-14        991 -0.4449142 -0.4097916
+3: 2023-09-27+2025-05-14 2024-01-03+2024-07-25        991 -0.3903891 -0.3989386
+4: 2024-01-03+2024-07-25 2023-09-27+2025-05-14        991 -0.3867797 -0.3874389
+5: 2024-01-03+2025-05-14 2023-09-27+2024-07-25        991 -0.3511600 -0.3904073
+6: 2024-07-25+2025-05-14 2023-09-27+2024-01-03        991 -0.4119856 -0.4225330
+         effect
+          <num>
+1: -0.020989764
+2: -0.035122505
+3:  0.008549511
+4:  0.000659276
+5:  0.039247303
+6:  0.010547366
+float32 q01 12 fixed-control tests completed.
+float32 q0 24 fixed-control tests completed.
+            subset  tmin          cre    ref direction   rank  tail
+            <char> <int>       <char> <char>    <char> <char> <num>
+1: ub_down_literal     5 cre_excluded    q01      loss    raw   0.2
+2: ub_down_literal     5 cre_included    q01      loss    raw   0.2
+3: ub_down_literal    10 cre_excluded    q01      loss    raw   0.2
+4: ub_down_literal    10 cre_included    q01      loss    raw   0.2
+         measure       as_read    workbook      change changed_missing
+          <char>         <num>       <num>       <num>          <lgcl>
+1: diff_vs_quiet -0.0013364471 0.002148232 0.003484680           FALSE
+2: diff_vs_quiet -0.0017177849 0.002165268 0.003883053           FALSE
+3: diff_vs_quiet -0.0003522023 0.003503593 0.003855796           FALSE
+4: diff_vs_quiet -0.0004466342 0.003334671 0.003781305           FALSE
+   changed_sign         fixed change_at_fixed_controls
+         <lgcl>         <num>                    <num>
+1:         TRUE -0.0014973015            -1.608544e-04
+2:         TRUE -0.0010016547             7.161301e-04
+3:         TRUE -0.0002764933             7.570903e-05
+4:         TRUE  0.0004867725             9.334066e-04
+   additional_change_on_redraw fixed_sign_changed redraw_sign_changed
+                         <num>             <lgcl>              <lgcl>
+1:                 0.003645534              FALSE                TRUE
+2:                 0.003166922              FALSE                TRUE
+3:                 0.003780087              FALSE                TRUE
+4:                 0.002847899               TRUE               FALSE
+Saved fixed-draw estimates and selections in 23_peak_coordinates/tables/differences/specificity_fixed_controls/float32 
+local q01 8 fixed-control tests completed.
+local q0 16 fixed-control tests completed.
+local local250 24 fixed-control tests completed.
+local local1000 32 fixed-control tests completed.
+Empty data.table (0 rows and 18 cols): subset,tmin,cre,ref,direction,rank...
+Saved fixed-draw estimates and selections in 23_peak_coordinates/tables/differences/specificity_fixed_controls/local 
+Mon Dec 28 23:53:22 UTC 2026
+status=0

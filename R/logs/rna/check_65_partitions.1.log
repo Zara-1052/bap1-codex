@@ -1,0 +1,24 @@
+Sun Dec 27 12:25:33 UTC 2026
+ Rscript verification/rna/check_65_partitions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    4   172 
+                     table          field rows checked missing_disagreement
+review.5 all review scores          r_aug   70      70                    0
+review.6 all review scores r_may_concdiff   70      70                    0
+review.8 all review scores         abs_cd   70      70                    0
+review.9 all review scores        abs_aug   70      70                    0
+         outside decision max_abs largest_key example_key current reference
+review.5       2        0   1e-04          61          53 -0.6219   -0.6218
+review.6       1        0   1e-04          46          46 -0.5702   -0.5703
+review.8       1        0   1e-04          46          46  0.5702    0.5703
+review.9       2        0   1e-04          61          53  0.6219    0.6218
+          pass
+review.5 FALSE
+review.6 FALSE
+review.8 FALSE
+review.9 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/65_partitions.tsv") : 
+  Inspect differences in verification/rna/65_partitions.tsv
+Execution halted

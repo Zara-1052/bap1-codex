@@ -1,0 +1,105 @@
+Sun Dec 27 09:56:16 UTC 2026
+Rscript 29_coding/section_29c19_population_changes.R
+       
+        FALSE  TRUE  <NA>
+  FALSE   603    89     0
+  TRUE  11818  1211     0
+  <NA>   2710  1505     0
+                   id   name       ref reported gene_bp retained_bp expressed
+               <char> <char>    <char>   <lgcl>   <int>       <int>    <lgcl>
+1: ENSMUSG00000041670  Rims1    Ref_81    FALSE  519744      484502      TRUE
+2: ENSMUSG00000028476   Reck Ref_13347     TRUE   69277       69277     FALSE
+3: ENSMUSG00000053646 Plxnb1 Ref_21154     TRUE   24529       24529      TRUE
+4: ENSMUSG00000035864   Syt1  Ref_2051     TRUE  513333      511936      TRUE
+5: ENSMUSG00000021364 Elovl2  Ref_5026     TRUE   38025       38025      TRUE
+6: ENSMUSG00000021596  Mctp1  Ref_5364    FALSE  647276      618276      TRUE
+7: ENSMUSG00000061080  Lsamp  Ref_7628    FALSE 2197319     2194919      TRUE
+8: ENSMUSG00000022708 Zbtb20  Ref_7631    FALSE  766722      748322      TRUE
+         logFC            q
+         <num>        <num>
+1:  0.09433562 2.716778e-01
+2:  1.61490694 1.634406e-18
+3:  1.84245297 7.746190e-19
+4: -1.94950823 1.333671e-21
+5:  1.83770202 8.187560e-17
+6: -0.41449212 1.776086e-06
+7: -1.11657199 9.598223e-16
+8: -1.29950295 1.091120e-16
+     mark                 group     n n_tested median_gene_bp      median
+   <char>                <char> <int>    <int>          <num>       <num>
+1:    me1                   all 17936    17834        19925.5  0.04975406
+2:    me1        long_expressed  1471     1471       175654.0 -0.01163146
+3:    me1 long_expressed_absent   242      242       281533.0 -0.01305867
+          mean        q10       q90   neg   pos    up  down above_half
+         <num>      <num>     <num> <int> <int> <int> <int>      <int>
+1:  0.05769392 -0.4036779 0.5365931  7911  9923  3921  1913       2070
+2: -0.04636531 -0.5394778 0.3956943   765   706   384   422         97
+3: -0.06947855 -0.5183594 0.3522234   129   113    64    77         13
+   below_half n_rna rho_adult rho_early     rho_age
+        <int> <int>     <num>     <num>       <num>
+1:       1213  7584 0.1301131 0.1646200 0.007458057
+2:        168  1471 0.4496898 0.3681661 0.190806954
+3:         30   242 0.4692590 0.3413611 0.153280574
+     mark                 group     n n_tested median_gene_bp    median
+   <char>                <char> <int>    <int>          <num>     <num>
+1:  adult                   all 17936    17340        19925.5 0.1616852
+2:  adult        long_expressed  1471     1471       175654.0 0.2549602
+3:  adult long_expressed_absent   242      242       281533.0 0.2330253
+        mean        q10       q90   neg   pos    up  down above_half below_half
+       <num>      <num>     <num> <int> <int> <int> <int>      <int>      <int>
+1: 0.1977475 -0.5813256 1.0037025  6768 10572  1844  1094       4972       2173
+2: 0.3042142 -0.3055363 0.9482828   335  1136   322   139        376         83
+3: 0.3445263 -0.2433638 1.0691838    52   190    60    22         66         11
+   n_rna  rho_adult  rho_early    rho_age
+   <int>      <num>      <num>      <num>
+1:  7470 -0.2395836 -0.1685626 -0.1050971
+2:  1471 -0.4426005 -0.3467219 -0.2022957
+3:   242 -0.4918996 -0.3083177 -0.1674844
+     mark                 group     n n_tested median_gene_bp     median
+   <char>                <char> <int>    <int>          <num>      <num>
+1:  early                   all 17936    17802        19925.5 0.05406413
+2:  early        long_expressed  1471     1471       175654.0 0.05378393
+3:  early long_expressed_absent   242      242       281533.0 0.09821463
+         mean        q10       q90   neg   pos    up  down above_half
+        <num>      <num>     <num> <int> <int> <int> <int>      <int>
+1: 0.09209271 -0.3485533 0.5803777  7705 10097  1319   473       2390
+2: 0.10804060 -0.2400727 0.5528430   616   855   224    55        180
+3: 0.13291137 -0.2177457 0.5896874    86   156    46    11         36
+   below_half n_rna  rho_adult  rho_early    rho_age
+        <int> <int>      <num>      <num>      <num>
+1:        764  7584 -0.1952472 -0.2754871 0.03822228
+2:         32  1471 -0.2963584 -0.4474555 0.04207865
+3:          6   242 -0.3011451 -0.4763148 0.15308498
+     mark                 group     n n_tested median_gene_bp      median
+   <char>                <char> <int>    <int>          <num>       <num>
+1: normal                   all 17936    17773        19925.5 -0.05395637
+2: normal        long_expressed  1471     1471       175654.0  0.86472147
+3: normal long_expressed_absent   242      242       281533.0  0.57512060
+         mean       q10      q90   neg   pos    up  down above_half below_half
+        <num>     <num>    <num> <int> <int> <int> <int>      <int>      <int>
+1: -0.1814616 -2.049545 1.661196  9026  8747  7259  7270       7363       7855
+2:  0.5298917 -1.247497 1.752677   459  1012   930   378        861        325
+3:  0.3959967 -1.268773 1.679179    86   156   141    69        126         61
+   n_rna  rho_adult   rho_early       rho_age
+   <int>      <num>       <num>         <num>
+1:  7584 0.06571216 0.062024007 -0.0009200817
+2:  1471 0.06780420 0.070164130 -0.0092807175
+3:   242 0.02394666 0.003824235  0.0103109980
+     mark                 group     n n_tested median_gene_bp    median
+   <char>                <char> <int>    <int>          <num>     <num>
+1:     ac                   all 17936    17776        19925.5 0.2221086
+2:     ac        long_expressed  1471     1471       175654.0 0.1826710
+3:     ac long_expressed_absent   242      242       281533.0 0.1248673
+         mean        q10       q90   neg   pos    up  down above_half
+        <num>      <num>     <num> <int> <int> <int> <int>      <int>
+1: 0.17503917 -0.2893302 0.5710558  4332 13444  3868  1535       2546
+2: 0.08879967 -0.5206199 0.5357226   465  1006   649   292        181
+3: 0.04597936 -0.4823456 0.4924569    91   151    85    52         24
+   below_half n_rna rho_adult rho_early   rho_age
+        <int> <int>     <num>     <num>     <num>
+1:        993  7584 0.4830250 0.3619560 0.1685146
+2:        157  1471 0.6258032 0.4738408 0.2850411
+3:         24   242 0.6322697 0.4662413 0.2163049
+Saved gene populations, subset estimates and named examples in 29_coding/tables 
+Sun Dec 27 09:56:20 UTC 2026
+status=0

@@ -1,0 +1,102 @@
+Mon Dec 28 23:14:25 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25h_pair_table.R
+2d8feedc7319355107b9a60557df61578c5fc43c6be729d2025ab37e92e75eb4  25_assays/section_25h_pair_table.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        unit primary      quiet   me3_only        hox   R_quiet     adj_hox
+      <char>  <lgcl>      <num>      <num>      <num>     <num>       <num>
+1: 260430_p4   FALSE  0.1341334 -0.3431354 -0.5758195 0.6997641 -0.09493641
+2: 260810_p1    TRUE -0.0561169  0.1365652 -0.0662595 1.0372720 -0.12082627
+3: 260810_p2    TRUE  0.1962168 -0.2384130 -0.6923023 0.9074858 -0.56718208
+4: 260810_p3    TRUE  0.4704935 -0.7975418 -1.2872213 0.5934698 -0.58847165
+   adj_ov_up adj_ov_down
+       <num>       <num>
+1: 0.3431329 -0.08243773
+2: 0.3053620 -0.04329177
+3: 0.5229606 -0.28727674
+4: 0.4209193 -0.38668209
+     cohort  release                     assay  route             quantity
+     <char>   <char>                    <char> <char>               <fctr>
+ 1: primary readable             H2AK119ub_P12  pairs me3_only_minus_quiet
+ 2: primary readable H2AK119ub_adult_reference  pairs me3_only_minus_quiet
+ 3: primary readable              H3K27me3_P12  pairs me3_only_minus_quiet
+ 4: primary readable            H3K27me3_adult  pairs me3_only_minus_quiet
+ 5: primary readable              RING1B_adult  pairs me3_only_minus_quiet
+ 6: primary readable             H2AK119ub_P12  pairs            adj_ov_up
+ 7: primary readable H2AK119ub_adult_reference  pairs            adj_ov_up
+ 8: primary readable              H3K27me3_P12  pairs            adj_ov_up
+ 9: primary readable            H3K27me3_adult  pairs            adj_ov_up
+10: primary readable              RING1B_adult  pairs            adj_ov_up
+11: primary readable             H2AK119ub_P12  pairs              adj_hox
+12: primary readable H2AK119ub_adult_reference  pairs              adj_hox
+13: primary readable              H3K27me3_P12  pairs              adj_hox
+14: primary readable            H3K27me3_adult  pairs              adj_hox
+15: primary readable              RING1B_adult  pairs              adj_hox
+             mean        min          max n_negative n_units
+            <num>      <num>        <num>      <int>   <int>
+ 1: -0.0187214693 -0.1342666  0.121166389          3       4
+ 2:  0.0001339499 -0.1338049  0.160427075          3       6
+ 3: -0.5357526429 -1.0522254 -0.104140744          4       4
+ 4: -0.2920404587 -0.4566319 -0.008980707          4       4
+ 5: -0.5033276913 -1.2680354  0.192682057          2       3
+ 6:  0.4257840327  0.0822117  0.777852070          0       4
+ 7:  0.6702509888  0.6097839  0.734463601          0       6
+ 8:  1.0814225499  0.9242194  1.238625700          0       2
+ 9:  1.1652504566  1.0430010  1.274091597          0       3
+10:  0.4164139478  0.3053620  0.522960624          0       3
+11: -0.8809166149 -1.2395152 -0.723491636          4       4
+12: -1.1643438493 -1.2932317 -0.890761833          6       6
+13: -0.2714206368 -0.4798699 -0.098212572          4       4
+14: -0.0159932458 -0.1118520  0.086630648          2       4
+15: -0.4254933309 -0.5884716 -0.120826270          3       3
+      class    lambda expected_R_dilution observed_mean_R
+     <char>     <num>               <num>           <num>
+1:    quiet 0.8940114           1.2463570       1.2530549
+2: me3_only 0.8940114           0.8399205       0.8435580
+3: bivalent 0.8940114           0.8716366       0.8828444
+Saved unadjusted and conditional effects in 92_provenance/tables/overlay/assays/pairs 
+	Command being timed: "Rscript 25_assays/section_25h_pair_table.R"
+	User time (seconds): 0.60
+	System time (seconds): 0.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 82320
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25726
+	Voluntary context switches: 30
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 568
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:14:25 UTC 2026

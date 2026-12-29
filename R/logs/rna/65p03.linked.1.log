@@ -1,0 +1,65 @@
+Sun Dec 27 17:50:10 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p03_measured_universe.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+          CG_tested
+GST_tested FALSE  TRUE
+     FALSE  1312  1503
+     TRUE   3449 16886
+2815 missing GST, 4761 missing unambiguous DNA, 860 GST genes outside the K119ub table
+   gene entrez_id symbol K119ub_gene_chr K119ub_gene_start K119ub_gene_end
+1 Plcb1     18795  Plcb1            chr2         134786067       135475258
+   width gb_ctrl_signal gb_mut_signal gb_log2fc gb_signal_class pr_ctrl_signal
+1 689192       2.203205      2.864742  0.348203    quantifiable       8.641855
+  pr_mut_signal pr_log2fc pr_signal_class mecp2_n_peaks mecp2_n_up mecp2_n_down
+1      9.126309  0.076786    quantifiable            74          7            2
+  mecp2_mean_fold mecp2_weighted_fold mecp2_nearest_fold mecp2_nearest_fdr
+1       0.1013653           0.1854081           -1.49136       0.002144041
+  GST_peak_chr GST_peak_start GST_peak_end
+1         chr2      134787880    134788280
+                                       GST_annotation GST_distance_to_TSS
+1 Intron (ENSMUST00000131552.4/18795, intron 1 of 32)                1350
+  GST_nearest_direction GST_any_direction chrom     start       end   mc_ctrl
+1                  loss              both  chr2 134786066 135475257 0.7377525
+     mc_mut      mc_diff         mc_q  hmc_ctrl   hmc_mut   hmc_diff
+1 0.7315368 -0.006215734 7.860058e-09 0.1662564 0.1777959 0.01153944
+         hmc_q cg_coordination cg_reverse symbol_is_unique   chromatin_state
+1 5.446963e-40           FALSE       TRUE             TRUE Bivalent_Promoter
+  k27ac_fold   k27ac_fdr k27me3_fold k27me3_fdr k119ub_fold k119ub_fdr
+1  0.4573938 0.007889677   -0.249124   0.298293 -0.02984826  0.7704683
+  GST_tested CG_tested
+1       TRUE      TRUE
+             definition        GST_group    mark n_all n_measured         mean
+1 GST_nearest_direction  below_threshold mc_diff 20109      16731  0.009839623
+2 GST_nearest_direction             gain mc_diff   154         96  0.038479747
+3 GST_nearest_direction             loss mc_diff    72         59 -0.016166512
+4 GST_nearest_direction no_assigned_peak mc_diff  2815       1503  0.004773714
+5     GST_any_direction  below_threshold mc_diff 17854      14914  0.008867473
+6     GST_any_direction             both mc_diff   164        141  0.010125478
+7     GST_any_direction        gain_only mc_diff  1814       1418  0.026053631
+8     GST_any_direction        loss_only mc_diff   503        413 -0.007879588
+9     GST_any_direction no_assigned_peak mc_diff  2815       1503  0.004773714
+        median n_positive n_negative
+1  0.005835360      10086       6640
+2  0.026690805         80         16
+3 -0.008198878         20         39
+4  0.001485269        801        700
+5  0.005520079       8928       5981
+6  0.001339325         73         68
+7  0.016849743       1048        370
+8 -0.008198878        137        276
+9  0.001485269        801        700
+                                          population
+1 GST and CG measured, unique paired symbol interval
+                         comparison a_and_b a_only b_only neither     n
+1 GST nearest gain x CG coordinated      48     48   6014   10776 16886
+        OR    CI_lo    CI_hi     p_value
+1 1.791658 1.173991 2.734545 0.005272304
+                         comparison       OR     CI_lo    CI_hi      p_value
+1 GST nearest gain x CG coordinated 1.791658 1.1739908 2.734545 5.272304e-03
+2     Any GST gain x CG coordinated 1.959296 1.7619433 2.178710 6.759092e-36
+3         Neuronal x CG coordinated 1.036164 0.9613595 1.116497 3.529765e-01
+4       Neuronal x GST nearest gain 1.568900 0.9868545 2.446038 5.186752e-02
+Saved 16886 jointly measured genes and four comparisons in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:15 UTC 2026

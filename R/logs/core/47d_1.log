@@ -1,0 +1,106 @@
+Sat Dec 26 14:35:02 UTC 2026
+Rscript 47_progression/section_47d_matched_intervals.R
+051b692ed30faf724c765e7bf77924c28a90e32bb423bc2ee2f8d6697fffbeda  47_progression/section_47d_matched_intervals.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                sample_id stage condition    sex batch
+1  evoC-Bap1-P12-ctrl-F-1   P12   control female     3
+2  evoC-Bap1-P12-ctrl-F-2   P12   control female     3
+3  evoC-Bap1-P12-ctrl-M-1   P12   control   male     3
+4  evoC-Bap1-P12-ctrl-M-2   P12   control   male     3
+5   evoC-Bap1-P12-mut-F-1   P12    mutant female     3
+6   evoC-Bap1-P12-mut-F-2   P12    mutant female     3
+7   evoC-Bap1-P12-mut-M-1   P12    mutant   male     3
+8   evoC-Bap1-P12-mut-M-2   P12    mutant   male     3
+9        evoC-Bap1-ctrl-F adult   control female     1
+10    evoC-Bap1-ctrl-F-B2 adult   control female     2
+11       evoC-Bap1-ctrl-M adult   control   male     1
+12    evoC-Bap1-ctrl-M-B2 adult   control   male     2
+13        evoC-Bap1-mut-F adult    mutant female     1
+14     evoC-Bap1-mut-F-B2 adult    mutant female     2
+15        evoC-Bap1-mut-M adult    mutant   male     1
+16     evoC-Bap1-mut-M-B2 adult    mutant   male     2
+                        id  name  ncg  nref   cre clean overlapping_gene
+1     ENSMUSG00000051951.5  Xkr4 2162  2266 FALSE  TRUE            FALSE
+75   ENSMUSG00000041670.17 Rims1    0  3350 FALSE FALSE            FALSE
+6333 ENSMUSG00000029673.17 Auts2    0 11084 FALSE  TRUE            FALSE
+       genes    genes_all genes_single  genes_10_50    genes_100  genes_short 
+       17635        20245        13626         8148         1859         5444 
+                sample_id stage condition    sex batch       mc       hmc
+1  evoC-Bap1-P12-ctrl-F-1   P12   control female     3 77.20624  4.422202
+2  evoC-Bap1-P12-ctrl-F-2   P12   control female     3 77.31078  4.313552
+3  evoC-Bap1-P12-ctrl-M-1   P12   control   male     3 76.97780  4.445004
+4  evoC-Bap1-P12-ctrl-M-2   P12   control   male     3 77.51910  4.355365
+5   evoC-Bap1-P12-mut-F-1   P12    mutant female     3 76.91550  4.795190
+6   evoC-Bap1-P12-mut-F-2   P12    mutant female     3 76.74769  5.181175
+7   evoC-Bap1-P12-mut-M-1   P12    mutant   male     3 76.29741  5.154116
+8   evoC-Bap1-P12-mut-M-2   P12    mutant   male     3 76.79200  5.119750
+9        evoC-Bap1-ctrl-F adult   control female     1 75.00865 11.650833
+10    evoC-Bap1-ctrl-F-B2 adult   control female     2 74.41901 11.711933
+11       evoC-Bap1-ctrl-M adult   control   male     1 74.28043 11.937881
+12    evoC-Bap1-ctrl-M-B2 adult   control   male     2 74.73848 11.224191
+13        evoC-Bap1-mut-F adult    mutant female     1 71.08881 14.707863
+14     evoC-Bap1-mut-F-B2 adult    mutant female     2 71.52748 14.492184
+15        evoC-Bap1-mut-M adult    mutant   male     1 71.50208 14.777845
+16     evoC-Bap1-mut-M-B2 adult    mutant   male     2 71.33853 14.738066
+[1] gid   chrom
+<0 rows> (or 0-length row.names)
+  forecast measured    n
+1    FALSE     TRUE 1083
+2     TRUE     TRUE 1511
+   source        panel available selected share
+1   genes        genes     20741    17635 16658
+2   genes    genes_all     20741    20245 19172
+3   genes genes_single     20741    13626 12894
+4   genes  genes_10_50     20741     8148  8086
+5   genes    genes_100     20741     1859  1858
+6   genes  genes_short     20741     5444  4530
+7    grid         grid     95394    87779 87611
+8    grid   grid_100cg     95394    78874 78707
+9    long         long      1511     1511  1510
+10     ac           ac     25146    23899  9858
+11     ac      ac_gain     25146     4696  3081
+12     ac      ac_loss     25146     6216  2933
+13     ac     ac_other     25146    12987  3844
+14   atac         atac     69836    66572 33841
+15   atac    atac_gain     69836     8089  3855
+16   atac    atac_loss     69836     3695  2304
+17   atac   atac_other     69836    54788 27682
+18     ub           ub     40844    38639 23919
+19     ub      ub_gain     40844    15107  9749
+20     ub      ub_loss     40844     4871  3031
+21     ub     ub_other     40844    18661 11139
+22    me3          me3     18194    17277 12449
+23    me3     me3_gain     18194     2136  1575
+24    me3     me3_loss     18194     4536  3785
+25    me3    me3_other     18194    10605  7089
+26   ring         ring     16861    16370  2320
+27   ring    ring_gain     16861      751   267
+28   ring    ring_loss     16861     1013   171
+29   ring   ring_other     16861    14606  1882
+Per-pool percentages in 47_progression/measurements 
+	Command being timed: "Rscript 47_progression/section_47d_matched_intervals.R"
+	User time (seconds): 16.03
+	System time (seconds): 0.97
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.91
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 899448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 421652
+	Voluntary context switches: 1920
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 34248
+	File system outputs: 103032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 14:35:19 UTC 2026

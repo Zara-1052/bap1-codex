@@ -1,0 +1,223 @@
+Sat Dec 26 14:19:40 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export HIC_NUCLEAR_STUDIES=lab25 HIC_NUCLEAR_SAMPLES=P13_mut_M1,P13_mut_M2,P13_mut_M3,adult_ctrl_M1,adult_ctrl_M2,adult_ctrl_M3;  Rscript 37_nuclear/section_37e_partner_counts.R
+d9c61261758ea5f6f837b7b9b30795eb086b7cbc52d65f00d334c4b252f8c489  37_nuclear/section_37e_partner_counts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘Matrix’ was built under R version 4.4.3 
+    chrom   start     end
+   <char>   <int>   <int>
+1:  chr10 5425000 5450000
+         enh         gene           ac          lab          hgd       strong 
+     1.00000      0.00000      0.49184      0.00000      0.00000      1.00000 
+        weak           NC     etv_loss     etv_gain etv1_tx_loss etv1_tx_gain 
+     0.00000      0.00000      0.00000      0.00000      0.00000      0.00000 
+brd4_tx_loss          all 
+     0.00000      1.00000 
+P13_mut_M1 chr10 11389454 retained upper trans pixels
+P13_mut_M1 chr11 14286950 retained upper trans pixels
+P13_mut_M1 chr12 9731229 retained upper trans pixels
+P13_mut_M1 chr13 9096853 retained upper trans pixels
+P13_mut_M1 chr14 8694064 retained upper trans pixels
+P13_mut_M1 chr15 7557429 retained upper trans pixels
+P13_mut_M1 chr16 6818628 retained upper trans pixels
+P13_mut_M1 chr17 6690898 retained upper trans pixels
+P13_mut_M1 chr18 5455530 retained upper trans pixels
+P13_mut_M1 chr19 4123879 retained upper trans pixels
+P13_mut_M1 chr1 8266013 retained upper trans pixels
+P13_mut_M1 chr2 6979109 retained upper trans pixels
+P13_mut_M1 chr3 4261274 retained upper trans pixels
+P13_mut_M1 chr4 4496926 retained upper trans pixels
+P13_mut_M1 chr5 3701379 retained upper trans pixels
+P13_mut_M1 chr6 2254592 retained upper trans pixels
+P13_mut_M1 chr7 1636043 retained upper trans pixels
+P13_mut_M1 chr8 782415 retained upper trans pixels
+P13_mut_M1 chr9 0 retained upper trans pixels
+    chrom   start     end   enh raw_observed_enh raw_expected_enh
+   <char>   <int>   <int> <num>            <num>            <num>
+1:  chr10 5425000 5450000     1             41.8         24.66594
+   raw_conditional_enh balanced_oe_enh
+                 <num>           <num>
+1:            40.40976        1.490512
+       sample     n bin_size    pixels     total       cis     trans
+       <char> <int>    <int>     <num>     <num>     <num>     <num>
+1: P13_mut_M1 87196    25000 233999548 601029558 449043006 151986552
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:       126049823            119954080
+Saved 37_nuclear/tables/network/lab25/P13_mut_M1.rds 87196 eligible bins
+P13_mut_M2 chr10 9546127 retained upper trans pixels
+P13_mut_M2 chr11 11979214 retained upper trans pixels
+P13_mut_M2 chr12 8251829 retained upper trans pixels
+P13_mut_M2 chr13 7684589 retained upper trans pixels
+P13_mut_M2 chr14 7418877 retained upper trans pixels
+P13_mut_M2 chr15 6374412 retained upper trans pixels
+P13_mut_M2 chr16 5837747 retained upper trans pixels
+P13_mut_M2 chr17 5614051 retained upper trans pixels
+P13_mut_M2 chr18 4668452 retained upper trans pixels
+P13_mut_M2 chr19 3514678 retained upper trans pixels
+P13_mut_M2 chr1 6746523 retained upper trans pixels
+P13_mut_M2 chr2 5731289 retained upper trans pixels
+P13_mut_M2 chr3 3520566 retained upper trans pixels
+P13_mut_M2 chr4 3695946 retained upper trans pixels
+P13_mut_M2 chr5 3073778 retained upper trans pixels
+P13_mut_M2 chr6 1880172 retained upper trans pixels
+P13_mut_M2 chr7 1377962 retained upper trans pixels
+P13_mut_M2 chr8 671867 retained upper trans pixels
+P13_mut_M2 chr9 0 retained upper trans pixels
+       sample     n bin_size    pixels     total       cis     trans
+       <char> <int>    <int>     <num>     <num>     <num>     <num>
+1: P13_mut_M2 87196    25000 208907737 602054134 474753227 127300907
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:       105852397            101310689
+Saved 37_nuclear/tables/network/lab25/P13_mut_M2.rds 87196 eligible bins
+P13_mut_M3 chr10 11305285 retained upper trans pixels
+P13_mut_M3 chr11 14155431 retained upper trans pixels
+P13_mut_M3 chr12 9710355 retained upper trans pixels
+P13_mut_M3 chr13 9051593 retained upper trans pixels
+P13_mut_M3 chr14 8703713 retained upper trans pixels
+P13_mut_M3 chr15 7517457 retained upper trans pixels
+P13_mut_M3 chr16 6876479 retained upper trans pixels
+P13_mut_M3 chr17 6682855 retained upper trans pixels
+P13_mut_M3 chr18 5424706 retained upper trans pixels
+P13_mut_M3 chr19 4134300 retained upper trans pixels
+P13_mut_M3 chr1 8018184 retained upper trans pixels
+P13_mut_M3 chr2 6842536 retained upper trans pixels
+P13_mut_M3 chr3 4187057 retained upper trans pixels
+P13_mut_M3 chr4 4417215 retained upper trans pixels
+P13_mut_M3 chr5 3655892 retained upper trans pixels
+P13_mut_M3 chr6 2225638 retained upper trans pixels
+P13_mut_M3 chr7 1630347 retained upper trans pixels
+P13_mut_M3 chr8 784187 retained upper trans pixels
+P13_mut_M3 chr9 0 retained upper trans pixels
+       sample     n bin_size    pixels     total       cis     trans
+       <char> <int>    <int>     <num>     <num>     <num>     <num>
+1: P13_mut_M3 87196    25000 233089082 611121345 463787761 147333584
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:       124771168            119833294
+Saved 37_nuclear/tables/network/lab25/P13_mut_M3.rds 87196 eligible bins
+adult_ctrl_M1 chr10 4238710 retained upper trans pixels
+adult_ctrl_M1 chr11 5870105 retained upper trans pixels
+adult_ctrl_M1 chr12 4439205 retained upper trans pixels
+adult_ctrl_M1 chr13 3747169 retained upper trans pixels
+adult_ctrl_M1 chr14 3540929 retained upper trans pixels
+adult_ctrl_M1 chr15 3197613 retained upper trans pixels
+adult_ctrl_M1 chr16 3075900 retained upper trans pixels
+adult_ctrl_M1 chr17 3154079 retained upper trans pixels
+adult_ctrl_M1 chr18 2015311 retained upper trans pixels
+adult_ctrl_M1 chr19 1877752 retained upper trans pixels
+adult_ctrl_M1 chr1 2976610 retained upper trans pixels
+adult_ctrl_M1 chr2 2378286 retained upper trans pixels
+adult_ctrl_M1 chr3 1619526 retained upper trans pixels
+adult_ctrl_M1 chr4 1879219 retained upper trans pixels
+adult_ctrl_M1 chr5 1559740 retained upper trans pixels
+adult_ctrl_M1 chr6 843467 retained upper trans pixels
+adult_ctrl_M1 chr7 729599 retained upper trans pixels
+adult_ctrl_M1 chr8 266425 retained upper trans pixels
+adult_ctrl_M1 chr9 0 retained upper trans pixels
+          sample     n bin_size    pixels     total       cis    trans
+          <char> <int>    <int>     <num>     <num>     <num>    <num>
+1: adult_ctrl_M1 87196    25000 140622116 385458608 327247507 58211101
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:        48380375             45868378
+Saved 37_nuclear/tables/network/lab25/adult_ctrl_M1.rds 87196 eligible bins
+adult_ctrl_M2 chr10 7120678 retained upper trans pixels
+adult_ctrl_M2 chr11 9513940 retained upper trans pixels
+adult_ctrl_M2 chr12 7009270 retained upper trans pixels
+adult_ctrl_M2 chr13 6029191 retained upper trans pixels
+adult_ctrl_M2 chr14 5780652 retained upper trans pixels
+adult_ctrl_M2 chr15 5283981 retained upper trans pixels
+adult_ctrl_M2 chr16 4978075 retained upper trans pixels
+adult_ctrl_M2 chr17 5037707 retained upper trans pixels
+adult_ctrl_M2 chr18 3355125 retained upper trans pixels
+adult_ctrl_M2 chr19 3020442 retained upper trans pixels
+adult_ctrl_M2 chr1 5031547 retained upper trans pixels
+adult_ctrl_M2 chr2 4068819 retained upper trans pixels
+adult_ctrl_M2 chr3 2715099 retained upper trans pixels
+adult_ctrl_M2 chr4 3104167 retained upper trans pixels
+adult_ctrl_M2 chr5 2625658 retained upper trans pixels
+adult_ctrl_M2 chr6 1415861 retained upper trans pixels
+adult_ctrl_M2 chr7 1169161 retained upper trans pixels
+adult_ctrl_M2 chr8 435995 retained upper trans pixels
+adult_ctrl_M2 chr9 0 retained upper trans pixels
+          sample     n bin_size    pixels     total       cis    trans
+          <char> <int>    <int>     <num>     <num>     <num>    <num>
+1: adult_ctrl_M2 87196    25000 199949608 551539568 455810567 95729001
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:        80055805             74844786
+Saved 37_nuclear/tables/network/lab25/adult_ctrl_M2.rds 87196 eligible bins
+adult_ctrl_M3 chr10 6400235 retained upper trans pixels
+adult_ctrl_M3 chr11 8471768 retained upper trans pixels
+adult_ctrl_M3 chr12 6309178 retained upper trans pixels
+adult_ctrl_M3 chr13 5597407 retained upper trans pixels
+adult_ctrl_M3 chr14 5195686 retained upper trans pixels
+adult_ctrl_M3 chr15 4770161 retained upper trans pixels
+adult_ctrl_M3 chr16 4494323 retained upper trans pixels
+adult_ctrl_M3 chr17 4502048 retained upper trans pixels
+adult_ctrl_M3 chr18 3032770 retained upper trans pixels
+adult_ctrl_M3 chr19 2693247 retained upper trans pixels
+adult_ctrl_M3 chr1 4491790 retained upper trans pixels
+adult_ctrl_M3 chr2 3612072 retained upper trans pixels
+adult_ctrl_M3 chr3 2448849 retained upper trans pixels
+adult_ctrl_M3 chr4 2746997 retained upper trans pixels
+adult_ctrl_M3 chr5 2271692 retained upper trans pixels
+adult_ctrl_M3 chr6 1263367 retained upper trans pixels
+adult_ctrl_M3 chr7 1029369 retained upper trans pixels
+adult_ctrl_M3 chr8 391425 retained upper trans pixels
+adult_ctrl_M3 chr9 0 retained upper trans pixels
+          sample     n bin_size    pixels     total       cis    trans
+          <char> <int>    <int>     <num>     <num>     <num>    <num>
+1: adult_ctrl_M3 87196    25000 185490748 527385372 441453416 85931956
+   valid_trans_raw valid_trans_balanced
+             <num>                <num>
+1:        71680033             66728557
+Saved 37_nuclear/tables/network/lab25/adult_ctrl_M3.rds 87196 eligible bins
+	Command being timed: "Rscript 37_nuclear/section_37e_partner_counts.R"
+	User time (seconds): 564.61
+	System time (seconds): 78.71
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:43.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4357476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36509782
+	Voluntary context switches: 3352
+	Involuntary context switches: 861
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 626688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:30:24 UTC 2026

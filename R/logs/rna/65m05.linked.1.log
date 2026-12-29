@@ -1,0 +1,105 @@
+Sun Dec 27 17:03:20 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH4_HISTORY=verification/rna/iterations/65_context/connected/historical METH4_FIGURES=verification/rna/iterations/65_context/connected/figures Rscript 65_methylation_context/section_65m05_extracted_fractions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  context mark row Chromosome   Start     End num_contexts mean_coverage
+1 islands   mc   0          1 3531624 3531843           27      14.41204
+2 islands   mc   1          1 4491701 4493673           18      12.05556
+3 islands   mc   2          1 4496947 4497608           12      10.87500
+4 islands   mc   3          1 4689184 4689397           11      11.80682
+5 islands   mc   4          1 4785376 4785814            6      17.18750
+6 islands   mc   5          1 4857465 4858372            6      10.83333
+  extract_row complete
+1           0     TRUE
+2           3     TRUE
+3           4     TRUE
+4           6     TRUE
+5           7     TRUE
+6           9     TRUE
+            sample_id condition    sex batch release_order
+3    evoC-Bap1-ctrl-M   control   male     1             1
+7     evoC-Bap1-mut-M    mutant   male     1             2
+1    evoC-Bap1-ctrl-F   control female     1             3
+5     evoC-Bap1-mut-F    mutant female     1             4
+4 evoC-Bap1-ctrl-M-B2   control   male     2             5
+8  evoC-Bap1-mut-M-B2    mutant   male     2             6
+2 evoC-Bap1-ctrl-F-B2   control female     2             7
+6  evoC-Bap1-mut-F-B2    mutant female     2             8
+     evoC-Bap1-ctrl-M evoC-Bap1-mut-M evoC-Bap1-ctrl-F evoC-Bap1-mut-F
+[1,]            0.913           0.895            0.921           0.915
+[2,]            0.000           0.014            0.000           0.005
+[3,]            0.000           0.000            0.006           0.007
+     evoC-Bap1-ctrl-M-B2 evoC-Bap1-mut-M-B2 evoC-Bap1-ctrl-F-B2
+[1,]               0.881              0.917               0.908
+[2,]               0.008              0.005               0.010
+[3,]               0.024              0.007               0.000
+     evoC-Bap1-mut-F-B2
+[1,]              0.902
+[2,]              0.008
+[3,]              0.027
+ [1] context       mark          row           Chromosome    Start        
+ [6] End           num_contexts  mean_coverage extract_row   complete     
+<0 rows> (or 0-length row.names)
+      G  S  B GxS GxB BxS GxBxS
+[1,] -1  1 -1  -1   1  -1     1
+[2,]  1  1 -1   1  -1  -1    -1
+[3,] -1 -1 -1   1   1   1    -1
+[4,]  1 -1 -1  -1  -1   1     1
+[5,] -1  1  1  -1  -1   1    -1
+[6,]  1  1  1   1   1   1     1
+[7,] -1 -1  1   1  -1  -1     1
+[8,]  1 -1  1  -1   1  -1    -1
+     context mark tested unique_tested duplicate_extract absent incomplete
+1      genes   mc  20109         20109                 0      0          0
+2      genes  hmc  20109         20109                 0      0          0
+3     shores   mc  31668         30696              4211      0          0
+4     shores  hmc  31668         30696              4211      0          0
+5    shelves   mc  28246         27787              1691      0          0
+6    shelves  hmc  28246         27787              1691      0          0
+7  promoters   mc  19614         19603                45      0          0
+8  promoters  hmc  19614         19603                45      0          0
+9        cgi   mc   8724          8724                 0      0          0
+10       cgi  hmc   8724          8724                 0      0          0
+11       tss   mc  13591         13581                48      0          0
+12       tss  hmc  13591         13581                48      0          0
+genes_mc 20109 unique tested, 20109 covered, 20087 modeled
+genes_hmc 20109 unique tested, 20109 covered, 20068 modeled
+shores_mc 30696 unique tested, 30696 covered, 30459 modeled
+shores_hmc 30696 unique tested, 30696 covered, 30460 modeled
+shelves_mc 27787 unique tested, 27787 covered, 27784 modeled
+shelves_hmc 27787 unique tested, 27787 covered, 27765 modeled
+promoters_mc 19603 unique tested, 19603 covered, 19169 modeled
+promoters_hmc 19603 unique tested, 19603 covered, 19110 modeled
+cgi_mc 8724 unique tested, 8724 covered, 4825 modeled
+cgi_hmc 8724 unique tested, 8724 covered, 4985 modeled
+tss_mc 13581 unique tested, 13581 covered, 10064 modeled
+tss_hmc 13581 unique tested, 13581 covered, 10034 modeled
+     context mark tested_unique  used G_calls      G_pct G_up n_fit
+1      genes   mc         20109 20109    8353 41.5386146 6229 20087
+2      genes  hmc         20109 20109   10351 51.4744642 1653 20068
+3     shores   mc         30696 30696    5629 18.3378942 3906 30459
+4     shores  hmc         30696 30696    2665  8.6819130  837 30460
+5    shelves   mc         27787 27787    4985 17.9400439 4268 27784
+6    shelves  hmc         27787 27787    3710 13.3515673  871 27765
+7  promoters   mc         19603 19603     767  3.9126664  441 19169
+8  promoters  hmc         19603 19603     196  0.9998470   77 19110
+9    islands   mc          8724  8724     198  2.2696011   38  4825
+10   islands  hmc          8724  8724     143  1.6391564   25  4985
+11       tss   mc         13581 13581      79  0.5816950   31 10064
+12       tss  hmc         13581 13581      26  0.1914439   12 10034
+   S_calls_main B_calls_main
+1             2            5
+2             0            1
+3             1            0
+4             0            0
+5             0            3
+6             0            1
+7             0            3
+8             0            0
+9            10            0
+10            0            3
+11            6            0
+12            0            0
+Saved 60 models of extracted regional fractions in verification/rna/iterations/65_context/connected/tables 
+Sun Dec 27 17:03:56 UTC 2026

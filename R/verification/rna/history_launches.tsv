@@ -1,0 +1,8 @@
+object	log	line	command
+f3d064241c2493bbdbf3942c2b195f40aa436904	logs/intron_check.log	4	run /data2/codex/work/environments/astra/bin/python -u research/investigations/long_genes/intron_check.py
+c0833bd0b31b0df37e31c63645e3edd19ae0ac56	logs/atlas_lab.log	4	run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/panel.py --stage lab --mode sum
+c0833bd0b31b0df37e31c63645e3edd19ae0ac56	logs/atlas_panels.log	4	run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/panel.py --stage panels
+c0833bd0b31b0df37e31c63645e3edd19ae0ac56	logs/atlas_target.log	4	run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/panel.py --stage reference --mode sum
+b35c761d3f0d3a08320d59afb1b2779a0325fa5d	logs/marker_context.log	4	run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/transfer.py --prepare --mode sum
+102a8a7454f83f75651f9de4e3762863a522934b	logs/atlas_cell_transfer.log	4	run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/get_cells.py --workers 2
+102a8a7454f83f75651f9de4e3762863a522934b	logs/atlas_sample_check.log	4	run /data2/codex/work/environments/astra/bin/python -u research/investigations/composition/code/get_cells.py --limit 3 --workers 2

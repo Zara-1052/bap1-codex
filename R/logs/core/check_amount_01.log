@@ -1,0 +1,81 @@
+Sat Dec 26 10:33:45 UTC 2026
+Rscript verification/dna/amount.R
+88366aa810b323819c97762539f811f4346f3704dd26130bdccefb0c71db0b6b  verification/dna/amount.R
+                         table changed failed
+1                   enrichment    3080     44
+2                  equivalence       0      0
+3  genes_sex_batch_equivalence  198203      0
+4        genes_sex_equivalence  197899      0
+5                        joint       0      0
+6                       models     970      0
+7                 paired_risks     300      0
+8                 peak_effects     272      0
+9                   peak_pools     384      0
+10 peaks_sex_batch_equivalence  326352      0
+11       peaks_sex_equivalence  326161      0
+12                 unmoderated       0      0
+        table      field rows missing changed failed      max_abs abs_limit
+29 enrichment     events  304       0       4      4 1.000000e+00     0e+00
+32 enrichment       risk  304       0     282      4 6.071277e-05     1e-10
+34 enrichment difference  304       0     284      4 6.071277e-05     1e-10
+35 enrichment         lo  304       0     284      4 9.817259e-05     1e-10
+36 enrichment         hi  304       0     282      4 5.080989e-05     1e-10
+37 enrichment odds_ratio  304      22     282      4 1.448082e-04     1e-10
+38 enrichment risk_ratio  304      22     282      4 1.576681e-04     1e-10
+40 enrichment    odds_lo  304      30     274      4 1.517120e-04     1e-10
+41 enrichment    odds_hi  304      30     274      4 1.685033e-04     1e-10
+42 enrichment   ratio_lo  304      30     274      4 6.119826e-05     1e-10
+43 enrichment   ratio_hi  304      30     274      4 6.744307e-05     1e-10
+   rel_limit                                           at             actual
+29     0e+00  peaks|sex|one_point|modc|K119ub_Up|negative               2994
+32     6e-10  peaks|sex|one_point|modc|K119ub_Up|negative  0.181774027077894
+34     6e-10 peaks|sex|one_point|typed|K119ub_Up|negative -0.204283318382065
+35     6e-10  peaks|sex|one_point|modc|K119ub_Up|negative -0.219344416019412
+36     6e-10 peaks|sex|one_point|typed|K119ub_Up|negative -0.188799292036739
+37     6e-10  peaks|sex|one_point|modc|K119ub_Up|negative  0.354772886173793
+38     6e-10  peaks|sex|one_point|modc|K119ub_Up|negative   0.47205841703383
+40     6e-10 peaks|sex|one_point|typed|K119ub_Up|negative  0.322890728897484
+41     6e-10 peaks|sex|one_point|typed|K119ub_Up|negative  0.383728422284548
+42     6e-10 peaks|sex|one_point|typed|K119ub_Up|negative  0.438945088906465
+43     6e-10 peaks|sex|one_point|typed|K119ub_Up|negative  0.500373554848941
+         expected
+29           2993
+32  0.18171331431
+34 -0.20434403115
+35 -0.21944258861
+36 -0.18885010193
+37  0.35462807798
+38  0.47190074889
+40  0.32273901686
+41    0.383559919
+42  0.43888389065
+43  0.50030611178
+Error in save_comparison(do.call(rbind, checks), "verification/dna/amount.tsv") : 
+  See verification/dna/amount.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/dna/amount.R"
+	User time (seconds): 2.17
+	System time (seconds): 0.22
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 158184
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 64731
+	Voluntary context switches: 37
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 18360
+	File system outputs: 124712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 10:33:48 UTC 2026

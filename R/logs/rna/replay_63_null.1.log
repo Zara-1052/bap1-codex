@@ -1,0 +1,82 @@
+Sat Dec 26 16:55:19 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/replay_63_null.py
+ATAC 12 verification/rna/iterations/63_null/atac_null.tsv
+16:55:19 0
+16:55:24 100
+16:55:28 200
+16:55:32 300
+16:55:36 400
+16:55:41 500
+16:55:45 600
+16:55:50 700
+16:55:55 800
+16:55:59 900
+16:56:03 1000
+16:56:08 1100
+16:56:12 1200
+16:56:16 1300
+16:56:20 1400
+16:56:24 1500
+16:56:28 1600
+16:56:32 1700
+16:56:35 1800
+16:56:39 1900
+16:56:43 2000
+16:56:47 2100
+16:56:51 2200
+16:56:55 2300
+16:56:58 2400
+16:57:02 2500
+16:57:07 2600
+16:57:10 2700
+16:57:14 2800
+16:57:17 2900
+RING1B 8 verification/rna/iterations/63_null/ring1b_null.tsv
+16:57:21 0
+16:57:23 100
+16:57:25 200
+16:57:27 300
+16:57:30 400
+16:57:32 500
+16:57:34 600
+16:57:36 700
+16:57:38 800
+16:57:40 900
+16:57:42 1000
+16:57:44 1100
+16:57:47 1200
+16:57:49 1300
+16:57:51 1400
+16:57:53 1500
+16:57:55 1600
+16:57:57 1700
+16:57:59 1800
+16:58:01 1900
+16:58:03 2000
+16:58:05 2100
+16:58:07 2200
+16:58:09 2300
+16:58:11 2400
+16:58:13 2500
+16:58:15 2600
+16:58:17 2700
+16:58:19 2800
+16:58:21 2900
+v_atac_null_thinned.py
+2026-12-26 16:58:23 UTC
+flank-matched (mut1 fB 150-300, ref fB 300-560): loci 204, simulated tables 40800; frac OR>=3.08 0.0697; frac one-sided Fisher p<=3.5e-4 (first 20 reps) 0.0007
+   median thinned mut1 core 6, ref core 8, mut1 fB 218, ref fB 375
+all loci with ref core>=20 before thinning: loci 1338, simulated tables 267600; frac OR>=3.08 0.0357; frac one-sided Fisher p<=3.5e-4 (first 20 reps) 0.0003
+   median thinned mut1 core 6, ref core 7, mut1 fB 166, ref fB 207
+v_atac_null_strict.py
+2026-12-26 16:58:32 UTC inline strict-threshold null summary
+min ctrl core 120, flankB 500: n=235; mut1 vs mut2-6: median OR 1.075, frac>=3.08 0.0000 (0); mut1 vs ctrl: median 0.981, frac<=0.587 0.0043 (1)
+min ctrl core 100, flankB 400: n=333; mut1 vs mut2-6: median OR 1.065, frac>=3.08 0.0000 (0); mut1 vs ctrl: median 0.974, frac<=0.587 0.0090 (3)
+min ctrl core 60, flankB 250: n=766; mut1 vs mut2-6: median OR 1.066, frac>=3.08 0.0039 (3); mut1 vs ctrl: median 0.998, frac<=0.587 0.0196 (15)
+v_ring1b_null_analyze.py
+2026-12-26 16:58:33 UTC
+i2+i4 vs i6 (260810 only) | count-matched (A total 15-45, B total 20-80): n=897; Bap1 sample OR 4.71, one-sided p 0.0619; null frac OR>=4.71: 0.031; null frac p<=0.0619: 0.043; null frac p<=0.05: 0.037; median null OR 0.92
+i2+i4 vs i6 (260810 only) | A total >= 15 and B total >= 20: n=1889; Bap1 sample OR 4.71, one-sided p 0.0619; null frac OR>=4.71: 0.028; null frac p<=0.0619: 0.064; null frac p<=0.05: 0.058; median null OR 0.89
+i2+i4 vs i6+i10 | count-matched (A total 15-45, B total 20-80): n=1369; Bap1 sample OR 5.43, one-sided p 0.0231; null frac OR>=5.43: 0.023; null frac p<=0.0231: 0.017; null frac p<=0.05: 0.031; median null OR 1.05
+i2+i4 vs i6+i10 | A total >= 15 and B total >= 20: n=2389; Bap1 sample OR 5.43, one-sided p 0.0231; null frac OR>=5.43: 0.016; null frac p<=0.0231: 0.039; null frac p<=0.05: 0.058; median null OR 0.96
+Sat Dec 26 16:58:34 UTC 2026

@@ -1,0 +1,97 @@
+Sun Dec 27 09:52:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34t3_two_histone_models.R
+fbe34c0b7c557d4d63a3f918ae4efd7a7b10f5c48be03ad6fa2de95eaf0e8466  34_regional/section_34t3_two_histone_models.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                model1                    model2
+                <char>                    <char>
+ 1:          primary_U              primary_both
+ 2:          primary_K              primary_both
+ 3:       primary_both         primary_quadratic
+ 4:  primary_quadratic        primary_background
+ 5: primary_background primary_both_interactions
+ 6:   primary_by_level primary_both_interactions
+ 7:   primary_by_shift primary_both_interactions
+ 8:              six_U                  six_both
+ 9:              six_K                  six_both
+10:           six_both             six_quadratic
+11:      six_quadratic            six_background
+12:     six_background     six_both_interactions
+13:       six_by_level     six_both_interactions
+14:       six_by_shift     six_both_interactions
+all adult_total_response 87797 bins
+all adult_fraction_response 87797 bins
+all emseq_CAC 87742 bins
+all wgbs_CAC 86924 bins
+all wgc_delta_pool 87794 bins
+marked adult_total_response 6825 bins
+marked adult_fraction_response 6825 bins
+marked emseq_CAC 6825 bins
+marked wgbs_CAC 6743 bins
+marked wgc_delta_pool 6825 bins
+marked_AB adult_total_response 1366 bins
+marked_AB adult_fraction_response 1366 bins
+marked_AB emseq_CAC 1366 bins
+marked_AB wgbs_CAC 1347 bins
+marked_AB wgc_delta_pool 1366 bins
+other adult_total_response 80972 bins
+other adult_fraction_response 80972 bins
+other emseq_CAC 80917 bins
+other wgbs_CAC 80181 bins
+other wgc_delta_pool 80969 bins
+     context    model1       model2    delta_q2          p025        p975
+      <char>    <char>       <char>       <num>         <num>       <num>
+1:       all primary_U primary_both 0.002311894  0.0005476338 0.004279265
+2:       all primary_K primary_both 0.034883100  0.0291931025 0.040422924
+3:       all     six_U     six_both 0.002107579  0.0003087855 0.004103893
+4:       all     six_K     six_both 0.034954347  0.0292741405 0.040533278
+5: marked_AB primary_U primary_both 0.041763224  0.0198260094 0.065863889
+6: marked_AB primary_K primary_both 0.002043108 -0.0011499305 0.004936130
+7: marked_AB     six_U     six_both 0.042491269  0.0195279978 0.067767525
+8: marked_AB     six_K     six_both 0.002183794 -0.0011634414 0.005139975
+Saved two-mark models, their increments and chromosome errors in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34t3_two_histone_models.R"
+	User time (seconds): 53.29
+	System time (seconds): 3.24
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1907456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 1645484
+	Voluntary context switches: 2014
+	Involuntary context switches: 89
+	Swaps: 0
+	File system inputs: 248
+	File system outputs: 1952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:53:43 UTC 2026

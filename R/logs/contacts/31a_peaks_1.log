@@ -1,0 +1,94 @@
+Sat Dec 26 09:50:49 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 31_panels/section_31a_peak_sets.R
+4209a8492a2e612f470eb563a15aa52e19e455e69c229b8111b2f4fd52bd991b  31_panels/section_31a_peak_sets.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+adult K27ac 25664 physical records, 516 outside chr1–19
+   seqnames    start      end width strand Peak_Chr Peak_Start Peak_End
+     <char>    <num>    <num> <num> <char>   <char>      <num>    <num>
+1:     chr1 22987763 22988163   401      *     chr1   22986781 22990042
+       Conc Conc_mut Conc_ctrl      Fold     p.value          FDR source_row
+      <num>    <num>     <num>     <num>       <num>        <num>      <int>
+1: 9.555796 7.375922  10.38711 -2.947909 3.23629e-93 8.307234e-89          2
+    sign
+   <int>
+1:    -1
+    sign     N
+   <int> <int>
+1:    -1  6620
+2:     1  5004
+3:     0 13524
+   Peak_Chr Peak_Start Peak_End Summit_Start       Fold       FDR  sign
+     <char>      <int>    <int>        <int>      <num>     <num> <int>
+1:    chr16   11421569 11425800           NA  0.3422966 0.0490473     1
+2:    chr11   71272000 71272039           NA -0.1333452 0.6481526     0
+adult K119ub 41371 physical records, 519 outside chr1–19
+P12 K119ub 39315 physical records, 373 outside chr1–19
+P12 K27ac 29280 physical records, 509 outside chr1–19
+adult K27me3 18321 physical records, 123 outside chr1–19
+P12 K27me3 25872 physical records, 703 outside chr1–19
+adult ATAC 75658 physical records, 1413 outside chr1–19
+    assay sheet diffbind shared only_sheet only_diffbind missing_hits
+   <char> <int>    <int>  <int>      <int>         <int>        <int>
+1: K119ub 40852    40869  40852          0            17            5
+2:  K27ac 25148    25150  25148          0             2            1
+3: K27me3 18198    18201  18198          0             3            1
+4:   ATAC 74245    74435  74245          0           190            1
+   differing_summits different_calls max_Fold_error  max_q_error
+               <int>           <int>          <num>        <num>
+1:                 0               0   4.832551e-08 4.999997e-10
+2:                 0               0   4.296742e-08 4.999340e-10
+3:                 0               0   3.387113e-08 4.999650e-10
+4:                 0               0   4.923473e-08 4.999814e-10
+    assay     n min_width max_width wider unique_summits multiple_labels
+   <char> <int>     <num>     <num> <int>          <int>           <int>
+1: K119ub 40852       401       788     2          40845               2
+2:  K27ac 25148       401       401     0          25146               1
+3: K27me3 18198       401       401     0          18194               1
+4:   ATAC 74245       401      1539  4248          71861             377
+Saved tested intervals and differences under 31_panels/tables 
+	Command being timed: "Rscript 31_panels/section_31a_peak_sets.R"
+	User time (seconds): 12.71
+	System time (seconds): 1.74
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1146096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 241
+	Minor (reclaiming a frame) page faults: 690226
+	Voluntary context switches: 405
+	Involuntary context switches: 105
+	Swaps: 0
+	File system inputs: 85000
+	File system outputs: 52232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 09:51:04 UTC 2026

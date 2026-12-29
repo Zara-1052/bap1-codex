@@ -1,0 +1,93 @@
+Sat Dec 26 17:05:48 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66t1_gene_body_ub.R
+a1d6ce907893d32abac1882c582ed7b84f48ad487ab4c3be36171bbaf69effea  66_noncg/section_66t1_gene_body_ub.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+  66 genes were dropped because they have exons located on both strands
+  of the same reference sequence or on more than one reference sequence,
+  so cannot be represented by a single genomic range.
+  Use 'single.strand.genes.only=FALSE' to get all the genes in a
+  GRangesList object, or use suppressMessages() to suppress this message.
+Warning message:
+In valid.GenomicRanges.seqinfo(x, suggest.trim = TRUE) :
+  GRanges object contains 5 out-of-bound ranges located on sequences
+  chr4_GL456350_random, chr4_JH584293_random, chr4_JH584295_random,
+  chr5_JH584296_random, and chrUn_GL456239. Note that ranges located on a
+  sequence whose length is unknown (NA) or on a circular sequence are not
+  considered out-of-bound (use seqlengths() and isCircular() to get the
+  lengths and circularity flags of the underlying sequences). You can use
+  trim() to trim these ranges. See ?`trim,GenomicRanges-method` for more
+  information.
+'select()' returned 1:1 mapping between keys and columns
+'select()' returned 1:1 mapping between keys and columns
+23169 matched genes, 23150 named genes
+     control    mutant   factor    offset
+       <num>     <num>    <num>     <num>
+1: 0.9185392 0.6797512 1.351287 0.2202381
+    signal_class     N
+          <char> <int>
+1:  quantifiable 21620
+2:     no_signal   769
+3: one_condition   780
+    signal_class     N
+          <char> <int>
+1:  quantifiable 21550
+2:     no_signal   763
+3: one_condition   856
+   entrez_id symbol    chr    start      end width gb_ctrl_signal gb_mut_signal
+      <char> <char> <char>    <int>    <int> <int>          <num>         <num>
+1:    243547  Grip2   chr6 91761509 91827250 65742       5.358008      5.191616
+   gb_log2fc gb_signal_class pr_ctrl_signal pr_mut_signal pr_log2fc
+       <num>          <char>          <num>         <num>     <num>
+1: -0.043689    quantifiable       9.078759      8.163843 -0.149422
+   pr_signal_class
+            <char>
+1:    quantifiable
+Saved 23150 genes and the unrounded signals in 66_noncg/tables/legacy86 
+	Command being timed: "Rscript 66_noncg/section_66t1_gene_body_ub.R"
+	User time (seconds): 62.34
+	System time (seconds): 4.74
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2658720
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1992899
+	Voluntary context switches: 50
+	Involuntary context switches: 89
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 39328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:06:55 UTC 2026

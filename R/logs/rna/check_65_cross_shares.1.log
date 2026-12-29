@@ -1,0 +1,28 @@
+Sun Dec 27 12:57:43 UTC 2026
+ Rscript verification/rna/check_65_cross_shares.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    5    95 
+                                    table          field rows checked
+75 density table corrected versus printed   dens_ac_peak    4       4
+76 density table corrected versus printed  dens_me3_peak    4       4
+77 density table corrected versus printed dens_flank_me3    4       4
+78 density table corrected versus printed  dens_flank_ac    4       4
+79 density table corrected versus printed    dens_remote    4       4
+   missing_disagreement outside decision max_abs largest_key example_key
+75                    0       2        0  6935.8           2           2
+76                    0       2        0  6324.9           2           2
+77                    0       2        0   456.1           2           2
+78                    0       2        0   369.6           2           2
+79                    0       2        0    22.4           2           2
+   current reference  pass
+75   233.6    7169.4 FALSE
+76  6884.3     559.4 FALSE
+77   657.5     201.4 FALSE
+78   136.4       506 FALSE
+79   167.7     145.3 FALSE
+Error in write_checks(report, file) : 
+  Inspect differences in verification/rna/65_cross_shares.tsv
+Calls: report_cross -> write_checks
+Execution halted

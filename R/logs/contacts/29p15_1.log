@@ -1,0 +1,74 @@
+Sun Dec 27 15:12:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p15_spread.R
+39d90d5fc580fadcd86da10fb6fddd1304d45444791d7fc48927ed9e9c873426  29_contacts/section_29p15_spread.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     [,1] [,2] [,3]
+[1,]    1    2    3
+[2,]    4    5    6
+    panel  score selection     n        mean lower higher all_mut_below
+   <char> <char>    <char> <int>       <num> <int>  <int>         <int>
+1:     P7   ac_d       all  1801 -0.02387703   992    809           156
+2:     P7   ac_d   extreme   448 -0.05484252   280    168            49
+3:     P7  me3_d       all  1801 -0.01162874   922    879           137
+4:     P7  me3_d   extreme   173 -0.03304975    98     75            16
+5:     ub   ac_d       all   203 -0.02159461   105     98            18
+6:     ub   ac_d   extreme   159 -0.03336132    84     75            18
+7:     ub  me3_d       all   203 -0.01087193   100    103            14
+8:     ub  me3_d   extreme    44 -0.01127806    21     23             4
+   all_mut_higher perm_mean_extreme perm_sign_extreme
+            <int>             <int>             <int>
+1:             99                 2                 2
+2:             18                 2                 2
+3:            108                 2                14
+4:             15                 2                 4
+5:             10                 8                12
+6:              8                 4                18
+7:             17                 4                18
+8:              3                16                20
+Saved per-promoter shifts and all balanced allocations in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29p15_spread.R"
+	User time (seconds): 1.15
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 161612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 47340
+	Voluntary context switches: 31
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:12:36 UTC 2026

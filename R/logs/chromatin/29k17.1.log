@@ -1,0 +1,84 @@
+Sun Dec 27 12:01:32 UTC 2026
+Rscript 29_k36/section_29k17_six_pair_thresholds.R
+        mark   dba_id    sex condition   rep   tag
+      <char>   <char> <char>    <char> <int> <int>
+ 1: H3K36me2  S1ctrl1      M      ctrl     1  3200
+ 2: H3K36me2  S3ctrl2      M      ctrl     2  3202
+ 3: H3K36me2  S5ctrl3      M      ctrl     3  3238
+ 4: H3K36me2  S7ctrl4      F      ctrl     4  3197
+ 5: H3K36me2  S9ctrl5      F      ctrl     5  3192
+ 6: H3K36me2 S11ctrl6      F      ctrl     6  3196
+ 7: H3K36me2   S2mut1      M       mut     1  3201
+ 8: H3K36me2   S4mut2      M       mut     2  3203
+ 9: H3K36me2   S6mut3      M       mut     3  3237
+10: H3K36me2   S8mut4      F       mut     4  3193
+11: H3K36me2  S10mut5      F       mut     5  3198
+12: H3K36me2  S12mut6      F       mut     6  3194
+13: H3K36me3 S14ctrl1      M      ctrl     1  3200
+14: H3K36me3 S16ctrl2      M      ctrl     2  3202
+15: H3K36me3 S18ctrl3      M      ctrl     3  3238
+16: H3K36me3 S20ctrl4      F      ctrl     4  3197
+17: H3K36me3 S22ctrl5      F      ctrl     5  3192
+18: H3K36me3 S24ctrl6      F      ctrl     6  3196
+19: H3K36me3  S15mut1      M       mut     1  3201
+20: H3K36me3  S17mut2      M       mut     2  3203
+21: H3K36me3  S19mut3      M       mut     3  3237
+22: H3K36me3  S21mut4      F       mut     4  3193
+23: H3K36me3  S23mut5      F       mut     5  3198
+24: H3K36me3  S25mut6      F       mut     6  3194
+        mark   dba_id    sex condition   rep   tag
+   landmark          V1          V2         V3          V4          V5
+     <char>       <num>       <num>      <num>       <num>       <num>
+1:     ub_0 0.007722606 -0.06389336 -0.5148110 -0.08861137 -0.67223348
+2:     ub_1 0.222835986  0.40103111  0.5124991  0.59288568  0.32219939
+3:     ub_2 0.501548536  0.31795893  0.3500589  0.89657345 -0.03970392
+4:     ub_3 0.527946349  0.57675961  0.6251713  0.59437919  0.49882981
+           V6 mean_change
+        <num>       <num>
+1: -0.2492971  -0.2635206
+2:  0.9061116   0.4929271
+3:  0.5971508   0.4372644
+4:  1.0560357   0.6465203
+    selection        rule   subset n_case events_case n_other events_other
+       <char>      <char>   <char>  <num>       <num>   <num>        <num>
+ 1:      all6     initial training    557          35    3350            8
+ 2:      all6     initial  holdout    106           6     739            5
+ 3:      all6     initial      all    663          41    4089           13
+ 4:      all6 reestimated training    587          35    3320            8
+ 5:      all6 reestimated  holdout    113           6     732            5
+ 6:      all6 reestimated      all    700          41    4052           13
+ 7:     males     initial training    528          32    3379           11
+ 8:     males     initial  holdout    109           7     736            4
+ 9:     males     initial      all    637          39    4115           15
+10:     males reestimated training    581          32    3326           11
+11:     males reestimated  holdout    121           7     724            4
+12:     males reestimated      all    702          39    4050           15
+13:   females     initial training    595          34    3312            9
+14:   females     initial  holdout    109           7     736            4
+15:   females     initial      all    704          41    4048           13
+16:   females reestimated training    586          33    3321           10
+17:   females reestimated  holdout    107           7     738            4
+18:   females reestimated      all    693          40    4059           14
+           rr
+        <num>
+ 1: 26.312837
+ 2:  8.366038
+ 3: 19.451096
+ 4: 24.744463
+ 5:  7.773451
+ 6: 18.256264
+ 7: 18.617080
+ 8: 11.816514
+ 9: 16.795918
+10: 16.653419
+11: 10.471074
+12: 15.000000
+13: 21.028571
+14: 11.816514
+15: 18.134615
+16: 18.701877
+17: 12.070093
+18: 16.734694
+Saved six-pair classifications and event rates under 29_k36/tables/six 
+Sun Dec 27 12:01:36 UTC 2026
+status=0

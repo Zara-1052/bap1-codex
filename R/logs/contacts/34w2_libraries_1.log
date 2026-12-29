@@ -1,0 +1,112 @@
+Sun Dec 27 10:02:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34w2_library_effects.R
+c0d962f688eacd411207a65af7661f6c18d19173dfdfda9109cee8e5aa4bfbf8  34_regional/section_34w2_library_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                      sample  group  batch    sex high_K_U_difference
+                      <char> <char> <char> <char>               <num>
+1:    evoC-Bap1-ctrl-F_total   ctrl      1 female           0.6654155
+2: evoC-Bap1-ctrl-F-B2_total   ctrl      2 female           0.8150602
+3:    evoC-Bap1-ctrl-M_total   ctrl      1   male           0.7045455
+4: evoC-Bap1-ctrl-M-B2_total   ctrl      2   male           0.8137104
+5:     evoC-Bap1-mut-F_total    mut      1 female           3.9665235
+6:  evoC-Bap1-mut-F-B2_total    mut      2 female           4.1046319
+7:     evoC-Bap1-mut-M_total    mut      1   male           3.9080441
+8:  evoC-Bap1-mut-M-B2_total    mut      2   male           4.0180681
+   low_K_U_difference interaction
+                <num>       <num>
+1:          -8.184691    8.850107
+2:          -8.282952    9.098012
+3:          -8.316302    9.020847
+4:          -8.294436    9.108146
+5:          -7.617369   11.583893
+6:          -7.671850   11.776482
+7:          -7.491224   11.399268
+8:          -7.544707   11.562775
+   difference         se       lo       hi            p    df
+        <num>      <num>    <num>    <num>        <num> <int>
+1:   2.561326 0.07798209 2.344813 2.777839 5.123798e-06     4
+      spec  stage     mark difference         se         lo          hi
+    <char> <char>   <char>      <num>      <num>      <num>       <num>
+ 1: pooled    P12       mc  0.4270248 0.04482855  0.3117894  0.54226026
+ 2: pooled    P12      hmc -0.0817227 0.02725284 -0.1517784 -0.01166705
+ 3: pooled    P12    total  0.3453021 0.03208353  0.2628288  0.42777544
+ 4: pooled    P12 fraction -0.1812760 0.02044679 -0.2338361 -0.12871583
+ 5: pooled    P12      gst  2.9434750 1.07961622 -1.7017387  7.58868869
+ 6: pooled  adult       mc  3.5446289 0.11855026  3.2154806  3.87377723
+ 7: pooled  adult      hmc -0.9833027 0.05409866 -1.1335047 -0.83310074
+ 8: pooled  adult    total  2.5613262 0.07798209  2.3448132  2.77783921
+ 9: pooled  adult fraction -1.5696797 0.05462183 -1.7213342 -1.41802517
+10: pooled  adult      gst 13.7390228 1.95778729  9.4299620 18.04808358
+               p    df
+           <num> <int>
+ 1: 2.157008e-04     5
+ 2: 3.014474e-02     5
+ 3: 1.200504e-04     5
+ 4: 3.035841e-04     5
+ 5: 1.123147e-01     2
+ 6: 7.451549e-06     4
+ 7: 5.388094e-05     4
+ 8: 5.123798e-06     4
+ 9: 8.727188e-06     4
+10: 2.218029e-05    11
+    outcome     k     u         p      mean         se        lo         hi
+     <char> <int> <int>    <char>     <num>      <num>     <num>      <num>
+1:       mc     5     5 5_minus_1 -4.602202 0.11522490 -4.922117 -4.2822861
+2:      hmc     5     5 5_minus_1  3.307433 0.07055023  3.111554  3.5033121
+3:    total     5     5 5_minus_1 -1.294769 0.05091073 -1.436119 -1.1534177
+4: fraction     5     5 5_minus_1  4.558314 0.10012279  4.280328  4.8362991
+5:      gst     5     5 5_minus_1 -1.858815 0.40133391 -2.742145 -0.9754854
+        p_value    df
+          <num> <int>
+1: 2.347801e-06     4
+2: 1.238410e-06     4
+3: 1.419570e-05     4
+4: 1.392101e-06     4
+5: 7.265199e-04    11
+Saved age-specific interactions and adult PC1 estimates in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34w2_library_effects.R"
+	User time (seconds): 8.01
+	System time (seconds): 0.49
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 788216
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 204344
+	Voluntary context switches: 30
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 10:02:29 UTC 2026

@@ -1,0 +1,444 @@
+file	ref	stage
+axis_comparison.R	right	file
+check_30ab.R	old_table	"paste(pre, ""VC exported matrix"")"
+check_30ab.R	as.data.table(old_counts)	"paste(pre, ""VC binary matrix"")"
+check_30ab.R	as.data.table(old_dge$counts)	"paste(pre, ""VC model counts"")"
+check_30ab.R	old	"paste(pre, ""VC statistics"")"
+check_30ab.R	exported[, .(old_q = FDR)]	"paste(pre, ""VC export"")"
+check_30ab.R	saved	"paste(tp, ""candidate graph"")"
+check_30ab.R	now	"paste(tp, ""finest lab selection"")"
+check_30ce.R	"fread(file.path(loops, ""refit_summary.tsv""))"	"""test screens"""
+check_30ce.R	"fread(file.path(loops, ""identity.tsv""))"	"""VC and raw residuals"""
+check_30ce.R	retained_counts	"paste(key, ""historical native RDS"")"
+check_30ce.R	"fread(file.path(loops, ""vc_check.tsv""))"	"""P13 chr8 identical VC normalization"""
+check_30f.R	retained	"""all corrected and previous adult intervals"""
+check_30f.R	ref	stage
+check_30gh.R	ref	file
+check_30gh.R	fread(file.path(prior, file))	"paste(stage, ""ranking"")"
+check_30gh.R	y	file
+check_30ij.R	"fread(file.path(prior, ""category_membership.tsv.gz""))"	"""old panel memberships"""
+check_30ij.R	"fread(file.path(prior, ""panelC.tsv""))"	"""old panel 2C"""
+check_30ij.R	"fread(file.path(prior, ""panelF.tsv""))"	"""old panel 2F"""
+check_30ij.R	"fread(file.path(prior, ""classes.tsv""))"	"""paired anchor direction"""
+check_30ij.R	live	"""current panel 2C"""
+check_30ij.R	revised	"""current panel 2F"""
+check_30ij.R	"fread(file.path(anchor, ""assignments.tsv.gz""))"	"""old H3K27ac assignment"""
+check_30ij.R	"fread(file.path(anchor, ""correlations.tsv""))"	"""H3K27ac peak rule"""
+check_30ij.R	"fread(file.path(prior, ""correlations.tsv""))"	"""H3K27ac position rule"""
+check_31_structure.R	"fread(file.path(old, ""structural_inputs.tsv""))"	"""reconstructed source sets"""
+check_31_structure.R	"fread(file.path(old, ""shared_beds.tsv""))"	"""shared inputs"""
+check_31_versions.R	historical[retained, on = keys]	"""shared candidate runs"""
+check_31ab.R	"fread(file.path(prior, ""summit_widths.tsv""))"	"""adult annotation widths"""
+check_31ab.R	x	"paste(label, ""workbook"")"
+check_31ab.R	x	"paste(label, ""frozen fields"")"
+check_31ab.R	b	"paste(label, sign, ""paired lab BEDs"")"
+check_31ab.R	read_autosomes(path)	"paste(label, sign, ""early-modality"")"
+check_31ab.R	"fread(""../reviews/paper_supplement/mask.tsv"")"	"""P13 bin mask"""
+check_31ab.R	"fread(""../reviews/audit_contacts/domain_checks/mask.tsv"")"	"""adult bin mask"""
+check_31ab.R	unmasked(raw, regions$mask)	"paste(tp, target, ""old domains"")"
+check_31ab.R	x	"paste(tp, target, ""revised domains"")"
+check_31ab.R	"read_autosomes(file.path(base, paste0(""TAD_"", kind, "".bed"")))"	"paste(""TAD"", kind)"
+check_31c.R	"fread(file.path(prior, ""archive.tsv""))"	"""P12 archival simulations"""
+check_31c.R	"fread(file.path(prior, ""support.tsv""))"	"""P12 tested peak overlap"""
+check_31c.R	"fread(file.path(prior, ""membership.tsv.gz""))"	"""P12 eligibility and P13 hits"""
+check_31c.R	y	"paste(""P12"", set)"
+check_31d.R	y	id
+check_31d.R	"fread(file.path(prior, ""checks/geometry.tsv""))"	"""annotation and full panel cells"""
+check_31d.R	"fread(""../synthesis/hic/compare.tsv"")"	"""December 20 panel 2E"""
+check_31d.R	"fread(""../synthesis/hic/replay.tsv"")"	"""2E shuffle rerun"""
+check_31d.R	ref	description
+check_31d.R	original[other]	"""unchanged 2E cells"""
+check_31e.R	y	"paste(id, ""archived draws"")"
+check_31e.R	"fread(file.path(original, ""support.tsv""))"	"""historical overlap support"""
+check_31e.R	"fread(file.path(original, ""fixed.tsv""))"	"""first loop-unit correction"""
+check_31fgh.R	"fread(file.path(audit, ""tested/criteria.tsv""))"	"""DiffBind selection"""
+check_31fgh.R	"fread(file.path(audit, ""domain_checks/domains.tsv""))"	"""whole-TAD and compartment models"""
+check_31fgh.R	old	"""all eligible and intersected intervals"""
+check_31fgh.R	reference	"paste(""adult"", table)"
+check_31fgh.R	"fread(""../reviews/final/panel_recount.tsv"")"	"""independent contingency tables"""
+check_31fgh.R	"fread(file.path(audit, ""loops/associations.tsv""))"	"""position sensitivity"""
+check_31fgh.R	"fread(file.path(paper, ""evidence/peak_geometry.tsv""))"	"""paper workbook and complete tests"""
+check_31fgh.R	"fread(file.path(paper, ""fullpeaks/widths.tsv""))"	"""untouched peak widths"""
+check_31fgh.R	published	"""adult intermediate cap width"""
+check_31fgh.R	"fread(file.path(paper, ""fullpeaks"", paste0(item, "".tsv"")))"	"paste(""full geometry"", item)"
+check_31fgh.R	ref	"""full width inclusion and every overlap flag"""
+check_31i.R	"fread(file.path(root, ""test_space.tsv""))"	"""unmodified first twelve placement draws"""
+check_31i.R	"fread(""../reviews/final/panel_spatial.tsv"")"	"""independent legal-start recount"""
+check_31j.R	ref	set
+check_31j.R	prior_counts	"""exact model count ranges"""
+check_31j.R	reference	"""12 spot-check simulations"""
+check_31kl.R	y	"""all 142 comparisons"""
+check_31kl.R	"fread(file.path(s1, ""S1_pca_variance.csv""))"	"""variance explained"""
+check_31kl.R	d	"paste(tp, ""PCA scores"")"
+check_31kl.R	original	"paste(tp, ""displayed PC1 loci"")"
+check_31m.R	"fread(""../paper/sources/S1_overlap_cmpt_P13.csv"")"	"""each archived early dot"""
+check_31m.R	fread(file.path(prior, f))	f
+check_31n.R	ref	"paste(name, ""staged regions"")"
+check_31n.R	differences[supplied == FALSE, .(QuerySet, TargetSet, hits = original_hits,      target = original_target)]	"""unaffected October inputs"""
+check_31n.R	ref	group_id
+check_31n.R	ref	"""December summit comparison"""
+check_32acd.R	fread(file.path(source, path))	file
+check_32acd.R	data.table(weight = y, valid = is.finite(y) & y > 0)	prefix
+check_32b.R	"fread(file.path(reference, ""map_depth.tsv""))"	"""map totals"""
+check_32b.R	saved	"paste(prefix, ""marginal counts"")"
+check_32e.R	prior[path %in% files$path]	"""peak and PC1 files"""
+check_32e.R	b	label
+check_32f.R	y	name
+check_32f.R	fread(file.path(old, file))	file
+check_32g.R	y	table
+check_32h.R	b	tag
+check_32h.R	prior	"paste(tag, ""qc"")"
+check_32i.R	original[chrom %in% chromosomes]	tag
+check_32j.R	y	tag
+check_32kl.R	y	file
+check_32m.R	b	file
+check_32n.R	y	file
+check_32op.R	y	file
+check_32op.R	data.table(value = summary$spearman_rho[1:6])	"""Step 15 components"""
+check_32op.R	test	"""roundtrip repaired fields"""
+check_32op.R	test[subsample]	"""coordinate-restricted utility"""
+check_32op.R	y	file
+check_32q_33k2.R	y	file
+check_32r.R	old	"""ICE sign"""
+check_33a.R	prior	"""joint PC1 bins"""
+check_33a.R	"fread(file.path(""../investigations/contacts/results"", file))"	"""historical marked switches"""
+check_33b.R	b	name
+check_33b.R	data.table(rho = values[c(1, 3, 5, 6, 7)])	"""parent correlations"""
+check_33b.R	data.table(p = values[c(2, 4)])	"""rank correlation tests"""
+check_33c.R	b	tag
+check_33c3.R	reference	paste(panel$timepoint[i], panel$group[i])
+check_33d.R	v	"""all prior measurements"""
+check_33d.R	"fread(file.path(prior, ""age_geno_interaction.csv""))"	"""original mean"""
+check_33d.R	"fread(file.path(prior, ""switch_heldout_recheck.csv""))"	"""rotation medians"""
+check_33e.R	ref	file
+check_33f.R	ref	file
+check_33g1.R	"fread(file.path(original, ""trans_reference.tsv.gz""))"	"""both ages"""
+check_33g1.R	"read_parquet(file.path(cache, ""early_reference.parquet""))"	"""P12 reference"""
+check_33g1.R	"fread(file.path(original, ""early_partner_reference.tsv.gz""))"	"""P12 names"""
+check_33g2.R	ref	label
+check_33g3.R	prior	file
+check_33g3.R	earlier	"""4I"""
+check_33g3.R	"fread(file.path(source, ""results/trans_original_reproduction.tsv""))"	"""4I residuals"""
+check_33h.R	b	file
+check_33i1.R	expected	"""all PC1 predictors"""
+check_33i2.R	y	path
+check_33j1.R	y	name
+check_33j2.R	y	file
+check_33k1.R	y	file
+check_33l.R	"fread(file.path(root, ""results/switch_plot_libraries.tsv""))"	"""original trajectory table"""
+check_33l.R	observed(k)	"paste(""trajectory"", selected, g, a)"
+check_33l.R	observed(12L + i)	"paste(""RNA and PC1"", i)"
+check_33l.R	observed(k)	paste(v$gene[1], g)
+check_33m.R	data.table(value = as.vector(bundle[[name]]))	name
+check_33m.R	"fread(file.path(res, ""F4F_pc1_by_costate.csv""))"	"""4F staged"""
+check_33m.R	ref	"""4F prior peak-weighted classes"""
+check_33m.R	"fread(file.path(res, ""F4H_k27me3_bothage_flip.csv""))"	"""4H current sorted"""
+check_34ab.R	ref	"paste(""RNA"", name)"
+check_34c_order.R	"readRDS(""verification/contacts/coverage_native/rna25_coverage.rds"")"	"""original native means"""
+check_34c_order.R	old	"""ordered means"""
+check_34c.R	b	"""RNA activity"""
+check_34d.R	ref	"""per library and 25 kb bin"""
+check_34d.R	"fread(file.path(""../investigations/contacts/results"", file))"	"""masked switches"""
+check_34e.R	b	"""all effects"""
+check_34e.R	y	file
+check_34f.R	y	"""axis"""
+check_34g.R	old	name
+check_34g.R	new	"""roundtrip labels"""
+check_34g.R	y	name
+check_34h.R	pathway	"""all ordered pathway fields"""
+check_34h.R	original	"""lab logistic fit"""
+check_34h.R	"fread(file.path(review, ""results/legacy_6mark.tsv""))"	"""audit IRLS"""
+check_34h.R	"fread(file.path(review, ""results/legacy_6mark_support.tsv""))"	"""label support"""
+check_34i.R	before	"""reported 34e"""
+check_34i.R	exact	"""exact PC1"""
+check_34i.R	reference	"""direct genotype allocations"""
+check_34i.R	prior[, .(chrom, start, end, recorded_zac = early_zac_response,      recorded_zub = early_zub_response)]	"""34e rank responses"""
+check_34i.R	ref[measurement %in% corr$measurement]	"""PC1 correlations"""
+check_34j.R	"fixed[version == ""recorded""]"	"""recorded assignment"""
+check_34j.R	independent	"""allocations"""
+check_34k1_predictions.R	columns	"paste(cohort_name, ""summed errors"")"
+check_34k1_predictions.R	cbind(loci, as.data.table(b))	id
+check_34k1.R	old	"""eligibility"""
+check_34k2.R	rejections(axis_prior)	"""nominal tests"""
+check_34k3.R	block	"paste(width, ""blocks"")"
+check_34k3.R	edges	"paste(width, ""edges"")"
+check_34l1.R	reference	"""age quintiles"""
+check_34l1.R	strata	"""strata"""
+check_34l2.R	old	"""age populations"""
+check_34l3.R	old	"""joined input profiles"""
+check_34l5.R	expected	"""thresholds"""
+check_34n1_prefix.R	old[chrom %in% chromosomes]	"""pilot sites"""
+check_34n1.R	old	"""pilot sites"""
+check_34n1.R	files[, .(path, bytes, sha256)]	"""reference version"""
+check_34n2.R	old	"""all pilot bins"""
+check_34o1.R	b	key
+check_34p1.R	inputs	"""archived mask inputs"""
+check_34p1.R	zero	"""undefined shares"""
+check_34p2.R	ref	mask
+check_34q.R	old	"""all RNA features"""
+check_34q.R	b	"paste(panel, ""loci"")"
+check_34q.R	second	"paste(panel, ""overlap"")"
+check_34q.R	prior	"paste(panel, ""nearest"")"
+check_34q.R	files	"""released RNA inputs"""
+check_34r1.R	ref	"""eligibility"""
+check_34r1.R	problems	"""erroneous prefix"""
+check_34r1.R	digests[, .(id, n = stored, actual = expected)]	"""fold digests"""
+check_34r2a.R	ref	id
+check_34r2b.R	old	source
+check_34r4.R	members	"""ablation populations"""
+check_34s1.R	members	label
+check_34s2.R	as.data.table(old[, i, ])	"paste(""pair"", i)"
+check_34s3.R	a	file
+check_34s4a.R	b	key
+check_34s5.R	expected	"""child support"""
+check_34t1.R	y	ch
+check_34t1.R	old	"""archived deep inputs"""
+check_34t2.R	reticulate::py_to_r(py$extra)	"""sensitivity tiles"""
+check_34t2.R	reticulate::py_to_r(py$cuts)	"""quintiles"""
+check_34t2.R	b	id
+check_34t3.R	eligible	"""DNA measurements"""
+check_34t3.R	reference	"""mark populations"""
+check_34u.R	original	"""gene inputs"""
+check_34u.R	labels	"paste(name, ""sample identities"")"
+check_34u.R	b	"paste(name, ""readings"")"
+check_34u.R	ref	label
+check_34u.R	files	"""source files"""
+check_34v1.R	old	"""all contexts"""
+check_34v23.R	reference	name
+check_34w.R	"archived(""k36_grid_models"")"	"""earlier interactions"""
+check_34w.R	"archived(""k36_three_library"")"	"""earlier libraries"""
+check_34w.R	old	"""three fifths"""
+check_34w.R	cbind(measure = fields, as.data.table(support))	"""pair support"""
+check_34w.R	reference	"""all 125 library identities"""
+check_34w.R	recorded	"paste(stage, ""printed"")"
+check_34x1.R	old	"""positive weights"""
+check_34x1.R	ref	id
+check_34y.R	prior	paste(group, table)
+check_34z.R	cells	"""25 cells"""
+check_34z.R	direct	"paste(""library"", measure)"
+check_37a2.R	b	file
+check_37ab.R	r	file
+check_37ab.R	r	file
+check_37ab.R	r	file
+check_37ab.R	r	file
+check_37c.R	"data.table(ice = cooler_values(b[[""bins/GW_ICE""]]))"	tag
+check_37d.R	prior	id
+check_37d.R	b	file
+check_37e.R	as.data.table(b$details)	"paste0(tag, "" depth"")"
+check_37e.R	reference	tag
+check_37e.R	data.table(value = as.vector(y))	stage
+check_37fg.R	b	file
+check_37hi.R	b	file
+check_37j.R	sample	"paste(study, ""samples"")"
+check_37k.R	y	key
+check_37k.R	y	file
+check_37k.R	read_parquet(path)	id
+check_37l.R	b	file
+check_37l.R	archived	"""selected tracks"""
+check_37m.R	y	"paste(label, ""groups"")"
+check_37m.R	counts	"paste(label, ""eligible"")"
+check_37m.R	b	file
+check_37no.R	b	name
+check_37no.R	b	"""curve weights"""
+check_37no.R	data.table(positive = b$weight > 0)	"""positive weights"""
+check_37p.R	expected	"""absolute means"""
+check_37p.R	q	"""normal activity"""
+check_37q.R	b	id
+check_37r.R	y	file
+check_37r.R	b	prefix
+check_37s1.R	y	name
+check_37stu.R	b	file
+check_37v.R	ordered(prior_cells)	"""original hexagons"""
+check_37v.R	"ref(""history_figure.tsv"")"	"""published figure"""
+check_37w.R	"prior[measurement %in% c(""early_zac"", ""early_zub"")]"	"""locus summaries"""
+check_37w.R	x[, .(chrom, start, end, panel, source_index, delta = get(label))]	label
+check_37w.R	trial	key
+check_37w.R	expected	"paste(key, ""age"")"
+check_37x.R	"fixed[version == ""recorded""]"	"""same labels and heights"""
+check_37x.R	"fixed[age == ""adult""]"	"""adult fixed"""
+check_37x.R	baseline	"""fixed locus values"""
+check_37x.R	independent	name
+check_37x.R	change	"paste(name, ""age"")"
+check_38a.R	"fread(""../investigations/acquisition/results/libraries.tsv"")"	"""pool index"""
+check_38a.R	"fread(file.path(reference, ""mask.tsv.gz""))"	"""full mask"""
+check_38a.R	original	"paste(""genic"", ch)"
+check_38bc.R	"fread(file.path(prior, ""maps.tsv""))"	"""map quality"""
+check_38bc.R	source_bins	"""original bins"""
+check_38bc.R	t0	"""partners in order"""
+check_38bc.R	ref	"""grid in order"""
+check_38df.R	fread(file.path(ref, path))	name
+check_38e1.R	b	file
+check_38g12.R	w0	"""all tail weights in order"""
+check_38g12.R	data.table(direction = t$within_tail)	"""identity across tied cutoffs"""
+check_38g12.R	data.table(pct = expected)	"paste(symbol, ""site percentages"", mark)"
+check_38g3.R	o	table
+check_38g3.R	ref	"""scale plot"""
+check_38h12.R	b	name
+check_38h12.R	previous	"""individual genes in order"""
+check_38h12.R	previous[, lapply(.SD, sign), .SDcols = columns]	"""gene signs"""
+check_38h12.R	independent	"paste(ranking, ""recurrence decisions"")"
+check_38h12.R	retained	"""gene fifths plot"""
+check_38h3.R	b	name
+check_38h3.R	p	"""activity in each tail"""
+check_38h3.R	z	stage
+check_38i.R	b	tag
+check_38i.R	y	file
+check_38i.R	cells[, .(index, between, within)]	"paste(""omission"", id)"
+check_38i3.R	expected	"paste(method_name, ""observed objectives"")"
+check_38j123.R	depth	"""EM support"""
+check_38j123.R	"fread(""../investigations/direction/results/counts_pilot.tsv"")"	"""pilot counts"""
+check_38j123.R	"fread(file.path(ref, ""chemistry_coverage.tsv""))"	"""tail support"""
+check_38j123.R	original	"""targeted sites and all arms in order"""
+check_38j4.R	ref	file
+check_38k.R	old	"""single-precision paired means"""
+check_38k.R	b	name
+check_38l12.R	b	"""integer arm means"""
+check_38l12.R	b	name
+check_38l3.R	b	name
+check_38l4_connected.R	as_predictors(b)	"""CA predictors"""
+check_38l4_connected.R	fread(file.path(left, name))	name
+check_38l4.R	"fread(file.path(prior, ""decomposition.tsv""))"	"""whole-span chemical terms"""
+check_38l4.R	"fread(file.path(prior, ""ca.tsv""))"	"""isolated long genes"""
+check_38m_history.R	initial	"""earlier mirror estimates"""
+check_38m12.R	b	file
+check_38m12.R	b	file
+check_38m12.R	expected	name
+check_38m34.R	b	file
+check_38m34.R	"data.table(stage = c(""P12"", ""adult"", ""interaction""), mean = c(mean(young),      mean(adult), mean(adult) - mean(young)))"	"""age shifts from direct arms"""
+check_38m34.R	target	"paste(side, ""H decomposition"")"
+check_38m34.R	x	"paste(label, ""plot changes"")"
+check_38m34.R	expected	"paste(""portable"", name, s)"
+check_38m34.R	rbindlist(qr_records)	"""independent QR forest intervals"""
+check_38n.R	prior	"paste(name, ""in order"")"
+check_38n.R	b	file
+check_38o.R	b	file
+check_38p12.R	y	file
+check_38p345.R	b	model
+check_38p345.R	original	source
+check_38p345.R	y	effects
+check_38p345.R	y	name
+check_38q.R	prior	"""local position memberships"""
+check_38q.R	prior	"""local pair order"""
+check_38q.R	y	name
+check_38r.R	b	name
+check_39ab.R	y	file
+check_39ab.R	measured	"paste(""mask"", ch)"
+check_39cd.R	y	"""first draw and group order"""
+check_39cd.R	y	file
+check_39ef.R	y	file
+check_39ef.R	entries	"paste(""strong"", arm)"
+check_39ef.R	portable	"""portable intervals"""
+check_39ef.R	portable	"""plot estimates"""
+check_66a0.R	rbindlist(history)	"""aggregate and filter logs"""
+check_66a1.R	y	name
+check_66a2.R	raw	"""all count cells"""
+check_66a2.R	"fread(file.path(prior, ""deep_inputs.tsv""))"	"""all sources"""
+check_66b1.R	ymat	"paste(context, ""ratios"")"
+check_66b2.R	metrics	"paste(""summary"", version)"
+check_66b2.R	y	test
+check_66c.R	"fread(file.path(original, ""deep_sample_summary.tsv""))"	"""per-sample summaries"""
+check_66d.R	"header(file.path(original, ""pilot_inputs.tsv""))"	"""whole-track metadata"""
+check_66d.R	y	"""chromosome observations"""
+check_66e1.R	"source[basename(path) != ""deep_gene.tsv.gz""]"	"""inputs"""
+check_66e3.R	b	paste(field, pilot_tracks[j])
+check_66f1.R	filter(y)	tag
+check_66f23.R	y	entry
+check_66f45.R	y	name
+check_66g1.R	ref	ch
+check_66g2.R	y	ch
+check_66h1.R	h	label
+check_66h2.R	y	"""matched and individual"""
+check_66h3.R	y	type
+check_66h4.R	y	"""prior paired summaries"""
+check_66i1.R	y	file
+check_66i1.R	y	file
+check_66i2.R	y	stem
+check_66i2.R	v	file
+check_66j1.R	y	ch
+check_66j2.R	expected	"""every profile total"""
+check_66j2.R	b	file
+check_66k1.R	original	"""extreme membership"""
+check_66k1.R	"fread(file.path(old, ""intratile_selection.tsv""))"	"""decile cuts"""
+check_66k1.R	tracks(old)	"""library assignment"""
+check_66k2.R	records	ch
+check_66k3.R	y	file
+check_66k4.R	earlier	key
+check_66k4a.R	z	paste(ch, key)
+check_66k5.R	"read_parquet(file.path(old, ""motif_matched_pairs.parquet""))"	"""all pairs"""
+check_66k5.R	"read_parquet(file.path(old, ""motif_matched_signals.parquet""))"	"""all observations"""
+check_66k5.R	y	name
+check_66l1.R	reference	ch
+check_66l1.R	qc	"paste(ch, ""support"")"
+check_66l23.R	prior	"""all common-site sums"""
+check_66l23.R	y	item
+check_66l45.R	y	"""held-out feature matrix"""
+check_66l45.R	original	file
+check_66l6.R	y	name
+check_66m1.R	y	"""all selected"""
+check_66m1.R	expected	"""groups"""
+check_66m2.R	data.table(value = as.vector(b))	ch
+check_66m345.R	b	file
+check_66n1.R	direct	"""independent prefix"""
+check_66n1.R	as.data.table(b)	paste(id, ch)
+check_66n2.R	"fread(file.path(prior, ""meta.tsv""))"	"""labels"""
+check_66n2.R	"read_parquet(file.path(prior, paste0(ch, "".parquet"")))"	ch
+check_66n3.R	y	id
+check_66n4.R	b	file
+check_66o1.R	y	"""GST calibration inputs"""
+check_66o2.R	table	key
+check_66o2.R	"fread(file.path(""../investigations/noncg/results"", file))"	file
+check_66o3.R	reference	"""weights"""
+check_66o3.R	y	name
+check_66o4.R	b	"""mean density predictions"""
+check_66o4.R	y	"""relative loss calibration"""
+check_66p12.R	"fread(paste0(stem, "".matches.tsv""))"	"paste(tag, ""words"")"
+check_66p12.R	"fread(paste0(stem, "".mates.tsv""))"	"paste(tag, ""mates"")"
+check_66p12.R	"fread(""../investigations/assay_qc/clip_hashes.tsv"")"	"""evoC consensus"""
+check_66p12.R	previous	"paste(variant, ""support"")"
+check_66p12.R	old	file
+check_66p12.R	old	"""previous flank counts"""
+check_66p34.R	y	file
+check_66q1.R	old	"""earlier cross-tabulation"""
+check_66q1.R	data.table(up = tests$gain, down = tests$loss, label = tests$labels)	name
+check_66q2.R	as.data.table(old)	id
+check_66q2.R	"fread(file.path(prior, paste0(id, "".tsv"")))"	"paste(id, ""chromosomes"")"
+check_66q2.R	data.table(x = old56[[id]])	"paste(id, ""56 measurements"")"
+check_66q3.R	b	tag
+check_66q45.R	earlier	"""original chromatin"""
+check_66q45.R	data.table(fit, lwr = fit - half, upr = fit + half)	"""manual confidence band"""
+check_66q6.R	reference	"""all original and independently derived signals"""
+check_66q6.R	"fread(file.path(old, ""legacy_reproduction.tsv""))"	"""legacy table"""
+check_66q6.R	y	file
+check_66q7.R	y	file
+check_66q7.R	pilot	"""eligible GST"""
+check_66r1.R	y	"""Section 57 signals"""
+check_66r234.R	y	name
+check_66rst_plots.R	data.table(fit, lwr = fit - width, upr = fit + width)	"paste(""OLS band"", name)"
+check_66rst_plots.R	data.table(fit = prediction$fit, lwr = prediction$fit - half,      upr = prediction$fit + half)	"""loess"""
+check_66rst_plots.R	earlier	field_id
+check_66rst_plots.R	expected	"""62f interval"""
+check_66rst_plots.R	wide	"""62e bars"""
+check_66s123.R	combined	"""six lab models"""
+check_66s123.R	"historical(""variance_partition"")"	"""partition"""
+check_66s123.R	"historical(""standardized_coefficients"")"	"""standardized"""
+check_66s123.R	reference	"""lasso"""
+check_66s123.R	original	"""residual Spearman"""
+check_66s4.R	earlier	"""state model"""
+check_66t1.R	expected	"""complete gene matrix"""
+check_66t23.R	y	file
+check_66t4.R	current	"""59 weighted"""
+check_66t4.R	status	"""60 group tests"""
+check_66t56.R	original	pairs[i]
+check_66u.R	curves	"""readout A"""
+check_66u.R	q	"""readout B"""
+check_66u.R	chem	"""spatial A"""
+enumerate_starts.R	"fread(""../reviews/final/panel_spatial.tsv"")"	"""direct starts by chromosome"""
+rebuild_37_order.R	old	paste(study, id)
+rebuild_37_order.R	data.table(value = as.vector(previous))	"paste(study, id, ""blocks"", field)"
+replay_34s3_failed.R	ref	name
+replay_38_failed.R	historical	label
+replay_38_failed.R	old	"""written before the old type failure"""
+replay_s1.R	x	"paste(tp, ""corrected score comparison"")"
+replay_s1.R	"fread(file.path(outputs, paste0(""S1_pc1_diff_"", tp, "".csv"")))"	"paste(tp, ""corrected PC1"")"
+replay_s1.R	"fread(""../paper/sources/S1_overlap_cmpt_P13.csv"")"	"""corrected S1F"""
+replay_s1.R	"fread(file.path(paper, ""Supplementary/S1_data_quality_compartments/results/S1_pca_variance.csv""))"	"""corrected variance"""

@@ -1,0 +1,122 @@
+Mon Dec 28 22:44:02 UTC 2026
+ Rscript 65_gst_scale/section_65gs11b_gene_profiles.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                 
+                  Has DOWN peak(s) only Has UP peak(s) No MeCP2 peaks
+  mC Hyper                          103            926            640
+  mC Hypo                           203            252            269
+  Not Significant                   104            340           2867
+                 
+                  No significant peaks
+  mC Hyper                        5727
+  mC Hypo                         2403
+  Not Significant                 6253
+   chr   start     end    gene     meth_status          sec75_class
+1 chr1 3205900 3671497    Xkr4         mC Hypo No significant peaks
+2 chr1 3999556 4409240     Rp1 Not Significant No significant peaks
+3 chr1 4490930 4497353   Sox17 Not Significant No significant peaks
+4 chr1 4773205 4785738  Mrpl15        mC Hyper No significant peaks
+5 chr1 4807787 4848409  Lypla1        mC Hyper No significant peaks
+6 chr1 4807891 4886769 Gm37988        mC Hyper       No MeCP2 peaks
+  first_bin_mean first_native_mean  first_share
+1      0.7971277         0.7971328 1.389806e-04
+2      0.5747349         0.5746164 8.854717e-05
+3      3.3967917         3.4257942 7.122273e-06
+4      0.7696909         0.7683326 3.657383e-06
+5      0.8553385         0.8546956 1.154963e-05
+6      0.8016384         0.8010660 2.155931e-05
+# A tibble: 9 × 6
+  meth      n ctrl_median mut_median endpoint measurement
+  <chr> <int>       <dbl>      <dbl> <chr>    <chr>      
+1 hyper  7396        1.34       1.10 original bins       
+2 hypo   3127        1.69       1.38 original bins       
+3 ns     9564        1.43       1.15 original bins       
+4 hyper  7396        1.33       1.10 original native     
+5 hypo   3127        1.69       1.37 original native     
+6 ns     9564        1.42       1.15 original native     
+7 hyper  7396        1.33       1.10 original weighted   
+8 hypo   3127        1.69       1.37 original weighted   
+9 ns     9564        1.42       1.15 original weighted   
+   endpoint               kind           pool n_genes      median frac_negative
+1  original              rnorm  8v8_all_adult   20083 -0.31878849     0.9611612
+2  original              rnorm 7v7_diffbind14   20083 -0.22779794     0.9278494
+3  original               norm  8v8_all_adult   20083 -0.12270590     0.8346861
+4  original               norm 7v7_diffbind14   20083 -0.10061806     0.7847931
+5  original              share  8v8_all_adult   20061 -0.11101785     0.8213449
+6  original              share 7v7_diffbind14   20054 -0.09415797     0.7777501
+7  original share_reads_bedcov  8v8_all_adult   20064 -0.11667824     0.8232157
+8  original share_reads_bedcov 7v7_diffbind14   20058 -0.10054385     0.7851231
+9  original        bigwig_norm  8v8_all_adult   20083 -0.12271284     0.8355823
+10 original        bigwig_norm 7v7_diffbind14   20083 -0.10022620     0.7839964
+11 original       bigwig_rnorm  8v8_all_adult   20083 -0.31931844     0.9612110
+12 original       bigwig_rnorm 7v7_diffbind14   20083 -0.22770321     0.9279490
+                            comparison n_common added lost changed_value
+1                        rnorm__250724    20077     0    0           375
+2                        rnorm__250917    20083     0    0           391
+3                        rnorm__260404    20083     0    0           378
+4                 rnorm__8v8_all_adult    20083     0    0           388
+5                rnorm__7v7_diffbind14    20083     0    0           386
+6                         norm__250724    20077     0    0           373
+7                         norm__250917    20083     0    0           382
+8                         norm__260404    20083     0    0           373
+9                  norm__8v8_all_adult    20083     0    0           388
+10                norm__7v7_diffbind14    20083     0    0           385
+11                       share__250724    19958     0    0           328
+12                       share__250917    20047     0    0          1463
+13                       share__260404    19982     0    0           520
+14                share__8v8_all_adult    20061     0    0          2140
+15               share__7v7_diffbind14    20054     0    0          1738
+16          share_reads_bedcov__250724    19979     0    0           616
+17          share_reads_bedcov__250917    20051     0    0          2696
+18          share_reads_bedcov__260404    19993     0    0           981
+19   share_reads_bedcov__8v8_all_adult    20064     0    0          3715
+20  share_reads_bedcov__7v7_diffbind14    20058     0    0          3113
+21                 bigwig_norm__250724    20077     0    0         18570
+22                 bigwig_norm__250917    20083     0    0         19291
+23                 bigwig_norm__260404    20083     0    0         18720
+24          bigwig_norm__8v8_all_adult    20083     0    0         19393
+25         bigwig_norm__7v7_diffbind14    20083     0    0         19306
+26                bigwig_rnorm__250724    20077     0    0         18662
+27                bigwig_rnorm__250917    20083     0    0         19322
+28                bigwig_rnorm__260404    20083     0    0         18555
+29         bigwig_rnorm__8v8_all_adult    20083     0    0         19336
+30        bigwig_rnorm__7v7_diffbind14    20083     0    0         19317
+31     pooled_bigwig__MeCP2Ctrl/Mut.bw    20083     0    0           386
+32 bigwig_pooled_MeCP2Ctrl_Mut__pooled    20083     0    0         19293
+   changed_sign median_change max_absolute_change
+1             1 -1.986377e-05         0.110906479
+2             3 -9.006921e-06         0.055911062
+3             1  3.344618e-04         0.199600552
+4             1  2.944305e-06         0.058202033
+5             0  0.000000e+00         0.046758978
+6             4  5.104080e-05         0.130100282
+7             2  1.017640e-05         0.054454384
+8             2  2.018512e-04         0.199309019
+9             3 -2.018648e-08         0.040968357
+10            2  0.000000e+00         0.049083994
+11            7 -5.873882e-05         0.424180825
+12           12  7.609695e-05         0.686825238
+13           12  3.210931e-04         0.415037499
+14           16  3.148446e-05         0.294612970
+15           16  6.161064e-05         0.332578024
+16            9 -9.027771e-05         0.682441146
+17           17  8.452883e-05         0.206137366
+18           13  5.170493e-04         0.459431619
+19            8  1.049625e-05         0.174537673
+20           13 -6.797683e-05         0.190752234
+21           10  7.366723e-05         0.125530849
+22            3  4.193684e-06         0.009573779
+23            3  1.530107e-05         0.113445469
+24            5  2.798736e-05         0.006264127
+25            2 -7.786979e-05         0.008911863
+26            5  4.303256e-05         0.125531002
+27            0 -1.095726e-05         0.009736378
+28            0  3.489904e-05         0.114086394
+29            0  4.478475e-06         0.006321883
+30            3 -5.329812e-05         0.009165530
+31            1  2.946940e-06         0.058202032
+32            0  4.481789e-06         0.006321884
+Saved the historical and restored gene analyses in 65_gst_scale/tables 
+Mon Dec 28 22:44:11 UTC 2026

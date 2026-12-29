@@ -1,0 +1,75 @@
+Mon Dec 28 22:26:46 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 92_provenance/section_92d_estimators.R
+2397c2f46e5d03ce784f6c54ed38e0e5190081be88a58e46cc27747f40d3982a  92_provenance/section_92d_estimators.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+         class   mean_log   log_mean maximum_mismatch
+        <char>      <num>      <num>            <num>
+1:    me3_only -0.1597230 -0.1604497     0.0031373078
+2:       quiet -0.1589737 -0.1591829     0.0033392482
+3: quiet_inter -0.1266600 -0.1268939     0.0037426530
+4: quiet_genic -0.2016969 -0.2018782     0.0028413626
+5:      active  0.3353557  0.3350747     0.0024199990
+6:       flank  0.1637977  0.1637759     0.0009109318
+7:    ub_other  0.1954782  0.1951827     0.0018937934
+    decile     ub_mol     ac_mol    ub_ros       ac_ros     fig_ub     fig_ac
+     <int>      <num>      <num>     <num>        <num>      <num>      <num>
+ 1:      1 0.07618436 -0.1202808 0.1456140 -0.008313628 0.07618436 -0.1202808
+ 2:      2 0.15325507 -0.1900050 0.2249786 -0.070284813 0.15325507 -0.1900050
+ 3:      3 0.20268080 -0.2268781 0.2771697 -0.095181930 0.20268080 -0.2268781
+ 4:      4 0.24454594 -0.2544021 0.3066623 -0.118056243 0.24454594 -0.2544021
+ 5:      5 0.28694584 -0.3069926 0.3597748 -0.165249748 0.28694584 -0.3069926
+ 6:      6 0.28484938 -0.3079548 0.3502222 -0.171166972 0.28484938 -0.3079548
+ 7:      7 0.31529091 -0.3452656 0.3767273 -0.205175653 0.31529091 -0.3452656
+ 8:      8 0.33440905 -0.3680096 0.4010692 -0.231419127 0.33440905 -0.3680096
+ 9:      9 0.39178476 -0.4160046 0.4641887 -0.280904769 0.39178476 -0.4160046
+10:     10 0.45603687 -0.3821634 0.5184561 -0.275702154 0.45603687 -0.3821634
+      mol_ub    ros_ub    mol_ac    ros_ac
+       <num>     <num>     <num>     <num>
+1: 0.4567471 0.4562653 0.3285969 0.3680729
+Saved agreement and sensitivity of both estimators in 92_provenance/tables/time 
+	Command being timed: "Rscript 92_provenance/section_92d_estimators.R"
+	User time (seconds): 3.97
+	System time (seconds): 0.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 206788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 74315
+	Voluntary context switches: 25
+	Involuntary context switches: 12
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:26:50 UTC 2026

@@ -1,0 +1,127 @@
+Sat Dec 26 12:06:44 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38o3_technical.R
+c09da6db9d5b7b5a8aec428eea562399b2a5be021b6db61897a57972603a9fe9  38_gene_contacts/section_38o3_technical.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+T control_batch tested on 4 comparison sets
+T mutant_batch tested on 4 comparison sets
+T control_sex tested on 4 comparison sets
+T mutant_sex tested on 4 comparison sets
+T GxSex tested on 4 comparison sets
+T female tested on 4 comparison sets
+T male tested on 4 comparison sets
+T other_sexes tested on 4 comparison sets
+T other_sexes2 tested on 4 comparison sets
+F control_batch tested on 4 comparison sets
+F mutant_batch tested on 4 comparison sets
+F control_sex tested on 4 comparison sets
+F mutant_sex tested on 4 comparison sets
+F GxSex tested on 4 comparison sets
+F female tested on 4 comparison sets
+F male tested on 4 comparison sets
+F other_sexes tested on 4 comparison sets
+F other_sexes2 tested on 4 comparison sets
+       population       group  rows genes chromosomes target    stat
+           <char>      <char> <int> <int>       <int> <char>  <char>
+ 1: control_batch P13_other15 30955   683          19      T rho_gap
+ 2:  mutant_batch P13_other15 30955   683          19      T rho_gap
+ 3:   control_sex P13_other15 30955   683          19      T rho_gap
+ 4:    mutant_sex P13_other15 30955   683          19      T rho_gap
+ 5:         GxSex P13_other15 30955   683          19      T rho_gap
+ 6:        female P13_other15 30955   683          19      T rho_gap
+ 7:          male P13_other15 30955   683          19      T rho_gap
+ 8:   other_sexes P13_other15 30955   683          19      T rho_gap
+ 9:  other_sexes2 P13_other15 30955   683          19      T rho_gap
+10: control_batch P13_other15 30955   683          19      F rho_gap
+11:  mutant_batch P13_other15 30955   683          19      F rho_gap
+12:   control_sex P13_other15 30955   683          19      F rho_gap
+13:    mutant_sex P13_other15 30955   683          19      F rho_gap
+14:         GxSex P13_other15 30955   683          19      F rho_gap
+15:        female P13_other15 30955   683          19      F rho_gap
+16:          male P13_other15 30955   683          19      F rho_gap
+17:   other_sexes P13_other15 30955   683          19      F rho_gap
+18:  other_sexes2 P13_other15 30955   683          19      F rho_gap
+           value          lo            hi
+           <num>       <num>         <num>
+ 1: -0.005335769 -0.05571821  0.0450466697
+ 2: -0.010392795 -0.05559382  0.0348082277
+ 3: -0.005414659 -0.04980104  0.0389717201
+ 4: -0.002667095 -0.05334681  0.0480126192
+ 5:  0.007909570 -0.03463363  0.0504527692
+ 6: -0.087497643 -0.13534008 -0.0396552084
+ 7: -0.060465846 -0.12106756  0.0001358682
+ 8: -0.090613615 -0.14520948 -0.0360177540
+ 9: -0.084322336 -0.13901489 -0.0296297829
+10:  0.015358165 -0.01874868  0.0494650116
+11: -0.002320776 -0.04535666  0.0407151097
+12:  0.016070661 -0.01340471  0.0455460339
+13: -0.038109851 -0.08951852  0.0132988186
+14: -0.013903908 -0.05434583  0.0265380104
+15:  0.135260929  0.06049312  0.2100287419
+16:  0.171111811  0.13274928  0.2094743447
+17:  0.140835542  0.08486377  0.1968073134
+18:  0.164126945  0.11283662  0.2154172752
+     variant    age   side primary division margin disagree ambiguous
+      <char> <char> <char>   <int>    <int>  <int>    <int>     <int>
+ 1: ice_area    P13   same  159893   159893 159893        0         0
+ 2: ice_area    P13  other   30955    30955  30955        0         0
+ 3: ice_area  adult   same  158650   158650 158650        0         0
+ 4: ice_area  adult  other   25468    25468  25468        0         0
+ 5:  ice_one    P13   same  160898   160898 160898        0         0
+ 6:  ice_one    P13  other   43994    43994  43994        0         0
+ 7:  ice_one  adult   same  160438   160438 160438        0         0
+ 8:  ice_one  adult  other   45803    45803  45803        0         0
+ 9: raw_area    P13   same  159670   159670 159670        0         0
+10: raw_area    P13  other   32301    32301  32301        0         0
+11: raw_area  adult   same  159506   159506 159506        0         0
+12: raw_area  adult  other   27522    27522  27522        0         0
+13:  raw_one    P13   same  161568   161563 161543        5        25
+14:  raw_one    P13  other   46945    46943  46930        2        15
+15:  raw_one  adult   same  162122   162114 162082        8        40
+16:  raw_one  adult  other   49495    49492  49468        3        27
+Saved all technical and threshold checks in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38o3_technical.R"
+	User time (seconds): 30.85
+	System time (seconds): 1.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 792300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 512672
+	Voluntary context switches: 81
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 31024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:07:16 UTC 2026

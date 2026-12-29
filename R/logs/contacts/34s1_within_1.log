@@ -1,0 +1,110 @@
+Sun Dec 27 09:40:05 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34s1_within_gene.R
+71bb842417fc9b6c88820287b2d4ae4721ad4093307ef8138265deda048e439d  34_regional/section_34s1_within_gene.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+24676 bins contained in 5657 genes before the three-bin condition
+       start   position   ncg cov_count share_from_mean pc_from_mean
+       <int>      <num> <int>     <num>           <num>        <num>
+ 1: 34500000 0.04830408   223     54032     -1.20323463 -0.021904762
+ 2: 34525000 0.09369071   161     39067      1.11706957  0.036428571
+ 3: 34550000 0.13907734   193     34746     -0.06169789  0.026761905
+ 4: 34575000 0.18446397   198     51874      0.31991376  0.041761905
+ 5: 34600000 0.22985061   243     37501      0.43806928  0.015095238
+ 6: 34625000 0.27523724   216     29436      1.32590517  0.029095238
+ 7: 34650000 0.32062387   216     35648      0.63715379  0.062095238
+ 8: 34675000 0.36601050   210     27529     -0.17111689  0.057761905
+ 9: 34700000 0.41139713   195     29591      0.21013107  0.049428571
+10: 34725000 0.45678376   180     24038     -0.36666342  0.020761905
+11: 34750000 0.50217039   177     18112      2.72893755  0.014761905
+12: 34775000 0.54755702   196     19690      0.16995923 -0.002238095
+13: 34800000 0.59294365   193     13597     -1.53898237 -0.036571429
+14: 34825000 0.63833028   225     12295      0.83554465 -0.055904762
+15: 34850000 0.68371691   264      6291     -0.11752321 -0.044571429
+16: 34875000 0.72910354   185      4894     -1.81921727 -0.028238095
+17: 34900000 0.77449017   199      5033     -0.70578498 -0.028238095
+18: 34925000 0.81987680   194      6700     -1.03549320 -0.031904762
+19: 34950000 0.86526343   240     10163     -1.35946867 -0.056571429
+20: 34975000 0.91065006   242      6994     -0.86134063 -0.043238095
+21: 35000000 0.95603669   243      9332      1.45783910 -0.004571429
+       start   position   ncg cov_count share_from_mean pc_from_mean
+all 20452 bins, 2495 genes, 1417 with five or more bins
+outside_ATAC 20448 bins, 2495 genes, 1415 with five or more bins
+high_RNA 12433 bins, 1637 genes, 880 with five or more bins
+middle 15868 bins, 2410 genes, 1159 with five or more bins
+   cohort       control         predictor      outcome  bins genes           r
+   <char>        <char>            <char>       <char> <int> <int>       <num>
+1:    all        within      adult_change    bin_total 20452  2495  0.03577149
+2:    all        within      adult_change bin_fraction 20452  2495  0.18604907
+3:    all        within adult_ub_response    bin_total 20452  2495  0.44286097
+4:    all        within adult_ub_response bin_fraction 20452  2495 -0.12373701
+5:    all RNA_chromatin      adult_change    bin_total 20452  2495  0.08042817
+6:    all RNA_chromatin      adult_change bin_fraction 20452  2495  0.10328502
+7:    all RNA_chromatin adult_ub_response    bin_total 20452  2495  0.24954568
+8:    all RNA_chromatin adult_ub_response bin_fraction 20452  2495  0.04614008
+         slope    chrom_low  chrom_high chrom_positive positive_gene_covariance
+         <num>        <num>       <num>          <int>                    <int>
+1:  0.85969608  0.007692811  0.06424880             13                      752
+2:  3.69145771  0.135932472  0.23438012             18                      914
+3:  0.11667387  0.420932509  0.46427589             19                     1200
+4: -0.02691338 -0.144059554 -0.10492669              0                      686
+5:  1.74750857  0.058775045  0.10347046             19                      737
+6:  1.92332302  0.061730590  0.14725070             17                      862
+7:  0.08089137  0.223183943  0.27127654             19                     1064
+8:  0.01281841  0.027466569  0.06596998             17                      795
+   nonzero_genes_5bins
+                 <int>
+1:                1417
+2:                1417
+3:                1417
+4:                1417
+5:                1417
+6:                1417
+7:                1417
+8:                1417
+Saved eligible positions, weighted residuals and estimates in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34s1_within_gene.R"
+	User time (seconds): 12.48
+	System time (seconds): 1.01
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 935428
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 487993
+	Voluntary context switches: 1928
+	Involuntary context switches: 49
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 34544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:40:18 UTC 2026

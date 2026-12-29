@@ -1,0 +1,61 @@
+Sun Dec 27 17:50:15 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p07_pool_directions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            sample_id condition    sex batch release_order
+1    evoC-Bap1-ctrl-F   control female     1             3
+3    evoC-Bap1-ctrl-M   control   male     1             1
+2 evoC-Bap1-ctrl-F-B2   control female     2             7
+4 evoC-Bap1-ctrl-M-B2   control   male     2             5
+5     evoC-Bap1-mut-F    mutant female     1             4
+7     evoC-Bap1-mut-M    mutant   male     1             2
+6  evoC-Bap1-mut-F-B2    mutant female     2             8
+8  evoC-Bap1-mut-M-B2    mutant   male     2             6
+, , analysis = FALSE
+
+       artifact
+cre     FALSE  TRUE
+  FALSE     0  1466
+  TRUE     52     2
+
+, , analysis = TRUE
+
+       artifact
+cre     FALSE  TRUE
+  FALSE 18589     0
+  TRUE      0     0
+
+     gene      ctrl       mut   delta_pp
+1  Lypla1 0.7664030 0.7972646  3.0861607
+2 Gm37988 0.7278019 0.7598983  3.2096356
+3   Tcea1 0.6967871 0.7377049  4.0917769
+4 Atp6v1h 0.7546149 0.7867641  3.2149119
+5   Oprk1 0.7964497 0.7949907 -0.1458981
+6  Rb1cc1 0.6812726 0.7180949  3.6822309
+   mark pair n_genes mean_diff_pp median_diff_pp pct_positive
+1    mc    F   20109   1.02520266     0.69470672     59.40624
+2    mc    M   20109   0.97510024     0.75354531     62.30544
+3    mc F-B2   20109   0.69577629     0.40435306     56.14899
+4    mc M-B2   20109   0.80299481     0.54488045     59.71456
+5   hmc    F   20109  -1.23565066    -0.96153846     26.17733
+6   hmc    M   20109  -1.03472122    -0.79489663     29.26550
+7   hmc F-B2   20109  -0.99685885    -0.75962147     29.42464
+8   hmc M-B2   20109  -0.70510551    -0.52026150     34.37267
+9  modc    F   20109  -0.21407594    -0.33245365     41.72261
+10 modc    M   20109  -0.05112793    -0.13746847     46.46178
+11 modc F-B2   20109  -0.30622571    -0.36496991     40.21085
+12 modc M-B2   20109   0.09520823    -0.01476744     49.35104
+# A tibble: 3 × 8
+  mark  n_tested_analysis_set n_q05 n_q05_up n_q05_down pct_up_of_calls
+  <chr>                 <int> <int>    <int>      <int>           <dbl>
+1 hmc                   18589  9665     1542       8123            16.0
+2 mc                    18589  7738     5823       1915            75.3
+3 modc                  18589  4093     1838       2255            44.9
+  all_pct_delta_positive all_mean_delta_pp
+                   <dbl>             <dbl>
+1                   27.1            -1.01 
+2                   58.9             0.889
+3                   40.9            -0.118
+Saved paired means and the independent edgeR comparison in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:23 UTC 2026

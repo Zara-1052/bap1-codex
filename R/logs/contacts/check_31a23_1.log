@@ -1,0 +1,86 @@
+Sun Dec 27 17:23:36 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_31a23.R
+f8252917f6e262a336915219db7ddbebda1dd5fd36d3af28130212342089d2ed  verification/contacts/check_31a23.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+paper_P13_PC1 source rows 101685 q calls 36484 
+paper_adult_PC1 source rows 104071 q calls 49839 
+mariner_adult_PC1 source rows 104071 q calls 49839 
+paper_adult_IR source rows 5105 q calls 1176 
+mariner_adult_IR source rows 4366 q calls 943 
+mariner_P13_PC1 source rows 101684 q calls 42211 
+paper_P13_IR source rows 5171 q calls 0 
+mariner_P13_IR source rows 5074 q calls 0 
+              name     n      max_abs sign_difference
+            <char> <int>        <num>           <int>
+1:   paper_P13_PC1    32 3.074000e-16               4
+2: paper_adult_PC1    40 3.050000e-16               5
+3:  paper_adult_IR     2 2.945574e-16               0
+   removed     minimum   maximum
+    <lgcl>       <num>     <num>
+1:    TRUE 0.506005512 0.9806547
+2:   FALSE 0.001498252 0.4873921
+Exact release digest masking.tsv 077c6499bb2cf027fd639c1777970f50 
+Exact release digest panel_regions.rds 1f9f206acf2c1164ac297e3d31d398d7 
+Exact release digest pc1_zero_sums.tsv 28775aaaad46bf24f532e0bae6de460b 
+                            stage fields      largest failures
+                           <char>  <int>        <num>    <int>
+ 1:                 paper_P13_PC1     14 3.074000e-16        0
+ 2:               paper_adult_PC1     14 3.050000e-16        0
+ 3:             mariner_adult_PC1     14 1.953993e-14        0
+ 4:                paper_adult_IR     14 2.945574e-16        0
+ 5:              mariner_adult_IR     14 1.487699e-14        0
+ 6:               mariner_P13_PC1     14 2.076117e-14        0
+ 7:                  paper_P13_IR     14 0.000000e+00        0
+ 8:                mariner_P13_IR     14 1.731948e-14        0
+ 9:             displayed domains      9 2.945574e-16        0
+10:    complete inclusion records     10 0.000000e+00        0
+11: changed vs comparison domains      4 0.000000e+00        0
+12:      adult autosomal transfer     25 3.050000e-16        0
+13:        P13 autosomal transfer     25 3.074000e-16        0
+All checked fields met the specified criteria. See verification/contacts/31a23.tsv
+	Command being timed: "Rscript verification/contacts/check_31a23.R"
+	User time (seconds): 12.61
+	System time (seconds): 0.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 265528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 74593
+	Voluntary context switches: 25
+	Involuntary context switches: 33
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:23:49 UTC 2026

@@ -1,0 +1,94 @@
+Sat Dec 26 16:05:58 UTC 2026
+Rscript 52_neighbors/section_52f_shared_reads.R
+bd60f35421c18ea8abbdd74f45f950c044c6e9f5baf37a061b1637b702ef5afd  52_neighbors/section_52f_shared_reads.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     panel window support     n sites                metric         value
+1  ub_gain   core    min2 15563 95394                     M   2.198803137
+2  ub_gain   core    min2 15563 95394                     H   0.881082988
+3  ub_gain   core    min2 15563 95394                     S   3.087701572
+4  ub_gain   core    min2 15563 95394                     Z   0.007815448
+5  ub_gain   core    min2 15563 95394                     N   1.942390991
+6  ub_gain   core    min2 15563 95394                read_M   2.211469180
+7  ub_gain   core    min2 15563 95394                read_H   0.891894850
+8  ub_gain   core    min2 15563 95394                read_S   3.111107056
+9  ub_gain   core    min2 15563 95394                shared -12.152611260
+10 ub_gain   core    min2 15563 95394                 cross   8.295020898
+11 ub_gain   core    min2 15563 95394              distinct   8.341327302
+12 ub_gain   core    min2 15563 95394             corrected   8.312791432
+13 ub_gain   core    min2 15563 95394           counterterm  20.465402692
+14 ub_gain   core    min2 15563 95394 corrected_minus_cross   0.017770534
+15 ub_gain   core    min2 15563 95394                log_HM  -0.108753692
+16 ub_gain   core    min2 15563 95394                log_SU   0.466213896
+17 ub_gain   core    min2 15563 95394      excluded_untyped   3.079886124
+              lo           hi      omit_min      omit_max
+1   1.957045e+00   2.44056105   2.141387131   2.253047284
+2   7.112892e-01   1.05087680   0.854791591   0.930217156
+3   2.809425e+00   3.36597785   3.044190116   3.156825077
+4   8.887726e-04   0.01474212   0.006429788   0.009912484
+5   1.890972e+00   1.99381029   1.925799496   1.952589570
+6   1.957968e+00   2.46497048   2.151204746   2.266243014
+7   7.241919e-01   1.05959782   0.865868361   0.940685057
+8   2.831208e+00   3.39100648   3.066829178   3.181858616
+9  -1.392864e+01 -10.37658752 -12.574327831 -11.745460900
+10  6.757919e+00   9.83212306   8.001331356   8.635370101
+11  6.866082e+00   9.81657264   8.037772604   8.635874075
+12  6.762108e+00   9.86347500   8.031777455   8.645703532
+13  1.981366e+01  21.11714427  20.328422301  20.641123671
+14 -5.073231e-01   0.54286416  -0.102083001   0.126168039
+15 -1.352074e-01  -0.08229998  -0.114234713  -0.102530363
+16  4.255232e-01   0.50690457   0.460119974   0.476441513
+17  2.805644e+00   3.35412781   3.037429637   3.146912593
+    panel window support     n sites mark           sample_id    value
+1 ub_gain   core    min2 15563 95394    H    evoC-Bap1-ctrl-F 15.59383
+2 ub_gain   core    min2 15563 95394    H evoC-Bap1-ctrl-F-B2 15.47736
+3 ub_gain   core    min2 15563 95394    H    evoC-Bap1-ctrl-M 15.62204
+4 ub_gain   core    min2 15563 95394    H evoC-Bap1-ctrl-M-B2 15.44309
+5 ub_gain   core    min2 15563 95394    H     evoC-Bap1-mut-F 16.27734
+6 ub_gain   core    min2 15563 95394    H  evoC-Bap1-mut-F-B2 16.40014
+7 ub_gain   core    min2 15563 95394    H     evoC-Bap1-mut-M 16.43582
+8 ub_gain   core    min2 15563 95394    H  evoC-Bap1-mut-M-B2 16.54736
+# A tibble: 15 × 6
+   panel           n  shared  cross corrected corrected_minus_cross
+   <chr>       <dbl>   <dbl>  <dbl>     <dbl>                 <dbl>
+ 1 P20_Q1       3518 -14.7   -0.971    -1.10                -0.124 
+ 2 P20_Q5       3520 -31.8   -6.07     -6.26                -0.193 
+ 3 ac_loss      6332  30.9   42.7      43.1                  0.388 
+ 4 atac_gain    8258   0.931  8.49      8.60                 0.108 
+ 5 atac_loss    3778  66.0   77.1      77.1                  0.0217
+ 6 atac_other  55300  -1.64   8.39      8.08                -0.314 
+ 7 frank_Early  4896 -12.0    7.15      7.52                 0.366 
+ 8 frank_Late   5362  16.0   28.8      29.0                  0.166 
+ 9 genes       17612 -24.6   -4.00     -4.16                -0.159 
+10 grid        87774 -21.4   -3.35     -3.48                -0.132 
+11 ring_gain     756  13.9   20.8      21.3                  0.463 
+12 ring_loss    1008   8.03  10.4      10.4                 -0.0398
+13 ub_gain     15563 -12.2    8.30      8.31                 0.0178
+14 ub_loss      4859 -22.8    0.441     0.554                0.112 
+15 ub_other    18655 -20.5    3.54      3.38                -0.159 
+Saved 2964 effects and 11648 library measurements in 52_neighbors/tables 
+	Command being timed: "Rscript 52_neighbors/section_52f_shared_reads.R"
+	User time (seconds): 4.41
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 124240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37182
+	Voluntary context switches: 29
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 16:06:02 UTC 2026

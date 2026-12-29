@@ -1,0 +1,45 @@
+Sun Dec 27 15:51:44 UTC 2026
+ Rscript 29_takei/section_29t17a_granule_agreement.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     rep leiden  bins usable min_spots med_spots min_cells med_cells
+   <int>  <int> <int>  <int>     <int>     <num>     <int>     <num>
+1:     1      0 10873  10873        51       261        45       183
+2:     1      1 10873  10871        25       205        24       136
+3:     2      0 10873  10873       118       495        99       310
+4:     2      1 10873  10873        76       353        62       201
+   shared_bins
+         <int>
+1:       10871
+2:       10871
+3:       10871
+4:       10871
+       bin_id  chrom rep1_cluster0 rep1_cluster1 rep2_cluster0 rep2_cluster1
+       <char> <char>        <lgcl>        <lgcl>        <lgcl>        <lgcl>
+1: chr19-g267  chr19          TRUE         FALSE          TRUE          TRUE
+2: chr19-g270  chr19          TRUE         FALSE          TRUE          TRUE
+   shared
+   <lgcl>
+1:  FALSE
+2:  FALSE
+          marker leiden  spearman   pearson
+          <char>  <int>     <num>     <num>
+ 1:     H3K27me2      0 0.8526687 0.8589078
+ 2:     H3K27me2      1 0.8380286 0.8441349
+ 3:     H3K27me3      0 0.9725337 0.9723452
+ 4:     H3K27me3      1 0.9613721 0.9614079
+ 5:      H3K9me3      0 0.7855934 0.8225398
+ 6:      H3K9me3      1 0.7563906 0.7882177
+ 7:     H4K20me3      0 0.7734408 0.7519311
+ 8:     H4K20me3      1 0.7649950 0.7543214
+ 9:      LaminB1      0 0.9461316 0.9439924
+10:      LaminB1      1 0.9302783 0.9270412
+11:      H3K27ac      0 0.9620742 0.9639775
+12:      H3K27ac      1 0.9545743 0.9543590
+13:      H3K4me3      0 0.9855538 0.9873660
+14:      H3K4me3      1 0.9810908 0.9831424
+15: RNAPIISer5-P      0 0.9859295 0.9865408
+16: RNAPIISer5-P      1 0.9811300 0.9817324
+17:       SF3A66      0 0.9354885 0.9709481
+18:       SF3A66      1 0.9240234 0.9633011
+Saved 324 correlations across 10871 shared bins in 29_takei/tables/transfer 
+Sun Dec 27 15:51:47 UTC 2026

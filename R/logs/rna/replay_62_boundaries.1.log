@@ -1,0 +1,81 @@
+Sun Dec 27 16:28:01 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/replay_62_boundaries.py
+evoC-Bap1-P12-ctrl-F-1 1485 individual calls restored from Tabix
+evoC-Bap1-P12-ctrl-F-2 1485 individual calls restored from Tabix
+evoC-Bap1-P12-ctrl-M-1 1485 individual calls restored from Tabix
+evoC-Bap1-P12-ctrl-M-2 1485 individual calls restored from Tabix
+evoC-Bap1-ctrl-F 1485 individual calls restored from Tabix
+evoC-Bap1-ctrl-F-B2 1485 individual calls restored from Tabix
+evoC-Bap1-ctrl-M 1485 individual calls restored from Tabix
+evoC-Bap1-ctrl-M-B2 1485 individual calls restored from Tabix
+470 rational decisions verified
+                  term       F1       F2       M1       M2    value       lo       hi  min_drop  max_drop       B1       B2
+         calibrated_KR  -9.3071  -8.5706  -9.1300  -8.0203  -8.7570  -9.6845  -7.8295   -9.0026   -8.5736  -9.2186  -8.2955
+         calibrated_Ac   4.6040   4.6936   3.5971   4.9614   4.4641   3.5132   5.4149    4.2983    4.7530   4.1006   4.8275
+calibrated_KR_minus_Ac -13.9112 -13.2643 -12.7271 -12.9817 -13.2211 -14.0321 -12.4100  -13.3857  -12.9910 -13.3192 -13.1230
+ chromatin_KR_minus_Ac  -5.4287  -4.6907  -4.2378  -4.5757  -4.7332  -5.5319  -3.9346   -4.8984   -4.5014  -4.8333  -4.6332
+  local_ub_KR_minus_Ac -15.8298 -14.3039 -14.6070 -14.8470 -14.8969 -15.9478 -13.8460  -15.0946  -14.5860 -15.2184 -14.5754
+          evoc_slope_T  -1.4254  -1.5450  -1.4776  -1.5751  -1.5058  -1.6129  -1.3986   -1.5326   -1.4827  -1.4515  -1.5601
+          evoc_slope_M  -0.9181  -1.0701  -0.9065  -1.0945  -0.9973  -1.1545  -0.8402   -1.0276   -0.9649  -0.9123  -1.0823
+          evoc_slope_H  -0.4929  -0.4640  -0.5699  -0.4806  -0.5019  -0.5765  -0.4272   -0.5145   -0.4792  -0.5314  -0.4723
+            em_slope_T  -1.4297  -1.5058  -1.5242  -1.4748  -1.4836  -1.5494  -1.4178   -1.5016   -1.4701  -1.4769  -1.4903
+independent random sample 59098 CpGs 57745 windows
+none F1 ['F2', 'M2'] assignments 2
+none F2 ['F1', 'M1'] assignments 4
+none M1 ['F2', 'M2'] assignments 6
+none M2 ['F1', 'M1'] assignments 8
+F1 F2 ['M1', 'M2'] assignments 10
+F1 M1 ['F2', 'M2'] assignments 12
+F1 M2 ['F2', 'M1'] assignments 14
+F2 F1 ['M1', 'M2'] assignments 16
+F2 M1 ['F1', 'M2'] assignments 18
+F2 M2 ['F1', 'M1'] assignments 20
+M1 F1 ['F2', 'M2'] assignments 22
+M1 F2 ['F1', 'M2'] assignments 24
+M1 M2 ['F1', 'F2'] assignments 26
+M2 F1 ['F2', 'M1'] assignments 28
+M2 F2 ['F1', 'M1'] assignments 30
+M2 M1 ['F1', 'F2'] assignments 32
+B1 F2 ['M2'] assignments 34
+B1 M2 ['F2'] assignments 36
+B2 F1 ['M1'] assignments 38
+B2 M1 ['F1'] assignments 40
+Corrected comparison -15.0189733596755
+exclude  normal_gain    KR_T   Ac_T   diff_T  diff_C_T  diff_C_H        n1  coef_1_T  coef_1_M  coef_1_H  coef_1_EM  coef_3_T  coef_3_EM
+     B1   83793.5000 -9.1186 6.0925 -15.2111   -0.3182   -1.8818 3243.5000   -1.7193   -0.7747   -0.9341    -1.4816   -1.6561    -1.4786
+     B2   88179.0000 -9.9588 5.5728 -15.5316    0.0147   -1.9162 3337.0000   -1.7114   -1.0334   -0.6786    -1.6133   -1.8201    -1.6351
+     F1   82416.1667 -9.4401 5.4780 -14.9181   -0.0625   -1.2474 3178.3333   -1.6861   -0.8017   -0.8807    -1.5875   -1.6491    -1.5009
+     F2   83362.0000 -9.6790 5.3668 -15.0458   -0.0594   -1.2214 3202.6667   -1.6092   -0.7698   -0.8456    -1.5616   -1.7285    -1.5831
+     M1   81789.3333 -9.5090 5.5949 -15.1039   -0.0917   -1.2416 3148.6667   -1.5452   -0.7059   -0.8205    -1.4521   -1.7155    -1.5511
+     M2   83123.1667 -9.8450 5.3722 -15.2172    0.0017   -1.2774 3168.6667   -1.6033   -0.9418   -0.6526    -1.5316   -1.7364    -1.5003
+   none   82638.2500 -9.5925 5.4265 -15.0190   -0.0581   -1.2325 3184.5000   -1.6039   -0.7782   -0.8226    -1.5006   -1.6937    -1.4955
+Changed 21 chr1 132916000 0 target sites, no uniform sites
+Changed 21 chr8 120229500 5 target sites, no uniform sites
+              sample      term   value      lo      hi
+              target         T -1.5076 -1.5944 -1.4209
+              target         M -0.9994 -1.0988 -0.9000
+              target         H -0.5026 -0.5719 -0.4333
+              target M_minus_H -0.4968 -0.6458 -0.3479
+             uniform         T -1.6039 -1.9579 -1.2499
+             uniform         M -0.7782 -1.2912 -0.2653
+             uniform         H -0.8226 -1.2166 -0.4285
+             uniform M_minus_H  0.0443 -0.7890  0.8777
+         target_only         T -1.5085 -1.5951 -1.4219
+         target_only         M -1.0011 -1.1016 -0.9005
+         target_only         H -0.5022 -0.5736 -0.4308
+         target_only M_minus_H -0.4989 -0.6515 -0.3463
+        uniform_only         T -1.6603 -2.0407 -1.2800
+        uniform_only         M -0.7991 -1.2609 -0.3372
+        uniform_only         H -0.8740 -1.2825 -0.4655
+        uniform_only M_minus_H  0.0749 -0.7054  0.8553
+uniform_minus_target         T -0.0962 -0.4280  0.2355
+uniform_minus_target         M  0.2212 -0.3095  0.7518
+uniform_minus_target         H -0.3200 -0.7536  0.1137
+uniform_minus_target M_minus_H  0.5411 -0.3612  1.4435
+ disjoint_difference         T -0.1518 -0.5101  0.2064
+ disjoint_difference         M  0.2020 -0.2821  0.6861
+ disjoint_difference         H -0.3718 -0.8174  0.0738
+ disjoint_difference M_minus_H  0.5738 -0.2816  1.4292
+partitions of the main sampled sites {'count': 30.0, 'mean': -0.4979612345617403, 'std': 0.3785313908790555, 'min': -1.2843501592305344, '25%': -0.687338623760281, '50%': -0.5053064484655816, '75%': -0.3189947651025683, 'max': 0.43917450247659473} 3 H at least as large as M
+Verified new count sensitivity from the 62t3 candidate windows in /data2/codex/research/R/verification/rna/iterations/62_count_order
+Sun Dec 27 16:28:44 UTC 2026

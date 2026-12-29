@@ -1,0 +1,92 @@
+Sun Dec 27 15:29:17 UTC 2026
+Rscript 85_window_prediction/section_85b_chromatin_history.R
+ff827bf52971273581c838729b39d3a13cdb1710f072528c4a309c7d45f13dfc  85_window_prediction/section_85b_chromatin_history.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            arm  kind   gt n
+1        P12_ac count ctrl 4
+2        P12_ac count  mut 4
+3       P12_k27 count ctrl 4
+4       P12_k27 count  mut 4
+5        P12_ub count ctrl 4
+6        P12_ub count  mut 4
+7      adult_ac count ctrl 5
+8      adult_ac count  mut 5
+9    adult_atac count ctrl 5
+10   adult_atac count  mut 5
+11    adult_k27 count ctrl 4
+12    adult_k27 count  mut 4
+13 adult_k36me2 track ctrl 5
+14 adult_k36me2 track  mut 5
+15     adult_k4 count ctrl 3
+16     adult_k4 count  mut 3
+17   adult_ring count ctrl 3
+18   adult_ring count  mut 3
+19     adult_ub count ctrl 6
+20     adult_ub count  mut 6
+21      adult_z track ctrl 5
+22      adult_z track  mut 5
+  outer_adult_k36me2_C outer_adult_k36me2_D center1k_adult_k36me2_C
+1            1.1537917           0.31930339               2.1618554
+2            1.0025073           0.37555742               1.5119740
+3           -1.6682646          -0.07763787              -1.1536070
+4            0.2336233          -0.20069099               1.2877087
+5            0.1990168           0.03734850               1.9194545
+6            0.2275855           0.05724034               0.9483766
+  center1k_adult_k36me2_D
+1              0.27019532
+2              0.24922616
+3              0.53699336
+4             -0.04403963
+5             -0.59977876
+6             -0.24208914
+    row comparison assignment group       weight   i
+1 19122   original       w11F    Ac 3.659852e-05  18
+2 19171   original       w11F    KR 6.115039e-04  67
+3 19212   original       w11F    KR 1.458486e-04 108
+4 19232   original       w11F    KR 5.257897e-05 128
+5 19247   original       w11F    Ac 4.888559e-05 143
+6 19304   original       w11F    Ac 2.461931e-04 200
+# A tibble: 14 × 5
+   comparison field                   group observed   mean
+   <chr>      <chr>                   <chr>    <int>  <dbl>
+ 1 raw_U      Ub_size                 Ac           8  0.754
+ 2 raw_U      Ub_size                 KR           8  0.753
+ 3 raw_U      center1k_P12_k27_D      Ac           8  0.578
+ 4 raw_U      center1k_P12_k27_D      KR           8  0.513
+ 5 raw_U      center1k_adult_atac_D   Ac           8 -0.162
+ 6 raw_U      center1k_adult_atac_D   KR           8  0.357
+ 7 raw_U      center1k_adult_k27_D    Ac           8  1.19 
+ 8 raw_U      center1k_adult_k27_D    KR           8  0.966
+ 9 raw_U      center1k_adult_k36me2_C Ac           8  2.47 
+10 raw_U      center1k_adult_k36me2_C KR           8  2.03 
+11 raw_U      center1k_adult_ub_D     Ac           8  0.754
+12 raw_U      center1k_adult_ub_D     KR           8  0.754
+13 raw_U      oe                      Ac           8  0.331
+14 raw_U      oe                      KR           8  0.329
+128440 windows with 177 columns and 1920 descriptive means in 85_window_prediction/tables 
+	Command being timed: "Rscript 85_window_prediction/section_85b_chromatin_history.R"
+	User time (seconds): 26.77
+	System time (seconds): 0.85
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 631664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 418988
+	Voluntary context switches: 1956
+	Involuntary context switches: 72
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 184424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:29:45 UTC 2026

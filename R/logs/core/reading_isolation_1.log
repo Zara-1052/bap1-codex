@@ -1,0 +1,33 @@
++ date -u
+Tue Dec 29 05:16:14 UTC 2026
++ /data2/codex/work/environments/astra/bin/python -B -u verification/core/reading/isolation.py
+Results verification/core/reading/reader_qmhgzafi
+Fresh working copies /data2/bap1-r/work/core/reader_qmhgzafi
+09c 4 data inputs, 2 R files
+09_endpoint_effects/section_09c_equivalence.R exit 0
+09c Counter({'bytes': 3})
+14c 9 data inputs, 2 R files
+14_perturbations/section_14c_directions.R exit 0
+14c Counter({'bytes': 20, 'text and rendered pixels': 1})
+48cd 11 data inputs, 11 R files
+48_inside_genes/section_48c_RNA_check.R exit 0
+48_inside_genes/section_48d_four_histone_groups.R exit 0
+48_inside_genes/historical/section_48d2_undefined_shares.R exit 0
+48cd Counter({'bytes': 13})
+79hi 17 data inputs, 11 R files
+79_same_sites/section_79h_laptop.R exit 0
+79_same_sites/section_79i_from_bed.R exit 0
+79hi Counter({'bytes': 9})
+88m18 10 data inputs, 1 R files
+88_maturation/section_88m18_portable_checks.R exit 1
+96gd 4 data inputs, 5 R files
+96_gene_development/section_96gd01_fixed_fifths.R exit 0
+96_gene_development/section_96gd02_age_changes.R exit 0
+96_gene_development/section_96gd03_age_figure.R exit 0
+96_gene_development/section_96gd04_amount_balance.R exit 0
+96gd Counter({'bytes': 16, 'text and rendered pixels': 1})
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/core/reading/isolation.py", line 126, in <module>
+    assert all(x[2]==0 for x in attempts),attempts
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: [['09c', '09_endpoint_effects/section_09c_equivalence.R', 0, 'verification/core/reading/reader_qmhgzafi/section_09c_equivalence.log'], ['14c', '14_perturbations/section_14c_directions.R', 0, 'verification/core/reading/reader_qmhgzafi/section_14c_directions.log'], ['48cd', '48_inside_genes/section_48c_RNA_check.R', 0, 'verification/core/reading/reader_qmhgzafi/section_48c_RNA_check.log'], ['48cd', '48_inside_genes/section_48d_four_histone_groups.R', 0, 'verification/core/reading/reader_qmhgzafi/section_48d_four_histone_groups.log'], ['48cd', '48_inside_genes/historical/section_48d2_undefined_shares.R', 0, 'verification/core/reading/reader_qmhgzafi/section_48d2_undefined_shares.log'], ['79hi', '79_same_sites/section_79h_laptop.R', 0, 'verification/core/reading/reader_qmhgzafi/section_79h_laptop.log'], ['79hi', '79_same_sites/section_79i_from_bed.R', 0, 'verification/core/reading/reader_qmhgzafi/section_79i_from_bed.log'], ['88m18', '88_maturation/section_88m18_portable_checks.R', 1, 'verification/core/reading/reader_qmhgzafi/section_88m18_portable_checks.log'], ['96gd', '96_gene_development/section_96gd01_fixed_fifths.R', 0, 'verification/core/reading/reader_qmhgzafi/section_96gd01_fixed_fifths.log'], ['96gd', '96_gene_development/section_96gd02_age_changes.R', 0, 'verification/core/reading/reader_qmhgzafi/section_96gd02_age_changes.log'], ['96gd', '96_gene_development/section_96gd03_age_figure.R', 0, 'verification/core/reading/reader_qmhgzafi/section_96gd03_age_figure.log'], ['96gd', '96_gene_development/section_96gd04_amount_balance.R', 0, 'verification/core/reading/reader_qmhgzafi/section_96gd04_amount_balance.log']]

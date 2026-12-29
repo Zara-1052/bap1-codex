@@ -1,0 +1,83 @@
+Sun Dec 27 11:53:26 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36l5_reference_prediction.R
+b1291ad4e39ea05eda1fe593e64446d85af84241e5b8f77ef1e67eced8f2e8e6  36_architecture/section_36l5_reference_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Joint normal changes, adult 5hmCG Q² 0.220091 
+     held variable      center       scale  intercept coefficient n_train
+   <char>   <char>       <num>       <num>      <num>       <num>   <int>
+1:   chr1      CpG -22.7239662 292.2380344 -0.3991808  -0.1615965    1507
+2:   chr1    range   0.6375739   0.4424511 -0.3991808   0.3389606    1507
+3:  chr10      CpG -19.6913069 293.8970408 -0.3743060  -0.1520521    1620
+4:  chr10    range   0.6434397   0.4425973 -0.3743060   0.3314329    1620
+5:  chr11      CpG -19.8182190 297.0091617 -0.3766995  -0.1602693    1598
+6:  chr11    range   0.6440703   0.4433093 -0.3766995   0.3359306    1598
+control_age on 1690 regions
+interaction on 1690 regions
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+adult on 1690 regions
+adult_mc on 1690 regions
+adult_total on 1690 regions
+   target       background reference method before  after     n        q2
+   <char>           <char>    <char> <char> <char> <char> <int>     <num>
+1:  adult             none        B6  ridge   base   both  1690 0.2200910
+2:  adult            state        B6  ridge   base   both  1690 0.2836561
+3:  adult      other_types        B6  ridge   base   both  1690 0.2978113
+4:  adult        lab_early        B6  ridge   base   both  1690 0.6414448
+5:  adult       lab_pooled        B6  ridge   base   both  1690 0.5090183
+6:  adult lab_plus_changes        B6  ridge   base   both  1690 0.7888096
+           gain            lo           hi positive_chr
+          <num>         <num>        <num>        <int>
+1: 2.232413e-01  0.1891842790 0.2526071243           18
+2: 1.554664e-01  0.1254971204 0.1856163713           18
+3: 5.383680e-02  0.0349108410 0.0713655597           16
+4: 1.614987e-02  0.0066132617 0.0250039586           15
+5: 1.058241e-02  0.0046969952 0.0151584016           13
+6: 4.404076e-05 -0.0007661028 0.0007191434           10
+Saved 270 normal-development prediction comparisons in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36l5_reference_prediction.R"
+	User time (seconds): 36.38
+	System time (seconds): 1.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 539208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 319364
+	Voluntary context switches: 2000
+	Involuntary context switches: 87
+	Swaps: 0
+	File system inputs: 56
+	File system outputs: 13832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:54:04 UTC 2026

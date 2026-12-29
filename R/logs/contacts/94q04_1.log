@@ -1,0 +1,84 @@
+Tue Dec 29 00:37:59 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q04_me3_exclusion.R
+eba2841e42c58022050b2042b71b138023f7913463006fdf0e99d7a2e74a17e7  94_claims/section_94q04_me3_exclusion.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            library genotype          pair       date  me3_only     quiet
+1 H3K27me3LateCtrl1     ctrl 2024-01-03_p1 2024-01-03 0.3336525 0.3728705
+2 H3K27me3LateCtrl2     ctrl 2024-07-25_p2 2024-07-25 0.3981340 0.3069811
+3 H3K27me3LateCtrl3     ctrl 2025-04-01_p3 2025-04-01 0.3265874 0.3689228
+4 H3K27me3LateCtrl4     ctrl 2025-04-01_p4 2025-04-01 0.2987869 0.3928711
+5  H3K27me3LateMut1      mut 2024-01-03_p1 2024-01-03 0.2800143 0.3833620
+6  H3K27me3LateMut2      mut 2024-07-25_p2 2024-07-25 0.3246722 0.3435480
+7  H3K27me3LateMut3      mut 2025-04-01_p3 2025-04-01 0.3076088 0.3496538
+8  H3K27me3LateMut4      mut 2025-04-01_p4 2025-04-01 0.2400211 0.4192385
+# A tibble: 7 × 9
+  unit_type label  date  controls mutants me3_only    quiet me3_only_minus_quiet
+  <chr>     <chr>  <chr>    <int>   <int>    <dbl>    <dbl>                <dbl>
+1 pair      2024-… 2024…        1       1  -0.253   0.0400              -0.293  
+2 pair      2024-… 2024…        1       1  -0.294   0.162               -0.457  
+3 pair      2025-… 2025…        1       1  -0.0864 -0.0774              -0.00898
+4 pair      2025-… 2025…        1       1  -0.316   0.0937              -0.410  
+5 date      2024-… 2024…        1       1  -0.253   0.0400              -0.293  
+6 date      2024-… 2024…        1       1  -0.294   0.162               -0.457  
+7 date      2025-… 2025…        2       2  -0.201   0.00816             -0.209  
+# ℹ 1 more variable: kept <lgl>
+# A tibble: 8 × 8
+  precision  unit_type outcome     n retained all_units without_July_pair  shift
+  <chr>      <chr>     <chr>   <int>    <int>     <dbl>             <dbl>  <dbl>
+1 measured   date      me3_on…     3        2    -0.249            -0.227 0.0224
+2 measured   date      me3_on…     3        2    -0.320            -0.251 0.0685
+3 measured   pair      me3_on…     4        3    -0.237            -0.218 0.0190
+4 measured   pair      me3_on…     4        3    -0.292            -0.237 0.0549
+5 six_digits date      me3_on…     3        2    -0.249            -0.227 0.0224
+6 six_digits date      me3_on…     3        2    -0.320            -0.251 0.0685
+7 six_digits pair      me3_on…     4        3    -0.237            -0.218 0.0190
+8 six_digits pair      me3_on…     4        3    -0.292            -0.237 0.0549
+Saved paired and date-weighted changes in 94_claims/tables/me3 
+	Command being timed: "Rscript 94_claims/section_94q04_me3_exclusion.R"
+	User time (seconds): 0.81
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 119112
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35746
+	Voluntary context switches: 31
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:38:00 UTC 2026

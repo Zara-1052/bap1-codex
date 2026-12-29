@@ -1,0 +1,75 @@
+Sun Dec 27 14:43:48 UTC 2026
+ Rscript 29_marker/section_29m11_positional_peaks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+    class total     n unique_coding promoter terminal interior
+   <char> <int> <int>         <int>    <num>    <num>    <num>
+1:   gain   441   370           334     9539     6502    16859
+2:   loss   339   317           240     9963     7516    44954
+3:  other 18853 12057         11527     4672     2550     4989
+    first  other    match n_first n_other     feature unweighted_smd
+   <char> <char>   <char>   <int>   <int>      <char>          <num>
+1:   gain  other position     370   12014       ln_bp      0.3877570
+2:   gain  other position     370   12014 ln_promoter      0.4383442
+3:   gain  other position     370   12014 ln_interior      0.2889823
+    weighted_smd
+           <num>
+1: -9.120309e-16
+2: -1.769418e-16
+3: -1.050809e-15
+Warning messages:
+1: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+2: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+3: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+    first  other      match n_first n_other ess_first  ess_other
+   <char> <char>     <char>   <int>   <int>     <num>      <num>
+1:   gain  other        raw     370   12057  370.0000 12057.0000
+2:   gain  other   position     370   12014  369.7066  7104.0747
+3:   gain  other one_coding     289    8249  288.6449  5021.1538
+4:   loss  other        raw     317   12057  317.0000 12057.0000
+5:   loss  other   position     317   12014  315.8229  5111.4572
+6:   loss  other one_coding     227    8249  225.4100  3148.0535
+7:   gain   loss        raw     370     317  370.0000   317.0000
+8:   gain   loss   position     370     317  234.6856   201.5501
+9:   gain   loss one_coding     289     227  175.6559   146.5134
+     mark  group     area first_hits other_hits first_rate other_rate        rr
+   <char> <char>   <char>      <num>      <num>      <num>      <num>     <num>
+1:     ac    mut promoter        180       5376  0.4855152  0.5345196 0.9083206
+       rr_lo    rr_hi rate_change    rate_lo     rate_hi first_fraction
+       <num>    <num>       <num>      <num>       <num>          <num>
+1: 0.8117283 1.009791 -0.04900444 -0.1013946 0.005233899     0.09143269
+   other_fraction  difference     diff_lo     diff_hi
+            <num>       <num>       <num>       <num>
+1:      0.1331039 -0.04167126 -0.05922839 -0.02129848
+     mark  group     area first_hits other_hits first_rate other_rate       rr
+   <char> <char>   <char>      <num>      <num>      <num>      <num>    <num>
+1:     ac    mut interior         41       2185  0.1098793  0.2634142 0.417135
+       rr_lo     rr_hi rate_change    rate_lo    rate_hi first_fraction
+       <num>     <num>       <num>      <num>      <num>          <num>
+1: 0.2802189 0.5644544  -0.1535349 -0.1937648 -0.1114715    0.006800676
+   other_fraction  difference     diff_lo     diff_hi
+            <num>       <num>       <num>       <num>
+1:     0.04185335 -0.03505267 -0.04085886 -0.02722446
+     mark     area first_hits other_hits first_rate other_rate        rr
+   <char>   <char>      <num>      <num>      <num>      <num>     <num>
+1:  adult promoter         31       2010 0.08380298  0.1868094 0.4486016
+2:  adult interior         16       1495 0.04263458  0.1385434 0.3077344
+3:  adult    whole         34       2355 0.09178179  0.2169435 0.4230677
+4:     ac promoter        180       5376 0.48551519  0.5345196 0.9083206
+5:     ac interior         41       2185 0.10987927  0.2634142 0.4171350
+6:     ac    whole        183       5672 0.49323656  0.5695858 0.8659565
+7:     ub promoter        169       4405 0.45676592  0.4391199 1.0401851
+8:     ub interior         97       2982 0.26101814  0.3189624 0.8183352
+9:     ub    whole        182       4999 0.49187836  0.4996619 0.9844225
+       rr_lo     rr_hi
+       <num>     <num>
+1: 0.2846596 0.6275490
+2: 0.1807445 0.4314450
+3: 0.2817937 0.5720525
+4: 0.8117283 1.0097906
+5: 0.2802189 0.5644544
+6: 0.7788181 0.9584820
+7: 0.9380400 1.1393325
+8: 0.6960801 0.9640150
+9: 0.8804758 1.0920480
+Saved 162 positional peak comparisons in 29_marker/tables 
+Sun Dec 27 14:43:52 UTC 2026

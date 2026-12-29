@@ -1,0 +1,107 @@
+Tue Dec 29 00:45:35 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q07_laboratory_scale.R
+0531265968aa8610ef67be05b3379ce974c01f3c24067e30686fcc3b525f6d0d  94_claims/section_94q07_laboratory_scale.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 8 × 6
+  version mark      libraries targets   low  high
+  <chr>   <chr>         <int>   <int> <dbl> <dbl>
+1 earlier ATAC             12      12 12.4  20.4 
+2 earlier H2AK119ub        12       1  8.49  8.49
+3 earlier H3K27ac          10       1 33.7  33.7 
+4 earlier H3K27me3          8       1 25.1  25.1 
+5 revised ATAC             12      12 12.4  20.4 
+6 revised H2AK119ub        12       1  8.49  8.49
+7 revised H3K27ac          10       1 33.7  33.7 
+8 revised H3K27me3          8       1 25.1  25.1 
+# A tibble: 8 × 7
+  version mark      date       n_ctrl n_mut log_of_means mean_of_logs
+  <chr>   <chr>     <chr>       <int> <int>        <dbl>        <dbl>
+1 earlier H2AK119ub 2023-09-27      1     1       -0.297       -0.297
+2 earlier H2AK119ub 2024-01-03      1     1       -0.435       -0.435
+3 earlier H2AK119ub 2024-07-25      2     2       -0.172       -0.169
+4 earlier H2AK119ub 2025-05-14      2     2       -0.200       -0.200
+5 revised H2AK119ub 2023-09-27      1     1       -0.299       -0.299
+6 revised H2AK119ub 2024-01-03      1     1       -0.435       -0.435
+7 revised H2AK119ub 2024-07-25      2     2       -0.172       -0.170
+8 revised H2AK119ub 2025-05-14      2     2       -0.200       -0.200
+# A tibble: 8 × 6
+  version mark      estimate      low    high mean_log
+  <chr>   <chr>        <dbl>    <dbl>   <dbl>    <dbl>
+1 earlier ATAC        0.0102 -0.00503  0.0255   0.0107
+2 earlier H2AK119ub  -0.276  -0.435   -0.172   -0.275 
+3 earlier H3K27ac     0.155  -0.0416   0.345    0.153 
+4 earlier H3K27me3    0.236   0.164    0.374    0.232 
+5 revised ATAC        0.0101 -0.00512  0.0254   0.0106
+6 revised H2AK119ub  -0.276  -0.435   -0.172   -0.276 
+7 revised H3K27ac     0.152  -0.0465   0.341    0.149 
+8 revised H3K27me3    0.236   0.159    0.379    0.233 
+                                                  keys restricted.offset_mean
+1         lab_set_autosomes_excl_ctrl_active_flank_p99             -0.1776560
+2 lab_set_autosomes_excl_ctrl_active_flank_ubother_p99             -0.1163759
+   removed
+1 35.57889
+2 57.80010
+        class depth_log2    lab_log2 lab_to_depth sign_change
+1    me3_only -0.1645528 -0.43540646    2.6459985       FALSE
+2       quiet -0.1639476 -0.43649175    2.6623849       FALSE
+3      active  0.3295832  0.05961817    0.1808896       FALSE
+4       flank  0.1614290 -0.11242544   -0.6964389        TRUE
+5    ub_other  0.1986590 -0.08040226   -0.4047249        TRUE
+6 quiet_inter -0.1264855 -0.40427120    3.1961871       FALSE
+7 quiet_genic -0.2101206 -0.47909826    2.2801111       FALSE
+                               up       down
+depth                   0.7110721 -0.5118417
+readable_depth          0.7110816 -0.5117815
+workbook_readable_depth 0.7110830 -0.5117785
+depth_plus_offset       0.4346018 -0.7883120
+track                   0.4452058 -0.7830587
+workbook_track          0.4452006 -0.7830537
+Saved 21 comparisons and their date-level inputs in 94_claims/tables/numbers 
+	Command being timed: "Rscript 94_claims/section_94q07_laboratory_scale.R"
+	User time (seconds): 0.77
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 116892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35222
+	Voluntary context switches: 29
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:45:36 UTC 2026

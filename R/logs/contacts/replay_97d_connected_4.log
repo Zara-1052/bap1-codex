@@ -1,0 +1,625 @@
+Tue Dec 29 03:54:59 UTC 2026
+export PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/ RETICULATE_PYTHON=/data2/codex/work/environments/astra/bin/python;  /data2/codex/work/environments/astra/bin/python -B -u verification/contacts/replay_97d_connected.py
+0f70e871538402b96b6e539ddb325fcfc519ef577a03b130434e72be052d5add  verification/contacts/replay_97d_connected.py
+Isolated root /data2/bap1-r/work/contacts/sweep/verify_97d_bs2c64w2
+Rscript 97_contact_discussion/section_97d01_gene_means.R 3bd02182cd28beef12596c82bccb7c911587e5dfb11a9bb224e0e4022d3a06f0
+   covariance prediction genes  bins
+       <lgcl>     <lgcl> <int> <int>
+1:       TRUE       TRUE  2922 62567
+2:      FALSE      FALSE  2970  7653
+3:       TRUE      FALSE    98   980
+                 gene_id    name positions
+                  <char>  <char>     <int>
+1: ENSMUSG00000026069.15  Il1rl1         6
+2: ENSMUSG00000026070.15  Il18r1         6
+3:  ENSMUSG00000079588.3 Tmem182         9
+4:  ENSMUSG00000026303.6    Mlph         6
+5: ENSMUSG00000026407.17 Cacna1s        12
+6:  ENSMUSG00000072295.7   C2cd6        18
+             sample_id  stage batch    sex condition offset
+                <char> <char> <int> <char>    <char>  <int>
+1:    evoC-Bap1-ctrl-F  adult     1 female   control      8
+2: evoC-Bap1-ctrl-F-B2  adult     2 female   control      9
+3:    evoC-Bap1-ctrl-M  adult     1   male   control     10
+4: evoC-Bap1-ctrl-M-B2  adult     2   male   control     11
+5:     evoC-Bap1-mut-F  adult     1 female    mutant     12
+6:  evoC-Bap1-mut-F-B2  adult     2 female    mutant     13
+7:     evoC-Bap1-mut-M  adult     1   male    mutant     14
+8:  evoC-Bap1-mut-M-B2  adult     2   male    mutant     15
+    chrom    start  gene     n
+   <char>    <int> <int> <int>
+1:   chr9 34490000 10588    33
+             sample_id offset        M        H        T    share
+                <char>  <int>    <num>    <num>    <num>    <num>
+1:    evoC-Bap1-ctrl-F      8 12.80302 19.74824 32.55126 60.66813
+2: evoC-Bap1-ctrl-F-B2      9 17.63881 19.29044 37.20983 52.23621
+3:    evoC-Bap1-ctrl-M     10 16.71138 22.25994 39.36815 57.11878
+4: evoC-Bap1-ctrl-M-B2     11 15.70087 26.21018 41.91105 62.53763
+5:     evoC-Bap1-mut-F     12 20.03371 23.94321 44.24606 54.44494
+6:  evoC-Bap1-mut-F-B2     13 21.11827 21.75895 42.87722 50.74711
+7:     evoC-Bap1-mut-M     14 19.61682 23.83748 43.45430 54.85643
+8:  evoC-Bap1-mut-M-B2     15 21.53583 22.11846 43.65428 50.66732
+Key: <gene>
+    gene  chrom positions    batch1    batch2   within   product   mark
+   <int> <char>     <int>     <num>     <num>    <num>     <num> <char>
+1: 10588   chr9       109 -4.105734 -3.167184 1.675470 14.679084      F
+2: 10588   chr9       109 -2.521463 -1.955975 1.305375  6.237293      H
+3: 10588   chr9       109  4.437275  3.329628 4.869628 19.644103      M
+4: 10588   chr9       109  1.882481  1.336370 7.420872  9.936563      T
+                 gene_id    name
+                  <char>  <char>
+1: ENSMUSG00000032036.15 Kirrel3
+2: ENSMUSG00000032036.15 Kirrel3
+3: ENSMUSG00000032036.15 Kirrel3
+4: ENSMUSG00000032036.15 Kirrel3
+     mark genes  bins  between   within    cross percent_between      low
+   <char> <int> <int>    <num>    <num>    <num>           <num>    <num>
+1:      F  3020 63547 5.215564 1.750828 6.966392        74.86751 73.77110
+2:      H  3020 63547 2.839885 1.393940 4.233825        67.07611 65.59909
+3:      M  3020 63547 6.007579 3.366226 9.373804        64.08901 62.72560
+4:      T  3020 63547 2.322164 3.335402 5.657566        41.04529 38.81545
+       high
+      <num>
+1: 75.96391
+2: 68.55313
+3: 65.45242
+4: 43.27513
+Saved all measured genes and four covariance fractions in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d02_local_prediction.R b25ea51e5093e307db66033d102dd74d8aadd59e2ca86f73113c9da97b4a8071
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            sample control assigned_here effective
+1  RNAseqLateCtrl1    TRUE       2937951   8851578
+2  RNAseqLateCtrl2    TRUE       4053885  11916992
+3  RNAseqLateCtrl3    TRUE       3317473   9703334
+4  RNAseqLateCtrl4    TRUE       2510278   7777841
+5  RNAseqLateCtrl5    TRUE       2853563   8912956
+6  RNAseqLateCtrl6    TRUE       3268901   9796127
+7  RNAseqLateCtrl7    TRUE       3221573   9316244
+8   RNAseqLateMut1   FALSE       2990127   8674227
+9   RNAseqLateMut2   FALSE       4958480  14422605
+10  RNAseqLateMut3   FALSE       5200067  14929440
+11  RNAseqLateMut4   FALSE       2978896   8784324
+12  RNAseqLateMut5   FALSE       3091111   9558414
+13  RNAseqLateMut6   FALSE       3843548  11316936
+14  RNAseqLateMut7   FALSE       3509045   9902185
+6512 bins with zero control fragments
+# A tibble: 6 × 7
+     start control_count   RNA within_RNA    ac20     T1 within_T1
+     <int>         <dbl> <dbl>      <dbl>   <dbl>  <dbl>     <dbl>
+1 34490000          6946  6.70       2.12 -0.0807  7.89    6.01   
+2 34495000          4786  6.16       1.57 -1.15    3.87    1.98   
+3 34500000          5998  6.48       1.89 -2.62    2.10    0.220  
+4 34505000          3974  5.88       1.30 -3.12    1.89    0.00480
+5 34510000          5687  6.42       1.84 -3.22   -1.29   -3.17   
+6 34515000          5382  6.33       1.75 -3.01    0.384  -1.50   
+   level outcome        test units genes denominator baseline_sse expanded_sse
+1 within      T1 external_ac 62567  2922    14965.04     13666.87     11397.87
+       gain percentage_points
+1 0.1516198          15.16198
+          test outcome genes percentage_points
+1      lab_RNA      T1  2922       0.017295796
+2       lab_ac      T1  2922       7.580526808
+3  external_ac      T1  2922      15.161979215
+4      granule      T1  2922       0.000000000
+5     external      T1  2922      15.161979215
+6      lab_RNA      T2  2922       0.008438438
+7       lab_ac      T2  2922       7.657776882
+8  external_ac      T2  2922      16.367599629
+9      granule      T2  2922       0.000000000
+10    external      T2  2922      16.367599629
+Saved measured RNA and improvements over the P12 model in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d03_partner_choices.R ecd0e8a9da6de3c03cf47cb34bc071f7751d3936cbe0cfeab416be719a798d6b
+    chrom center  same other focal partner   row distance_bp
+   <char>  <int> <int> <int> <int>   <int> <int>       <int>
+1:   chr1   1979  1975  1983    12      13     1       20000
+        same     other
+       <num>     <num>
+1: 0.9359239 0.9490605
+    chrom    arm   start        F_1        F_2        T_1       T_2
+   <char> <char>   <num>      <num>      <num>      <num>     <num>
+1:   chr1  focal 9895000  1.1640592  0.9429817 -1.1824951 -1.375122
+2:   chr1   same 9875000 -0.7163919 -0.7422705 -0.9502602 -2.666958
+3:   chr1  other 9915000 -0.6708061 -1.2473929 -1.1553345 -2.218376
+  range0   range1   range2   range3   range4   range5    other all_four 
+   15894    15061    44601    75795    47369   112524    75556    14300 
+   target  rows genes assignment  rho_same rho_other   rho_gap    closer
+   <char> <int> <int>     <char>     <num>     <num>     <num>     <num>
+1:      F 75556  1938      first 0.4574801 0.2213137 0.2361664 0.5411578
+2:      F 75556  1938     second 0.4642569 0.2215594 0.2426976 0.5449172
+3:      F 75556  1938     pooled 0.4608685 0.2214366 0.2394320 0.5430375
+   percent_closer
+            <num>
+1:       54.11578
+2:       54.49172
+3:       54.30375
+      group target  rows genes assignment   rho_same  rho_other     rho_gap
+     <char> <char> <int> <int>     <char>      <num>      <num>       <num>
+1:    other      F 75556  1938     pooled 0.46086855 0.22143657  0.23943198
+2:    other      T 75556  1938     pooled 0.06807957 0.08503901 -0.01695943
+3: all_four      F 14300   449     pooled 0.38218524 0.21880613  0.16337911
+4: all_four      T 14300   449     pooled 0.02648688 0.16199741 -0.13551053
+      closer percent_closer
+       <num>          <num>
+1: 0.5430375       54.30375
+2: 0.4848449       48.48449
+3: 0.5325955       53.25955
+4: 0.4743296       47.43296
+      favored  target    estimate       lower      upper
+       <char>  <char>       <num>       <num>      <num>
+1: difference       F  0.06377469 -0.03636851 0.16391789
+2: difference       T  0.20722637  0.06146940 0.35298335
+3: difference FminusT -0.14345168 -0.33198813 0.04508477
+Saved P13 preference groups and the stricter assignments in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d04_reference_adjustment.R ada893d231e23f1641fa9ba25beaedb6ad8f9b6d8e71a179190cd830e714d432
+   complete  rows genes
+     <lgcl> <int> <int>
+1:     TRUE 28169   592
+2:    FALSE  2786   153
+    chrom center  same other focal partner   row distance_bp center_measured
+   <char>  <int> <int> <int> <int>   <int> <int>       <int>          <lgcl>
+1:   chr1  33227 33231 33223   479    1057   222       20000           FALSE
+2:   chr1  33228 33232 33224   479    1057   223       20000           FALSE
+3:   chr1  33227 33232 33222   479    1057   565       25000           FALSE
+4:   chr1  27087 27096 27078   962     961  2328       45000           FALSE
+5:   chr1  32605 32615 32595  1042    1041  2947       50000            TRUE
+6:   chr1  35588 35577 35599   553     554  3554       55000           FALSE
+   same_measured other_measured complete
+          <lgcl>         <lgcl>   <lgcl>
+1:         FALSE           TRUE    FALSE
+2:         FALSE           TRUE    FALSE
+3:         FALSE           TRUE    FALSE
+4:         FALSE           TRUE    FALSE
+5:          TRUE          FALSE    FALSE
+6:         FALSE           TRUE    FALSE
+$P12
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"        
+
+$granule
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "P7_gc"        "P14_gc"      
+[16] "adult_gc"     "P7_gc2"       "P14_gc2"      "adult_gc2"   
+
+$acetyl
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "ac10"         "ac14"        
+[16] "ac20"         "ac102"        "ac142"        "ac202"       
+
+$external
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "P7_gc"        "P14_gc"      
+[16] "adult_gc"     "P7_other"     "P14_other"    "adult_other"  "ac10"        
+[21] "ac14"         "ac20"         "P7_gc2"       "P14_gc2"      "adult_gc2"   
+[26] "P7_other2"    "P14_other2"   "adult_other2" "ac102"        "ac142"       
+[31] "ac202"       
+
+    value        lo        hi 
+0.2059180 0.1307013 0.2811346 
+           model target  rows genes      value           lo         hi
+          <char> <char> <int> <int>      <num>        <num>      <num>
+1:           raw    F-T 28169   592 0.31976921  0.221575646 0.41796277
+2:           P12    F-T 28169   592 0.24535721  0.151708161 0.33900625
+3:       granule    F-T 28169   592 0.10585116  0.009422547 0.20227978
+4:        acetyl    F-T 28169   592 0.11494637  0.047812689 0.18208005
+5:      external    F-T 28169   592 0.03650205 -0.018551964 0.09155607
+6: external_only    F-T 28169   592 0.05790741  0.007853036 0.10796178
+Saved the common-reference comparison in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d05_distant_contacts.R 685cf749897f8002ad210bd59f9148fff61bd8fdc37380e4450172c2361e7f11
+    chrom     start       end adult_me3_ctrl_all_1 adult_me3_ctrl_all_2
+   <char>     <int>     <int>                <num>                <num>
+1:   chr2 118700000 118725000             11.53734             13.43870
+2:  chr13  72700000  72725000             16.93382             13.45222
+3:  chr18   4750000   4775000             15.32660             15.66558
+   adult_me3_ctrl_all_3 adult_me3_ctrl_all_4 percentile eligible_bins
+                  <num>                <num>      <num>         <int>
+1:             16.01882             16.71872  0.4994541         86094
+2:             13.64262             12.73266  0.4982926         86094
+3:             13.51278             12.48962  0.4971310         86094
+430 selected among 86094 eligible windows
+        band     N
+      <char> <int>
+1:      long  4822
+2:     trans 86751
+3: too close   174
+4:    middle   210
+5:     short   278
+          sample   band  chr_a  chr_b   scheme  panel  observed  uniform
+          <char> <char> <char> <char>   <char> <char>     <num>    <num>
+1: adult_ctrl_M1  trans  chr10  chr11 balanced    hub  8.997287 5.916986
+2: adult_ctrl_M1  trans  chr10  chr12 balanced    hub 14.345520 8.735629
+3: adult_ctrl_M1  trans  chr10  chr13 balanced    hub 24.636287 9.205768
+   conditional n_pairs universe_observed universe_n_pairs
+         <num>   <int>             <num>            <int>
+1:    4.791251     522          231047.1         20383109
+2:    7.518654     754          217235.3         18750271
+3:    8.920161     812          225915.5         19927009
+    control   mutant       pct    pct_lo   pct_hi two_sided_fraction separated
+      <num>    <num>     <num>     <num>    <num>              <num>    <lgcl>
+1: 4.350568 3.362487 -22.71154 -39.00542 -2.06496                0.1      TRUE
+   controls mutants
+      <int>   <int>
+1:        3       3
+   comparison   band  control   mutant       pct    pct_lo     pct_hi
+       <char> <char>    <num>    <num>     <num>     <num>      <num>
+1:      adult   long 2.399439 1.829608 -23.74848 -30.47281 -16.373809
+2:      adult  trans 2.568002 1.924178 -25.07101 -33.07764 -16.106457
+3:        P13   long 5.233320 4.153035 -20.64244 -33.02465  -5.971025
+4:        P13  trans 4.350568 3.362487 -22.71154 -39.00542  -2.064960
+   two_sided_fraction separated controls mutants
+                <num>    <lgcl>    <int>   <int>
+1:                0.1      TRUE        3       3
+2:                0.1      TRUE        3       3
+3:                0.1      TRUE        3       3
+4:                0.1      TRUE        3       3
+Saved the window screen, all pair opportunities and library comparisons in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d06_nearby_loops.R 0804c5ed1cfe397ae949da92d92e33b2f63e029cbdccdda588533ed7d0f31947
+      loop_id  chrom    start1    start2   near   gain
+       <char> <char>     <int>     <int> <lgcl> <lgcl>
+1:  loop_2354  chr11  33730000  33845000   TRUE   TRUE
+2:  loop_4540  chr13  72635000  72735000   TRUE   TRUE
+3:  loop_5777  chr15  73830000  73995000   TRUE   TRUE
+4: loop_22663   chr4 111490000 111620000   TRUE   TRUE
+5: loop_23537   chr6  51170000  52000000   TRUE  FALSE
+6: loop_26933  chr11  33725000  33825000   TRUE   TRUE
+7: loop_32628   chr2 159050000 159275000   TRUE   TRUE
+8: loop_32883   chr3  30500000  66950000  FALSE  FALSE
+9: loop_34222   chr4 111475000 111625000   TRUE   TRUE
+   version eligible stronger both_top both_stronger short_gains both_given_gain
+    <char>    <int>    <int>    <int>         <int>       <int>           <num>
+1:     lab      463      231        9             7           7      0.03030303
+2:     bed      463      231        9             7           7      0.03030303
+   gain_given_both
+             <num>
+1:       0.7777778
+2:       0.7777778
+   version pairs native
+    <char> <int>  <int>
+1:     lab   437    478
+2:     bed   439    480
+   version  chrom  left right native_loops       ids
+    <char> <char> <int> <int>        <int>    <char>
+1:     bed  chr14  4178  4192            1 loop_7296
+2:     bed   chr1  5356  5361            1 loop_9281
+   version     metric pairs delta_log2       pct     pct_lo   pct_hi
+    <char>     <char> <int>      <num>     <num>      <num>    <num>
+1:     lab enrichment   437 0.20765110 15.480647  9.0233395 22.32041
+2:     lab    margins   437 0.13690461  9.954345  7.8585229 12.09089
+3:     lab preference   437 0.07074648  5.025997 -0.2540502 10.58554
+4:     bed enrichment   439 0.20696843 15.426016  9.0196101 22.20889
+5:     bed    margins   439 0.13616834  9.898244  7.7928060 12.04481
+6:     bed preference   439 0.07080010  5.029900 -0.2629924 10.60368
+Saved the two denominators and both sets of nominated short pairs in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d07_DNA_coverage.R 293759ae93851951b9d844ed84fb2c1aa8b027d3ffcf97e24babffe7cc1c74dd
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom     start       end exact_n         reason
+1 chr19  37425000  37450000       0 no common CpGs
+2  chr1 167675000 167700000     418  regional mask
+3  chr4  99650000  99675000       0 no common CpGs
+  chrom     start       end start_excluded end_excluded
+1  chr1 167675000 167700000      167685492    167685502
+       panel   field   n        mean  genome_lo  genome_hi     median positive
+1 multimodal adult_T 427  0.09211261 -0.3530968  0.5373220 -0.1553199      194
+2 multimodal adult_H 427  0.91438968  0.5818372  1.2469422  0.3985709      329
+3 multimodal adult_M 427 -0.82671819 -1.0305785 -0.6228578 -0.7483248       88
+4   coverage adult_T 428  0.09015378 -0.3562120  0.5365196 -0.1558317      194
+5   coverage adult_H 428  0.91309824  0.5805909  1.2456056  0.3933830      330
+6   coverage adult_M 428 -0.82745419 -1.0319775 -0.6229309 -0.7490286       88
+Saved the support audit and both group averages in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d08_loop_and_bias_revisions.R ce949376f4a6a9caab597f43573d38829e65f1f617adf307a8e24e0d392ff710
+   resolution same_as_old     N
+        <int>      <lgcl> <int>
+1:       5000       FALSE  9694
+2:       5000        TRUE  7800
+3:      10000        TRUE  6952
+4:      10000       FALSE  1333
+5:      25000        TRUE 13565
+     chr1    start1    start2 resolution     old_q historical
+   <char>     <int>     <int>      <int>     <num>     <lgcl>
+1:   chr8 110885000 110930000       5000 0.1654742      FALSE
+2:   chr8 110880000 110930000      10000 0.1309323       TRUE
+         id    age  group   chr1     mid1   chr2      mid2 contactCount     q
+     <char> <char> <char> <char>    <int> <char>     <int>        <int> <num>
+1: P13_ctrl    P13   ctrl  chr11 96350000  chr15 102950000          229     0
+      bias1    bias2    pixels     depth  probability expected p_value direct
+      <num>    <num>     <int>     <int>        <num>    <num>   <num>  <num>
+1: 1.179332 1.061306 170237424 392611788 7.352274e-09 2.886589       0      0
+       log_p
+       <num>
+1: -779.0752
+      age  group pairs trans_after_mask nonzero_pixels underflow  min_log_p
+   <char> <char> <int>            <int>          <int>     <int>      <num>
+1:  adult   ctrl   441        206490074      115304436         0 -129.09175
+2:  adult    mut   260        206296838      114248918         0  -54.46482
+3:    P13   ctrl  4438        392611788      170237424         1 -779.07521
+4:    P13    mut  3049        392911323      168753244         1 -764.67962
+Saved representative loops and trans probabilities in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d09_prevalence.R 203b6c82fe24892d6fa1aea5aa09518116179456cbbfffedd8cc3d089c9edde6
+     geometry  chrom    start      end     up   down source_row excluded   in_A
+       <char> <char>    <num>    <num> <lgcl> <lgcl>      <int>   <lgcl> <lgcl>
+1: annotation   chr6 51851479 51851880   TRUE  FALSE          2    FALSE   TRUE
+2:       full   chr6 51839734 51855094   TRUE  FALSE          2    FALSE   TRUE
+3:       live   chr6 51839735 51855094   TRUE  FALSE          2    FALSE   TRUE
+     geometry     n   n_A other_n other_A gain_percent other_percent     log2OR
+       <char> <int> <int>   <int>   <int>        <num>         <num>      <num>
+1: annotation 16412 12544   24230   19969     76.43188      82.41436 -0.5311562
+2:       full 16411 12579   24221   20010     76.64981      82.61426 -0.5336343
+3:       live 16412 12579   24225   20010     76.64514      82.60062 -0.5326411
+Key: <stage>
+    stage cells reversed later
+   <char> <int>    <int> <int>
+1:    P12    24        0     0
+2:  adult    48        0     0
+Saved compartment frequencies and the geometry comparison in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d10_summit_and_peak.R 821a19e63618adebef5759164e3c072255e87fadbc442e83be76536598e3ed64
+   source_row  chrom    start      end Peak_Start Peak_End summit_bp full_bp
+        <int> <char>    <num>    <num>      <num>    <num>     <num>   <num>
+1:      37460   chr2 92486012 92486799   92486364 92488977       788    2614
+2:      41244   chr2 92486012 92486799   92486158 92486253       788      96
+   tested at_401 median_full
+    <int>  <int>       <num>
+1:  40852  40850        2337
+     geometry     n  hits other_n other_hits      log2OR     chr_lo    chr_hi
+       <char> <int> <int>   <int>      <int>       <num>      <num>     <num>
+1: annotation  5003   520   35639       4059 -0.14699527 -0.4146619 0.1206714
+2:       full  5002   592   35630       4375 -0.05946487 -0.3242500 0.2053202
+3:       live  5002   592   35635       4375 -0.05923410 -0.3240834 0.2056152
+annotation 24 tests
+full 24 tests
+live 24 tests
+Key: <geometry>
+     geometry     n  hits other_n other_hits      log2OR     chr_lo    chr_hi
+       <char> <int> <int>   <int>      <int>       <num>      <num>     <num>
+1: annotation  5003   520   35639       4059 -0.14699527 -0.4146619 0.1206714
+2:       full  5002   592   35630       4375 -0.05946487 -0.3242500 0.2053202
+3:       live  5002   592   35635       4375 -0.05923410 -0.3240834 0.2056152
+          adj  exact_adj passes
+        <num>      <num> <lgcl>
+1: 0.04568755 0.04534646   TRUE
+2: 0.45915674 0.45916768  FALSE
+3: 0.46155194 0.46143155  FALSE
+Key: <mark, query, target>
+     mark       query   target OR_log_annotation  OR_log_full  OR_log_live
+   <char>      <char>   <char>             <num>        <num>        <num>
+1: K119ub K119ub_down loops_up       -0.14699527 -0.059464869 -0.059234096
+2: K119ub   K119ub_up loops_up        0.04852539 -0.006964364 -0.006793005
+   adj_annotation  adj_full  adj_live sign_changed call_changed
+            <num>     <num>     <num>       <lgcl>       <lgcl>
+1:     0.04568755 0.4591567 0.4615519        FALSE         TRUE
+2:     0.30083670 0.8864581 0.8894721         TRUE        FALSE
+   later_call_changed
+               <lgcl>
+1:              FALSE
+2:              FALSE
+Saved peak widths, chromosome intervals and all label tests in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d11_detection.R 93fc46852682c64727ae1a7229f5e6f8535f911a3e0c7948c7c1166506e8fca2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+550 selected pairs, 488 with control RING1B at both ends
+   chr1      mid1  chr2     mid2    oe_wt     oe_ko count_wt count_ko control
+1 chr15 103050000 chr19 45250000 21.48052  9.422407       59       21    TRUE
+2 chr15 102950000 chr19 45250000 18.62203  7.623523       47       16    TRUE
+3 chr14  63250000 chr19 45250000 29.07351 14.295456       47       21    TRUE
+4 chr15 102950000 chr19 43650000 15.85172  9.231106       44       21    TRUE
+5 chr15 103050000 chr19 44750000 16.43910 11.350598       43       24    TRUE
+6 chr11  96250000 chr19 45250000 17.21986  4.505732       42        9    TRUE
+  mutant    selection     change weaker     colour
+1   TRUE         both -1.1888614   TRUE -1.1888614
+2   TRUE         both -1.2884806   TRUE -1.2884806
+3   TRUE         both -1.0241488   TRUE -1.0241488
+4   TRUE         both -0.7800640   TRUE -0.7800640
+5   TRUE         both -0.5343627   TRUE -0.5343627
+6  FALSE control_only -1.9342401   TRUE -1.9342401
+# A tibble: 4 × 8
+  selection     n weaker stronger fraction_weaker percent median log2_ratio_sums
+  <chr>     <int>  <int>    <int>           <dbl>   <dbl>  <dbl>           <dbl>
+1 both        132     78       54           0.591    59.1 -0.187          -0.214
+2 control_…   267    266        1           0.996    99.6 -1.06           -1.07 
+3 mutant_o…    89      0       89           0         0    0.839           0.878
+4 all         488    344      144           0.705    70.5 -0.582          -0.424
+# A tibble: 10 × 7
+   policy     pairs weaker percent selected_by_control_…¹ selected_by_mutant_o…²
+   <chr>      <int>  <int>   <dbl>                  <int>                  <int>
+ 1 actual_gr…   507    357    70.4                    279                     96
+ 2 installed    488    344    70.5                    267                     89
+ 3 plus_spli…   567    420    74.1                    344                     79
+ 4 q_corr_all   416    315    75.7                    259                     55
+ 5 q_corr_in…   429    322    75.1                    267                     57
+ 6 q_corr_on…   424    319    75.2                    266                     55
+ 7 q_file       484    369    76.2                    305                     61
+ 8 single       508    357    70.3                    279                     97
+ 9 trans_only   376    270    71.8                    214                     67
+10 unordered    508    357    70.3                    279                     97
+# ℹ abbreviated names: ¹​selected_by_control_only, ²​selected_by_mutant_only
+# ℹ 1 more variable: shared <int>
+Saved pair identities and detection groups in 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d12_meeting_values.R 120a2ca621f0ddfbe57d367361243c089039dbd97603dbfedb21599b99cc7822
+        topic           quantity         value
+10    partner               rows  7.555600e+04
+11    partner              genes  1.938000e+03
+12    partner             F_same  4.608685e-01
+13    partner            F_other  2.214366e-01
+14    partner             T_same  6.807957e-02
+15    partner            T_other  8.503901e-02
+16    partner     threshold_fold  1.500000e+00
+17    partner        strict_rows  1.430000e+04
+18    partner       strict_genes  4.490000e+02
+19    partner           strict_F  1.633791e-01
+20    partner           strict_T -1.355105e-01
+21    partner     strict_percent  5.325955e+01
+22 references              genes  5.920000e+02
+23 references                raw  3.197692e-01
+24 references                P12  2.453572e-01
+25 references            granule  1.058512e-01
+26 references             acetyl  1.149464e-01
+27 references           external  3.650205e-02
+28 references      external_only  5.790741e-02
+29 references              lower -1.855196e-02
+30 references              upper  9.155607e-02
+31   distance            windows  4.300000e+02
+32   distance           all_bins  8.609400e+04
+33   distance                 kb  2.500000e+01
+34   distance     screen_percent  5.000000e-01
+35   distance         minimum_Mb  3.000000e+00
+36   distance  minimum_two_sided  1.000000e-01
+49       near      both_stronger  7.000000e+00
+50       near           stronger  2.310000e+02
+51       near           both_top  9.000000e+00
+52       near          P13_pairs  4.370000e+02
+53       near enrichment_percent  1.548065e+01
+54       near preference_percent  5.025997e+00
+55       near              lower -2.540502e-01
+56       near              upper  1.058554e+01
+57       near        DNA_windows  4.270000e+02
+58       near             points  9.211261e-02
+59       near          DNA_lower -3.530968e-01
+60       near          DNA_upper  5.373220e-01
+97 explicitly labeled estimates and settings saved under 97_contact_discussion/tables 
+Rscript 97_contact_discussion/section_97d13_midpoint_pairs.R f76420db6247e1ee758af6791c1008770a021196f0bb7730a65ecae0fb64de21
+   eligible     N
+     <lgcl> <int>
+1:     TRUE  1690
+2:    FALSE     1
+403 candidate gains and 395 candidate losses
+   eligible selected     N
+     <lgcl>   <lgcl> <int>
+1:    FALSE    FALSE  9004
+2:     TRUE     TRUE   213
+3:     TRUE    FALSE   602
+     form  chrom gain_idx loss_idx  distance   max_gap eligible selected
+   <char> <char>    <int>    <int>     <num>     <num>   <lgcl>   <lgcl>
+1:    mid   chr1        7       11 0.3839069 0.3267900     TRUE     TRUE
+2:    mid   chr1        7       20 0.4371252 0.3542669     TRUE    FALSE
+3:    mid   chr1        7      140 0.5737814 0.4102299     TRUE    FALSE
+4:    mid   chr1        7       70 0.6266136 0.5134290    FALSE    FALSE
+5:    mid   chr1        7       22 0.6406515 0.5377617    FALSE    FALSE
+6:    mid   chr1        7       12 0.6539041 0.5302712    FALSE    FALSE
+     idx  chrom   center    logCpG  localCpG    score    change  residual
+   <int> <char>    <int>     <num>     <num>    <num>     <num>     <num>
+1:     7   chr1  7000000 -5.128912 0.0059396 14659.03  457.3264  1.256215
+2:    11   chr1 11000000 -5.172390 0.0067002 14212.22 -400.2449 -1.859503
+     gain   lose assigned midpoint n_common
+   <lgcl> <lgcl>   <lgcl>    <num>    <int>
+1:   TRUE  FALSE     TRUE 7329.513     5427
+2:  FALSE   TRUE     TRUE 7106.111     5124
+    assay                      track column    age genotype  pair     gain
+   <char>                     <char>  <int> <char>   <char> <int>    <num>
+1:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     1 3.739009
+2:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     2 4.173025
+3:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     3 4.911100
+4:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     4 4.267506
+       loss separation
+      <num>      <num>
+1: 3.960265 -0.2212568
+2: 2.762871  1.4101539
+3: 5.679023 -0.7679231
+4: 1.456578  2.8109283
+       assay    age genotype libraries  separation
+      <char> <char>   <char>     <int>       <num>
+ 1:       pc    P13  control         3 -0.11938586
+ 2:       pc    P13   mutant         3 -0.25348858
+ 3:       pc  adult  control         3  0.62842527
+ 4:       pc  adult   mutant         3  0.54605243
+ 5: u10_near    P13  control         3  0.25979522
+ 6: u10_near    P13   mutant         3  0.30684912
+ 7: u10_near  adult  control         3 -0.09117412
+ 8: u10_near  adult   mutant         3  0.03526242
+ 9:      hmc    P12  control         4 -0.09708483
+10:      hmc    P12   mutant         4 -0.17038506
+11:      hmc  adult  control         4  2.36642718
+12:      hmc  adult   mutant         4  1.59056914
+13:       mc    P12  control         4 -1.35884743
+14:       mc    P12   mutant         4 -1.38631142
+15:       mc  adult  control         4 -4.22495403
+16:       mc  adult   mutant         4 -3.21118949
+213 pairs, 148 library readouts saved under 97_contact_discussion/tables/early 
+Rscript 97_contact_discussion/section_97d14_fieller_intervals.R a72e81692d908b504a0d8c192a48b261b8fcd7acfcf9c2bb60af4ce1e95dcbd4
+    version  assay    age genotype     n separation     variance
+     <char> <char> <char>   <char> <int>      <num>        <num>
+1: reported     mc    P12  control     4  -1.358847 4.458014e-05
+2: reported     mc    P12   mutant     4  -1.386311 3.125352e-04
+3: reported     mc  adult  control     4  -4.224954 1.752508e-03
+4: reported     mc  adult   mutant     4  -3.211189 7.350679e-04
+      change     variance 
+-2.866106603  0.001797089 
+      change     variance 
+-1.824878068  0.001047603 
+         assay       age_c        age_m     ratio     lib_lo    lib_hi
+        <char>       <num>        <num>     <num>      <num>     <num>
+ 1:         pc   0.7478111   0.79954101 1.0691751  0.9437294 1.1991479
+ 2:   u10_near  -0.3509693  -0.27158670 0.7738189  0.6193925 0.9507974
+ 3:        hmc   2.4635120   1.76095419 0.7148145  0.6798981 0.7526406
+ 4:         mc  -2.8661066  -1.82487807 0.6367098  0.5775697 0.7007280
+ 5:    transAB   1.0659525   1.03662926 0.9724910  0.7500409 1.3080859
+ 6:  raw_color 568.2345777 573.60586573 1.0094526  0.7299117 1.4318880
+ 7:  u10_trans  -0.5332197  -0.49632272 0.9308034  0.7913568 1.0741219
+ 8: trans_near   0.1822504   0.22473602 1.2331170  0.9506054 1.5666234
+ 9:      share  -6.0725035  -4.93950316 0.8134212  0.6530409 0.9812427
+10:   fraction   3.2346210   2.28825322 0.7074255  0.6717853 0.7459021
+11:      total  -0.4025946  -0.06392388 0.1587798 -0.1004907 0.4334918
+                      label               unit control_text mutant_text
+                     <char>             <char>       <char>      <char>
+1:     Hi-C compartment PC1          PC1 units       +0.748      +0.800
+2: Long vs. nearer contacts log2 contact ratio       -0.351      -0.272
+3:                    5hmCG  percentage points       +2.464      +1.761
+4:                     5mCG  percentage points       -2.866      -1.825
+   ratio_text  interval_text
+       <char>         <char>
+1:       1.07 0.944 to 1.199
+2:       0.77 0.619 to 0.951
+3:       0.71 0.680 to 0.753
+4:       0.64 0.578 to 0.701
+Saved sample means and Fieller limits for both numerical paths in 97_contact_discussion/tables/early 
+Rscript 97_contact_discussion/section_97d15_early_figure.R 1d22805189c8a0f85c2b303674033191e3597d4dbcf791b6a91f878e6b283c05
+                     label               unit control_text mutant_text
+1     Hi-C compartment PC1          PC1 units       +0.748      +0.800
+2 Long vs. nearer contacts log2 contact ratio       -0.351      -0.272
+3                    5hmCG  percentage points       +2.464      +1.761
+4                     5mCG  percentage points       -2.866      -1.825
+   interval_text
+1 0.944 to 1.199
+2 0.619 to 0.951
+3 0.680 to 0.753
+4 0.578 to 0.701
+     assay                    label   y lower   x upper radius cap ratio
+1       pc     Hi-C compartment PC1  78   696 745   796      8   8  1.07
+2 u10_near Long vs. nearer contacts 124   569 630   699      8   8  0.77
+3      hmc                    5hmCG 181   593 606   621      8   8  0.71
+4       mc                     5mCG 227   553 576   601      8   8  0.64
+   colour
+1 #2e6b8a
+2 #2e6b8a
+3 #14776f
+4 #14776f
+Saved the standalone SVG in 97_contact_discussion/figures and all inputs under 97_contact_discussion/tables/early 
+52 matching products
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/contacts/replay_97d_connected.py"
+	User time (seconds): 53.63
+	System time (seconds): 3.52
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 476568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1720802
+	Voluntary context switches: 6098
+	Involuntary context switches: 232
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 230248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:55:56 UTC 2026

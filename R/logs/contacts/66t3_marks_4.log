@@ -1,0 +1,105 @@
+Sat Dec 26 17:12:23 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66t3_gene_marks.R
+1ffaaf48cc78556d62811d866cf472bf41422552b1e3743340770ad1eb923c50  66_noncg/section_66t3_gene_marks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        dmr_status     N
+            <char> <int>
+1:         Not DMR  7027
+2:     mC DMR only  2404
+3:    hmC DMR only  3113
+4: Both mC+hmC DMR  8371
+  66 genes were dropped because they have exons located on both strands
+  of the same reference sequence or on more than one reference sequence,
+  so cannot be represented by a single genomic range.
+  Use 'single.strand.genes.only=FALSE' to get all the genes in a
+  GRangesList object, or use suppressMessages() to suppress this message.
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_JH584304, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chr4_GL456216_random, chrUn_JH584304, chrX_GL456233_random
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+'select()' returned 1:many mapping between keys and columns
+atac 40 summits with revised symbols
+atac 75867 summits, 209 missing coordinates, 75658 assigned rows, 17853 named genes
+'select()' returned 1:many mapping between keys and columns
+k27ac 7 summits with revised symbols
+k27ac 25669 summits, 3 missing coordinates, 25663 assigned rows, 10065 named genes
+'select()' returned 1:many mapping between keys and columns
+k27me3 23 summits with revised symbols
+k27me3 18324 summits, 3 missing coordinates, 18321 assigned rows, 5340 named genes
+'select()' returned 1:many mapping between keys and columns
+k119ub 18 summits with revised symbols
+k119ub 41392 summits, 21 missing coordinates, 41371 assigned rows, 10907 named genes
+     gene    chr    start      end   mc_ctrl    mc_mut     mc_diff         mc_q
+   <char> <char>    <int>    <int>     <num>     <num>       <num>        <num>
+1:  Grip2   chr6 91761508 91827249 0.7330031 0.7093727 -0.02363035 1.297367e-11
+   mc_sig  hmc_ctrl   hmc_mut   hmc_diff        hmc_q hmc_sig total_ctrl
+   <lgcl>     <num>     <num>      <num>        <num>  <lgcl>      <num>
+1:   TRUE 0.1541838 0.1870081 0.03282427 1.175666e-29    TRUE  0.8871868
+   total_mut ratio_ctrl ratio_mut delta_ratio eligible      dmr_status
+       <num>      <num>     <num>       <num>   <lgcl>          <char>
+1: 0.8963808  0.1737895 0.2086257  0.03483616     TRUE Both mC+hmC DMR
+      chromatin_state atac_fold     atac_fdr atac_n_peaks k27ac_fold
+               <char>     <num>        <num>        <int>      <num>
+1: Repressed_Promoter  1.112466 1.073685e-05            9  0.8678543
+      k27ac_fdr k27ac_n_peaks k27me3_fold  k27me3_fdr k27me3_n_peaks
+          <num>         <int>       <num>       <num>          <int>
+1: 0.0002663146             1  -0.5704313 0.001205156             14
+   k119ub_fold  k119ub_fdr k119ub_n_peaks
+         <num>       <num>          <int>
+1:  -0.3232988 0.006659764             11
+Saved 20915 eligible gene summaries and the contributing peaks under 66_noncg/tables/legacy86 
+	Command being timed: "Rscript 66_noncg/section_66t3_gene_marks.R"
+	User time (seconds): 53.17
+	System time (seconds): 1.14
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:54.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1779932
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 516830
+	Voluntary context switches: 60
+	Involuntary context switches: 82
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 35152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:13:17 UTC 2026

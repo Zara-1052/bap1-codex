@@ -1,0 +1,81 @@
+Sun Dec 27 11:23:18 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36g1_regional_correlations.R
+84d4638b28ebf05f7681ba45101993dc9d78177ea374c5fbacdf02c2ad9e9fa1  36_architecture/section_36g1_regional_correlations.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+1690 joint regions, r = 0.6055756 
+     idx  chrom    center
+   <int> <char>     <int>
+1:   830   chr5 132000000
+   contrast      x        y     n    pearson   spearman
+     <char> <char>   <char> <int>      <num>      <num>
+1:    adult    hmc       pc  1690  0.6055756  0.5142862
+2:    adult    hmc  transAB  1690  0.5616278  0.4394130
+3:    adult    hmc u10_near  1690 -0.4897115 -0.4763162
+4:    adult    hmc RNA_gene  1359  0.3902687  0.2633907
+     assay     cov    estimate           lo          hi           r
+    <char>  <char>       <num>        <num>       <num>       <num>
+ 1:     pc     raw -0.03633030 -0.040918161 -0.03174244 -0.26204708
+ 2:     pc    base -0.03403699 -0.039735144 -0.02833884 -0.21531694
+ 3:     pc   adult -0.03695575 -0.050781859 -0.02312964 -0.14201355
+ 4:     pc     sym -0.03796542 -0.046544155 -0.02938668 -0.19534072
+ 5:     pc  hybrid -0.03793182 -0.044670390 -0.03119325 -0.19929878
+ 6:     pc diverse -0.03885167 -0.048674446 -0.02902890 -0.15770620
+ 7:    hmc     raw -0.19350118 -0.208324952 -0.17867740 -0.23394149
+ 8:    hmc    base -0.31267384 -0.343977097 -0.28137058 -0.35659065
+ 9:    hmc   adult -0.17263372 -0.190403789 -0.15486364 -0.12556135
+10:    hmc     sym -0.24510459 -0.265537145 -0.22467204 -0.23597643
+11:    hmc  hybrid -0.26015500 -0.283597407 -0.23671260 -0.25413155
+12:    hmc diverse -0.23830340 -0.260926471 -0.21568034 -0.18090208
+13:     ub     raw  0.07050170  0.011240281  0.12976312  0.23501585
+14:     ub    base  0.06231517  0.036733102  0.08789724  0.19879565
+15:     ub   adult -0.01784084 -0.048778559  0.01309688 -0.03534448
+16:     ub     sym  0.02708065  0.002993976  0.05116733  0.07235654
+17:     ub  hybrid  0.04067826  0.018222381  0.06313414  0.10945042
+18:     ub diverse  0.01707387 -0.006711118  0.04085886  0.03532973
+Saved 1486 correlations and 564 identity tests in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36g1_regional_correlations.R"
+	User time (seconds): 12.02
+	System time (seconds): 0.68
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 508700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 323592
+	Voluntary context switches: 1889
+	Involuntary context switches: 84
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 26056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:23:31 UTC 2026

@@ -1,0 +1,700 @@
+Sat Dec 26 14:08:42 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export HIC_25_START=10 HIC_25_WORKERS=3;  Rscript 37_nuclear/section_37c_coarsen.R
+eb83ba550a5ce470a978ee3ccd3a91905e7202624d42520164686d8f6da36266  37_nuclear/section_37c_coarsen.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+hictk-v2.2.0-bioconda
+       age  sample     total                                       path
+    <char>  <char>     <int>                                     <char>
+ 1:  adult ctrl_M1 385458608 37_nuclear/tables/lab25/adult_ctrl_M1.cool
+ 2:    P13 ctrl_M1 580485689   37_nuclear/tables/lab25/P13_ctrl_M1.cool
+ 3:  adult ctrl_M2 551539568 37_nuclear/tables/lab25/adult_ctrl_M2.cool
+ 4:    P13 ctrl_M2 554939573   37_nuclear/tables/lab25/P13_ctrl_M2.cool
+ 5:  adult ctrl_M3 527385372 37_nuclear/tables/lab25/adult_ctrl_M3.cool
+ 6:    P13 ctrl_M3 595787200   37_nuclear/tables/lab25/P13_ctrl_M3.cool
+ 7:  adult  mut_M1 467747187  37_nuclear/tables/lab25/adult_mut_M1.cool
+ 8:    P13  mut_M1 601029558    37_nuclear/tables/lab25/P13_mut_M1.cool
+ 9:  adult  mut_M2 474490023  37_nuclear/tables/lab25/adult_mut_M2.cool
+10:    P13  mut_M2 602054134    37_nuclear/tables/lab25/P13_mut_M2.cool
+11:  adult  mut_M3 417513506  37_nuclear/tables/lab25/adult_mut_M3.cool
+12:    P13  mut_M3 611121345    37_nuclear/tables/lab25/P13_mut_M3.cool
+1 adult ctrl_M1 completed earlier 
+2 P13 ctrl_M1 completed earlier 
+3 adult ctrl_M2 completed earlier 
+      age  sample                                                  source
+   <char>  <char>                                                  <char>
+1:  adult ctrl_M1 /data2/rs_256/hic/cool/adult_reps/ctrl_M1.5000.raw.cool
+   source_bytes                                       path     total      size
+          <num>                                     <char>     <num>     <num>
+1:    359845502 37_nuclear/tables/lab25/adult_ctrl_M1.cool 385458608 174836504
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: cf1838ee96994b44ce30fb359e177c87625ec90b2bdea3b8be34ba74901f5c7f 140622116
+   visible
+     <int>
+1:  101774
+4 P13 ctrl_M2 completed earlier 
+      age  sample                                                  source
+   <char>  <char>                                                  <char>
+1:  adult ctrl_M2 /data2/rs_256/hic/cool/adult_reps/ctrl_M2.5000.raw.cool
+   source_bytes                                       path     total      size
+          <num>                                     <char>     <num>     <num>
+1:    520296292 37_nuclear/tables/lab25/adult_ctrl_M2.cool 551539568 241232869
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: dfbeae7ceff7d6749107fef93504b43c06e4257bd5d0f7df6f27c65b59f4ac22 199949608
+   visible
+     <int>
+1:  102031
+6 P13 ctrl_M3 completed earlier 
+      age  sample                                                   source
+   <char>  <char>                                                   <char>
+1:    P13 ctrl_M1 /data2/rs_256/hic/cool/P13/reps/ctrl_M1_merged.5000.cool
+   source_bytes                                     path     total      size
+          <num>                                   <char>     <num>     <num>
+1:    532605666 37_nuclear/tables/lab25/P13_ctrl_M1.cool 580485689 277451275
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: 95522802790cc677a4d0718ef7d23fe5cfecd4bd60b608e8c9a05291e42c6f74 216015691
+   visible
+     <int>
+1:   99068
+5 adult ctrl_M3 completed earlier 
+      age  sample                                                   source
+   <char>  <char>                                                   <char>
+1:    P13 ctrl_M2 /data2/rs_256/hic/cool/P13/reps/ctrl_M2_merged.5000.cool
+   source_bytes                                     path     total      size
+          <num>                                   <char>     <num>     <num>
+1:    529363554 37_nuclear/tables/lab25/P13_ctrl_M2.cool 554939573 280723361
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: f22bf657e002a45fcee15a9890e5633ca377633bb196f7f70208dfce8a469395 218334602
+   visible
+     <int>
+1:  100279
+7 adult mut_M1 completed earlier 
+      age  sample                                                  source
+   <char>  <char>                                                  <char>
+1:  adult ctrl_M3 /data2/rs_256/hic/cool/adult_reps/ctrl_M3.5000.raw.cool
+   source_bytes                                       path     total      size
+          <num>                                     <char>     <num>     <num>
+1:    481611030 37_nuclear/tables/lab25/adult_ctrl_M3.cool 527385372 225325901
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: 0b1cf97d7513eff3283949e4208b6376a36868f75a4c549b56beae1b253675c7 185490748
+   visible
+     <int>
+1:  102021
+8 P13 mut_M1 completed earlier 
+      age  sample                                                   source
+   <char>  <char>                                                   <char>
+1:    P13 ctrl_M3 /data2/rs_256/hic/cool/P13/reps/ctrl_M3_merged.5000.cool
+   source_bytes                                     path     total      size
+          <num>                                   <char>     <num>     <num>
+1:    583333918 37_nuclear/tables/lab25/P13_ctrl_M3.cool 595787200 308912670
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: e1bfe18e84b23337ac602f99ee922595f28eb61e77763f7f7464564e4da3a492 242223020
+   visible
+     <int>
+1:  100413
+9 adult mut_M2 completed earlier 
+      age sample                                                 source
+   <char> <char>                                                 <char>
+1:  adult mut_M1 /data2/rs_256/hic/cool/adult_reps/mut_M1.5000.raw.cool
+   source_bytes                                      path     total      size
+          <num>                                    <char>     <num>     <num>
+1:    434766740 37_nuclear/tables/lab25/adult_mut_M1.cool 467747187 205976067
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: 7c6c665353f32f0c1e300e405f782220eca3b072c0b85e2c122d5406dd2004ca 168267751
+   visible
+     <int>
+1:  101353
+10 P13 mut_M2 regenerating 
+/home/ubuntu/miniconda3/envs/hictk/bin/hictk zoomify /data2/bap1-r/work/contacts/Rtmpvn27mt/input_76.cool /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M2.cool --resolutions 25000 --no-copy-base-resolution --tmpdir /data2/bap1-r/work/contacts/Rtmpvn27mt 
+[2026-12-26 14:08:51.503] [info]: Running hictk v2.2.0-bioconda
+[2026-12-26 14:08:51.519] [info]: coarsening cooler at /data2/bap1-r/work/contacts/Rtmpvn27mt/input_76.cool once (5000 -> 25000)
+[2026-12-26 14:08:51.551] [info]: generating 25000 resolution from 5000 (5x)
+      age sample                                                 source
+   <char> <char>                                                 <char>
+1:  adult mut_M2 /data2/rs_256/hic/cool/adult_reps/mut_M2.5000.raw.cool
+   source_bytes                                      path     total      size
+          <num>                                    <char>     <num>     <num>
+1:    442026422 37_nuclear/tables/lab25/adult_mut_M2.cool 474490023 210309557
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: c9e2c61f01dd529c67810c35a7d9061553b6fecf0f3120c31d7c5ad2243387e0 171853894
+   visible
+     <int>
+1:  101925
+12 P13 mut_M3 regenerating 
+      age sample                                                  source
+   <char> <char>                                                  <char>
+1:    P13 mut_M1 /data2/rs_256/hic/cool/P13/reps/mut_M1_merged.5000.cool
+   source_bytes                                    path     total      size
+          <num>                                  <char>     <num>     <num>
+1:    565175303 37_nuclear/tables/lab25/P13_mut_M1.cool 601029558 299776572
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: e5cebcf906433cf8024edb723ad2b1ab272856067b700ab83239dcb24604dec9 233999548
+   visible
+     <int>
+1:  100185
+11 adult mut_M3 regenerating 
+[2026-12-26 14:08:52.971] [info]: [5000 -> 25000] processing chr10:24850000-24875000 at 2329236 pixels/s...
+/home/ubuntu/miniconda3/envs/hictk/bin/hictk zoomify /data2/bap1-r/work/contacts/Rtmpvn27mt/input_77.cool /data2/bap1-r/work/contacts/Rtmpvn27mt/adult_mut_M3.cool --resolutions 25000 --no-copy-base-resolution --tmpdir /data2/bap1-r/work/contacts/Rtmpvn27mt 
+[2026-12-26 14:08:54.419] [info]: Running hictk v2.2.0-bioconda
+[2026-12-26 14:08:54.427] [info]: coarsening cooler at /data2/bap1-r/work/contacts/Rtmpvn27mt/input_77.cool once (5000 -> 25000)
+[2026-12-26 14:08:54.459] [info]: generating 25000 resolution from 5000 (5x)
+/home/ubuntu/miniconda3/envs/hictk/bin/hictk zoomify /data2/bap1-r/work/contacts/Rtmpvn27mt/input_78.cool /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M3.cool --resolutions 25000 --no-copy-base-resolution --tmpdir /data2/bap1-r/work/contacts/Rtmpvn27mt 
+[2026-12-26 14:08:54.819] [info]: Running hictk v2.2.0-bioconda
+[2026-12-26 14:08:54.835] [info]: coarsening cooler at /data2/bap1-r/work/contacts/Rtmpvn27mt/input_78.cool once (5000 -> 25000)
+[2026-12-26 14:08:54.867] [info]: generating 25000 resolution from 5000 (5x)
+[2026-12-26 14:08:54.919] [info]: [5000 -> 25000] processing chr10:52100000-52125000 at 1694316 pixels/s...
+[2026-12-26 14:08:55.615] [info]: [5000 -> 25000] processing chr10:26075000-26100000 at 2179288 pixels/s...
+[2026-12-26 14:08:56.499] [info]: [5000 -> 25000] processing chr10:24275000-24300000 at 2241066 pixels/s...
+[2026-12-26 14:08:56.931] [info]: [5000 -> 25000] processing chr10:76700000-76725000 at 1642054 pixels/s...
+[2026-12-26 14:08:57.047] [info]: [5000 -> 25000] processing chr10:54675000-54700000 at 1759258 pixels/s...
+[2026-12-26 14:08:58.587] [info]: [5000 -> 25000] processing chr10:50200000-50225000 at 1749726 pixels/s...
+[2026-12-26 14:08:58.627] [info]: [5000 -> 25000] processing chr10:81475000-81500000 at 1597500 pixels/s...
+[2026-12-26 14:08:59.063] [info]: [5000 -> 25000] processing chr10:101400000-101425000 at 1549544 pixels/s...
+[2026-12-26 14:09:00.315] [info]: [5000 -> 25000] processing chr10:120150000-120175000 at 1491567 pixels/s...
+[2026-12-26 14:09:00.851] [info]: [5000 -> 25000] processing chr10:74600000-74625000 at 1615905 pixels/s...
+[2026-12-26 14:09:01.199] [info]: [5000 -> 25000] processing chr11:4400000-4425000 at 1545915 pixels/s...
+[2026-12-26 14:09:01.947] [info]: [5000 -> 25000] processing chr11:17975000-18000000 at 1543662 pixels/s...
+[2026-12-26 14:09:03.163] [info]: [5000 -> 25000] processing chr11:26075000-26100000 at 1678804 pixels/s...
+[2026-12-26 14:09:03.207] [info]: [5000 -> 25000] processing chr10:96375000-96400000 at 1550776 pixels/s...
+[2026-12-26 14:09:03.571] [info]: [5000 -> 25000] processing chr11:41950000-41975000 at 1551267 pixels/s...
+[2026-12-26 14:09:05.195] [info]: [5000 -> 25000] processing chr11:65275000-65300000 at 1555097 pixels/s...
+[2026-12-26 14:09:05.259] [info]: [5000 -> 25000] processing chr11:49700000-49725000 at 1575431 pixels/s...
+[2026-12-26 14:09:05.419] [info]: [5000 -> 25000] processing chr10:128325000-128350000 at 1654675 pixels/s...
+[2026-12-26 14:09:06.839] [info]: [5000 -> 25000] processing chr11:90400000-90425000 at 1531463 pixels/s...
+[2026-12-26 14:09:07.207] [info]: [5000 -> 25000] processing chr11:68900000-68925000 at 1693447 pixels/s...
+[2026-12-26 14:09:07.631] [info]: [5000 -> 25000] processing chr11:21300000-21325000 at 1651685 pixels/s...
+[2026-12-26 14:09:08.479] [info]: [5000 -> 25000] processing chr11:120625000-120650000 at 1537070 pixels/s...
+[2026-12-26 14:09:09.311] [info]: [5000 -> 25000] processing chr11:90150000-90175000 at 1568692 pixels/s...
+[2026-12-26 14:09:09.963] [info]: [5000 -> 25000] processing chr11:44025000-44050000 at 1566729 pixels/s...
+[2026-12-26 14:09:10.095] [info]: [5000 -> 25000] processing chr12:27375000-27400000 at 1558946 pixels/s...
+[2026-12-26 14:09:11.419] [info]: [5000 -> 25000] processing chr11:113775000-113800000 at 1566458 pixels/s...
+[2026-12-26 14:09:11.727] [info]: [5000 -> 25000] processing chr12:58450000-58475000 at 1544609 pixels/s...
+[2026-12-26 14:09:12.171] [info]: [5000 -> 25000] processing chr11:63000000-63025000 at 1656175 pixels/s...
+[2026-12-26 14:09:13.335] [info]: [5000 -> 25000] processing chr12:87350000-87375000 at 1564756 pixels/s...
+[2026-12-26 14:09:13.359] [info]: [5000 -> 25000] processing chr12:17250000-17275000 at 1703938 pixels/s...
+[2026-12-26 14:09:14.379] [info]: [5000 -> 25000] processing chr11:82575000-82600000 at 1657677 pixels/s...
+[2026-12-26 14:09:15.015] [info]: [5000 -> 25000] processing chr13:5850000-5875000 at 1502240 pixels/s...
+[2026-12-26 14:09:15.507] [info]: [5000 -> 25000] processing chr12:47100000-47125000 at 1537274 pixels/s...
+[2026-12-26 14:09:16.695] [info]: [5000 -> 25000] processing chr13:32625000-32650000 at 1498666 pixels/s...
+[2026-12-26 14:09:16.763] [info]: [5000 -> 25000] processing chr11:104450000-104475000 at 1533856 pixels/s...
+[2026-12-26 14:09:17.539] [info]: [5000 -> 25000] processing chr12:77550000-77575000 at 1622678 pixels/s...
+[2026-12-26 14:09:18.295] [info]: [5000 -> 25000] processing chr13:59000000-59025000 at 1576506 pixels/s...
+[2026-12-26 14:09:18.943] [info]: [5000 -> 25000] processing chr12:6825000-6850000 at 1675918 pixels/s...
+[2026-12-26 14:09:19.707] [info]: [5000 -> 25000] processing chr12:105900000-105925000 at 1523789 pixels/s...
+[2026-12-26 14:09:20.003] [info]: [5000 -> 25000] processing chr13:100450000-100475000 at 1473250 pixels/s...
+[2026-12-26 14:09:21.144] [info]: [5000 -> 25000] processing chr12:32200000-32225000 at 1662956 pixels/s...
+[2026-12-26 14:09:21.696] [info]: [5000 -> 25000] processing chr14:21300000-21325000 at 1491567 pixels/s...
+[2026-12-26 14:09:21.848] [info]: [5000 -> 25000] processing chr13:17725000-17750000 at 1541582 pixels/s...
+[2026-12-26 14:09:23.332] [info]: [5000 -> 25000] processing chr14:49550000-49575000 at 1538008 pixels/s...
+[2026-12-26 14:09:23.596] [info]: [5000 -> 25000] processing chr12:64925000-64950000 at 1490085 pixels/s...
+[2026-12-26 14:09:23.856] [info]: [5000 -> 25000] processing chr13:44400000-44425000 at 1643689 pixels/s...
+[2026-12-26 14:09:24.944] [info]: [5000 -> 25000] processing chr14:81525000-81550000 at 1562815 pixels/s...
+[2026-12-26 14:09:25.844] [info]: [5000 -> 25000] processing chr12:88225000-88250000 at 1628142 pixels/s...
+[2026-12-26 14:09:26.000] [info]: [5000 -> 25000] processing chr13:71225000-71250000 at 1541582 pixels/s...
+[2026-12-26 14:09:26.684] [info]: [5000 -> 25000] processing chr15:7025000-7050000 at 1449515 pixels/s...
+[2026-12-26 14:09:28.072] [info]: [5000 -> 25000] processing chr13:105800000-105825000 at 1594458 pixels/s...
+[2026-12-26 14:09:28.076] [info]: [5000 -> 25000] processing chr12:118275000-118300000 at 1637625 pixels/s...
+[2026-12-26 14:09:28.436] [info]: [5000 -> 25000] processing chr15:38625000-38650000 at 1439575 pixels/s...
+[2026-12-26 14:09:30.196] [info]: [5000 -> 25000] processing chr15:76775000-76800000 at 1429771 pixels/s...
+[2026-12-26 14:09:30.236] [info]: [5000 -> 25000] processing chr14:21775000-21800000 at 1523789 pixels/s...
+[2026-12-26 14:09:30.376] [info]: [5000 -> 25000] processing chr13:29425000-29450000 at 1589899 pixels/s...
+[2026-12-26 14:09:31.876] [info]: [5000 -> 25000] processing chr16:6400000-6425000 at 1502240 pixels/s...
+[2026-12-26 14:09:32.360] [info]: [5000 -> 25000] processing chr14:48275000-48300000 at 1554653 pixels/s...
+[2026-12-26 14:09:32.760] [info]: [5000 -> 25000] processing chr13:53125000-53150000 at 1531285 pixels/s...
+[2026-12-26 14:09:33.544] [info]: [5000 -> 25000] processing chr16:31850000-31875000 at 1511252 pixels/s...
+[2026-12-26 14:09:34.324] [info]: [5000 -> 25000] processing chr14:74150000-74175000 at 1682226 pixels/s...
+[2026-12-26 14:09:35.048] [info]: [5000 -> 25000] processing chr13:83900000-83925000 at 1597543 pixels/s...
+[2026-12-26 14:09:35.224] [info]: [5000 -> 25000] processing chr16:72275000-72300000 at 1498666 pixels/s...
+[2026-12-26 14:09:36.608] [info]: [5000 -> 25000] processing chr14:118125000-118150000 at 1445065 pixels/s...
+[2026-12-26 14:09:37.024] [info]: [5000 -> 25000] processing chr17:13850000-13875000 at 1398810 pixels/s...
+[2026-12-26 14:09:37.332] [info]: [5000 -> 25000] processing chr13:116400000-116425000 at 1601042 pixels/s...
+[2026-12-26 14:09:38.640] [info]: [5000 -> 25000] processing chr15:28650000-28675000 at 1622678 pixels/s...
+[2026-12-26 14:09:38.728] [info]: [5000 -> 25000] processing chr17:44200000-44225000 at 1480175 pixels/s...
+[2026-12-26 14:09:39.740] [info]: [5000 -> 25000] processing chr14:28100000-28125000 at 1519193 pixels/s...
+[2026-12-26 14:09:40.400] [info]: [5000 -> 25000] processing chr17:81400000-81425000 at 1508537 pixels/s...
+[2026-12-26 14:09:40.848] [info]: [5000 -> 25000] processing chr15:62975000-63000000 at 1496160 pixels/s...
+[2026-12-26 14:09:41.928] [info]: [5000 -> 25000] processing chr14:55975000-56000000 at 1670557 pixels/s...
+[2026-12-26 14:09:42.116] [info]: [5000 -> 25000] processing chr18:24700000-24725000 at 1468098 pixels/s...
+[2026-12-26 14:09:43.032] [info]: [5000 -> 25000] processing chr15:90250000-90275000 at 1511231 pixels/s...
+[2026-12-26 14:09:43.876] [info]: [5000 -> 25000] processing chr18:62450000-62475000 at 1431396 pixels/s...
+[2026-12-26 14:09:44.180] [info]: [5000 -> 25000] processing chr14:80625000-80650000 at 1623081 pixels/s...
+[2026-12-26 14:09:45.012] [info]: [5000 -> 25000] processing chr16:15125000-15150000 at 1667776 pixels/s...
+[2026-12-26 14:09:45.616] [info]: [5000 -> 25000] processing chr19:16500000-16525000 at 1446187 pixels/s...
+[2026-12-26 14:09:46.688] [info]: [5000 -> 25000] processing chr14:124750000-124775000 at 1457407 pixels/s...
+[2026-12-26 14:09:47.152] [info]: [5000 -> 25000] processing chr16:41075000-41100000 at 1543024 pixels/s...
+[2026-12-26 14:09:47.472] [info]: [5000 -> 25000] processing chr19:55100000-55125000 at 1358090 pixels/s...
+[2026-12-26 14:09:48.992] [info]: [5000 -> 25000] processing chr15:34425000-34450000 at 1586449 pixels/s...
+[2026-12-26 14:09:49.156] [info]: [5000 -> 25000] processing chr1:28075000-28100000 at 1495996 pixels/s...
+[2026-12-26 14:09:49.272] [info]: [5000 -> 25000] processing chr16:84100000-84125000 at 1557588 pixels/s...
+[2026-12-26 14:09:50.888] [info]: [5000 -> 25000] processing chr1:61375000-61400000 at 1455377 pixels/s...
+[2026-12-26 14:09:51.300] [info]: [5000 -> 25000] processing chr15:68150000-68175000 at 1584386 pixels/s...
+[2026-12-26 14:09:51.464] [info]: [5000 -> 25000] processing chr17:18975000-19000000 at 1505029 pixels/s...
+[2026-12-26 14:09:52.588] [info]: [5000 -> 25000] processing chr1:98275000-98300000 at 1482788 pixels/s...
+[2026-12-26 14:09:53.620] [info]: [5000 -> 25000] processing chr17:49625000-49650000 at 1532279 pixels/s...
+[2026-12-26 14:09:53.728] [info]: [5000 -> 25000] processing chr15:93700000-93725000 at 1504808 pixels/s...
+[2026-12-26 14:09:54.400] [info]: [5000 -> 25000] processing chr1:143750000-143775000 at 1391855 pixels/s...
+[2026-12-26 14:09:55.692] [info]: [5000 -> 25000] processing chr17:86300000-86325000 at 1591383 pixels/s...
+[2026-12-26 14:09:55.936] [info]: [5000 -> 25000] processing chr16:17000000-17025000 at 1658429 pixels/s...
+[2026-12-26 14:09:56.240] [info]: [5000 -> 25000] processing chr2:4400000-4425000 at 1367675 pixels/s...
+[2026-12-26 14:09:57.940] [info]: [5000 -> 25000] processing chr18:29650000-29675000 at 1470168 pixels/s...
+[2026-12-26 14:09:57.980] [info]: [5000 -> 25000] processing chr2:32575000-32600000 at 1450349 pixels/s...
+[2026-12-26 14:09:58.168] [info]: [5000 -> 25000] processing chr16:42225000-42250000 at 1637625 pixels/s...
+[2026-12-26 14:09:59.752] [info]: [5000 -> 25000] processing chr2:69700000-69725000 at 1420901 pixels/s...
+[2026-12-26 14:09:59.984] [info]: [5000 -> 25000] processing chr18:62775000-62800000 at 1614740 pixels/s...
+[2026-12-26 14:10:00.720] [info]: [5000 -> 25000] processing chr16:85225000-85250000 at 1432280 pixels/s...
+[2026-12-26 14:10:01.552] [info]: [5000 -> 25000] processing chr2:115025000-115050000 at 1399587 pixels/s...
+[2026-12-26 14:10:02.212] [info]: [5000 -> 25000] processing chr19:10900000-10925000 at 1482717 pixels/s...
+[2026-12-26 14:10:03.004] [info]: [5000 -> 25000] processing chr17:18200000-18225000 at 1601042 pixels/s...
+[2026-12-26 14:10:03.448] [info]: [5000 -> 25000] processing chr2:163625000-163650000 at 1330125 pixels/s...
+[2026-12-26 14:10:04.460] [info]: [5000 -> 25000] processing chr19:45000000-45025000 at 1467554 pixels/s...
+[2026-12-26 14:10:05.252] [info]: [5000 -> 25000] processing chr3:30300000-30325000 at 1395710 pixels/s...
+[2026-12-26 14:10:05.272] [info]: [5000 -> 25000] processing chr17:47925000-47950000 at 1612341 pixels/s...
+[2026-12-26 14:10:06.512] [info]: [5000 -> 25000] processing chr1:21525000-21550000 at 1610799 pixels/s...
+[2026-12-26 14:10:07.060] [info]: [5000 -> 25000] processing chr3:67300000-67325000 at 1395710 pixels/s...
+[2026-12-26 14:10:07.632] [info]: [5000 -> 25000] processing chr17:83325000-83350000 at 1548804 pixels/s...
+[2026-12-26 14:10:08.756] [info]: [5000 -> 25000] processing chr1:55600000-55625000 at 1470824 pixels/s...
+[2026-12-26 14:10:08.848] [info]: [5000 -> 25000] processing chr3:110325000-110350000 at 1406620 pixels/s...
+[2026-12-26 14:10:10.132] [info]: [5000 -> 25000] processing chr18:25475000-25500000 at 1462071 pixels/s...
+[2026-12-26 14:10:10.780] [info]: [5000 -> 25000] processing chr4:14825000-14850000 at 1303963 pixels/s...
+[2026-12-26 14:10:10.860] [info]: [5000 -> 25000] processing chr1:89025000-89050000 at 1569438 pixels/s...
+[2026-12-26 14:10:12.432] [info]: [5000 -> 25000] processing chr18:58400000-58425000 at 1590591 pixels/s...
+[2026-12-26 14:10:12.636] [info]: [5000 -> 25000] processing chr4:55400000-55425000 at 1359556 pixels/s...
+[2026-12-26 14:10:13.232] [info]: [5000 -> 25000] processing chr1:133850000-133875000 at 1392040 pixels/s...
+[2026-12-26 14:10:14.556] [info]: [5000 -> 25000] processing chr4:111400000-111425000 at 1310748 pixels/s...
+[2026-12-26 14:10:14.776] [info]: [5000 -> 25000] processing chr19:6450000-6475000 at 1558047 pixels/s...
+[2026-12-26 14:10:15.592] [info]: [5000 -> 25000] processing chr1:181525000-181550000 at 1396753 pixels/s...
+[2026-12-26 14:10:16.444] [info]: [5000 -> 25000] processing chr5:9975000-10000000 at 1337185 pixels/s...
+[2026-12-26 14:10:17.300] [info]: [5000 -> 25000] processing chr19:40225000-40250000 at 1448743 pixels/s...
+[2026-12-26 14:10:17.756] [info]: [5000 -> 25000] processing chr2:23900000-23925000 at 1527315 pixels/s...
+[2026-12-26 14:10:18.284] [info]: [5000 -> 25000] processing chr5:51175000-51200000 at 1369161 pixels/s...
+[2026-12-26 14:10:19.612] [info]: [5000 -> 25000] processing chr1:15250000-15275000 at 1581643 pixels/s...
+[2026-12-26 14:10:20.036] [info]: [5000 -> 25000] processing chr2:57000000-57025000 at 1446965 pixels/s...
+[2026-12-26 14:10:20.208] [info]: [5000 -> 25000] processing chr5:111600000-111625000 at 1308705 pixels/s...
+[2026-12-26 14:10:21.960] [info]: [5000 -> 25000] processing chr1:47450000-47475000 at 1557383 pixels/s...
+[2026-12-26 14:10:22.112] [info]: [5000 -> 25000] processing chr6:15100000-15125000 at 1323139 pixels/s...
+[2026-12-26 14:10:22.268] [info]: [5000 -> 25000] processing chr2:99400000-99425000 at 1480057 pixels/s...
+[2026-12-26 14:10:24.132] [info]: [5000 -> 25000] processing chr6:55175000-55200000 at 1249012 pixels/s...
+[2026-12-26 14:10:24.508] [info]: [5000 -> 25000] processing chr1:82075000-82100000 at 1435091 pixels/s...
+[2026-12-26 14:10:24.708] [info]: [5000 -> 25000] processing chr2:145300000-145325000 at 1351568 pixels/s...
+[2026-12-26 14:10:26.068] [info]: [5000 -> 25000] processing chr6:107575000-107600000 at 1301269 pixels/s...
+[2026-12-26 14:10:27.008] [info]: [5000 -> 25000] processing chr1:125400000-125425000 at 1461487 pixels/s...
+[2026-12-26 14:10:27.080] [info]: [5000 -> 25000] processing chr3:13525000-13550000 at 1392040 pixels/s...
+[2026-12-26 14:10:28.076] [info]: [5000 -> 25000] processing chr7:34200000-34225000 at 1254610 pixels/s...
+[2026-12-26 14:10:29.284] [info]: [5000 -> 25000] processing chr3:53900000-53925000 at 1498877 pixels/s...
+[2026-12-26 14:10:29.480] [info]: [5000 -> 25000] processing chr1:167950000-167975000 at 1478034 pixels/s...
+[2026-12-26 14:10:30.024] [info]: [5000 -> 25000] processing chr7:79575000-79600000 at 1293917 pixels/s...
+[2026-12-26 14:10:31.632] [info]: [5000 -> 25000] processing chr3:98800000-98825000 at 1406275 pixels/s...
+[2026-12-26 14:10:32.084] [info]: [5000 -> 25000] processing chr2:13750000-13775000 at 1404757 pixels/s...
+[2026-12-26 14:10:32.116] [info]: [5000 -> 25000] processing chr8:8100000-8125000 at 1204234 pixels/s...
+[2026-12-26 14:10:34.000] [info]: [5000 -> 25000] processing chr4:3550000-3575000 at 1393216 pixels/s...
+[2026-12-26 14:10:34.056] [info]: [5000 -> 25000] processing chr8:63025000-63050000 at 1297917 pixels/s...
+[2026-12-26 14:10:34.464] [info]: [5000 -> 25000] processing chr2:43700000-43725000 at 1536435 pixels/s...
+[2026-12-26 14:10:36.220] [info]: [5000 -> 25000] processing chr9:14600000-14625000 at 1165244 pixels/s...
+[2026-12-26 14:10:36.444] [info]: [5000 -> 25000] processing chr4:46650000-46675000 at 1352121 pixels/s...
+[2026-12-26 14:10:36.972] [info]: [5000 -> 25000] processing chr2:82675000-82700000 at 1457989 pixels/s...
+[2026-12-26 14:10:38.236] [info]: [5000 -> 25000] processing chr9:60975000-61000000 at 1249012 pixels/s...
+[2026-12-26 14:10:38.936] [info]: [5000 -> 25000] processing chr4:100800000-100825000 at 1324449 pixels/s...
+[2026-12-26 14:10:39.572] [info]: [5000 -> 25000] processing chr2:128250000-128275000 at 1405838 pixels/s...
+[2026-12-26 14:10:40.416] [info]: [5000 -> 25000] processing chrX:49650000-49675000 at 1156684 pixels/s...
+[2026-12-26 14:10:41.256] [info]: [5000 -> 25000] processing chr5:3300000-3325000 at 1421416 pixels/s...
+[2026-12-26 14:10:42.256] [info]: [5000 -> 25000] processing chr2:172000000-172025000 at 1361333 pixels/s...
+[2026-12-26 14:10:43.308] [info]: DONE! Processed 1 resolution(s) in 108.89s!
+[2026-12-26 14:10:43.660] [info]: [5000 -> 25000] processing chr5:44425000-44450000 at 1375220 pixels/s...
+/home/ubuntu/miniconda3/envs/hictk/bin/hictk balance ice /data2/bap1-r/work/contacts/Rtmpvn27mt/adult_mut_M3.cool --mode gw --in-memory --threads 1 --name GW_ICE --rescale-weights --ignore-diags 2 --mad-max 5 --min-nnz 10 --min-count 0 --tolerance 1e-5 --max-iters 500 --tmpdir /data2/bap1-r/work/contacts/Rtmpvn27mt 
+[2026-12-26 14:10:43.920] [info]: Running hictk v2.2.0-bioconda
+[2026-12-26 14:10:43.924] [info]: balancing using ICE (GW_ICE)
+[2026-12-26 14:10:43.932] [info]: Reading interactions into memory...
+[2026-12-26 14:10:44.736] [info]: [5000 -> 25000] processing chr3:36200000-36225000 at 1474457 pixels/s...
+[2026-12-26 14:10:46.024] [info]: [5000 -> 25000] processing chr5:107475000-107500000 at 1395572 pixels/s...
+[2026-12-26 14:10:47.216] [info]: [5000 -> 25000] processing chr3:81050000-81075000 at 1474457 pixels/s...
+[2026-12-26 14:10:48.552] [info]: [5000 -> 25000] processing chr6:14875000-14900000 at 1305589 pixels/s...
+[2026-12-26 14:10:49.944] [info]: [5000 -> 25000] processing chr3:128625000-128650000 at 1340858 pixels/s...
+[2026-12-26 14:10:51.020] [info]: [5000 -> 25000] processing chr6:59450000-59475000 at 1338414 pixels/s...
+[2026-12-26 14:10:52.592] [info]: [5000 -> 25000] processing chr4:27200000-27225000 at 1379833 pixels/s...
+[2026-12-26 14:10:53.460] [info]: [5000 -> 25000] processing chr6:122225000-122250000 at 1352121 pixels/s...
+[2026-12-26 14:10:55.172] [info]: [5000 -> 25000] processing chr4:72700000-72725000 at 1417285 pixels/s...
+[2026-12-26 14:10:56.100] [info]: [5000 -> 25000] processing chr7:48100000-48125000 at 1250674 pixels/s...
+[2026-12-26 14:10:58.012] [info]: [5000 -> 25000] processing chr4:129500000-129525000 at 1287035 pixels/s...
+[2026-12-26 14:10:58.592] [info]: [5000 -> 25000] processing chr7:116525000-116550000 at 1324981 pixels/s...
+[2026-12-26 14:11:00.312] [info]: Initializing bias vector...
+[2026-12-26 14:11:00.316] [info]: Masking rows with fewer than 10 nnz entries...
+[2026-12-26 14:11:00.572] [info]: [5000 -> 25000] processing chr5:25550000-25575000 at 1427246 pixels/s...
+[2026-12-26 14:11:01.288] [info]: [5000 -> 25000] processing chr8:40900000-40925000 at 1225140 pixels/s...
+[2026-12-26 14:11:03.152] [info]: [5000 -> 25000] processing chr5:73800000-73825000 at 1417835 pixels/s...
+[2026-12-26 14:11:04.152] [info]: [5000 -> 25000] processing chr9:7925000-7950000 at 1151615 pixels/s...
+[2026-12-26 14:11:06.032] [info]: [5000 -> 25000] processing chr5:133400000-133425000 at 1269159 pixels/s...
+[2026-12-26 14:11:06.288] [info]: Masking rows using mad_max=5...
+[2026-12-26 14:11:06.792] [info]: [5000 -> 25000] processing chr9:72375000-72400000 at 1250200 pixels/s...
+[2026-12-26 14:11:08.636] [info]: [5000 -> 25000] processing chr6:35525000-35550000 at 1403678 pixels/s...
+[2026-12-26 14:11:09.600] [info]: [5000 -> 25000] processing chrX:45725000-45750000 at 1175820 pixels/s...
+[2026-12-26 14:11:09.616] [info]: Iteration 1: 3906843.172018259
+[2026-12-26 14:11:11.296] [info]: [5000 -> 25000] processing chr6:87600000-87625000 at 1375161 pixels/s...
+[2026-12-26 14:11:12.128] [info]: [5000 -> 25000] processing chrX:119075000-119100000 at 1307658 pixels/s...
+[2026-12-26 14:11:12.940] [info]: Iteration 2: 205635301.094732
+[2026-12-26 14:11:14.364] [info]: [5000 -> 25000] processing chr7:17625000-17650000 at 1192165 pixels/s...
+[2026-12-26 14:11:14.392] [info]: DONE! Processed 1 resolution(s) in 142.88s!
+/home/ubuntu/miniconda3/envs/hictk/bin/hictk balance ice /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M2.cool --mode gw --in-memory --threads 1 --name GW_ICE --rescale-weights --ignore-diags 2 --mad-max 5 --min-nnz 10 --min-count 0 --tolerance 1e-5 --max-iters 500 --tmpdir /data2/bap1-r/work/contacts/Rtmpvn27mt 
+[2026-12-26 14:11:14.984] [info]: Running hictk v2.2.0-bioconda
+[2026-12-26 14:11:14.988] [info]: balancing using ICE (GW_ICE)
+[2026-12-26 14:11:14.996] [info]: Reading interactions into memory...
+[2026-12-26 14:11:16.268] [info]: Iteration 3: 5822532.209875859
+[2026-12-26 14:11:17.168] [info]: [5000 -> 25000] processing chr7:76400000-76425000 at 1302165 pixels/s...
+[2026-12-26 14:11:19.596] [info]: Iteration 4: 63764515.77710945
+[2026-12-26 14:11:20.036] [info]: [5000 -> 25000] processing chr8:11675000-11700000 at 1275804 pixels/s...
+[2026-12-26 14:11:22.908] [info]: [5000 -> 25000] processing chr8:85300000-85325000 at 1272694 pixels/s...
+[2026-12-26 14:11:22.924] [info]: Iteration 5: 5426621.820571279
+[2026-12-26 14:11:26.100] [info]: [5000 -> 25000] processing chr9:39550000-39575000 at 1145106 pixels/s...
+[2026-12-26 14:11:26.232] [info]: Iteration 6: 21531767.317514725
+[2026-12-26 14:11:29.264] [info]: [5000 -> 25000] processing chrX:31250000-31275000 at 1154875 pixels/s...
+[2026-12-26 14:11:29.540] [info]: Iteration 7: 3902374.6789123355
+[2026-12-26 14:11:32.848] [info]: DONE! Processed 1 resolution(s) in 158.03s!
+[2026-12-26 14:11:32.864] [info]: Iteration 8: 8431144.747026177
+/home/ubuntu/miniconda3/envs/hictk/bin/hictk balance ice /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M3.cool --mode gw --in-memory --threads 1 --name GW_ICE --rescale-weights --ignore-diags 2 --mad-max 5 --min-nnz 10 --min-count 0 --tolerance 1e-5 --max-iters 500 --tmpdir /data2/bap1-r/work/contacts/Rtmpvn27mt 
+[2026-12-26 14:11:33.444] [info]: Running hictk v2.2.0-bioconda
+[2026-12-26 14:11:33.444] [info]: balancing using ICE (GW_ICE)
+[2026-12-26 14:11:33.452] [info]: Reading interactions into memory...
+[2026-12-26 14:11:36.184] [info]: Iteration 9: 2470032.461993054
+[2026-12-26 14:11:37.392] [info]: Initializing bias vector...
+[2026-12-26 14:11:37.396] [info]: Masking rows with fewer than 10 nnz entries...
+[2026-12-26 14:11:39.508] [info]: Iteration 10: 3674636.9589524064
+[2026-12-26 14:11:42.816] [info]: Iteration 11: 1458339.0683050312
+[2026-12-26 14:11:46.112] [info]: Iteration 12: 1719899.382425804
+[2026-12-26 14:11:46.472] [info]: Masking rows using mad_max=5...
+[2026-12-26 14:11:49.432] [info]: Iteration 13: 829336.5299883734
+[2026-12-26 14:11:50.916] [info]: Iteration 1: 7505685.5326079335
+[2026-12-26 14:11:52.752] [info]: Iteration 14: 844926.7910155767
+[2026-12-26 14:11:55.332] [info]: Iteration 2: 3983182.8796890727
+[2026-12-26 14:11:56.072] [info]: Iteration 15: 463001.71759334364
+[2026-12-26 14:11:58.872] [info]: Initializing bias vector...
+[2026-12-26 14:11:58.876] [info]: Masking rows with fewer than 10 nnz entries...
+[2026-12-26 14:11:59.372] [info]: Iteration 16: 429545.75301839685
+[2026-12-26 14:11:59.760] [info]: Iteration 3: 1975408.3682975573
+[2026-12-26 14:12:02.672] [info]: Iteration 17: 256596.39996999688
+[2026-12-26 14:12:04.164] [info]: Iteration 4: 1282440.3710197948
+[2026-12-26 14:12:05.992] [info]: Iteration 18: 223940.31407481545
+[2026-12-26 14:12:08.572] [info]: Iteration 5: 702049.498245714
+[2026-12-26 14:12:09.308] [info]: Iteration 19: 142040.75352910932
+[2026-12-26 14:12:11.760] [info]: Masking rows using mad_max=5...
+[2026-12-26 14:12:12.620] [info]: Iteration 20: 118996.05076351819
+[2026-12-26 14:12:12.976] [info]: Iteration 6: 463355.114530101
+[2026-12-26 14:12:15.921] [info]: Iteration 21: 78780.46821436421
+[2026-12-26 14:12:17.029] [info]: Iteration 1: 12354356.08952344
+[2026-12-26 14:12:17.377] [info]: Iteration 7: 261335.2889041192
+[2026-12-26 14:12:19.233] [info]: Iteration 22: 64169.73919346399
+[2026-12-26 14:12:21.801] [info]: Iteration 8: 176219.76270484144
+[2026-12-26 14:12:22.297] [info]: Iteration 2: 886521665.9755518
+[2026-12-26 14:12:22.553] [info]: Iteration 23: 43836.49167774272
+[2026-12-26 14:12:25.893] [info]: Iteration 24: 35005.54717393215
+[2026-12-26 14:12:26.221] [info]: Iteration 9: 102066.24773102165
+[2026-12-26 14:12:27.561] [info]: Iteration 3: 21983188.094505444
+[2026-12-26 14:12:29.205] [info]: Iteration 25: 24479.592540069865
+[2026-12-26 14:12:30.633] [info]: Iteration 10: 69647.3859039105
+[2026-12-26 14:12:32.513] [info]: Iteration 26: 19270.528929922406
+[2026-12-26 14:12:32.813] [info]: Iteration 4: 302296582.3394489
+[2026-12-26 14:12:35.029] [info]: Iteration 11: 41500.0704333144
+[2026-12-26 14:12:35.809] [info]: Iteration 27: 13716.645412926418
+[2026-12-26 14:12:38.045] [info]: Iteration 5: 19027234.836284198
+[2026-12-26 14:12:39.113] [info]: Iteration 28: 10685.038553194663
+[2026-12-26 14:12:39.433] [info]: Iteration 12: 28414.91622696809
+[2026-12-26 14:12:42.433] [info]: Iteration 29: 7709.00832496214
+[2026-12-26 14:12:43.289] [info]: Iteration 6: 93398267.7635976
+[2026-12-26 14:12:43.841] [info]: Iteration 13: 17397.92314707759
+[2026-12-26 14:12:45.741] [info]: Iteration 30: 5958.461324543321
+[2026-12-26 14:12:48.245] [info]: Iteration 14: 11896.258005813055
+[2026-12-26 14:12:48.525] [info]: Iteration 7: 12505902.816527924
+[2026-12-26 14:12:49.041] [info]: Iteration 31: 4343.712473779156
+[2026-12-26 14:12:52.361] [info]: Iteration 32: 3337.735700395631
+[2026-12-26 14:12:52.653] [info]: Iteration 15: 7457.080067835279
+[2026-12-26 14:12:53.781] [info]: Iteration 8: 31650376.240432344
+[2026-12-26 14:12:55.681] [info]: Iteration 33: 2452.714484067647
+[2026-12-26 14:12:57.069] [info]: Iteration 16: 5082.691196835478
+[2026-12-26 14:12:58.997] [info]: Iteration 34: 1876.374537480281
+[2026-12-26 14:12:59.033] [info]: Iteration 9: 7188935.175491847
+[2026-12-26 14:13:01.473] [info]: Iteration 17: 3246.782078905981
+[2026-12-26 14:13:02.297] [info]: Iteration 35: 1387.3569570315713
+[2026-12-26 14:13:04.277] [info]: Iteration 10: 11708274.387440704
+[2026-12-26 14:13:05.617] [info]: Iteration 36: 1057.818319436918
+[2026-12-26 14:13:05.881] [info]: Iteration 18: 2205.3904897615053
+[2026-12-26 14:13:08.925] [info]: Iteration 37: 785.8533214228775
+[2026-12-26 14:13:09.517] [info]: Iteration 11: 3809045.5417863093
+[2026-12-26 14:13:10.293] [info]: Iteration 19: 1429.2691332003164
+[2026-12-26 14:13:12.241] [info]: Iteration 38: 597.6792120369458
+[2026-12-26 14:13:14.693] [info]: Iteration 20: 967.951802185893
+[2026-12-26 14:13:14.757] [info]: Iteration 12: 4617985.79500417
+[2026-12-26 14:13:15.549] [info]: Iteration 39: 445.6438773122364
+[2026-12-26 14:13:18.869] [info]: Iteration 40: 338.2876486798215
+[2026-12-26 14:13:19.105] [info]: Iteration 21: 634.0406240683794
+[2026-12-26 14:13:20.009] [info]: Iteration 13: 1913544.740764196
+[2026-12-26 14:13:22.185] [info]: Iteration 41: 252.94755868166155
+[2026-12-26 14:13:23.513] [info]: Iteration 22: 428.40109828519076
+[2026-12-26 14:13:25.253] [info]: Iteration 14: 1904433.5163207012
+[2026-12-26 14:13:25.493] [info]: Iteration 42: 191.7359046230165
+[2026-12-26 14:13:27.921] [info]: Iteration 23: 282.79089603489865
+[2026-12-26 14:13:28.821] [info]: Iteration 43: 143.67812687226123
+[2026-12-26 14:13:30.513] [info]: Iteration 15: 927998.4394956124
+[2026-12-26 14:13:32.153] [info]: Iteration 44: 108.79092024177206
+[2026-12-26 14:13:32.341] [info]: Iteration 24: 190.750411476939
+[2026-12-26 14:13:35.473] [info]: Iteration 45: 81.65924912108467
+[2026-12-26 14:13:35.769] [info]: Iteration 16: 809744.8113023052
+[2026-12-26 14:13:36.753] [info]: Iteration 25: 126.61037767421725
+[2026-12-26 14:13:38.809] [info]: Iteration 46: 61.78078838326792
+[2026-12-26 14:13:41.037] [info]: Iteration 17: 439701.1080877041
+[2026-12-26 14:13:41.177] [info]: Iteration 26: 85.30204716699451
+[2026-12-26 14:13:42.145] [info]: Iteration 47: 46.432725775607196
+[2026-12-26 14:13:45.489] [info]: Iteration 48: 35.108070167820074
+[2026-12-26 14:13:45.601] [info]: Iteration 27: 56.839619587434996
+[2026-12-26 14:13:46.309] [info]: Iteration 18: 351560.57264609786
+[2026-12-26 14:13:48.793] [info]: Iteration 49: 26.412329109959433
+[2026-12-26 14:13:50.009] [info]: Iteration 28: 38.26488986526858
+[2026-12-26 14:13:51.553] [info]: Iteration 19: 205198.4405799377
+[2026-12-26 14:13:52.117] [info]: Iteration 50: 19.961409515779795
+[2026-12-26 14:13:54.433] [info]: Iteration 29: 25.566950217928486
+[2026-12-26 14:13:55.465] [info]: Iteration 51: 15.028675993113387
+[2026-12-26 14:13:56.825] [info]: Iteration 20: 154833.6552725373
+[2026-12-26 14:13:58.821] [info]: Iteration 52: 11.354225025970315
+[2026-12-26 14:13:58.909] [info]: Iteration 30: 17.20318726929938
+[2026-12-26 14:14:02.325] [info]: Iteration 21: 94829.9395018414
+[2026-12-26 14:14:02.465] [info]: Iteration 53: 8.55343392877148
+[2026-12-26 14:14:03.617] [info]: Iteration 31: 11.516490606618289
+[2026-12-26 14:14:06.061] [info]: Iteration 54: 6.46052165096113
+[2026-12-26 14:14:07.769] [info]: Iteration 22: 68867.87891592956
+[2026-12-26 14:14:08.193] [info]: Iteration 32: 7.7466693479826105
+[2026-12-26 14:14:09.589] [info]: Iteration 55: 4.8690639604307675
+[2026-12-26 14:14:12.757] [info]: Iteration 33: 5.192910365089819
+[2026-12-26 14:14:13.149] [info]: Iteration 56: 3.67698123196666
+[2026-12-26 14:14:13.193] [info]: Iteration 23: 43555.17339003681
+[2026-12-26 14:14:16.761] [info]: Iteration 57: 2.7721657054780096
+[2026-12-26 14:14:17.385] [info]: Iteration 34: 3.4924251817312424
+[2026-12-26 14:14:18.629] [info]: Iteration 24: 30843.315895452884
+[2026-12-26 14:14:20.293] [info]: Iteration 58: 2.093174044652308
+[2026-12-26 14:14:21.945] [info]: Iteration 35: 2.343333482549758
+[2026-12-26 14:14:23.837] [info]: Iteration 59: 1.5785140130279856
+[2026-12-26 14:14:24.025] [info]: Iteration 25: 19929.65838097128
+[2026-12-26 14:14:26.513] [info]: Iteration 36: 1.5758276203908959
+[2026-12-26 14:14:27.385] [info]: Iteration 60: 1.1917653813992712
+[2026-12-26 14:14:29.445] [info]: Iteration 26: 13881.41711173451
+[2026-12-26 14:14:30.937] [info]: Iteration 61: 0.8989233621972607
+[2026-12-26 14:14:31.089] [info]: Iteration 37: 1.0580493629045733
+[2026-12-26 14:14:34.505] [info]: Iteration 62: 0.6786299608313817
+[2026-12-26 14:14:34.865] [info]: Iteration 27: 9099.499106488163
+[2026-12-26 14:14:35.673] [info]: Iteration 38: 0.7114791852714322
+[2026-12-26 14:14:38.085] [info]: Iteration 63: 0.5119568581257533
+[2026-12-26 14:14:40.233] [info]: Iteration 39: 0.4779310528058948
+[2026-12-26 14:14:40.273] [info]: Iteration 28: 6269.862436020816
+[2026-12-26 14:14:41.622] [info]: Iteration 64: 0.38647425356030535
+[2026-12-26 14:14:44.866] [info]: Iteration 40: 0.3213789042747153
+[2026-12-26 14:14:45.166] [info]: Iteration 65: 0.29159071772085027
+[2026-12-26 14:14:45.774] [info]: Iteration 29: 4150.019034853807
+[2026-12-26 14:14:48.770] [info]: Iteration 66: 0.22011226403776013
+[2026-12-26 14:14:49.486] [info]: Iteration 41: 0.2159569664997182
+[2026-12-26 14:14:51.254] [info]: Iteration 30: 2839.5464006122197
+[2026-12-26 14:14:52.370] [info]: Iteration 67: 0.16608795676354685
+[2026-12-26 14:14:54.102] [info]: Iteration 42: 0.14521896855604832
+[2026-12-26 14:14:55.938] [info]: Iteration 68: 0.1253709220212874
+[2026-12-26 14:14:56.694] [info]: Iteration 31: 1891.904731613547
+[2026-12-26 14:14:58.682] [info]: Iteration 43: 0.0976064663538314
+[2026-12-26 14:14:59.502] [info]: Iteration 69: 0.09460677856535653
+[2026-12-26 14:15:02.134] [info]: Iteration 32: 1288.6941722369622
+[2026-12-26 14:15:03.142] [info]: Iteration 70: 0.07141222593046066
+[2026-12-26 14:15:03.322] [info]: Iteration 44: 0.06563613868150198
+[2026-12-26 14:15:06.758] [info]: Iteration 71: 0.05389176769982432
+[2026-12-26 14:15:07.602] [info]: Iteration 33: 862.5078583274468
+[2026-12-26 14:15:07.946] [info]: Iteration 45: 0.04412395921944603
+[2026-12-26 14:15:10.338] [info]: Iteration 72: 0.04067868812258284
+[2026-12-26 14:15:12.554] [info]: Iteration 46: 0.02967215461327521
+[2026-12-26 14:15:13.014] [info]: Iteration 34: 585.8530928126538
+[2026-12-26 14:15:13.842] [info]: Iteration 73: 0.03069981416370677
+[2026-12-26 14:15:17.054] [info]: Iteration 47: 0.019949686148604675
+[2026-12-26 14:15:17.242] [info]: Iteration 74: 0.023172681955493556
+[2026-12-26 14:15:18.322] [info]: Iteration 35: 393.3423813295391
+[2026-12-26 14:15:20.614] [info]: Iteration 75: 0.01748879301118542
+[2026-12-26 14:15:21.526] [info]: Iteration 48: 0.01341594484179244
+[2026-12-26 14:15:23.626] [info]: Iteration 36: 266.71639203112835
+[2026-12-26 14:15:24.022] [info]: Iteration 76: 0.013200724514987005
+[2026-12-26 14:15:26.002] [info]: Iteration 49: 0.009020882956163623
+[2026-12-26 14:15:27.406] [info]: Iteration 77: 0.009963060653896282
+[2026-12-26 14:15:28.930] [info]: Iteration 37: 179.47578111829782
+[2026-12-26 14:15:30.474] [info]: Iteration 50: 0.006066586717789803
+[2026-12-26 14:15:30.806] [info]: Iteration 78: 0.007520193692350431
+[2026-12-26 14:15:34.162] [info]: Iteration 79: 0.00567587711444328
+[2026-12-26 14:15:34.222] [info]: Iteration 38: 121.57771475183934
+[2026-12-26 14:15:34.934] [info]: Iteration 51: 0.0040794575606575515
+[2026-12-26 14:15:37.518] [info]: Iteration 80: 0.004284185124118593
+[2026-12-26 14:15:39.406] [info]: Iteration 52: 0.002743513479451233
+[2026-12-26 14:15:39.510] [info]: Iteration 39: 81.94481896582856
+[2026-12-26 14:15:40.914] [info]: Iteration 81: 0.003233547104900364
+[2026-12-26 14:15:43.886] [info]: Iteration 53: 0.0018449631068420392
+[2026-12-26 14:15:44.294] [info]: Iteration 82: 0.0024406971538790613
+[2026-12-26 14:15:44.818] [info]: Iteration 40: 55.481353347022136
+[2026-12-26 14:15:47.702] [info]: Iteration 83: 0.001842172735815838
+[2026-12-26 14:15:48.366] [info]: Iteration 54: 0.00124079672350528
+[2026-12-26 14:15:50.106] [info]: Iteration 41: 37.441263309118376
+[2026-12-26 14:15:51.050] [info]: Iteration 84: 0.0013904802491943008
+[2026-12-26 14:15:52.818] [info]: Iteration 55: 0.0008344459925963674
+[2026-12-26 14:15:54.386] [info]: Iteration 85: 0.001049507615452606
+[2026-12-26 14:15:55.370] [info]: Iteration 42: 25.344888591410953
+[2026-12-26 14:15:57.282] [info]: Iteration 56: 0.0005612009266940068
+[2026-12-26 14:15:57.742] [info]: Iteration 86: 0.0007921730226718552
+[2026-12-26 14:16:00.646] [info]: Iteration 43: 17.12032665706074
+[2026-12-26 14:16:01.078] [info]: Iteration 87: 0.0005979215791256147
+[2026-12-26 14:16:01.738] [info]: Iteration 57: 0.00037742346011614836
+[2026-12-26 14:16:04.442] [info]: Iteration 88: 0.0004513139944925775
+[2026-12-26 14:16:05.922] [info]: Iteration 44: 11.589264394469202
+[2026-12-26 14:16:06.222] [info]: Iteration 58: 0.0002538371639994118
+[2026-12-26 14:16:07.770] [info]: Iteration 89: 0.0003406478615810344
+[2026-12-26 14:16:10.706] [info]: Iteration 59: 0.00017071654131764076
+[2026-12-26 14:16:11.106] [info]: Iteration 90: 0.00025712271373185035
+[2026-12-26 14:16:11.186] [info]: Iteration 45: 7.834589168535441
+[2026-12-26 14:16:14.418] [info]: Iteration 91: 0.0001940749329809101
+[2026-12-26 14:16:15.130] [info]: Iteration 60: 0.00011481724859344682
+[2026-12-26 14:16:16.426] [info]: Iteration 46: 5.304227228081581
+[2026-12-26 14:16:17.734] [info]: Iteration 92: 0.00014648881216420878
+[2026-12-26 14:16:19.558] [info]: Iteration 61: 7.722095092799476e-05
+[2026-12-26 14:16:21.058] [info]: Iteration 93: 0.00011056945189634939
+[2026-12-26 14:16:21.690] [info]: Iteration 47: 3.588119660146614
+[2026-12-26 14:16:23.982] [info]: Iteration 62: 5.1936307500593347e-05
+[2026-12-26 14:16:24.386] [info]: Iteration 94: 8.345847369120837e-05
+[2026-12-26 14:16:26.962] [info]: Iteration 48: 2.429808779982698
+[2026-12-26 14:16:27.718] [info]: Iteration 95: 6.299448079051039e-05
+[2026-12-26 14:16:28.426] [info]: Iteration 63: 3.4930515293628865e-05
+[2026-12-26 14:16:31.058] [info]: Iteration 96: 4.754863431188422e-05
+[2026-12-26 14:16:32.210] [info]: Iteration 49: 1.644613228394391
+[2026-12-26 14:16:32.838] [info]: Iteration 64: 2.349333013906572e-05
+[2026-12-26 14:16:34.398] [info]: Iteration 97: 3.588981111629223e-05
+[2026-12-26 14:16:37.274] [info]: Iteration 65: 1.5800948357292915e-05
+[2026-12-26 14:16:37.482] [info]: Iteration 50: 1.11401624468826
+[2026-12-26 14:16:37.730] [info]: Iteration 98: 2.708987286132061e-05
+[2026-12-26 14:16:41.074] [info]: Iteration 99: 2.044753486299222e-05
+[2026-12-26 14:16:41.698] [info]: Iteration 66: 1.062736980232337e-05
+[2026-12-26 14:16:42.750] [info]: Iteration 51: 0.7544032890186958
+[2026-12-26 14:16:44.390] [info]: Iteration 100: 1.5433945286271225e-05
+[2026-12-26 14:16:46.118] [info]: Iteration 67: 7.1477269353227434e-06
+[2026-12-26 14:16:46.402] [info]: Writing weights to /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M2.cool:://bins/GW_ICE...
+[2026-12-26 14:16:46.402] [info]: Linking weights to /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M2.cool:://bins/weight...
+[2026-12-26 14:16:47.698] [info]: Iteration 101: 1.1649616793324092e-05
+[2026-12-26 14:16:47.906] [info]: Iteration 52: 0.5111729419045493
+      age sample                                                  source
+   <char> <char>                                                  <char>
+1:    P13 mut_M2 /data2/rs_256/hic/cool/P13/reps/mut_M2_merged.5000.cool
+   source_bytes                                    path     total      size
+          <num>                                  <char>     <num>     <num>
+1:    516138895 37_nuclear/tables/lab25/P13_mut_M2.cool 602054134 269076294
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: 7197e8021fb3a40057fcf9eaf1a19d6e3e6641188890181a11461e0cc2c5ee49 208907737
+   visible
+     <int>
+1:   99799
+[2026-12-26 14:16:51.002] [info]: Iteration 102: 8.79321859067704e-06
+[2026-12-26 14:16:51.222] [info]: Writing weights to /data2/bap1-r/work/contacts/Rtmpvn27mt/adult_mut_M3.cool:://bins/GW_ICE...
+[2026-12-26 14:16:51.226] [info]: Linking weights to /data2/bap1-r/work/contacts/Rtmpvn27mt/adult_mut_M3.cool:://bins/weight...
+[2026-12-26 14:16:52.771] [info]: Iteration 53: 0.34632277146122337
+      age sample                                                 source
+   <char> <char>                                                 <char>
+1:  adult mut_M3 /data2/rs_256/hic/cool/adult_reps/mut_M3.5000.raw.cool
+   source_bytes                                      path     total      size
+          <num>                                    <char>     <num>     <num>
+1:    392010069 37_nuclear/tables/lab25/adult_mut_M3.cool 417513506 190259746
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: 0e3fee3ad2961f61ecef5e6dee27370c4218829b8a9f6601e0cfa2aea977961b 153315926
+   visible
+     <int>
+1:  101944
+[2026-12-26 14:16:57.647] [info]: Iteration 54: 0.2347413625349405
+[2026-12-26 14:17:02.511] [info]: Iteration 55: 0.15910709411301388
+[2026-12-26 14:17:07.379] [info]: Iteration 56: 0.10788125299216271
+[2026-12-26 14:17:12.259] [info]: Iteration 57: 0.07315119150690295
+[2026-12-26 14:17:17.135] [info]: Iteration 58: 0.04961654059409575
+[2026-12-26 14:17:22.019] [info]: Iteration 59: 0.03365644715961742
+[2026-12-26 14:17:26.935] [info]: Iteration 60: 0.022836044128414886
+[2026-12-26 14:17:31.819] [info]: Iteration 61: 0.015496059771188904
+[2026-12-26 14:17:36.703] [info]: Iteration 62: 0.010517657814070408
+[2026-12-26 14:17:41.603] [info]: Iteration 63: 0.007139556602639318
+[2026-12-26 14:17:46.539] [info]: Iteration 64: 0.004847422993888759
+[2026-12-26 14:17:51.443] [info]: Iteration 65: 0.00329161256631458
+[2026-12-26 14:17:56.363] [info]: Iteration 66: 0.0022355610015989355
+[2026-12-26 14:18:01.287] [info]: Iteration 67: 0.0015185325916330593
+[2026-12-26 14:18:06.227] [info]: Iteration 68: 0.001031658361032952
+[2026-12-26 14:18:11.115] [info]: Iteration 69: 0.0007009835052998942
+[2026-12-26 14:18:15.995] [info]: Iteration 70: 0.00047637523406722087
+[2026-12-26 14:18:20.867] [info]: Iteration 71: 0.0003237800625237
+[2026-12-26 14:18:25.743] [info]: Iteration 72: 0.00022009822537574683
+[2026-12-26 14:18:30.619] [info]: Iteration 73: 0.00014963782181258428
+[2026-12-26 14:18:35.487] [info]: Iteration 74: 0.00010174856287702403
+[2026-12-26 14:18:40.363] [info]: Iteration 75: 6.919457811140813e-05
+[2026-12-26 14:18:45.231] [info]: Iteration 76: 4.706248253404404e-05
+[2026-12-26 14:18:50.107] [info]: Iteration 77: 3.2013466043308986e-05
+[2026-12-26 14:18:54.983] [info]: Iteration 78: 2.1779440261549378e-05
+[2026-12-26 14:18:59.856] [info]: Iteration 79: 1.4818828925908816e-05
+[2026-12-26 14:19:04.728] [info]: Iteration 80: 1.008404159885736e-05
+[2026-12-26 14:19:09.600] [info]: Iteration 81: 6.862882777520637e-06
+[2026-12-26 14:19:09.908] [info]: Writing weights to /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M3.cool:://bins/GW_ICE...
+[2026-12-26 14:19:09.912] [info]: Linking weights to /data2/bap1-r/work/contacts/Rtmpvn27mt/P13_mut_M3.cool:://bins/weight...
+      age sample                                                  source
+   <char> <char>                                                  <char>
+1:    P13 mut_M3 /data2/rs_256/hic/cool/P13/reps/mut_M3_merged.5000.cool
+   source_bytes                                    path     total      size
+          <num>                                  <char>     <num>     <num>
+1:    569404493 37_nuclear/tables/lab25/P13_mut_M3.cool 611121345 296626044
+                                                             sha256    pixels
+                                                             <char>     <num>
+1: 2a856989a3d25208fd769be7c6f3757132467405a991fddd1eb092f0bf1fa0ac 233089082
+   visible
+     <int>
+1:  102220
+Saved count totals, paths and weights in 37_nuclear/tables 
+	Command being timed: "Rscript 37_nuclear/section_37c_coarsen.R"
+	User time (seconds): 1587.73
+	System time (seconds): 13.72
+	Percent of CPU this job got: 253%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 10:30.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5691268
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 64
+	Minor (reclaiming a frame) page faults: 4603605
+	Voluntary context switches: 16581
+	Involuntary context switches: 5554
+	Swaps: 0
+	File system inputs: 1876248
+	File system outputs: 5859424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:19:13 UTC 2026

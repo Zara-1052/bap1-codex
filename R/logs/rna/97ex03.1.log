@@ -1,0 +1,51 @@
+Tue Dec 29 03:04:24 UTC 2026
+ Rscript 97_explanations/section_97ex03_preferred_strand.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   chrom    pos0   start code shift tail background
+29  chr1 5024747 5024500  277  2633 TRUE      FALSE
+                 A            favored 
+"2.73953687898639"             "plus" 
+             plus    minus
+ctrl_M1 100.00000 75.00000
+mut_M1   94.73684 82.35294
+# A tibble: 8 × 10
+  screen pair  sites ctrl_high ctrl_low mut_high mut_low high_change low_change
+  <chr>  <chr> <int>     <dbl>    <dbl>    <dbl>   <dbl>       <dbl>      <dbl>
+1 11     F2    21680      76.6     67.9     73.1    67.7       -3.49    -0.238 
+2 11     M2    21680      77.0     67.7     73.6    67.7       -3.43    -0.0480
+3 12     F1    20797      76.9     68.5     73.2    67.9       -3.70    -0.651 
+4 12     M1    20797      77.2     68.6     73.5    68.0       -3.71    -0.613 
+5 21     F2    21849      76.5     67.9     73.0    67.7       -3.48    -0.264 
+6 21     M2    21849      77.0     67.7     73.6    67.7       -3.41    -0.0235
+7 22     F1    21104      76.6     68.3     72.9    67.6       -3.69    -0.607 
+8 22     M1    21104      76.8     68.3     73.2    67.8       -3.66    -0.498 
+# ℹ 1 more variable: gap_change <dbl>
+high_change  low_change  gap_change 
+ -3.5726239  -0.3677499  -3.2048740 
+# A tibble: 2 × 4
+  depth      r  evoC    EM
+  <int>  <dbl> <dbl> <dbl>
+1     1 0.0717 -3.11 -3.06
+2     3 0.0856 -2.55 -2.63
+     n high_only low_only
+1805 1         0        1
+1355 3         1        0
+785  1         0        0
+2324 5         1        1
+286  1         0        0
+272  1         0        0
+# A tibble: 8 × 7
+  screen group     n high_only low_only discordant favored_pct
+  <chr>  <chr> <dbl>     <dbl>    <dbl>      <dbl>       <dbl>
+1 11     gain  14194      2578     1250       3828        67.3
+2 11     loss   2885       249      330        579        43.0
+3 12     gain  13641      2473     1211       3684        67.1
+4 12     loss   2787       237      301        538        44.1
+5 21     gain  14503      2651     1282       3933        67.4
+6 21     loss   2881       254      317        571        44.5
+7 22     gain  13860      2502     1239       3741        66.9
+8 22     loss   2862       251      313        564        44.5
+Saved EM and joint depth comparisons and four atlas screens in 97_explanations/tables 
+Tue Dec 29 03:04:29 UTC 2026

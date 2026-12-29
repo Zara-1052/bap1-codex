@@ -1,0 +1,71 @@
+Sun Dec 27 17:54:41 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 30_loops/section_30l_pileup_membership.R
+ac787e5f975bf88928ee7c877106bf5a0dd300f153bcb3f136e917912079da33  30_loops/section_30l_pileup_membership.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      age cluster   chr1   start1     end1   chr2   start2     end2 resolution
+   <char>   <int> <char>    <int>    <int> <char>    <int>    <int>      <int>
+1:  adult     826   chr5 67845000 67850000   chr5 68045000 68050000       5000
+        direction       rule    set   span eligible
+           <char>     <char> <char>  <int>   <lgcl>
+1: down_in_mutant historical   lost 200000     TRUE
+       age       rule    set tested one_flank equal_span included
+    <char>     <char> <char>  <int>     <int>      <int>    <int>
+ 1:  adult historical   lost   3519      2927         96     2231
+ 2:  adult historical gained   4835      4211        147     3094
+ 3:  adult     finest   lost   2923      2368         61     1788
+ 4:  adult     finest gained   4132      3615        116     2661
+ 5:    P13 historical   lost    222       205          3      178
+ 6:    P13 historical gained    283       260         15      210
+ 7:    P13     finest   lost    211       194          2      170
+ 8:    P13     finest gained    255       232         12      183
+ 9:  adult        lab   lost   2925      2368         61     1787
+10:  adult        lab gained   4133      3616        116     2661
+11:    P13        lab gained    255       232         12      183
+12:    P13        lab   lost    211       194          2      170
+Saved the span-restricted positions and all rejected candidates in 30_loops/tables 
+	Command being timed: "Rscript 30_loops/section_30l_pileup_membership.R"
+	User time (seconds): 2.91
+	System time (seconds): 0.26
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 203816
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 98778
+	Voluntary context switches: 28
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 305056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:54:45 UTC 2026

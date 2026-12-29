@@ -1,0 +1,57 @@
+Sun Dec 27 17:22:51 UTC 2026
+ Rscript 65_methylation_panels/section_65p04b_inside_or_adjacent.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       inside
+no_gap  FALSE  TRUE
+  FALSE   788     0
+  TRUE   7959 12222
+# A tibble: 10 × 9
+   query                     n no_tss within_2kb no_gap contains adjacent
+   <chr>                 <int>  <int>      <int>  <int>    <int>    <int>
+ 1 gene_hmc laboratory   20969      0      20273  20183    12224     7959
+ 2 gene_hmc restored GTF 20969      0      20273  20183    20183        0
+ 3 gene_hmc tested BED   20969      0      20273  20183    12224     7959
+ 4 gene_mc laboratory    20969      0      20274  20181    12222     7959
+ 5 gene_mc restored GTF  20969      0      20274  20181    20181        0
+ 6 gene_mc tested BED    20969      0      20274  20181    12222     7959
+ 7 prom_hmc tested BED   20404      0      20397  20378    11822     8556
+ 8 prom_mc tested BED    20404      0      20397  20378    11822     8556
+ 9 tss_hmc tested BED    14153      0      14145  14138    14138        0
+10 tss_mc tested BED     14153      0      14145  14138    14138        0
+   immediately_before immediately_after
+                <int>             <int>
+ 1                  0              7959
+ 2                  0                 0
+ 3                  0              7959
+ 4                  0              7959
+ 5                  0                 0
+ 6                  0              7959
+ 7                  0              8556
+ 8                  0              8556
+ 9                  0                 0
+10                  0                 0
+# A tibble: 18 × 10
+   query      gene  chr    start    end   gap contains_tss adjacent before after
+   <chr>      <chr> <chr>  <int>  <int> <dbl> <lgl>        <lgl>    <lgl>  <lgl>
+ 1 gene_hmc … 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+ 2 gene_hmc … 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+ 3 gene_hmc … 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+ 4 gene_hmc … 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+ 5 gene_hmc … 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+ 6 gene_hmc … 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+ 7 gene_mc l… 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+ 8 gene_mc l… 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+ 9 gene_mc l… 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+10 gene_mc t… 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+11 gene_mc t… 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+12 gene_mc t… 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+13 prom_hmc … Lypl… chr1  4.81e6 4.81e6     0 FALSE        TRUE     FALSE  TRUE 
+14 prom_hmc … Tcea1 chr1  4.86e6 4.86e6     0 FALSE        TRUE     FALSE  TRUE 
+15 prom_hmc … Oprk1 chr1  5.59e6 5.59e6     0 FALSE        TRUE     FALSE  TRUE 
+16 prom_mc t… Lypl… chr1  4.81e6 4.81e6     0 FALSE        TRUE     FALSE  TRUE 
+17 prom_mc t… Tcea1 chr1  4.86e6 4.86e6     0 FALSE        TRUE     FALSE  TRUE 
+18 prom_mc t… Oprk1 chr1  5.59e6 5.59e6     0 FALSE        TRUE     FALSE  TRUE 
+Saved containment and adjacency comparisons in 65_methylation_panels/tables 
+Sun Dec 27 17:22:56 UTC 2026

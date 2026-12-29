@@ -1,0 +1,107 @@
+Sat Dec 26 16:16:01 UTC 2026
+Rscript 55_regulatory/section_55a_control_predictions.R
+bc5562a001732cceb7c0232b007ca43889f5bdfd18778cce035eedef206fec61  55_regulatory/section_55a_control_predictions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  flag_both flag_ac_loss     n
+1     FALSE        FALSE 73538
+2     FALSE         TRUE  7037
+3      TRUE        FALSE  3138
+4      TRUE         TRUE   121
+                sample_id stage condition    sex batch
+1  evoC-Bap1-P12-ctrl-F-1   P12   control female     3
+3  evoC-Bap1-P12-ctrl-M-1   P12   control   male     3
+9        evoC-Bap1-ctrl-F adult   control female     1
+11       evoC-Bap1-ctrl-M adult   control   male     1
+           [,1] [,2]
+P12_ctrl      2    4
+P12_mut       6    8
+adult_ctrl   10   12
+adult_mut    14   16
+   site chrom   start  n screen_p12 apart_p12 screen_adult apart_adult
+10    0  chr1 3400000  5   37.92483 3.4323921     67.83429    3.714035
+16    1  chr1 3515000  5   23.21845 0.2452545     43.69762    3.461903
+36    2  chr1 4331500  5   67.87083 4.7746353     87.97171    3.858627
+61    3  chr1 5017500  6   22.77192 8.6102238     47.94947    4.454315
+65    4  chr1 5021000 12   12.80687 1.2592554     53.84514    1.897198
+66    5  chr1 5021500  5   41.26365 1.6372147     86.84392    5.021164
+   screen_p12h apart_p12h screen_adulth apart_adulth screen_p12n apart_p12n
+10    4.074857  3.5938749     17.394753    9.3468571    4.401872  0.9517448
+16    2.349780  1.0631965     13.815727    2.0124063    4.788299  0.9040309
+36    1.549626  1.6706814      4.663743    5.1169591    4.574670  1.2223924
+61    6.342254  5.8591101     22.878329    0.5827122    4.291541  1.1822033
+65    3.547823  0.9129419     17.688843    1.7599945    4.035806  1.1968007
+66    5.940763  2.0222182     32.759463    4.1855946    4.526990  0.7789731
+   screen_adultn apart_adultn
+10      4.103068   0.63294253
+16      4.084963   0.16992500
+36      3.806029   0.12373537
+61      4.123964   0.24792751
+65      3.763956   0.22102688
+66      3.990241   0.09076546
+gain_quadratic_12_M 80315 windows
+gain_quadratic_11_M 83834 windows
+gain_quadratic_11_F 83834 windows
+gain_quadratic_12_F 80315 windows
+gain_quadratic_21_F 84860 windows
+gain_quadratic_22_F 81542 windows
+gain_quadratic_22_M 81542 windows
+gain_quadratic_21_M 84860 windows
+                            name selection calibration_early calibration_adult
+P12_ctrl...1 gain_quadratic_11_F  0,2,8,10                 3                11
+P12_ctrl...2 gain_quadratic_11_M  0,2,8,10                 1                 9
+P12_ctrl...3 gain_quadratic_12_F  0,2,9,11                 3                10
+P12_ctrl...4 gain_quadratic_12_M  0,2,9,11                 1                 8
+P12_ctrl...5 gain_quadratic_21_F  1,3,8,10                 2                11
+P12_ctrl...6 gain_quadratic_21_M  1,3,8,10                 0                 9
+P12_ctrl...7 gain_quadratic_22_F  1,3,9,11                 2                10
+P12_ctrl...8 gain_quadratic_22_M  1,3,9,11                 0                 8
+             held_early held_adult sex     n
+P12_ctrl...1          1          9   F 83834
+P12_ctrl...2          3         11   M 83834
+P12_ctrl...3          1          8   F 80315
+P12_ctrl...4          3         10   M 80315
+P12_ctrl...5          0          9   F 84860
+P12_ctrl...6          2         11   M 84860
+P12_ctrl...7          0          8   F 81542
+P12_ctrl...8          2         10   M 81542
+                 name target     group     n observed   screen calibrated
+1 gain_quadratic_11_F    p12       all 83834 40.33279 39.92476   41.31534
+2 gain_quadratic_11_F    p12 both_only  3138 26.65945 26.85551   27.68751
+3 gain_quadratic_11_F    p12   ac_only  7037 37.97850 38.05214   39.23658
+4 gain_quadratic_11_F  adult       all 83834 70.39817 71.88443   70.60337
+5 gain_quadratic_11_F  adult both_only  3138 60.13973 61.70685   60.56744
+6 gain_quadratic_11_F  adult   ac_only  7037 70.14873 71.04852   70.42364
+  mse_unadjusted mse_adjusted min_prediction max_prediction
+1       38.68128     38.70655     -8.2036389      100.54594
+2       29.33509     30.39348     -1.8727156       79.71719
+3       34.27839     35.50047      0.4747903       84.18793
+4       36.85517     34.24004     13.5939676       99.18753
+5       40.39630     37.88552     18.3383184       98.48880
+6       34.24783     32.95650     18.4397361       99.18753
+Saved control predictions and error estimates in 55_regulatory/tables 
+	Command being timed: "Rscript 55_regulatory/section_55a_control_predictions.R"
+	User time (seconds): 53.03
+	System time (seconds): 21.57
+	Percent of CPU this job got: 357%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1671852
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10186608
+	Voluntary context switches: 82
+	Involuntary context switches: 135
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 50208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 16:16:22 UTC 2026

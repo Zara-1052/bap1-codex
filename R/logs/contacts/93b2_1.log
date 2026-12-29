@@ -1,0 +1,133 @@
+Tue Dec 29 00:11:37 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93b2_four_groups.R
+c1155245d4192a483c016ea1d7da7697cf9f94f00ecfe75a0c529e0f7ce2c09a  93_rechecks/section_93b2_four_groups.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  stage    sex fold      sample_id_control batch_control condition_control
+1 adult female    1       evoC-Bap1-ctrl-F             1           control
+3 adult   male    1       evoC-Bap1-ctrl-M             1           control
+2 adult female    2    evoC-Bap1-ctrl-F-B2             2           control
+4 adult   male    2    evoC-Bap1-ctrl-M-B2             2           control
+5   P12 female    1 evoC-Bap1-P12-ctrl-F-1             3           control
+7   P12   male    1 evoC-Bap1-P12-ctrl-M-1             3           control
+6   P12 female    2 evoC-Bap1-P12-ctrl-F-2             3           control
+8   P12   male    2 evoC-Bap1-P12-ctrl-M-2             3           control
+  offset_control      sample_id_mutant batch_mutant condition_mutant
+1              8       evoC-Bap1-mut-F            1           mutant
+3             10       evoC-Bap1-mut-M            1           mutant
+2              9    evoC-Bap1-mut-F-B2            2           mutant
+4             11    evoC-Bap1-mut-M-B2            2           mutant
+5              0 evoC-Bap1-P12-mut-F-1            3           mutant
+7              2 evoC-Bap1-P12-mut-M-1            3           mutant
+6              1 evoC-Bap1-P12-mut-F-2            3           mutant
+8              3 evoC-Bap1-P12-mut-M-2            3           mutant
+  offset_mutant     pair
+1            12  b1_8_12
+3            14 b1_10_14
+2            13  b2_9_13
+4            15 b2_11_15
+5             4   s1_0_4
+7             6   s1_2_6
+6             5   s2_1_5
+8             7   s2_3_7
+Batch 1 female, additional 5hmCG change in the high-high group 1.127367 points
+  landmark chrom     start       end  n       H8      H12 lowM_lowK
+1  ub_1135 chr17  70484630  70488631 40 16.10022 36.17680         0
+2  ub_4675 chr14 122228612 122232613 77 10.97000 20.05866         0
+3  ub_1397  chr1  59313370  59317371 35 25.55044 37.84215         0
+4   ub_480 chr18  64787732  64791733 44 17.36288 27.32407         0
+5 ub_17908 chr13 111786250 111790251 76 25.58462 18.06592         0
+6  ub_1276  chr2  52244768  52248769 30 15.27216 27.41257         0
+    lowM_highK   highM_lowK highM_highK train policy rotations    change
+1 0.0000000000 0.0019456913 0.003747786     2    all       288 20.076575
+2 0.0000000000 0.0002939546 0.005974519     2    all       288  9.088652
+3 0.0001060133 0.0000000000 0.003207844     2    all       288 12.291717
+4 0.0000000000 0.0000000000 0.003654359     2    all       288  9.961193
+5 0.0000000000 0.0003227656 0.003919260     2    all       288 -7.518694
+6 0.0000000000 0.0000000000 0.002326121     2    all       288 12.140417
+  high_contribution low_contribution
+1        0.07524270                0
+2        0.05430033                0
+3        0.03942992                0
+4        0.03640177                0
+5       -0.02946772                0
+6        0.02824008                0
+             lowM_lowK lowM_highK highM_lowK highM_highK
+concordant        -1.0        0.0        0.0         1.0
+discordant         0.0        1.0       -1.0         0.0
+K_marginal        -0.5        0.5       -0.5         0.5
+me1_marginal      -0.5       -0.5        0.5         0.5
+         scope   file   scheme
+1       window   main original
+2       window   main      dna
+3 distant_body remote      dna
+4    recounted   main original
+5    recounted   main      dna
+window original 4752 used, 0 excluded
+Error in `mutate()`:
+ℹ In argument: `sex = pair$sex`.
+Caused by error in `pair$sex`:
+! $ operator is invalid for atomic vectors
+Backtrace:
+     ▆
+  1. ├─global pair_effects(selected, fit, pairs[j, ], trial$scheme, form, trial$scope)
+  2. │ └─bind_rows(rows) %>% ...
+  3. ├─dplyr::mutate(...)
+  4. ├─dplyr:::mutate.data.frame(...)
+  5. │ └─dplyr:::mutate_cols(.data, dplyr_quosures(...), by)
+  6. │   ├─base::withCallingHandlers(...)
+  7. │   └─dplyr:::mutate_col(dots[[i]], data, mask, new_columns)
+  8. │     └─mask$eval_all_mutate(quo)
+  9. │       └─dplyr (local) eval()
+ 10. └─base::.handleSimpleError(...)
+ 11.   └─dplyr (local) h(simpleError(msg, call))
+ 12.     └─rlang::abort(message, class = error_class, parent = parent, call = error_call)
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 93_rechecks/section_93b2_four_groups.R"
+	User time (seconds): 1.83
+	System time (seconds): 0.12
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 179936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 51441
+	Voluntary context switches: 29
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Tue Dec 29 00:11:39 UTC 2026

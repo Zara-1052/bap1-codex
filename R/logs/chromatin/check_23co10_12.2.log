@@ -1,0 +1,59 @@
+Mon Dec 28 23:38:28 UTC 2026
+Rscript verification/chromatin/check_23co10_12.R
+                                table                             match_by
+                               <char>                               <char>
+1:       igg/snr_background_shape.tsv assay|pair|primary|shape|anchor|cell
+2: igg/snr_background_shape_means.tsv       cohort|assay|cell|shape|anchor
+    field  rows paired changed changed_missing changed_sign      max_abs
+   <char> <int>  <int>   <int>           <int>        <int>        <num>
+1:    adj  1584   1578     924               0            1 0.0009253986
+2:    max   672    672     396               0            1 0.0004603622
+                                                            example
+                                                             <char>
+1: RING1B_adult|260430_p4|FALSE|igg_ctrl|quiet_inter|me3_only__none
+2:                         all|H3K27me3_adult|ov_up|territory|quiet
+                      table match_by                field  rows paired changed
+                     <char>   <char>               <char> <int>  <int>   <int>
+1: igg/igg_class_shares.tsv    class             IgG_ctrl     8      8       1
+2: igg/igg_class_shares.tsv    class              IgG_mut     8      8       4
+3: igg/igg_class_shares.tsv    class      IgG_ctrl_enrich     8      8       1
+4: igg/igg_class_shares.tsv    class IgG_mut_vs_ctrl_log2     8      8       3
+   changed_missing changed_sign      max_abs example
+             <int>        <int>        <num>  <char>
+1:               0            0 2.775558e-17   flank
+2:               0            0 1.110223e-16   quiet
+3:               0            0 1.110223e-16   flank
+4:               0            0 4.813858e-16   flank
+rna 29 clustered model objects including all memberships and scores identical.
+rna/isolated 29 clustered model objects including all memberships and scores identical.
+rna/requantified 29 clustered model objects including all memberships and scores identical.
+          assay      pair primary     shape      anchor             cell
+         <char>    <char>  <lgcl>    <char>      <char>           <char>
+1: RING1B_adult 260430_p4   FALSE territory quiet_genic ov_down_readable
+   original_enrichment revised_enrichment       as_read     workbook was_used
+                 <num>              <num>         <num>        <num>   <lgcl>
+1:            7.668972           7.668201 -7.718642e-07 1.272736e-06     TRUE
+   now_used     change changed_sign
+     <lgcl>      <num>       <lgcl>
+1:     TRUE 2.0446e-06         TRUE
+   primary  rows  used new_eligibility reversals
+    <lgcl> <int> <int>           <int>     <int>
+1:    TRUE  1512  1356               0         0
+2:   FALSE    72    66               0         1
+    pair      expected         found
+   <int>         <num>         <num>
+1:     1  5.554793e-07  5.554793e-07
+2:     2  7.755226e-08  7.755226e-08
+3:     3 -1.697974e-07 -1.697974e-07
+4:     4  5.471442e-07  5.471442e-07
+as_read largest 23a to 26m share effect difference 2.487847e-16 
+    pair      expected         found
+   <int>         <num>         <num>
+1:     1  5.554793e-07  5.554793e-07
+2:     2  7.755226e-08  7.755226e-08
+3:     3 -1.697974e-07 -1.697974e-07
+4:     4  5.471442e-07  5.471442e-07
+workbook largest 23a to 26m share effect difference 3.330669e-16 
+4 byte-identical exports and 17 paired exports checked.
+Mon Dec 28 23:38:30 UTC 2026
+status=0

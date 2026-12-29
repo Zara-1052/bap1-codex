@@ -1,0 +1,778 @@
+Sun Dec 27 14:01:09 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/probe_31cross_strategy.R
+9aa150870fb7eed62932e505847e97f95350ad0fbfb2017dc20ebbce718f11ea  verification/contacts/probe_31cross_strategy.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+
+FUNCTION createUniverse 
+function (Alist, joinR = TRUE) 
+{
+    is.integer0 <- function(x) {
+        is.integer(x) && length(x) == 0L
+    }
+    uniList <- unlist(methods::as(Alist, "GRangesList"))
+    if (joinR == TRUE) {
+        uniList <- regioneR::joinRegions(uniList)
+    }
+    return(uniList)
+}
+
+FUNCTION crosswiseMatrix 
+function (mPT, zs.type = "norm_zscore", ...) 
+{
+    A.obj <- getMultiEvaluation(mPT)
+    mat <- do.call("cbind", lapply(seq_along(A.obj), FUN = function(i, 
+        A.obj, zs.type) {
+        as.numeric(A.obj[[i]][, zs.type])
+    }, A.obj, zs.type))
+    colnames(mat) <- names(A.obj)
+    rownames(mat) <- A.obj[[1]][, 2]
+    mat <- as.matrix(mat)
+    return(mat)
+}
+
+FUNCTION cleanCrosswiseMatrix 
+function (GM, GM_pv, pvcut, scale, subEX) 
+{
+    GM[GM_pv > pvcut] <- subEX
+    if (scale == TRUE) {
+        GM <- scale(GM)
+    }
+    GM[is.nan(GM)] <- subEX
+    stopifnot(`All values of the matrix are 0` = sum(GM) != 0)
+    return(GM)
+}
+
+FUNCTION resampleRegions 
+function (A, universe, per.chromosome = FALSE, ...) 
+{
+    if (!hasArg(A)) 
+        stop("A is missing")
+    if (!hasArg(universe)) 
+        stop("universe is missing")
+    if (!is.logical(per.chromosome)) 
+        stop("per.chromosome must be logical")
+    A <- toGRanges(A)
+    universe <- toGRanges(universe)
+    if (per.chromosome) {
+        chrResample <- function(chr) {
+            Achr <- A[seqnames(A) == chr]
+            universe.chr <- universe[seqnames(universe) == chr]
+            resample.chr <- universe.chr[sample(1:length(universe.chr), 
+                length(Achr))]
+            return(resample.chr)
+        }
+        chr.resampled <- lapply(as.list(seqlevels(A)), chrResample)
+        resampled <- do.call(c, chr.resampled)
+    }
+    else {
+        resampled <- universe[sample(1:length(universe), length(A))]
+    }
+    return(resampled)
+}
+
+FUNCTION permTest 
+function (A, ntimes = 100, randomize.function, evaluate.function, 
+    alternative = "auto", min.parallel = 1000, force.parallel = NULL, 
+    randomize.function.name = NULL, evaluate.function.name = NULL, 
+    verbose = FALSE, ...) 
+{
+    alternative <- match.arg(alternative, c("less", "greater", 
+        "auto"))
+    if (!hasArg(A)) 
+        stop("A is missing")
+    if (!is.numeric(ntimes)) 
+        stop("ntime must be numeric")
+    if (!hasArg(randomize.function)) 
+        stop("randomize.function is missing")
+    if (!is.function(randomize.function)) 
+        stop("randomize.function must be a function")
+    if (!hasArg(evaluate.function)) 
+        stop("evaluate.function is missing")
+    if (!(is.function(evaluate.function) | is.list(evaluate.function))) 
+        stop("evaluate.function must be a function")
+    if (!is.numeric(min.parallel)) 
+        stop("min.parallel must be numeric")
+    if (ntimes < 100) 
+        print(paste0("Note: The minimum p-value with only ", 
+            ntimes, " permutations is ", 1/(ntimes + 1), ". You should consider increasing the number of permutations."))
+    A <- toGRanges(A)
+    if (!is.null(force.parallel)) {
+        doParallel <- force.parallel
+    }
+    else {
+        doParallel <- (length(A) * ntimes > min.parallel)
+        if (verbose) 
+            message("Auto-setting parallel computing to: ", doParallel)
+    }
+    if (!is.list(evaluate.function)) {
+        if (is.null(evaluate.function.name)) {
+            evaluate.function.name <- as.character(match.call()["evaluate.function"])
+        }
+        ef <- list()
+        ef[[evaluate.function.name]] <- evaluate.function
+        evaluate.function <- ef
+    }
+    else {
+        if (!is.null(evaluate.function.name)) {
+            names(evaluate.function) <- evaluate.function.name
+        }
+        else {
+            if (is.null(names(evaluate.function))) {
+                names(evaluate.function) <- paste0("Function", 
+                  seq_len(length(evaluate.function)))
+            }
+        }
+    }
+    if (is.null(randomize.function.name)) {
+        randomize.function.name <- match.call()["randomize.function"]
+    }
+    original.evaluate <- sapply(seq_len(length(evaluate.function)), 
+        function(i, ...) {
+            return(evaluate.function[[i]](A, ...))
+        }, ...)
+    if (!is.numeric(original.evaluate)) {
+        stop(paste0("The evaluation function must return a numeric value but it returned an object of class ", 
+            class(original.evaluate)))
+    }
+    if (verbose) {
+        pb <- txtProgressBar(min = 0, max = ntimes, style = 3)
+        setTxtProgressBar(pb, 0)
+    }
+    randomize_and_evaluate <- function(foo, ...) {
+        randomA <- randomize.function(A, ...)
+        if (verbose) {
+            setTxtProgressBar(pb, foo)
+        }
+        rand.evaluate <- sapply(seq_len(length(evaluate.function)), 
+            function(i, ...) {
+                return(evaluate.function[[i]](randomA, ...))
+            }, ...)
+        return(rand.evaluate)
+    }
+    if (doParallel) {
+        if (verbose) {
+            random.evaluate <- numeric()
+            chunk.size <- max(round(ntimes/100 + 1), 10)
+            e <- 0
+            done <- FALSE
+            while (!done) {
+                s <- e + 1
+                e <- s + chunk.size
+                if (e >= ntimes) {
+                  e <- ntimes
+                  done <- TRUE
+                }
+                random.evaluate <- rbind(random.evaluate, do.call(rbind, 
+                  mclapply(c(s:e), randomize_and_evaluate, ...)))
+                setTxtProgressBar(pb, e)
+            }
+        }
+        else {
+            random.evaluate <- do.call(rbind, mclapply(seq_len(ntimes), 
+                randomize_and_evaluate, ...))
+        }
+    }
+    else {
+        random.evaluate <- do.call(rbind, lapply(seq_len(ntimes), 
+            randomize_and_evaluate, ...))
+    }
+    results <- list()
+    for (i in seq_len(length(evaluate.function))) {
+        func.name <- names(evaluate.function)[i]
+        orig.ev <- original.evaluate[i]
+        rand.ev <- random.evaluate[, i]
+        num.nas <- length(which(is.na(rand.ev)))
+        num.valid.values <- ntimes - num.nas
+        if (num.valid.values < ntimes) {
+            if (num.valid.values > 0) {
+                warning(paste0(num.nas, " iterations returned NA or NaN. Only ", 
+                  , " iterations have been used to compute the p-value."))
+            }
+            else {
+                warning(paste0("All ", num.nas, " iterations returned NA or NaN. No valid values returned. It is not possible to compute the p-value nor z-score."))
+            }
+        }
+        if (num.valid.values > 0) {
+            if (alternative == "auto") {
+                alt <- ifelse(orig.ev < mean(rand.ev, na.rm = TRUE), 
+                  "less", "greater")
+            }
+            else {
+                alt <- alternative
+            }
+            if (alt == "less") {
+                pval <- (sum(orig.ev >= rand.ev, na.rm = TRUE) + 
+                  1)/(num.valid.values + 1)
+            }
+            else {
+                pval <- (sum(orig.ev <= rand.ev, na.rm = TRUE) + 
+                  1)/(num.valid.values + 1)
+            }
+            if (alternative == "greater" & orig.ev < mean(rand.ev, 
+                na.rm = TRUE)) 
+                message("Alternative is greater and the observed statistic is less than the permuted statistic mean. Maybe you want to use recomputePermTest to change the alternative hypothesis.")
+            if (alternative == "less" & orig.ev > mean(rand.ev, 
+                na.rm = TRUE)) 
+                message("Alternative is less and the observed statistic is greater than the permuted statistic mean. Maybe you want to use recomputePermTest to change the alternative hypothesis.")
+            if (orig.ev == 0 & all(rand.ev == 0)) {
+                warning(paste0("All permuted values and the original evaluation value are equal to 0. Z-score cannot be computed."))
+                pval <- 1
+                zscore <- NA
+            }
+            else {
+                zscore <- round((orig.ev - mean(rand.ev, na.rm = TRUE))/stats::sd(rand.ev, 
+                  na.rm = TRUE), 4)
+            }
+        }
+        else {
+            pval <- NA
+            zscore <- NA
+            alt <- alternative
+        }
+        if (!is.na(pval)) {
+            if (!is.finite(zscore)) {
+                warning(paste0("All permuted values are equal to ", 
+                  rand.ev[1], ". Z-score is infinite."))
+            }
+        }
+        res <- list(pval = pval, ntimes = ntimes, alternative = alt, 
+            observed = orig.ev, permuted = rand.ev, zscore = zscore, 
+            evaluate.function = evaluate.function[[i]], evaluate.function.name = func.name, 
+            randomize.function = randomize.function, randomize.function.name = randomize.function.name)
+        class(res) <- "permTestResults"
+        results[[func.name]] <- res
+    }
+    class(results) <- "permTestResultsList"
+    return(results)
+}
+
+FUNCTION numOverlaps 
+function (A, B, count.once = FALSE, ...) 
+{
+    if (!hasArg(A)) 
+        stop("A is missing")
+    if (!hasArg(B)) 
+        stop("B is missing")
+    if (count.once) {
+        return(length(which(overlapRegions(A, B, only.boolean = TRUE, 
+            ...))))
+    }
+    else {
+        return(overlapRegions(A, B, only.count = TRUE, ...))
+    }
+}
+
+FUNCTION randomizeRegions 
+function (A, genome = "hg19", mask = NULL, allow.overlaps = TRUE, 
+    per.chromosome = FALSE, ...) 
+{
+    if (!hasArg(A)) 
+        stop("A is missing")
+    if (!is.logical(allow.overlaps)) 
+        stop("allow.overlaps must be logical")
+    if (!is.logical(per.chromosome)) 
+        stop("per.chromosome must be logical")
+    A <- toGRanges(A)
+    if (any(end(A) < start(A))) {
+        stop("There are regions with negative width. Start must always be smaller than end.")
+    }
+    if (length(A) == 0) {
+        return(A)
+    }
+    gam <- getGenomeAndMask(genome = genome, mask = mask)
+    genome <- gam$genome
+    mask <- gam$mask
+    if (per.chromosome == TRUE) {
+        missing.chrs <- setdiff(levels(seqnames(A)), levels(seqnames(genome)))
+        if (length(missing.chrs > 0)) {
+            stop(paste("The chromosomes **", paste(missing.chrs, 
+                sep = ", "), "** of A are not present in the genome. It is not possible to use \"per.chromosome\" with this dataset.", 
+                sep = ""))
+        }
+        random.regions <- copySeqLevels(to = GRanges(), from = genome)
+        for (chr in seqlevels(A)) {
+            chr.A <- A[seqnames(A) == chr]
+            if (length(chr.A) > 0) {
+                chr.genome <- genome[seqnames(genome) == chr]
+                chr.mask <- mask[seqnames(mask) == chr]
+                new.regions <- randomizeRegions(chr.A, chr.genome, 
+                  chr.mask, per.chromosome = FALSE, allow.overlaps = allow.overlaps)
+                random.regions <- c(random.regions, new.regions)
+            }
+        }
+        return(random.regions)
+    }
+    A <- copySeqLevels(to = A, from = genome)
+    ntimes <- 0
+    random.regions <- setNames(A[0], NULL)
+    pending <- A
+    while (ntimes < 10) {
+        orig.pending.len <- length(pending)
+        rand.reg.list <- randomizeFastWithNoOverlappingControl(pending, 
+            genome = genome, mask = mask, ...)
+        tt <- do.call(rbind, rand.reg.list[!is.na(rand.reg.list)])
+        random.regs <- GRanges(seqnames = as.character(tt[, 1]), 
+            ranges = IRanges::IRanges(start = as.numeric(tt[, 
+                2]), end = as.numeric(tt[, 3])))
+        random.regs <- copySeqLevels(to = random.regs, from = genome)
+        pend <- pending[is.na(rand.reg.list)]
+        if (allow.overlaps == FALSE) {
+            rr <- removeOverlapping(random.regs)
+            random.regs <- rr$rs
+            pend <- c(pend, rr$overlapping, ignore.mcols = TRUE)
+        }
+        random.regions <- c(random.regions, random.regs, ignore.mcols = TRUE)
+        pending <- pend
+        if (length(pending) == 0) {
+            return(random.regions)
+        }
+        else {
+            if (allow.overlaps == FALSE) {
+                mask <- c(mask, copySeqLevels(to = random.regions, 
+                  from = genome), ignore.mcols = TRUE)
+            }
+            ntimes <- ntimes + 1
+            if (length(pending) > orig.pending.len * 0.7) {
+                ntimes <- 99
+            }
+        }
+    }
+    if (allow.overlaps == TRUE) {
+        random.regions <- c(random.regions, private_randomizeRegions(A = pending, 
+            genome = genome, mask = mask, allow.overlaps = TRUE, 
+            ...), ignore.mcols = TRUE)
+        return(random.regions)
+    }
+    else {
+        mask <- c(mask, copySeqLevels(to = random.regions, from = genome), 
+            ignore.mcols = TRUE)
+        ntimes <- 0
+        while (ntimes < 10 && length(pending) > 100) {
+            pending.len <- length(pending)
+            ran.regs <- private_randomizeRegions(A = pending, 
+                genome = genome, mask = mask, allow.overlaps = TRUE, 
+                ...)
+            rr <- removeOverlapping(rs = ran.regs)
+            random.regions <- c(random.regions, rr$rs, ignore.mcols = TRUE)
+            pending <- rr$overlapping
+            ntimes <- ntimes + 1
+        }
+        if (length(pending) == 0) {
+            return(random.regions)
+        }
+        else {
+            ran.regs <- private_randomizeRegions(A = pending, 
+                genome = genome, mask = mask, allow.overlaps = FALSE, 
+                ...)
+            return(c(random.regions, ran.regs, ignore.mcols = TRUE))
+        }
+    }
+    warning("We should not reach this point (end of randomizeRegions), this is a bug")
+    return(NA)
+}
+
+FUNCTION randomizeFastWithNoOverlappingControl 
+function (A, genome, mask, max.retries = 5, ...) 
+{
+    gam <- getGenomeAndMask(genome = genome, mask = mask)
+    genome <- toDataframe(genome)
+    genome$chr <- as.character(genome$chr)
+    mask.chr <- as.character(seqnames(mask))
+    mask.start <- start(mask)
+    mask.end <- end(mask)
+    chrs <- as.numeric(genome$end)
+    chrs <- cumsum(chrs)
+    genome.length <- chrs[length(chrs)]
+    getValidReg <- function(reg.width) {
+        reg.start <- round(runif(1) * (genome.length - reg.width))
+        num.chr.start <- which(chrs >= reg.start)[1]
+        num.chr.end <- which(chrs >= reg.start + reg.width)[1]
+        if (num.chr.start != num.chr.end) {
+            return(NA)
+        }
+        if (num.chr.start > 1) 
+            reg.start <- reg.start - chrs[num.chr.start - 1]
+        reg.end <- reg.start + reg.width
+        chr <- genome[num.chr.start, 1]
+        if (any(mask.chr == chr & mask.start < reg.end & mask.end > 
+            reg.start)) {
+            return(NA)
+        }
+        return(list(chr = chr, start = reg.start, end = reg.end))
+    }
+    reg.widths <- width(A) - 1
+    rand.reg.list <- lapply(reg.widths, getValidReg)
+    retries <- 0
+    nas <- which(is.na(rand.reg.list))
+    while (length(nas) > 0 & retries < max.retries) {
+        rand.reg.list[nas] <- lapply(reg.widths[nas], getValidReg)
+        retries <- retries + 1
+        nas <- which(is.na(rand.reg.list))
+    }
+    return(rand.reg.list)
+}
+
+FUNCTION getMultiEvaluation 
+function (rR, namesRS = NULL) 
+{
+    stopifnot(`rR is missing` = methods::hasArg(rR))
+    stopifnot(`rR must be an object of class genoMatriXeR or multiLocalZScore` = {
+        methods::is(rR, "genoMatriXeR") | methods::is(rR, "multiLocalZScore")
+    })
+    if (methods::is(rR, "genoMatriXeR")) {
+        if (!is.null(namesRS)) {
+            if (!all(namesRS %in% names(gmxrMultiOverlaps(rR)))) {
+                warning("One or more of namesRS is not a name of a region set in rR")
+            }
+        }
+        else {
+            namesRS <- names(gmxrMultiOverlaps(rR))
+        }
+        res <- gmxrMultiOverlaps(rR)[namesRS]
+        res <- res[!vapply(res, is.null, TRUE)]
+    }
+    if (methods::is(rR, "multiLocalZScore")) {
+        if (!is.null(namesRS)) {
+            if (!all(namesRS %in% names(mlzsMultiLocalZscores(rR)$shifed_ZSs))) {
+                warning("One or more of namesRS is not a name of a region set in rR")
+            }
+        }
+        else {
+            namesRS <- names(mlzsMultiLocalZscores(rR)$shifed_ZSs)
+        }
+        resTable <- mlzsMultiLocalZscores(rR)$resumeTab
+        rownames(resTable) <- NULL
+        resTable <- resTable[, -8, drop = FALSE]
+        res <- list(resumeTable = resTable, shifts = mlzsMultiLocalZscores(rR)$shifed_ZSs[namesRS])
+        res[["shifts"]] <- res[["shifts"]][!vapply(res[["shifts"]], 
+            is.null, TRUE)]
+    }
+    return(res)
+}
+
+FUNCTION getHClust 
+function (rR, hctype = "rows") 
+{
+    stopifnot(`rR is missing` = methods::hasArg(rR))
+    stopifnot(`rR must be of class genoMatriXeR or multiLocalZScore` = {
+        methods::is(rR, "genoMatriXeR") | methods::is(rR, "multiLocalZScore")
+    })
+    stopifnot(`hctype must be rows or cols` = {
+        hctype == "rows" | hctype == "cols"
+    })
+    if (methods::is(rR, "genoMatriXeR")) {
+        if (hctype == "rows") {
+            mod <- gmxrMatrix(rR)$FitRow
+        }
+        if (hctype == "cols") {
+            mod <- gmxrMatrix(rR)$FitCol
+            if (is.null(mod)) {
+                mod <- gmxrMatrix(rR)$FitRow
+            }
+        }
+    }
+    if (methods::is(rR, "multiLocalZScore")) {
+        mod <- mlzsMatrix(rR)$FitRow
+        if (hctype == "cols") {
+            warning(" For a multiLocalZScore objects columns clustering is not allowed,\n              row clustering will be retrived instead.")
+        }
+    }
+    return(mod)
+}
+
+FUNCTION getMatrix 
+function (rR) 
+{
+    stopifnot(`rR is missing` = methods::hasArg(rR))
+    stopifnot(`rR must be of class genoMatriXeR or multiLocalZScore` = {
+        methods::is(rR, "genoMatriXeR") | methods::is(rR, "multiLocalZScore")
+    })
+    if (methods::is(rR, "genoMatriXeR")) {
+        if (is.null(rR@matrix[[1]])) {
+            warning("no matrix computed for genoMatriXeR object, run first makeCrosswiseMatrix()")
+        }
+        GM <- gmxrMatrix(rR)$GMat
+    }
+    if (methods::is(rR, "multiLocalZScore")) {
+        if (is.null(rR@matrix[[1]])) {
+            warning("no matrix computed for multiLocalZScore object, run first makeLZMatrix()")
+        }
+        GM <- mlzsMatrix(rR)$LZM
+    }
+    return(GM)
+}
+
+FUNCTION plotCrosswiseMatrix 
+function (mPT, lineColor = NA, interpolate = FALSE, colMatrix = "default", 
+    matrix_type = "association", cor = "row", maxVal = NA, main = "", 
+    ord_mat = NULL) 
+{
+    stopifnot(`mPT is missing` = methods::hasArg(mPT))
+    stopifnot(`mPT needs to be a genoMatriXeR object or a numeric matrix` = {
+        methods::is(mPT, "genoMatriXeR") | methods::is(mPT, "matrix")
+    })
+    stopifnot(`The matrix slot of mPT is empty, run first makeCrosswiseMatrix()` = !is.null(gmxrMatrix(mPT)[[1]]))
+    stopifnot(`Invalid matrix_type, choose 'association' or 'correlation'` = matrix_type %in% 
+        c("association", "correlation"))
+    stopifnot(`Invalid cor value, choose 'row' or 'col'` = cor %in% 
+        c("row", "col"))
+    stopifnot(`maxVal has to be a numerical value, 'max' or NA` = {
+        is.na(maxVal) | is.numeric(maxVal) | maxVal == "max"
+    })
+    if (methods::is(mPT, "genoMatriXeR")) {
+        if (matrix_type == "association") {
+            GM <- getMatrix(mPT)
+            title <- "Association Matrix"
+            if (is.na(maxVal)) {
+                maxVal <- quantile(abs(GM), 0.95)
+            }
+            if (maxVal == "max") {
+                maxVal <- max(c(abs(max(GM)), abs(min(GM))))
+            }
+        }
+        if (matrix_type == "correlation") {
+            if (cor == "row") {
+                GM <- gmxrMatrix(mPT)$GMat_corX
+            }
+            if (cor == "col") {
+                GM <- gmxrMatrix(mPT)$GMat_corY
+            }
+            title <- "Correlation Matrix"
+            maxVal <- 1
+        }
+    }
+    if (is.matrix(mPT)) {
+        GM <- mPT
+        if (is.na(maxVal)) {
+            maxVal <- max(c(abs(max(GM)), abs(min(GM))))
+        }
+    }
+    if (length(colMatrix) == 1) {
+        if (colMatrix == "default") {
+            colMatrix <- rev(c(rev(RColorBrewer::brewer.pal(9, 
+                "PuBuGn")), RColorBrewer::brewer.pal(9, "YlOrRd")))
+        }
+    }
+    if (!is.null(ord_mat)) {
+        if (is.list(ord_mat)) {
+            if (length(ord_mat) == 2) {
+                GM <- GM[ord_mat[[1]], ord_mat[[2]], drop = FALSE]
+            }
+        }
+    }
+    DF <- reshape2::melt(GM, varnames = c("X", "Y"))
+    if (interpolate == FALSE) {
+        ggplot2::ggplot(DF, ggplot2::aes_string(x = "X", y = "Y")) + 
+            ggplot2::geom_tile(ggplot2::aes_string(fill = "value"), 
+                color = lineColor) + ggplot2::scale_fill_gradientn(colours = rev(colMatrix), 
+            limits = c(-maxVal, maxVal), oob = scales::squish) + 
+            ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 90, 
+                size = 6, hjust = 0.95, vjust = 0.2), axis.text.y = ggplot2::element_text(size = 6)) + 
+            ggplot2::labs(subtitle = title, title = main, caption = gmxrParam(mPT)$ranFUN) + 
+            ggplot2::coord_equal()
+    }
+    else {
+        ggplot2::ggplot(DF, ggplot2::aes_string(x = "X", y = "Y")) + 
+            ggplot2::geom_raster(ggplot2::aes_string(fill = "value"), 
+                interpolate = TRUE) + ggplot2::scale_fill_gradientn(colours = rev(colMatrix), 
+            limits = c(-maxVal, maxVal), oob = scales::squish) + 
+            ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 90, 
+                size = 6, hjust = 0.95, vjust = 0.2), axis.text.y = ggplot2::element_text(size = 6)) + 
+            ggplot2::labs(subtitle = title, title = main, caption = gmxrParam(mPT)$ranFUN) + 
+            ggplot2::coord_equal()
+    }
+}
+
+FUNCTION plotCrosswiseDimRed 
+function (mPT, type = "PCA", GM_clust = NA, clust_met = "hclust", 
+    nc = 5, listRS = NULL, main = "", labSize = 2, emphasize = FALSE, 
+    labAll = FALSE, labMaxOverlap = 100, ellipse = TRUE, colPal = NULL, 
+    perplexity = 10, theta = 0.1, return_table = FALSE, return_plot = TRUE, 
+    ...) 
+{
+    stopifnot(`mPT is missing` = methods::hasArg(mPT))
+    stopifnot(`mPT needs to be a genoMatriXeR object or a numeric matrix` = {
+        methods::is(mPT, "genoMatriXeR") | methods::is(mPT, "matrix")
+    })
+    stopifnot(`The matrix slot of mPT is empty, run first makeCrosswiseMatrix()` = !is.null(gmxrMatrix(mPT)[[1]]))
+    stopifnot(`type must be 'PCA', 'tSNE' or 'UMAP'` = type %in% 
+        c("PCA", "tSNE", "UMAP"))
+    stopifnot(`clust_met must be 'hclust', 'kmeans' or 'pam'` = clust_met %in% 
+        c("hclust", "kmeans", "pam"))
+    if (methods::is(mPT, "genoMatriXeR")) {
+        GM <- getMatrix(mPT)
+    }
+    else if (is.matrix(mPT)) {
+        GM <- mPT
+    }
+    if (!all(unlist(listRS) %in% names(gmxrMultiOverlaps(mPT)))) {
+        warning("One or more elements in listRS do not match region set names in mPT")
+    }
+    if (is.na(GM_clust)) {
+        if (clust_met == "hclust") {
+            clust_tab <- stats::cutree(gmxrMatrix(mPT)$FitRow, 
+                k = nc)
+            clust_tab <- clust_tab[rownames(GM)]
+        }
+        if (clust_met == "kmeans") {
+            GM_clust <- stats::kmeans(GM, centers = nc)
+            clust_tab <- GM_clust$cluster
+        }
+        if (clust_met == "pam") {
+            GM_clust <- cluster::pam(GM, k = nc)
+            clust_tab <- GM_clust$cluster
+        }
+    }
+    sil <- cluster::silhouette(clust_tab, dist(GM))
+    sumSil <- summary(sil)
+    vecSil <- sumSil$clus.avg.widths
+    df <- df1 <- data.frame()
+    vec <- vec2 <- vec3 <- vector()
+    df1 <- do.call("rbind", lapply(seq_len(nc), function(i) {
+        nms <- names(clust_tab[clust_tab == i])
+        df <- data.frame(Name = nms, Cluster = rep(paste0("clust_", 
+            i), length(nms)), ASW = rep(vecSil[i], length(nms)))
+    }))
+    df1[is.na(df1)] <- 0
+    if (type == "PCA") {
+        pdr_out <- stats::princomp(GM, scores = TRUE)
+        PoV <- round(pdr_out$sdev^2/sum(pdr_out$sdev^2) * 100, 
+            2)
+        pdr_df <- data.frame(pdr_out$scores)
+        pdr_df <- pdr_df[, c("Comp.1", "Comp.2")]
+        colnames(pdr_df) <- c("x", "y")
+        pdr_df$Name <- rownames(GM)
+    }
+    if (type == "tSNE") {
+        pdr_out <- Rtsne::Rtsne(GM, perplexity = perplexity, 
+            theta = theta, check_duplicates = FALSE)
+        pdr_df <- data.frame(x = pdr_out$Y[, 1], y = pdr_out$Y[, 
+            2], Name = rownames(GM))
+    }
+    if (type == "UMAP") {
+        pdr_out <- umap::umap(GM)
+        pdr_df <- data.frame(x = pdr_out$layout[, 1], y = pdr_out$layout[, 
+            2], Name = rownames(GM))
+    }
+    if (main == "") {
+        main <- deparse(substitute(mPT))
+    }
+    pdr_df$clust <- paste0("clust_", as.factor(clust_tab))
+    if (!is.null(listRS) & emphasize) {
+        anno_clust <- do.call("rbind", mapply(FUN = function(x, 
+            y) {
+            data.frame(clust_name = rep(y, length(x)), rs_name = x)
+        }, listRS, names(listRS), SIMPLIFY = FALSE))
+        pdr_df <- merge(pdr_df, anno_clust, by.x = "Name", by.y = "rs_name", 
+            all.x = TRUE, all.y = FALSE)
+        pdr_df$clust1 <- pdr_df$clust_name
+        pdr_df$clust1[is.na(pdr_df$clust1)] <- "none"
+        sel_clust <- pdr_df$clust[pdr_df$clust1 != "none"]
+        pdr_df$clust2 <- pdr_df$clust
+        pdr_df$clust2[!(pdr_df$clust %in% sel_clust)] <- "none"
+        pdr_df$clust <- pdr_df$clust2
+        pdr_df_emph <- pdr_df[pdr_df$clust != "none", ]
+    }
+    else if (emphasize) {
+        warning("Emphasize is set to TRUE but listRS is NULL, ignoring emphasize")
+        pdr_df_emph <- pdr_df
+    }
+    p <- ggplot2::ggplot(pdr_df, ggplot2::aes_string(x = "x", 
+        y = "y", label = "Name", color = "clust")) + ggplot2::geom_point()
+    if (emphasize & ellipse) {
+        p <- p + ggplot2::stat_ellipse(data = pdr_df_emph, type = "t", 
+            geom = "polygon", alpha = 0.15)
+    }
+    else if (ellipse) {
+        p <- p + ggplot2::stat_ellipse(type = "t", geom = "polygon", 
+            alpha = 0.15)
+    }
+    if (emphasize & !labAll) {
+        p <- p + ggrepel::geom_text_repel(data = pdr_df_emph, 
+            size = labSize, ggplot2::aes_string(label = "Name"), 
+            max.overlaps = labMaxOverlap, point.padding = 0.5, 
+            segment.color = "grey")
+    }
+    else {
+        p <- p + ggrepel::geom_text_repel(size = labSize, ggplot2::aes_string(label = "Name"), 
+            max.overlaps = labMaxOverlap, point.padding = 0.5, 
+            segment.color = "grey")
+    }
+    if (type == "PCA") {
+        p <- p + ggplot2::labs(title = "PCA plot", subtitle = main, 
+            caption = paste0("clusterization method: ", clust_met), 
+            x = paste0("PC1: ", PoV[1], "%"), y = paste0("PC2: ", 
+                PoV[2], "%"))
+    }
+    if (type == "tSNE") {
+        p <- p + ggplot2::labs(title = "tSNE plot", subtitle = main, 
+            caption = paste0("perplexity: ", perplexity, " theta: ", 
+                theta, "\n", "clusterization method: ", clust_met), 
+            x = "tSNE-1", y = "tSNE-2")
+    }
+    if (type == "UMAP") {
+        p <- p + ggplot2::labs(title = "UMAP plot", subtitle = main, 
+            caption = paste0("clusterization method: ", clust_met), 
+            x = "UMAP-1", y = "UMAP-2")
+    }
+    pal <- plotPal(colPal)
+    p <- p + ggplot2::scale_color_manual(values = pal(nc)) + 
+        ggplot2::scale_fill_manual(values = pal(nc)) + mendel_theme()
+    if (return_table == TRUE) {
+        if (return_plot == TRUE) {
+            plot(p)
+        }
+        return(df1)
+    }
+    else {
+        if (return_plot == TRUE) {
+            return(p)
+        }
+    }
+}
+	Command being timed: "Rscript verification/contacts/probe_31cross_strategy.R"
+	User time (seconds): 8.66
+	System time (seconds): 0.49
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 839720
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 225179
+	Voluntary context switches: 30
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 608
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:01:19 UTC 2026

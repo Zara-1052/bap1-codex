@@ -1,0 +1,162 @@
+Sat Dec 26 17:07:12 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_66t23.R
+e140b87dc097f13da092f0b4632247ed912eefa46d9419d9957931e47f05bde2  verification/contacts/check_66t23.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+            gene   atac_fold
+          <char>       <num>
+1: 0610010K14Rik -0.04431325
+            gene atac_fold
+          <char>     <num>
+1: 0610010K14Rik        NA
+            gene  atac_fdr
+          <char>     <num>
+1: 0610010K14Rik 0.8180182
+            gene atac_fdr
+          <char>    <num>
+1: 0610010K14Rik       NA
+            gene atac_n_peaks
+          <char>        <int>
+1: 0610010K14Rik            3
+            gene atac_n_peaks
+          <char>        <int>
+1: 0610010K14Rik           NA
+            gene k27ac_fold
+          <char>      <num>
+1: 4930505A04Rik -0.6759374
+            gene k27ac_fold
+          <char>      <num>
+1: 4930505A04Rik         NA
+            gene    k27ac_fdr
+          <char>        <num>
+1: 4930505A04Rik 0.0001368743
+            gene k27ac_fdr
+          <char>     <num>
+1: 4930505A04Rik        NA
+            gene k27ac_n_peaks
+          <char>         <int>
+1: 4930505A04Rik             1
+            gene k27ac_n_peaks
+          <char>         <int>
+1: 4930505A04Rik            NA
+            gene k27me3_fold
+          <char>       <num>
+1: 0610040J01Rik  -0.3212237
+            gene k27me3_fold
+          <char>       <num>
+1: 0610040J01Rik          NA
+            gene k27me3_fdr
+          <char>      <num>
+1: 0610040J01Rik 0.07896354
+            gene k27me3_fdr
+          <char>      <num>
+1: 0610040J01Rik         NA
+            gene k27me3_n_peaks
+          <char>          <int>
+1: 0610040J01Rik              1
+            gene k27me3_n_peaks
+          <char>          <int>
+1: 0610040J01Rik             NA
+            gene k119ub_fold
+          <char>       <num>
+1: 0610040J01Rik  -0.4086471
+            gene k119ub_fold
+          <char>       <num>
+1: 0610040J01Rik          NA
+            gene  k119ub_fdr
+          <char>       <num>
+1: 0610040J01Rik 0.001157117
+            gene k119ub_fdr
+          <char>      <num>
+1: 0610040J01Rik         NA
+            gene k119ub_n_peaks
+          <char>          <int>
+1: 0610040J01Rik              1
+            gene k119ub_n_peaks
+          <char>          <int>
+1: 0610040J01Rik             NA
+                         stage fields      largest failures
+                        <char>  <int>        <num>    <int>
+1: selected_gene_matrix.tsv.gz     11 4.884981e-15        0
+2:            all_genes.tsv.gz      7 0.000000e+00        0
+3:          eligible_CH.tsv.gz     11 0.000000e+00        0
+4:                 cohorts.tsv      3 5.684342e-14        0
+5:              dependence.tsv      8 7.016610e-14        0
+6:                marks.tsv.gz     33          Inf       81
+           stage          field     n missing abs_tol rel_tol max_abs different
+          <char>         <char> <int>   <int>   <num>   <num>   <num>     <int>
+ 1: marks.tsv.gz      atac_fold 20915    6407   1e-12   1e-11       0         0
+ 2: marks.tsv.gz       atac_fdr 20915    6407   1e-12   1e-11       0         0
+ 3: marks.tsv.gz   atac_n_peaks 20915    6407   0e+00   0e+00     Inf        12
+ 4: marks.tsv.gz     k27ac_fold 20915   12419   1e-12   1e-11       0         0
+ 5: marks.tsv.gz      k27ac_fdr 20915   12419   1e-12   1e-11       0         0
+ 6: marks.tsv.gz  k27ac_n_peaks 20915   12419   0e+00   0e+00     Inf         4
+ 7: marks.tsv.gz    k27me3_fold 20915   16731   1e-12   1e-11       0         0
+ 8: marks.tsv.gz     k27me3_fdr 20915   16731   1e-12   1e-11       0         0
+ 9: marks.tsv.gz k27me3_n_peaks 20915   16731   0e+00   0e+00     Inf         4
+10: marks.tsv.gz    k119ub_fold 20915   12194   1e-12   1e-11       0         0
+11: marks.tsv.gz     k119ub_fdr 20915   12194   1e-12   1e-11       0         0
+12: marks.tsv.gz k119ub_n_peaks 20915   12194   0e+00   0e+00     Inf         7
+    failures   row        record
+       <int> <int>        <char>
+ 1:       12     3 0610010K14Rik
+ 2:       12     3 0610010K14Rik
+ 3:       12     3 0610010K14Rik
+ 4:        4   260 4930505A04Rik
+ 5:        4   260 4930505A04Rik
+ 6:        4   260 4930505A04Rik
+ 7:        4     5 0610040J01Rik
+ 8:        4     5 0610040J01Rik
+ 9:        4     5 0610040J01Rik
+10:        7     5 0610040J01Rik
+11:        7     5 0610040J01Rik
+12:        7     5 0610040J01Rik
+Error in write_comparisons(checks, "66t23.tsv") : 
+  Unresolved comparison in 66t23.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_66t23.R"
+	User time (seconds): 2.86
+	System time (seconds): 0.11
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 190064
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 53810
+	Voluntary context switches: 25
+	Involuntary context switches: 94
+	Swaps: 0
+	File system inputs: 1632
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 17:07:15 UTC 2026

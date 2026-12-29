@@ -1,0 +1,133 @@
+Sat Dec 26 10:04:38 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 30_loops/section_30j_acetylation.R
+f543f8ac8df59a99b53c22d9bd2e21fe865a9f63f11816f777aa2009eb0c1b82  30_loops/section_30j_acetylation.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Peaks with agreement between Fold and mutant-control concentration sign: 25096 / 25148 
+Arm occurrences across all rules 197705 distinct coordinates 21510 
+as_staged unassigned 2188 several candidates 4774 
+summit_bed unassigned 2188 several candidates 4774 
+full_bed unassigned 314 several candidates 5925 
+live unassigned 314 several candidates 5924 
+         rule loop_id cluster  chrom    start      end       logFC
+       <char>  <char>   <int> <char>    <int>    <int>       <num>
+1: historical loop_31      61  chr14 70545000 70550000 0.007583481
+         direction anchor as_staged summit_bed   full_bed       live
+            <char>  <int>     <num>      <num>      <num>      <num>
+1: non_significant      1        NA         NA -0.9963534 -0.9963534
+          rule  peak_rule               unit     n       rho drop_chrom_min
+        <char>     <char>             <char> <int>     <num>          <num>
+ 1:     finest  as_staged         occurrence 26569 0.2956026      0.2910428
+ 2:     finest  as_staged             anchor 15447 0.3326826      0.3270889
+ 3:     finest  as_staged               loop 18951 0.3100808      0.3056094
+ 4:     finest  as_staged anchor_single_copy 15447 0.3326824      0.3270887
+ 5:     finest summit_bed         occurrence 26569 0.2956026      0.2910428
+ 6:     finest summit_bed             anchor 15447 0.3326826      0.3270889
+ 7:     finest summit_bed               loop 18951 0.3100808      0.3056094
+ 8:     finest summit_bed anchor_single_copy 15447 0.3326824      0.3270887
+ 9:     finest   full_bed         occurrence 28802 0.3015714      0.2969737
+10:     finest   full_bed             anchor 16986 0.3403366      0.3346945
+11:     finest   full_bed               loop 20054 0.3148747      0.3106724
+12:     finest   full_bed anchor_single_copy 16986 0.3403364      0.3346942
+13:     finest       live         occurrence 28802 0.3015526      0.2969542
+14:     finest       live             anchor 16986 0.3403209      0.3346779
+15:     finest       live               loop 20054 0.3148664      0.3106638
+16:     finest       live anchor_single_copy 16986 0.3403206      0.3346777
+17: historical  as_staged         occurrence 27915 0.2937645      0.2889126
+18: historical  as_staged             anchor 15986 0.3340313      0.3278023
+19: historical  as_staged               loop 19746 0.3082312      0.3033328
+20: historical  as_staged anchor_single_copy 15986 0.3340314      0.3278025
+21: historical summit_bed         occurrence 27915 0.2937645      0.2889126
+22: historical summit_bed             anchor 15986 0.3340313      0.3278023
+23: historical summit_bed               loop 19746 0.3082312      0.3033328
+24: historical summit_bed anchor_single_copy 15986 0.3340314      0.3278025
+25: historical   full_bed         occurrence 29819 0.2974668      0.2926981
+26: historical   full_bed             anchor 17370 0.3391981      0.3328179
+27: historical   full_bed               loop 20708 0.3093736      0.3050988
+28: historical   full_bed anchor_single_copy 17370 0.3391981      0.3328180
+29: historical       live         occurrence 29819 0.2974568      0.2926878
+30: historical       live             anchor 17370 0.3391820      0.3328011
+31: historical       live               loop 20708 0.3093693      0.3050943
+32: historical       live anchor_single_copy 17370 0.3391821      0.3328012
+          rule  peak_rule               unit     n       rho drop_chrom_min
+    drop_chrom_max
+             <num>
+ 1:      0.3020131
+ 2:      0.3407302
+ 3:      0.3166396
+ 4:      0.3407300
+ 5:      0.3020131
+ 6:      0.3407302
+ 7:      0.3166396
+ 8:      0.3407300
+ 9:      0.3076122
+10:      0.3482355
+11:      0.3208672
+12:      0.3482353
+13:      0.3075922
+14:      0.3482187
+15:      0.3208582
+16:      0.3482184
+17:      0.3010606
+18:      0.3436086
+19:      0.3156758
+20:      0.3436088
+21:      0.3010606
+22:      0.3436086
+23:      0.3156758
+24:      0.3436088
+25:      0.3046243
+26:      0.3487272
+27:      0.3165710
+28:      0.3487272
+29:      0.3046137
+30:      0.3487099
+31:      0.3165664
+32:      0.3487099
+    drop_chrom_max
+Saved assignments, correlations and plotted anchor means to 30_loops/tables 
+	Command being timed: "Rscript 30_loops/section_30j_acetylation.R"
+	User time (seconds): 23.94
+	System time (seconds): 0.37
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 538560
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 161734
+	Voluntary context switches: 52
+	Involuntary context switches: 71
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 122624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 10:05:02 UTC 2026

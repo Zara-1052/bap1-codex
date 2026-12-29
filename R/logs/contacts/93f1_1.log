@@ -1,0 +1,124 @@
+Tue Dec 29 00:27:36 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93f1_library_overlap.R
+6ac4bb645846ce9f139e9b4d84e4200dda3fcd7166b0e14a9cd99ebd7fa39094  93_rechecks/section_93f1_library_overlap.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      pair train       training_control sample_id_control sample_id_mutant
+1  b1_8_12     2    evoC-Bap1-ctrl-F-B2  evoC-Bap1-ctrl-F  evoC-Bap1-mut-F
+2  b1_8_12     2    evoC-Bap1-ctrl-M-B2  evoC-Bap1-ctrl-F  evoC-Bap1-mut-F
+3  b1_8_12     2 evoC-Bap1-P12-ctrl-F-2  evoC-Bap1-ctrl-F  evoC-Bap1-mut-F
+4  b1_8_12     2 evoC-Bap1-P12-ctrl-M-2  evoC-Bap1-ctrl-F  evoC-Bap1-mut-F
+5 b1_10_14     2    evoC-Bap1-ctrl-F-B2  evoC-Bap1-ctrl-M  evoC-Bap1-mut-M
+6 b1_10_14     2    evoC-Bap1-ctrl-M-B2  evoC-Bap1-ctrl-M  evoC-Bap1-mut-M
+                     pool condition shared_mice
+1  evoC-Bap1-P12-ctrl-F-1      ctrl           0
+2  evoC-Bap1-P12-ctrl-F-2      ctrl           0
+3  evoC-Bap1-P12-ctrl-M-1      ctrl           0
+4  evoC-Bap1-P12-ctrl-M-2      ctrl           0
+5   evoC-Bap1-P12-mut-F-1       mut           0
+6   evoC-Bap1-P12-mut-F-2       mut           0
+7   evoC-Bap1-P12-mut-M-1       mut           0
+8   evoC-Bap1-P12-mut-M-2       mut           0
+9        evoC-Bap1-ctrl-F      ctrl           0
+10    evoC-Bap1-ctrl-F-B2      ctrl           3
+11       evoC-Bap1-ctrl-M      ctrl           0
+12    evoC-Bap1-ctrl-M-B2      ctrl           3
+13        evoC-Bap1-mut-F       mut           0
+14     evoC-Bap1-mut-F-B2       mut           3
+15        evoC-Bap1-mut-M       mut           0
+16     evoC-Bap1-mut-M-B2       mut           3
+  stage condition training_control  held n
+1 adult      ctrl            FALSE  TRUE 4
+2 adult      ctrl             TRUE FALSE 3
+3 adult       mut            FALSE FALSE 3
+4 adult       mut            FALSE  TRUE 4
+5   p12      ctrl            FALSE FALSE 5
+6   p12       mut            FALSE FALSE 5
+# A tibble: 20 × 5
+   mark   condition     A     B shared
+   <chr>  <chr>     <int> <int>  <int>
+ 1 ac     ctrl          3     2      0
+ 2 ac     mut           3     2      0
+ 3 atac   ctrl          3     3      0
+ 4 atac   mut           3     3      0
+ 5 k36me2 ctrl          2     3      0
+ 6 k36me2 mut           2     3      0
+ 7 k36me3 ctrl          3     3      0
+ 8 k36me3 mut           3     3      0
+ 9 me3    ctrl          2     2      0
+10 me3    mut           2     2      0
+11 ring   ctrl          1     2      0
+12 ring   mut           1     2      0
+13 ub     ctrl          3     3      0
+14 ub     mut           3     3      0
+15 z      ctrl          3     2      0
+16 z      mut           3     2      0
+17 zac    ctrl          2     4      0
+18 zac    mut           2     4      0
+19 zub    ctrl          2     4      0
+20 zub    mut           2     4      0
+       sample    collection   gt index   prep primary
+1 Ring1Bctrl1       primary ctrl     1 260810    TRUE
+2 Ring1Bctrl2       primary ctrl     3 260810    TRUE
+3 Ring1Bctrl3       primary ctrl     5 260810    TRUE
+4  Ring1Bmut1       primary  mut     2 260810    TRUE
+5  Ring1Bmut2       primary  mut     4 260810    TRUE
+6  Ring1Bmut3       primary  mut     6 260810    TRUE
+7 Ring1Bctrl4 earlier_batch ctrl     9 260430   FALSE
+8  Ring1Bmut4 earlier_batch  mut    10 260430   FALSE
+  gain11  ring  both     n
+1  FALSE FALSE FALSE 41595
+2  FALSE  TRUE FALSE  5034
+3  FALSE  TRUE  TRUE  1087
+4   TRUE FALSE FALSE 68285
+5   TRUE  TRUE FALSE 12290
+6   TRUE  TRUE  TRUE  3259
+3138 gain windows with KR and no Ac loss, 1517 distal dual-mark gains outside RING1B peak tests
+Saved the donor and library checks in 93_rechecks/tables/roles 
+	Command being timed: "Rscript 93_rechecks/section_93f1_library_overlap.R"
+	User time (seconds): 2.12
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 226640
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62918
+	Voluntary context switches: 28
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:27:39 UTC 2026

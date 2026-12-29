@@ -1,0 +1,67 @@
+Sat Dec 26 15:21:29 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export NONCG_SCAN_IDS=ATACctrl5,ATACctrl6,ATACctrl2;  Rscript 66_noncg/section_66p1_word_scan.R
+a1ae6f36ef0e073d24d43c98aee5f4145f7cf9679b54f590ee82c97c06a4bbba  66_noncg/section_66p1_word_scan.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+5312 oriented words, 5312 distinct sequences
+g++ -O3 -std=c++14 66_noncg/read_words.cpp -o /data2/bap1-r/work/contacts/RtmpU0rPxK/read_words -I/data2/codex/work/environments/mariner_env/include -L/data2/codex/work/environments/mariner_env/lib -Wl,-rpath,/data2/codex/work/environments/mariner_env/lib -lhts -lz 
+ATACctrl5 bam /data/rs_256/atac_workdir/aligned.aug10/251126_ATAC_adult/ATACctrl5_aligned_reads.bam 
+      pairs valid_words    R1    R2  both   any
+      <num>       <num> <int> <int> <int> <int>
+1: 20217550  2714276313    31    28    28    31
+Saved ATACctrl5 coordinate-only evidence in 66_noncg/tables/control 
+ATACctrl6 bam /data/rs_256/atac_workdir/aligned.aug10/251126_ATAC_adult/ATACctrl6_aligned_reads.bam 
+      pairs valid_words    R1    R2  both   any
+      <num>       <num> <int> <int> <int> <int>
+1: 20950649  2687333261    23    20    20    23
+Saved ATACctrl6 coordinate-only evidence in 66_noncg/tables/control 
+ATACctrl2 bam /data/rs_256/atac_workdir/aligned.aug10/251126_ATAC_adult/ATACctrl2_aligned_reads.bam 
+      pairs valid_words    R1    R2  both   any
+      <num>       <num> <int> <int> <int> <int>
+1: 46972921  3872622899    66    66    66    66
+Saved ATACctrl2 coordinate-only evidence in 66_noncg/tables/control 
+	Command being timed: "Rscript 66_noncg/section_66p1_word_scan.R"
+	User time (seconds): 140.10
+	System time (seconds): 4.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:25.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 329016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 159922
+	Voluntary context switches: 246
+	Involuntary context switches: 230
+	Swaps: 0
+	File system inputs: 16331752
+	File system outputs: 2368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:23:54 UTC 2026

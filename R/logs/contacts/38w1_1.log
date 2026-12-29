@@ -1,0 +1,83 @@
+Sun Dec 27 16:29:54 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38w1_gene_profiles.R
+e4a3c186e67bf1e427b68a9e92421fc7c5f9e504d3c3bd3956d25ffc9f415989  38_gene_contacts/section_38w1_gene_profiles.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   enough reference genes
+   <lgcl>    <lgcl> <int>
+1:  FALSE      TRUE  2541
+2:  FALSE     FALSE   429
+3:   TRUE     FALSE    98
+                 gene_id  chrom    start     n  tier        P20        P21
+                  <char> <char>    <int> <int> <num>      <num>      <num>
+1: ENSMUSG00000032036.15   chr9 34490000    33     1 0.89562205  1.2429461
+2: ENSMUSG00000032036.15   chr9 34495000    52     1 0.40058410  0.1011335
+3: ENSMUSG00000032036.15   chr9 34500000    53     0 0.11259390 -0.3529107
+4: ENSMUSG00000032036.15   chr9 34505000    33    -1 0.06511678 -0.3426959
+2922 genes, 62567 positions, 272 genes without a matched RNA contrast
+    symbol               gene_id  chrom    start      end strand  gene  bins
+    <char>                <char> <char>    <int>    <int> <char> <int> <int>
+1: Kirrel3 ENSMUSG00000032036.15   chr9 34485893 35036716      + 10588   109
+     row fifth n_per_tail CPM_granule gene_RNA_adult_log2fc rna_version_equal
+   <int> <int>      <int>       <num>                 <num>            <lgcl>
+1: 28496     5         21    2517.337           -0.03851205              TRUE
+          field rounded      max_abs
+         <char>   <num>        <num>
+1:          P20   62518 9.238720e-08
+2:          P21   62567 1.173840e-07
+3:   d_adult_ub   62547 1.900205e-06
+4:   d_adult_ac   62558 1.885918e-06
+5: d_adult_atac   62551 1.885918e-06
+6:  d_adult_me3   62470 1.885918e-06
+    symbol    age   mark region     control    mutant    change
+    <char> <char> <char> <char>       <num>     <num>     <num>
+1: Kirrel3  adult      H    all 32.95730443 30.718585 -2.238719
+2: Kirrel3  adult      H   high 32.57075283 31.443813 -1.126940
+3: Kirrel3  adult      H    low 32.61618230 29.644481 -2.971701
+4: Kirrel3  adult      H    gap -0.04542948  1.799332  1.844762
+Saved 23376 contrasts and all interval summaries in 38_gene_contacts/tables/viewer 
+	Command being timed: "Rscript 38_gene_contacts/section_38w1_gene_profiles.R"
+	User time (seconds): 8.29
+	System time (seconds): 0.36
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 520700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 168132
+	Voluntary context switches: 28
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 44592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:30:03 UTC 2026

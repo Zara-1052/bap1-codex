@@ -1,0 +1,64 @@
+Mon Dec 28 22:10:15 UTC 2026
+Rscript 56_direction/section_56n_chemical_differences.R
+ac5bb2b4eeea8da95976b759405f220c534bee58fafa9f8bf217e1e9861afd2e  56_direction/section_56n_chemical_differences.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                 T_gap     H_gap T_minus_H_gap H_above_T_level T_zero_level
+W7_1          8.671959  5.960145      2.711814       10.466980   15.3035607
+W7_2          8.090239  5.983580      2.106659        6.117181    7.3011327
+W79_1         1.823295  5.650344     -3.827049        5.575003    5.0505051
+W79_2         1.781738  5.755489     -3.973751        5.686385    5.1624766
+N8_1          5.755282  4.286574      1.468709        0.000000    1.2464199
+N8_2          5.624772  4.349979      1.274793        0.000000    0.8338932
+W7            8.381099  5.971863      2.409237        8.292081   11.3023467
+W79           1.802517  5.702917     -3.900400        5.630694    5.1064908
+W_age        -6.578583 -0.268946     -6.309637       -2.661386   -6.1958559
+N8            5.690027  4.318276      1.371751        0.000000    1.0401565
+W7_minus_N8   2.691072  1.653586      1.037486        8.292081   10.2621902
+W79_minus_N8 -3.887510  1.384640     -5.272151        5.630694    4.0663343
+   sample      form      value         lo         hi
+1      W7         T  8.3761593  8.0186810  8.7336375
+2      W7         H  5.9994674  5.8207415  6.1781933
+3      W7 T_minus_H  2.3766918  2.0858092  2.6675744
+4     W79         T  1.7953994  1.6118313  1.9789674
+5     W79         H  5.7295445  5.5630310  5.8960580
+6     W79 T_minus_H -3.9341452 -4.0586043 -3.8096860
+7   W_age         T -6.5807599 -6.8999850 -6.2615348
+8   W_age         H -0.2699229 -0.3793369 -0.1605089
+9   W_age T_minus_H -6.3108370 -6.6704399 -5.9512341
+10     N8         T  5.6958958  5.5071365  5.8846551
+11     N8         H  4.3462825  4.2405864  4.4519785
+12     N8 T_minus_H  1.3496133  1.1894476  1.5097791
+# A tibble: 3 × 12
+  support class_name group  n_min  n_max form  as_older actual difference change
+  <chr>   <chr>      <chr>  <dbl>  <dbl> <chr> <chr>    <lgl>       <dbl>  <dbl>
+1 primary both       gain  104572 110615 T     W79_1,W… TRUE       -6.47    7.97
+2 primary both       gain  104572 110615 H     W79_1,W… TRUE       -0.265   4.74
+3 primary both       gain  104572 110615 T_mi… W79_1,W… TRUE       -6.20    3.23
+# ℹ 2 more variables: max_difference <lgl>, max_change <lgl>
+22344 estimates and 540 age assignments saved in 56_direction/tables 
+	Command being timed: "Rscript 56_direction/section_56n_chemical_differences.R"
+	User time (seconds): 4.01
+	System time (seconds): 0.15
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 163408
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 51945
+	Voluntary context switches: 28
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 51176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Mon Dec 28 22:10:19 UTC 2026

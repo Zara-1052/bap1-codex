@@ -1,0 +1,103 @@
+Sun Dec 27 14:39:39 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29z10_rna_effects.R
+e016215a614eddd99471a211aad56e019144742dc32581b524c91d251f6238c3  29_contacts/section_29z10_rna_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+             sample  body  exon clear_exon annotated_splice
+             <char> <int> <int>      <int>            <int>
+ 1:  RNAseqLateMut3  6831  6477       3771              949
+ 2:  RNAseqLateMut2  7270  6689       3514             1066
+ 3:  RNAseqLateMut1  3672  3440       2254              399
+ 4: RNAseqLateCtrl7  4925  4597       2583              722
+ 5: RNAseqLateCtrl6  5739  5344       3113              905
+ 6: RNAseqLateCtrl5  5857  5510       2787              858
+ 7: RNAseqLateCtrl4  4608  4291       2862              500
+ 8: RNAseqLateCtrl3  5261  4990       2770              798
+ 9:  RNAseqLateMut7  3257  3042       1735              509
+10:  RNAseqLateMut6  4716  4470       2604              668
+11:  RNAseqLateMut5  4384  4102       2243              608
+12:  RNAseqLateMut4  4310  4098       2229              646
+13: RNAseqLateCtrl2  6460  6011       3326              913
+14: RNAseqLateCtrl1  4863  4558       2722              661
+    Estimate   Std. Error      t value     Pr(>|t|) 
+-0.423768731  0.087767484 -4.828311257  0.001307441 
+                    2.5 %     97.5 %
+designgenotype -0.6261609 -0.2213766
+       gene           region     raw_mean n_control_positive n_mut_positive
+     <char>           <char>        <num>              <int>          <int>
+ 1:   Eomes       clear_exon  130.5714286                  7              7
+ 2:   Eomes annotated_splice   38.9285714                  7              7
+ 3: Gm28652       clear_exon    0.0000000                  0              0
+ 4: Gm28652 annotated_splice    0.0000000                  0              0
+ 5: Gm28703       clear_exon    8.2142857                  7              2
+ 6: Gm28703 annotated_splice    2.0714286                  7              1
+ 7: Gm29478       clear_exon    2.2142857                  5              4
+ 8: Gm29478 annotated_splice    0.4285714                  3              0
+ 9: Gm31409       clear_exon    9.6428571                  7              7
+10: Gm31409 annotated_splice    0.5714286                  4              2
+11:    Zic1       clear_exon 2750.9285714                  7              7
+12:    Zic1 annotated_splice  728.7142857                  7              7
+13:    Zic4       clear_exon  268.7142857                  7              7
+14:    Zic4 annotated_splice   10.1428571                  7              7
+        effect        low       high
+         <num>      <num>      <num>
+ 1: -1.3839094 -1.8088114 -0.9590073
+ 2: -1.6515662 -2.1279554 -1.1751770
+ 3:         NA         NA         NA
+ 4:         NA         NA         NA
+ 5: -4.5434917 -5.3829721 -3.7040113
+ 6:         NA         NA         NA
+ 7:         NA         NA         NA
+ 8:         NA         NA         NA
+ 9: -0.7658859 -1.4881660 -0.0436057
+10:         NA         NA         NA
+11: -0.4237687 -0.6261609 -0.2213766
+12: -0.4336790 -0.6217795 -0.2455784
+13: -0.6100589 -0.7272976 -0.4928201
+14: -0.2135259 -0.7859311  0.3588793
+Saved 102 RNA slopes and 52 low-count rows in 29_contacts/tables
+	Command being timed: "Rscript 29_contacts/section_29z10_rna_effects.R"
+	User time (seconds): 0.49
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.54
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 82412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25624
+	Voluntary context switches: 29
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:39:40 UTC 2026

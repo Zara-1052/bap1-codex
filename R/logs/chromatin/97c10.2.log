@@ -1,0 +1,46 @@
+Tue Dec 29 02:53:01 UTC 2026
+Rscript 97_chromatin_discussion/section_97c10_derepression.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   stage age_days condition n
+1  adult       50      ctrl 2
+2  adult       50       mut 2
+3  adult       82      ctrl 2
+4  adult       82       mut 2
+5  adult      113      ctrl 1
+6  adult      113       mut 1
+7  adult      122      ctrl 1
+8  adult      122       mut 1
+9  adult      126      ctrl 1
+10 adult      126       mut 1
+11   p12       11      ctrl 2
+12   p12       11       mut 2
+13   p12       12      ctrl 3
+14   p12       12       mut 3
+                gene_id log2FoldChange     fold         padj
+1 ENSMUSG00000040797.16      0.5126151 1.426634 2.996147e-06
+  gene_symbol fragments   baseMean log2FoldChange      fold         padj
+1      Hoxd11       101   7.335184     -0.1009913 0.9323921 9.681988e-01
+2      Iqsec3      8706 577.764018      1.3026075 2.4667432 4.839409e-46
+3       Hoxc9       108   8.017410     -0.2090547 0.8651039 9.269219e-01
+              branch        result  n
+1 adult_requantified       no call  2
+2 adult_requantified outside model 37
+3           retained       no call  2
+4           retained outside model 37
+# A tibble: 2 × 6
+  version  n_pairs n_dates per_pair negative per_date
+  <chr>      <int>   <int>    <dbl>    <int>    <dbl>
+1 reported       6       4   -0.632        6   -0.622
+2 span           6       4   -0.632        6   -0.622
+# A tibble: 4 × 10
+  version  designated date   pairs positive_raw positive_adjusted ub_gain_raw
+  <chr>    <lgl>      <chr>  <int>        <int>             <int>       <dbl>
+1 primary  FALSE      260430     1            0                 1     -0.0840
+2 primary  TRUE       260810     3            2                 3      0.109 
+3 reported FALSE      260430     1            0                 1     -0.0840
+4 reported TRUE       260810     3            2                 3      0.109 
+# ℹ 3 more variables: ub_gain_adjusted <dbl>, hox_raw <dbl>, hox_adjusted <dbl>
+Saved expression and separate Hox and RING1B results in 97_chromatin_discussion/tables 
+Tue Dec 29 02:53:07 UTC 2026
+status=0

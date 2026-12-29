@@ -1,0 +1,482 @@
+Mon Dec 28 21:18:28 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst GST_FC_THREADS=3 Rscript 65_gst_young/section_65gy02_end_counts.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Counting paired reads with  featureCounts v2.1.1  
+         p13
+group     FALSE TRUE
+  a250724     0    4
+  a250917     0   10
+  a260404     2    0
+  P12         4    0
+  P13         0   10
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -F SAF -a 65_gst_young/tables/adult_regions_plus_whole.saf -o 65_gst_young/tables/aligned_ends_adult.tsv -p --countReadPairs -B -C -Q 15 -O --minOverlap 1 -T 3 --tmpDir /data2/bap1-r/work/rna/gst/RtmpOUYMVT/featurecounts_459153e0 /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_41_Bap1_Math1_P90_ctrl1_GST-MeCP2_S47_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_43_Bap1_Math1_P90_ctrl2_GST-MeCP2_S49_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_10_Bap1_Math1_adult_mut5_GST-MeCP2_S10_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_3_Bap1_Math1_adult_ctrl2_GST-MeCP2_S3_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_4_Bap1_Math1_adult_mut2_GST-MeCP2_S4_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_5_Bap1_Math1_adult_ctrl3_GST-MeCP2_S5_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_6_Bap1_Math1_adult_mut3_GST-MeCP2_S6_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_7_Bap1_Math1_adult_ctrl4_GST-MeCP2_S7_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_8_Bap1_Math1_adult_mut4_GST-MeCP2_S8_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_9_Bap1_Math1_adult_ctrl5_GST-MeCP2_S9_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_27_Bap1_Math1_P13_ctrl1_GST-MeCP2_S27_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_28_Bap1_Math1_P13_mut1_GST-MeCP2_S28_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_29_Bap1_Math1_P13_ctrl2_GST-MeCP2_S29_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_30_Bap1_Math1_P13_mut2_GST-MeCP2_S30_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_31_Bap1_Math1_P13_ctrl3_GST-MeCP2_S31_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_32_Bap1_Math1_P13_mut3_GST-MeCP2_S32_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_33_Bap1_Math1_P13_ctrl4_GST-MeCP2_S33_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_34_Bap1_Math1_P13_mut4_GST-MeCP2_S34_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_35_Bap1_Math1_P13_ctrl5_GST-MeCP2_S35_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_36_Bap1_Math1_P13_mut5_GST-MeCP2_S36_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260404_index_17_Bap1_Math1_P12_ctrl1_GST-MeCP2_S12_L002_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260404_index_18_Bap1_Math1_P12_mut1_GST-MeCP2_S13_L002_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260404_index_19_Bap1_Math1_P12_ctrl2_GST-MeCP2_S14_L002_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260404_index_20_Bap1_Math1_P12_mut2_GST-MeCP2_S15_L002_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260404_index_21_Bap1_Math1_adult_ctrl1_GST-MeCP2_S16_L002_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260404_index_22_Bap1_Math1_adult_mut1_GST-MeCP2_S17_L002_aligned_reads.bam 
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 30 BAM files                                     ||
+||                                                                            ||
+||                           250724_index_41_Bap1_Math1_P90_ctrl1_GST-MeC ... ||
+||                           250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP ... ||
+||                           250724_index_43_Bap1_Math1_P90_ctrl2_GST-MeC ... ||
+||                           250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP ... ||
+||                           250917_index_10_Bap1_Math1_adult_mut5_GST-Me ... ||
+||                           250917_index_1_Bap1_Math1_adult_ctrl1_GST-Me ... ||
+||                           250917_index_2_Bap1_Math1_adult_mut1_GST-MeC ... ||
+||                           250917_index_3_Bap1_Math1_adult_ctrl2_GST-Me ... ||
+||                           250917_index_4_Bap1_Math1_adult_mut2_GST-MeC ... ||
+||                           250917_index_5_Bap1_Math1_adult_ctrl3_GST-Me ... ||
+||                           250917_index_6_Bap1_Math1_adult_mut3_GST-MeC ... ||
+||                           250917_index_7_Bap1_Math1_adult_ctrl4_GST-Me ... ||
+||                           250917_index_8_Bap1_Math1_adult_mut4_GST-MeC ... ||
+||                           250917_index_9_Bap1_Math1_adult_ctrl5_GST-Me ... ||
+||                           260226_index_27_Bap1_Math1_P13_ctrl1_GST-MeC ... ||
+||                           260226_index_28_Bap1_Math1_P13_mut1_GST-MeCP ... ||
+||                           260226_index_29_Bap1_Math1_P13_ctrl2_GST-MeC ... ||
+||                           260226_index_30_Bap1_Math1_P13_mut2_GST-MeCP ... ||
+||                           260226_index_31_Bap1_Math1_P13_ctrl3_GST-MeC ... ||
+||                           260226_index_32_Bap1_Math1_P13_mut3_GST-MeCP ... ||
+||                           260226_index_33_Bap1_Math1_P13_ctrl4_GST-MeC ... ||
+||                           260226_index_34_Bap1_Math1_P13_mut4_GST-MeCP ... ||
+||                           260226_index_35_Bap1_Math1_P13_ctrl5_GST-MeC ... ||
+||                           260226_index_36_Bap1_Math1_P13_mut5_GST-MeCP ... ||
+||                           260404_index_17_Bap1_Math1_P12_ctrl1_GST-MeC ... ||
+||                           260404_index_18_Bap1_Math1_P12_mut1_GST-MeCP ... ||
+||                           260404_index_19_Bap1_Math1_P12_ctrl2_GST-MeC ... ||
+||                           260404_index_20_Bap1_Math1_P12_mut2_GST-MeCP ... ||
+||                           260404_index_21_Bap1_Math1_adult_ctrl1_GST-M ... ||
+||                           260404_index_22_Bap1_Math1_adult_mut1_GST-Me ... ||
+||                                                                            ||
+||             Output file : aligned_ends_adult.tsv                           ||
+||                 Summary : aligned_ends_adult.tsv.summary                   ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : adult_regions_plus_whole.saf (SAF)               ||
+||      Dir for temp files : /data2/bap1-r/work/rna/gst/RtmpOUYMVT/featur ... ||
+||                                                                            ||
+||                 Threads : 3                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file adult_regions_plus_whole.saf ...                      ||
+||    Features : 36824                                                        ||
+||    Meta-features : 36824                                                   ||
+||    Chromosomes/contigs : 21                                                ||
+||                                                                            ||
+|| Process BAM file 250724_index_41_Bap1_Math1_P90_ctrl1_GST-MeCP2_S47_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 7412129                                              ||
+||    Successfully assigned alignments : 6265773 (84.5%)                      ||
+||    Running time : 0.15 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 18502890                                             ||
+||    Successfully assigned alignments : 6196322 (33.5%)                      ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250724_index_43_Bap1_Math1_P90_ctrl2_GST-MeCP2_S49_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 8342382                                              ||
+||    Successfully assigned alignments : 6871541 (82.4%)                      ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 7839322                                              ||
+||    Successfully assigned alignments : 6693296 (85.4%)                      ||
+||    Running time : 0.15 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_10_Bap1_Math1_adult_mut5_GST-MeCP2_S10_L ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9596929                                              ||
+||    Successfully assigned alignments : 8155898 (85.0%)                      ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 8423597                                              ||
+||    Successfully assigned alignments : 7160054 (85.0%)                      ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9062813                                              ||
+||    Successfully assigned alignments : 7596182 (83.8%)                      ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_3_Bap1_Math1_adult_ctrl2_GST-MeCP2_S3_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 8503230                                              ||
+||    Successfully assigned alignments : 7199934 (84.7%)                      ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_4_Bap1_Math1_adult_mut2_GST-MeCP2_S4_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10340110                                             ||
+||    Successfully assigned alignments : 8736715 (84.5%)                      ||
+||    Running time : 0.20 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_5_Bap1_Math1_adult_ctrl3_GST-MeCP2_S5_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11780306                                             ||
+||    Successfully assigned alignments : 9947541 (84.4%)                      ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_6_Bap1_Math1_adult_mut3_GST-MeCP2_S6_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11583164                                             ||
+||    Successfully assigned alignments : 9733995 (84.0%)                      ||
+||    Running time : 0.24 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_7_Bap1_Math1_adult_ctrl4_GST-MeCP2_S7_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11788666                                             ||
+||    Successfully assigned alignments : 10289342 (87.3%)                     ||
+||    Running time : 0.28 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_8_Bap1_Math1_adult_mut4_GST-MeCP2_S8_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12541427                                             ||
+||    Successfully assigned alignments : 10779392 (86.0%)                     ||
+||    Running time : 0.28 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_9_Bap1_Math1_adult_ctrl5_GST-MeCP2_S9_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10633978                                             ||
+||    Successfully assigned alignments : 9262907 (87.1%)                      ||
+||    Running time : 0.24 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_27_Bap1_Math1_P13_ctrl1_GST-MeCP2_S27_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11661307                                             ||
+||    Successfully assigned alignments : 10441729 (89.5%)                     ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_28_Bap1_Math1_P13_mut1_GST-MeCP2_S28_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10538317                                             ||
+||    Successfully assigned alignments : 9401535 (89.2%)                      ||
+||    Running time : 0.24 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_29_Bap1_Math1_P13_ctrl2_GST-MeCP2_S29_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10506037                                             ||
+||    Successfully assigned alignments : 9348672 (89.0%)                      ||
+||    Running time : 0.23 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_30_Bap1_Math1_P13_mut2_GST-MeCP2_S30_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11589519                                             ||
+||    Successfully assigned alignments : 10387489 (89.6%)                     ||
+||    Running time : 0.25 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_31_Bap1_Math1_P13_ctrl3_GST-MeCP2_S31_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10851591                                             ||
+||    Successfully assigned alignments : 9597024 (88.4%)                      ||
+||    Running time : 0.24 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_32_Bap1_Math1_P13_mut3_GST-MeCP2_S32_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11015862                                             ||
+||    Successfully assigned alignments : 9739413 (88.4%)                      ||
+||    Running time : 0.22 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_33_Bap1_Math1_P13_ctrl4_GST-MeCP2_S33_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9439967                                              ||
+||    Successfully assigned alignments : 8380857 (88.8%)                      ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_34_Bap1_Math1_P13_mut4_GST-MeCP2_S34_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9363731                                              ||
+||    Successfully assigned alignments : 8356812 (89.2%)                      ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_35_Bap1_Math1_P13_ctrl5_GST-MeCP2_S35_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11186940                                             ||
+||    Successfully assigned alignments : 10004301 (89.4%)                     ||
+||    Running time : 0.22 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_36_Bap1_Math1_P13_mut5_GST-MeCP2_S36_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12837387                                             ||
+||    Successfully assigned alignments : 11477688 (89.4%)                     ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260404_index_17_Bap1_Math1_P12_ctrl1_GST-MeCP2_S12_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 23485297                                             ||
+||    Successfully assigned alignments : 21152674 (90.1%)                     ||
+||    Running time : 0.49 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260404_index_18_Bap1_Math1_P12_mut1_GST-MeCP2_S13_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 17979595                                             ||
+||    Successfully assigned alignments : 16075521 (89.4%)                     ||
+||    Running time : 0.36 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260404_index_19_Bap1_Math1_P12_ctrl2_GST-MeCP2_S14_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 20003948                                             ||
+||    Successfully assigned alignments : 17914199 (89.6%)                     ||
+||    Running time : 0.40 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260404_index_20_Bap1_Math1_P12_mut2_GST-MeCP2_S15_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 19373667                                             ||
+||    Successfully assigned alignments : 17327027 (89.4%)                     ||
+||    Running time : 0.39 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260404_index_21_Bap1_Math1_adult_ctrl1_GST-MeCP2_S16_ ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 19092824                                             ||
+||    Successfully assigned alignments : 16042691 (84.0%)                     ||
+||    Running time : 0.38 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260404_index_22_Bap1_Math1_adult_mut1_GST-MeCP2_S17_L ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 20534472                                             ||
+||    Successfully assigned alignments : 16661485 (81.1%)                     ||
+||    Running time : 0.40 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "65_gst_young/tables/ali  ||
+|| gned_ends_adult.tsv.summary"                                               ||
+||                                                                            ||
+\\============================================================================//
+
+Saved 36824 features and 30 libraries to 65_gst_young/tables/aligned_ends_adult.tsv 
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -F SAF -a 65_gst_young/tables/p13_windows.saf -o 65_gst_young/tables/aligned_ends_p13.tsv -p --countReadPairs -B -C -Q 15 -O --minOverlap 1 -T 3 --tmpDir /data2/bap1-r/work/rna/gst/RtmpOUYMVT/featurecounts_43f5a2be7 /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_41_Bap1_Math1_P90_ctrl1_GST-MeCP2_S47_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_43_Bap1_Math1_P90_ctrl2_GST-MeCP2_S49_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L007_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_10_Bap1_Math1_adult_mut5_GST-MeCP2_S10_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_3_Bap1_Math1_adult_ctrl2_GST-MeCP2_S3_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_4_Bap1_Math1_adult_mut2_GST-MeCP2_S4_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_5_Bap1_Math1_adult_ctrl3_GST-MeCP2_S5_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_6_Bap1_Math1_adult_mut3_GST-MeCP2_S6_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_7_Bap1_Math1_adult_ctrl4_GST-MeCP2_S7_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_8_Bap1_Math1_adult_mut4_GST-MeCP2_S8_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/250917_index_9_Bap1_Math1_adult_ctrl5_GST-MeCP2_S9_L005_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_27_Bap1_Math1_P13_ctrl1_GST-MeCP2_S27_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_28_Bap1_Math1_P13_mut1_GST-MeCP2_S28_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_29_Bap1_Math1_P13_ctrl2_GST-MeCP2_S29_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_30_Bap1_Math1_P13_mut2_GST-MeCP2_S30_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_31_Bap1_Math1_P13_ctrl3_GST-MeCP2_S31_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_32_Bap1_Math1_P13_mut3_GST-MeCP2_S32_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_33_Bap1_Math1_P13_ctrl4_GST-MeCP2_S33_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_34_Bap1_Math1_P13_mut4_GST-MeCP2_S34_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_35_Bap1_Math1_P13_ctrl5_GST-MeCP2_S35_L003_aligned_reads.bam /data2/rs_256/workdir/aligned.aug10/sorted/260226_index_36_Bap1_Math1_P13_mut5_GST-MeCP2_S36_L003_aligned_reads.bam 
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 24 BAM files                                     ||
+||                                                                            ||
+||                           250724_index_41_Bap1_Math1_P90_ctrl1_GST-MeC ... ||
+||                           250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP ... ||
+||                           250724_index_43_Bap1_Math1_P90_ctrl2_GST-MeC ... ||
+||                           250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP ... ||
+||                           250917_index_10_Bap1_Math1_adult_mut5_GST-Me ... ||
+||                           250917_index_1_Bap1_Math1_adult_ctrl1_GST-Me ... ||
+||                           250917_index_2_Bap1_Math1_adult_mut1_GST-MeC ... ||
+||                           250917_index_3_Bap1_Math1_adult_ctrl2_GST-Me ... ||
+||                           250917_index_4_Bap1_Math1_adult_mut2_GST-MeC ... ||
+||                           250917_index_5_Bap1_Math1_adult_ctrl3_GST-Me ... ||
+||                           250917_index_6_Bap1_Math1_adult_mut3_GST-MeC ... ||
+||                           250917_index_7_Bap1_Math1_adult_ctrl4_GST-Me ... ||
+||                           250917_index_8_Bap1_Math1_adult_mut4_GST-MeC ... ||
+||                           250917_index_9_Bap1_Math1_adult_ctrl5_GST-Me ... ||
+||                           260226_index_27_Bap1_Math1_P13_ctrl1_GST-MeC ... ||
+||                           260226_index_28_Bap1_Math1_P13_mut1_GST-MeCP ... ||
+||                           260226_index_29_Bap1_Math1_P13_ctrl2_GST-MeC ... ||
+||                           260226_index_30_Bap1_Math1_P13_mut2_GST-MeCP ... ||
+||                           260226_index_31_Bap1_Math1_P13_ctrl3_GST-MeC ... ||
+||                           260226_index_32_Bap1_Math1_P13_mut3_GST-MeCP ... ||
+||                           260226_index_33_Bap1_Math1_P13_ctrl4_GST-MeC ... ||
+||                           260226_index_34_Bap1_Math1_P13_mut4_GST-MeCP ... ||
+||                           260226_index_35_Bap1_Math1_P13_ctrl5_GST-MeC ... ||
+||                           260226_index_36_Bap1_Math1_P13_mut5_GST-MeCP ... ||
+||                                                                            ||
+||             Output file : aligned_ends_p13.tsv                             ||
+||                 Summary : aligned_ends_p13.tsv.summary                     ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : p13_windows.saf (SAF)                            ||
+||      Dir for temp files : /data2/bap1-r/work/rna/gst/RtmpOUYMVT/featur ... ||
+||                                                                            ||
+||                 Threads : 3                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file p13_windows.saf ...                                   ||
+||    Features : 91074                                                        ||
+||    Meta-features : 91074                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file 250724_index_41_Bap1_Math1_P90_ctrl1_GST-MeCP2_S47_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 7412129                                              ||
+||    Successfully assigned alignments : 335449 (4.5%)                        ||
+||    Running time : 0.12 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 18502890                                             ||
+||    Successfully assigned alignments : 330392 (1.8%)                        ||
+||    Running time : 0.24 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250724_index_43_Bap1_Math1_P90_ctrl2_GST-MeCP2_S49_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 8342382                                              ||
+||    Successfully assigned alignments : 388715 (4.7%)                        ||
+||    Running time : 0.13 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250724_index_44_Bap1_Math1_P90_mut2_GST-MeCP2_S50_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 7839322                                              ||
+||    Successfully assigned alignments : 348145 (4.4%)                        ||
+||    Running time : 0.12 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_10_Bap1_Math1_adult_mut5_GST-MeCP2_S10_L ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9596929                                              ||
+||    Successfully assigned alignments : 422987 (4.4%)                        ||
+||    Running time : 0.14 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 8423597                                              ||
+||    Successfully assigned alignments : 377288 (4.5%)                        ||
+||    Running time : 0.13 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9062813                                              ||
+||    Successfully assigned alignments : 379522 (4.2%)                        ||
+||    Running time : 0.14 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_3_Bap1_Math1_adult_ctrl2_GST-MeCP2_S3_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 8503230                                              ||
+||    Successfully assigned alignments : 341395 (4.0%)                        ||
+||    Running time : 0.13 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_4_Bap1_Math1_adult_mut2_GST-MeCP2_S4_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10340110                                             ||
+||    Successfully assigned alignments : 457709 (4.4%)                        ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_5_Bap1_Math1_adult_ctrl3_GST-MeCP2_S5_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11780306                                             ||
+||    Successfully assigned alignments : 520167 (4.4%)                        ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_6_Bap1_Math1_adult_mut3_GST-MeCP2_S6_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11583164                                             ||
+||    Successfully assigned alignments : 509375 (4.4%)                        ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_7_Bap1_Math1_adult_ctrl4_GST-MeCP2_S7_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11788666                                             ||
+||    Successfully assigned alignments : 577076 (4.9%)                        ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_8_Bap1_Math1_adult_mut4_GST-MeCP2_S8_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12541427                                             ||
+||    Successfully assigned alignments : 575231 (4.6%)                        ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 250917_index_9_Bap1_Math1_adult_ctrl5_GST-MeCP2_S9_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10633978                                             ||
+||    Successfully assigned alignments : 513716 (4.8%)                        ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_27_Bap1_Math1_P13_ctrl1_GST-MeCP2_S27_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11661307                                             ||
+||    Successfully assigned alignments : 600917 (5.2%)                        ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_28_Bap1_Math1_P13_mut1_GST-MeCP2_S28_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10538317                                             ||
+||    Successfully assigned alignments : 584050 (5.5%)                        ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_29_Bap1_Math1_P13_ctrl2_GST-MeCP2_S29_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10506037                                             ||
+||    Successfully assigned alignments : 576868 (5.5%)                        ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_30_Bap1_Math1_P13_mut2_GST-MeCP2_S30_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11589519                                             ||
+||    Successfully assigned alignments : 558561 (4.8%)                        ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_31_Bap1_Math1_P13_ctrl3_GST-MeCP2_S31_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10851591                                             ||
+||    Successfully assigned alignments : 613270 (5.7%)                        ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_32_Bap1_Math1_P13_mut3_GST-MeCP2_S32_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11015862                                             ||
+||    Successfully assigned alignments : 543644 (4.9%)                        ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_33_Bap1_Math1_P13_ctrl4_GST-MeCP2_S33_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9439967                                              ||
+||    Successfully assigned alignments : 536873 (5.7%)                        ||
+||    Running time : 0.14 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_34_Bap1_Math1_P13_mut4_GST-MeCP2_S34_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9363731                                              ||
+||    Successfully assigned alignments : 481626 (5.1%)                        ||
+||    Running time : 0.14 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_35_Bap1_Math1_P13_ctrl5_GST-MeCP2_S35_L0 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11186940                                             ||
+||    Successfully assigned alignments : 667760 (6.0%)                        ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file 260226_index_36_Bap1_Math1_P13_mut5_GST-MeCP2_S36_L00 ... ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12837387                                             ||
+||    Successfully assigned alignments : 607490 (4.7%)                        ||
+||    Running time : 0.19 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "65_gst_young/tables/ali  ||
+|| gned_ends_p13.tsv.summary"                                                 ||
+||                                                                            ||
+\\============================================================================//
+
+Saved 91074 features and 24 libraries to 65_gst_young/tables/aligned_ends_p13.tsv 
+Mon Dec 28 21:29:58 UTC 2026

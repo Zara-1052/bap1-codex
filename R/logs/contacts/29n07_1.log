@@ -1,0 +1,106 @@
+Sun Dec 27 15:25:42 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29n07_contact_increment.R
+6a3b3db95c0450eaef7ebd97debb1cb2fb3fbcff2e8c6e394f798fb8de4e73b7  29_contacts/section_29n07_contact_increment.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      scope       method adjust partner     n         first        second
+     <char>       <char> <char>  <char> <int>         <num>         <num>
+1:      all P13_ice_ctrl   full  change  3761  0.0019742124  5.312485e-04
+2:      all P13_ice_ctrl   full   prior  3761 -0.0009903639 -8.425768e-04
+3:  holdout P13_ice_ctrl   full  change   689 -0.0086213623 -7.567262e-03
+4:  holdout P13_ice_ctrl   full   prior   689 -0.0006971543 -8.107936e-03
+5: training P13_ice_ctrl   full  change  3072  0.0014788954 -8.936105e-05
+6: training P13_ice_ctrl   full   prior  3072 -0.0007829631 -1.231003e-03
+      mean_added     displaced        remote
+           <num>         <num>         <num>
+1:  0.0012527304 -0.0003723627 -0.0014665950
+2: -0.0009164703 -0.0008249582 -0.0001612146
+3: -0.0080943120 -0.0155647374 -0.0035414226
+4: -0.0044025452 -0.0033872606 -0.0016722151
+5:  0.0006947672 -0.0002740926 -0.0016301541
+6: -0.0010069832 -0.0011342175 -0.0001983582
+    minimum_kb maximum_kb  signal     n n_pairs         diff          low
+         <int>      <int>  <char> <int>   <int>        <num>        <num>
+ 1:         50        100 A0_diff   232     393  0.194862845  0.021283568
+ 2:         50        100 A1_diff   232     393  0.222901510  0.018039677
+ 3:         50        100    P_wt   232     393 -0.037170810 -0.149351684
+ 4:        125        250 A0_diff   468    1418  0.222282248  0.106801321
+ 5:        125        250 A1_diff   468    1418  0.186450731  0.092435147
+ 6:        125        250    P_wt   468    1418 -0.094882361 -0.293116932
+ 7:        275        500 A0_diff   572    2633  0.117503091  0.019337797
+ 8:        275        500 A1_diff   572    2633  0.111593977 -0.008470676
+ 9:        275        500    P_wt   572    2633  0.010261226 -0.037378468
+10:        525       1000 A0_diff   656    5003 -0.008363371 -0.119366641
+11:        525       1000 A1_diff   656    5003 -0.009804151 -0.106079274
+12:        525       1000    P_wt   656    5003  0.058140014  0.015833738
+13:       1025       2000 A0_diff   699   10040  0.041670125 -0.002764719
+14:       1025       2000 A1_diff   699   10040  0.030433833 -0.009473229
+15:       1025       2000    P_wt   699   10040 -0.036073669 -0.107575501
+           high
+          <num>
+ 1: 0.392597952
+ 2: 0.530138619
+ 3: 0.190502227
+ 4: 0.460041628
+ 5: 0.396770313
+ 6: 0.008655164
+ 7: 0.159606445
+ 8: 0.163306724
+ 9: 0.050167961
+10: 0.064475548
+11: 0.062546352
+12: 0.099638999
+13: 0.111765551
+14: 0.094218399
+15: 0.044721892
+      scope     n      largest directions
+     <char> <int>        <num>      <int>
+1: training   600 5.678911e-08          0
+2:  holdout   600 6.846632e-08          0
+3:      all   600 5.822669e-08          0
+Saved directional increments and measured distance effects in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29n07_contact_increment.R"
+	User time (seconds): 0.30
+	System time (seconds): 0.03
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 77808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24554
+	Voluntary context switches: 28
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:25:43 UTC 2026

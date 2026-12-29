@@ -1,0 +1,170 @@
+Sat Dec 26 11:03:49 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38a_sites.R
+59a09c4db971be0b80855b6081f2361b4e1cf860e77b5b3cf1ba1f9a53e4584b  38_gene_contacts/section_38a_sites.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                 sample_id  stage batch    sex condition offset
+                    <char> <char> <int> <char>    <char>  <int>
+ 1: evoC-Bap1-P12-ctrl-F-1    P12     3 female   control      0
+ 2: evoC-Bap1-P12-ctrl-F-2    P12     3 female   control      1
+ 3: evoC-Bap1-P12-ctrl-M-1    P12     3   male   control      2
+ 4: evoC-Bap1-P12-ctrl-M-2    P12     3   male   control      3
+ 5:  evoC-Bap1-P12-mut-F-1    P12     3 female    mutant      4
+ 6:  evoC-Bap1-P12-mut-F-2    P12     3 female    mutant      5
+ 7:  evoC-Bap1-P12-mut-M-1    P12     3   male    mutant      6
+ 8:  evoC-Bap1-P12-mut-M-2    P12     3   male    mutant      7
+ 9:       evoC-Bap1-ctrl-F  adult     1 female   control      8
+10:    evoC-Bap1-ctrl-F-B2  adult     2 female   control      9
+11:       evoC-Bap1-ctrl-M  adult     1   male   control     10
+12:    evoC-Bap1-ctrl-M-B2  adult     2   male   control     11
+13:        evoC-Bap1-mut-F  adult     1 female    mutant     12
+14:     evoC-Bap1-mut-F-B2  adult     2 female    mutant     13
+15:        evoC-Bap1-mut-M  adult     1   male    mutant     14
+16:     evoC-Bap1-mut-M-B2  adult     2   male    mutant     15
+   eligible clean_v2 isolated   keep     N
+     <lgcl>   <lgcl>   <lgcl> <lgcl> <int>
+1:     TRUE     TRUE    FALSE  FALSE  3974
+2:     TRUE     TRUE     TRUE   TRUE 14391
+3:     TRUE    FALSE     TRUE  FALSE  1353
+4:     TRUE    FALSE    FALSE  FALSE   391
+5:    FALSE    FALSE     TRUE  FALSE   155
+6:    FALSE     TRUE    FALSE  FALSE    72
+7:    FALSE     TRUE     TRUE  FALSE   240
+8:    FALSE    FALSE    FALSE  FALSE    17
+    eligible clean_v2       Annotation     N
+      <lgcl>   <lgcl>           <char> <int>
+ 1:     TRUE     TRUE        K119ub_Up 16158
+ 2:     TRUE     TRUE K119ub_Invariant 18916
+ 3:     TRUE     TRUE      K119ub_Down  4916
+ 4:     TRUE    FALSE K119ub_Invariant   169
+ 5:     TRUE    FALSE        K119ub_Up   313
+ 6:     TRUE    FALSE      K119ub_Down    25
+ 7:    FALSE     TRUE        K119ub_Up    88
+ 8:    FALSE     TRUE      K119ub_Down    67
+ 9:    FALSE     TRUE K119ub_Invariant   182
+10:    FALSE    FALSE K119ub_Invariant    17
+11:    FALSE    FALSE        K119ub_Up     1
+                 gene_id  chrom    start      end strand      tss   keep oppose
+                  <char> <char>    <int>    <int> <char>    <int> <lgcl> <lgcl>
+1: ENSMUSG00000032036.15   chr9 34485893 35036716      + 34485893   TRUE   TRUE
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr1   1477561 1362577 505536   25012      465568       457370
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr2   1521437 1407369 463188   20346      411919       402920
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr3   1191216 1097188 276978   16644      246645       248460
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr4   1332974 1191131 456144   16487      410139       392188
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr5   1352625 1236917 521113   14877      475342       455570
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr6   1165998 1079085 349470   15792      315285       312183
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr7   1224939 1088826 381572    4433      332570       324799
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr8   1133971 1050189 285111    9723      259844       253098
+    offset      pos     M     H     T     C depth h_percent
+     <int>    <int> <int> <int> <int> <int> <int>     <num>
+ 1:      0 34488057     6     0     6     7    13  0.000000
+ 2:      1 34488057     7     1     8     8    16  6.250000
+ 3:      2 34488057    13     1    14    14    28  3.571429
+ 4:      3 34488057     8     1     9     9    18  5.555556
+ 5:      4 34488057     8     3    11     6    17 17.647059
+ 6:      5 34488057    11     0    11     8    19  0.000000
+ 7:      6 34488057     8     2    10     6    16 12.500000
+ 8:      7 34488057     6     0     6     9    15  0.000000
+ 9:      8 34488057     4     4     8     8    16 25.000000
+10:      9 34488057     4     9    13     6    19 47.368421
+11:     10 34488057     5     2     7     2     9 22.222222
+12:     11 34488057     3     6     9     5    14 42.857143
+13:     12 34488057     6    11    17     1    18 61.111111
+14:     13 34488057     7    10    17     1    18 55.555556
+15:     14 34488057     5     3     8     5    13 23.076923
+16:     15 34488057     5     7    12     8    20 35.000000
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr9   1070707 1002083 343635    4177      307055       301881
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:  chr10   1106705 1021824 306977   14253      276774       272241
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:  chr11   1163543 1083033 426502    3009      370880       358847
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr12    956515 874406 256627   11000      232550       226814
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr13    983784 912924 265404   18605      239704       238724
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr14    941369 841883 228931   13082      206598       204176
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr15    870934 800356 234499    8212      207915       201448
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr16    755291 696644 207997    9655      190458       188966
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr17    854457 773350 273475    4948      242080       235782
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr18    721541 667246 188815   11709      172727       168577
+    chrom reference  dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>  <int>  <int>   <int>       <int>        <int>
+1:  chr19    558056 511697 180180    5208      159240       158039
+Saved per-CpG memberships and percentages in 38_gene_contacts/tables/genic 
+	Command being timed: "Rscript 38_gene_contacts/section_38a_sites.R"
+	User time (seconds): 224.57
+	System time (seconds): 10.76
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:55.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2579680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5274782
+	Voluntary context switches: 73
+	Involuntary context switches: 368
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 973880
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:07:45 UTC 2026

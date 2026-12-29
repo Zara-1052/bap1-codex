@@ -1,0 +1,43 @@
+Tue Dec 29 03:51:59 UTC 2026
+Rscript verification/rna/check_10hi.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+, , reused_name = FALSE
+
+       identical
+route   TRUE
+  adult    3
+  all     10
+  p12      3
+
+, , reused_name = TRUE
+
+       identical
+route   TRUE
+  adult    4
+  all      8
+  p12      4
+
+  stage     design genes tested eligibility_changes effect_missing q_missing
+1 adult   adjusted 48440  21398                   0              0        16
+2 adult unadjusted 48440  21398                   0              0        18
+3   p12   adjusted 48440  22196                   0              0         0
+4   p12 unadjusted 48440  22196                   0              0         6
+  effect_changes largest_log2  largest_q sign_changes hits_joint hits_separate
+1          21328    0.3860143 0.10262864            9       1543          1541
+2          21318    0.5958229 0.18280505           12       1355          1354
+3          22132   11.3490207 0.17044852            8       1099          1100
+4          22133    0.4301892 0.02469055            8        951           950
+  hits_fold_joint hits_fold_separate gained lost fold_call_changes
+1             776                777      2    4                 1
+2             781                783      2    3                 2
+3             567                568      1    0                 1
+4             571                571      0    1                 0
+                   table changed failed
+1         adult adjusted       0      0
+2       adult unadjusted       0      0
+3 adult zero TPM lengths       0      0
+4           p12 adjusted       0      0
+5         p12 unadjusted       0      0
+6   p12 zero TPM lengths       0      0
+Checked 70 fields. Largest absolute difference 0 
+Tue Dec 29 03:52:21 UTC 2026

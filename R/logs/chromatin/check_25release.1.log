@@ -1,0 +1,92 @@
+Sat Dec 26 12:32:59 UTC 2026
+Rscript verification/chromatin/check_25release.R
+patching file code/opus/bam_fragments.py
+patching file investigations/temporal_order/code/level_strata.py
+patching file investigations/temporal_order/code/temporal.py
+patching file investigations/ub_composition/code/compartment_axis.py
+                                                     path
+                                                   <char>
+1:                             code/opus/bam_fragments.py
+2:     investigations/temporal_order/code/level_strata.py
+3:         investigations/temporal_order/code/temporal.py
+4: investigations/ub_composition/code/compartment_axis.py
+                                parent_blob
+                                     <char>
+1: 7a3eebddc43d8f61f76a9476cbbb8b4d098e700f
+2: c60e3b3b38a4883d05ab70f9228e8c25b09b2952
+3: bdffb18e7401b6a651ae1a06ca1e2bf4769450c0
+4: 8d29e23268bf8592582cb1bdd6ceb3b13b7677bc
+                                commit_blob
+                                     <char>
+1: 34d54546ae8c81d87f3f78ca84dfcfc36f8eb190
+2: 2902ac8b53bc7b7356f58a056747a2ee9af5d170
+3: f60fe16c92e9b62d5a1291031995e2b855889d9b
+4: 2c8d34786288d8730128d421a9742582f06f168d
+                         reconstructed_blob
+                                     <char>
+1: 7a3eebddc43d8f61f76a9476cbbb8b4d098e700f
+2: c60e3b3b38a4883d05ab70f9228e8c25b09b2952
+3: bdffb18e7401b6a651ae1a06ca1e2bf4769450c0
+4: 8d29e23268bf8592582cb1bdd6ceb3b13b7677bc
+                               current_blob
+                                     <char>
+1: 34d54546ae8c81d87f3f78ca84dfcfc36f8eb190
+2: 2902ac8b53bc7b7356f58a056747a2ee9af5d170
+3: f60fe16c92e9b62d5a1291031995e2b855889d9b
+4: 2c8d34786288d8730128d421a9742582f06f168d
+                                                            path
+                                                          <char>
+1:    investigations/ub_composition/figures/polycomb_classes.pdf
+2: investigations/ub_composition/figures/ub_composition_main.pdf
+3:        investigations/ub_composition/logs/figure_polycomb.log
+   current_matches_rerun preaudit_matches_rerun
+                  <lgcl>                 <lgcl>
+1:                 FALSE                   TRUE
+2:                 FALSE                   TRUE
+3:                 FALSE                   TRUE
+31 verified parent blobs and 38 retained half-pair snapshots
+25_release_drawings 6 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+              file  line
+            <char> <int>
+ 1: figure_main.py    41
+ 2: figure_main.py    46
+ 3: figure_main.py    48
+ 4: figure_main.py    61
+ 5: figure_main.py    66
+ 6: figure_main.py    68
+ 7: figure_main.py   113
+ 8: figure_main.py   114
+ 9: figure_main.py   141
+10: figure_main.py   142
+11: figure_main.py   147
+12: figure_main.py   149
+                                                                                                                                                annotation
+                                                                                                                                                    <char>
+ 1:                                               a.plot([v.mean()] * 2, [y - 0.12, y + 0.12], color=col, lw=2.5, zorder=4, label=lab if i == 0 else None)
+ 2:                                                    a.set_title("A  The lab scale subtracts ~0.28 from every class", loc="left", fontsize=9, color=INK)
+ 3: a.text(0.01, -0.17, "Dots: 4 collection dates; bars: mean. Lab scale from the plotted rnorm tracks.", transform=a.transAxes, fontsize=6.5, color=INK2)
+ 4:                                                                                   b.plot(range(len(strata)), m.to_numpy(), color=col, lw=2, label=lab)
+ 5:                                                            b.set_title("B  Up near active elements, down far away", loc="left", fontsize=9, color=INK)
+ 6:                                     b.text(0.40, 0.97, "Bins outside control H3K27me3\\nand DiffBind H2AK119ub peaks;\\nincludes flank, active and\\n"
+ 7:                                                           c.set_title("C  Domain 'loss' depends on the comparator", loc="left", fontsize=9, color=INK)
+ 8:                       c.text(0.01, -0.17, "Blue dots: dates. Aqua, matched rows: mean and range over 4 dates. Aqua, equal density: range of decile\\n"
+ 9:                                                                       d.plot(S.index + 1, S.ub, color=BLUE, lw=2, marker="o", ms=4, label="H2AK119ub")
+10:                                                      d.plot(S.index + 1, S.ac, color=ORANGE, lw=2, marker="o", ms=4, label="H3K27ac (held-out dates)")
+11:                                                                 d.set_title("D  Gain scales with element activity", loc="left", fontsize=9, color=INK)
+12:                                 d.text(0.01, 0.95, "19,050 elements; level from 1 ac date, 3 splits", transform=d.transAxes, fontsize=6.5, color=INK2)
+                 file  line
+               <char> <int>
+1: figure_polycomb.py    82
+2: figure_polycomb.py    90
+3: figure_polycomb.py   106
+4: figure_polycomb.py   107
+5: figure_polycomb.py   108
+                                                                                                                                                         annotation
+                                                                                                                                                             <char>
+1:                                                                            a.text(0.01, -0.235, "Filled: 260810 pairs (bar = their mean). Open: 260430 pair.\\n"
+2:                                                                                                            a.set_title(title, loc="left", fontsize=9, color=INK)
+3:                                                                   f.set_title("F  Adult H3K27me3 domain share by region set", loc="left", fontsize=9, color=INK)
+4:                                                                f.text(0.01, -0.235, "Dots: 3 collection dates", transform=f.transAxes, fontsize=6.5, color=INK2)
+5: fig.text(0.01, 0.005, "Classes defined from adult control peaks; DiffBind overlays from adult H2AK119ub calls. Shares are relative to each library's readable fr
+Sat Dec 26 12:33:00 UTC 2026
+status=0

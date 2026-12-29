@@ -1,0 +1,43 @@
+Tue Dec 29 00:33:14 UTC 2026
+Rscript verification/chromatin/check_29sh00.R
+          gsm    series                               organism
+       <char>    <char>                                 <char>
+1: GSM5599911 GSE184894                           Mus musculus
+2: GSM3772686 GSE118785 Drosophila melanogaster | Mus musculus
+3: GSM7791151 GSE243566                           Mus musculus
+   active_motif_61101 processed    cpm
+               <lgcl>    <lgcl> <lgcl>
+1:               TRUE     FALSE  FALSE
+2:               TRUE      TRUE  FALSE
+3:               TRUE      TRUE   TRUE
+                                         file                          log
+                                       <char>                       <char>
+ 1:         logs/shipman_input_catalog.py.txt                  shipman_ena
+ 2:          logs/shipman_input_serial.py.txt              external_read_1
+ 3:      logs/shipman_parallel_initial.py.txt                     chunk_19
+ 4:                     code/shipman_input.py              external_read_2
+ 5:                 logs/archive_probe.py.txt                archive_probe
+ 6:                   code/shipman_archive.py               archive_verify
+ 7: earlier/depletion_offsets/shipman_full.py            depletion_step_28
+ 8:                      code/shipman_full.py            depletion_step_29
+ 9:    earlier/shipman_rank/shipman_subset.py depletion_subsample_verified
+10:                    code/shipman_subset.py    depletion_subsample_fixed
+11:       earlier/shipman_controls_float32.py             shipman_controls
+12:                  code/shipman_controls.py             shipman_adjusted
+    invoked
+     <lgcl>
+ 1:    TRUE
+ 2:    TRUE
+ 3:   FALSE
+ 4:    TRUE
+ 5:    TRUE
+ 6:    TRUE
+ 7:    TRUE
+ 8:    TRUE
+ 9:    TRUE
+10:    TRUE
+11:    TRUE
+12:    TRUE
+All three candidate files and the twelve historical version records agree.
+Tue Dec 29 00:33:14 UTC 2026
+status=0

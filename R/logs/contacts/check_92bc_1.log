@@ -1,0 +1,74 @@
+Mon Dec 28 22:26:44 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript verification/contacts/check_92bc.R
+7abe02a83431afb0f4bca55a9b6daf8174e99439b1d43541e7cd48886db55c72  verification/contacts/check_92bc.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                stage fields      largest failures
+                               <char>  <int>        <num>    <int>
+ 1:                 half every signal     39 0.000000e+00        0
+ 2:                fixed every signal     39 0.000000e+00        0
+ 3:             pair_min every signal     39 0.000000e+00        0
+ 4:             second direct recount     39 0.000000e+00        0
+ 5:               adult site criteria      3 6.661338e-16        0
+ 6:                  sums and support      7 0.000000e+00        0
+ 7:                  leftmost quality      4 0.000000e+00        0
+ 8:                fixed date effects      6 2.220446e-16        0
+ 9:                 both P12 releases      5 5.551115e-17        0
+10: inherited original temporal model     10 4.440892e-16        0
+11:         ordered audit splits half      8 2.220446e-16        0
+12:                      average half      8 2.220446e-16        0
+13:         ordered audit splits full      8 4.440892e-16        0
+14:                      average full      8 4.440892e-16        0
+15:                 all split extrema     12 2.220446e-16        0
+16:    canonical and neither controls      9 4.440892e-16        0
+17:            quarter-depth controls      6 4.440892e-16        0
+18:                  five groups half      5 2.220446e-16        0
+19:          five groups half_quarter      5 1.110223e-16        0
+20:                  five groups full      5 4.440892e-16        0
+                                stage fields      largest failures
+All checked fields met the specified criteria. See verification/contacts/92bc.tsv
+	Command being timed: "Rscript verification/contacts/check_92bc.R"
+	User time (seconds): 1.98
+	System time (seconds): 0.14
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 158276
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 47335
+	Voluntary context switches: 29
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 10216
+	File system outputs: 32688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:26:46 UTC 2026

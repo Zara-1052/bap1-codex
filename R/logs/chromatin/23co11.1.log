@@ -1,0 +1,119 @@
+Mon Dec 28 23:37:04 UTC 2026
+Rscript 23_peak_coordinates/section_23co11_active_recount.R
+           assay  route      measure libraries count_change
+          <char> <char>       <char>     <int>        <int>
+ 1:    me1_adult common        ex_up         8           39
+ 2:    me3_adult common        ex_up         6            8
+ 3:      me3_p12   full        ex_up         5           15
+ 4:      me3_p12   half        ex_up         4            7
+ 5:      me3_p12  read1        ex_up         5           15
+ 6: ring1b_adult   full        ex_up         7           30
+ 7: ring1b_adult   half        ex_up         7           20
+ 8: ring1b_adult  read1        ex_up         7           30
+ 9:     ub_adult common        ex_up        12           90
+10:    me1_adult common      ex_down         8           25
+11:    me3_adult common      ex_down         1            1
+12:      me3_p12   full      ex_down         7           12
+13:      me3_p12   half      ex_down         4            6
+14:      me3_p12  read1      ex_down         7           12
+15: ring1b_adult   full      ex_down         3            3
+16: ring1b_adult   half      ex_down         2            2
+17: ring1b_adult  read1      ex_down         3            3
+18:     ub_adult common      ex_down        12           25
+19:    me1_adult common ex_invariant         8           66
+20:    me3_adult common ex_invariant         5            6
+21:      me3_p12   full ex_invariant         7           19
+22:      me3_p12   half ex_invariant         5           12
+23:      me3_p12  read1 ex_invariant         7           19
+24: ring1b_adult   full ex_invariant         8           46
+25: ring1b_adult   half ex_invariant         7           26
+26: ring1b_adult  read1 ex_invariant         8           46
+27:     ub_adult common ex_invariant        12          135
+28:    me1_adult common      ex_none         8         -130
+29:    me3_adult common      ex_none         6          -15
+30:      me3_p12   full      ex_none         8          -46
+31:      me3_p12   half      ex_none         8          -25
+32:      me3_p12  read1      ex_none         8          -46
+33: ring1b_adult   full      ex_none         8          -79
+34: ring1b_adult   half      ex_none         7          -48
+35: ring1b_adult  read1      ex_none         8          -79
+36:     ub_adult common      ex_none        12         -250
+           assay  route      measure libraries count_change
+                 name measure as_read workbook change changed_missing
+               <char>  <char>   <int>    <int>  <int>          <lgcl>
+ 1:  H3K27me3LateMut2    n_up   71718    71719      1           FALSE
+ 2: H3K27me3LateCtrl1  n_none   28832    28831     -1           FALSE
+ 3: H3K27me3LateCtrl2  n_none   44978    44977     -1           FALSE
+ 4: H3K27me3LateCtrl3  n_none   81692    81691     -1           FALSE
+ 5: H3K27me3LateCtrl4  n_none   56099    56096     -3           FALSE
+ 6:  H3K27me3LateMut2  n_none   62296    62293     -3           FALSE
+ 7: H3K27me3LateCtrl1   ex_up   26047    26048      1           FALSE
+ 8: H3K27me3LateCtrl3   ex_up   61405    61407      2           FALSE
+ 9: H3K27me3LateCtrl4   ex_up   38380    38381      1           FALSE
+10:  H3K27me3LateMut1   ex_up   57814    57816      2           FALSE
+11:  H3K27me3LateMut2   ex_up   70546    70547      1           FALSE
+12:  H3K27me3LateMut4   ex_up   76846    76847      1           FALSE
+13: H3K27me3LateCtrl1 ex_none   27718    27716     -2           FALSE
+14: H3K27me3LateCtrl3 ex_none   78122    78119     -3           FALSE
+15: H3K27me3LateCtrl4 ex_none   53819    53817     -2           FALSE
+16:  H3K27me3LateMut1 ex_none   36237    36235     -2           FALSE
+17:  H3K27me3LateMut2 ex_none   60628    60625     -3           FALSE
+18:  H3K27me3LateMut4 ex_none   71528    71525     -3           FALSE
+    changed_sign
+          <lgcl>
+ 1:        FALSE
+ 2:        FALSE
+ 3:        FALSE
+ 4:        FALSE
+ 5:        FALSE
+ 6:        FALSE
+ 7:        FALSE
+ 8:        FALSE
+ 9:        FALSE
+10:        FALSE
+11:        FALSE
+12:        FALSE
+13:        FALSE
+14:        FALSE
+15:        FALSE
+16:        FALSE
+17:        FALSE
+18:        FALSE
+                              definition  eligibility   as_read  workbook
+                                  <char>       <char>     <num>     <num>
+1:  bin_K27acpeak_activeclass_up_vs_none all_readable 0.6715457 0.6714800
+2:     bin_K27acpeak_anyclass_up_vs_none all_readable 0.6545461 0.6544810
+3:                bin_active3_up_vs_none all_readable 0.6589736 0.6589517
+4: wholepeak_K27ac_overlaps_up_vs_nocall all_readable 0.6344131 0.6344131
+5:                                   bin  without_gap 0.6589736 0.6589517
+6:                        exact_midpoint  without_gap 0.6563454 0.6563322
+     max_change positive changed_sign
+          <num>    <int>        <int>
+1: 1.534918e-04        4            0
+2: 1.522232e-04        4            0
+3: 7.715291e-05        4            0
+4: 0.000000e+00        4            0
+5: 7.715291e-05        4            0
+6: 1.023914e-04        4            0
+    pairing           pair     measure    as_read    workbook       change
+     <char>         <char>      <char>      <num>       <num>        <num>
+1: date_2v2 Ctrl3+4/Mut3+4 active_none  0.3249912  0.32503866 4.740659e-05
+2: numbered     Ctrl3/Mut3 active_none  0.2531953  0.25321298 1.766028e-05
+3: numbered     Ctrl4/Mut4 active_none  0.3967872  0.39686433 7.715291e-05
+4:  swapped     Ctrl3/Mut4 active_none  0.7320876  0.73210525 1.766028e-05
+5:  swapped     Ctrl4/Mut3 active_none -0.0821051 -0.08202794 7.715291e-05
+   changed_missing changed_sign
+            <lgcl>       <lgcl>
+1:           FALSE        FALSE
+2:           FALSE        FALSE
+3:           FALSE        FALSE
+4:           FALSE        FALSE
+5:           FALSE        FALSE
+    route tested changed different_missing largest
+   <char>  <int>   <int>             <int>   <num>
+1:   full   2304       0                 0       0
+2:  read1   2304       0                 0       0
+3:   half   2304       0                 0       0
+Saved active and domain effects in 23_peak_coordinates/tables/differences 
+Mon Dec 28 23:37:04 UTC 2026
+status=0

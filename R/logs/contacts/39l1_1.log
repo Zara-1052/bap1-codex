@@ -1,0 +1,87 @@
+Sun Dec 27 12:21:48 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=3;  Rscript 39_contact_reviews/section_39l1_direct_contacts.R
+c04aecfe5a15ad4ddf916d6e09d50db06878dedbe4e3580f28f68fb3e1747948  39_contact_reviews/section_39l1_direct_contacts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Checked P13_ctrl_M1 in direct maps
+Checked P13_ctrl_M2 in direct maps
+Checked P13_ctrl_M3 in direct maps
+Checked P13_mut_M2 in direct maps
+Checked P13_mut_M1 in direct maps
+Checked P13_mut_M3 in direct maps
+Checked adult_ctrl_M2 in direct maps
+Checked adult_ctrl_M1 in direct maps
+Checked adult_ctrl_M3 in direct maps
+Checked adult_mut_M1 in direct maps
+Checked adult_mut_M2 in direct maps
+Checked adult_mut_M3 in direct maps
+      band       which tests        worst
+    <char>      <char> <int>        <num>
+ 1:  short    observed  1378 1.976101e-15
+ 2:  short     n_pairs  1368 0.000000e+00
+ 3:  trans     n_pairs   240 0.000000e+00
+ 4:  trans    observed   240 2.560384e-15
+ 5:  trans     uniform   240 5.228107e-14
+ 6:  trans conditional   240 1.433894e-14
+ 7:  short     uniform    10 1.796735e-16
+ 8:  short conditional    10 1.340120e-07
+ 9: middle    observed    10 6.941159e-16
+10: middle     uniform    10 2.792889e-16
+11: middle conditional    10 1.134395e-06
+12:   long    observed    10 2.334638e-15
+13:   long     uniform    10 6.259221e-16
+14:   long conditional    10 1.725580e-07
+          sample   band   pairs evaluations relative_gradient
+          <char> <char>   <int>       <int>             <num>
+1:    P13_mut_M3  short   68881          28      3.808291e-07
+2:    P13_mut_M3 middle  148655          59      1.279822e-06
+3:    P13_mut_M3   long 2012129          38      4.172888e-07
+4: adult_ctrl_M1  short   68881          29      5.780167e-07
+5: adult_ctrl_M1 middle  148655          55      1.208148e-06
+6: adult_ctrl_M1   long 2012129          31      1.666010e-06
+Saved direct contact and solver checks in 39_contact_reviews/tables 
+	Command being timed: "Rscript 39_contact_reviews/section_39l1_direct_contacts.R"
+	User time (seconds): 166.87
+	System time (seconds): 44.85
+	Percent of CPU this job got: 281%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:15.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1490080
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 21030344
+	Voluntary context switches: 22667
+	Involuntary context switches: 1198
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 20520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 12:23:04 UTC 2026

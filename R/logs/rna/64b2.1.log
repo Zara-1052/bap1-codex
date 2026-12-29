@@ -1,0 +1,50 @@
+Sun Dec 27 10:55:29 UTC 2026
+ Rscript 64_atac/section_64b2_region_identity.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+               rows distinct
+summit_up      7620     7620
+summit_down    3744     3744
+appended_up    9262     9142
+appended_down  4159     4119
+full          75867    75867
+   rows unique in_summit_run_up in_summit_run_down in_fullpeak_run_summit_up
+1  7620   7620             7620                  0                      2151
+2  3744   3744                0               3744                         0
+3  7585   7585             7585                  0                      2139
+4  3724   3724                0               3724                         0
+5  9262   9142             2151                  0                      9142
+6  4159   4119                0               1388                         0
+7  9262   9262                0                  0                         0
+8  4159   4159                0                  0                         0
+9  7620   7620             7620                  0                      2151
+10 7620   7620             7620                  0                      2151
+11 3744   3744                0               3744                         0
+12 3744   3744                0               3744                         0
+   in_fullpeak_run_summit_down in_fullpeak_run_peak
+1                            0                    0
+2                         1388                    0
+3                            0                    0
+4                         1379                    0
+5                            0                    0
+6                         4119                    0
+7                            0                 9262
+8                            0                 4159
+9                            0                   NA
+10                           0                   NA
+11                        1388                   NA
+12                        1388                   NA
+  shift   up down
+1     0 2151 1388
+2    -1  678  344
+3     1  667  367
+3606 gain windows near any appended summit start
+     plot displayed summit_count full_count
+1      MA     11364        11364      13422
+2 volcano     11364        11364      13422
+                      group losses regions      pct one_round two_rounds
+1                       all   4159   75867 5.481962         5          6
+2 all losses over autosomes   4159   74435 5.587425         6          6
+3                 autosomes   4086   74435 5.489353         5          6
+4                 annotated   4159   75658 5.497105         5          6
+Saved all 12 file comparisons in 64_atac/tables 
+Sun Dec 27 10:55:42 UTC 2026

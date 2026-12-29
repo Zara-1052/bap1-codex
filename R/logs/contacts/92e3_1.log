@@ -1,0 +1,80 @@
+Mon Dec 28 22:54:05 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92e3_ring_sensitivity.R
+cd97018c29b97ad34a7708adbf821cd8497e11184bc310a5d156b852b63394e1  92_provenance/section_92e3_ring_sensitivity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                    name      sample  rank containment
+                  <char>      <char> <int>       <num>
+ 1: RING1B_260810_1_ctrl Ring1Bctrl1     1  1.00000000
+ 2: RING1B_260810_1_ctrl Ring1Bctrl2     2  0.05230393
+ 3:  RING1B_260810_2_mut Ring1Bctrl1     2  0.06746849
+ 4:  RING1B_260810_2_mut  Ring1Bmut1     1  1.00000000
+ 5: RING1B_260810_3_ctrl Ring1Bctrl1     2  0.08473794
+ 6: RING1B_260810_3_ctrl Ring1Bctrl2     1  1.00000000
+ 7:  RING1B_260810_4_mut Ring1Bctrl1     2  0.07879918
+ 8:  RING1B_260810_4_mut  Ring1Bmut2     1  1.00000000
+ 9: RING1B_260810_5_ctrl Ring1Bctrl1     2  0.07387281
+10: RING1B_260810_5_ctrl Ring1Bctrl3     1  1.00000000
+11:  RING1B_260810_6_mut Ring1Bctrl1     2  0.04084081
+12:  RING1B_260810_6_mut  Ring1Bmut3     1  1.00000000
+13: RING1B_260430_9_ctrl Ring1Bctrl1     2  0.04372174
+14: RING1B_260430_9_ctrl Ring1Bctrl4     1  1.00000000
+15: RING1B_260430_10_mut Ring1Bctrl1     2  0.03084553
+16: RING1B_260430_10_mut  Ring1Bmut4     1  1.00000000
+      focal   kind       mean        min         max n_neg
+     <char> <char>      <num>      <num>       <num> <int>
+1:   active   half -0.5011546 -0.9887911 -0.09847049     4
+2: me3_only   half -0.4241405 -1.1595300  0.22617235     3
+3:   active   full -0.4983990 -1.0260467 -0.05399064     4
+4: me3_only   full -0.4151952 -1.1586029  0.24973466     3
+        version  me3_shift active_shift  gap_r_me3 gap_r_active
+         <char>      <num>        <num>      <num>        <num>
+1:   full_dedup -0.4968130   -0.4232715 -0.9999603   -0.9629181
+2: full_nodedup -0.5530336   -0.4169456         NA           NA
+3:   half_dedup -0.5083893   -0.4207183 -0.9985694   -0.9696659
+Saved strict and repeated-coordinate comparisons in 92_provenance/tables/compartment 
+	Command being timed: "Rscript 92_provenance/section_92e3_ring_sensitivity.R"
+	User time (seconds): 12.23
+	System time (seconds): 8.11
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2283012
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 3254925
+	Voluntary context switches: 3893
+	Involuntary context switches: 79
+	Swaps: 0
+	File system inputs: 849544
+	File system outputs: 6616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:54:26 UTC 2026

@@ -1,0 +1,38 @@
+Mon Dec 28 20:56:13 UTC 2026
+Rscript 29_normal_reference/section_29no03_gene_correspondence.R
+   excel_row   name    me1_1   me1_2  rna1  rna2
+       <int> <char>    <num>   <num> <num> <num>
+1:        53   <NA> 21079.61 14954.4     0     0
+                    reason  rows
+                    <char> <int>
+1: no eligible coding unit  1438
+2:        no coding symbol  1986
+3:                 matched 11992
+4:             unnamed row     1
+5:    ambiguous annotation     2
+   excel_row   name                 id  chrom gene_bp retained_bp
+       <int> <char>             <char> <char>   <int>       <int>
+1:      2420   Syt1 ENSMUSG00000035864  chr10  513333      511936
+2:      4853  Mctp1 ENSMUSG00000021596  chr13  647276      618276
+3:        63 Drosha ENSMUSG00000022191  chr15  110477      106677
+4:      1996  Lsamp ENSMUSG00000061080  chr16 2197319     2194919
+5:      3844 Zbtb20 ENSMUSG00000022708  chr16  766722      748322
+   source target n_source n_target distinct_source distinct_target
+   <char> <char>    <int>    <int>           <int>           <int>
+1:  me1_1  early    15419    20994           15364           20967
+2:  me1_1   late    15419    20994           15364           20908
+3:  me1_2  early    15419    20994           15358           20967
+4:  me1_2   late    15419    20994           15358           20908
+5:   mean  early    15419    20994           15413           20967
+6:   mean   late    15419    20994           15413           20908
+   same_value_rows shared_values maximum_one_to_one unique_nonzero
+             <int>         <int>              <int>          <int>
+1:              24            24                 24             24
+2:           15411         15356              15411          15283
+3:              31            31                 31             31
+4:              46            45                 45             41
+5:              15            15                 15             15
+6:              17            17                 17             15
+Saved 11992 gene links and 3427 exclusions in 29_normal_reference/tables 
+Mon Dec 28 20:56:19 UTC 2026
+status=0

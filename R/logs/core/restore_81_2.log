@@ -1,0 +1,76 @@
++ date -u
+Tue Dec 29 04:36:16 UTC 2026
++ export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_DISCORD_REF=/data2/bap1-r/work/core/dna_rebuilt1 BAP1_DISCORD_MARKS=/data2/bap1-r/work/core/marks_R1 UV_OFFLINE=1 RETICULATE_USE_MANAGED_VENV=no BAP1_WORKERS=3 BAP1_LINEAGE_REF=/data2/bap1-r/work/core/lineage_rebuilt1
++ BAP1_BINS=/data2/bap1-r/work/core/signal_full
++ BAP1_DISCORD_REF=/data2/bap1-r/work/core/dna_rebuilt1
++ BAP1_DISCORD_MARKS=/data2/bap1-r/work/core/marks_R1
++ UV_OFFLINE=1
++ RETICULATE_USE_MANAGED_VENV=no
++ BAP1_WORKERS=3
++ BAP1_LINEAGE_REF=/data2/bap1-r/work/core/lineage_rebuilt1
++ /data2/codex/work/environments/astra/bin/python -B -u verification/external/check_81a.py
+field
+ctrl    652623800
+mut     652623800
+p       652623800
+Name: n, dtype: int64
+em matching whole files 0 of 19
+profile matching whole files 19 of 19
+pilot matching whole files 19 of 19
++ /data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_81_pilot.py
+380 exactly matched position digests, 150819894 reused pilot occurrences
++ bash /data2/bap1-r/work/core/run.sh verify_80a_3 verification/external/check_80a.R
++ cmp verification/external/80a.tsv verification/external/80a_rebuilt.tsv
++ bash /data2/bap1-r/work/core/run.sh verify_81abc_3 verification/external/check_81abc.R
++ bash /data2/bap1-r/work/core/run.sh verify_81f_3 verification/external/check_81f.R
++ bash /data2/bap1-r/work/core/run.sh 81e_3 81_joint_sites/section_81e_individual_signals.R
++ sha256sum -c verification/external/iterations/80_retired/before_81e.sha256
+81_joint_sites/selected/chromatin_center1k.rds: OK
+81_joint_sites/selected/chromatin_core.rds: OK
+81_joint_sites/selected/chromatin_edge.rds: OK
+81_joint_sites/selected/chromatin_far.rds: OK
+81_joint_sites/selected/chromatin_full.rds: OK
+81_joint_sites/selected/chromatin_mid.rds: OK
+81_joint_sites/selected/chromatin_near.rds: OK
+81_joint_sites/selected/chromatin_next.rds: OK
+81_joint_sites/selected/chromatin_outer.rds: OK
+81_joint_sites/selected/chromatin_region.rds: OK
++ bash /data2/bap1-r/work/core/run.sh verify_81de_3 verification/external/check_81de.R
++ cmp verification/external/81de.tsv verification/external/iterations/80_retired/81de.tsv
++ /data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_80.py
+regions f507bc71f185df8edecf2254ccf7d5799744bb31970d9bab4442d5b093f59602
+selection_axis IndexError boolean index did not match indexed array along axis 0; size of axis is 2 but size of corresponding boolean axis is 19105
+marks_pilot e988c8075737d5aaaa2444fa6f21752893732276be1b3d140773194cd33dd05b
+metadata_attribute AttributeError 'function' object has no attribute 'isin'
+region_data a5829ec59aadee1510fd1055168bf300daced1f48559943ec63a49fe66f24b4e
+old support 87797 dyads 17587064 integer 17587045
+         field         r  med_abs_gap  largest_abs_gap
+0      adult_T  0.999056     0.038398         0.845720
+1      adult_H  0.999995     0.001154         0.251666
+2      adult_M  0.999995     0.001584         0.279017
+3  adult_share  0.999996     0.001371         0.292372
+4        P12_T  0.995592     0.042214         0.663088
+5        P12_H  0.999992     0.000764         0.186784
+6        P12_M  0.999997     0.000900         0.234822
+7    P12_share  0.999994     0.000959         0.216941
+valid 86553 with 1 Mb 84859 complete windows with EM 87793
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+missing_kept_bp AttributeError 'DataFrame' object has no attribute 'kept_bp'
+region_columns 2d52e7a12df692eabab4411a883f42286216f59c94bb41c5fe5331b9e1668148
+old support 87797 dyads 17587064 integer 17587045
+         field         r  med_abs_gap  largest_abs_gap
+0      adult_T  0.999056     0.038398         0.845720
+1      adult_H  0.999995     0.001154         0.251666
+2      adult_M  0.999995     0.001584         0.279017
+3  adult_share  0.999996     0.001371         0.292372
+4        P12_T  0.995592     0.042214         0.663088
+5        P12_H  0.999992     0.000764         0.186784
+6        P12_M  0.999997     0.000900         0.234822
+7    P12_share  0.999994     0.000959         0.216941
+valid 86553 with 1 Mb 84859 complete windows with EM 87793
+All revised regional fields agree (87797, 282)
+release digest 7541d3ab75e4f2215da49e4c294cbe6a0baa11462f387f17fba64f2b472523af rows 87797 previous columns 281
++ bash /data2/bap1-r/work/core/run.sh verify_80ef_3 verification/external/check_80ef.R
++ date -u
+Tue Dec 29 04:39:50 UTC 2026

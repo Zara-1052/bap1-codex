@@ -1,0 +1,40 @@
+Sat Dec 26 17:08:33 UTC 2026
+Rscript 63_chromatin_identity/section_63m3_ctrl3.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                                       test key flank x_core x_flank ref_core
+16                Ctrl3 vs other 5 controls  ns     B     11     132       91
+17                 Ctrl3 vs same-date Ctrl4  ns     B     11     132       13
+18                       Ctrl3 vs 6 mutants  ns     B     11     132       15
+19 6 mutants vs 5 controls (Ctrl3 excluded)  ns     B     15     492       91
+20 6 mutants vs 6 controls (Ctrl3 included)  ns     B     15     492      102
+   ref_flank sample_or   cond_or         lo        hi            p
+16       561 0.5137363 0.5140906 0.24094842 0.9995294 5.216182e-02
+17        82 0.5256410 0.5271043 0.20323156 1.3426985 1.862347e-01
+18       492 2.7333333 2.7280608 1.10530212 6.5288437 1.574654e-02
+19       561 0.1879523 0.1881845 0.09982903 0.3322877 1.303187e-11
+20       693 0.2071377 0.2073391 0.11057528 0.3636982 1.320244e-10
+             interval reference_dispersion df     log_or        se         p
+1   historical_normal            0.9390048  4 -0.6660453 0.3232186 0.1083708
+2 corrected_student_t            0.9390048  4 -0.6660453 0.3232186 0.1083708
+  odds_ratio        lo        hi
+1  0.5137363 0.2726534 0.9679869
+2  0.5137363 0.2094136 1.2603047
+  region chrom    start      end readable
+1   core chr14 31254032 31256791     2705
+2  Ldist chr14 31243400 31249000     2279
+3   prom chr14 31249000 31253400     3707
+4      R chr14 31257400 31267400     9447
+                         library core flank readable_ratio core_flank
+1 H2AK119ub_260812_i13_Bap1_ctrl   39   212       0.230684 0.18396226
+2    H3K27ac_260812_i18_Bap1_mut   53   209       0.230684 0.25358852
+3  H3K27me3_260812_i21_Bap1_ctrl   17   166       0.230684 0.10240964
+4         adult H3K27ac controls   35   238       0.230684 0.14705882
+5          adult H3K27ac mutants   14   329       0.230684 0.04255319
+  relative_to_uniform         lo        hi
+1           0.7974645 0.55160106 1.1262608
+2           1.0992898 0.79732985 1.4923520
+3           0.4439392 0.25254258 0.7326046
+4           0.6374905 0.43370352 0.9117018
+5           0.1844653 0.09974203 0.3139643
+Saved 22 Fisher comparisons, dispersion estimates and uniform references in 63_chromatin_identity/tables 
+Sat Dec 26 17:08:36 UTC 2026

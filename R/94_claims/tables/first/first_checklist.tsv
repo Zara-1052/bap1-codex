@@ -1,0 +1,60 @@
+id	location	claim	basis	verdict	line
+1	R l.8	p99 identical per mark: 8.49, 33.71, 25.08	`results/p99_other_marks.tsv` (12, 10 and 8 tracks; ATAC 12.35–20.36)	MATCH	61
+2	R l.9, l.55; U l.10, l.63	ub offset −0.276; dates −0.30, −0.44, −0.17, −0.20; about 17%	`results/lab_scale_effects.tsv` readable −0.299/−0.435/−0.172/−0.200, mean −0.2765; 2^−0.276 = 0.826	MATCH (red team gives −0.170 for 2024-07-25; rounding)	62
+3	R l.9	"""Most"" of the offset comes from gained peaks"	red team claim 1: 36–58% non-circular, 75–100% circular	PARTLY	63
+4	R l.10–12, l.56; H l.18	H3K27ac +0.16 (−0.04, +0.35, +0.16); H3K27me3 +0.24 (+0.37, +0.16, +0.17); ATAC +0.01	`results/p99_other_marks_offsets.tsv` +0.155, +0.236, +0.010	MATCH	64
+5	U l.10	H3K27ac and H3K27me3 offsets +0.20 and +0.22	`results/lab_scale_other_marks.tsv` (pooled) 0.204, 0.215	MATCH to the pooled source; inconsistent with R and H (fix 3)	65
+6	R l.14; U l.10, l.88	Three independent recomputations	lab_trace `offset_summary.tsv`; `logs/verify_lab_scale.log`; red team `claim1_gate_offsets.tsv`	MATCH	66
+7	R l.16, l.57; U l.11, l.57	Active +0.33, range +0.153 to +0.515, 4/4 dates	`results/date_effects.tsv`	MATCH (recomputed 0.3296)	67
+8	U l.58–62	Other classes, depth scale: ub_other +0.199, flank +0.161, quiet_inter −0.126, quiet_genic −0.210, me3_only −0.165, with ranges	`results/date_effects.tsv`	MATCH (all recomputed)	68
+9	U l.57–63; R l.71	Lab scale: +0.060, −0.080, −0.112, −0.404, −0.479, −0.435	`results/lab_scale_effects.tsv`	MATCH	69
+10	U l.10	me3_only −0.435, quiet −0.436 on the lab scale	same file (−0.4354, −0.4365)	MATCH	70
+11	R l.17, l.58	"Decile gain +0.08 → +0.46 (""held-out"")"	`results/figure_panelD.tsv` 0.076 → 0.456	"MATCH (""held-out"" refers to H3K27ac only)"	71
+12	U l.11	"+0.06 → +0.44 ""(panel D)"""	panel D: 0.076 → 0.456; `level_strata.log`: 0.064 → 0.436	MISMATCH with the cited panel	72
+13	R l.58	"""+0.06 → +0.74 pooled ratio"""	red team: ac-density stratifier 0.056 → 0.738; same-stratifier CPM 0.135 → 0.505	MISMATCH (mislabel)	73
+14	R l.17	H3K27ac loss deepens in parallel	panel D ac −0.12 → −0.42 (decile 9) / −0.38 (decile 10)	MATCH	74
+15	R l.18; U l.11	Nucleosomal; holds in every fragment-length class	red team decile table: sub, mono, di all rise	MATCH	75
+16	R l.18	"""extends 1–2 kb beyond accessible summits"""	`temporal_order/results/summit_zone_effects.tsv` mono +0.25 (<150 bp), +0.42 (150–1,000 bp), +0.48 (1–2 kb), +0.38 (2–3 kb, edge of the ±3 kb window)	"PARTLY: it peaks at 1–2 kb and continues; U's ""peaks 1–2 kb"" is accurate"	76
+17	U l.76	Subnucleosomal summit fragments −0.09	same file, sub center −0.086	MATCH	77
+18	R l.19, l.67; H l.19	P12 shows 46% of the ub gain and 33% of the ac loss	`temporal_order/results/heldout_summary.tsv` 0.457/1.001 and 0.426/1.298	MATCH	78
+19	R l.19	"""It does not precede the H3K27ac loss"""	register O2 conclusion	Overstated (fix 5)	79
+20	R l.21, l.60; U l.22	1 Mb map between dates r 0.91–0.96	`specific/results/regional_maps_correlations.tsv` 0.910–0.964	MATCH	80
+21	R l.21, l.60; H l.20	Intergenic-only map r 0.92–0.96	`logs/map_intergenic.log` 0.917–0.964	MATCH	81
+22	R l.60; U l.24, l.78	Residual after density r 0.89–0.97; density explains a quarter to a third	`logs/map_density_residual.log` r 0.891–0.972, R² 0.246–0.370	MATCH. Red-team correction (38–50% with a generic background proxy; residual r 0.94–0.97) not incorporated	82
+23	U l.24	GC and readability explain 13%	`logs/map_gc.log` 0.128	MATCH	83
+24	R l.23; U l.24	H3K27me1 r −0.60	`logs/map_intergenic.log` −0.602 (intergenic map); whole-quiet map −0.50	MATCH; state which map	84
+25	U l.77	"Pattern ""absent from"" H3K27ac (−0.15) and H3K27me1 (−0.50); H3K4me3 not reproducible"	`regional_maps_correlations.tsv` −0.147, −0.503; H3K4me3 between-date r 0.12	Numbers MATCH; −0.50 is an anticorrelation, not absence	85
+26	R l.22; U l.23	B compartment strongest; chemosensory clusters; poor mappability	`logs/compartment_summary.log` −0.388 in the most-B quintile; `specific/README.md`; red team (20 strongest loss bins in the top 16% MAPQ<30)	MATCH	86
+27	U l.26	In B, maps track the PC1 change (ρ ≈ 0.5)	`logs/map_pc1.log` 0.499, 0.464	MATCH	87
+28	R l.24, l.61; U l.25	Map–RNA slopes −0.15 (SE 0.04), 4,946 genes, and −0.33	`logs/map_intergenic.log` −0.1468 (0.0381), −0.3270 (0.0417)	Values MATCH; covariate list MISMATCH (fix 1)	88
+29	R l.26; U l.13; H l.21	"Domains minus quiet −0.001; ""date interval −0.05 to +0.05"""	`date_effects.tsv`: per date +0.036, −0.042, +0.013, −0.010, mean −0.0006; t-based 95% CI over 4 dates ±0.053	MATCH; label it as a t interval	89
+30	U l.14	Matched PC1 × distance: −0.15 in A (4/4), +0.21 in B (0/4)	`compartment/matched_contrasts.tsv` −0.148, +0.212	MATCH	90
+31	R l.27; U l.15	Equal control density −0.33 to −0.38	`lab_trace/results/heldout_density_summary.tsv` strict quiet, deciles 4–6: −0.333, −0.375, −0.358	MATCH. The set is all late H3K27me3 peaks, not the me3_only class, and the comparator is the dense tail of quiet chromatin (lab_trace caveat)	91
+32	R l.28, l.62; U l.16	Signal-fraction null −0.57 (6/6 pairs)	`other_assays/results/key_numbers.tsv` adj_me3_only −0.5727, 6/6	MATCH. The 6 pairs fall within 4 dates; the source is uncommitted and has no register entry (fix 4)	92
+33	U l.17	Local ±250 kb surround +0.08 to +0.16	`specific/README.md` item 4	MATCH	93
+34	R l.63; U l.19	About 1% of domain fragments beyond quiet windows	`specific/README.md` band table: no-active domains, global reference +1.04 pp (intergenic +1.26; local −1.56)	MATCH	94
+35	R l.29; U l.73	ESC domains minus quiet −0.44 (−0.43, −0.45)	`esc_control/results/contrasts.tsv` −0.427, −0.452	MATCH	95
+36	R l.30, l.64; U l.19	Hox lose on every adult date; P12 −0.45	`specific/results/hox_by_date.tsv`: all 16 cluster × date values are negative against the global block (−0.24 to −1.02). Against ±250 kb, HoxA is 4/4 negative, HoxD −0.01 to −0.10, HoxB and HoxC mixed. `key_numbers.tsv`: P12 −0.445, 4/4	MATCH	96
+37	R l.30, l.64	"No detectable Hox derepression / ""no Hox RNA"""	salmon adult table: 2 of 39 Hox genes in the model, baseMean 7–8, padj > 0.9	First MATCH; second overstated	97
+38	R l.32, l.65; U l.89	RING1B after scaling: domains −0.05; Hox −0.34; ub-down −0.20; ub-up +0.40, 4/4	`other_assays/README.md` per-pair signal-to-noise table and `results/key_numbers.tsv` (adj_hox −0.343, 4/4 negative; adj_ov_down −0.203, 4/4; adj_ov_up +0.397, 0/4 negative; adj_me3_only −0.051, 2/4); unchanged after the 12:40 rewrite	MATCH (uncommitted)	98
+38a	R l.65	Two of four mutant libraries carry most of the raw difference	`other_assays/README.md` bottom line 1 (mut3 and the single 260430 mutant; mut1 and mut2 inside the control range)	MATCH	99
+38b	R l.62	Domains minus comparator −0.57 to +0.21	panel C rows: signal-fraction −0.573, B-matched +0.212. The >500 kb distance stratum (+0.238) and the local surround (up to +0.16) are not in the panel	MATCH for the panel	100
+38c	R l.99; H l.30	Ctrl3 carries Cre reads at mutant levels and has control-like chromatin	`spike/README.md` l.104–108 (105 *cre* pairs; mutants 41–96); `spike/results/expansion/ctrl3_phenotype_from_primary_shares.tsv` (ub-up share 0.086; controls 0.083–0.093; mutants 0.135–0.157)	MATCH	101
+38d	R l.14, l.92	Script differs from the Methods; 6 v 6 notebooks not on EC2	`lab_trace/README.md` bottom-line items 4–5 (no local-maxima step; 158-interval mask vs 271 peaks; chained runs; notebooks only in Slack, unreadable)	MATCH	102
+39	R l.32	Consistent with Figure S2E	"`bap1-paper.md` l.130: ""subtle increase in Ring1B … (Figure S2E)"""	MATCH	103
+40	U l.89	RING1B −0.42, P12 H3K27me3 −0.54 after matching	`matched_contrasts.tsv` −0.424 (3/4), −0.537 (2/2; per-date range −0.16 to −0.91)	MATCH. Add other_assays' warning that the pooled P12 H3K27me3 value is not stable	104
+41	R l.33, l.66; U l.27	E. coli +0.23 (95% CI −0.08, +0.53); H3K27me1 −0.29, −0.30	`spike/results/expansion/mark_summary.tsv` 0.225 (−0.077, 0.527); `date_differences.tsv` −0.292, −0.298	MATCH	105
+42	U l.27	170-fold dose range; 0.38 duplicate SD	`spike/README.md`	MATCH	106
+43	U l.27	+12% total vs −11% non-gaining	derived from a −0.16 non-gaining share (2^−0.16 = 0.895)	MATCH (derived)	107
+44	U l.39–47	Territory shares 3.1/0.1/4.5/3.7/18.7/30.4/39.5%; 45% unreadable	recomputed from `logs/build_labels.log` (45.3%)	MATCH	108
+45	U l.71–72	Blind reimplementation within 0.003; sensitivity ±0.04 (full mm10 on three pairs)	`verify/README.md` (max 0.0028); `sensitivity/README.md` (−0.04 to +0.03; pairs 1, 2, 6)	MATCH	109
+46	R l.59	Quiet chromatin +0.36 (5–10 kb) → −0.29 (>500 kb)	`sensitivity/README.md` §3	MATCH for intergenic quiet bins outside DiffBind ub peaks. Inside genes the same restriction gives −0.09 at 5–10 kb, and lab_trace warns that apparent quiet gains near peaks are partly peak shoulders	110
+47	R l.75–79	Lab vs depth: H3K27me3 +0.84/+0.62 and −0.04/−0.25; H3K27ac −0.04/−0.23	`lab_scale_other_marks.tsv` (pooled)	MATCH; pooled basis not stated (fix 3)	111
+48	R l.71	1J/1K and 1M/1N on the −0.28 scale; depth decline 0.16–0.21	lab_trace §5 and region_stats	PARTLY (fix 6)	112
+49	R l.87	Strand residual −0.161 [−0.384, +0.061]; CpG r 0.07; 24 shared mice	Astra register entries (04:14–04:45 and closing audit, .072)	MATCH	113
+50	R l.86	Quote of Astra	`investigations/regulatory_dna/README.md`	"MISMATCH (omits ""established"")"	114
+51	R l.101	chr8 30–43 Mb in most controls	red team (all 10 mutants, 8/11 controls; listed as `Math1cre_haplotype_block`)	MATCH; context missing (fix 8)	115
+52	R l.4	Astra's record unchanged apart from one README line	`git diff --stat d125803 HEAD`: README.md +2, memory/hypotheses.md +65, no deletions	MISMATCH in wording (the append is disclosed in the next sentence)	116
+53	R l.105	"Fable consulted ""before finalizing""; three statements withdrawn"	"register 11:08 (two withdrawals); Git `9b36a33` (third, and ""little evidence""); H l.12 (12:10 consult); H l.43 (final review pending)"	Consults supported by H; two withdrawals traceable in the register, the third only in Git; no prompt or response preserved	117
+54	R l.105	"""Several"" agents rate-limited; seven folder reports"	only `esc_control/README.md` records rate limiting; 7 folders plus the red team	First UNTRACEABLE beyond one agent; second MATCH	118
+55	U l.31	"Literature: Fursova ""1.5–3-fold""; Gao 2014 citation"	external, not checked. esc_control's own calibrated rise is about 1.9–4.6-fold by class (all readable 2.7–3.3)	Not checked	119

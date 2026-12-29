@@ -1,0 +1,40 @@
+Tue Dec 29 04:08:22 UTC 2026
+Rscript 17_introns/section_17e2_first_stop.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 5
+  direction strand direct featureCounts aligned
+  <chr>     <chr>   <int>         <int>   <int>
+1 opposite  +         498            46     498
+2 opposite  -        1155           100    1155
+3 sense     +      293258         26605  293258
+4 sense     -      282872         22384  282872
+                  gid symbol strand          sample direction decile direct
+1  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      0   4980
+2  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      1   4539
+3  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      2   2446
+4  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      3   2054
+5  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      4   2184
+6  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      5   2155
+7  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      6   1222
+8  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      7   4520
+9  ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      8   2545
+10 ENSMUSG00000041670  Rims1      - RNAseqLateCtrl2     sense      9   1964
+   featureCounts difference htslib
+1            444       4536   4980
+2            390       4149   4539
+3            232       2214   2446
+4            153       1901   2054
+5            210       1974   2184
+6            173       1982   2155
+7            115       1107   1222
+8            474       4046   4520
+9            159       2386   2545
+10           132       1832   1964
+               comparison cells positive_counts violations  pass
+1 earlier_strict_equality  2480            TRUE       1272 FALSE
+2   revised_strict_subset  2480            TRUE          0  TRUE
+3        aligned_equality  2480            TRUE          0  TRUE
+Saved the historical check and the two replacement tests to 17_introns/tables 
+Tue Dec 29 04:08:23 UTC 2026

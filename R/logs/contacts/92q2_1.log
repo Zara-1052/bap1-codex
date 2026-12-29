@@ -1,0 +1,150 @@
+Mon Dec 28 23:30:14 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92q2_genome_signals.R
+e24d8da40916eaf47f928682294000874b22ba31c926001841f0f709a827d4b8  92_provenance/section_92q2_genome_signals.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+[bwOpen] bwg->idx is NULL bwg->hdr->dataOffset 0x8b4!
+[pyBwOpen] bw is NULL!
+IgG_aligned_ctrl.bw RuntimeError: Received an error during file opening! Unknown error during file opening.
+Run `reticulate::py_last_error()` for details. 
+                                                                 path     bytes
+                                                               <char>     <num>
+ 1:                         /data2/codex/repos/new/igv/IgGnegCtrl1.bw  47625824
+ 2:                         /data2/codex/repos/new/igv/IgGnegCtrl2.bw  35781865
+ 3: /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_ctrl.bw  47625824
+ 4:  /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_reads_mut.bw  35781865
+ 5:      /media/rs_256/anjali_tests/pearson_corr/H2AK119ubOldCtrl1.bw 112350366
+ 6:      /media/rs_256/anjali_tests/pearson_corr/H2AK119ubOldCtrl2.bw  93636039
+ 7:                   /media/rs_256/pearson_corr/H2AK119ubP94ctrl1.bw 112350366
+ 8:                   /media/rs_256/pearson_corr/H2AK119ubP94ctrl2.bw  93636039
+ 9:                     /media/rs_256/pearson_corr/H2AK119ubBrain1.bw 112350366
+10:       /media/rs_256/anjali_tests/pearson_corr/IgG_aligned_ctrl.bw    425984
+     opens
+    <lgcl>
+ 1:   TRUE
+ 2:   TRUE
+ 3:   TRUE
+ 4:   TRUE
+ 5:   TRUE
+ 6:   TRUE
+ 7:   TRUE
+ 8:   TRUE
+ 9:   TRUE
+10:  FALSE
+2026-12-28 23:30:20 earlier_SUZ12 500 bp profile TRUE 
+2026-12-28 23:30:25 earlier_IgG_aligned_reads_ctrl 500 bp profile TRUE 
+2026-12-28 23:30:36 earlier_IgG_aligned_reads_mut 500 bp profile TRUE 
+2026-12-28 23:30:44 earlier_H3K9me3ctrl1 500 bp profile TRUE 
+2026-12-28 23:30:52 earlier_H3K9me3ctrl2 500 bp profile TRUE 
+2026-12-28 23:31:01 earlier_H3K27me1ctrl1 500 bp profile TRUE 
+2026-12-28 23:31:12 plotted_ATACctrl1 500 bp profile TRUE 
+2026-12-28 23:31:18 plotted_ATACctrl2 500 bp profile TRUE 
+2026-12-28 23:31:22 plotted_ATACmut2 500 bp profile TRUE 
+2026-12-28 23:31:27 plotted_ATACmut3 500 bp profile TRUE 
+2026-12-28 23:31:30 plotted_H3K27me3ctrl1 500 bp profile TRUE 
+2026-12-28 23:31:34 plotted_H3K27me3ctrl2 500 bp profile TRUE 
+2026-12-28 23:31:37 plotted_H3K27me3mut1 500 bp profile TRUE 
+2026-12-28 23:31:41 plotted_H3K27me3mut2 500 bp profile TRUE 
+2026-12-28 23:31:44 plotted_H2AK119ubCtrl1 500 bp profile FALSE 
+2026-12-28 23:31:46 plotted_H2AK119ubCtrl2 500 bp profile FALSE 
+2026-12-28 23:31:48 plotted_H2AK119ubCtrl3 500 bp profile FALSE 
+2026-12-28 23:31:50 plotted_H2AK119ubCtrl4 500 bp profile FALSE 
+2026-12-28 23:31:52 plotted_H2AK119ubCtrl5 500 bp profile FALSE 
+2026-12-28 23:31:54 plotted_H2AK119ubCtrl6 500 bp profile FALSE 
+2026-12-28 23:31:56 plotted_H2AK119ubMut1 500 bp profile FALSE 
+2026-12-28 23:31:58 plotted_H2AK119ubMut5 500 bp profile FALSE 
+2026-12-28 23:32:00 earlier_H3K27me1ctrl2 500 bp profile FALSE 
+2026-12-28 23:32:08 earlier_H3K4me3ctrl1 500 bp profile FALSE 
+2026-12-28 23:32:12 earlier_H3K27me3ctrl1 500 bp profile TRUE 
+2026-12-28 23:32:23 earlier_H3K27me3ctrl2 500 bp profile TRUE 
+                               id                  region region_sum flank_sum
+                           <char>                  <char>      <num>     <num>
+1: earlier_IgG_aligned_reads_ctrl       Bap1_region_100kb      90550   1136350
+2: earlier_IgG_aligned_reads_ctrl             Atoh1_locus      34450    960500
+3: earlier_IgG_aligned_reads_ctrl Math1cre_insertion_site     121450   1150000
+4:  earlier_IgG_aligned_reads_mut       Bap1_region_100kb      63600    781650
+5:  earlier_IgG_aligned_reads_mut             Atoh1_locus      25100    646750
+6:  earlier_IgG_aligned_reads_mut Math1cre_insertion_site      74400    792200
+   relative_density     fraction
+              <num>        <num>
+1:         1.593699 6.735864e-05
+2:         7.173347 2.562678e-05
+3:         1.206957 9.034464e-05
+4:         1.627327 7.099933e-05
+5:         7.761886 2.802017e-05
+6:         1.073322 8.305582e-05
+                                id short_Y_per_million chrX_over_auto
+                            <char>               <num>          <num>
+ 1: earlier_IgG_aligned_reads_ctrl            766.4602     0.05454659
+ 2:  earlier_IgG_aligned_reads_mut            785.2905     0.05559655
+ 3:           earlier_H3K9me3ctrl1           3381.1039     0.09982488
+ 4:          earlier_H3K27me1ctrl1           1128.9744     0.04826698
+ 5:          plotted_H3K27me3ctrl1            191.6300     0.01663617
+ 6:         plotted_H2AK119ubCtrl1            432.5518     0.03875661
+ 7:         plotted_H2AK119ubCtrl2            449.9425     0.02846595
+ 8:         plotted_H2AK119ubCtrl3            394.3334     0.02239420
+ 9:         plotted_H2AK119ubCtrl4            328.2117     0.02116450
+10:         plotted_H2AK119ubCtrl5            388.2959     0.03613339
+11:         plotted_H2AK119ubCtrl6            360.6482     0.03515270
+12:          plotted_H2AK119ubMut1            335.1900     0.03073859
+13:          plotted_H2AK119ubMut5            306.9372     0.02753822
+14:          earlier_H3K27me1ctrl2           1038.8460     0.04585031
+15:           earlier_H3K4me3ctrl1            678.1461     0.02794072
+                               id n_chroms autosomes n_intervals   min   max
+                           <char>    <int>     <int>       <int> <num> <num>
+1: earlier_IgG_aligned_reads_ctrl       66        19     9408666     0 17950
+2:  earlier_IgG_aligned_reads_mut       66        19     7133991     0 11998
+   median distinct              first_values version nLevels nBasesCovered
+    <num>    <int>                    <char>   <num>   <num>         <num>
+1:      1      241 0,1,2,3,4,5,6,7,8,9,10,11       4       6    2730871774
+2:      1      192 0,1,2,3,4,5,6,7,8,9,10,11       4       6    2730871774
+   minVal maxVal    sumData   sumSquared
+    <num>  <num>      <num>        <num>
+1:      0  17950 1429571589 421703877607
+2:      0  11998  953236454 189111635310
+Saved autosomal measurements and 2 chromosome checks in 92_provenance/tables/markers 
+	Command being timed: "Rscript 92_provenance/section_92q2_genome_signals.R"
+	User time (seconds): 127.43
+	System time (seconds): 9.68
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:18.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1373184
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4124803
+	Voluntary context switches: 6425
+	Involuntary context switches: 358
+	Swaps: 0
+	File system inputs: 2290768
+	File system outputs: 196760
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:32:33 UTC 2026

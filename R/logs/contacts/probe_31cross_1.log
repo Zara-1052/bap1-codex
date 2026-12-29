@@ -1,0 +1,925 @@
+Sun Dec 27 13:59:57 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/probe_31cross.R
+a8a0d98f199c3373779434e84054a7b62f6ef964f0f52c2120c35f2e9e775c99  verification/contacts/probe_31cross.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+
+FILE 260623_K27ac_me3_K119ub_K4me3_ATAC_permtest.rds 
+[1] "parameters"    "multiOverlaps" "matrix"       
+ [1] "Alist"         "Blist"         "sampling"      "fraction"     
+ [5] "min_sampling"  "ranFUN"        "evFUN"         "ntimes"       
+ [9] "universe"      "adj_pv_method" "nc"            "matOrder"     
+[13] "errors"       
+        Alist         Blist      sampling      fraction  min_sampling 
+       123320             1             1             1             1 
+       ranFUN         evFUN        ntimes      universe adj_pv_method 
+            1             1             1             0             1 
+           nc      matOrder        errors 
+            0             0             0 
+$sampling
+[1] "FALSE"
+
+$fraction
+[1] "0.15"
+
+$min_sampling
+[1] "0.15"
+
+$ranFUN
+[1] "resampleRegions"
+
+$evFUN
+[1] "numOverlaps"
+
+$ntimes
+[1] 10000
+
+$adj_pv_method
+[1] "BH"
+
+Alist class character head
+[1] "list(adult_K27ac_down = new(\"GRanges\", seqnames = new(\"Rle\", "       
+[2] "    values = structure(1:19, levels = c(\"chr17\", \"chr10\", \"chr4\", "
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+Blist class character head
+[1] "NULL"
+character(0)
+ [1] "adult_K27ac_down"         "adult_K27ac_up"          
+ [3] "adult_K27me3_down"        "adult_K27me3_up"         
+ [5] "ATAC_down@adult_DPA"      "ATAC_up@adult_DPA"       
+ [7] "H2AK119ub_down@adult_DPA" "H2AK119ub_up@adult_DPA"  
+ [9] "H3K4me3_down@adult_DPA"   "H3K4me3_up@adult_DPA"    
+[11] "ATAC_consensus"           "ATAC_ctrl"               
+[13] "ATAC_mut"                 "K119ub_consensus_v3"     
+[15] "K119ub_ctrl_v3"           "K119ub_mut_v3"           
+[17] "K27ac_consensus"          "K27ac_ctrl"              
+[19] "K27ac_mut"                "K27me3_consensus"        
+[21] "K27me3_ctrl"              "K27me3_mut"              
+[23] "K4me3_consensus"          "K4me3_ctrl"              
+[25] "K4me3_mut"               
+  order.id             name n_regionA n_regionB  z_score   p_value n_overlaps
+1        1 adult_K27ac_down      5340      5340 269.8560 9.999e-05       5340
+2        2   adult_K27ac_up      5340      3282 -16.1241 9.999e-05          0
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1       385.2223     18.36082   3.6928482       1e-04
+2       236.2631     14.65279  -0.2206505       1e-04
+NULL
+
+FILE 260706_HiC_permtest.rds 
+[1] "parameters"    "multiOverlaps" "matrix"       
+ [1] "Alist"         "Blist"         "sampling"      "fraction"     
+ [5] "min_sampling"  "ranFUN"        "evFUN"         "ntimes"       
+ [9] "universe"      "adj_pv_method" "nc"            "matOrder"     
+[13] "errors"       
+        Alist         Blist      sampling      fraction  min_sampling 
+         8417             1             1             1             1 
+       ranFUN         evFUN        ntimes      universe adj_pv_method 
+            1             1             1             0             1 
+           nc      matOrder        errors 
+            0             0             0 
+$sampling
+[1] "FALSE"
+
+$fraction
+[1] "0.15"
+
+$min_sampling
+[1] "0.15"
+
+$ranFUN
+[1] "resampleRegions"
+
+$evFUN
+[1] "numOverlaps"
+
+$ntimes
+[1] 10000
+
+$adj_pv_method
+[1] "BH"
+
+Alist class character head
+[1] "list(adult_down_boundary = new(\"GRanges\", seqnames = new(\"Rle\", "  
+[2] "    values = structure(1:19, levels = c(\"chr1\", \"chr2\", \"chr3\", "
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+Blist class character head
+[1] "NULL"
+character(0)
+[1] "adult_down_boundary" "adult_down_loops"    "adult_up_boundary"  
+[4] "adult_up_loops"      "TADs_down"           "TADs_invariant"     
+[7] "TADs_up"            
+  order.id                name n_regionA n_regionB  z_score   p_value
+1        1 adult_down_boundary      2237      2237  84.9578 9.999e-05
+2        2    adult_down_loops      2237      5624 -13.2782 9.999e-05
+  n_overlaps mean_perm_test sd_perm_test norm_zscore adj.p_value
+1       2237       379.2206     21.86707   1.7962644       1e-04
+2        329      1434.4508     83.25276  -0.2807412       1e-04
+NULL
+
+FILE 260707_HiC_cmpt_permtest.rds 
+[1] "parameters"    "multiOverlaps" "matrix"       
+ [1] "Alist"         "Blist"         "sampling"      "fraction"     
+ [5] "min_sampling"  "ranFUN"        "evFUN"         "ntimes"       
+ [9] "universe"      "adj_pv_method" "nc"            "matOrder"     
+[13] "errors"       
+        Alist         Blist      sampling      fraction  min_sampling 
+        68993         30864             1             1             1 
+       ranFUN         evFUN        ntimes      universe adj_pv_method 
+            1             1             1             0             1 
+           nc      matOrder        errors 
+            0             0             0 
+$sampling
+[1] "FALSE"
+
+$fraction
+[1] "0.15"
+
+$min_sampling
+[1] "0.15"
+
+$ranFUN
+[1] "randomizeRegions"
+
+$evFUN
+[1] "numOverlaps"
+
+$ntimes
+[1] 10000
+
+$adj_pv_method
+[1] "BH"
+
+Alist class character head
+[1] "list(\"CTCF@analyze\" = new(\"GRanges\", seqnames = new(\"Rle\", values = structure(1:19, levels = c(\"chr8\", "
+[2] "\"chr2\", \"chr16\", \"chr19\", \"chr4\", \"chr13\", \"chr15\", \"chr7\", \"chr17\", "                          
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+Blist class character head
+[1] "list(adult_Acpmt = new(\"GRanges\", seqnames = new(\"Rle\", values = structure(1:19, levels = c(\"chr3\", "
+[2] "\"chr10\", \"chr18\", \"chr2\", \"chr16\", \"chr14\", \"chr19\", \"chr13\", "                              
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+ [1] "CTCF@analyze"             "adult_down_boundary"     
+ [3] "adult_down_loops"         "adult_invariant_boundary"
+ [5] "adult_invariant_loops"    "adult_up_boundary"       
+ [7] "adult_up_loops"           "PC_down"                 
+ [9] "PC_invariant"             "PC_up"                   
+[11] "TADs_down"                "TADs_invariant"          
+[13] "TADs_up"                 
+  order.id        name n_regionA n_regionB   z_score   p_value n_overlaps
+1        1 adult_Acpmt     31883     44706  129.2356 9.999e-05      26447
+2        2 adult_Bcpmt     31883     50754 -118.4487 9.999e-05       5673
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1       14585.98     91.77830   0.7237733       1e-04
+2       16556.83     91.88642  -0.6633622       1e-04
+NULL
+
+FILE 260714_Epi_in_Cmpt_permtest.rds 
+[1] "parameters"    "multiOverlaps" "matrix"       
+ [1] "Alist"         "Blist"         "sampling"      "fraction"     
+ [5] "min_sampling"  "ranFUN"        "evFUN"         "ntimes"       
+ [9] "universe"      "adj_pv_method" "nc"            "matOrder"     
+[13] "errors"       
+        Alist         Blist      sampling      fraction  min_sampling 
+         9805         30527             1             1             1 
+       ranFUN         evFUN        ntimes      universe adj_pv_method 
+            1             1             1             0             1 
+           nc      matOrder        errors 
+            0             0             0 
+$sampling
+[1] "FALSE"
+
+$fraction
+[1] "0.15"
+
+$min_sampling
+[1] "0.15"
+
+$ranFUN
+[1] "randomizeRegionsMasked"
+
+$evFUN
+[1] "numOverlaps"
+
+$ntimes
+[1] 10000
+
+$adj_pv_method
+[1] "BH"
+
+Alist class character head
+[1] "list(adult_K27ac_down = new(\"GRanges\", seqnames = new(\"Rle\", "       
+[2] "    values = structure(1:19, levels = c(\"chr17\", \"chr10\", \"chr4\", "
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+Blist class character head
+[1] "list(adult_Acpmt = new(\"GRanges\", seqnames = new(\"Rle\", values = structure(1:19, levels = c(\"chr3\", "
+[2] "\"chr10\", \"chr18\", \"chr2\", \"chr16\", \"chr14\", \"chr19\", \"chr13\", "                              
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+ [1] "adult_K27ac_down"         "adult_K27ac_up"          
+ [3] "adult_K27me3_down"        "adult_K27me3_up"         
+ [5] "ATAC_down@adult_DPA"      "ATAC_up@adult_DPA"       
+ [7] "H2AK119ub_down@adult_DPA" "H2AK119ub_up@adult_DPA"  
+ [9] "H3K4me3_down@adult_DPA"   "H3K4me3_up@adult_DPA"    
+  order.id        name n_regionA n_regionB  z_score   p_value n_overlaps
+1        1 adult_Acpmt      5310     44349  74.5453 9.999e-05       5288
+2        2 adult_Bcpmt      5310     50084 -73.0599 9.999e-05         97
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1       2512.267     37.23554    1.022994       1e-04
+2       2835.993     37.48968   -1.002609       1e-04
+NULL
+
+FILE 260714_Epi_in_Structure_permtest.rds 
+[1] "parameters"    "multiOverlaps" "matrix"       
+ [1] "Alist"         "Blist"         "sampling"      "fraction"     
+ [5] "min_sampling"  "ranFUN"        "evFUN"         "ntimes"       
+ [9] "universe"      "adj_pv_method" "nc"            "matOrder"     
+[13] "errors"       
+        Alist         Blist      sampling      fraction  min_sampling 
+         9805         26098             1             1             1 
+       ranFUN         evFUN        ntimes      universe adj_pv_method 
+            1             1             1             0             1 
+           nc      matOrder        errors 
+            0             0             0 
+$sampling
+[1] "FALSE"
+
+$fraction
+[1] "0.15"
+
+$min_sampling
+[1] "0.15"
+
+$ranFUN
+[1] "resampleRegions"
+
+$evFUN
+[1] "numOverlaps"
+
+$ntimes
+[1] 10000
+
+$adj_pv_method
+[1] "BH"
+
+Alist class character head
+[1] "list(adult_K27ac_down = new(\"GRanges\", seqnames = new(\"Rle\", "       
+[2] "    values = structure(1:19, levels = c(\"chr17\", \"chr10\", \"chr4\", "
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+Blist class character head
+[1] "list(adult_down_boundary = new(\"GRanges\", seqnames = new(\"Rle\", "  
+[2] "    values = structure(1:19, levels = c(\"chr1\", \"chr2\", \"chr3\", "
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+ [1] "adult_K27ac_down"         "adult_K27ac_up"          
+ [3] "adult_K27me3_down"        "adult_K27me3_up"         
+ [5] "ATAC_down@adult_DPA"      "ATAC_up@adult_DPA"       
+ [7] "H2AK119ub_down@adult_DPA" "H2AK119ub_up@adult_DPA"  
+ [9] "H3K4me3_down@adult_DPA"   "H3K4me3_up@adult_DPA"    
+  order.id                name n_regionA n_regionB  z_score   p_value
+1        1 adult_down_boundary      5310      2201 -27.4374 9.999e-05
+2        2    adult_down_loops      5310      5606  -7.9783 9.999e-05
+  n_overlaps mean_perm_test sd_perm_test norm_zscore adj.p_value
+1        149       902.0716     27.44687  -0.3765266       1e-04
+2       1551      2297.2703     93.53759  -0.1094871       1e-04
+NULL
+
+FILE 260924_Milo_H2AK119ub_crosswise_permtest.rds 
+[1] "parameters"    "multiOverlaps" "matrix"       
+ [1] "Alist"         "Blist"         "sampling"      "fraction"     
+ [5] "min_sampling"  "ranFUN"        "evFUN"         "ntimes"       
+ [9] "universe"      "adj_pv_method" "nc"            "matOrder"     
+[13] "errors"       
+        Alist         Blist      sampling      fraction  min_sampling 
+         7837             1             1             1             1 
+       ranFUN         evFUN        ntimes      universe adj_pv_method 
+            1             1             1             0             1 
+           nc      matOrder        errors 
+            0             0             0 
+$sampling
+[1] "FALSE"
+
+$fraction
+[1] "0.15"
+
+$min_sampling
+[1] "0.15"
+
+$ranFUN
+[1] "resampleRegions"
+
+$evFUN
+[1] "numOverlaps"
+
+$ntimes
+[1] 10000
+
+$adj_pv_method
+[1] "BH"
+
+Alist class character head
+[1] "list(DevControl_down = new(\"GRanges\", seqnames = new(\"Rle\", values = structure(1:19, levels = c(\"chr1\", "
+[2] "\"chr10\", \"chr11\", \"chr12\", \"chr13\", \"chr14\", \"chr15\", \"chr16\", "                                 
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+Blist class character head
+[1] "NULL"
+character(0)
+[1] "DevControl_down" "DevControl_up"   "GenoEarly_down"  "GenoEarly_up"   
+[5] "GenoLate_down"   "GenoLate_up"    
+  order.id            name n_regionA n_regionB  z_score   p_value n_overlaps
+1        1 DevControl_down      7869      7869 162.5286 9.999e-05       7869
+2        2   DevControl_up      7869      6164 -58.7553 9.999e-05          0
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1       2380.334     33.77046   1.8321879       1e-04
+2       1864.189     31.72804  -0.6623496       1e-04
+NULL
+
+FILE 260928_Milo_H2AK119ub_crosswise_permtest.rds 
+[1] "parameters"    "multiOverlaps" "matrix"       
+ [1] "Alist"         "Blist"         "sampling"      "fraction"     
+ [5] "min_sampling"  "ranFUN"        "evFUN"         "ntimes"       
+ [9] "universe"      "adj_pv_method" "nc"            "matOrder"     
+[13] "errors"       
+        Alist         Blist      sampling      fraction  min_sampling 
+         7837             1             1             1             1 
+       ranFUN         evFUN        ntimes      universe adj_pv_method 
+            1             1             1             0             1 
+           nc      matOrder        errors 
+            0             0             0 
+$sampling
+[1] "FALSE"
+
+$fraction
+[1] "0.15"
+
+$min_sampling
+[1] "0.15"
+
+$ranFUN
+[1] "randomizeRegionsMasked"
+
+$evFUN
+[1] "numOverlaps"
+
+$ntimes
+[1] 10000
+
+$adj_pv_method
+[1] "BH"
+
+Alist class character head
+[1] "list(DevControl_down = new(\"GRanges\", seqnames = new(\"Rle\", values = structure(1:19, levels = c(\"chr1\", "
+[2] "\"chr10\", \"chr11\", \"chr12\", \"chr13\", \"chr14\", \"chr15\", \"chr16\", "                                 
+[1] "list"      "new"       "structure" ":"         "c"         "character"
+Blist class character head
+[1] "NULL"
+character(0)
+[1] "DevControl_down" "DevControl_up"   "GenoEarly_down"  "GenoEarly_up"   
+[5] "GenoLate_down"   "GenoLate_up"    
+  order.id            name n_regionA n_regionB   z_score   p_value n_overlaps
+1        1 DevControl_down      7869      7869 1721.3322 9.999e-05       7869
+2        2   DevControl_up      7869      6164   -4.0071 9.999e-05          0
+  mean_perm_test sd_perm_test norm_zscore adj.p_value
+1        20.7812     4.559387 19.40461008       1e-04
+2        16.2620     4.058251 -0.04517211       1e-04
+NULL
+ [1] "chooseHclustMet"       "cleanCrosswiseMatrix"  "createUniverse"       
+ [4] "crosswiseMatrix"       "crosswisePermTest"     "cw_Alien_RaR"         
+ [7] "DFfromLZ"              "getHClust"             "getMatrix"            
+[10] "getMultiEvaluation"    "getParameters"         "gMXR"                 
+[13] "gmxrMatrix"            "gmxrMatrix<-"          "gmxrMultiOverlaps"    
+[16] "gmxrParam"             "makeCrosswiseMatrix"   "makeLZMatrix"         
+[19] "mendel_theme"          "mLZS"                  "mlzsMatrix"           
+[22] "mlzsMatrix<-"          "mlzsMultiLocalZscores" "mlzsParam"            
+[25] "mlzsParam<-"           "multiLocalZscore"      "multiPermTest"        
+[28] "plotCrosswiseDimRed"   "plotCrosswiseMatrix"   "plotLocalZScoreMatrix"
+[31] "plotPal"               "plotSingleLZ"          "plotSinglePT"         
+[34] "print"                 "randomizeRegionsPerc"  "similarRegionSet"     
+[37] "subList"              
+
+FUNCTION makeCrosswiseMatrix 
+function (mPT, clusterize = TRUE, hc.method = NULL, dist.method = "euclidean", 
+    transform = FALSE, scale = FALSE, zs.type = "norm_zscore", 
+    symm_matrix = TRUE, selectRow = NULL, selectCol = NULL, pvcut = 1, 
+    subEX = 0, GM_diag = TRUE, ...) 
+{
+    stopifnot(`mPT must be an object of class genoMatriXeR` = methods::is(mPT, 
+        "genoMatriXeR"))
+    mat <- crosswiseMatrix(mPT, zs.type = zs.type)
+    mat_pv <- crosswiseMatrix(mPT, zs.type = "adj.p_value")
+    if (!is.null(selectRow)) {
+        indRow <- grep(paste(selectRow, collapse = "|"), rownames(mat))
+        mat <- mat[indRow, , drop = FALSE]
+        mat_pv <- mat_pv[indRow, , drop = FALSE]
+    }
+    if (!is.null(selectCol)) {
+        indCol <- grep(paste(selectCol, collapse = "|"), colnames(mat))
+        mat <- mat[, indCol, drop = FALSE]
+        mat_pv <- mat_pv[, indCol, drop = FALSE]
+    }
+    if (transform == TRUE) {
+        mat <- t(mat)
+        mat_pv <- t(mat_pv)
+    }
+    mat[is.na(mat)] <- 0
+    mat[!is.finite(mat)] <- 0
+    if (symm_matrix == TRUE & (ncol(mat) != nrow(mat))) {
+        symm_matrix <- FALSE
+        warning("impossible to create symmetrical matrix, number of columns is different from number of rows")
+    }
+    if (clusterize == TRUE) {
+        fit <- chooseHclustMet(mat, scale = scale, vecMet = hc.method, 
+            distHC = dist.method)
+        ind <- fit$labels[fit$order]
+        if (symm_matrix == TRUE) {
+            mat <- mat[ind, ind, drop = FALSE]
+            mat_pv <- mat_pv[ind, ind, drop = FALSE]
+            fit2 <- NULL
+        }
+        else {
+            fit2 <- chooseHclustMet(t(mat), scale = FALSE, vecMet = hc.method, 
+                distHC = dist.method)
+            ind2 <- fit2$labels[fit2$order]
+            mat <- mat[ind, ind2, drop = FALSE]
+            mat_pv <- mat_pv[ind, ind2, drop = FALSE]
+        }
+    }
+    else {
+        fit <- NULL
+        fit2 <- NULL
+    }
+    mat_corX <- stats::cor(x = mat, method = "pearson")
+    mat_corY <- stats::cor(x = t(mat), method = "pearson")
+    mat <- cleanCrosswiseMatrix(GM = mat, GM_pv = mat_pv, pvcut = pvcut, 
+        scale = scale, subEX = subEX)
+    if (symm_matrix == TRUE & GM_diag == FALSE) {
+        diag(mat) <- 0
+    }
+    mat1 <- list(GMat = mat, GMat_pv = mat_pv, GMat_corX = mat_corX, 
+        GMat_corY = mat_corY, FitRow = fit, FitCol = fit2)
+    gmxrMatrix(mPT) <- mat1
+    return(mPT)
+}
+
+FUNCTION crosswisePermTest 
+function (Alist, Blist = NULL, sampling = FALSE, fraction = 0.15, 
+    min_sampling = 5000, ranFUN = "randomizeRegions", evFUN = "numOverlaps", 
+    ntimes = 100, universe = NULL, adj_pv_method = "BH", genome = "hg19", 
+    ...) 
+{
+    stopifnot(`Alist is missing` = methods::hasArg(Alist))
+    stopifnot(`fraction must be numeric` = is.numeric(fraction))
+    stopifnot(`sampling must be logical` = is.logical(sampling))
+    stopifnot(`min_sampling must be numeric` = is.numeric(min_sampling))
+    stopifnot(`ranFun must be charachter` = is.character(ranFUN))
+    stopifnot(`evFun must be charachter` = is.character(evFUN))
+    stopifnot(`ntimes must be numeric` = is.numeric(ntimes))
+    paramList <- list(Alist = deparse(substitute(Alist)), Blist = deparse(substitute(Blist)), 
+        sampling = deparse(substitute(sampling)), fraction = deparse(substitute(fraction)), 
+        min_sampling = deparse(substitute(fraction)), ranFUN = ranFUN, 
+        evFUN = evFUN, ntimes = ntimes, universe = NULL, adj_pv_method = adj_pv_method, 
+        nc = NULL, matOrder = NULL, errors = NULL)
+    if (is.character(genome)) {
+        genome <- getGenome(genome)
+    }
+    if (is.null(names(Alist))) {
+        names(Alist) <- paste0("RS1_", 1:length(Alist))
+    }
+    Alist <- as.list(Alist)
+    Alist <- lapply(Alist, function(GR, genome) {
+        newGR <- GR[regioneR::overlapRegions(GR, genome, only.boolean = TRUE)]
+    }, genome)
+    if (is.null(Blist)) {
+        Blist <- Alist
+    }
+    else {
+        Blist <- as.list(Blist)
+    }
+    Blist <- as.list(Blist)
+    if (is.null(names(Blist))) {
+        names(Blist) <- paste0("RS2_", 1:length(Blist))
+    }
+    rFUN <- eval(parse(text = ranFUN))
+    if (sampling == TRUE) {
+        Alist <- subList(Alist, min_sampling = min_sampling, 
+            fraction = fraction)
+    }
+    if ((ranFUN == "resampleRegions") & (is.null(universe))) {
+        warning("resampleRegions function need that 'universe' is not NULL, universe was created using all the regions present in Alist")
+        universe <- createUniverse(Alist)
+    }
+    list.tabs <- mapply(FUN = function(A, nameA, i, ...) {
+        show(paste0("Performing permutation tests for ", nameA, 
+            " (", i, " of ", length(Alist), ")"))
+        tryCatch(res <- multiPermTest(A, ...), error = function(e) {
+            message("There was an issue when performing the permutation test for: ", 
+                nameA)
+            return(list(NULL, e))
+        })
+    }, Alist, names(Alist), seq_along(Alist), MoreArgs = list(Blist = Blist, 
+        ranFUN = ranFUN, evFUN = evFUN, uni = universe, genome = genome, 
+        rFUN = rFUN, ntimes = ntimes, adj_pv_method = adj_pv_method), 
+        SIMPLIFY = FALSE)
+    names(list.tabs) <- names(Alist)
+    list.errors <- lapply(list.tabs, FUN = function(x) {
+        if (is.null(x[[1]])) {
+            return(x[[2]])
+        }
+    })
+    list.errors <- list.errors[!unlist(lapply(list.errors, FUN = is.null))]
+    if (length(list.errors) > 0) {
+        paramList$errors <- data.frame(call = unlist(lapply(list.errors, 
+            FUN = function(x) deparse(x[["call"]]))), errorMessage = unlist(lapply(list.errors, 
+            FUN = function(x) x[["message"]])))
+        warning("There was an issue in one or more of the permutation test iterations (note that the evaluation for these test has been set to NULL)", 
+            call. = FALSE)
+    }
+    list.tabs <- lapply(list.tabs, FUN = function(x) {
+        if (is.data.frame(x)) {
+            return(x)
+        }
+        else {
+            return(NULL)
+        }
+    })
+    GMXRobj <- gMXR(parameters = paramList, multiOverlaps = list.tabs, 
+        matrix = list(NULL))
+    return(GMXRobj)
+}
+
+FUNCTION multiPermTest 
+function (A, Blist, ranFUN, evFUN, uni, genome, rFUN, ntimes, 
+    adj_pv_method, ...) 
+{
+    new.names <- names(Blist)
+    func.list <- regioneR::createFunctionsList(FUN = evFUN, param.name = "B", 
+        values = Blist)
+    if (ranFUN == "resampleRegions") {
+        pt <- regioneR::permTest(A = A, evaluate.function = func.list, 
+            randomize.function = rFUN, genome = genome, ntimes = ntimes, 
+            universe = uni, ...)
+    }
+    else {
+        pt <- regioneR::permTest(A = A, evaluate.function = func.list, 
+            randomize.function = rFUN, genome = genome, ntimes = ntimes, 
+            ...)
+    }
+    tab <- do.call("rbind", lapply(seq_along(pt), FUN = function(j, 
+        pt) {
+        if (pt[[j]]$zscore == 0 | is.na(pt[[j]]$zscore) | is.nan((pt[[j]]$zscore))) {
+            zscore.norm <- 0
+        }
+        else {
+            zscore.norm <- pt[[j]]$zscore/sqrt(length(A))
+        }
+        vec <- data.frame(order.id = j, name = new.names[j], 
+            n_regionA = length(A), n_regionB = length(Blist[[j]]), 
+            z_score = pt[[j]]$zscore, p_value = pt[[j]]$pval, 
+            n_overlaps = pt[[j]]$observed, mean_perm_test = mean(pt[[j]]$permuted), 
+            sd_perm_test = stats::sd(pt[[j]]$permuted))
+    }, pt))
+    tab$norm_zscore <- tab$z_score/sqrt(tab$n_regionA)
+    tab$adj.p_value <- round(stats::p.adjust(tab$p_value, method = adj_pv_method), 
+        digits = 4)
+    return(tab)
+}
+
+FUNCTION chooseHclustMet 
+function (GM, scale = FALSE, vecMet = NULL, distHC = "euclidean") 
+{
+    if (scale == TRUE) {
+        GM <- scale(GM)
+    }
+    if (is.null(vecMet)) {
+        vecMet <- c("complete", "average", "single", "ward.D2", 
+            "median", "centroid", "mcquitty")
+    }
+    mat_dist <- stats::dist(x = GM, method = distHC)
+    resMetList <- lapply(seq_along(vecMet), FUN = function(i, 
+        mat_dist, vecMet) {
+        resMetList <- stats::hclust(d = mat_dist, method = vecMet[[i]])
+    }, mat_dist, vecMet)
+    names(resMetList) <- vecMet
+    resMetVec <- unlist(lapply(seq_along(resMetList), FUN = function(i, 
+        mat_dist, resMetList) {
+        resMetVec <- stats::cor(x = mat_dist, stats::cophenetic(resMetList[[i]]))
+    }, mat_dist, resMetList))
+    names(resMetVec) <- vecMet
+    name_model <- vecMet[which(resMetVec == max(resMetVec))]
+    if (length(name_model) > 1) {
+        name_model <- name_model[1]
+    }
+    model <- resMetList[[name_model]]
+    methods::show(paste0("method selected for hclustering: ", 
+        name_model))
+    methods::show(resMetVec)
+    return(model)
+}
+
+FUNCTION plotCrosswiseMatrix 
+function (mPT, lineColor = NA, interpolate = FALSE, colMatrix = "default", 
+    matrix_type = "association", cor = "row", maxVal = NA, main = "", 
+    ord_mat = NULL) 
+{
+    stopifnot(`mPT is missing` = methods::hasArg(mPT))
+    stopifnot(`mPT needs to be a genoMatriXeR object or a numeric matrix` = {
+        methods::is(mPT, "genoMatriXeR") | methods::is(mPT, "matrix")
+    })
+    stopifnot(`The matrix slot of mPT is empty, run first makeCrosswiseMatrix()` = !is.null(gmxrMatrix(mPT)[[1]]))
+    stopifnot(`Invalid matrix_type, choose 'association' or 'correlation'` = matrix_type %in% 
+        c("association", "correlation"))
+    stopifnot(`Invalid cor value, choose 'row' or 'col'` = cor %in% 
+        c("row", "col"))
+    stopifnot(`maxVal has to be a numerical value, 'max' or NA` = {
+        is.na(maxVal) | is.numeric(maxVal) | maxVal == "max"
+    })
+    if (methods::is(mPT, "genoMatriXeR")) {
+        if (matrix_type == "association") {
+            GM <- getMatrix(mPT)
+            title <- "Association Matrix"
+            if (is.na(maxVal)) {
+                maxVal <- quantile(abs(GM), 0.95)
+            }
+            if (maxVal == "max") {
+                maxVal <- max(c(abs(max(GM)), abs(min(GM))))
+            }
+        }
+        if (matrix_type == "correlation") {
+            if (cor == "row") {
+                GM <- gmxrMatrix(mPT)$GMat_corX
+            }
+            if (cor == "col") {
+                GM <- gmxrMatrix(mPT)$GMat_corY
+            }
+            title <- "Correlation Matrix"
+            maxVal <- 1
+        }
+    }
+    if (is.matrix(mPT)) {
+        GM <- mPT
+        if (is.na(maxVal)) {
+            maxVal <- max(c(abs(max(GM)), abs(min(GM))))
+        }
+    }
+    if (length(colMatrix) == 1) {
+        if (colMatrix == "default") {
+            colMatrix <- rev(c(rev(RColorBrewer::brewer.pal(9, 
+                "PuBuGn")), RColorBrewer::brewer.pal(9, "YlOrRd")))
+        }
+    }
+    if (!is.null(ord_mat)) {
+        if (is.list(ord_mat)) {
+            if (length(ord_mat) == 2) {
+                GM <- GM[ord_mat[[1]], ord_mat[[2]], drop = FALSE]
+            }
+        }
+    }
+    DF <- reshape2::melt(GM, varnames = c("X", "Y"))
+    if (interpolate == FALSE) {
+        ggplot2::ggplot(DF, ggplot2::aes_string(x = "X", y = "Y")) + 
+            ggplot2::geom_tile(ggplot2::aes_string(fill = "value"), 
+                color = lineColor) + ggplot2::scale_fill_gradientn(colours = rev(colMatrix), 
+            limits = c(-maxVal, maxVal), oob = scales::squish) + 
+            ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 90, 
+                size = 6, hjust = 0.95, vjust = 0.2), axis.text.y = ggplot2::element_text(size = 6)) + 
+            ggplot2::labs(subtitle = title, title = main, caption = gmxrParam(mPT)$ranFUN) + 
+            ggplot2::coord_equal()
+    }
+    else {
+        ggplot2::ggplot(DF, ggplot2::aes_string(x = "X", y = "Y")) + 
+            ggplot2::geom_raster(ggplot2::aes_string(fill = "value"), 
+                interpolate = TRUE) + ggplot2::scale_fill_gradientn(colours = rev(colMatrix), 
+            limits = c(-maxVal, maxVal), oob = scales::squish) + 
+            ggplot2::theme(axis.text.x = ggplot2::element_text(angle = 90, 
+                size = 6, hjust = 0.95, vjust = 0.2), axis.text.y = ggplot2::element_text(size = 6)) + 
+            ggplot2::labs(subtitle = title, title = main, caption = gmxrParam(mPT)$ranFUN) + 
+            ggplot2::coord_equal()
+    }
+}
+
+FUNCTION plotCrosswiseDimRed 
+function (mPT, type = "PCA", GM_clust = NA, clust_met = "hclust", 
+    nc = 5, listRS = NULL, main = "", labSize = 2, emphasize = FALSE, 
+    labAll = FALSE, labMaxOverlap = 100, ellipse = TRUE, colPal = NULL, 
+    perplexity = 10, theta = 0.1, return_table = FALSE, return_plot = TRUE, 
+    ...) 
+{
+    stopifnot(`mPT is missing` = methods::hasArg(mPT))
+    stopifnot(`mPT needs to be a genoMatriXeR object or a numeric matrix` = {
+        methods::is(mPT, "genoMatriXeR") | methods::is(mPT, "matrix")
+    })
+    stopifnot(`The matrix slot of mPT is empty, run first makeCrosswiseMatrix()` = !is.null(gmxrMatrix(mPT)[[1]]))
+    stopifnot(`type must be 'PCA', 'tSNE' or 'UMAP'` = type %in% 
+        c("PCA", "tSNE", "UMAP"))
+    stopifnot(`clust_met must be 'hclust', 'kmeans' or 'pam'` = clust_met %in% 
+        c("hclust", "kmeans", "pam"))
+    if (methods::is(mPT, "genoMatriXeR")) {
+        GM <- getMatrix(mPT)
+    }
+    else if (is.matrix(mPT)) {
+        GM <- mPT
+    }
+    if (!all(unlist(listRS) %in% names(gmxrMultiOverlaps(mPT)))) {
+        warning("One or more elements in listRS do not match region set names in mPT")
+    }
+    if (is.na(GM_clust)) {
+        if (clust_met == "hclust") {
+            clust_tab <- stats::cutree(gmxrMatrix(mPT)$FitRow, 
+                k = nc)
+            clust_tab <- clust_tab[rownames(GM)]
+        }
+        if (clust_met == "kmeans") {
+            GM_clust <- stats::kmeans(GM, centers = nc)
+            clust_tab <- GM_clust$cluster
+        }
+        if (clust_met == "pam") {
+            GM_clust <- cluster::pam(GM, k = nc)
+            clust_tab <- GM_clust$cluster
+        }
+    }
+    sil <- cluster::silhouette(clust_tab, dist(GM))
+    sumSil <- summary(sil)
+    vecSil <- sumSil$clus.avg.widths
+    df <- df1 <- data.frame()
+    vec <- vec2 <- vec3 <- vector()
+    df1 <- do.call("rbind", lapply(seq_len(nc), function(i) {
+        nms <- names(clust_tab[clust_tab == i])
+        df <- data.frame(Name = nms, Cluster = rep(paste0("clust_", 
+            i), length(nms)), ASW = rep(vecSil[i], length(nms)))
+    }))
+    df1[is.na(df1)] <- 0
+    if (type == "PCA") {
+        pdr_out <- stats::princomp(GM, scores = TRUE)
+        PoV <- round(pdr_out$sdev^2/sum(pdr_out$sdev^2) * 100, 
+            2)
+        pdr_df <- data.frame(pdr_out$scores)
+        pdr_df <- pdr_df[, c("Comp.1", "Comp.2")]
+        colnames(pdr_df) <- c("x", "y")
+        pdr_df$Name <- rownames(GM)
+    }
+    if (type == "tSNE") {
+        pdr_out <- Rtsne::Rtsne(GM, perplexity = perplexity, 
+            theta = theta, check_duplicates = FALSE)
+        pdr_df <- data.frame(x = pdr_out$Y[, 1], y = pdr_out$Y[, 
+            2], Name = rownames(GM))
+    }
+    if (type == "UMAP") {
+        pdr_out <- umap::umap(GM)
+        pdr_df <- data.frame(x = pdr_out$layout[, 1], y = pdr_out$layout[, 
+            2], Name = rownames(GM))
+    }
+    if (main == "") {
+        main <- deparse(substitute(mPT))
+    }
+    pdr_df$clust <- paste0("clust_", as.factor(clust_tab))
+    if (!is.null(listRS) & emphasize) {
+        anno_clust <- do.call("rbind", mapply(FUN = function(x, 
+            y) {
+            data.frame(clust_name = rep(y, length(x)), rs_name = x)
+        }, listRS, names(listRS), SIMPLIFY = FALSE))
+        pdr_df <- merge(pdr_df, anno_clust, by.x = "Name", by.y = "rs_name", 
+            all.x = TRUE, all.y = FALSE)
+        pdr_df$clust1 <- pdr_df$clust_name
+        pdr_df$clust1[is.na(pdr_df$clust1)] <- "none"
+        sel_clust <- pdr_df$clust[pdr_df$clust1 != "none"]
+        pdr_df$clust2 <- pdr_df$clust
+        pdr_df$clust2[!(pdr_df$clust %in% sel_clust)] <- "none"
+        pdr_df$clust <- pdr_df$clust2
+        pdr_df_emph <- pdr_df[pdr_df$clust != "none", ]
+    }
+    else if (emphasize) {
+        warning("Emphasize is set to TRUE but listRS is NULL, ignoring emphasize")
+        pdr_df_emph <- pdr_df
+    }
+    p <- ggplot2::ggplot(pdr_df, ggplot2::aes_string(x = "x", 
+        y = "y", label = "Name", color = "clust")) + ggplot2::geom_point()
+    if (emphasize & ellipse) {
+        p <- p + ggplot2::stat_ellipse(data = pdr_df_emph, type = "t", 
+            geom = "polygon", alpha = 0.15)
+    }
+    else if (ellipse) {
+        p <- p + ggplot2::stat_ellipse(type = "t", geom = "polygon", 
+            alpha = 0.15)
+    }
+    if (emphasize & !labAll) {
+        p <- p + ggrepel::geom_text_repel(data = pdr_df_emph, 
+            size = labSize, ggplot2::aes_string(label = "Name"), 
+            max.overlaps = labMaxOverlap, point.padding = 0.5, 
+            segment.color = "grey")
+    }
+    else {
+        p <- p + ggrepel::geom_text_repel(size = labSize, ggplot2::aes_string(label = "Name"), 
+            max.overlaps = labMaxOverlap, point.padding = 0.5, 
+            segment.color = "grey")
+    }
+    if (type == "PCA") {
+        p <- p + ggplot2::labs(title = "PCA plot", subtitle = main, 
+            caption = paste0("clusterization method: ", clust_met), 
+            x = paste0("PC1: ", PoV[1], "%"), y = paste0("PC2: ", 
+                PoV[2], "%"))
+    }
+    if (type == "tSNE") {
+        p <- p + ggplot2::labs(title = "tSNE plot", subtitle = main, 
+            caption = paste0("perplexity: ", perplexity, " theta: ", 
+                theta, "\n", "clusterization method: ", clust_met), 
+            x = "tSNE-1", y = "tSNE-2")
+    }
+    if (type == "UMAP") {
+        p <- p + ggplot2::labs(title = "UMAP plot", subtitle = main, 
+            caption = paste0("clusterization method: ", clust_met), 
+            x = "UMAP-1", y = "UMAP-2")
+    }
+    pal <- plotPal(colPal)
+    p <- p + ggplot2::scale_color_manual(values = pal(nc)) + 
+        ggplot2::scale_fill_manual(values = pal(nc)) + mendel_theme()
+    if (return_table == TRUE) {
+        if (return_plot == TRUE) {
+            plot(p)
+        }
+        return(df1)
+    }
+    else {
+        if (return_plot == TRUE) {
+            return(p)
+        }
+    }
+}
+
+FUNCTION getMultiEvaluation 
+function (rR, namesRS = NULL) 
+{
+    stopifnot(`rR is missing` = methods::hasArg(rR))
+    stopifnot(`rR must be an object of class genoMatriXeR or multiLocalZScore` = {
+        methods::is(rR, "genoMatriXeR") | methods::is(rR, "multiLocalZScore")
+    })
+    if (methods::is(rR, "genoMatriXeR")) {
+        if (!is.null(namesRS)) {
+            if (!all(namesRS %in% names(gmxrMultiOverlaps(rR)))) {
+                warning("One or more of namesRS is not a name of a region set in rR")
+            }
+        }
+        else {
+            namesRS <- names(gmxrMultiOverlaps(rR))
+        }
+        res <- gmxrMultiOverlaps(rR)[namesRS]
+        res <- res[!vapply(res, is.null, TRUE)]
+    }
+    if (methods::is(rR, "multiLocalZScore")) {
+        if (!is.null(namesRS)) {
+            if (!all(namesRS %in% names(mlzsMultiLocalZscores(rR)$shifed_ZSs))) {
+                warning("One or more of namesRS is not a name of a region set in rR")
+            }
+        }
+        else {
+            namesRS <- names(mlzsMultiLocalZscores(rR)$shifed_ZSs)
+        }
+        resTable <- mlzsMultiLocalZscores(rR)$resumeTab
+        rownames(resTable) <- NULL
+        resTable <- resTable[, -8, drop = FALSE]
+        res <- list(resumeTable = resTable, shifts = mlzsMultiLocalZscores(rR)$shifed_ZSs[namesRS])
+        res[["shifts"]] <- res[["shifts"]][!vapply(res[["shifts"]], 
+            is.null, TRUE)]
+    }
+    return(res)
+}
+	Command being timed: "Rscript verification/contacts/probe_31cross.R"
+	User time (seconds): 10.83
+	System time (seconds): 0.63
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1103420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 291239
+	Voluntary context switches: 38
+	Involuntary context switches: 43
+	Swaps: 0
+	File system inputs: 4088
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:00:08 UTC 2026

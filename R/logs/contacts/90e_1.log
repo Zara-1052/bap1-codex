@@ -1,0 +1,80 @@
+Mon Dec 28 21:14:12 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90e_pilots.R
+f0f2bb166e4573e2025654928afc399b9d547bfc7ba1b02e7d520ca8089a97d2  90_genotype/section_90e_pilots.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    locus  chrom   part    start      end eligible
+   <char> <char> <char>    <int>    <int>    <num>
+1:   Bap1  chr14   left 31243400 31253400     4038
+2:   Bap1  chr14   core 31254032 31256791     1300
+3:   Bap1  chr14  right 31257400 31267400     4911
+ctrl_3139 9395905 WGBS positions
+ctrl_3200 7168559 WGBS positions
+mut_3201 2421277 WGBS positions
+mut_3391 9419256 WGBS positions
+               assay   library  locus      core    flank core_obs flank_obs
+              <char>    <char> <char>     <num>    <num>    <int>     <int>
+1:     pilot_WGBS_CG ctrl_3139   Bap1  13.00000  231.000       NA        NA
+2:     pilot_WGBS_CG ctrl_3200   Bap1   4.00000  100.000       NA        NA
+3:     pilot_WGBS_CG  mut_3201   Bap1   0.00000   31.000       NA        NA
+4:     pilot_WGBS_CG  mut_3391   Bap1   3.00000  239.000       NA        NA
+5: pilot_EM_CH_sites ctrl_3139   Bap1 380.67051 2869.614      330      2455
+6: pilot_EM_CH_sites ctrl_3200   Bap1 544.72350 3156.668      445      2660
+7: pilot_EM_CH_sites  mut_3201   Bap1  69.84302 3482.702       68      2885
+8: pilot_EM_CH_sites  mut_3391   Bap1  22.18828 3158.091       22      2661
+   core_elig flank_elig  stage condition
+       <num>      <num> <char>    <char>
+1:        NA         NA  adult   control
+2:        NA         NA  adult   control
+3:        NA         NA  adult    mutant
+4:        NA         NA  adult    mutant
+5:      1300       8949  adult   control
+6:      1300       8949  adult   control
+7:      1300       8949  adult    mutant
+8:      1300       8949  adult    mutant
+Saved 12008 pilot measurements in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90e_pilots.R"
+	User time (seconds): 29.49
+	System time (seconds): 3.68
+	Percent of CPU this job got: 81%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1846912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 14
+	Minor (reclaiming a frame) page faults: 1340499
+	Voluntary context switches: 14927
+	Involuntary context switches: 96
+	Swaps: 0
+	File system inputs: 686544
+	File system outputs: 1753104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:14:53 UTC 2026

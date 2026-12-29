@@ -1,0 +1,85 @@
+Sun Dec 27 15:04:49 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p09_library_benchmark.R
+95d88889cce70e1815fa3bf8fd3f65ec81e0f11a6b4ffec6cdc7447f15d89676  29_contacts/section_29p09_library_benchmark.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom  bait row_index   name               key partner    scope offset
+   <char> <int>     <int> <char>            <char>   <int>   <char>  <int>
+1:  chr16 18386        NA   <NA> chr16_18386_18373   18373 training    -13
+2:  chr16 18386        NA   <NA> chr16_18386_18461   18461 training     75
+3:   chr7 25360        NA   <NA>  chr7_25360_25401   25401  holdout     41
+       age method  span matched total max_absolute_difference
+    <char> <char> <int>   <int> <int>                   <num>
+ 1:    P13    raw     1    5626  5628            3.269840e-06
+ 2:    P13    raw     3    5626  5628            2.968840e-06
+ 3:    P13     vc     1    5626  5628            8.793289e-07
+ 4:    P13     vc     3    5626  5628            1.357632e-06
+ 5:    P13    ice     1    5626  5628            9.417261e-07
+ 6:    P13    ice     3    5626  5628            1.756793e-06
+ 7:  adult    raw     1    5626  5628            6.318340e-06
+ 8:  adult    raw     3    5626  5628            8.753783e-06
+ 9:  adult     vc     1    5626  5628            1.135995e-06
+10:  adult     vc     3    5626  5628            2.628464e-06
+11:  adult    ice     1    5626  5628            1.884826e-06
+12:  adult    ice     3    5626  5628            2.274048e-06
+Saved shared promoter checks for training in 29_contacts/tables 
+       age method  span matched total max_absolute_difference
+    <char> <char> <int>   <int> <int>                   <num>
+ 1:    P13    raw     1    2969  2970            1.879986e-06
+ 2:    P13    raw     3    2969  2970            3.067995e-06
+ 3:    P13     vc     1    2969  2970            8.828085e-07
+ 4:    P13     vc     3    2969  2970            1.267060e-06
+ 5:    P13    ice     1    2969  2970            9.330795e-07
+ 6:    P13    ice     3    2969  2970            1.591515e-06
+ 7:  adult    raw     1    2969  2970            3.510852e-06
+ 8:  adult    raw     3    2969  2970            3.786988e-06
+ 9:  adult     vc     1    2969  2970            1.208061e-06
+10:  adult     vc     3    2969  2970            1.591994e-06
+11:  adult    ice     1    2969  2970            1.463045e-06
+12:  adult    ice     3    2969  2970            1.967455e-06
+Saved shared promoter checks for holdout in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29p09_library_benchmark.R"
+	User time (seconds): 32.00
+	System time (seconds): 2.55
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 489092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 982536
+	Voluntary context switches: 1482
+	Involuntary context switches: 103
+	Swaps: 0
+	File system inputs: 2905440
+	File system outputs: 320
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:05:25 UTC 2026

@@ -1,0 +1,83 @@
+Sat Dec 26 17:39:15 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66l4_GST_prevalence.R
+3eb3c3af04863724e771f803c64309d457eac67229eedbc287323aedb11acf30  66_noncg/section_66l4_GST_prevalence.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       group core_cre     N
+      <char>   <lgcl> <int>
+1: invariant    FALSE   326
+2:      down    FALSE     2
+3:        up    FALSE     3
+4: invariant     TRUE     1
+           noncre             dense          exact401              noCG 
+           198758            174611            198427              6409 
+sec56_nonincrease    sec56_increase             no_ub         lower_mCG 
+           103742             95016            154721             82065 
+       higher_mCG 
+            85332 
+   subset     group context n_input n_with_sites n_sites mean_sites_per_peak
+   <char>    <char>  <char>   <int>        <int>   <num>               <num>
+1: noncre        up     CAC    7518         7518  120910            16.08273
+2: noncre      down     CAC    1194         1194   22905            19.18342
+3: noncre invariant     CAC  190046       189986 2982027            15.69604
+   n_chrom threshold_pp n_increase n_decrease n_within fraction_increase
+     <int>        <num>      <int>      <int>    <int>             <num>
+1:      19            0       7395        123        0        0.98363927
+2:      19            0         95       1099        0        0.07956449
+3:      19            0      82599     107357       30        0.43476361
+   jack_se_fraction_increase mean_locus  mean_site     median jack_se_mean
+                       <num>      <num>      <num>      <num>        <num>
+1:               0.001761863 12.1554657 11.6127873 11.0060075   0.16814595
+2:               0.009663631 -7.0366390 -6.9672392 -6.7036006   0.35588367
+3:               0.005779096 -0.1341755 -0.2142722 -0.2572217   0.05019847
+      jack_lo     jack_hi
+        <num>       <num>
+1: 11.8258996 12.48503174
+2: -7.7341710 -6.33910703
+3: -0.2325645 -0.03578652
+Saved the 198758 GST rows and 675 prevalence comparisons in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66l4_GST_prevalence.R"
+	User time (seconds): 22.18
+	System time (seconds): 1.42
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1247912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 647212
+	Voluntary context switches: 1972
+	Involuntary context switches: 52
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 191408
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:39:39 UTC 2026

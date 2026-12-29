@@ -1,0 +1,21 @@
+Mon Dec 28 22:03:35 UTC 2026
+ Rscript verification/rna/probe_65g_shrinkage.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+        betahat <- res$log2FoldChange
+        sebetahat <- res$lfcSE
+        fit <- ashr::ash(betahat, sebetahat, mixcompdist = "normal", 
+            method = "shrink", ...)
+        res$log2FoldChange <- fit$result$PosteriorMean
+        res$lfcSE <- fit$result$PosteriorSD
+        mcols(res)$description[2] <- sub("MLE", "MMSE", mcols(res)$description[2])
+        mcols(res)$description[3] <- sub("standard error", "posterior SD", 
+            mcols(res)$description[3])
+        coefAlphaSpaces <- sub(".*p-value: ", "", mcols(res)$description[5])
+        if (lfcThreshold == 0) {
+[1] ‘2.2.63’
+function (betahat, sebetahat, mixcompdist = c("uniform", "halfuniform", 
+    "normal", "+uniform", "-uniform", "halfnormal"), df = NULL, 
+    ...) 
+NULL
+[1] "ashci"         "ash"           "ash.workhorse" "ash_pois"     
+Mon Dec 28 22:03:42 UTC 2026

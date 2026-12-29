@@ -1,0 +1,82 @@
+Sun Dec 27 15:57:40 UTC 2026
+Rscript 85_region_review/section_85r10_chromosome_refits.R
+aa3fd93a87153f80649b02c47b22dd5edbf2e5a49e9f413e1bf5897b4c1a7d7b  85_region_review/section_85r10_chromosome_refits.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom   start     end     actual     no_PC   with_PC
+1  chr1 3025000 3050000  0.3559491 0.4729857 0.5125473
+2  chr1 3050000 3075000  0.1349396 0.2482483 0.4461135
+3  chr1 3075000 3100000 -0.1530779 0.7299132 0.8064193
+4  chr1 3125000 3150000  0.3411039 0.8314381 0.9990502
+5  chr1 3150000 3175000  0.7779796 0.6500663 0.8685138
+6  chr1 3175000 3200000  1.4508823 0.9813890 1.4589446
+                  [,1]     [,2]
+adult_T       7682.429 7479.352
+adult_share   7642.294 7435.377
+all_CAC_diff 10090.597 9839.561
+pilot_without_k36 historical 85645 bins and 8 fits per fold
+full historical 86553 bins and 16 fits per fold
+full_CAC historical 86553 bins and 5 fits per fold
+baseline_F1 historical 85645 bins and 8 fits per fold
+pilot historical 85645 bins and 18 fits per fold
+baseline_F2 historical 85645 bins and 8 fits per fold
+full exact ties 86553 bins and 16 fits per fold
+full_CAC exact ties 86553 bins and 5 fits per fold
+pilot_without_k36 exact ties 85645 bins and 8 fits per fold
+pilot exact ties 85645 bins and 18 fits per fold
+baseline_F1 exact ties 85645 bins and 8 fits per fold
+baseline_F2 exact ties 85645 bins and 8 fits per fold
+  panel comparison     outcome         gain     new_gain        shift
+5  full    added_U adult_share 0.0005239671 0.0005239671 2.220446e-16
+     lo_shift      hi_shift wins_changed sign_changed decision_changed
+5 4.55907e-16 -1.170938e-17        FALSE        FALSE            FALSE
+    wins_changed     sign_changed decision_changed 
+               0                0                0 
+   panel                      comparison     outcome     n    before     after
+1   full              added_architecture adult_share 86553 0.6935573 0.7035981
+2   full                       added_RNA adult_share 86553 0.6236877 0.7035981
+3   full                        added_PC adult_share 86553 0.6980944 0.7035981
+4   full                   added_earlyPC adult_share 86553 0.7011430 0.7035981
+5   full             add_PC_given_no_RNA adult_share 86553 0.5869364 0.6236877
+6   full              add_U_given_no_RNA adult_share 86553 0.6214537 0.6236877
+7   full                add_RNA_given_PC adult_share 86553 0.6236877 0.7035981
+8   full         add_PC_given_RNA_levels adult_share 86553 0.5911064 0.6293888
+9   full          add_U_given_RNA_levels adult_share 86553 0.6278782 0.6293888
+10  full add_RNA_change_given_RNA_levels adult_share 86553 0.6293888 0.7035981
+         delta    genome_lo   genome_hi better
+1  0.010040834 0.0071132164 0.012968452     18
+2  0.079910349 0.0647391618 0.095081536     18
+3  0.005503653 0.0037133167 0.007293988     19
+4  0.002455133 0.0012058182 0.003704447     16
+5  0.036751322 0.0286355511 0.044867093     19
+6  0.002234012 0.0013494692 0.003118554     16
+7  0.079910349 0.0647391618 0.095081536     18
+8  0.038282331 0.0292763492 0.047288312     19
+9  0.001510545 0.0005704997 0.002450590     16
+10 0.074209334 0.0646665179 0.083752150     19
+228 model contrasts per version in 85_region_review/tables 
+	Command being timed: "Rscript 85_region_review/section_85r10_chromosome_refits.R"
+	User time (seconds): 87.47
+	System time (seconds): 28.39
+	Percent of CPU this job got: 326%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1698032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 13795258
+	Voluntary context switches: 2053
+	Involuntary context switches: 223
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 11240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:58:15 UTC 2026

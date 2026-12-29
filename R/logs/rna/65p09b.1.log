@@ -1,0 +1,187 @@
+Sun Dec 27 17:29:44 UTC 2026
+ Rscript 65_methylation_panels/section_65p09b_promoter_pools.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+
+duplicate extract       no DMR test 
+               45              1254 
+
+duplicate extract       no DMR test 
+               45              1254 
+   chr   start     end    chromatin_state          state_bed    gene
+1 chr1 4806787 4807787    Active_Promoter    Active_Promoter  Lypla1
+2 chr1 4806891 4807891    Active_Promoter    Active_Promoter Gm37988
+3 chr1 4856813 4857813    Active_Promoter    Active_Promoter   Tcea1
+4 chr1 5587465 5588465 Repressed_Promoter Repressed_Promoter   Oprk1
+5 chr1 6205196 6206196           Unmarked           Unmarked  Rb1cc1
+6 chr1 6358217 6359217 Repressed_Promoter Repressed_Promoter  Alkal1
+  extract_row
+1           5
+2           6
+3           7
+4          10
+5          12
+6          13
+  mark     promoter_state pair n_promoters_measured mean_diff_pp median_diff_pp
+1   mc    Active_Promoter    F                 5471    1.5111314            0.5
+2   mc Repressed_Promoter    F                 2661   -2.3270951           -1.8
+3   mc           Unmarked    F                12184    0.1500000            0.1
+4   mc                ALL    F                20402    0.1817224            0.0
+  pct_positive  pct_zero
+1     56.09578 12.995796
+2     32.28110  3.795566
+3     50.57452  2.675640
+4     49.61278  5.612195
+   mark     promoter_state pair n_promoters_measured mean_diff_pp
+1    mc    Active_Promoter    F                 5471   1.51113142
+2    mc Repressed_Promoter    F                 2661  -2.32709508
+3    mc           Unmarked    F                12184   0.15000000
+4    mc                ALL    F                20402   0.18172238
+5    mc    Active_Promoter    M                 5471   1.08545056
+6    mc Repressed_Promoter    M                 2661  -2.47981962
+7    mc           Unmarked    M                12186   0.46157065
+8    mc                ALL    M                20404   0.23345422
+9    mc    Active_Promoter F-B2                 5471   1.09427893
+10   mc Repressed_Promoter F-B2                 2661  -2.62130778
+11   mc           Unmarked F-B2                12184  -0.12811064
+12   mc                ALL F-B2                20402  -0.13524654
+13   mc    Active_Promoter M-B2                 5471   1.18005849
+14   mc Repressed_Promoter M-B2                 2661  -2.49612927
+15   mc           Unmarked M-B2                12186   0.19917939
+16   mc                ALL M-B2                20404   0.10352382
+17  hmc    Active_Promoter    F                 5471  -0.40559313
+18  hmc Repressed_Promoter    F                 2661  -0.19875986
+19  hmc           Unmarked    F                12184  -0.52684668
+20  hmc                ALL    F                20402  -0.45525439
+21  hmc    Active_Promoter    M                 5471  -0.31263023
+22  hmc Repressed_Promoter    M                 2661   0.25900038
+23  hmc           Unmarked    M                12186  -0.37315772
+24  hmc                ALL    M                20404  -0.28103803
+25  hmc    Active_Promoter F-B2                 5471  -0.27267410
+26  hmc Repressed_Promoter F-B2                 2661   0.05261180
+27  hmc           Unmarked F-B2                12184  -0.35756730
+28  hmc                ALL F-B2                20402  -0.28245760
+29  hmc    Active_Promoter M-B2                 5471  -0.06218242
+30  hmc Repressed_Promoter M-B2                 2661   0.41713641
+31  hmc           Unmarked M-B2                12186  -0.16090596
+32  hmc                ALL M-B2                20404  -0.06191433
+   median_diff_pp pct_positive  pct_zero
+1             0.5     56.09578 12.995796
+2            -1.8     32.28110  3.795566
+3             0.1     50.57452  2.675640
+4             0.0     49.61278  5.612195
+5             0.3     53.24438 13.215134
+6            -1.7     32.61932  3.419767
+7             0.3     51.95306  3.036271
+8             0.0     49.67653  5.851794
+9             0.3     52.76915 13.489307
+10           -1.8     32.20594  3.720406
+11            0.0     48.34209  2.765923
+12            0.0     47.34340  5.813156
+13            0.3     54.39591 12.922683
+14           -1.8     31.75498  3.457347
+15            0.0     49.63072  2.781881
+16            0.0     48.51500  5.611645
+17            0.0     39.62712 12.027052
+18            0.0     45.13341  5.636979
+19           -0.1     40.63526  8.232108
+20           -0.1     40.90775  8.935398
+21            0.0     40.79693 12.630232
+22            0.0     48.32770  5.599399
+23            0.0     42.77860  8.009191
+24            0.0     42.91315  8.963929
+25            0.0     40.26686 12.959240
+26            0.0     46.07290  6.463735
+27            0.0     42.71175  7.715036
+28            0.0     42.45172  8.994216
+29            0.0     43.09998 12.447450
+30            0.2     52.01052  5.411499
+31            0.0     44.49368  7.508616
+32            0.0     45.06959  8.581651
+   mark     promoter_state pair n_promoters_measured mean_diff_pp
+1    mc    Active_Promoter    F                 5470   1.51221207
+2    mc Repressed_Promoter    F                 2661  -2.32709508
+3    mc           Unmarked    F                12185   0.14962659
+4    mc                ALL    F                20402   0.18172238
+5    mc    Active_Promoter    M                 5470   1.08612431
+6    mc Repressed_Promoter    M                 2661  -2.47981962
+7    mc           Unmarked    M                12187   0.46131944
+8    mc                ALL    M                20404   0.23345422
+9    mc    Active_Promoter F-B2                 5470   1.09453382
+10   mc Repressed_Promoter F-B2                 2661  -2.62130778
+11   mc           Unmarked F-B2                12185  -0.12812474
+12   mc                ALL F-B2                20402  -0.13524654
+13   mc    Active_Promoter M-B2                 5470   1.18023766
+14   mc Repressed_Promoter M-B2                 2661  -2.49612927
+15   mc           Unmarked M-B2                12187   0.19917945
+16   mc                ALL M-B2                20404   0.10352382
+17  hmc    Active_Promoter    F                 5470  -0.40592322
+18  hmc Repressed_Promoter    F                 2661  -0.19875986
+19  hmc           Unmarked    F                12185  -0.52668855
+20  hmc                ALL    F                20402  -0.45525439
+21  hmc    Active_Promoter    M                 5470  -0.31473492
+22  hmc Repressed_Promoter    M                 2661   0.25900038
+23  hmc           Unmarked    M                12187  -0.37220809
+24  hmc                ALL    M                20404  -0.28103803
+25  hmc    Active_Promoter F-B2                 5470  -0.27241316
+26  hmc Repressed_Promoter F-B2                 2661   0.05261180
+27  hmc           Unmarked F-B2                12185  -0.35767747
+28  hmc                ALL F-B2                20402  -0.28245760
+29  hmc    Active_Promoter M-B2                 5470  -0.06272395
+30  hmc Repressed_Promoter M-B2                 2661   0.41713641
+31  hmc           Unmarked M-B2                12187  -0.16065480
+32  hmc                ALL M-B2                20404  -0.06191433
+   median_diff_pp pct_positive  pct_zero
+1             0.5     56.10603 12.998172
+2            -1.8     32.28110  3.795566
+3             0.1     50.57037  2.675421
+4             0.0     49.61278  5.612195
+5             0.3     53.25411 13.217550
+6            -1.7     32.61932  3.419767
+7             0.3     51.94880  3.036022
+8             0.0     49.67653  5.851794
+9             0.3     52.77879 13.491773
+10           -1.8     32.20594  3.720406
+11            0.0     48.33812  2.765696
+12            0.0     47.34340  5.813156
+13            0.3     54.38757 12.925046
+14           -1.8     31.75498  3.457347
+15            0.0     49.63486  2.781653
+16            0.0     48.51500  5.611645
+17            0.0     39.61609 12.029250
+18            0.0     45.13341  5.636979
+19           -0.1     40.64013  8.231432
+20           -0.1     40.90775  8.935398
+21            0.0     40.78611 12.632541
+22            0.0     48.32770  5.599399
+23            0.0     42.78329  8.008534
+24            0.0     42.91315  8.963929
+25            0.0     40.27422 12.961609
+26            0.0     46.07290  6.463735
+27            0.0     42.70825  7.714403
+28            0.0     42.45172  8.994216
+29            0.0     43.08958 12.449726
+30            0.2     52.01052  5.411499
+31            0.0     44.49824  7.508000
+32            0.0     45.06959  8.581651
+   chr    start      end chromatin_state state_bed    gene extract_row ctrl mut
+1 chrY  2170408  2171408        Unmarked  Unmarked    Zfy2       21553   NA  NA
+2 chrY 70273641 70274641        Unmarked  Unmarked Gm21118       21670   NA  NA
+3 chrY  2170408  2171408        Unmarked  Unmarked    Zfy2       21553   NA  NA
+4 chrY 70273641 70274641        Unmarked  Unmarked Gm21118       21670   NA  NA
+5 chrY  2170408  2171408        Unmarked  Unmarked    Zfy2       21553   NA  NA
+6 chrY 70273641 70274641        Unmarked  Unmarked Gm21118       21670   NA  NA
+7 chrY  2170408  2171408        Unmarked  Unmarked    Zfy2       21553   NA  NA
+8 chrY 70273641 70274641        Unmarked  Unmarked Gm21118       21670   NA  NA
+  mark pair
+1   mc    F
+2   mc    F
+3   mc F-B2
+4   mc F-B2
+5  hmc    F
+6  hmc    F
+7  hmc F-B2
+8  hmc F-B2
+Saved matched-pair summaries and 8 missing pair records in 65_methylation_panels/tables 
+Sun Dec 27 17:29:46 UTC 2026

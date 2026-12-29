@@ -1,0 +1,61 @@
+# 69 · Does strand preference emerge in the granule lineage?
+
+> [Mac reading edition](../MAC.md) · [View this page in the book](../index.html#read/69_granule_dna/README.md) · Run code on EC2. Laptop instructions assume the complete dataset.
+
+[Open the three-panel figure](figures/development.pdf) or start with [one screen and one dyad](section_69gd07_favored_side.R). In a separate normal granule series, ordinary bisulfite protection on the sequence-favored side rose relative to its partner by **8.32 points at normal gains** and fell by **3.18 points at normal losses**. The difference between those changes was **+11.50 [10.51, 12.50] percentage points**. The labels gain and loss come from the lab's independent P12 and adult control DNA.
+
+The public study has one preparation per nominal age, with ordinary bisulfite (BS) and oxidative bisulfite (OxBS) libraries, each split across two technical lanes. P7 describes a P5–7 precursor enrichment. P21 used sorted granule nuclei. Age, cell state and preparation change together. This comparison tests a normal developmental prediction. It cannot establish a Bap1 response in new animals. The 95% genomic intervals leave out one autosome at a time while holding the preparations fixed.
+
+## Start with the measurement
+
+1. [69gd01](section_69gd01_libraries.R) derives the [eight lane identities](tables/runs.tsv) from three retained public records. The two “5hmC” titles refer to processed difference tracks. Their input libraries are bisulfite-only. Inspect [the repeated SRA records](tables/sra_records.tsv) before removing exact copies. The [first catalogue](../../logs/granule_dna_catalog.log) stopped on sixteen records for eight runs.
+2. [69gd02](section_69gd02_observed_ranges.R) checks all [155 original ranges](tables/all_ranges.tsv) and [file identities · plain TSV](../reading/tables/69_granule_dna/tables/block_files.tsv), from 1,213,304,075 paired spots to 644,586,899 recorded strand observations. The [counters](tables/all_counters.tsv) repeat the pair total for each mate and cycle window. Count each range only once. [The late collection history](../verification/rna/69gd02_origins.tsv) identifies 76 backwards-collected blocks checked again by the forward reader.
+3. [69gd03](section_69gd03_probe_calls.R) uses the [69b unique converted words](../69_strand_index/section_69b_unique_words.R) to remap the first 16,384 unselected pairs per lane. [The placement code](paired_windows.R) checks four 64-base windows, a central Q20 base and a unique 24-base partner. In [SRR38318573 · EC2 preview](../index.html#file/69_granule_dna/probes/SRR38318573.rds), spot 52 proposes two incompatible lengths. See the [119 conflicted spots](tables/probe_conflicts.tsv). [69gd04](section_69gd04_verify_orientation.R) rechecks physical coordinates, cycles and reads. Of [9,313 overlapping observations · EC2 preview](../index.html#file/69_granule_dna/tables/probe_overlaps.tsv.gz), one pair disagrees.
+4. [69gd05](section_69gd05_count_dyads.R) starts with all retained events, decoding them in [chromosome order](event_sources.R). It pools technical lanes, then [keeps one observation](endpoint_counts.R) per forward C, strand and fragment interval. Each count array has axes `rule, dyad, assay, strand, observed base`. The final axis is converted T followed by retained C, distinct from the label T for total protection below. [Support by rule](tables/support_all.tsv) and [surviving event fingerprints](tables/choices_all.tsv) capture the choices before forming any percentage.
+
+## From one CpG to the age comparison
+
+[69gd06](section_69gd06_strand_measurements.R) links the [56c laboratory frame](../56_direction/section_56c_common_sites.R) and [53d sequence scores](../53_sequence/section_53d_strand_scores.R) to [1,019,291 eligible positions · EC2 preview](../index.html#file/69_granule_dna/tables/sites.rds). The group masks come from [53g](../53_sequence/section_53g_populations.R), using separate control screens with a 20-point age threshold in 500 bp windows. Each of four assignments uses one sex-balanced P12 suffix and one adult batch. The scores are forward minus reverse in units of the single-orientation SD. A reference preference can disagree with measured protection.
+
+Run this block from `research/R` to inspect the first eligible minus-favored site on chromosome 19, including individual C and T counts before orientation.
+
+~~~r
+source("69_granule_dna/measurement_tables.R")
+g <- readRDS("69_granule_dna/tables/sites.rds")
+j <- which(g$id$chrom == 19L)
+z <- readRDS("69_granule_dna/panels/all/chr19.rds")["main",,,,]
+m <- granule_rates(z)
+i <- which(g$masks[j,"gain_11"] & g$sign$aligned[j] == -1L & m$minimum$BS >= 1L)[1]
+g$id[j[i],]
+g$design[j[i],]
+z[i,c("P7_BS","P21_BS"),,]
+gap <- m$profile$T[i,,"minus"] - m$profile$T[i,,"plus"]
+gap
+gap["P21"] - gap["P7"]
+~~~
+
+[Saved console output · example 1](../verification/core/reading/walk_bf3jrf6f/52_69_granule_dna_README.log)
+
+| Question | Calculation and data |
+| --- | --- |
+| Does the jointly favored side change? | [69gd07](section_69gd07_favored_side.R) requires a DNMT3A difference of at least 1 SD and TET-on-5mC difference of at least 0.5 SD in the same direction. [Screen 11 sites · EC2 preview](../index.html#file/69_granule_dna/tables/gain11.tsv.gz), [four screens · plain TSV](../reading/tables/69_granule_dna/tables/aligned_screens.tsv) and [direct changes · plain TSV](../reading/tables/69_granule_dna/tables/aligned_change.tsv) lead to figure A. |
+| Does the association extend to other sequences? | [69gd08](section_69gd08_score_change.R) regresses forward minus reverse protection on six reference terms and an intercept. Inspect [the first fit](tables/score_11.tsv) and [common chemistry](tables/common_score_change.tsv). The adjusted DNMT3A coefficient for BS increases by 5.54 points per SD at gains and 0.87 at losses. |
+| Do chromatin groups both gain total protection? | [69gd09](section_69gd09_merged_support.R) pools strands by coverage within each dyad. With the additional [62k Methbase](../62_mixture_critique/section_62k_map_dyads.R) coverage rule, [total protection](tables/merged_chemistry.tsv) increases by 8.24 points in KR and 7.49 in Ac. KR requires both H3K4me3 and RING1B increases. Ac requires H3K27ac loss. The groups exclude their overlap. Their baselines differ. Methbase reuses the same BS source. |
+| Is this sensitive to depth or technical choices? | [69gd10](section_69gd10_development.R) repeats [all age-change calculations](age_contrasts.R). The [balanced prefix · plain TSV](../reading/tables/69_granule_dna/tables/first_three/main.tsv) gave +10.20 [5.07, 15.33] for the difference in gap changes. The [full series · EC2 preview](../index.html#file/69_granule_dna/tables/all/main.tsv.gz) includes it. The [six-block option · plain TSV](../reading/tables/69_granule_dna/tables/first_six/main.tsv) was defined in code and newly run in both languages. [69gd11](section_69gd11_technical_filters.R) gives [ten technical alternatives](tables/technical_comparison.tsv), whose full-series gap contrasts range from +10.33 to +12.13. |
+| Does TET also distinguish neighboring sites? | [69gd12](section_69gd12_neighboring_sites.R) estimates a [within-window regression](neighbor_models.R), giving each eligible window equal total weight. At gains relative to losses the TET association with signed 5hmCG changes from −0.31 to +1.70. The [direct difference · plain TSV](../reading/tables/69_granule_dna/tables/all/neighbors.tsv) is +2.01 [1.72, 2.30] points per SD, mostly from a decline at loss sites. The [early paired test](tables/first_three/neighbors_support.tsv) lacked sufficient support. |
+
+For any table under [all](../index.html#dir/69_granule_dna/tables/all), [first_three](../index.html#dir/69_granule_dna/tables/first_three) or [first_six](../index.html#dir/69_granule_dna/tables/first_six), use the matching `*_coverage.tsv.gz` to locate site counts and exclusions, `*_screens.tsv.gz` for individual assignments and `*_deletions.rds` for full models and omitted estimates. The [eligibility functions](screen_comparisons.R) apply the minimum to the least populated chromosome deletion. The [estimators](strand_estimators.R) distinguish strand-paired averages, log odds from discordant draws, merged fractions and slopes. A missing row can reflect fewer than 200 surviving sites for a score model or 100 for an oriented estimate. Specify `colClasses=c(assay="character")` when reading a subset containing only T.
+
+## Which chemistry contributes?
+
+BS measures total protection T. OxBS estimates 5mCG, denoted M. H is the signed difference T minus M, including negative values. [69gd13](section_69gd13_control_reads.R) starts from the saved candidate FASTQs for the first two million pairs per lane. [69gd14](section_69gd14_lambda_retention.R) applies cycle and fragment margins and checks [lane](tables/control_calls.tsv) and [pooled](tables/control_by_assay.tsv) retention. At phage CGs, OxBS retention was 240/27,046 at P7 and 354/23,209 at P21. The second mate showed higher retention in each assay. These observations do not measure oxidation efficiency at genomic sites.
+
+The [original predictions](../../investigations/granule_dna/predictions.md) preceded the discovery of different contributions in the two studies. [The common-position check](../../reviews/final/audit_scope.md) followed that discovery. [69gd15](section_69gd15_shared_sites.R) matches the [sampled sites](../56_direction/section_56a_em_targets.R) and [returned evoC counts](../58_evoc/section_58c_strand_release.R) by forward C, including some [background-only targets · EC2 preview](../index.html#file/69_granule_dna/tables/shared_sites.tsv.gz). [69gd16](section_69gd16_shared_ages.R) fits each [paired contrast](age_series.R) on exactly the same positions. At [45,258–47,642 gain sites](tables/shared_ages_coverage.tsv), M contributes more than H in the earlier Laas series, and H contributes more in the lab controls. The difference of these M-minus-H changes is [**+4.16 [3.50, 4.81]**](tables/shared_ages.tsv) points per SD. The [independent review](../69_age_transfer/README.md) tests the stricter sample and oxidation assumptions. The overlapping age intervals and different assays cannot establish a switch after P21.
+
+[69gd17](section_69gd17_development_figure.R) builds the [PDF](figures/development.pdf), [PNG](figures/development.png) and [SVG](figures/development.svg) from the [audit rows](figures/figure_checks.tsv) and the [shared coefficients](tables/shared_ages.tsv). Redraw from the separate plotting tables for [A](figures/development_a.tsv), [B](figures/development_b.tsv) and [C](figures/development_c.tsv). Five earlier [reporting differences](../verification/rna/69at10.tsv) change the last digit only.
+
+## Execution and limits
+
+Use the plain command in each header from `research/R` with [mariner_env](../documentation/execution.md). Follow 01 → 02 → 03 → 04 for probe mapping on EC2. Section 05 starts separately from 02 and the linked 56c and 62k products. Run 06 → 07–10 → 11, with 12 available after 06. Run 13 → 14 independently from the same lane and probe inputs. Run 15 → 16 after 06, 56a and 58c, then 17 after 10, 11 and 16. With saved tables and installed R packages, the worked chromosome example and figure can run locally. Changing the technical filter requires new counts in 05 before the corresponding fitted tables. Changing the score or coverage rules requires rerunning 06 onward, including the linked age review.
+
+No complete normalized SRA file survived locally. [69gd04b](section_69gd04b_local_archives.R) exercises the [local stream parser](archive_mapping.R) in four unequal chunks and lists all [missing archives](recovery/archives.tsv). For a supplied local copy use `BAP1_GRANULE_ARCHIVES` for the directory of `SRR….sra` files and `BAP1_GRANULE_RECOVERY` for a fresh directory. Only after recovering all eight lanes set `BAP1_GRANULE_BLOCKS` to its `blocks` directory. Set fresh panel and table destinations in 05 with `BAP1_GRANULE_PANELS` and `BAP1_GRANULE_REPORTS`. Check space for the normalized archives and event files first. [Verification and original launches](../verification/rna/69_granule.md) distinguish direct remapping, candidate-only checks, complete count reconstruction and supplied data.

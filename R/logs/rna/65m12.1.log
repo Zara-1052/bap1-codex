@@ -1,0 +1,73 @@
+Sun Dec 27 16:57:34 UTC 2026
+ Rscript 65_methylation_context/section_65m12_balanced_splits.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  partition label                        plus_pools genotype_loading
+1         0     G ctrl-F,ctrl-F-B2,ctrl-M,ctrl-M-B2               -1
+2         9     S   ctrl-F,ctrl-F-B2,mut-F,mut-F-B2                0
+3        14   GxS   ctrl-F,ctrl-F-B2,mut-M,mut-M-B2                0
+4        20     B         ctrl-F,ctrl-M,mut-F,mut-M                0
+5        23   GxB   ctrl-F,ctrl-M,mut-F-B2,mut-M-B2                0
+6        27   BxS   ctrl-F,ctrl-M-B2,mut-F,mut-M-B2                0
+7        28 GxBxS   ctrl-F,ctrl-M-B2,mut-F-B2,mut-M                0
+
+  -1 -0.5    0  0.5 
+   1   12   18    4 
+            sample_id condition    sex batch release_order group
+1    evoC-Bap1-ctrl-F   control female     1             3     1
+2 evoC-Bap1-ctrl-F-B2   control female     2             7     1
+3    evoC-Bap1-ctrl-M   control   male     1             1    -1
+4 evoC-Bap1-ctrl-M-B2   control   male     2             5    -1
+5     evoC-Bap1-mut-F    mutant female     1             4     1
+6  evoC-Bap1-mut-F-B2    mutant female     2             8     1
+7     evoC-Bap1-mut-M    mutant   male     1             2    -1
+8  evoC-Bap1-mut-M-B2    mutant   male     2             6    -1
+  evoC.Bap1.ctrl.F evoC.Bap1.ctrl.F.B2 evoC.Bap1.ctrl.M evoC.Bap1.ctrl.M.B2
+1        0.7664030           0.7667654        0.7736763           0.7747292
+2        0.7278019           0.7276466        0.7389521           0.7326931
+3        0.6967871           0.7044086        0.7110956           0.6968273
+4        0.7546149           0.7573529        0.7735028           0.7657163
+5        0.7964497           0.7801535        0.7945479           0.7787194
+6        0.6812726           0.6688331        0.6681691           0.6777230
+  evoC.Bap1.mut.F evoC.Bap1.mut.F.B2 evoC.Bap1.mut.M evoC.Bap1.mut.M.B2
+1       0.7972646          0.8051421       0.8073616          0.7958742
+2       0.7598983          0.7671011       0.7655624          0.7614425
+3       0.7377049          0.7397557       0.7379337          0.7460421
+4       0.7867641          0.7773130       0.7855779          0.7819140
+5       0.7949907          0.7761795       0.7908745          0.8061510
+6       0.7180949          0.7083005       0.7142708          0.7194010
+      sex_pp
+1 -0.4016549
+2 -0.4050549
+3 -0.3310570
+4 -0.7666541
+5 -0.5629830
+6 -0.0765721
+  context  cls mark pool_offset_removed partition label
+1   genes auto   mc               FALSE         9     S
+2   genes    X   mc               FALSE         9     S
+                       plus_pools genotype_loading    ms_pp2 rank_ms  ge2_pct
+1 ctrl-F,ctrl-F-B2,mut-F,mut-F-B2                0  1.592887      22  7.65329
+2 ctrl-F,ctrl-F-B2,mut-F,mut-F-B2                0 98.124271       1 78.02071
+  rank_ge2 tied_rank_ms tied_rank_ge2
+1       22           22            22
+2        1            1             1
+# A tibble: 12 × 8
+   context  cls   mark  pool_offset_removed rank_sex rank_genotype_free rank_ge2
+   <chr>    <chr> <chr> <lgl>                  <int>              <int>    <int>
+ 1 cgi      auto  hmc   FALSE                     24                  7       29
+ 2 cgi      auto  mc    FALSE                     18                  1       18
+ 3 genes    auto  hmc   FALSE                     30                 13       25
+ 4 genes    auto  mc    FALSE                     22                  5       22
+ 5 promote… auto  hmc   FALSE                     33                 16       21
+ 6 promote… auto  mc    FALSE                     31                 14       25
+ 7 shelves  auto  hmc   FALSE                     34                 17       33
+ 8 shelves  auto  mc    FALSE                     21                  4       20
+ 9 shores   auto  hmc   FALSE                     28                 11       26
+10 shores   auto  mc    FALSE                     19                  2       20
+11 tss      auto  hmc   FALSE                     22                  5       24
+12 tss      auto  mc    FALSE                     25                  8       29
+# ℹ 1 more variable: tied_sets <int>
+Saved 1680 balanced comparisons and alternative ranks in 65_methylation_context/tables 
+Sun Dec 27 16:57:41 UTC 2026

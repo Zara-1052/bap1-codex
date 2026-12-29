@@ -1,0 +1,53 @@
+Sun Dec 27 10:48:56 UTC 2026
+Rscript 29_polycomb/section_29d4_ridge_predictions.R
+
+ chr1 chr10 chr12 chr13 chr14 chr16 chr17 chr18  chr2  chr4  chr5  chr6  chr8 
+  444   336   272   316   254   247   109   282   397   332   250   316   231 
+ chr9 
+  129 
+             [,1]        [,2]         [,3]         [,4]         [,5]
+[1,]  0.011107037  0.01747294  0.020994534  0.001219536 -0.002512676
+[2,] -0.008671892 -0.01580138 -0.005791574 -0.011552209  0.060135710
+[3,]  0.017853177  0.01853600  0.014965742  0.020740612  0.035007271
+[4,]  0.048499278  0.03732393  0.063494260  0.033504296  0.053125714
+[5,]  0.058456116  0.05917790  0.055209016  0.061703219  0.063193713
+[6,]  0.004787343  0.01319195 -0.001531016  0.011105700  0.035015475
+   landmark  chrom      me3_d prediction
+     <char> <char>      <num>      <num>
+1:     ub_0   chr6 2.11514616  0.9158083
+2:     ub_1   chr1 0.74969935  0.8935521
+3:     ub_2   chr2 0.04768554  0.8322676
+4:     ub_3   chr1 0.21885544  0.8141994
+5:     ub_5  chr16 0.66423571  0.9655798
+6:     ub_6  chr16 0.95730191  0.7404168
+               model outcome     n    nf        q2       rho       mae
+              <char>  <char> <int> <int>     <num>     <num>     <num>
+1:               all   me3_d  3915   120 0.6971031 0.7900885 0.2030664
+2:             H2Aub   me3_d  3915     7 0.1312887 0.3898024 0.3239724
+3:          H2Aub_ac   me3_d  3915    11 0.3089728 0.5932227 0.2894325
+4:           history   me3_d  3915    60 0.5289006 0.7286118 0.2448547
+5: all_minus_history   me3_d  3915    96 0.6716822 0.7778443 0.2104493
+               model outcome     n    nf        q2       rho       mae
+              <char>  <char> <int> <int>     <num>     <num>     <num>
+1:               all   me3_d   848   120 0.6552848 0.7718594 0.2055257
+2:             H2Aub   me3_d   848     7 0.1592880 0.4135044 0.2978393
+3:          H2Aub_ac   me3_d   848    11 0.3126791 0.5710154 0.2743742
+4:           history   me3_d   848    60 0.5389169 0.7286566 0.2330979
+5: all_minus_history   me3_d   848    96 0.6175389 0.7571449 0.2143320
+Saved ridge predictions and full-model inputs under 29_polycomb/tables/prediction/ridge 
+[1] "all_minus_K27me1mut"     "all_minus_overall_combo"
+                      model outcome     n    nf        q2       rho       mae
+                     <char>  <char> <int> <int>     <num>     <num>     <num>
+ 1:     all_minus_K27me1mut   me3_d  3915   120 0.6971031 0.7900885 0.2030664
+ 2:     all_minus_K27me1mut focal_d  3915   120 0.5956796 0.7176698 0.2016950
+ 3:     all_minus_K27me1mut me3_a_d  3915   120 0.6461878 0.7349325 0.2418888
+ 4:     all_minus_K27me1mut me3_b_d  3915   120 0.6627215 0.7549502 0.2146570
+ 5:     all_minus_K27me1mut  me3_ld  3915   120 0.6469931 0.7021605 0.5780484
+ 6: all_minus_overall_combo   me3_d  3915   111 0.6440859 0.7579779 0.2195471
+ 7: all_minus_overall_combo focal_d  3915   111 0.5308124 0.6746344 0.2158115
+ 8: all_minus_overall_combo me3_a_d  3915   111 0.5982194 0.7052506 0.2568594
+ 9: all_minus_overall_combo me3_b_d  3915   111 0.6119507 0.7258334 0.2287885
+10: all_minus_overall_combo  me3_ld  3915   111 0.5951697 0.6568068 0.6169057
+Saved the two original invalidly labelled comparisons separately
+Sun Dec 27 10:49:17 UTC 2026
+status=0

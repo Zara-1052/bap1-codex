@@ -1,0 +1,156 @@
+Sat Dec 26 15:32:01 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export R_LIBS_USER=/data2/codex/work/retained/noncg/rlib;  Rscript 66_noncg/section_66b2_technical_covariates.R
+9dff22c8153062df0564e62790ad33b41f11d3ea0d4cd4a563ccff217d426d17  66_noncg/section_66b2_technical_covariates.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+edgeR 4.0.16 limma 3.58.1 
+[1] "/data2/codex/work/retained/noncg/rlib/edgeR"                        
+[2] "/data2/codex/work/retained/noncg/rlib/limma"                        
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/data.table"
+[4] "/data2/codex/work/environments/mariner_env/lib/R/library/statmod"   
+Quasi-likelihood dispersion defaults in this version
+$y
+
+
+$design
+NULL
+
+$dispersion
+NULL
+
+$abundance.trend
+[1] TRUE
+
+$robust
+[1] FALSE
+
+$winsor.tail.p
+c(0.05, 0.1)
+
+$legacy
+[1] TRUE
+
+$top.proportion
+[1] 0.05
+
+$...
+
+
+CH lambda 21097 genes and 4 residual df
+CH unadjusted 21097 genes and 5 residual df
+CH lambda_suffix 21097 genes and 3 residual df
+CH suffix 21097 genes and 4 residual df
+CH lambda_depth 21097 genes and 3 residual df
+CH plasmid_CH 21097 genes and 4 residual df
+CH lambda_plasmid_CG 21097 genes and 3 residual df
+   context            method     n n_positive n_sig_pos n_sig_neg
+    <char>            <char> <int>      <int>     <int>     <int>
+1:      CH            lambda 21097       4214       642      4915
+2:      CH        unadjusted 21097      11864        90         9
+3:      CH     lambda_suffix 21097       4389       634      5164
+4:      CH            suffix 21097      11054        71         8
+5:      CH      lambda_depth 21097       4429       520      4001
+6:      CH        plasmid_CH 21097      11311       215        52
+7:      CH lambda_plasmid_CG 21097       7430        69       112
+   n_sig_pos_among_lambda_pos n_sig_neg_among_lambda_neg median_logFC
+                        <int>                      <int>        <num>
+1:                        642                       4915 -0.173129798
+2:                         90                          9  0.026354849
+3:                        604                       4687 -0.175187722
+4:                         71                          8  0.009458269
+5:                        514                       3799 -0.180810825
+6:                        215                         52  0.014886362
+7:                         69                        112 -0.143206756
+   rho_with_lambda genotype_vif lambda_gc
+             <num>        <num>     <num>
+1:       1.0000000     1.214899 4.9619823
+2:       0.8485585     1.000000 0.5763161
+3:       0.9677170     1.297076 5.1759850
+4:       0.8862004     1.000000 0.5636574
+5:       0.9401331     1.483768 4.2570486
+6:       0.8700692     1.000180 0.7352436
+7:       0.5371538    10.847700 1.2650029
+CA lambda 20369 genes and 4 residual df
+CA unadjusted 20369 genes and 5 residual df
+CA lambda_suffix 20369 genes and 3 residual df
+CA suffix 20369 genes and 4 residual df
+CA lambda_depth 20369 genes and 3 residual df
+CA plasmid_CH 20369 genes and 4 residual df
+CA lambda_plasmid_CG 20369 genes and 3 residual df
+CY lambda 20863 genes and 4 residual df
+CY unadjusted 20863 genes and 5 residual df
+CY lambda_suffix 20863 genes and 3 residual df
+CY suffix 20863 genes and 4 residual df
+CY lambda_depth 20863 genes and 3 residual df
+CY plasmid_CH 20863 genes and 4 residual df
+CY lambda_plasmid_CG 20863 genes and 3 residual df
+   context     method     n n_positive n_sig_pos n_sig_neg
+    <char>     <char> <int>      <int>     <int>     <int>
+1:      CH     lambda 21097       4214       642      4915
+2:      CH unadjusted 21097      11864        90         9
+3:      CA     lambda 20369       4353      1301      7466
+4:      CA unadjusted 20369       6907       828      1150
+5:      CY     lambda 20863       3828        54      1080
+6:      CY unadjusted 20863      16165         0         0
+   n_sig_pos_among_lambda_pos n_sig_neg_among_lambda_neg median_logFC
+                        <int>                      <int>        <num>
+1:                        642                       4915  -0.17312980
+2:                         90                          9   0.02635485
+3:                       1301                       7466  -0.19793028
+4:                        828                       1150  -0.08843713
+5:                         54                       1080  -0.15768502
+6:                          0                          0   0.10718180
+   rho_with_lambda genotype_vif lambda_gc
+             <num>        <num>     <num>
+1:       1.0000000     1.214899 4.9619823
+2:       0.8485585     1.000000 0.5763161
+3:       1.0000000     1.148565 8.4572364
+4:       0.9179974     1.000000 2.2346784
+5:       1.0000000     1.242815 3.1169586
+6:       0.8176527     1.000000 0.5158239
+Saved all seven designs in each sequence context to 66_noncg/tables/edge_4.0.16 
+	Command being timed: "Rscript 66_noncg/section_66b2_technical_covariates.R"
+	User time (seconds): 144.61
+	System time (seconds): 0.21
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:24.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 253052
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 109533
+	Voluntary context switches: 30
+	Involuntary context switches: 426
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 54944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:34:26 UTC 2026

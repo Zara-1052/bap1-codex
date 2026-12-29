@@ -1,0 +1,415 @@
+Tue Dec 29 03:31:48 UTC 2026
+export PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/; /data2/codex/work/environments/astra/bin/python -B -u verification/contacts/replay_97g_connected.py
+a538ae6202f20671160d6de51dab7d62237d7f3388eb68125662e62b75dc3874  verification/contacts/replay_97g_connected.py
+Isolated root /data2/bap1-r/work/contacts/sweep/verify_97g_q9f19n5v
+Rscript 97_gene_discussion/section_97g01_ranked_positions.R 0b6f614718dc9194e4a31c7fdcdb4476f7b4ad3f4add73c049bfde78a8fac587
+    chrom  gene    start        ac20  P21ratio source_row sites
+   <char> <int>    <int>       <num>     <num>      <int> <int>
+1:   chr9 10588 34900000  0.63075444 2.1330268      34482    40
+2:   chr9 10588 34905000  0.11534810 1.7131675      34483    44
+3:   chr9 10588 34490000 -0.08066442 1.2429461      34400    33
+4:   chr9 10588 34960000 -0.13254800 0.7479725      34494    71
+Key: <ranking, fifth>
+     ranking fifth genes  bins intervals_per_tail min_positions
+      <char> <int> <int> <int>              <int>         <int>
+ 1: P21ratio     1   584 11352               2032             6
+ 2: P21ratio     2   585 14041               2578             6
+ 3: P21ratio     3   584 13879               2541             6
+ 4: P21ratio     4   585 12880               2344             6
+ 5: P21ratio     5   584 10415               1847             6
+ 6:     ac20     1   584 12845               2326             6
+ 7:     ac20     2   585 12711               2321             6
+ 8:     ac20     3   584 11329               2032             6
+ 9:     ac20     4   585 12273               2222             6
+10:     ac20     5   584 13409               2441             6
+    ranking  gene               gene_id    name positions  mean_signal
+     <char> <int>                <char>  <char>     <int>        <num>
+1:     ac20 10588 ENSMUSG00000032036.15 Kirrel3       109 -2.404338983
+2: P21ratio 10588 ENSMUSG00000032036.15 Kirrel3       109  0.001562829
+   gene_rank fifth per_tail
+       <int> <int>    <int>
+1:      2756     5       21
+2:      2423     5       21
+                 sample_id   overall      high       low   local_gap
+                    <char>     <num>     <num>     <num>       <num>
+ 1: evoC-Bap1-P12-ctrl-F-1  9.031200 10.263723  7.735496  2.52822717
+ 2: evoC-Bap1-P12-ctrl-F-2  9.210222 10.120306  7.921871  2.19843485
+ 3: evoC-Bap1-P12-ctrl-M-1  9.023564 10.014847  8.018194  1.99665381
+ 4: evoC-Bap1-P12-ctrl-M-2  8.831496  9.769127  7.656533  2.11259349
+ 5:  evoC-Bap1-P12-mut-F-1  8.767714  9.554633  7.668912  1.88572064
+ 6:  evoC-Bap1-P12-mut-F-2  9.162826  9.972383  8.211846  1.76053767
+ 7:  evoC-Bap1-P12-mut-M-1  9.213155 10.325066  8.389198  1.93586863
+ 8:  evoC-Bap1-P12-mut-M-2  9.237241 10.210941  8.294592  1.91634880
+ 9:       evoC-Bap1-ctrl-F 33.621079 33.105772 33.185669 -0.07989774
+10:    evoC-Bap1-ctrl-F-B2 32.822849 32.442350 32.684527 -0.24217642
+11:       evoC-Bap1-ctrl-M 32.649668 32.307460 32.015313  0.29214714
+12:    evoC-Bap1-ctrl-M-B2 32.735622 32.427429 32.579220 -0.15179089
+13:        evoC-Bap1-mut-F 30.628291 30.747147 29.741116  1.00603167
+14:     evoC-Bap1-mut-F-B2 31.065069 31.726727 30.287369  1.43935867
+15:        evoC-Bap1-mut-M 30.599530 31.581698 28.976768  2.60493006
+16:     evoC-Bap1-mut-M-B2 30.581452 31.719679 29.572671  2.14700781
+93504 gene, ranking and library combinations saved under 97_gene_discussion/tables 
+Rscript 97_gene_discussion/section_97g02_two_slopes.R a287c2f7704b5f5d5f0a833cb515e9e86320ea16085694ba7d391664216ce4d3
+Key: <ranking, fifth, stage, condition>
+   ranking fifth  stage condition genes pools   overall      high       low
+    <char> <int> <char>    <char> <int> <int>     <num>     <num>     <num>
+1:    ac20     1    P12   control   584     4  4.985408  5.090441  5.038516
+2:    ac20     1    P12    mutant   584     4  5.300519  5.404506  5.363368
+3:    ac20     1  adult   control   584     4  7.760909  8.389535  7.628428
+4:    ac20     1  adult    mutant   584     4  8.164327  8.843224  8.079063
+5:    ac20     5    P12   control   584     4  8.210713  9.792995  6.331575
+6:    ac20     5    P12    mutant   584     4  8.218856  9.773123  6.391288
+7:    ac20     5  adult   control   584     4 24.911898 26.331927 20.082117
+8:    ac20     5  adult    mutant   584     4 22.630627 25.466111 17.424097
+    local_gap
+        <num>
+1: 0.05192468
+2: 0.04113806
+3: 0.76110729
+4: 0.76416039
+5: 3.46141990
+6: 3.38183555
+7: 6.24981058
+8: 8.04201376
+   fifth genes   overall      high       low local_gap
+   <int> <int>     <num>     <num>     <num>     <num>
+1:     1   584  7.828097  8.432563  7.698518 0.7340455
+2:     2   585  9.032144 10.702916  8.447709 2.2552076
+3:     3   584 14.507428 18.321916 12.548137 5.7737787
+4:     4   585 19.519359 24.684256 15.516706 9.1675500
+5:     5   584 25.272184 26.610847 20.475099 6.1357480
+Between-gene gap 17.44409 
+Within top genes 6.135748 
+   ranking contrast  stage   control    mutant       change
+    <char>   <char> <char>     <num>     <num>        <num>
+1:    ac20  between    P12  3.225304  2.918336 -0.306968110
+2:    ac20  between  adult 17.150989 14.466301 -2.684688226
+3:    ac20   fifth5    P12  3.461420  3.381836 -0.079584348
+4:    ac20   fifth5  adult  6.249811  8.042014  1.792203178
+5:    ac20    other    P12  1.208603  1.213091  0.004487964
+6:    ac20    other  adult  4.451887  4.444565 -0.007322106
+Key: <ranking, contrast, sex, batch>
+   ranking contrast    sex batch  control   mutant difference
+    <char>   <char> <char> <int>    <num>    <num>      <num>
+1:    ac20   fifth5 female     1 6.135748 8.103012   1.967264
+2:    ac20   fifth5 female     2 6.362304 8.224936   1.862632
+3:    ac20   fifth5   male     1 6.167007 7.862713   1.695706
+4:    ac20   fifth5   male     2 6.334183 7.977393   1.643210
+     ranking contrast       stage     estimate       df          lo         hi
+      <char>   <char>      <char>        <num>    <num>       <num>      <num>
+ 1: P21ratio   fifth5         P12 -0.009058082 5.000000 -0.07259756 0.05448140
+ 2: P21ratio   fifth5       adult  1.061128484 3.000000  0.90382021 1.21843676
+ 3: P21ratio   fifth5 interaction  1.070186566 4.518425  0.92344426 1.21692888
+ 4: P21ratio    other         P12 -0.005857278 5.000000 -0.04199378 0.03027923
+ 5: P21ratio    other       adult  0.119968159 3.000000  0.06519817 0.17473815
+ 6: P21ratio    other interaction  0.125825437 6.581000  0.07259358 0.17905729
+ 7:     ac20   fifth5         P12 -0.079584348 5.000000 -0.25585682 0.09668812
+ 8:     ac20   fifth5       adult  1.792203178 3.000000  1.55419773 2.03020863
+ 9:     ac20   fifth5 interaction  1.871787526 7.137752  1.63279413 2.11078092
+10:     ac20    other         P12  0.004487964 5.000000 -0.09213241 0.10110834
+11:     ac20    other       adult -0.007322106 3.000000 -0.03138166 0.01673745
+12:     ac20    other interaction -0.011810070 5.398015 -0.10821938 0.08459924
+Saved all pool measurements and the two-scale contrasts in 97_gene_discussion/tables 
+Rscript 97_gene_discussion/section_97g03_local_amounts.R f39e833a20f673fb5e262da1d5bd7e9c87cfe0f44c4efcd4bd93be45116ddc2a
+          M         H        T        S          f
+      <num>     <num>    <num>    <num>      <num>
+1: 83.39481  5.143986 88.82289 88.53880 0.05809866
+2: 93.31503  3.601302 97.00617 96.91633 0.03715887
+3: 75.95065 16.044460 91.99511 91.99511 0.17440559
+4: 90.95351  3.443602 94.39711 94.39711 0.03647995
+5: 82.36843  7.196351 89.56477 89.56478 0.08034800
+6: 88.36223  3.947511 92.30974 92.30974 0.04276375
+    chrom  gene   start   side          control          mutant          M
+   <char> <int>   <int> <char>           <char>          <char>      <num>
+1:   chr1     7 6495000    low evoC-Bap1-ctrl-F evoC-Bap1-mut-F -0.2541351
+           H         T         F     typed    amount composition
+       <num>     <num>     <num>     <num>     <num>       <num>
+1: 0.7084041 0.4932556 0.7663649 0.4542689 0.0281331    0.680271
+   measurement genes         low       high        gap
+        <char> <int>       <num>      <num>      <num>
+1:           F   584 -3.01475409 -4.4654794 -1.4507253
+2:           H   584 -2.65801984 -0.8658167  1.7922032
+3:           M   584  2.07505393  5.4044197  3.3293658
+4:           T   584 -0.58568498  4.5467586  5.1324436
+5:      amount   584 -0.07183338  2.0434042  2.1152375
+6: composition   584 -2.58618646 -2.9092208 -0.3230344
+7:       typed   584 -0.58296591  4.5386031  5.1215690
+Amount plus composition 1.792203 
+Saved one row per position and matched pair in 97_gene_discussion/tables 
+Rscript 97_gene_discussion/section_97g04_overlapping_activity.R 575ab90f2d1a3a0045878e4369e82422a95d2eb9a8beea9272838987033d4663
+      top common genes      high       low effective_weight
+   <lgcl> <lgcl> <int>     <num>     <num>            <num>
+1:  FALSE   TRUE   219 -2.367925 -3.348157               68
+2:   TRUE  FALSE   450 -1.148234 -3.120437                0
+3:  FALSE  FALSE  2119 -3.107118 -3.441623                0
+4:   TRUE   TRUE   134 -2.087430 -3.310542               68
+    gene       low      high   name    top high_bin low_bin n_top n_other  mass
+   <int>     <num>     <num> <char> <lgcl>    <num>   <num> <int>   <int> <int>
+1:   712 -3.306338 -2.179074   Pms1   TRUE      -22     -34    11      12    11
+2:  1125 -3.337914 -2.150554   Rgs7   TRUE      -22     -34    11      12    11
+3:  3082 -3.377949 -2.141591 Kcnab1  FALSE      -22     -34    11      12    11
+4:  4176 -3.305834 -2.171992  Pde4b   TRUE      -22     -34    11      12    11
+5:  4177 -3.387463 -2.186834  Sgip1  FALSE      -22     -34    11      12    11
+6:  4206 -3.338129 -2.157003   Tut4  FALSE      -22     -34    11      12    11
+      weight common gene_rank  local bin_width
+       <num> <lgcl>    <char> <char>     <num>
+1: 1.0000000   TRUE      ac20   ac20       0.1
+2: 1.0000000   TRUE      ac20   ac20       0.1
+3: 0.9166667   TRUE      ac20   ac20       0.1
+4: 1.0000000   TRUE      ac20   ac20       0.1
+5: 0.9166667   TRUE      ac20   ac20       0.1
+6: 0.9166667   TRUE      ac20   ac20       0.1
+             sample_id   top_gap other_gap    extra
+                <char>     <num>     <num>    <num>
+1:    evoC-Bap1-ctrl-F  9.681233  8.017803 1.663430
+2: evoC-Bap1-ctrl-F-B2  9.814734  8.226782 1.587952
+3:    evoC-Bap1-ctrl-M  9.533397  8.052920 1.480477
+4: evoC-Bap1-ctrl-M-B2  9.601916  8.529553 1.072363
+5:     evoC-Bap1-mut-F 10.161800  8.773911 1.387890
+6:  evoC-Bap1-mut-F-B2 10.159560  8.916196 1.243364
+7:     evoC-Bap1-mut-M 10.170079  8.639096 1.530982
+8:  evoC-Bap1-mut-M-B2 10.267554  8.850459 1.417095
+    gene_rank    local    match top_n other_n       adult    adult_lo
+       <char>   <char>   <char> <int>   <int>       <num>       <num>
+ 1:      ac20     ac20     full   584    2338  1.79952528  1.55432534
+ 2:      ac20     ac20   common   134     219  0.18883981  0.07614291
+ 3:      ac20     ac20 weighted   134     219 -0.05622238 -0.56226337
+ 4:      ac20 P21ratio     full   584    2338  1.59146928  1.32296136
+ 5:      ac20 P21ratio   common   436    1992  1.02126445  0.80593573
+ 6:      ac20 P21ratio weighted   436    1992  0.85654231  0.60980482
+ 7:  P21ratio     ac20     full   584    2338  1.00233453  0.79035442
+ 8:  P21ratio     ac20   common   423    2131  0.25602077  0.10780586
+ 9:  P21ratio     ac20 weighted   423    2131 -0.14185868 -0.26652300
+10:  P21ratio P21ratio     full   584    2338  0.94116032  0.79511077
+11:  P21ratio P21ratio   common   404     962  0.15295321  0.01606304
+12:  P21ratio P21ratio weighted   404     962 -0.13347341 -0.35221686
+       adult_hi
+          <num>
+ 1:  2.04472523
+ 2:  0.30153671
+ 3:  0.44981861
+ 4:  1.85997719
+ 5:  1.23659318
+ 6:  1.10327980
+ 7:  1.21431464
+ 8:  0.40423568
+ 9: -0.01719437
+10:  1.08720988
+11:  0.28984338
+12:  0.08527004
+Saved the matched populations, weights and pool effects in 97_gene_discussion/tables 
+Rscript 97_gene_discussion/section_97g05_gain_peaks.R 4944db341df41b4cc7d95e64bfe9841d07efb40680851f225e38247ad31e22b4
+   inside_positive rest_positive     N
+            <lgcl>        <lgcl> <int>
+1:            TRUE          TRUE  2237
+2:           FALSE          TRUE   106
+3:            TRUE         FALSE     8
+    gene               gene_id  chrom inside_sites rest_sites inside_positive
+   <int>                <char> <char>        <int>      <int>          <lgcl>
+1:   201 ENSMUSG00000026142.15   chr1           57       1038           FALSE
+2:   404 ENSMUSG00000041483.14   chr1           11        124           FALSE
+3:   548 ENSMUSG00000039748.11   chr1           45        412           FALSE
+4:   564  ENSMUSG00000038806.7   chr1           31        159           FALSE
+5:   698 ENSMUSG00000026047.13   chr1           33         86           FALSE
+6:   706 ENSMUSG00000026103.14   chr1           19        465           FALSE
+   rest_positive defined
+          <lgcl>  <lgcl>
+1:          TRUE   FALSE
+2:          TRUE   FALSE
+3:          TRUE   FALSE
+4:          TRUE   FALSE
+5:          TRUE   FALSE
+6:          TRUE   FALSE
+          arm measure genes     control      mutant       points
+       <char>  <char> <int>       <num>       <num>        <num>
+1:     inside     P12  2351   5.0119913   5.1800740  0.168082685
+2:     inside   adult  2351  11.6744952  12.0314996  0.357004391
+3:     inside   total  2351  37.0705141  38.7881380  1.717623854
+4:       rest     P12  2351   5.7701468   5.9334476  0.163300851
+5:       rest   adult  2351  14.4033260  13.0423753 -1.360950708
+6:       rest   total  2351  81.6092220  82.0178450  0.408622967
+7: difference     P12  2351  -0.7581555  -0.7533736  0.004781834
+8: difference   adult  2351  -2.7288308  -1.0108757  1.717955099
+9: difference   total  2351 -44.5387079 -43.2297070  1.309000887
+          arm       method       young      adult     change    welch
+       <char>       <char>       <num>      <num>      <num>    <num>
+1:     inside suffix_pairs 0.168082685  0.3570044  0.1889217 5.515697
+2:     inside sex_adjusted 0.168082685  0.3570044  0.1889217 7.995317
+3:       rest suffix_pairs 0.163300851 -1.3609507 -1.5242516 5.305226
+4:       rest sex_adjusted 0.163300851 -1.3609507 -1.5242516 5.475885
+5: difference suffix_pairs 0.004781834  1.7179551  1.7131733 3.647235
+6: difference sex_adjusted 0.004781834  1.7179551  1.7131733 3.499114
+            lo         hi
+         <num>      <num>
+1: -0.06654468  0.4443881
+2: -0.03587194  0.4137154
+3: -1.94097734 -1.1075258
+4: -1.93063260 -1.1178705
+5:  1.48241723  1.9439293
+6:  1.48091248  1.9454340
+      arm genes         H         F  H_amount H_composition
+   <char> <int>     <num>     <num>     <num>         <num>
+1: inside  2237  0.375512 -2.391815 0.8354352    -0.4599232
+2:   rest  2237 -1.336562 -1.886237 0.1711508    -1.5077131
+Saved the full and typed populations and both age comparisons in 97_gene_discussion/tables 
+Rscript 97_gene_discussion/section_97g06_accessible_positions.R f1dc3a8fe1845caceda0c23143e2eb9e7474826212815f874ebf4446ec53c8b5
+2351 genes before and 645 after fixing support
+    chrom  gene               gene_id    arm ATAC_sites all_sites       all
+   <char> <int>                <char> <char>      <int>     <int>     <num>
+1:   chr1    30 ENSMUSG00000025931.15 inside         72       132  2.778190
+2:   chr1    30 ENSMUSG00000025931.15   rest         22       482 -5.210397
+3:   chr1    55 ENSMUSG00000037408.10 inside         24        79  4.823436
+4:   chr1    55 ENSMUSG00000037408.10   rest         15       438 -2.187988
+5:   chr1    62 ENSMUSG00000026113.17 inside         35        70  1.190136
+6:   chr1    62 ENSMUSG00000026113.17   rest         60      1114 -1.439226
+        ATAC
+       <num>
+1: 1.7124234
+2: 4.6481073
+3: 0.4079861
+4: 1.3309553
+5: 0.1785714
+6: 3.3247765
+Key: <selection>
+   selection        arm genes     effect          lo         hi
+      <char>     <char> <int>      <num>       <num>      <num>
+1:      ATAC     inside   645  0.4590286  0.29604824  0.6220090
+2:      ATAC       rest   645  0.3377689  0.20846099  0.4670768
+3:      ATAC difference   645  0.1212598 -0.09856993  0.3410894
+4:       all     inside   645  0.4534630  0.27049723  0.6364288
+5:       all       rest   645 -1.6364701 -1.77912893 -1.4938112
+6:       all difference   645  2.0899331  1.92153163  2.2583345
+Key: <arm>
+          arm      ATAC       all       change
+       <char>     <num>     <num>        <num>
+1: difference 0.1212598  2.089933 -1.968673331
+2:     inside 0.4590286  0.453463  0.005565602
+3:       rest 0.3377689 -1.636470  1.974238934
+Saved the two definitions on identical gene support in 97_gene_discussion/tables 
+Rscript 97_gene_discussion/section_97g07_matched_chemistries.R 5fb8ee30b00a5bf71033429f6a89b73afb8eb182d6c2135764c4b1d675e121c9
+                sample em_sample    sex batch condition  mice           tags
+                <char>    <char> <char> <int>    <char> <int>         <char>
+1:    evoC-Bap1-ctrl-F   ctrl_F1      F     1      ctrl     3 3138,3379,3398
+2: evoC-Bap1-ctrl-F-B2   ctrl_F2      F     2      ctrl     3 3192,3196,3197
+3:    evoC-Bap1-ctrl-M   ctrl_M1      M     1      ctrl     3 3139,3147,3387
+4: evoC-Bap1-ctrl-M-B2   ctrl_M2      M     2      ctrl     3 3200,3202,3238
+5:     evoC-Bap1-mut-F    mut_F1      F     1       mut     3 3380,3381,3388
+6:  evoC-Bap1-mut-F-B2    mut_F2      F     2       mut     3 3193,3194,3198
+7:     evoC-Bap1-mut-M    mut_M1      M     1       mut     3 3386,3391,3392
+8:  evoC-Bap1-mut-M-B2    mut_M2      M     2       mut     3 3201,3203,3237
+   offset
+    <int>
+1:      8
+2:      9
+3:     10
+4:     11
+5:     12
+6:     13
+7:     14
+8:     15
+Warning message:
+In `[.data.table`(deep, , ..counts) :
+  Both 'counts' and '..counts' exist in calling scope. Please remove the '..counts' variable in calling scope for clarity.
+     side both_sides sites genes
+   <char>     <lgcl> <int> <int>
+1:    low      FALSE   160   102
+2:   high      FALSE   166   115
+3:   high       TRUE   317   147
+4:    low       TRUE   304   147
+    chrom    start      pos  gene background   side top_gene minimum usable
+   <char>    <int>    <int> <int>     <lgcl> <char>   <lgcl>   <int> <lgcl>
+1:   chr1 34005000 34008757    44       TRUE   high     TRUE       5   TRUE
+   both_sides include
+       <lgcl>  <lgcl>
+1:       TRUE    TRUE
+                sample       EM     evoC
+                <char>    <num>    <num>
+1:    evoC-Bap1-ctrl-F 18.59903 31.57895
+2: evoC-Bap1-ctrl-F-B2 13.04348 33.33333
+3:    evoC-Bap1-ctrl-M 33.63636 25.00000
+4: evoC-Bap1-ctrl-M-B2 34.96503 25.00000
+5:     evoC-Bap1-mut-F 12.27273 33.33333
+6:  evoC-Bap1-mut-F-B2 19.45701 12.50000
+7:     evoC-Bap1-mut-M 46.05263 22.22222
+8:  evoC-Bap1-mut-M-B2 19.66912 25.00000
+    measure genes high_sites low_sites     high        low      gap       lo
+     <char> <int>      <int>     <int>    <num>      <num>    <num>    <num>
+ 1:      EM   147        317       304 4.344433 -1.2888562 5.633289 3.810018
+ 2:   EM_F1   147        317       304 4.303720 -1.1740192 5.477739 2.523982
+ 3:   EM_F2   147        317       304 4.508423 -0.8355239 5.343947 3.330792
+ 4:   EM_M1   147        317       304 3.400115 -1.9770158 5.377130 2.564140
+ 5:   EM_M2   147        317       304 5.165474 -1.1688658 6.334340 3.623165
+ 6:    evoC   147        317       304 4.754485 -1.8942221 6.648708 4.797528
+ 7: evoC_F1   147        317       304 5.277059 -2.5517127 7.828772 5.316736
+ 8: evoC_F2   147        317       304 4.901829 -0.8195318 5.721361 3.143362
+ 9: evoC_M1   147        317       304 3.258680 -2.7287662 5.987446 2.145571
+10: evoC_M2   147        317       304 5.580373 -1.4768779 7.057251 4.935108
+           hi
+        <num>
+ 1:  7.456561
+ 2:  8.431497
+ 3:  7.357101
+ 4:  8.190121
+ 5:  9.045515
+ 6:  8.499888
+ 7: 10.340807
+ 8:  8.299360
+ 9:  9.829321
+10:  9.179394
+621 shared CpGs and 147 genes saved in 97_gene_discussion/tables 
+Rscript 97_gene_discussion/section_97g08_meeting_values.R 9d766957f3e58a899564710f9193470bd157444c39f71e4e2ca2eeadee06db44
+     topic        quantity         value
+15    gaps between_control  17.150988808
+16    gaps  between_mutant  14.466300583
+17    gaps   local_control   6.249810578
+18    gaps    local_mutant   8.042013755
+19    gaps           adult   1.792203178
+20    gaps           other  -0.007322106
+21    gaps             P12  -0.079584348
+22    gaps        adult_lo   1.554197730
+23    gaps        adult_hi   2.030208626
+24    gaps             age   1.871787526
+25    gaps          age_lo   1.632794129
+26    gaps          age_hi   2.110780923
+40   terms          amount   2.115237550
+41   terms     composition  -0.323034372
+42 balance             all   1.799525284
+43 balance          common   0.188839811
+44 balance             top 134.000000000
+45 balance           other 219.000000000
+46 balance        weighted  -0.056222376
+47 balance              lo  -0.562263367
+48 balance              hi   0.449818614
+49 balance           width   0.100000000
+75  shared            mice  24.000000000
+76  shared           genes 147.000000000
+77  shared            high 317.000000000
+78  shared             low 304.000000000
+79  shared           sites 621.000000000
+89 named estimates and settings saved under 97_gene_discussion/tables 
+28 matching tables
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/contacts/replay_97g_connected.py"
+	User time (seconds): 9.43
+	System time (seconds): 0.96
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 292764
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 397929
+	Voluntary context switches: 242
+	Involuntary context switches: 28
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 133712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:31:59 UTC 2026

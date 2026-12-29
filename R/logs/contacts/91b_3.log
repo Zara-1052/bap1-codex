@@ -1,0 +1,362 @@
+Mon Dec 28 21:32:55 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs; export AUDIT_BAM_IDS=MeCP2adult_S4mut2,MeCP2adult_S5ctrl3,MeCP2adult_S6mut3,MeCP2adult_S7ctrl4,MeCP2adult_S8mut4,MeCP2adult_S9ctrl5,MeCP2adult_S10mut5,RING1B_260810_1_ctrl,RING1B_260810_2_mut,RING1B_260810_3_ctrl,RING1B_260810_4_mut,RING1B_260810_5_ctrl,RING1B_260810_6_mut,RING1B_260430_10_mut,P12ub_ctrl1,P12ub_mut1,P12ub_ctrl2,P12ub_mut2,P12ub_ctrl3,P12ub_mut3,P12ub_ctrl4,P12ub_mut4,H3K27me3EarlyCtrl3,H3K27me3EarlyCtrl2,H3K27me3EarlyCtrl1,H3K27acEarlyMut4,H3K27acEarlyMut3,H3K27acEarlyMut2,H3K27acEarlyMut1,H3K27acEarlyCtrl4,H3K27acEarlyCtrl3,H3K27acEarlyCtrl2,H3K27acEarlyCtrl1,H3K27me3EarlyMut4,H3K27me3EarlyMut3,H3K27me3EarlyMut2,H3K27me3EarlyMut1,H3K27me3EarlyCtrl4;  Rscript 91_alignment/section_91b_mate_qualities.R
+33a90488382a9838a3957c52275d7420c760cf7c4c39633a130c1d0f4951d69c  91_alignment/section_91b_mate_qualities.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                       name    ch  flag     pos mate_pos    mq
+                                     <char> <int> <int>   <int>    <int> <int>
+1: LH00444:523:23F7LGLT3:2:1196:27838:10528     1   163 3010812  3010837    24
+2: LH00444:523:23F7LGLT3:2:1225:41096:27821     1    99 3010812  3010837    42
+3: LH00444:523:23F7LGLT3:2:2168:17826:10127     1    99 3010812  3010840    42
+4: LH00444:523:23F7LGLT3:2:1196:27838:10528     1    83 3010837  3010812    24
+    tlen length
+   <int>  <int>
+1:   115     94
+2:   115    101
+3:   115    101
+4:  -115     90
+      ch    left  span   mq1   mq2 dupflag r1fwd tlen_pos equal_start width1
+   <int>   <int> <int> <int> <int>   <int> <int>    <int>       <int>  <int>
+1:     1 3010811   115    24    24       0     0        0           0     90
+2:     1 3010811   115    42    42       0     1        1           0    101
+   width2
+    <int>
+1:     94
+2:     90
+0 records still waiting for a mate at this block boundary
+             mark libraries       bytes
+           <char>     <int>       <i64>
+1: MeCP2GST_adult         7  7107182046
+2:   RING1B_adult         7  9078468946
+3:  H2AK119ub_P12         8  8798512569
+4:       H3K27me3         8 13346932042
+5:        H3K27ac         8 15066338162
+2026-12-28 21:32:58 reading MeCP2adult_S4mut2 
+2026-12-28 21:32:58 reading MeCP2adult_S5ctrl3 
+2026-12-28 21:33:24 MeCP2adult_S5ctrl3 25 blocks
+2026-12-28 21:33:24 MeCP2adult_S4mut2 25 blocks
+2026-12-28 21:33:46 MeCP2adult_S5ctrl3 50 blocks
+2026-12-28 21:33:46 MeCP2adult_S4mut2 50 blocks
+2026-12-28 21:34:02 MeCP2adult_S4mut2 10340110 pairs and 0 unmapped records
+2026-12-28 21:34:02 reading MeCP2adult_S6mut3 
+2026-12-28 21:34:10 MeCP2adult_S5ctrl3 11780306 pairs and 0 unmapped records
+2026-12-28 21:34:10 reading MeCP2adult_S7ctrl4 
+2026-12-28 21:34:28 MeCP2adult_S6mut3 25 blocks
+2026-12-28 21:34:36 MeCP2adult_S7ctrl4 25 blocks
+2026-12-28 21:34:51 MeCP2adult_S6mut3 50 blocks
+2026-12-28 21:34:58 MeCP2adult_S7ctrl4 50 blocks
+2026-12-28 21:35:13 MeCP2adult_S6mut3 11583164 pairs and 0 unmapped records
+2026-12-28 21:35:13 reading MeCP2adult_S8mut4 
+2026-12-28 21:35:22 MeCP2adult_S7ctrl4 11788666 pairs and 0 unmapped records
+2026-12-28 21:35:22 reading MeCP2adult_S9ctrl5 
+2026-12-28 21:35:39 MeCP2adult_S8mut4 25 blocks
+2026-12-28 21:35:48 MeCP2adult_S9ctrl5 25 blocks
+2026-12-28 21:36:02 MeCP2adult_S8mut4 50 blocks
+2026-12-28 21:36:10 MeCP2adult_S9ctrl5 50 blocks
+2026-12-28 21:36:27 MeCP2adult_S9ctrl5 10633978 pairs and 0 unmapped records
+2026-12-28 21:36:27 reading MeCP2adult_S10mut5 
+2026-12-28 21:36:29 MeCP2adult_S8mut4 12541427 pairs and 0 unmapped records
+2026-12-28 21:36:29 reading RING1B_260810_1_ctrl 
+2026-12-28 21:36:55 MeCP2adult_S10mut5 25 blocks
+2026-12-28 21:36:58 RING1B_260810_1_ctrl 25 blocks
+2026-12-28 21:37:22 RING1B_260810_1_ctrl 50 blocks
+2026-12-28 21:37:30 MeCP2adult_S10mut5 9596929 pairs and 0 unmapped records
+2026-12-28 21:37:30 reading RING1B_260810_2_mut 
+2026-12-28 21:37:46 RING1B_260810_1_ctrl 75 blocks
+2026-12-28 21:37:57 RING1B_260810_2_mut 25 blocks
+2026-12-28 21:38:08 RING1B_260810_1_ctrl 100 blocks
+2026-12-28 21:38:19 RING1B_260810_2_mut 50 blocks
+2026-12-28 21:38:40 RING1B_260810_1_ctrl 21244497 pairs and 0 unmapped records
+2026-12-28 21:38:40 reading RING1B_260810_3_ctrl 
+2026-12-28 21:38:42 RING1B_260810_2_mut 75 blocks
+2026-12-28 21:39:02 RING1B_260810_2_mut 100 blocks
+2026-12-28 21:39:06 RING1B_260810_3_ctrl 25 blocks
+2026-12-28 21:39:28 RING1B_260810_3_ctrl 50 blocks
+2026-12-28 21:39:44 RING1B_260810_2_mut 23390926 pairs and 0 unmapped records
+2026-12-28 21:39:44 reading RING1B_260810_4_mut 
+2026-12-28 21:39:51 RING1B_260810_3_ctrl 75 blocks
+2026-12-28 21:40:10 RING1B_260810_4_mut 25 blocks
+2026-12-28 21:40:11 RING1B_260810_3_ctrl 100 blocks
+2026-12-28 21:40:32 RING1B_260810_4_mut 50 blocks
+2026-12-28 21:40:39 RING1B_260810_3_ctrl 20533523 pairs and 0 unmapped records
+2026-12-28 21:40:39 reading RING1B_260810_5_ctrl 
+2026-12-28 21:40:55 RING1B_260810_4_mut 75 blocks
+2026-12-28 21:41:04 RING1B_260810_5_ctrl 25 blocks
+2026-12-28 21:41:16 RING1B_260810_4_mut 15559235 pairs and 0 unmapped records
+2026-12-28 21:41:16 reading RING1B_260810_6_mut 
+2026-12-28 21:41:26 RING1B_260810_5_ctrl 50 blocks
+2026-12-28 21:41:43 RING1B_260810_6_mut 25 blocks
+2026-12-28 21:41:48 RING1B_260810_5_ctrl 75 blocks
+2026-12-28 21:42:05 RING1B_260810_6_mut 50 blocks
+2026-12-28 21:42:08 RING1B_260810_5_ctrl 100 blocks
+2026-12-28 21:42:29 RING1B_260810_5_ctrl 125 blocks
+2026-12-28 21:42:30 RING1B_260810_6_mut 11953055 pairs and 0 unmapped records
+2026-12-28 21:42:30 reading RING1B_260430_10_mut 
+2026-12-28 21:42:55 RING1B_260430_10_mut 25 blocks
+2026-12-28 21:43:01 RING1B_260810_5_ctrl 25597144 pairs and 0 unmapped records
+2026-12-28 21:43:01 reading P12ub_ctrl1 
+2026-12-28 21:43:18 RING1B_260430_10_mut 7740653 pairs and 0 unmapped records
+2026-12-28 21:43:18 reading P12ub_mut1 
+2026-12-28 21:43:26 P12ub_ctrl1 25 blocks
+2026-12-28 21:43:42 P12ub_mut1 25 blocks
+2026-12-28 21:43:46 P12ub_ctrl1 50 blocks
+2026-12-28 21:44:03 P12ub_mut1 50 blocks
+2026-12-28 21:44:22 P12ub_ctrl1 14222856 pairs and 0 unmapped records
+2026-12-28 21:44:22 reading P12ub_ctrl2 
+2026-12-28 21:44:23 P12ub_mut1 75 blocks
+2026-12-28 21:44:43 P12ub_mut1 100 blocks
+2026-12-28 21:44:47 P12ub_ctrl2 25 blocks
+2026-12-28 21:45:08 P12ub_ctrl2 50 blocks
+2026-12-28 21:45:22 P12ub_mut1 23129141 pairs and 0 unmapped records
+2026-12-28 21:45:22 reading P12ub_mut2 
+2026-12-28 21:45:28 P12ub_ctrl2 75 blocks
+2026-12-28 21:45:48 P12ub_mut2 25 blocks
+2026-12-28 21:45:52 P12ub_ctrl2 15777135 pairs and 0 unmapped records
+2026-12-28 21:45:52 reading P12ub_ctrl3 
+2026-12-28 21:46:08 P12ub_mut2 50 blocks
+2026-12-28 21:46:17 P12ub_ctrl3 25 blocks
+2026-12-28 21:46:38 P12ub_mut2 13092781 pairs and 0 unmapped records
+2026-12-28 21:46:38 reading P12ub_mut3 
+2026-12-28 21:46:49 P12ub_ctrl3 9715861 pairs and 0 unmapped records
+2026-12-28 21:46:49 reading P12ub_ctrl4 
+2026-12-28 21:47:05 P12ub_mut3 25 blocks
+2026-12-28 21:47:13 P12ub_ctrl4 25 blocks
+2026-12-28 21:47:25 P12ub_mut3 50 blocks
+2026-12-28 21:47:33 P12ub_ctrl4 50 blocks
+2026-12-28 21:47:39 P12ub_mut3 9881957 pairs and 0 unmapped records
+2026-12-28 21:47:39 reading P12ub_mut4 
+2026-12-28 21:47:53 P12ub_ctrl4 75 blocks
+2026-12-28 21:48:03 P12ub_mut4 25 blocks
+2026-12-28 21:48:17 P12ub_ctrl4 15990188 pairs and 0 unmapped records
+2026-12-28 21:48:17 reading H3K27me3EarlyCtrl3 
+2026-12-28 21:48:22 P12ub_mut4 6945148 pairs and 0 unmapped records
+2026-12-28 21:48:22 reading H3K27me3EarlyCtrl2 
+2026-12-28 21:48:39 H3K27me3EarlyCtrl3 25 blocks
+2026-12-28 21:48:46 H3K27me3EarlyCtrl2 25 blocks
+2026-12-28 21:48:59 H3K27me3EarlyCtrl3 50 blocks
+2026-12-28 21:49:07 H3K27me3EarlyCtrl2 50 blocks
+2026-12-28 21:49:18 H3K27me3EarlyCtrl3 75 blocks
+2026-12-28 21:49:27 H3K27me3EarlyCtrl2 75 blocks
+2026-12-28 21:49:32 H3K27me3EarlyCtrl3 100 blocks
+2026-12-28 21:49:45 H3K27me3EarlyCtrl2 100 blocks
+2026-12-28 21:49:58 H3K27me3EarlyCtrl3 12897791 pairs and 17790328 unmapped records
+2026-12-28 21:49:58 reading H3K27me3EarlyCtrl1 
+2026-12-28 21:49:58 H3K27me3EarlyCtrl2 125 blocks
+2026-12-28 21:50:13 H3K27me3EarlyCtrl2 150 blocks
+2026-12-28 21:50:27 H3K27me3EarlyCtrl1 25 blocks
+2026-12-28 21:50:38 H3K27me3EarlyCtrl2 16950557 pairs and 27309406 unmapped records
+2026-12-28 21:50:38 reading H3K27acEarlyMut4 
+2026-12-28 21:50:50 H3K27me3EarlyCtrl1 50 blocks
+2026-12-28 21:51:02 H3K27acEarlyMut4 25 blocks
+2026-12-28 21:51:11 H3K27me3EarlyCtrl1 75 blocks
+2026-12-28 21:51:22 H3K27acEarlyMut4 50 blocks
+2026-12-28 21:51:27 H3K27me3EarlyCtrl1 100 blocks
+2026-12-28 21:51:37 H3K27acEarlyMut4 75 blocks
+2026-12-28 21:51:40 H3K27me3EarlyCtrl1 125 blocks
+2026-12-28 21:51:53 H3K27acEarlyMut4 7892811 pairs and 12943246 unmapped records
+2026-12-28 21:51:53 reading H3K27acEarlyMut3 
+2026-12-28 21:52:06 H3K27me3EarlyCtrl1 14205904 pairs and 24438302 unmapped records
+2026-12-28 21:52:06 reading H3K27acEarlyMut2 
+2026-12-28 21:52:17 H3K27acEarlyMut3 25 blocks
+2026-12-28 21:52:34 H3K27acEarlyMut2 25 blocks
+2026-12-28 21:52:37 H3K27acEarlyMut3 50 blocks
+2026-12-28 21:52:57 H3K27acEarlyMut2 50 blocks
+2026-12-28 21:52:57 H3K27acEarlyMut3 75 blocks
+2026-12-28 21:53:10 H3K27acEarlyMut3 100 blocks
+2026-12-28 21:53:14 H3K27acEarlyMut2 75 blocks
+2026-12-28 21:53:28 H3K27acEarlyMut3 10563297 pairs and 17454513 unmapped records
+2026-12-28 21:53:28 reading H3K27acEarlyMut1 
+2026-12-28 21:53:38 H3K27acEarlyMut2 9858494 pairs and 15388962 unmapped records
+2026-12-28 21:53:38 reading H3K27acEarlyCtrl4 
+2026-12-28 21:53:53 H3K27acEarlyMut1 25 blocks
+2026-12-28 21:54:02 H3K27acEarlyCtrl4 25 blocks
+2026-12-28 21:54:14 H3K27acEarlyMut1 50 blocks
+2026-12-28 21:54:21 H3K27acEarlyCtrl4 50 blocks
+2026-12-28 21:54:34 H3K27acEarlyMut1 75 blocks
+2026-12-28 21:54:40 H3K27acEarlyCtrl4 75 blocks
+2026-12-28 21:54:48 H3K27acEarlyMut1 100 blocks
+2026-12-28 21:54:58 H3K27acEarlyCtrl4 100 blocks
+2026-12-28 21:55:11 H3K27acEarlyCtrl4 125 blocks
+2026-12-28 21:55:16 H3K27acEarlyMut1 13390244 pairs and 18814662 unmapped records
+2026-12-28 21:55:16 reading H3K27acEarlyCtrl3 
+2026-12-28 21:55:37 H3K27acEarlyCtrl4 13972577 pairs and 22765188 unmapped records
+2026-12-28 21:55:37 reading H3K27acEarlyCtrl2 
+2026-12-28 21:55:39 H3K27acEarlyCtrl3 25 blocks
+2026-12-28 21:55:59 H3K27acEarlyCtrl3 50 blocks
+2026-12-28 21:56:02 H3K27acEarlyCtrl2 25 blocks
+2026-12-28 21:56:19 H3K27acEarlyCtrl3 75 blocks
+2026-12-28 21:56:24 H3K27acEarlyCtrl2 50 blocks
+2026-12-28 21:56:34 H3K27acEarlyCtrl3 100 blocks
+2026-12-28 21:56:44 H3K27acEarlyCtrl2 75 blocks
+2026-12-28 21:56:47 H3K27acEarlyCtrl3 125 blocks
+2026-12-28 21:57:04 H3K27acEarlyCtrl2 100 blocks
+2026-12-28 21:57:05 H3K27acEarlyCtrl3 12429778 pairs and 21622475 unmapped records
+2026-12-28 21:57:05 reading H3K27acEarlyCtrl1 
+2026-12-28 21:57:20 H3K27acEarlyCtrl2 125 blocks
+2026-12-28 21:57:32 H3K27acEarlyCtrl1 25 blocks
+2026-12-28 21:57:33 H3K27acEarlyCtrl2 150 blocks
+2026-12-28 21:57:46 H3K27acEarlyCtrl2 175 blocks
+2026-12-28 21:57:53 H3K27acEarlyCtrl1 50 blocks
+2026-12-28 21:58:12 H3K27acEarlyCtrl2 20427582 pairs and 28126301 unmapped records
+2026-12-28 21:58:12 reading H3K27me3EarlyMut4 
+2026-12-28 21:58:13 H3K27acEarlyCtrl1 75 blocks
+2026-12-28 21:58:33 H3K27acEarlyCtrl1 100 blocks
+2026-12-28 21:58:36 H3K27me3EarlyMut4 25 blocks
+2026-12-28 21:58:48 H3K27acEarlyCtrl1 125 blocks
+2026-12-28 21:58:56 H3K27me3EarlyMut4 50 blocks
+2026-12-28 21:59:01 H3K27acEarlyCtrl1 150 blocks
+2026-12-28 21:59:10 H3K27me3EarlyMut4 75 blocks
+2026-12-28 21:59:24 H3K27me3EarlyMut4 7617751 pairs and 12601665 unmapped records
+2026-12-28 21:59:24 reading H3K27me3EarlyMut3 
+2026-12-28 21:59:32 H3K27acEarlyCtrl1 18138268 pairs and 26894659 unmapped records
+2026-12-28 21:59:32 reading H3K27me3EarlyMut2 
+2026-12-28 21:59:47 H3K27me3EarlyMut3 25 blocks
+2026-12-28 21:59:57 H3K27me3EarlyMut2 25 blocks
+2026-12-28 22:00:08 H3K27me3EarlyMut3 50 blocks
+2026-12-28 22:00:20 H3K27me3EarlyMut2 50 blocks
+2026-12-28 22:00:28 H3K27me3EarlyMut3 75 blocks
+2026-12-28 22:00:34 H3K27me3EarlyMut2 75 blocks
+2026-12-28 22:00:41 H3K27me3EarlyMut3 100 blocks
+2026-12-28 22:00:46 H3K27me3EarlyMut2 7514970 pairs and 12747141 unmapped records
+2026-12-28 22:00:46 reading H3K27me3EarlyMut1 
+2026-12-28 22:01:00 H3K27me3EarlyMut3 10678046 pairs and 17640953 unmapped records
+2026-12-28 22:01:00 reading H3K27me3EarlyCtrl4 
+2026-12-28 22:01:12 H3K27me3EarlyMut1 25 blocks
+2026-12-28 22:01:24 H3K27me3EarlyCtrl4 25 blocks
+2026-12-28 22:01:33 H3K27me3EarlyMut1 50 blocks
+2026-12-28 22:01:44 H3K27me3EarlyCtrl4 50 blocks
+2026-12-28 22:01:54 H3K27me3EarlyMut1 75 blocks
+2026-12-28 22:02:03 H3K27me3EarlyCtrl4 75 blocks
+2026-12-28 22:02:08 H3K27me3EarlyMut1 100 blocks
+2026-12-28 22:02:17 H3K27me3EarlyCtrl4 100 blocks
+2026-12-28 22:02:21 H3K27me3EarlyMut1 125 blocks
+2026-12-28 22:02:35 H3K27me3EarlyCtrl4 10974935 pairs and 16028362 unmapped records
+2026-12-28 22:02:43 H3K27me3EarlyMut1 13568622 pairs and 23751596 unmapped records
+                     lib    pairs unmapped q15_primary q15_proper
+                  <char>    <int>    <num>       <num>      <num>
+ 1:    MeCP2adult_S4mut2 10340110        0    18367664   18367664
+ 2:   MeCP2adult_S5ctrl3 11780306        0    20875806   20875806
+ 3:    MeCP2adult_S6mut3 11583164        0    20592886   20592886
+ 4:   MeCP2adult_S7ctrl4 11788666        0    21230840   21230840
+ 5:    MeCP2adult_S8mut4 12541427        0    22486524   22486524
+ 6:   MeCP2adult_S9ctrl5 10633978        0    19138898   19138898
+ 7:   MeCP2adult_S10mut5  9596929        0    17144906   17144906
+ 8: RING1B_260810_1_ctrl 21244497        0    39987092   39987092
+ 9:  RING1B_260810_2_mut 23390926        0    44265360   44265360
+10: RING1B_260810_3_ctrl 20533523        0    39202826   39202826
+11:  RING1B_260810_4_mut 15559235        0    29562672   29562672
+12: RING1B_260810_5_ctrl 25597144        0    48043756   48043756
+13:  RING1B_260810_6_mut 11953055        0    21816622   21816622
+14: RING1B_260430_10_mut  7740653        0    13871820   13871820
+15:          P12ub_ctrl1 14222856        0    26726054   26726054
+16:           P12ub_mut1 23129141        0    43666216   43666216
+17:          P12ub_ctrl2 15777135        0    29432874   29432874
+18:           P12ub_mut2 13092781        0    24707792   24707792
+19:          P12ub_ctrl3  9715861        0    17898684   17898684
+20:           P12ub_mut3  9881957        0    18632916   18632916
+21:          P12ub_ctrl4 15990188        0    29734022   29734022
+22:           P12ub_mut4  6945148        0    13064488   13064488
+23:   H3K27me3EarlyCtrl3 12897791 17790328    28063417   24819458
+24:   H3K27me3EarlyCtrl2 16950557 27309406    33935014   31878082
+25:   H3K27me3EarlyCtrl1 14205904 24438302    27833411   26404880
+26:     H3K27acEarlyMut4  7892811 12943246    18903453   15116642
+27:     H3K27acEarlyMut3 10563297 17454513    24148614   20130344
+28:     H3K27acEarlyMut2  9858494 15388962    20479264   18636612
+29:     H3K27acEarlyMut1 13390244 18814662    27652442   25524368
+30:    H3K27acEarlyCtrl4 13972577 22765188    32060316   26728542
+31:    H3K27acEarlyCtrl3 12429778 21622475    28122139   23597390
+32:    H3K27acEarlyCtrl2 20427582 28126301    40937070   38793336
+33:    H3K27acEarlyCtrl1 18138268 26894659    37764234   34545446
+34:    H3K27me3EarlyMut4  7617751 12601665    17829905   14644194
+35:    H3K27me3EarlyMut3 10678046 17640953    24324900   20463510
+36:    H3K27me3EarlyMut2  7514970 12747141    16461422   14224602
+37:    H3K27me3EarlyMut1 13568622 23751596    27097551   25313170
+38:   H3K27me3EarlyCtrl4 10974935 16028362    25495701   21177274
+                     lib    pairs unmapped q15_primary q15_proper
+    all_r1_positive
+              <int>
+ 1:         4698227
+ 2:         5362610
+ 3:         5231057
+ 4:         5430344
+ 5:         5711853
+ 6:         4889418
+ 7:         4328086
+ 8:        10309844
+ 9:        11359995
+10:         9939499
+11:         7526337
+12:        12315968
+13:         5667898
+14:         3684777
+15:         6848296
+16:        11203418
+17:         7572614
+18:         6339863
+19:         4693746
+20:         4807668
+21:         7674934
+22:         3361250
+23:         6343525
+24:         7977051
+25:         6692388
+26:         3834396
+27:         5141395
+28:         4760029
+29:         6480652
+30:         6781080
+31:         6035819
+32:         9870726
+33:         8771522
+34:         3686613
+35:         5249393
+36:         3622492
+37:         6472821
+38:         5196192
+    all_r1_positive
+Saved 38 pair tables under /data2/bap1-r/work/contacts/sweep/pairs and QC under 91_alignment/tables/bam 
+	Command being timed: "Rscript 91_alignment/section_91b_mate_qualities.R"
+	User time (seconds): 3392.10
+	System time (seconds): 180.35
+	Percent of CPU this job got: 199%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 29:48.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4930356
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 73405461
+	Voluntary context switches: 73092
+	Involuntary context switches: 9546
+	Swaps: 0
+	File system inputs: 90410968
+	File system outputs: 4654552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:02:43 UTC 2026

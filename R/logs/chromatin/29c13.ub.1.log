@@ -1,0 +1,83 @@
+Sun Dec 27 09:51:21 UTC 2026
+Rscript 29_coding/section_29c13_relative_abundance.R
+            key condition    age    sex collection    map30   unique
+         <char>    <char> <char> <char>     <IDat>    <int>    <int>
+ 1: SRR37101575      ctrl    P55 female 2023-09-27 31200634 27336093
+ 2: SRR37101574      ctrl    P68   male 2024-01-03 20189865 17131517
+ 3: SRR37101573      ctrl    P50   male 2024-07-25 21694456 17368201
+ 4: SRR37101572      ctrl    P50   male 2024-07-25 21023692 16932039
+ 5: SRR37101570      ctrl    P60 female 2025-05-14 16316954 14533092
+ 6: SRR37101569      ctrl    P60 female 2025-05-14 14906929 12908821
+ 7: SRR37101568       mut    P55 female 2023-09-27 20259011 17703158
+ 8: SRR37101567       mut    P68   male 2024-01-03 16395882 14937770
+ 9: SRR37101566       mut    P50   male 2024-07-25 30330057 23896058
+10: SRR37101565       mut    P50   male 2024-07-25 25119656 20146909
+11: SRR37101564       mut    P60 female 2025-05-14 15116537 13603840
+12: SRR37101563       mut    P60 female 2025-05-14 12608061 11095099
+            (Intercept) date2024-01-03 date2024-07-25 date2025-05-14 group
+SRR37101575           1              0              0              0     0
+SRR37101574           1              1              0              0     0
+SRR37101573           1              0              1              0     0
+SRR37101572           1              0              1              0     0
+SRR37101570           1              0              0              1     0
+SRR37101569           1              0              0              1     0
+SRR37101568           1              0              0              0     1
+SRR37101567           1              1              0              0     1
+SRR37101566           1              0              1              0     1
+SRR37101565           1              0              1              0     1
+SRR37101564           1              0              0              1     1
+SRR37101563           1              0              0              1     1
+attr(,"assign")
+[1] 0 1 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+                   SRR37101575 SRR37101574 SRR37101573 SRR37101572 SRR37101570
+ENSMUSG00000051951        5305        3881        3466        3334        2549
+ENSMUSG00000025900        1857        1083        1014         852         737
+ENSMUSG00000025902         444         369         409         401         211
+                   SRR37101569 SRR37101568 SRR37101567 SRR37101566 SRR37101565
+ENSMUSG00000051951        2313        4469        3905        5269        4876
+ENSMUSG00000025900         658         741         532         835         717
+ENSMUSG00000025902         221         195         164         364         274
+                   SRR37101564 SRR37101563
+ENSMUSG00000051951        3159        2590
+ENSMUSG00000025900         463         395
+ENSMUSG00000025902         140         114
+ub coding_map30_depth_main 17834 fitted, 2658 up, 9198 down
+ub coding_map30_TMM_main 17834 fitted, 4988 up, 5468 down
+ub coding_unique_depth_main 17831 fitted, 2709 up, 9507 down
+ub coding_mono_depth_main 17773 fitted, 2555 up, 8052 down
+ub coding_all_depth_main 17930 fitted, 2764 up, 9211 down
+ub coding_map30_depth_pair 17834 fitted, 2619 up, 9224 down
+ub coding_map30_depth_group 17834 fitted, 1782 up, 6311 down
+Saved fits and inputs for ub in 29_coding/tables/extension 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2    tools_4.4.2       R.methodsS3_1.8.2 grid_4.4.2       
+[5] locfit_1.5-9.12   R.utils_2.13.0    R.oo_1.27.1       lattice_0.22-7   
+[9] statmod_1.5.0    
+Sun Dec 27 09:51:39 UTC 2026
+status=0

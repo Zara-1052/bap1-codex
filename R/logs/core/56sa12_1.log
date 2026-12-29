@@ -1,0 +1,55 @@
+Tue Dec 29 01:29:50 UTC 2026
+Rscript 56_strand_audit/section_56sa12_context_and_bias.R
+74166d6f565f31baeb9f84e51c92a2ac81b96ac536a4bdfe268f2227a2e7f2b8  56_strand_audit/section_56sa12_context_and_bias.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  pair   scope agreement  A_chr_odd A_chr_even index_even_minus_chr_even
+1    1  paired 0.9380235 -0.5204824 -0.5218016              0.0013192622
+2    1 control 0.8992900 -0.5048737 -0.4866554             -0.0182183459
+3    1  mutant 0.8793651 -0.5103547 -0.5291241              0.0187694408
+4    2  paired 0.9291621 -0.5143031 -0.5132925             -0.0010106558
+5    2 control 0.9082059 -0.5101067 -0.5098488             -0.0002578301
+6    2  mutant 0.7910128 -0.4715580 -0.4649098             -0.0066482331
+   measure                  metric estimate_initial estimate_revised     delta
+1     both                additive        -8.310302       -3.8907933 4.4195091
+2     both                residual        -2.040893       -0.8417173 1.1991753
+3     both additive_minus_residual        -6.269410       -3.0490760 3.2203337
+4     both                   joint        -2.968440       -2.9684402 0.0000000
+5     both             pooled_bias        -1.556351       -1.5563510 0.0000000
+6     both               both_bias        -1.609103       -1.6091032 0.0000000
+7   single                additive       -11.442684       -3.1029509 8.3397336
+8   single                residual        -1.239241       -0.4691290 0.7701119
+9   single additive_minus_residual       -10.203444       -2.6338219 7.5696216
+10  single                   joint        -2.289514       -2.2895137 0.0000000
+11  single             pooled_bias        -2.240552       -2.2405516 0.0000000
+12  single               both_bias        -2.231474       -2.2314743 0.0000000
+       
+        FALSE TRUE
+  FALSE    16    2
+  TRUE      0   18
+Saved historical values and 54 current estimates in 56_strand_audit/tables 
+	Command being timed: "Rscript 56_strand_audit/section_56sa12_context_and_bias.R"
+	User time (seconds): 4.36
+	System time (seconds): 0.46
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 864076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 221844
+	Voluntary context switches: 27
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 01:29:55 UTC 2026

@@ -1,0 +1,9 @@
+line	text	mask_intervals	mask_bases	md5
+66	"zeros<-rowSums(covg)==0 # which loci have zero coverage?"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"
+68	"covgz<-covg[!zeros,] #remove bins that are 0 across replicates"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"
+72	"masked<-read.table(""manual.mask.ultimate.bed"",sep=""\t"",header=FALSE,stringsAsFactors=FALSE) # the regions we want to avoid"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"
+74	"masked$V2<-masked$V2 %/% dx + 1"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"
+75	"masked$V3<-masked$V3 %/% dx + 1"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"
+122	"z<-apply(covgf,2,function(x) quantile(x,.99))"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"
+126	"nf<-z/z[1]"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"
+160	"  sbw@elementMetadata$score<-round(mcols(sbw)$score / nf[s],2) #two-step normalization!"	158	1001500	"33e387ff0b2bb6ba550f5c8cb3987972"

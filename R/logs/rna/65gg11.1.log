@@ -1,0 +1,57 @@
+Mon Dec 28 23:22:37 UTC 2026
+ Rscript 65_gst_genes/section_65gg11_age_pairs.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+  genotype          status n_peak N_tested   fraction
+1  control below_threshold 383418   397170 0.96537503
+2  control            down   2822   397170 0.00710527
+3  control              up  10930   397170 0.02751970
+4   mutant below_threshold 361952   395715 0.91467849
+5   mutant            down  10646   395715 0.02690320
+6   mutant              up  23117   395715 0.05841831
+  genotype      n sign_agreement
+1  control 397170      0.9700179
+2   mutant 395715      0.9786690
+                 status_mut
+status_ctrl       below_threshold down  up
+  below_threshold             362    5  16
+  down                          3    0   0
+  up                            2    0  39
+     c_chr   c_start     c_end m_chr   m_start     m_end    c_age     m_age
+4561 chr12 111162980 111163380 chr12 111162708 111163108 1.569239 0.9316043
+     ctrl_row mut_row n_mut_overlaps overlap_bp chosen
+4561     5869   20611              2        129   TRUE
+7305 selected pairs, 7304 unique mutants, 39 exact matches
+              population n_pairs median_ctrl_log2_age_fold
+1       all_exact_common     427               -0.06718648
+2          exact_both_up      39                1.82335626
+3        exact_either_up      57                1.50603192
+4     exact_ctrl_up_only       2                0.83829909
+5      exact_mut_up_only      16                0.41550671
+6       exact_neither_up     370               -0.10212304
+7 legacy_overlap_both_up    7305                1.82904316
+  median_mut_log2_age_fold median_paired_log2_difference
+1               -0.1189903                   -0.01922812
+2                2.3372088                    0.24187048
+3                1.7821483                    0.36225541
+4                0.2710130                   -0.56728605
+5                0.9803176                    0.67941654
+6               -0.1635710                   -0.06608649
+7                2.2412065                    0.34419760
+  mean_paired_log2_difference mut_more_positive ctrl_more_positive equal
+1                  0.00747556               203                224     0
+2                  0.35042789                28                 11     0
+3                  0.48041576                44                 13     0
+4                 -0.56728605                 0                  2     0
+5                  0.92822394                16                  0     0
+6                 -0.06538280               159                211     0
+7                  0.39653052              4824               2481     0
+  median_paired_fold_ratio_linear ratio_of_median_log2_values
+1                       0.9867605                   1.7710451
+2                       1.1825248                   1.2818168
+3                       1.2854339                   1.1833403
+4                       0.6748852                   0.3232892
+5                       1.6014919                   2.3593303
+6                       0.9552257                   1.6017055
+7                       1.2694447                   1.2253437
+Saved common coordinates, every gain pair and seven age contrasts in 65_gst_genes/tables 
+Mon Dec 28 23:22:46 UTC 2026

@@ -1,0 +1,19 @@
+Sun Dec 27 15:50:03 UTC 2026
+BAP1_WORKERS=2 BAP1_TAKEI_PROFILES=fraction Rscript 29_takei/section_29t16_image_prediction.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     bin_id     observed   baseline  with_images
+     <char>        <num>      <num>        <num>
+1: chr1-g15 -0.004309783 0.01386572 -0.019360235
+2: chr1-g16 -0.042267876 0.09314805  0.019819140
+3: chr1-g17 -0.025928437 0.14482144  0.082312954
+4: chr1-g18 -0.104575899 0.10848695  0.076775672
+5: chr1-g19 -0.044323285 0.04077281 -0.007463451
+6: chr1-g20 -0.082565088 0.07467824 -0.022046053
+Chr1 regional H3K27me3 squared error 47.6583 before and 45.29663 after adding granule channels
+fraction regional minimal 10873 rows, 42 models
+fraction regional normal 10873 rows, 42 models
+Error: fraction regional Error in model$prediction : $ operator is invalid for atomic vectors
+In addition: Warning message:
+In parallel::mclapply(names(fields), function(label) { :
+  scheduled core 2 encountered error in user code, all values of the job will be affected
+Execution halted

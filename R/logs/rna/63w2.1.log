@@ -1,0 +1,38 @@
+Sat Dec 26 17:33:15 UTC 2026
+Rscript 63_chromatin_identity/section_63w2_fifth_control.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+           library core flank_B      retB  retB_hi          class2
+18 H2AZ_adult_mut1    0      14 0.0000000 2.313405 flanks_disagree
+19 H2AZ_adult_mut2    0      28 0.0000000 1.087382 flanks_disagree
+20 H2AZ_adult_mut3    1      27 0.2658730 1.757008      unresolved
+21 H2AZ_adult_mut4    3      34 0.6334034 2.234129 flanks_disagree
+22 H2AZ_adult_mut5    0      29 0.0000000 1.047688      unresolved
+             verdict
+18 unresolved_sparse
+19 unresolved_sparse
+20 unresolved_sparse
+21 unresolved_sparse
+22 unresolved_sparse
+           library verdict_changed core_ref_excluded core_ref_included
+7  H2AZ_adult_mut2            TRUE                28                28
+10 H2AZ_adult_mut5            TRUE                28                28
+   flankA_ref_excluded flankA_ref_included flankB_ref_excluded
+7                  781                 936                 168
+10                 781                 936                 168
+   flankB_ref_included retA_hi_excluded retA_hi_included retB_hi_excluded
+7                  201        0.4112456        0.4925873        0.9110585
+10                 201        0.8665869        1.0379954        0.8778041
+   retB_hi_included class2_excluded class2_included class2_phi2_excluded
+7          1.087382    mutant_level flanks_disagree      flanks_disagree
+10         1.047688    mutant_level      unresolved           unresolved
+   class2_phi2_included verdict_excluded  verdict_included
+7            unresolved       consistent unresolved_sparse
+10           unresolved       consistent unresolved_sparse
+    policy             group n_ctrl n_mut pooled_mut_retB         lo       hi
+1 excluded H2AZ|adult|counts      4     5       0.1818182 0.04540432 0.540319
+2 included H2AZ|adult|counts      5     5       0.2175325 0.05437438 0.644381
+  ctrl_core ctrl_flankB mut_core mut_flankB
+1        28         168        4        132
+2        28         201        4        132
+2 labels change. Saved both versions to 63_chromatin_identity/corrected 
+Sat Dec 26 17:33:16 UTC 2026

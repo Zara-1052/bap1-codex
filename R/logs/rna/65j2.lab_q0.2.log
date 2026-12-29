@@ -1,0 +1,114 @@
+Sun Dec 27 12:49:52 UTC 2026
+HISTONE_COUNTS=lab_q0 HISTONE_PANELS=K27me3_inK27me3 Rscript 65_histones/02_crossmark/section_65j2_crossed_models.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+                          H3K27me3LateCtrl1 H3K27me3LateCtrl2 H3K27me3LateCtrl3
+chr10:109002635-109012724                51                86                73
+chr18:82910941-82914305                  14                20                35
+chr15:42674952-42677207                  13                11                21
+chr10:108760550-108765489                13                29                28
+chr18:82916381-82919150                   2                 2                13
+chr13:84749010-84763885                  19                34                25
+                          H3K27me3LateCtrl4 H3K27me3LateMut1 H3K27me3LateMut2
+chr10:109002635-109012724                48              841              980
+chr18:82910941-82914305                  11              165              311
+chr15:42674952-42677207                   8              198              256
+chr10:108760550-108765489                10              200              267
+chr18:82916381-82919150                   1              141              198
+chr13:84749010-84763885                  14              424              376
+                          H3K27me3LateMut3 H3K27me3LateMut4
+chr10:109002635-109012724             1177              520
+chr18:82910941-82914305                594              251
+chr15:42674952-42677207                407              183
+chr10:108760550-108765489              326              185
+chr18:82916381-82919150                365              151
+chr13:84749010-84763885                493              200
+            genotype
+date         ctrl mut
+  2024-01-03    1   1
+  2024-07-25    1   1
+  2025-04-01    2   2
+                    peak_id baseMean log2FoldChange     lfcSE     stat
+1 chr10:109002635-109012724 503.9291       3.853325 0.2504197 15.38747
+2   chr18:82910941-82914305 172.1192       4.095783 0.2657192 15.41395
+3   chr15:42674952-42677207 141.7030       4.384240 0.2824484 15.52227
+4 chr10:108760550-108765489 139.0701       3.743162 0.2570050 14.56455
+5   chr18:82916381-82919150 109.8773       5.688573 0.4130603 13.77177
+6   chr13:84749010-84763885 216.2898       4.147826 0.3101466 13.37376
+        pvalue         padj
+1 1.986557e-53 6.308642e-50
+2 1.318928e-53 6.282715e-50
+3 2.452180e-54 2.336192e-50
+4 4.720999e-48 1.124424e-44
+5 3.768437e-43 7.180381e-40
+6 8.607974e-41 1.366803e-37
+  coordinate variant       analysis  claim      arm n_tested   up down
+1        lab      q0 K27me3_inK27ac 4C/S7B D_full_g    17817 1659   69
+  up_over_down median_logFC frac_logFC_pos norm_offset_vs_full lab_up lab_down
+1     24.04348    0.6205366      0.7930628                   0   1599       70
+  lab_up_recovered lab_down_recovered lab_sig_sign_flipped
+1             1585                 69                    0
+  spearman_vs_lab_dConc
+1             0.9576409
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+         analysis         arm   up down median_logFC norm_offset_vs_full
+1 K27me3_inK27me3    D_full_g  414 3957 -0.268009975          0.00000000
+2 K27me3_inK27me3   D_full_dg  715 5815 -0.262130614          0.00000000
+3 K27me3_inK27me3    E_full_g  300 3069 -0.268062955          0.00000000
+4 K27me3_inK27me3   E_full_dg  757 5830 -0.261713528          0.00000000
+5 K27me3_inK27me3     E_tmm_g  804 1073 -0.005382665         -0.27233106
+6 K27me3_inK27me3    E_tmm_dg 2796 3063 -0.005000967         -0.27233106
+7 K27me3_inK27me3     E_bg_dg  237 3697 -0.317135781          0.06789293
+8 K27me3_inK27me3 E_anchor_dg 2481 3368 -0.035036316         -0.23873654
+2026-12-27 12:50:46 saved 8 contrasts in 65_histones/02_crossmark/tables/models/lab_q0/K27me3_inK27me3 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] edgeR_4.4.0                 limma_3.62.1               
+ [3] DESeq2_1.46.0               SummarizedExperiment_1.36.0
+ [5] Biobase_2.66.0              MatrixGenerics_1.18.0      
+ [7] matrixStats_1.5.0           GenomicRanges_1.58.0       
+ [9] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+[11] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] generics_0.1.4          SparseArray_1.6.0       lattice_0.22-6         
+ [4] magrittr_2.0.3          grid_4.4.2              RColorBrewer_1.1-3     
+ [7] jsonlite_2.0.0          Matrix_1.7-3            httr_1.4.7             
+[10] UCSC.utils_1.2.0        scales_1.4.0            codetools_0.2-20       
+[13] abind_1.4-8             cli_3.6.5               rlang_1.1.6            
+[16] crayon_1.5.3            XVector_0.46.0          splines_4.4.2          
+[19] DelayedArray_0.32.0     S4Arrays_1.6.0          tools_4.4.2            
+[22] parallel_4.4.2          BiocParallel_1.40.0     dplyr_1.1.4            
+[25] colorspace_2.1-1        ggplot2_3.5.2           locfit_1.5-9.12        
+[28] GenomeInfoDbData_1.2.13 vctrs_0.6.5             R6_2.6.1               
+[31] lifecycle_1.0.4         zlibbioc_1.52.0         pkgconfig_2.0.3        
+[34] pillar_1.11.0           gtable_0.3.6            data.table_1.17.0      
+[37] glue_1.8.0              Rcpp_1.1.0              statmod_1.5.0          
+[40] tibble_3.3.0            tidyselect_1.2.1        dichromat_2.0-0.1      
+[43] farver_2.1.2            compiler_4.4.2         
+Sun Dec 27 12:50:46 UTC 2026

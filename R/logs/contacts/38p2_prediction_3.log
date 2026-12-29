@@ -1,0 +1,91 @@
+Sat Dec 26 12:07:48 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38p2_batch_transfer.R
+0a5aeb70bdacd91d69a78449d70133be4b6a3f73f3de4bbbc37cdd9abab8fdd4  38_gene_contacts/section_38p2_batch_transfer.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+             set
+          <char>
+1:         shape
+2: external_ac20
+                                                                                                     features
+                                                                                                       <char>
+1:                                     log_length,log_tss,position,log_end,log_n,strand,nref_log,common_ratio
+2: log_length,log_tss,position,log_end,log_n,strand,nref_log,common_ratio,P_T,P_H,P_T2,P_H2,P_TH,ac20,ac20_sq
+all_between_gene 2922 held-out units and 2922 genes
+all_between_bin 2922 held-out units and 2922 genes
+all_within_gene 62567 held-out units and 2922 genes
+all_within_bin 62567 held-out units and 2922 genes
+long_between_gene 966 held-out units and 966 genes
+long_between_bin 966 held-out units and 966 genes
+long_within_gene 41485 held-out units and 966 genes
+long_within_bin 41485 held-out units and 966 genes
+high_between_gene 1946 held-out units and 1946 genes
+high_between_bin 1946 held-out units and 1946 genes
+high_within_gene 38072 held-out units and 1946 genes
+high_within_bin 38072 held-out units and 1946 genes
+strict_between_gene 1871 held-out units and 1871 genes
+strict_between_bin 1871 held-out units and 1871 genes
+strict_within_gene 38327 held-out units and 1871 genes
+strict_within_bin 38327 held-out units and 1871 genes
+    scope   level weight units genes outcome              test before
+   <char>  <char> <char> <int> <int>  <char>            <char> <char>
+1:    all between   gene  2922  2922      T1               P12    raw
+2:    all between   gene  2922  2922      T1     granule_added    P12
+3:    all between   gene  2922  2922      T1 external_ac_added    P12
+4:    all  within   gene 62567  2922      T1               P12    raw
+5:    all  within   gene 62567  2922      T1     granule_added    P12
+6:    all  within   gene 62567  2922      T1 external_ac_added    P12
+         after      score         lo         hi
+        <char>      <num>      <num>      <num>
+1:         P12 0.08742157 0.05817580 0.11666733
+2:     granule 0.03303652 0.01797666 0.04809638
+3: external_ac 0.20318604 0.15476524 0.25160685
+4:         P12 0.08674728 0.07361435 0.09988020
+5:     granule 0.00000000 0.00000000 0.00000000
+6: external_ac 0.15161979 0.13988821 0.16335138
+Saved held-out predictions, squared-error sums and nested comparisons in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38p2_batch_transfer.R"
+	User time (seconds): 34.50
+	System time (seconds): 0.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 799040
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 380517
+	Voluntary context switches: 29
+	Involuntary context switches: 115
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 727272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:08:24 UTC 2026

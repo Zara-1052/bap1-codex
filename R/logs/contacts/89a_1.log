@@ -1,0 +1,89 @@
+Tue Dec 29 02:40:16 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89a_window_members.R
+d7da540aaee7f306fa37d5883841d1b56ea8642dd9d790902adb9e5e185be803  89_kinetics/section_89a_window_members.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                sample_id stage batch    sex condition offset
+1  evoC-Bap1-P12-ctrl-F-1   P12     3 female   control      0
+3  evoC-Bap1-P12-ctrl-M-1   P12     3   male   control      2
+9        evoC-Bap1-ctrl-F adult     1 female   control      8
+11       evoC-Bap1-ctrl-M adult     1   male   control     10
+                sample_id stage batch    sex condition offset
+2  evoC-Bap1-P12-ctrl-F-2   P12     3 female   control      1
+4  evoC-Bap1-P12-ctrl-M-2   P12     3   male   control      3
+6   evoC-Bap1-P12-mut-F-2   P12     3 female    mutant      5
+8   evoC-Bap1-P12-mut-M-2   P12     3   male    mutant      7
+10    evoC-Bap1-ctrl-F-B2 adult     2 female   control      9
+12    evoC-Bap1-ctrl-M-B2 adult     2   male   control     11
+14     evoC-Bap1-mut-F-B2 adult     2 female    mutant     13
+16     evoC-Bap1-mut-M-B2 adult     2   male    mutant     15
+    chrom   start n n5 ac_pool       ac_d delta_total   delta_h adult_total
+456 chr19 3692500 5  4      16 -0.7295859   -28.12666 -14.31578    11.06906
+Error in `mutate()`:
+ℹ In argument: `role = case_when(...)`.
+Caused by error in `case_when()`:
+! `..1 (left)` must be a logical vector, not an integer vector.
+Backtrace:
+     ▆
+  1. ├─... %>% ...
+  2. ├─dplyr::mutate(...)
+  3. ├─dplyr:::mutate.data.frame(...)
+  4. │ └─dplyr:::mutate_cols(.data, dplyr_quosures(...), by)
+  5. │   ├─base::withCallingHandlers(...)
+  6. │   └─dplyr:::mutate_col(dots[[i]], data, mask, new_columns)
+  7. │     └─mask$eval_all_mutate(quo)
+  8. │       └─dplyr (local) eval()
+  9. └─dplyr::case_when(...)
+ 10.   └─dplyr:::vec_case_when(...)
+ 11.     └─dplyr:::check_logical(condition, arg = condition_arg, call = call)
+ 12.       └─dplyr:::stop_input_type(...)
+ 13.         └─rlang::abort(message, ..., call = call, arg = arg)
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 89_kinetics/section_89a_window_members.R"
+	User time (seconds): 3.75
+	System time (seconds): 0.55
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 733140
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 246148
+	Voluntary context switches: 746
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 254560
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Tue Dec 29 02:40:21 UTC 2026

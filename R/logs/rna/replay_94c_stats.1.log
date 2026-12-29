@@ -1,0 +1,153 @@
+Tue Dec 29 00:34:12 UTC 2026
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 ARROW_NUM_THREADS=1 JOBLIB_MULTIPROCESSING=0 python -B verification/rna/replay_94c_stats.py
+/data2/codex/work/environments/astra/bin/python
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:35: DtypeWarning: Columns (7) have mixed types. Specify dtype option on import or set low_memory=False.
+  r = pd.read_csv(S / "regions.tsv.gz", sep="\t", keep_default_na=False, na_values=[""])
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+/data2/codex/research/reviews/opus_audit/chipseeker/code/stats.py:104: RuntimeWarning: invalid value encountered in scalar divide
+  def share_all(t):
+rows not returned by annotatePeak (uid x tss): 36
+          label  tss     n  top_agree  exact_agree  lab_promoter  new_promoter  top_agree_frac
+  P12_H2AK119ub 1000 39315      39315        39315          8057          8057        1.000000
+  P12_H2AK119ub 3000 39315      36503        28446          8057         10869        0.928475
+    P12_H3K27ac 1000 29280      29280        29280         10395         10395        1.000000
+    P12_H3K27ac 3000 29280      27343        16948         10395         12332        0.933846
+   P12_H3K27me3 1000 25872      25872        25872          4642          4642        1.000000
+   P12_H3K27me3 3000 25872      23806        19164          4642          6708        0.920145
+     adult_ATAC 1000 75658      75658        75658         20640         20640        1.000000
+     adult_ATAC 3000 75658      70128        49488         20640         26170        0.926908
+adult_H2AK119ub 1000 41370      41370        41370          8132          8132        1.000000
+adult_H2AK119ub 3000 41370      38115        29983          8132         11387        0.921320
+  adult_H3K27ac 1000 25663      25663        25663          9078          9078        1.000000
+  adult_H3K27ac 3000 25663      23867        14789          9078         10874        0.930016
+ adult_H3K27me3 1000 18321      18321        18321          2875          2875        1.000000
+ adult_H3K27me3 3000 18321      16961        14086          2875          4235        0.925768
+excluded flagged rows: 4514
+Captured {'index': 1, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 2, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 6}
+Captured {'index': 3, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 4, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 7}
+Captured {'index': 5, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 6, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 7, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 8, 'label': 'P12_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 7}
+Captured {'index': 9, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 10, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 6}
+Captured {'index': 11, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 12, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 6}
+Captured {'index': 13, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 14, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 6}
+Captured {'index': 15, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 39292, 'converged': True, 'iterations': 5}
+Captured {'index': 16, 'label': 'P12_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 39292, 'converged': True, 'iterations': 6}
+Captured {'index': 17, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 6}
+Captured {'index': 18, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 6}
+Captured {'index': 19, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 7}
+Captured {'index': 20, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 8}
+Captured {'index': 21, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 5}
+Captured {'index': 22, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 6}
+Captured {'index': 23, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 7}
+Captured {'index': 24, 'label': 'P12_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 8}
+Captured {'index': 25, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 6}
+Captured {'index': 26, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 6}
+Captured {'index': 27, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 7}
+Captured {'index': 28, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 7}
+Captured {'index': 29, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 5}
+Captured {'index': 30, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 5}
+Captured {'index': 31, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 29263, 'converged': True, 'iterations': 7}
+Captured {'index': 32, 'label': 'P12_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 29263, 'converged': True, 'iterations': 7}
+Captured {'index': 33, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 7}
+Captured {'index': 34, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 7}
+Captured {'index': 35, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 5}
+Captured {'index': 36, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 37, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 38, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 39, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 5}
+Captured {'index': 40, 'label': 'P12_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 41, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 7}
+Captured {'index': 42, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 7}
+Captured {'index': 43, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 5}
+Captured {'index': 44, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 45, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 46, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 47, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25857, 'converged': True, 'iterations': 5}
+Captured {'index': 48, 'label': 'P12_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25857, 'converged': True, 'iterations': 6}
+Captured {'index': 49, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 50, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 51, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 5}
+Captured {'index': 52, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 53, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 5}
+Captured {'index': 54, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 55, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 5}
+Captured {'index': 56, 'label': 'adult_ATAC', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 57, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 58, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 59, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 5}
+Captured {'index': 60, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 61, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 5}
+Captured {'index': 62, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 63, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 75635, 'converged': True, 'iterations': 5}
+Captured {'index': 64, 'label': 'adult_ATAC', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 75635, 'converged': True, 'iterations': 6}
+Captured {'index': 65, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 5}
+Captured {'index': 66, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 6}
+Captured {'index': 67, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 5}
+Captured {'index': 68, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 7}
+Captured {'index': 69, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 5}
+Captured {'index': 70, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 6}
+Captured {'index': 71, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 5}
+Captured {'index': 72, 'label': 'adult_H2AK119ub', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 7}
+Captured {'index': 73, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 6}
+Captured {'index': 74, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 7}
+Captured {'index': 75, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 5}
+Captured {'index': 76, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 6}
+Captured {'index': 77, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 5}
+Captured {'index': 78, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 6}
+Captured {'index': 79, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 41353, 'converged': True, 'iterations': 5}
+Captured {'index': 80, 'label': 'adult_H2AK119ub', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 41353, 'converged': True, 'iterations': 7}
+Captured {'index': 81, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 5}
+Captured {'index': 82, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 6}
+Captured {'index': 83, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 7}
+Captured {'index': 84, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 8}
+Captured {'index': 85, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 5}
+Captured {'index': 86, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 5}
+Captured {'index': 87, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 7}
+Captured {'index': 88, 'label': 'adult_H3K27ac', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 8}
+Captured {'index': 89, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 6}
+Captured {'index': 90, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 6}
+Captured {'index': 91, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 7}
+Captured {'index': 92, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 8}
+Captured {'index': 93, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 5}
+Captured {'index': 94, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 6}
+Captured {'index': 95, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 25647, 'converged': True, 'iterations': 7}
+Captured {'index': 96, 'label': 'adult_H3K27ac', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 25647, 'converged': True, 'iterations': 8}
+Captured {'index': 97, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 5}
+Captured {'index': 98, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 7}
+Captured {'index': 99, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 4}
+Captured {'index': 100, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 6}
+Captured {'index': 101, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 5}
+Captured {'index': 102, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 6}
+Captured {'index': 103, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 4}
+Captured {'index': 104, 'label': 'adult_H3K27me3', 'geometry': 'fullpeak', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 6}
+Captured {'index': 105, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 6}
+Captured {'index': 106, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 7}
+Captured {'index': 107, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 4}
+Captured {'index': 108, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(1000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 6}
+Captured {'index': 109, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 5}
+Captured {'index': 110, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'promoter_any', 'model': 'promoter_any ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 6}
+Captured {'index': 111, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls)', 'rows': 18320, 'converged': True, 'iterations': 4}
+Captured {'index': 112, 'label': 'adult_H3K27me3', 'geometry': 'summit_1to1', 'tss': np.int64(3000), 'outcome': 'distal', 'model': 'distal ~ C(cls) + lw + I(lw**2)', 'rows': 18320, 'converged': True, 'iterations': 6}
+done
+27966 sets of omissions and 112 binomial models
+Tue Dec 29 00:36:20 UTC 2026

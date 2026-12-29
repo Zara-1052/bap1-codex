@@ -1,0 +1,102 @@
+Sun Dec 27 15:57:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 37_nuclear/section_37y2_direct_ridge.R
+572ac73460f75f2d7c4302a5b42d77d0e930ebe14449981dd9074a5bb333a9e6  37_nuclear/section_37y2_direct_ridge.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+651 bins outside the common-CpG criterion
+    chrom    start      end   ncg
+   <char>    <int>    <int> <int>
+1:   chr1  2975000  3000000     0
+2:   chr1 22175000 22200000     0
+3:   chr1 22200000 22225000     0
+            model n_predictors
+           <char>        <int>
+1:           base           27
+2:         base_P           28
+3:       base_RNA           89
+4:     base_RNA_P           90
+5: base_RNA_P_noU           89
+               term    center     scale    fraction       total n_training
+             <char>     <num>     <num>       <num>       <num>      <int>
+1:         log_nref 5.2719616 0.4534853  0.03794680 -0.17305962      80299
+2: fraction_covered 0.9485372 0.1027526  0.01490039 -0.02983655      80299
+3:     log_genes_bp 5.2499965 4.8825593 -0.14145382 -0.11482613      80299
+     alpha baseline_fraction baseline_total
+     <num>             <num>          <num>
+1: 1605.98        -0.5350522    -0.02917336
+2: 1605.98        -0.5350522    -0.02917336
+3: 1605.98        -0.5350522    -0.02917336
+        fraction      total
+[1,] -0.06278080 -0.4639006
+[2,] -0.08850391 -0.5708810
+[3,] -0.12699428 -0.5086162
+    model  outcome     n        q2
+   <char>   <char> <int>     <num>
+1:   base fraction 87797 0.5160439
+2:   base    total 87797 0.3438216
+    model  outcome     n        q2
+   <char>   <char> <int>     <num>
+1: base_P fraction 87797 0.5660464
+2: base_P    total 87797 0.3466592
+      model  outcome     n        q2
+     <char>   <char> <int>     <num>
+1: base_RNA fraction 87797 0.6868330
+2: base_RNA    total 87797 0.3753475
+        model  outcome     n        q2
+       <char>   <char> <int>     <num>
+1: base_RNA_P fraction 87797 0.6957707
+2: base_RNA_P    total 87797 0.3821900
+            model  outcome     n        q2
+           <char>   <char> <int>     <num>
+1: base_RNA_P_noU fraction 87797 0.6956796
+2: base_RNA_P_noU    total 87797 0.3475997
+    outcome PC1_before_RNA PC1_after_RNA ub_after_both
+     <char>          <num>         <num>         <num>
+1: fraction    0.050002506   0.008937680  9.100784e-05
+2:    total    0.002837608   0.006842446  3.459025e-02
+Saved predictions from 95 training sets in 37_nuclear/tables/review 
+	Command being timed: "Rscript 37_nuclear/section_37y2_direct_ridge.R"
+	User time (seconds): 29.65
+	System time (seconds): 8.77
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1493684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4470989
+	Voluntary context switches: 27
+	Involuntary context switches: 72
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 18384
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:58:21 UTC 2026

@@ -1,0 +1,60 @@
+Sat Dec 26 10:56:35 UTC 2026
+Rscript 15_cell_identity/section_15j_eomes_flanks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+cg_local.tsv.gz 832 rows
+                  region ncg stage  mark       delta         lo          hi
+1               upstream  47   P12    mc  -0.7750000  -3.759614   2.2096145
+2               upstream  47   P12   hmc   0.1021276  -1.666071   1.8703265
+3               upstream  47   P12 total  -0.6728724  -2.623567   1.2778218
+4               upstream  47 adult    mc -14.9962766 -19.646970 -10.3455834
+5               upstream  47 adult   hmc  -5.3420212  -8.106775  -2.5772672
+6               upstream  47 adult total -20.3382979 -26.434357 -14.2422388
+7               interior 105   P12    mc  -1.0309524  -2.511093   0.4491884
+8               interior 105   P12   hmc  -0.7280952  -1.669186   0.2129956
+9               interior 105   P12 total  -1.7590476  -2.923008  -0.5950876
+10              interior 105 adult    mc   8.3430950   5.000817  11.6853725
+11              interior 105 adult   hmc  -7.1490475  -9.901709  -4.3963859
+12              interior 105 adult total   1.1940474  -1.445479   3.8335740
+13 downstream_nonoverlap  70   P12    mc  -1.1803571  -2.188994  -0.1717206
+14 downstream_nonoverlap  70   P12   hmc  -1.2746429  -2.260182  -0.2891034
+15 downstream_nonoverlap  70   P12 total  -2.4550000  -4.140575  -0.7694251
+16 downstream_nonoverlap  70 adult    mc -22.3049999 -25.152733 -19.4572670
+17 downstream_nonoverlap  70 adult   hmc  -8.1871429 -10.638397  -5.7358883
+18 downstream_nonoverlap  70 adult total -30.4921428 -35.147613 -25.8366725
+       p_perm
+1  0.50000000
+2  0.94444444
+3  0.44444444
+4  0.12500000
+5  0.12500000
+6  0.12500000
+7  0.16666667
+8  0.11111111
+9  0.05555556
+10 0.12500000
+11 0.12500000
+12 0.25000000
+13 0.05555556
+14 0.05555556
+15 0.05555556
+16 0.12500000
+17 0.12500000
+18 0.12500000
+cg_local_effects.tsv 48 rows
+cg_local_samples.tsv 384 rows
+cg_wgbs.tsv 24 rows
+cg_interactions.tsv 24 rows
+core 756 eligible, 5 local. Mean change -4.508229 points
+near 775 eligible, 5 local. Mean change -3.947531 points
+body 775 eligible, 5 local. Mean change -2.940364 points
+ring_neighbors.tsv 45 rows
+      delta       se       df       lo       hi            p n_ctrl n_mut
+      <num>    <num>    <num>    <num>    <num>        <num>  <int> <int>
+1: 1.673836 0.169522 3.870744 1.196903 2.150768 0.0006939161      3     3
+         wt      mut min_pair max_pair n_perm p_perm
+      <num>    <num>    <num>    <num>  <int>  <num>
+1: 7.212291 8.886127 1.264245 2.019694     20    0.1
+ring_libraries.tsv 318 rows
+Sat Dec 26 10:56:40 UTC 2026

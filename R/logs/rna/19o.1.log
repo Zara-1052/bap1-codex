@@ -1,0 +1,27 @@
+Sat Dec 26 12:51:12 UTC 2026
+Rscript 19_long_genes/section_19o_relative_figure.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+19_long_genes/tables/plotted_gradient.tsv 6 rows, 23 columns
+19_long_genes/tables/plotted_correlations.tsv 6 rows, 12 columns
+19_long_genes/tables/plotted_libraries.tsv 14 rows, 6 columns
+Error in `summarise()`:
+ℹ In argument: `label = paste0(...)`.
+ℹ In group 1: `pair = 1`.
+Caused by error:
+! `label` must be size 1, not 2.
+ℹ To return more or less than 1 row per group, use `reframe()`.
+Backtrace:
+     ▆
+  1. ├─library_data %>% group_by(pair) %>% ...
+  2. ├─dplyr::summarise(...)
+  3. ├─dplyr:::summarise.grouped_df(...)
+  4. │ └─dplyr:::summarise_cols(.data, dplyr_quosures(...), by, "summarise")
+  5. │   └─base::withCallingHandlers(...)
+  6. ├─dplyr:::dplyr_internal_error(...)
+  7. │ └─rlang::abort(class = c(class, "dplyr:::internal_error"), dplyr_error_data = data)
+  8. │   └─rlang:::signal_abort(cnd, .file)
+  9. │     └─base::signalCondition(cnd)
+ 10. └─dplyr (local) `<fn>`(`<dpl:::__>`)
+ 11.   └─dplyr (local) handler(cnd)
+ 12.     └─rlang::abort(message, class = error_class, parent = parent, call = error_call)
+Execution halted

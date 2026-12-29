@@ -1,0 +1,158 @@
+Mon Dec 28 21:54:07 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 90_genotype/section_90j_rna_counts.R
+b794680f04cfbf1b5879ad93baf4e722813e23b2bdb0c1a28839953627e6d688  90_genotype/section_90j_rna_counts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   record  mate               spot read_length
+    <int> <int>             <char>       <int>
+1:   2280     1 SRR37101560.208532         101
+2:   2281     1 SRR37101560.237144         101
+3:   2282     1 SRR37101560.366467         101
+            library  bap1 cre25 cre22 other
+             <char> <int> <int> <int> <int>
+ 1: RNAseqLateCtrl1   356     0     0     0
+ 2: RNAseqLateCtrl2   560     0     0     0
+ 3: RNAseqLateCtrl3   503     0     0     0
+ 4: RNAseqLateCtrl4   353     0     0     0
+ 5: RNAseqLateCtrl5   507     0     0     0
+ 6: RNAseqLateCtrl6   531    40    40     0
+ 7: RNAseqLateCtrl7   582     0     0     0
+ 8:  RNAseqLateMut1   341     4     4     0
+ 9:  RNAseqLateMut2   740    10    10     0
+10:  RNAseqLateMut3   756     6     6     0
+11:  RNAseqLateMut4   466     1     2     0
+12:  RNAseqLateMut5   419     2     2     0
+13:  RNAseqLateMut6   546     8     8     0
+14:  RNAseqLateMut7   389    10    10     0
+   record        library offset   feature                      kmer
+    <int>         <char>  <int>    <char>                    <char>
+1:   3535 RNAseqLateMut1     43 junc_5_13 TCCCCTTCCGCTTGTATCTCAGGAC
+2:   3535 RNAseqLateMut1     44 junc_5_13 CCCCTTCCGCTTGTATCTCAGGACT
+3:   3535 RNAseqLateMut1     45 junc_5_13 CCCTTCCGCTTGTATCTCAGGACTG
+4:   3535 RNAseqLateMut1     46 junc_5_13 CCTTCCGCTTGTATCTCAGGACTGA
+       feature kmers reads kmer_hits     depth
+        <char> <int> <int>     <int>     <num>
+ 1:    exon_13   455   120      8095 17.791209
+ 2:    exon_17  1215   107      7393  6.084774
+ 3:     exon_7   119    36      1638 13.764706
+ 4:     exon_9   100    34      1527 15.270000
+ 5:     exon_1   181    40      2194 12.121547
+ 6:    exon_11   161    29      1601  9.944099
+ 7:     exon_4   109    28      1231 11.293578
+ 8:    exon_15    69    56      1894 27.449275
+ 9:    exon_16    49    18       713 14.551020
+10:     exon_8    55    22       616 11.200000
+11:     exon_6    38    18       280  7.368421
+12:     exon_3    31     8       186  6.000000
+13:     exon_5    96    25       887  9.239583
+14:    exon_10   124    25       711  5.733871
+15:     exon_2     6    18        91 15.166667
+16:    exon_14   137    68      2834 20.686131
+17: junc_12_13    10     9        87        NA
+18: junc_13_14    10     7        70        NA
+19:    exon_12   107    13       684  6.392523
+20:   junc_4_5    10    13       127        NA
+21:   junc_5_6    10     8        71        NA
+22:  junc_5_13    10     0         0        NA
+       feature kmers reads kmer_hits     depth
+Key: <library>
+             library available selected_reads floxed_vs_other_depth
+              <char>    <lgcl>          <int>                 <num>
+ 1: RNAseqEarlyCtrl1     FALSE             NA             1.5350226
+ 2: RNAseqEarlyCtrl2     FALSE             NA             1.5706424
+ 3: RNAseqEarlyCtrl3     FALSE             NA             1.4147551
+ 4: RNAseqEarlyCtrl4     FALSE             NA             1.4709107
+ 5: RNAseqEarlyCtrl5     FALSE             NA             1.5094759
+ 6:  RNAseqEarlyMut1     FALSE             NA             0.3874445
+ 7:  RNAseqEarlyMut2     FALSE             NA             0.4567174
+ 8:  RNAseqEarlyMut3     FALSE             NA             0.5114400
+ 9:  RNAseqEarlyMut4     FALSE             NA             0.4008751
+10:  RNAseqEarlyMut5     FALSE             NA             0.4960448
+11:  RNAseqLateCtrl1      TRUE            356             1.0159891
+12:  RNAseqLateCtrl2      TRUE            560             1.3755355
+13:  RNAseqLateCtrl3      TRUE            503             1.4766631
+14:  RNAseqLateCtrl4      TRUE            353             0.9967278
+15:  RNAseqLateCtrl5      TRUE            507             1.2122297
+16:  RNAseqLateCtrl6      TRUE            531             0.9223567
+17:  RNAseqLateCtrl7      TRUE            582             1.6553595
+18:   RNAseqLateMut1      TRUE            341             0.5253374
+19:   RNAseqLateMut2      TRUE            740             0.5131818
+20:   RNAseqLateMut3      TRUE            756             0.3414727
+21:   RNAseqLateMut4      TRUE            466             0.3337916
+22:   RNAseqLateMut5      TRUE            419             0.2822369
+23:   RNAseqLateMut6      TRUE            546             0.3973238
+24:   RNAseqLateMut7      TRUE            389             0.5951894
+             library available selected_reads floxed_vs_other_depth
+    junc_5_13_reads junc_5_6_reads
+              <int>          <int>
+ 1:               0             28
+ 2:               0             51
+ 3:               0             34
+ 4:               0             19
+ 5:               0             48
+ 6:               8              6
+ 7:              78             32
+ 8:              35             10
+ 9:              21              9
+10:              23             18
+11:               0              4
+12:               0              6
+13:               0              8
+14:               0              9
+15:               0             17
+16:               0              8
+17:               0             15
+18:               1              0
+19:              10              6
+20:              22              6
+21:               2              5
+22:               3              5
+23:              13              3
+24:               5              3
+    junc_5_13_reads junc_5_6_reads
+Saved feature assignments in 90_genotype/tables for 14 fresh and 10 count-supplied libraries
+	Command being timed: "Rscript 90_genotype/section_90j_rna_counts.R"
+	User time (seconds): 2.14
+	System time (seconds): 0.11
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 154444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 47432
+	Voluntary context switches: 30
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:54:10 UTC 2026

@@ -1,0 +1,300 @@
+Sat Dec 26 11:26:24 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38i1_joint_curve.R
+4f0e05b86f8c536127a70ea366859274dc0ace2a4de172d83e80de6d6901db39  38_gene_contacts/section_38i1_joint_curve.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+[1] "1.18.1"
+   c_between m_between c_within m_within base_low base_high           low
+       <num>     <num>    <num>    <num>    <num>     <num>         <num>
+1:  17.15099   14.4663 4.811225 5.163562        0  17.15099 -0.0008818806
+       high between_feasible joint_low joint_high     above     below
+      <num>           <lgcl>     <num>      <num>     <num>     <num>
+1: 4.812107             TRUE  3.862001   4.484388 0.6791739 -1.301562
+   joint_feasible affine_prediction
+           <lgcl>             <num>
+1:          FALSE          4.058112
+          between       within
+[1,] 1.114797e-05 0.000000e+00
+[2,] 2.126036e-06 0.000000e+00
+[3,] 1.107874e-05 0.000000e+00
+[4,] 7.293907e-06 0.000000e+00
+[5,] 7.058913e-06 8.923838e-07
+[6,] 2.687536e-07 1.743420e-08
+Measured within-gene gap 5.163562 versus upper limit 4.484388 
+sys:1: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+   method   endpoint measured analytical        error iterations
+   <char>     <char>    <num>      <num>        <num>      <int>
+1:  highs joint_high 4.484388   4.484388 7.993606e-15          2
+2:  highs  joint_low 3.862001   3.862001 3.286260e-14          3
+      method   endpoint measured analytical        error iterations
+      <char>     <char>    <num>      <num>        <num>      <int>
+1: highs-ipm joint_high 4.484388   4.484388 1.776357e-15         26
+2: highs-ipm  joint_low 3.862001   3.862001 1.643130e-14         21
+   method   endpoint measured analytical         error iterations
+   <char>     <char>    <num>      <num>         <num>      <int>
+1:  highs joint_high 9.039913   9.039913 -1.030287e-13          2
+2:  highs  joint_low 7.843719   7.843719 -9.858780e-14          2
+      method   endpoint measured analytical         error iterations
+      <char>     <char>    <num>      <num>         <num>      <int>
+1: highs-ipm joint_high 9.039913   9.039913 -7.993606e-14         22
+2: highs-ipm  joint_low 7.843719   7.843719 -4.440892e-14         34
+   method   endpoint  measured analytical        error iterations
+   <char>     <char>     <num>      <num>        <num>      <int>
+1:  highs joint_high -4.872854  -4.872854 1.065814e-14          2
+2:  highs  joint_low -8.006475  -8.006475 4.085621e-14          2
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -4.872854  -4.872854  1.421085e-14         24
+2: highs-ipm  joint_low -8.006475  -8.006475 -6.217249e-14         24
+   method   endpoint  measured analytical        error iterations
+   <char>     <char>     <num>      <num>        <num>      <int>
+1:  highs joint_high -4.885266  -4.885266 6.217249e-15          1
+2:  highs  joint_low -7.985431  -7.985431 2.309264e-14          2
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -4.885266  -4.885266 -5.329071e-15         24
+2: highs-ipm  joint_low -7.985431  -7.985431 -3.819167e-14         25
+ac20 all all 0 62567 positions
+ac20 all all 1 55666 positions
+ac20 all all 2 57757 positions
+ac20 all all 3 59951 positions
+ac20 all all 4 58132 positions
+ac20 all all 5 57148 positions
+ac20 all all 6 58734 positions
+ac20 all all 7 59489 positions
+ac20 all all 8 59854 positions
+ac20 all all 9 58902 positions
+ac20 all all 10 59606 positions
+ac20 all all 11 58915 positions
+ac20 all all 12 59609 positions
+ac20 all all 13 59499 positions
+ac20 all all 14 60120 positions
+ac20 all all 15 60707 positions
+ac20 all all 16 60283 positions
+ac20 all all 17 60250 positions
+ac20 all all 18 60609 positions
+ac20 all all 19 60975 positions
+ac20 all dense 0 54513 positions
+   method   endpoint measured analytical         error iterations
+   <char>     <char>    <num>      <num>         <num>      <int>
+1:  highs joint_high 6.146788   6.146788 -9.769963e-15          2
+2:  highs  joint_low 4.458369   4.458369 -8.881784e-15          2
+      method   endpoint measured analytical         error iterations
+      <char>     <char>    <num>      <num>         <num>      <int>
+1: highs-ipm joint_high 6.146788   6.146788 -1.243450e-14         20
+2: highs-ipm  joint_low 4.458369   4.458369  7.105427e-15         23
+   method   endpoint measured analytical         error iterations
+   <char>     <char>    <num>      <num>         <num>      <int>
+1:  highs joint_high 20.15102   20.15102  1.740830e-13          2
+2:  highs  joint_low 13.41425   13.41425 -1.776357e-13          2
+      method   endpoint measured analytical        error iterations
+      <char>     <char>    <num>      <num>        <num>      <int>
+1: highs-ipm joint_high 20.15102   20.15102 1.918465e-13         15
+2: highs-ipm  joint_low 13.41425   13.41425 1.207923e-13         39
+   method   endpoint  measured analytical        error iterations
+   <char>     <char>     <num>      <num>        <num>      <int>
+1:  highs joint_high -15.32412  -15.32412 5.151435e-14          4
+2:  highs  joint_low -18.80232  -18.80232 1.563194e-13          2
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -15.32412  -15.32412  1.456613e-13         42
+2: highs-ipm  joint_low -18.80232  -18.80232 -1.421085e-13         27
+   method   endpoint  measured analytical         error iterations
+   <char>     <char>     <num>      <num>         <num>      <int>
+1:  highs joint_high -15.35320  -15.35320 -7.105427e-15          1
+2:  highs  joint_low -18.77802  -18.77802 -2.060574e-13          1
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -15.35320  -15.35320 -3.552714e-15         34
+2: highs-ipm  joint_low -18.77802  -18.77802 -3.943512e-13         25
+ac20 top all 0 62567 positions
+ac20 top all 1 55666 positions
+ac20 top all 2 57757 positions
+ac20 top all 3 59951 positions
+ac20 top all 4 58132 positions
+ac20 top all 5 57148 positions
+ac20 top all 6 58734 positions
+ac20 top all 7 59489 positions
+ac20 top all 8 59854 positions
+ac20 top all 9 58902 positions
+ac20 top all 10 59606 positions
+ac20 top all 11 58915 positions
+ac20 top all 12 59609 positions
+ac20 top all 13 59499 positions
+ac20 top all 14 60120 positions
+ac20 top all 15 60707 positions
+ac20 top all 16 60283 positions
+ac20 top all 17 60250 positions
+ac20 top all 18 60609 positions
+ac20 top all 19 60975 positions
+ac20 top dense 0 54513 positions
+   method   endpoint   measured analytical         error iterations
+   <char>     <char>      <num>      <num>         <num>      <int>
+1:  highs joint_high  0.2285047  0.2285047 -6.661338e-16          2
+2:  highs  joint_low -0.1602610 -0.1602610  3.635980e-15          2
+      method   endpoint   measured analytical         error iterations
+      <char>     <char>      <num>      <num>         <num>      <int>
+1: highs-ipm joint_high  0.2285047  0.2285047 -2.498002e-16         24
+2: highs-ipm  joint_low -0.1602610 -0.1602610  5.634382e-15         24
+   method   endpoint measured analytical        error iterations
+   <char>     <char>    <num>      <num>        <num>      <int>
+1:  highs joint_high 2.062636   2.062636 0.000000e+00          1
+2:  highs  joint_low 1.226675   1.226675 1.088019e-14          1
+      method   endpoint measured analytical         error iterations
+      <char>     <char>    <num>      <num>         <num>      <int>
+1: highs-ipm joint_high 2.062636   2.062636  4.440892e-16         18
+2: highs-ipm  joint_low 1.226675   1.226675 -1.643130e-14         30
+   method   endpoint  measured analytical         error iterations
+   <char>     <char>     <num>      <num>         <num>      <int>
+1:  highs joint_high -1.624000  -1.624000 -1.110223e-15          1
+2:  highs  joint_low -2.637885  -2.637885  1.287859e-14          1
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -1.624000  -1.624000 -6.439294e-15         36
+2: highs-ipm  joint_low -2.637885  -2.637885 -1.687539e-14         20
+   method   endpoint  measured analytical         error iterations
+   <char>     <char>     <num>      <num>         <num>      <int>
+1:  highs joint_high -1.626896  -1.626896  5.773160e-15          1
+2:  highs  joint_low -2.632509  -2.632509 -2.398082e-14          1
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -1.626896  -1.626896 -7.771561e-15         35
+2: highs-ipm  joint_low -2.632509  -2.632509 -1.199041e-14         25
+P21ratio all all 0 62567 positions
+P21ratio all all 1 55666 positions
+P21ratio all all 2 57757 positions
+P21ratio all all 3 59951 positions
+P21ratio all all 4 58132 positions
+P21ratio all all 5 57148 positions
+P21ratio all all 6 58734 positions
+P21ratio all all 7 59489 positions
+P21ratio all all 8 59854 positions
+P21ratio all all 9 58902 positions
+P21ratio all all 10 59606 positions
+P21ratio all all 11 58915 positions
+P21ratio all all 12 59609 positions
+P21ratio all all 13 59499 positions
+P21ratio all all 14 60120 positions
+P21ratio all all 15 60707 positions
+P21ratio all all 16 60283 positions
+P21ratio all all 17 60250 positions
+P21ratio all all 18 60609 positions
+P21ratio all all 19 60975 positions
+P21ratio all dense 0 54513 positions
+   method   endpoint  measured analytical         error iterations
+   <char>     <char>     <num>      <num>         <num>      <int>
+1:  highs joint_high 0.6491762  0.6491762 -1.554312e-15          2
+2:  highs  joint_low 0.1270234  0.1270234  4.746203e-15          2
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high 0.6491762  0.6491762 -1.998401e-15         31
+2: highs-ipm  joint_low 0.1270234  0.1270234  8.354428e-15         24
+   method   endpoint measured analytical        error iterations
+   <char>     <char>    <num>      <num>        <num>      <int>
+1:  highs joint_high 6.336466   6.336466 4.174439e-14          1
+2:  highs  joint_low 4.138298   4.138298 3.375078e-14          2
+      method   endpoint measured analytical         error iterations
+      <char>     <char>    <num>      <num>         <num>      <int>
+1: highs-ipm joint_high 6.336466   6.336466  1.953993e-14         24
+2: highs-ipm  joint_low 4.138298   4.138298 -5.240253e-14         57
+   method   endpoint  measured analytical         error iterations
+   <char>     <char>     <num>      <num>         <num>      <int>
+1:  highs joint_high -4.769817  -4.769817 -1.865175e-14          3
+2:  highs  joint_low -8.147999  -8.147999  1.811884e-13          3
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -4.769817  -4.769817 -1.598721e-14         30
+2: highs-ipm  joint_low -8.147999  -8.147999  9.769963e-14         25
+   method   endpoint  measured analytical         error iterations
+   <char>     <char>     <num>      <num>         <num>      <int>
+1:  highs joint_high -4.780229  -4.780229  2.220446e-14          1
+2:  highs  joint_low -8.139554  -8.139554 -5.861978e-14          1
+      method   endpoint  measured analytical         error iterations
+      <char>     <char>     <num>      <num>         <num>      <int>
+1: highs-ipm joint_high -4.780229  -4.780229  1.332268e-14         47
+2: highs-ipm  joint_low -8.139554  -8.139554 -2.309264e-14         22
+P21ratio top all 0 62567 positions
+P21ratio top all 1 55666 positions
+P21ratio top all 2 57757 positions
+P21ratio top all 3 59951 positions
+P21ratio top all 4 58132 positions
+P21ratio top all 5 57148 positions
+P21ratio top all 6 58734 positions
+P21ratio top all 7 59489 positions
+P21ratio top all 8 59854 positions
+P21ratio top all 9 58902 positions
+P21ratio top all 10 59606 positions
+P21ratio top all 11 58915 positions
+P21ratio top all 12 59609 positions
+P21ratio top all 13 59499 positions
+P21ratio top all 14 60120 positions
+P21ratio top all 15 60707 positions
+P21ratio top all 16 60283 positions
+P21ratio top all 17 60250 positions
+P21ratio top all 18 60609 positions
+P21ratio top all 19 60975 positions
+P21ratio top dense 0 54513 positions
+    reference  local  stage   mark quantity      value         lo         hi
+       <char> <char> <char> <char>   <char>      <num>      <num>      <num>
+ 1:      ac20    all  adult      H    above  0.6791739  0.6101255  0.7482223
+ 2:      ac20    all  adult      H    below -1.3015615 -1.4196803 -1.1834427
+ 3:      ac20    all  adult      F    above  0.2676976  0.1320759  0.4033193
+ 4:      ac20    all  adult      F    below -1.4638908 -1.6361014 -1.2916803
+ 5:      ac20    all  adult      T    above -3.3709925 -4.1527137 -2.5892713
+ 6:      ac20    all  adult      T    below  0.2373709 -0.0221969  0.4969387
+ 7:      ac20    all  adult      S    above -3.3309769 -4.1096739 -2.5522799
+ 8:      ac20    all  adult      S    below  0.2308114 -0.0301957  0.4918186
+ 9:      ac20    top  adult      H    above  1.8952253  1.7375125  2.0529381
+10:      ac20    top  adult      H    below -3.5836450 -3.9631472 -3.2041428
+11:      ac20    top  adult      F    above -0.8464239 -1.1066244 -0.5862233
+12:      ac20    top  adult      F    below -5.8903445 -6.4204520 -5.3602370
+13:      ac20    top  adult      T    above -4.7879822 -7.3740872 -2.2018773
+14:      ac20    top  adult      T    below  1.3097835  0.2959177  2.3236493
+15:      ac20    top  adult      S    above -4.7268164 -7.3023697 -2.1512630
+16:      ac20    top  adult      S    below  1.3019920  0.2883041  2.3156799
+Saved 800 analytical solutions and 64 LP endpoints in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38i1_joint_curve.R"
+	User time (seconds): 107.77
+	System time (seconds): 1.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:48.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 724812
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 15
+	Minor (reclaiming a frame) page faults: 645341
+	Voluntary context switches: 2147
+	Involuntary context switches: 159
+	Swaps: 0
+	File system inputs: 3792
+	File system outputs: 25072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:28:13 UTC 2026

@@ -1,0 +1,156 @@
+Sun Dec 27 12:49:59 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/replay_65_cross_rows.py
+inK27ac: BED rows 18660; chroms 26
+inK27me3: BED rows 15788; chroms 21
+K27me3_inK27ac {'table': 'K27me3_inK27ac', 'rows': 18138, 'up_FDR05': 1617, 'down_FDR05': 71, 'up_over_down': 22.775, 'fold_sign_agrees_conc': 17339, 'exact_bed_match_start_plus1': 0, 'exact_bed_match_start0': 18138, 'width_eq_end_minus_start_plus1': 18138, 'n_chrom': 23, 'has_chrX': True, 'median_width': 2396.0, 'max_width': 45214, 'min_width': 489, 'frac_up_all': 0.79, 'median_fold': 0.2356}
+ATAC_inK27ac {'table': 'ATAC_inK27ac', 'rows': 18287, 'up_FDR05': 634, 'down_FDR05': 1376, 'up_over_down': 0.461, 'fold_sign_agrees_conc': 18068, 'exact_bed_match_start_plus1': 0, 'exact_bed_match_start0': 18287, 'width_eq_end_minus_start_plus1': 18287, 'n_chrom': 24, 'has_chrX': True, 'median_width': 2387.0, 'max_width': 45214, 'min_width': 2, 'frac_up_all': 0.5836, 'median_fold': 0.0191}
+K27ac_inK27ac {'table': 'K27ac_inK27ac', 'rows': 18287, 'up_FDR05': 1728, 'down_FDR05': 6160, 'up_over_down': 0.281, 'fold_sign_agrees_conc': 18214, 'exact_bed_match_start_plus1': 0, 'exact_bed_match_start0': 18287, 'width_eq_end_minus_start_plus1': 18287, 'n_chrom': 24, 'has_chrX': True, 'median_width': 2387.0, 'max_width': 45214, 'min_width': 2, 'frac_up_all': 0.4014, 'median_fold': -0.0783}
+K27ac_inK27me3 {'table': 'K27ac_inK27me3', 'rows': 15533, 'up_FDR05': 790, 'down_FDR05': 45, 'up_over_down': 17.556, 'fold_sign_agrees_conc': 15274, 'exact_bed_match_start_plus1': 0, 'exact_bed_match_start0': 15533, 'width_eq_end_minus_start_plus1': 15533, 'n_chrom': 21, 'has_chrX': True, 'median_width': 2762.0, 'max_width': 105333, 'min_width': 420, 'frac_up_all': 0.7813, 'median_fold': 0.0893}
+ATAC_inK27me3 {'table': 'ATAC_inK27me3', 'rows': 15534, 'up_FDR05': 1065, 'down_FDR05': 43, 'up_over_down': 24.767, 'fold_sign_agrees_conc': 15190, 'exact_bed_match_start_plus1': 0, 'exact_bed_match_start0': 15534, 'width_eq_end_minus_start_plus1': 15534, 'n_chrom': 21, 'has_chrX': True, 'median_width': 2762.0, 'max_width': 105333, 'min_width': 420, 'frac_up_all': 0.4354, 'median_fold': -0.0195}
+K27me3_inK27me3 {'table': 'K27me3_inK27me3', 'rows': 15533, 'up_FDR05': 434, 'down_FDR05': 4157, 'up_over_down': 0.104, 'fold_sign_agrees_conc': 15446, 'exact_bed_match_start_plus1': 0, 'exact_bed_match_start0': 15533, 'width_eq_end_minus_start_plus1': 15533, 'n_chrom': 21, 'has_chrX': True, 'median_width': 2762.0, 'max_width': 105333, 'min_width': 420, 'frac_up_all': 0.2186, 'median_fold': -0.2048}
+inK27ac: merged gap=0 rows 18660; minus non-canonical 18643
+inK27ac: merged gap=1 rows 18660; minus non-canonical 18643
+inK27me3: merged gap=0 rows 15788; minus non-canonical 15785
+inK27me3: merged gap=1 rows 15788; minus non-canonical 15785
+K27me3_inK27ac bl    False        True    All
+chrom False   True True       
+kept                          
+False     7    152  363    522
+True     10  18128    0  18138
+All      17  18280  363  18660
+   dropped, not blacklisted, canonical: 152 widths [90.0, 1231.5, 4006.0]
+   Fold vs dConc sign disagreements 799 of which FDR<0.05: 0 ; median(Fold - dConc) -0.2726
+ATAC_inK27ac bl    False        True    All
+chrom False   True True       
+kept                          
+False     4      6  363    373
+True     13  18274    0  18287
+All      17  18280  363  18660
+   dropped, not blacklisted, canonical: 6 widths [2206.0, 2360.0, 4006.0]
+   Fold vs dConc sign disagreements 219 of which FDR<0.05: 0 ; median(Fold - dConc) -0.0362
+K27ac_inK27ac bl    False        True    All
+chrom False   True True       
+kept                          
+False     4      6  363    373
+True     13  18274    0  18287
+All      17  18280  363  18660
+   dropped, not blacklisted, canonical: 6 widths [2206.0, 2360.0, 4006.0]
+   Fold vs dConc sign disagreements 73 of which FDR<0.05: 0 ; median(Fold - dConc) 0.0297
+K27ac_inK27me3 bl    False        True    All
+chrom False   True True       
+kept                          
+False     0     11  244    255
+True      3  15530    0  15533
+All       3  15541  244  15788
+   dropped, not blacklisted, canonical: 11 widths [11.0, 2612.0, 4828.0]
+   Fold vs dConc sign disagreements 259 of which FDR<0.05: 0 ; median(Fold - dConc) -0.1501
+ATAC_inK27me3 bl    False        True    All
+chrom False   True True       
+kept                          
+False     0     10  244    254
+True      3  15531    0  15534
+All       3  15541  244  15788
+   dropped, not blacklisted, canonical: 10 widths [11.0, 2476.0, 4828.0]
+   Fold vs dConc sign disagreements 344 of which FDR<0.05: 0 ; median(Fold - dConc) 0.0458
+K27me3_inK27me3 bl    False        True    All
+chrom False   True True       
+kept                          
+False     0     11  244    255
+True      3  15530    0  15533
+All       3  15541  244  15788
+   dropped, not blacklisted, canonical: 11 widths [11.0, 2612.0, 4157.0]
+   Fold vs dConc sign disagreements 87 of which FDR<0.05: 0 ; median(Fold - dConc) 0.0624
+      analysis         subset  n_sites  pc  var_explained  genotype_perfectly_separated  abs_r_genotype  r2_collection_date
+K27me3_inK27ac     all_tested    17817   1          0.308                          True           0.893               0.018
+K27me3_inK27ac     all_tested    17817   2          0.148                         False           0.336               0.643
+K27me3_inK27ac lab_FDR05_only     1669   1          0.786                          True           0.995               0.002
+K27me3_inK27ac lab_FDR05_only     1669   2          0.060                         False           0.030               0.520
+K27ac_inK27me3     all_tested    15125   1          0.497                         False           0.241               0.792
+K27ac_inK27me3     all_tested    15125   2          0.113                          True           0.807               0.208
+K27ac_inK27me3 lab_FDR05_only      803   1          0.734                          True           0.968               0.034
+K27ac_inK27me3 lab_FDR05_only      803   2          0.087                         False           0.009               0.748
+  ATAC_inK27ac     all_tested    17956   1          0.307                         False           0.538               0.053
+  ATAC_inK27ac     all_tested    17956   2          0.242                          True           0.806               0.081
+  ATAC_inK27ac lab_FDR05_only     1977   1          0.702                          True           0.973               0.002
+  ATAC_inK27ac lab_FDR05_only     1977   2          0.112                         False           0.149               0.070
+ ATAC_inK27me3     all_tested    15125   1          0.337                         False           0.283               0.005
+ ATAC_inK27me3     all_tested    15125   2          0.123                          True           0.877               0.050
+ ATAC_inK27me3 lab_FDR05_only     1073   1          0.753                          True           0.980               0.001
+ ATAC_inK27me3 lab_FDR05_only     1073   2          0.062                         False           0.006               0.189
+
+K27me3_inK27ac filter check (autosomal, not blacklisted):
+in_lab                      False         True 
+max_me3        count   145.000000  17817.000000
+               mean      0.979310     18.714655
+               std       0.275605     49.719770
+               min       0.000000      1.000000
+               5%        1.000000      3.000000
+               50%       1.000000      9.000000
+               95%       1.000000     53.000000
+               max       2.000000   1306.000000
+max_me3_per_kb count   145.000000  17817.000000
+               mean      0.860799      6.410995
+               std       0.398528     12.764908
+               min       0.000000      0.315010
+               5%        0.324583      1.344990
+               50%       0.821693      3.717472
+               95%       1.503327     17.418800
+               max       2.478315    311.945001
+w              count   145.000000  17817.000000
+               mean   1361.103448   2857.050289
+               std     596.708049   1858.742455
+               min     573.000000    489.000000
+               5%      708.800000   1122.800000
+               50%    1224.000000   2393.000000
+               95%    2344.800000   6207.000000
+               max    4007.000000  45214.000000
+dropped n=145; their max-count rank quantile: median 0.004, 95th 0.004
+largest max H3K27me3 count among dropped: 2; kept peaks with max <= that: 612
+max_raw_q0<1  False
+kept_in_lab        
+False           145
+True          17817 
+
+max_norm_q0<1  False  True 
+kept_in_lab                
+False            124     21
+True           17817      0 
+
+raw max < 1: dropped 0/145, kept 0
+raw max < 2: dropped 134/145, kept 3
+raw max < 3: dropped 138/145, kept 598
+dropped peaks max_norm_q0 quantiles [0.633, 1.571, 1.641, 19.97]
+kept peaks with max_norm_q0 < 1: 0 ; < 1.5: 53
+         table     scope     n  frac_Fold_pos  median_Fold  median_dConc  frac_dConc_pos
+K27me3_inK27ac       all 18138         0.7900       0.2356        0.5771          0.7751
+K27me3_inK27ac autosomes 17817         0.7889       0.2349        0.5753          0.7739
+K27ac_inK27me3       all 15533         0.7813       0.0893        0.2692          0.7728
+K27ac_inK27me3 autosomes 15125         0.7823       0.0898        0.2696          0.7738
+  ATAC_inK27ac       all 18287         0.5836       0.0191        0.0566          0.5922
+  ATAC_inK27ac autosomes 17956         0.5812       0.0186        0.0553          0.5898
+ ATAC_inK27me3       all 15534         0.4354      -0.0195       -0.0695          0.4301
+ ATAC_inK27me3 autosomes 15125         0.4318      -0.0203       -0.0727          0.4272
+start 2026-12-27T12:50:08+00:00
+panel   sites  n_sites  pc  var_pct  abs_r_genotype  r2_date  perfect_genotype_split
+   4H     all    15125   1     49.8           0.239    0.787                   False
+   4H     all    15125   2     11.3           0.803    0.234                    True
+   4H     all    15125   3      8.8           0.251    0.817                   False
+   4H lab_sig      803   1     73.1           0.969    0.032                    True
+   4H lab_sig      803   2      8.7           0.008    0.742                   False
+   4H lab_sig      803   3      4.7           0.151    0.873                   False
+   4C     all    17817   1     34.6           0.913    0.038                    True
+   4C     all    17817   2     14.7           0.363    0.414                   False
+   4C     all    17817   3     14.3           0.044    0.920                   False
+   4C lab_sig     1669   1     80.5           0.997    0.001                    True
+   4C lab_sig     1669   2      5.4           0.013    0.707                   False
+   4C lab_sig     1669   3      5.0           0.005    0.466                   False
+end 2026-12-27T12:50:09+00:00
+start 2026-12-27T12:50:09+00:00
+4H rows overlapping an H3K27ac peak (+-1 kb): 259 of 15125
+       subset     n  share_log2_mean_of_dates             per_date  depth_median_peak_log2  lab_up  lab_down
+   overlap_ac   259                     0.160 +0.360;-0.030;+0.149                   0.240      65        29
+no_overlap_ac 14866                     0.298 -0.066;+0.369;+0.592                   0.259     698        11
+          all 15125                     0.278 -0.020;+0.327;+0.525                   0.258     763        40
+end 2026-12-27T12:50:09+00:00
+Saved 37 instrumented measurement tables.
+Sun Dec 27 12:50:09 UTC 2026

@@ -1,0 +1,41 @@
+Mon Dec 28 21:11:45 UTC 2026
+EM_STAGE=exchange EM_TARGET=exchange_2 /data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_57_controls.py
+d749810bfd5e97a291274d00ba69f744314674bc62856d9993c26a8e38b6cdea  verification/external/replay_57_controls.py
+/data2/codex/research/investigations/em_strands/exchange.py 0b2969a296c4d74d7e9953da5a033b2fdf0c4267d27179ace3026478a0c8fa4e
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_57_controls.py", line 69, in <module>
+    edit(m.main,[("response=np.column_stack", "capture(np.flatnonzero(sel),assignment=name,early=early,measured_batch=batch,depth=depth,group=group)\n                        response=np.column_stack")])()
+  File "capture_main.py", line 2, in main
+  File "/data2/codex/research/investigations/em_strands/exchange.py", line 17, in acquire
+    z=read(R/'investigations/acquisition/results/tiles.tsv').set_index('chrom')
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/R/verification/external/replay_57_controls.py", line 44, in previous
+    assert path.parent==dest
+           ^^^^^^^^^^^^^^^^^
+AssertionError
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_57_controls.py"
+	User time (seconds): 2.88
+	System time (seconds): 0.32
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 500380
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 86263
+	Voluntary context switches: 53
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Mon Dec 28 21:11:48 UTC 2026

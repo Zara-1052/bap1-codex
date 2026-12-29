@@ -1,0 +1,145 @@
+Sat Dec 26 17:43:30 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export NONCG_CHECK_SUFFIX=_P12_gst_ctrl_260404_2_1 NONCG_GST_TRACKS=P12_gst_ctrl_260404_2,P12_gst_mut_260404_2,P13_gst_mut_260226_5,P13_gst_ctrl_260226_1,adult_gst_mut_250917_3,adult_gst_ctrl_250917_5,adult_gst_mut_250917_2,P13_gst_mut_260226_4,adult_gst_ctrl_250724_2;  Rscript 66_noncg/section_66n1_GST_fragments.R
+83dc4356d04245df930781ee25031e33ce13b3fc847513b056b145c51925b7fa  66_noncg/section_66n1_GST_fragments.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘Rsamtools’ was built under R version 4.4.3 
+    stage  batch condition    role     N
+   <char> <char>    <char>  <char> <int>
+1:    P12 260404      ctrl primary     1
+2:    P12 260404       mut primary     1
+3:    P13 260226       mut primary     2
+4:    P13 260226      ctrl primary     1
+5:  adult 250917       mut primary     2
+6:  adult 250917      ctrl primary     1
+7:  adult 250724      ctrl primary     1
+             all proper_autosomal    positive_tlen    negative_tlen 
+          500000           500000           250002           249998 
+       zero_tlen   secondary_supp               n1               n2 
+               0                0           250000           250000 
+        inverted 
+               0 
+     start  span chrom quality    dup
+     <int> <int> <int>   <int> <lgcl>
+1: 3006859   163     1      42  FALSE
+2: 3006919    62     1      42  FALSE
+3: 3007331    84     1      42  FALSE
+4: 3007380   102     1      42  FALSE
+Reading P12_gst_ctrl_260404_2 
+                   track      all proper_autosomal positive_tlen
+                  <char>    <int>            <int>         <int>
+1: P12_gst_ctrl_260404_2 40007896         37892804      18946402
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:         16992758         125  1769568
+Saved P12_gst_ctrl_260404_2 in 66_noncg/fragments 
+Reading P12_gst_mut_260404_2 
+                  track      all proper_autosomal positive_tlen
+                 <char>    <int>            <int>         <int>
+1: P12_gst_mut_260404_2 38747334         36665322      18332661
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:         15947358         135  1743127
+Saved P12_gst_mut_260404_2 in 66_noncg/fragments 
+Reading P13_gst_mut_260226_5 
+                  track      all proper_autosomal positive_tlen
+                 <char>    <int>            <int>         <int>
+1: P13_gst_mut_260226_5 25674774         24292030      12146015
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:          9360083         142  1148772
+Saved P13_gst_mut_260226_5 in 66_noncg/fragments 
+Reading P13_gst_ctrl_260226_1 
+                   track      all proper_autosomal positive_tlen
+                  <char>    <int>            <int>         <int>
+1: P13_gst_ctrl_260226_1 23322614         22080232      11040116
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:          7899713         155  1031290
+Saved P13_gst_ctrl_260226_1 in 66_noncg/fragments 
+Reading adult_gst_mut_250917_3 
+                    track      all proper_autosomal positive_tlen
+                   <char>    <int>            <int>         <int>
+1: adult_gst_mut_250917_3 23166328         20909524      10454762
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:          9284805         139   950428
+Saved adult_gst_mut_250917_3 in 66_noncg/fragments 
+Reading adult_gst_ctrl_250917_5 
+                     track      all proper_autosomal positive_tlen
+                    <char>    <int>            <int>         <int>
+1: adult_gst_ctrl_250917_5 21267956         19570204       9785102
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:          8893358         133   867776
+Saved adult_gst_ctrl_250917_5 in 66_noncg/fragments 
+Reading adult_gst_mut_250917_2 
+                    track      all proper_autosomal positive_tlen
+                   <char>    <int>            <int>         <int>
+1: adult_gst_mut_250917_2 20680220         18787814       9393907
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:          8518458         125   868652
+Saved adult_gst_mut_250917_2 in 66_noncg/fragments 
+Reading P13_gst_mut_260226_4 
+                  track      all proper_autosomal positive_tlen
+                 <char>    <int>            <int>         <int>
+1: P13_gst_mut_260226_4 18727462         17686940       8843470
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:          6694894         150   843209
+Saved P13_gst_mut_260226_4 in 66_noncg/fragments 
+Reading adult_gst_ctrl_250724_2 
+                     track      all proper_autosomal positive_tlen
+                    <char>    <int>            <int>         <int>
+1: adult_gst_ctrl_250724_2 16684764         14549976       7274988
+   unique_fragments median_span low_mapq
+              <int>       <int>    <int>
+1:          6086982         144   632661
+Saved adult_gst_ctrl_250724_2 in 66_noncg/fragments 
+	Command being timed: "Rscript 66_noncg/section_66n1_GST_fragments.R"
+	User time (seconds): 385.71
+	System time (seconds): 12.18
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:37.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 790924
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2974687
+	Voluntary context switches: 2764
+	Involuntary context switches: 1109
+	Swaps: 0
+	File system inputs: 19471336
+	File system outputs: 625376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:50:09 UTC 2026

@@ -1,0 +1,116 @@
+Sun Dec 27 17:46:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_trans/section_39w7_zhao_calibration.R
+b55bc64b42809c6d089546c5d5802f3ec9ca8c1c28feedc0563516720f4cef3c  39_trans/section_39w7_zhao_calibration.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+
+Call:
+lm(formula = log2(pref_enh) ~ I(geno == "mut") + trans_frac, 
+    data = quality[age == "P13"])
+
+Residuals:
+        1         2         3         4         5         6 
+ 0.019974 -0.007482 -0.012492 -0.012474 -0.023372  0.035845 
+
+Coefficients:
+                     Estimate Std. Error t value Pr(>|t|)  
+(Intercept)           0.94918    0.16593   5.720   0.0106 *
+I(geno == "mut")TRUE -0.10461    0.02452  -4.266   0.0236 *
+trans_frac           -1.78875    0.98893  -1.809   0.1682  
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 0.02943 on 3 degrees of freedom
+Multiple R-squared:  0.8646,	Adjusted R-squared:  0.7743 
+F-statistic: 9.575 on 2 and 3 DF,  p-value: 0.04985
+
+      age         rho    genotype genotype_pct     slope    df
+   <char>       <num>       <num>        <num>     <num> <int>
+1:    P13 -0.08571429 -0.10460605    -6.994113 -1.788745     3
+2:  adult -0.54285714 -0.09771902    -6.549067 -3.070137     3
+                     tf    age         panel     slope        se        lo
+                 <char> <char>        <char>     <num>     <num>     <num>
+1: tf_masked_over_total    P13  bal_enh_pref -1.788745 0.9889343 -4.935975
+2: tf_masked_over_total    P13 bal_gene_pref -3.000682 0.8335267 -5.653336
+3: tf_masked_over_total  adult  bal_enh_pref -3.070137 0.9270561 -6.020443
+4: tf_masked_over_total  adult bal_gene_pref -2.884068 1.1737323 -6.619408
+5:     tf_all_autosomal    P13  bal_enh_pref -1.385956 0.7277426 -3.701958
+6:     tf_all_autosomal    P13 bal_gene_pref -2.350447 0.5229080 -4.014573
+7:     tf_all_autosomal  adult  bal_enh_pref -2.301540 0.6833140 -4.476150
+8:     tf_all_autosomal  adult bal_gene_pref -2.192619 0.8444981 -4.880189
+           hi    df
+        <num> <int>
+1:  1.3584850     3
+2: -0.3480283     3
+3: -0.1198309     3
+4:  0.8512722     3
+5:  0.9300459     3
+6: -0.6863198     3
+7: -0.1269298     3
+8:  0.4949507     3
+                     tf         panel slope_from   slope ctrl_change_pct
+                 <char>        <char>     <char>   <num>           <num>
+1: tf_masked_over_total  bal_enh_pref        P13 -1.7887        44.20661
+2: tf_masked_over_total  bal_enh_pref      adult -3.0701        37.27611
+3: tf_masked_over_total bal_gene_pref        P13 -3.0007       -14.05425
+4: tf_masked_over_total bal_gene_pref      adult -2.8841       -13.66820
+5:     tf_all_autosomal  bal_enh_pref        P13 -1.3860        42.73159
+6:     tf_all_autosomal  bal_enh_pref      adult -2.3015        35.47159
+7:     tf_all_autosomal bal_gene_pref        P13 -2.3504       -15.64551
+8:     tf_all_autosomal bal_gene_pref      adult -2.1926       -14.88305
+   mut_change_pct
+            <num>
+1:       44.84830
+2:       38.54165
+3:      -17.00240
+4:      -16.66552
+5:       43.80301
+6:       37.36135
+7:      -18.10836
+8:      -17.45891
+Saved slopes, model inputs and the first calibration in 39_trans/tables/zhao 
+	Command being timed: "Rscript 39_trans/section_39w7_zhao_calibration.R"
+	User time (seconds): 0.44
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 80204
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24933
+	Voluntary context switches: 27
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:46:48 UTC 2026

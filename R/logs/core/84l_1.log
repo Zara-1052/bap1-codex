@@ -1,0 +1,64 @@
+Sun Dec 27 15:20:03 UTC 2026
+Rscript 84_spatial_recount/section_84l_position_table.R
+d06643dce22010c8c41126fdafd123a4f4c72c0701bcdd803e98cde9bef4743f  84_spatial_recount/section_84l_position_table.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 8 × 3
+  group       distinct panel
+  <chr>          <int> <chr>
+1 Ac              2733 A    
+2 KR               761 A    
+3 A               1469 B    
+4 U               2263 B    
+5 both            3398 B    
+6 neither         3137 B    
+7 all_covered    13221 B    
+8 after_depth    13217 B    
+# A tibble: 2 × 3
+  group assignment_mean by_date
+  <chr>           <dbl>   <dbl>
+1 Ac              0.754   0.869
+2 KR              0.753   0.865
+   panel   comparison  zone     effect         lo         hi
+1      A           KR  core -7.5238420 -8.7370150 -6.3106690
+2      A           KR   mid  0.2535542 -0.2859383  0.7930466
+3      A           KR outer  1.2403938  0.9748542  1.5059334
+4      A           Ac  core  7.2907067  6.4445502  8.1368631
+5      A           Ac   mid  3.7814258  3.0539971  4.5088545
+6      A           Ac outer  2.8767530  2.5678202  3.1856858
+7      B U_vs_neither  core -0.3257670 -1.0658150  0.4142809
+8      B U_vs_neither   mid  1.1657155  0.5943961  1.7370348
+9      B U_vs_neither outer  0.8999333  0.5124794  1.2873871
+10     B A_vs_neither  core  3.4498348  1.6930206  5.2066490
+11     B A_vs_neither   mid  2.6191743  1.6456383  3.5927104
+12     B A_vs_neither outer  1.2496239  0.7742022  1.7250456
+     mask  spec  model comparison   zone outcome   effect   genome_lo genome_hi
+1 windows raw_U frozen         KR region adult_T 0.268019 -0.05889538 0.5949334
+     pool_lo   pool_hi        F1       F2        M1        M2 panel
+1 0.04007345 0.4959646 0.2116833 0.242203 0.1442485 0.4739411     A
+12 contrasts with their measured pool differences saved in 84_spatial_recount/figures 
+	Command being timed: "Rscript 84_spatial_recount/section_84l_position_table.R"
+	User time (seconds): 2.37
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 196648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 70021
+	Voluntary context switches: 25
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:20:05 UTC 2026

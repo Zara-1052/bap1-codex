@@ -1,0 +1,86 @@
+Sat Dec 26 10:42:28 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/replay_s1.R
+a3030d20417a6b29a3275fdd503889bf315011b367fb1e63e681574bf55e92bc  verification/contacts/replay_s1.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                            ../paper/sources/stage_s1_data.py.txt 
+               "cb6cfc4061a826fdbdc116847228bd032b203fe4c1544e69d9152273415a9221" 
+/data2/rs_256/hic/cool/paper/Figure1_domain_remodeling/scripts/pc1_diff_loader.py 
+               "10637f4b1a1a614e48e784851d576e548915a663f560712b30a1bba1b47b5452" 
+                             /data2/rs_256/hic/cool/paper/shared/artifact_mask.py 
+               "0c26beea6de85363cf5c298ee41f5f52f153201356b8167912d778a1a7a767dc" 
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+  adult: 93492 -> 93326 bins after autosome + artifact + 250123 mask (dropped 166)
+A/B/C adult: 93326 bins, sig up 19622, down 26753
+  P13: 93533 -> 93366 bins after autosome + artifact + 250123 mask (dropped 167)
+A/B/C P13: 93366 bins, sig up 15732, down 17449
+Traceback (most recent call last):
+  File "/data2/bap1-r/work/contacts/RtmpaEgUTE/s1_stage/stage_s1_data.py", line 49, in <module>
+    pd.DataFrame(pcs, index=reps, columns=["PC1", "PC2"]).to_csv(RES / f"S1_pca_{tp}.csv")
+                 ^^^
+NameError: name 'pcs' is not defined. Did you mean: 'pca'? 
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+  adult: 93492 -> 93326 bins after autosome + artifact + 250123 mask (dropped 166)
+A/B/C adult: 93326 bins, sig up 19622, down 26753
+  P13: 93533 -> 93366 bins after autosome + artifact + 250123 mask (dropped 167)
+A/B/C P13: 93366 bins, sig up 15732, down 17449
+D/E adult: PC1=89% PC2=4%
+D/E P13: PC1=77% PC2=12%
+F: 32 cells, 7 n.s.
+done
+                              stage fields      largest failures
+                             <char>  <int>        <num>    <int>
+1: adult corrected score comparison      3 1.498801e-14        0
+2:              adult corrected PC1      8 3.774758e-15        0
+3:   P13 corrected score comparison      3 2.131628e-14        0
+4:                P13 corrected PC1      8 3.774758e-15        0
+5:                    corrected S1F     10 0.000000e+00        0
+6:               corrected variance      3 0.000000e+00        0
+All checked fields met the specified criteria. See verification/contacts/31l_repaired_stage.tsv
+	Command being timed: "Rscript verification/contacts/replay_s1.R"
+	User time (seconds): 11.73
+	System time (seconds): 1.05
+	Percent of CPU this job got: 93%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 409848
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 113
+	Minor (reclaiming a frame) page faults: 325284
+	Voluntary context switches: 1429
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 103392
+	File system outputs: 105232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 10:42:42 UTC 2026

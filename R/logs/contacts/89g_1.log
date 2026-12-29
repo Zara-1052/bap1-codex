@@ -1,0 +1,109 @@
+Tue Dec 29 02:50:28 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89g_predict_adult.R
+1806fb50490f623a86c6ee9baee929cf3b366538cc26d1fd9dc73bb4c1b10226  89_kinetics/section_89g_predict_adult.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   chrom fold
+1   chr1    0
+2   chr2    1
+3   chr3    2
+4   chr4    3
+5   chr5    4
+6   chr6    0
+7   chr7    1
+8   chr8    2
+9   chr9    3
+10 chr10    4
+11 chr11    0
+12 chr12    1
+13 chr13    2
+14 chr14    3
+15 chr15    4
+16 chr16    0
+17 chr17    1
+18 chr18    2
+19 chr19    3
+  early late offset              sample_id sex      stage
+1     1    1      1 evoC-Bap1-P12-ctrl-F-2   F   P12_ctrl
+2     1    1      3 evoC-Bap1-P12-ctrl-M-2   M   P12_ctrl
+3     1    1      5  evoC-Bap1-P12-mut-F-2   F    P12_mut
+4     1    1      7  evoC-Bap1-P12-mut-M-2   M    P12_mut
+5     1    1      9    evoC-Bap1-ctrl-F-B2   F adult_ctrl
+6     1    1     11    evoC-Bap1-ctrl-M-B2   M adult_ctrl
+7     1    1     13     evoC-Bap1-mut-F-B2   F  adult_mut
+8     1    1     15     evoC-Bap1-mut-M-B2   M  adult_mut
+# A tibble: 8 × 6
+  role     sample_id              stage          n     M     H
+  <chr>    <chr>                  <chr>      <int> <dbl> <dbl>
+1 target   evoC-Bap1-P12-ctrl-F-2 P12_ctrl    3756  52.8  13.8
+2 target   evoC-Bap1-P12-mut-F-2  P12_mut     3756  53.1  13.3
+3 target   evoC-Bap1-ctrl-F-B2    adult_ctrl  3756  17.6  19.8
+4 target   evoC-Bap1-mut-F-B2     adult_mut   3756  23.1  22.7
+5 training evoC-Bap1-P12-ctrl-M-2 P12_ctrl   12562  54.6  13.3
+6 training evoC-Bap1-P12-mut-M-2  P12_mut    12562  53.9  13.3
+7 training evoC-Bap1-ctrl-M-B2    adult_ctrl 12562  17.6  20.1
+8 training evoC-Bap1-mut-M-B2     adult_mut  12562  22.9  22.7
+# A tibble: 2 × 7
+  early  late test   fold trained     t  frac
+  <int> <int> <chr> <int> <chr>   <dbl> <dbl>
+1     1     1 F         0 gain    0.940 0.956
+2     1     1 F         0 loss    0.729 0.717
+# A tibble: 2 × 7
+  trained     t  frac h_observed h_predicted h_linear h_error
+  <chr>   <dbl> <dbl>      <dbl>       <dbl>    <dbl>   <dbl>
+1 gain    0.940 0.956       22.7        20.4     19.1   2.33 
+2 loss    0.729 0.717       22.7        21.8     17.7   0.923
+# A tibble: 3 × 4
+  direction selection      reason      n
+  <chr>     <chr>          <chr>   <int>
+1 gain      atac_call_down too few    18
+2 gain      h_down         too few    40
+3 loss      k4_and_ring    too few     6
+3232 predictions and 64 skipped targets in 89_kinetics/tables 
+	Command being timed: "Rscript 89_kinetics/section_89g_predict_adult.R"
+	User time (seconds): 12.59
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 155644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 51670
+	Voluntary context switches: 33
+	Involuntary context switches: 33
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 20312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:50:40 UTC 2026

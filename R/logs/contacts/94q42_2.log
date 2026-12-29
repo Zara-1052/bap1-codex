@@ -1,0 +1,130 @@
+Tue Dec 29 02:20:55 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q42_first_review.R
+be9abd6cb4c152aaa46491808c0942f7b36471695753e1875b35863caf87a1bb  94_claims/section_94q42_first_review.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 7 × 10
+  class       dates depth_mean depth_min depth_max negative positive     lab
+  <chr>       <int>      <dbl>     <dbl>     <dbl>    <int>    <int>   <dbl>
+1 active          4      0.330     0.153    0.515         0        4  0.0596
+2 flank           4      0.161     0.130    0.208         0        4 -0.112 
+3 me3_only        4     -0.165    -0.245   -0.102         4        0 -0.435 
+4 quiet           4     -0.164    -0.204   -0.138         4        0 -0.436 
+5 quiet_genic     4     -0.210    -0.231   -0.189         4        0 -0.479 
+6 quiet_inter     4     -0.126    -0.183   -0.0891        4        0 -0.404 
+7 ub_other        4      0.199     0.150    0.251         0        4 -0.0804
+# ℹ 2 more variables: multiplier <dbl>, sign_change <lgl>
+        date   me3_only      quiet  difference
+1 2023-09-27 -0.1021000 -0.1381235  0.03602344
+2 2024-01-03 -0.2453169 -0.2036486 -0.04166832
+3 2024-07-25 -0.1611126 -0.1744237  0.01331110
+4 2025-05-14 -0.1496816 -0.1395948 -0.01008681
+       estimate n         se       half         low       high
+1 -0.0006051482 4 0.01661175 0.05286599 -0.05347114 0.05226084
+# A tibble: 3 × 16
+  mark   class n_ctrl n_mut lab_scale_pooled share_scale_pooled class_difference
+  <chr>  <chr>  <int> <int>            <dbl>              <dbl>            <dbl>
+1 H3K27… read…      5     5           0.204                   0           0.204 
+2 H3K27… read…      4     4           0.215                   0           0.215 
+3 ATAC   read…      6     6           0.0107                  0           0.0107
+# ℹ 9 more variables: displayed_difference <dbl>, paired <dbl>, low <dbl>,
+#   high <dbl>, dates <int>, negative_dates <int>, pooled_offset <dbl>,
+#   pooling_change <dbl>, residual <dbl>
+# A tibble: 12 × 4
+   version                  decile     ub      ac
+   <chr>                     <int>  <dbl>   <dbl>
+ 1 all acetylation controls      1 0.0641 -0.0615
+ 2 all acetylation controls      9 0.390  -0.415 
+ 3 all acetylation controls     10 0.436  -0.371 
+ 4 panel D                       1 0.0762 -0.120 
+ 5 panel D                       9 0.392  -0.416 
+ 6 panel D                      10 0.456  -0.382 
+ 7 pooled CPM                    1 0.135  NA     
+ 8 pooled CPM                    9 0.465  NA     
+ 9 pooled CPM                   10 0.505  NA     
+10 pooled CPM per kb             1 0.0563 NA     
+11 pooled CPM per kb             9 0.537  NA     
+12 pooled CPM per kb            10 0.738  NA     
+# A tibble: 2 × 14
+  chrom    mb ub_map me1_map adult_ctrl adult_change P13_ctrl P13_change  ntss
+  <chr> <dbl>  <dbl>   <dbl>      <dbl>        <dbl>    <dbl>      <dbl> <int>
+1 chr16    88 -0.335  -0.171      -1.09      -0.0421    -1.02     0.0475    27
+2 chr8     63 -0.428   0.353      -1.06      -0.0421    -1.19     0.0288     3
+# ℹ 5 more variables: q <int>, compensated <dbl>, rank_compensated <dbl>,
+#   rank_R <dbl>, rank_map <dbl>
+    map    model    n    estimate         se         lo          hi
+1 inter   region 4946 -0.14682484 0.03814275 -0.2215833 -0.07206642
+2 inter     full 4946 -0.14555426 0.03646419 -0.2170228 -0.07408576
+3 inter no_local 3316 -0.04793216 0.05186742 -0.1495904  0.05372611
+4 genic   region 9653 -0.32699875 0.04173862 -0.4088049 -0.24519256
+5 genic     full 9653 -0.32040216 0.04267421 -0.4040421 -0.23676225
+6 genic no_local 7303 -0.34152534 0.05560687 -0.4505128 -0.23253789
+  own_peak_adjusted own_peak_excluded
+1             FALSE             FALSE
+2              TRUE             FALSE
+3             FALSE              TRUE
+4             FALSE             FALSE
+5              TRUE             FALSE
+6             FALSE              TRUE
+# A tibble: 2 × 5
+      q     n   rho ordinary_mean_rho changed_ranks
+  <int> <int> <dbl>             <dbl>         <int>
+1     0   469 0.499             0.499             2
+2     1   468 0.464             0.464             0
+     model rank        R2
+1 original    3 0.1284401
+# A tibble: 4 × 7
+  cluster dates   raw global local local_min local_max
+  <chr>   <int> <int>  <int> <int>     <dbl>     <dbl>
+1 HoxA        4     4      4     4   -0.458   -0.170  
+2 HoxB        4     4      4     3   -0.391    0.0630 
+3 HoxC        4     4      4     2   -0.141    0.0346 
+4 HoxD        4     4      4     3   -0.0962   0.00709
+Saved the early review measurements in 94_claims/tables/first 
+	Command being timed: "Rscript 94_claims/section_94q42_first_review.R"
+	User time (seconds): 1.35
+	System time (seconds): 0.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 203004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 56599
+	Voluntary context switches: 32
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 13760
+	File system outputs: 992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:20:57 UTC 2026

@@ -1,0 +1,88 @@
+Sat Dec 26 10:29:07 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 31_panels/section_31f_tested.R
+7d823dd1538191ed60e76b05957e6bc97ac62baebc8227e36a3cad4f14c02d95  31_panels/section_31f_tested.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    hits     n comparison_hits comparison_n      pct comparison_pct    log2OR
+   <num> <num>           <num>        <num>    <num>          <num>     <num>
+1:   570  4995            1247        20045 11.41141       6.221003 0.9579642
+          lo      hi matched_hits matched_n matched_expected matched_log2_ratio
+       <num>   <num>        <num>     <num>            <num>              <num>
+1: 0.7707846 1.13571          570      4995         308.6668          0.8849117
+   matched_lo matched_hi
+        <num>      <num>
+1:  0.7057381   1.054043
+    chrom     start       end     up   down source_row
+   <char>     <num>     <num> <lgcl> <lgcl>      <int>
+1:   chr5 131534338 131539409   TRUE  FALSE          5
+ATAC tested intervals complete
+K27ac tested intervals complete
+K27me3 tested intervals complete
+K119ub tested intervals complete
+DEG tested intervals complete
+    panel       method     query   target   unit  hits     n others n_other
+   <char>       <char>    <char>   <char> <char> <num> <num>  <num>   <num>
+1:     1C prior_target K119ub_up   A_cmpt    cap 10961 16415  15311   24233
+2:     1C     bin_mask K119ub_up   A_cmpt    cap 12582 16415  20017   24233
+3:     1C prior_target K119ub_up   B_cmpt    cap  3295 16415   3810   24233
+4:     1C     bin_mask K119ub_up   B_cmpt    cap  3882 16415   4265   24233
+5:     1C prior_target K119ub_up   PC1_up    cap  5011 16415   8481   24233
+6:     1C     bin_mask K119ub_up   PC1_up    cap  5240 16415   8799   24233
+7:     1C prior_target K119ub_up PC1_down    cap  4849 16415   4069   24233
+8:     1C     bin_mask K119ub_up PC1_down    cap  5254 16415   4372   24233
+        pct comparison_pct     log2OR         low       high
+      <num>          <num>      <num>       <num>      <num>
+1: 66.77429       63.18244  0.2278307 -0.20193164  0.6525421
+2: 76.64941       82.60224 -0.5324594 -0.82989837 -0.2097183
+3: 20.07310       15.72236  0.4289245  0.09912047  0.7297286
+4: 23.64910       17.59997  0.5362077  0.20009845  0.8479858
+5: 30.52696       34.99773 -0.2930993 -0.49044321 -0.1218653
+6: 31.92202       36.30999 -0.2818977 -0.47586997 -0.1098761
+7: 29.54005       16.79115  1.0548497  0.79475907  1.3066250
+8: 32.00731       18.04151  1.0965388  0.85549487  1.3267958
+Saved tested adult regions and all population and target comparisons in 31_panels/tables 
+	Command being timed: "Rscript 31_panels/section_31f_tested.R"
+	User time (seconds): 20.37
+	System time (seconds): 0.39
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 483712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 149657
+	Voluntary context switches: 37
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 19952
+	File system outputs: 102656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 10:29:28 UTC 2026

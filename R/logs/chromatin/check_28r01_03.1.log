@@ -1,0 +1,11 @@
+Sun Dec 27 10:20:00 UTC 2026
+Rscript verification/chromatin/check_28r01_03.R
+          n    union masked  lab_set readable readable_union gain_union
+      <int>    <int>  <int>    <int>    <int>          <int>      <int>
+1: 52675542 30657845  11501 30646344 26925460       26453460    1198596
+Error in `[.data.table`(h, !masked) : 
+  'masked' is not found in calling scope, but it is a column of type logical. If you wish to select rows where that column contains TRUE, or perhaps that column contains row numbers of itself to select, try DT[(col)], DT[DT$col], or DT[col==TRUE] is particularly clear and is optimized. When the first argument inside DT[...] is a single symbol (e.g. DT[var]), data.table looks for var in calling scope.
+Calls: by_height ... [ -> [.data.table -> stopf -> raise_condition -> signal
+Execution halted
+Sun Dec 27 10:20:00 UTC 2026
+status=1

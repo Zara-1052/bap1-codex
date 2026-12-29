@@ -1,0 +1,68 @@
+Sun Dec 27 16:10:54 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_38t.R
+30b0bf603a2439e71bffe0d6bbf38dbc96449cc42b27f33d23418108a8a53619  verification/contacts/check_38t.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                   stage fields      largest failures
+                                  <char>  <int>        <num>    <int>
+ 1:       four covariance decompositions     21 6.661338e-16        0
+ 2:               two covariance methods      6 4.884981e-15        0
+ 3:  equality of both tail means by gene      7 3.552714e-15        0
+ 4:                  two tail selections      4 0.000000e+00        0
+ 5:            simple tails vs all pairs     10 4.440892e-16        0
+ 6:                   gene scale panel A      9 4.862777e-13        0
+ 7:                   gene scale panel B     18 5.154099e-12        0
+ 8:              four contrasts per tail      4 0.000000e+00        0
+ 9:     standardization and coefficients     10 1.070930e-10        0
+10:              within direct forecasts     38 1.481038e-13        0
+11:  within direct vs subtracted moments     36 1.155132e-12        0
+12:             between direct forecasts     37 2.335909e-13        0
+13: between direct vs subtracted moments     36 7.970735e-12        0
+14:          connected Q2 and increments      5 2.453593e-14        0
+15:           original Q2 and increments      5 6.245005e-14        0
+All checked fields met the specified criteria. See verification/contacts/38t.tsv
+	Command being timed: "Rscript verification/contacts/check_38t.R"
+	User time (seconds): 5.67
+	System time (seconds): 0.79
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 668212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 370826
+	Voluntary context switches: 1940
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 19512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:11:01 UTC 2026

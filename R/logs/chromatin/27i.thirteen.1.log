@@ -1,0 +1,42 @@
+Tue Dec 29 01:24:58 UTC 2026
+Rscript 27_esc/section_27i_calibration.R
+     cell   rep autosomes mouse_only fly_only control_ratio cpm_factor
+   <char> <int>     <int>      <int>    <int>         <num>      <num>
+1: vec_wt     1   1479125    1512076    10707      42.77390  0.6760754
+2: vec_wt     2   1514214    1546746    11240      42.77390  0.6604086
+3: vec_ko     1   1541399    1574247     5118      34.55799  0.6487613
+4: vec_ko     2   1582784    1616008     4432      34.55799  0.6317981
+   rx_factor
+       <num>
+1:  2.183501
+2:  2.079959
+3:  5.653941
+4:  6.529077
+WT-active ub pair 1, calibrated ratio of means 1.84994 and mean log change 1.820206 
+   contrast   mark   rep      first     second   first_rx  second_rx
+     <char> <char> <int>     <char>     <char>      <num>      <num>
+1:       EV     ub     1 GSM4958827 GSM4958828  3.3016187  8.9007001
+2:       EV     ub     2 GSM5315894 GSM5315864  3.2171684 10.5510414
+3:       EV    tri     1 GSM4958831 GSM4958832  0.3255216  0.4463927
+4:       EV     di     1 GSM5315896 GSM5315866 10.2390342 10.8847285
+5:       EV     di     2 GSM5315897 GSM5315867 10.4920163  9.9623018
+6:       EV  input     1 GSM4958823 GSM4958824  1.0000000  1.0000000
+       log2_rx fly_change input_change fly_min
+         <num>      <num>        <num>   <int>
+1:  1.43074528  1.1230335   -0.3077118    5118
+2:  1.71352205  1.4058103   -0.3077118    4432
+3:  0.45556006  0.1478483   -0.3077118   31699
+4:  0.08822578 -0.2194860   -0.3077118    3203
+5: -0.07474093 -0.3824527   -0.3077118    3123
+6:  0.00000000 -0.3077118   -0.3077118   31699
+       type subject   mark       pop     n       rho
+     <char>  <char> <char>    <char> <int>     <num>
+1:    level  vec_wt     ub WT_active  8648 0.8230793
+2:    level  vec_ko     ub WT_active  8648 0.8830108
+3: response      EV     ub WT_active  8648 0.4050715
+4:    level  vec_wt     di WT_active  8648 0.7388589
+5:    level  vec_ko     di WT_active  8648 0.7212501
+6: response      EV     di WT_active  8648 0.1075915
+Saved unscaled and calibrated window comparisons in 27_esc/tables/thirteen/calibration 
+Tue Dec 29 01:25:09 UTC 2026
+status=0

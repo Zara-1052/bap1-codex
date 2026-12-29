@@ -1,0 +1,132 @@
+Sun Dec 27 09:12:28 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34k2_independent_libraries.R
+0d10c491f0f14bcc1243ea0fa4994349bc1831c402751f21bea00db0d4b0bd42  34_regional/section_34k2_independent_libraries.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+87797 positions and 244 library measurements
+       U     P measurement     n                    sample  batch    sex
+   <int> <int>      <char> <int>                    <char> <char> <char>
+1:     5     1       total  4285    evoC-Bap1-ctrl-F_total      1 female
+2:     5     1       total  4285 evoC-Bap1-ctrl-F-B2_total      2 female
+3:     5     1       total  4285    evoC-Bap1-ctrl-M_total      1   male
+4:     5     1       total  4285 evoC-Bap1-ctrl-M-B2_total      2   male
+5:     5     1       total  4285     evoC-Bap1-mut-F_total      1 female
+6:     5     1       total  4285  evoC-Bap1-mut-F-B2_total      2 female
+7:     5     1       total  4285     evoC-Bap1-mut-M_total      1   male
+8:     5     1       total  4285  evoC-Bap1-mut-M-B2_total      2   male
+   condition     mean
+      <char>    <num>
+1:      ctrl 76.85324
+2:      ctrl 76.80459
+3:      ctrl 76.89867
+4:      ctrl 76.73619
+5:       mut 77.95663
+6:       mut 77.92184
+7:       mut 78.04674
+8:       mut 78.02751
+       U     P measurement     n mean_shift         se        lo       hi
+   <int> <int>      <char> <int>      <num>      <num>     <num>    <num>
+1:     5     1       total  4285  1.1650090 0.03931597 1.0558504 1.274168
+2:     5     5       total  5153  0.9248762 0.09075805 0.6728915 1.176861
+              p    df
+          <num> <int>
+1: 7.723602e-06     4
+2: 5.223711e-04     4
+       U     P measurement     n mean_shift         se          lo         hi
+   <int> <int>      <char> <int>      <num>      <num>       <num>      <num>
+1:     5     1          mc  4285  2.7524963 0.07351758  2.54837873  2.9566138
+2:     5     1         hmc  4285 -1.5874872 0.10775043 -1.88665039 -1.2883241
+3:     5     1       total  4285  1.1650090 0.03931597  1.05585038  1.2741676
+4:     5     1    fraction  4285 -2.4440161 0.13915866 -2.83038253 -2.0576498
+5:     5     5          mc  5153  0.1000144 0.05655819 -0.05701633  0.2570451
+6:     5     5         hmc  5153  0.8248618 0.06527072  0.64364126  1.0060824
+7:     5     5       total  5153  0.9248762 0.09075805  0.67289146  1.1768609
+8:     5     5    fraction  5153  0.8348118 0.06936564  0.64222192  1.0274017
+              p    df
+          <num> <int>
+1: 3.039111e-06     4
+2: 1.235276e-04     4
+3: 7.723602e-06     4
+4: 6.172303e-05     4
+5: 1.517323e-01     4
+6: 2.257280e-04     4
+7: 5.223711e-04     4
+8: 2.733032e-04     4
+   outcome_stage predictor  bins          mc        hmc      total    fraction
+          <char>    <char> <int>       <num>      <num>      <num>       <num>
+1:         adult       PC1 87797 -0.26059232 0.42772924 0.08459959  0.43656130
+2:         adult H2AK119ub 87797  0.30063445 0.02127665 0.41977836 -0.05396990
+3:         adult early PC1 87797 -0.32142750 0.52272734 0.10595915  0.52733419
+4:         adult adult PC1 87797 -0.26059232 0.42772924 0.08459959  0.43656130
+5:           P12       PC1 87797 -0.01238411 0.28202847 0.14078854  0.25265448
+6:           P12 H2AK119ub 87797  0.18419016 0.12995947 0.25849820  0.09158085
+7:           P12 early PC1 87797 -0.01238411 0.28202847 0.14078854  0.25265448
+8:           P12 adult PC1 87797 -0.07318831 0.18232278 0.02149662  0.18223616
+DNA batch 1 histone half 0 Hi-C pair 1 
+DNA batch 1 histone half 0 Hi-C pair 2 
+DNA batch 1 histone half 0 Hi-C pair 3 
+DNA batch 1 histone half 1 Hi-C pair 1 
+DNA batch 1 histone half 1 Hi-C pair 2 
+DNA batch 1 histone half 1 Hi-C pair 3 
+DNA batch 2 histone half 0 Hi-C pair 1 
+DNA batch 2 histone half 0 Hi-C pair 2 
+DNA batch 2 histone half 0 Hi-C pair 3 
+DNA batch 2 histone half 1 Hi-C pair 1 
+DNA batch 2 histone half 1 Hi-C pair 2 
+DNA batch 2 histone half 1 Hi-C pair 3 
+   model1  outcome       average           min         max
+   <char>   <char>         <num>         <num>       <num>
+1:      P       mc  1.336035e-02  1.119352e-02 0.015765248
+2:      U       mc  9.025873e-03  7.559180e-03 0.010363423
+3:      P      hmc  2.009127e-03  1.673395e-03 0.002300459
+4:      U      hmc  4.638014e-02  4.224823e-02 0.051322210
+5:      P    total  3.848960e-02  3.453406e-02 0.042729686
+6:      U    total  5.345010e-03  4.371748e-03 0.006842174
+7:      P fraction -7.333684e-06 -5.219349e-05 0.000110653
+8:      U fraction  3.367699e-02  3.069281e-02 0.037194644
+Saved library, age and split comparisons in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34k2_independent_libraries.R"
+	User time (seconds): 21.89
+	System time (seconds): 1.51
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1323160
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 664540
+	Voluntary context switches: 1825
+	Involuntary context switches: 77
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:12:51 UTC 2026

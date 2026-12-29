@@ -1,0 +1,121 @@
+Sat Dec 26 09:45:09 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/home/ubuntu/miniconda3/envs/R_pg/bin:/home/ubuntu/miniconda3/envs/R_pg/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 30_loops/section_30f_anchor_states.R
+d25c23fecad1aadb0e85be5654aade64d4d7d2a119cb02e4807b873e3cd1b52e  30_loops/section_30f_anchor_states.R
+R version 4.4.1 (2024-06-14)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_pg/lib/libopenblasp-r0.3.33.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.1
+Warning messages:
+1: package ‘GenomicRanges’ was built under R version 4.4.2 
+2: package ‘BiocGenerics’ was built under R version 4.4.2 
+3: package ‘S4Vectors’ was built under R version 4.4.2 
+4: package ‘IRanges’ was built under R version 4.4.2 
+5: package ‘GenomeInfoDb’ was built under R version 4.4.2 
+6: package ‘GenomicFeatures’ was built under R version 4.4.2 
+7: package ‘AnnotationDbi’ was built under R version 4.4.2 
+8: package ‘Biobase’ was built under R version 4.4.2 
+9: package ‘data.table’ was built under R version 4.4.3 
+    chrom     start       end
+   <char>     <int>     <int>
+1:   chr8 110885000 110890000
+2:   chr8 110165000 110170000
+3:   chr8 126025000 126030000
+4:   chr8 122610000 122615000
+5:   chr8  13550000  13555000
+6:   chr8  84425000  84430000
+  66 genes were dropped because they have exons located on both strands
+  of the same reference sequence or on more than one reference sequence,
+  so cannot be represented by a single genomic range.
+  Use 'single.strand.genes.only=FALSE' to get all the genes in a
+  GRangesList object, or use suppressMessages() to suppress this message.
+    chrom     start       end     ac    me3  k4me3     ub   ctcf  k4me1  joint
+   <char>     <int>     <int> <lgcl> <lgcl> <lgcl> <lgcl> <lgcl> <lgcl> <lgcl>
+1:   chr2 103560000 103565000  FALSE   TRUE   TRUE   TRUE   TRUE   TRUE  FALSE
+   distance              type    before_revision
+      <int>            <char>             <char>
+1:     1309 Bivalent_Promoter Repressed_Promoter
+                    
+                     Active_Enhancer Active_Promoter Bivalent_Promoter
+  Active_Enhancer              11192               0                 0
+  Active_Promoter                  0           12888                 0
+  Bivalent_Promoter                0               0               743
+  CTCF_Site                        0               0                 0
+  Other                            1               0                 0
+  Poised_Enhancer                  0               0                 0
+  Polycomb                         0               0                 0
+  Repressed_Promoter               0               0                 0
+                    
+                     CTCF_Site Other Poised_Enhancer Polycomb
+  Active_Enhancer            0     0               2        0
+  Active_Promoter            0     0               0        0
+  Bivalent_Promoter          0     0               0        0
+  CTCF_Site              14256     0               1        0
+  Other                      0  8055               0        0
+  Poised_Enhancer            0     0           15719        0
+  Polycomb                   0     0               0     3277
+  Repressed_Promoter         0     0               0        0
+                    
+                     Repressed_Promoter
+  Active_Enhancer                     0
+  Active_Promoter                     0
+  Bivalent_Promoter                   0
+  CTCF_Site                           0
+  Other                               0
+  Poised_Enhancer                     0
+  Polycomb                            0
+  Repressed_Promoter               1645
+Warning message:
+In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr4_GL456216_random, chr4_JH584293_random, chr4_JH584294_random, chrY
+  - in 'y': chrUn_GL456239
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+      age intervals type_changes ac_changes ctcf_changes definition_changes
+   <char>     <int>        <int>      <int>        <int>              <int>
+1:  adult     67779            4          2            2                773
+2:    P13     68139            8          2            0               1617
+Saved distinct anchors with all mark flags and labels in 30_loops/tables 
+	Command being timed: "Rscript 30_loops/section_30f_anchor_states.R"
+	User time (seconds): 18.68
+	System time (seconds): 0.76
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 913900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 172
+	Minor (reclaiming a frame) page faults: 247713
+	Voluntary context switches: 642
+	Involuntary context switches: 104
+	Swaps: 0
+	File system inputs: 92208
+	File system outputs: 38200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 09:45:29 UTC 2026

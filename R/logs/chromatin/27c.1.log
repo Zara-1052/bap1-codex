@@ -1,0 +1,91 @@
+Sat Dec 26 13:27:57 UTC 2026
+Rscript 27_esc/section_27c_mapper_comparison.R
+pilot first and last IDs 1004 6003 
+pilot_second first and last IDs 679351 684470 
+pilot hard_Bowtie1_whole /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   5000   1484        166      3350             0
+    spot proper unmapped    mq    nm    ch      left  span forward
+   <int> <lgcl>    <int> <int> <int> <int>     <int> <int>   <int>
+1:  1004   TRUE        0   255     0     5  45897381   163       1
+2:  1005   TRUE        0   255     0    11 110289819   371       0
+3:  1007   TRUE        0   255     0     7 124482984   326       1
+4:  1008   TRUE        0   255     1    17  85965409   858       0
+   disagree_tlen                                locus
+          <lgcl>                               <char>
+1:         FALSE    chr5|45897381|45897494|FALSE|TRUE
+2:         FALSE chr11|110290140|110289819|TRUE|FALSE
+3:         FALSE  chr7|124482984|124483260|FALSE|TRUE
+4:         FALSE   chr17|85966217|85965409|TRUE|FALSE
+   proper unmapped     n
+   <lgcl>    <int> <int>
+1:   TRUE        0  1484
+2:  FALSE        2   166
+pilot hard_Bowtie2_whole /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 1 --very-sensitive -I 10 -X 1000 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 mate1.fq -2 mate2.fq 
+pilot hard_Bowtie1_part0 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 0 -u 2000 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   2000    589         73      1338             0
+pilot hard_Bowtie1_part2000 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 2000 -u 3000 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   3000    895         93      2012             0
+pilot full_Bowtie1_whole /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 0 -u 5000 /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot/mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   5000   3418        790       792             0
+pilot full_Bowtie2_whole /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 1 --very-sensitive -I 10 -X 1000 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot/mate2.fq 
+pilot full_Bowtie1_part0 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 0 -u 1867 /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot/mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   1867   1306        275       286             0
+pilot full_Bowtie1_part1867 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 1867 -u 3133 /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot/mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   3133   2112        515       506             0
+pilot fly_Bowtie1_whole /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 /data2/codex/work/retained/polycomb/conway/dm6 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   5000     70         28      4902             0
+pilot fly_Bowtie2_whole /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 1 --very-sensitive -I 10 -X 1000 --seed 1 -x /data2/codex/work/retained/polycomb/conway/dm6 -1 mate1.fq -2 mate2.fq 
+pilot fly_Bowtie1_part0 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 0 -u 2000 /data2/codex/work/retained/polycomb/conway/dm6 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   2000     27         10      1963             0
+pilot fly_Bowtie1_part2000 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 2000 -u 3000 /data2/codex/work/retained/polycomb/conway/dm6 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   3000     43         18      2939             0
+pilot_second hard_Bowtie1_whole /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   5000   1443        142      3415             0
+pilot_second hard_Bowtie2_whole /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 1 --very-sensitive -I 10 -X 1000 --seed 1 -x /home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10 -1 mate1.fq -2 mate2.fq 
+pilot_second full_Bowtie1_whole /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 0 -u 5000 /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   5000   3628        852       520             0
+pilot_second full_Bowtie2_whole /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 1 --very-sensitive -I 10 -X 1000 --seed 1 -x /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate2.fq 
+pilot_second full_Bowtie1_part0 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 0 -u 1867 /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   1867   1363        296       208             0
+pilot_second full_Bowtie1_part1867 /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 -s 1867 -u 3133 /data2/codex/work/reference_data/mm10_full/mm10 -1 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate1.fq -2 /data2/codex/work/scratch/polycomb/conway/pilot_second/mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   3133   2265        556       312             0
+pilot_second fly_Bowtie1_whole /data2/codex/work/retained/polycomb/conway/tools/bowtie-align-s --chunkmbs 1024 -m 1 --best -S --no-unal -q -I 10 -X 1000 -p 1 --seed 1 /data2/codex/work/retained/polycomb/conway/dm6 -1 mate1.fq -2 mate2.fq 
+   number mapped suppressed unaligned disagree_tlen
+    <int>  <int>      <int>     <int>         <int>
+1:   5000      8          2      4990             0
+pilot_second fly_Bowtie2_whole /data2/codex/work/environments/mariner_env/bin/bowtie2 -p 1 --very-sensitive -I 10 -X 1000 --seed 1 -x /data2/codex/work/retained/polycomb/conway/dm6 -1 mate1.fq -2 mate2.fq 
+           run species    v1 v2_HQ shared_HQ same_alignment_HQ
+        <char>  <char> <int> <int>     <int>             <int>
+1: SRR13204623   mouse  1484  1570      1469              1469
+2: SRR13204623     fly    70    75        70                70
+3: SRR14552224   mouse  1443  1528      1427              1426
+4: SRR14552224     fly     8     8         8                 8
+Saved two independent mapper checks in 27_esc/tables/probe 
+Sat Dec 26 13:29:37 UTC 2026
+status=0

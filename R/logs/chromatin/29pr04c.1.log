@@ -1,0 +1,57 @@
+Tue Dec 29 01:08:04 UTC 2026
+Rscript 29_protocol/section_29pr04c_sample_boundaries.R
+    stage condition registered mapped age_test
+   <char>    <char>      <int>  <int>    <int>
+1:  adult      ctrl          4      4        4
+2:  adult       mut          4      4        4
+3:    P12      ctrl          4      3        2
+4:    P12       mut          4      2        2
+     accession   rep     mark aligned_on_both counterpart
+        <char> <int>   <char>          <lgcl>      <lgcl>
+1: SRR26115384     1    input            TRUE        TRUE
+2: SRR26115387     1 H3K36me3            TRUE        TRUE
+3: SRR26115383     2    input            TRUE       FALSE
+4: SRR26115386     2 H3K36me3           FALSE       FALSE
+5: SRR26115382     3    input           FALSE       FALSE
+6: SRR26115385     3 H3K36me3           FALSE       FALSE
+   planned        last mapped missing usable_in_ev paired_tri branch
+     <int>      <char>  <int>   <int>        <int>      <num> <char>
+1:      13 SRR13204632     13       0           12          1     ev
+2:      14 SRR14552193     14       0           14          2     ev
+3:      29 SRR13204616     14      15           14          2  first
+4:      43 SRR14552182     14      29           14          2 rescue
+5:      49 SRR13204652     14      35           14          2     aj
+6:      61 SRR14552213     14      47           14          2    all
+   early_joint_call joint_call can_run_joint entire_branch_available
+             <lgcl>     <lgcl>        <lgcl>                  <lgcl>
+1:             TRUE      FALSE         FALSE                    TRUE
+2:             TRUE       TRUE          TRUE                    TRUE
+3:            FALSE      FALSE         FALSE                   FALSE
+4:            FALSE      FALSE         FALSE                   FALSE
+5:            FALSE      FALSE         FALSE                   FALSE
+6:            FALSE      FALSE         FALSE                   FALSE
+    step         run        gsm   cell   mark   rep  input_gsm origin planned
+   <int>      <char>     <char> <char> <char> <int>     <char> <char>   <int>
+1:     5 SRR13204631 GSM4958831 vec_wt    tri     1 GSM4958823    E14      13
+2:     6 SRR14552223 GSM5315895 vec_wt    tri     2 GSM4958823    E14      13
+3:    12 SRR13204632 GSM4958832 vec_ko    tri     1 GSM4958824    E14      13
+   observed analysis ev_tri
+     <lgcl>   <lgcl> <lgcl>
+1:     TRUE     TRUE   TRUE
+2:     TRUE    FALSE  FALSE
+3:     TRUE     TRUE   TRUE
+   version planned requested supported                                source
+     <int>   <int>    <lgcl>    <lgcl>                                <char>
+1:      14      13      TRUE     FALSE         earlier/rebuild/ev_joint.bash
+2:      14      14      TRUE      TRUE         earlier/rebuild/ev_joint.bash
+3:      15      13     FALSE     FALSE earlier/rebuild/before_source_plot.sh
+4:      15      14      TRUE      TRUE earlier/rebuild/before_source_plot.sh
+   would_stop
+       <lgcl>
+1:       TRUE
+2:      FALSE
+3:      FALSE
+4:      FALSE
+Saved read support and comparison eligibility in 29_protocol/tables/populations 
+Tue Dec 29 01:08:05 UTC 2026
+status=0

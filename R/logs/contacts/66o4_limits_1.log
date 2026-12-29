@@ -1,0 +1,75 @@
+Sat Dec 26 17:57:17 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66o4_calibration_limits.R
+7dac2bb56e1527f857c28d2f28888d04c78c1eceaf19d7c80111a38c048527d4  66_noncg/section_66o4_calibration_limits.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           model observed_diff predicted_diff relative_error
+          <char>         <num>          <num>          <num>
+1:      monotone    -0.4583099     -0.1572292    0.301080757
+2: two_densities    -0.4583099     -0.3531029    0.105206984
+3:     with_zone    -0.4583099     -0.3060615    0.152248434
+4:     chemistry    -0.4583099     -0.4495653    0.008744623
+5:     chem_ATAC    -0.4583099     -0.5848071   -0.126497145
+6:     chem_hist    -0.4583099     -0.3478379    0.110472001
+7:      chem_all    -0.4583099     -0.4044183    0.053891650
+          arm      gst     dmCG     dCAC
+       <char>    <num>    <num>    <num>
+1:  core_ctrl 3.805784 1.296815 1.168662
+2:   core_mut 3.591509 2.152308 1.650865
+3: flank_ctrl 1.941711 5.317621 4.748456
+4:  flank_mut 2.805678 6.017967 6.101007
+   exponent     n min_prediction   best_error n_near minimum_multiplier
+      <num> <int>          <num>        <num>  <int>              <num>
+1:      1.0  9016    -0.05980918 0.5548154019      0                 NA
+2:      1.5  9016    -0.18869420 0.4259303784      0                 NA
+3:      2.0  9016    -0.35606992 0.2585546653      0                 NA
+4:      3.0  9016    -0.72844706 0.0004283534     40           3.633155
+5:      4.0  9016    -1.09985818 0.0006261989     95           2.738357
+6:      6.0  9016    -1.73899811 0.0007605884     82           2.284410
+7:      8.0  9016    -2.30104850 0.0003019511     76           2.135024
+Saved 63112 mean-density cases and both forecast comparisons in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66o4_calibration_limits.R"
+	User time (seconds): 4.33
+	System time (seconds): 0.51
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 382700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 279764
+	Voluntary context switches: 1910
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:57:21 UTC 2026

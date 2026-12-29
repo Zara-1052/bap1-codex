@@ -1,0 +1,697 @@
+Tue Dec 29 00:14:52 UTC 2026
+Rscript verification/external/check_68nm0508.R
+03454bf173ac9c4295b286cac0ca37cd22228e7f9cf853dd9d2b85cfa63cf2db  verification/external/check_68nm0508.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+core_slopes.tsv.gz value crossings 49 
+          group  version kind                          sample model predictor
+64595  P20_high  primary dyad                 CBM3_minus_CBM2 level      mean
+63441  P20_high  primary dyad                   adult_control level      mean
+64363  P20_high  primary dyad adult_control_minus_P12_control level      mean
+136477  P20_low positive dyad                 CBM3_minus_CBM2 level      mean
+69333   P20_low  primary dyad adult_control_minus_P12_control level      mean
+4105        all  primary dyad                    adult_mutant level      mean
+           outcome       current     reference
+64595  composition -1.716833e-17  2.139636e-18
+63441  composition -9.291569e-18  2.193074e-18
+64363  composition -7.099905e-19  3.693477e-18
+136477 composition  5.042901e-19 -9.761301e-19
+69333  composition -4.820643e-18  2.647958e-19
+4105   composition -2.693553e-18  7.191109e-19
+core_slopes.tsv.gz lo crossings 29 
+         group  version kind          sample model predictor     outcome
+68107  P20_low  primary dyad      P12_mutant level      mean composition
+13133     gain  primary dyad     P12_control level      mean composition
+125495 gain_ac positive dyad            CBM3 level      mean composition
+126229 gain_ac positive dyad CBM3_minus_CBM2 level      mean composition
+126027 gain_ac positive dyad            mice level      mean composition
+35703  gain_ac  primary dyad            CBM3 level      mean composition
+             current     reference
+68107  -7.556939e-18  8.064978e-19
+13133  -3.834204e-18  7.283201e-18
+125495  2.567984e-17 -4.059543e-17
+126229  1.518862e-17 -3.894443e-17
+126027  3.428479e-18 -2.992455e-17
+35703   2.620757e-17 -2.438062e-17
+core_slopes.tsv.gz hi crossings 4 
+             group version kind                           sample model
+14727         gain primary dyad adult_mutant_minus_adult_control level
+34671 gain_ac_loss primary dyad         mice_minus_adult_control level
+19633         loss primary dyad  adult_control_minus_P12_control level
+9757        stable primary dyad adult_mutant_minus_adult_control level
+      predictor     outcome       current     reference
+14727      mean composition -9.163540e-18  1.246166e-17
+34671      mean composition  3.670901e-17 -4.878469e-18
+19633      mean composition -2.748747e-17  1.668629e-17
+9757       mean composition  5.293139e-20 -9.285615e-18
+core_slopes.tsv.gz split_lo crossings 60 
+          group  version kind                          sample model predictor
+64595  P20_high  primary dyad                 CBM3_minus_CBM2 level      mean
+63441  P20_high  primary dyad                   adult_control level      mean
+64363  P20_high  primary dyad adult_control_minus_P12_control level      mean
+136477  P20_low positive dyad                 CBM3_minus_CBM2 level      mean
+69333   P20_low  primary dyad adult_control_minus_P12_control level      mean
+4105        all  primary dyad                    adult_mutant level      mean
+           outcome       current     reference
+64595  composition -1.716833e-17  2.139636e-18
+63441  composition -9.291569e-18  2.193074e-18
+64363  composition -7.099905e-19  3.693477e-18
+136477 composition  5.042901e-19 -9.761301e-19
+69333  composition -4.820643e-18  2.647958e-19
+4105   composition -2.693553e-18  7.191109e-19
+core_slopes.tsv.gz split_hi crossings 46 
+          group  version kind                          sample model predictor
+64595  P20_high  primary dyad                 CBM3_minus_CBM2 level      mean
+63441  P20_high  primary dyad                   adult_control level      mean
+64363  P20_high  primary dyad adult_control_minus_P12_control level      mean
+136477  P20_low positive dyad                 CBM3_minus_CBM2 level      mean
+69333   P20_low  primary dyad adult_control_minus_P12_control level      mean
+4105        all  primary dyad                    adult_mutant level      mean
+           outcome       current     reference
+64595  composition -1.716833e-17  2.139636e-18
+63441  composition -9.291569e-18  2.193074e-18
+64363  composition -7.099905e-19  3.693477e-18
+136477 composition  5.042901e-19 -9.761301e-19
+69333  composition -4.820643e-18  2.647958e-19
+4105   composition -2.693553e-18  7.191109e-19
+core_differences.tsv.gz value crossings 28 
+                             group  version kind      sample model predictor
+11129       P20_high_minus_P20_low positive dyad        CBM3 level      mean
+5641        P20_high_minus_P20_low  primary dyad  P12_mutant level      mean
+3129    gain_ac_loss_minus_gain_ac  primary dyad        CBM2 level      mean
+3297    gain_ac_loss_minus_gain_ac  primary dyad P12_control level      mean
+9785  gain_both_minus_gain_neither positive dyad        CBM3 level      mean
+2537  gain_both_minus_gain_neither  primary dyad P12_control level      mean
+          outcome       current     reference
+11129 composition -7.262407e-19  2.218199e-17
+5641  composition  6.784385e-19 -4.867131e-18
+3129  composition  1.392092e-17 -1.095069e-17
+3297  composition  1.648166e-18 -6.467526e-18
+9785  composition -9.512906e-18  4.597728e-17
+2537  composition -2.044691e-17  4.970658e-18
+core_differences.tsv.gz lo crossings 12 
+                       group  version kind       sample model predictor
+11129 P20_high_minus_P20_low positive dyad         CBM3 level      mean
+11241 P20_high_minus_P20_low positive dyad         mice level      mean
+5513  P20_high_minus_P20_low  primary dyad         CBM3 level      mean
+5873  P20_high_minus_P20_low  primary dyad         mice level      mean
+8777       gain_minus_stable positive dyad         CBM3 level      mean
+449        gain_minus_stable  primary dyad adult_mutant level      mean
+          outcome       current     reference
+11129 composition -2.813803e-17  1.733522e-18
+11241 composition -3.240685e-19  1.154233e-17
+5513  composition -2.109484e-17  9.770429e-19
+5873  composition -4.511469e-18  7.146807e-18
+8777  composition  3.659036e-18 -2.398045e-17
+449   composition -1.679346e-17  1.501849e-17
+core_differences.tsv.gz hi crossings 7 
+                                group  version kind
+5577           P20_high_minus_P20_low  primary dyad
+257                 gain_minus_stable  primary dyad
+681                 gain_minus_stable  primary dyad
+745                 gain_minus_stable  primary dyad
+10681 loss_ac_loss_minus_gain_ac_loss positive dyad
+9337                  loss_minus_gain positive dyad
+                                sample model predictor     outcome
+5577                       P12_control level      mean composition
+257                        P12_control level      mean composition
+681   adult_mutant_minus_adult_control level      mean composition
+745           mice_minus_adult_control level      mean composition
+10681                             CBM3 level      mean composition
+9337                              CBM3 level      mean composition
+            current     reference
+5577  -3.061303e-18  2.303262e-18
+257    3.431854e-19 -1.469179e-19
+681   -2.461645e-18  2.390071e-17
+745    9.278662e-18 -4.711199e-18
+10681 -1.031305e-18  1.109500e-16
+9337  -1.303326e-18  7.607491e-17
+core_differences.tsv.gz split_lo crossings 30 
+                           group  version kind                          sample
+11129     P20_high_minus_P20_low positive dyad                            CBM3
+5641      P20_high_minus_P20_low  primary dyad                      P12_mutant
+10121 gain_ac_loss_minus_gain_ac positive dyad                            CBM3
+10233 gain_ac_loss_minus_gain_ac positive dyad                            mice
+3233  gain_ac_loss_minus_gain_ac  primary dyad                            CBM3
+3657  gain_ac_loss_minus_gain_ac  primary dyad adult_control_minus_P12_control
+      model predictor     outcome       current     reference
+11129 level      mean composition -7.262407e-19  2.218199e-17
+5641  level      mean composition  6.784385e-19 -4.867131e-18
+10121 level      mean composition -1.075929e-17  2.536818e-18
+10233 level      mean composition  2.138803e-17 -9.226843e-19
+3233  level      mean composition -1.719546e-17  1.593914e-19
+3657  level      mean composition -4.677948e-17  1.743147e-19
+core_differences.tsv.gz split_hi crossings 24 
+                             group  version kind                   sample model
+11129       P20_high_minus_P20_low positive dyad                     CBM3 level
+5641        P20_high_minus_P20_low  primary dyad               P12_mutant level
+3129    gain_ac_loss_minus_gain_ac  primary dyad                     CBM2 level
+3361    gain_ac_loss_minus_gain_ac  primary dyad               P12_mutant level
+3785    gain_ac_loss_minus_gain_ac  primary dyad mice_minus_adult_control level
+2729  gain_both_minus_gain_neither  primary dyad             adult_mutant level
+      predictor     outcome       current     reference
+11129      mean composition -7.262407e-19  2.218199e-17
+5641       mean composition  6.784385e-19 -4.867131e-18
+3129       mean composition  1.068166e-16 -2.347564e-18
+3361       mean composition  8.278211e-19 -2.572159e-18
+3785       mean composition  1.286226e-16 -4.970120e-18
+2729       mean composition -5.364211e-17  1.844994e-19
+laboratory_slopes.tsv.gz value crossings 15 
+             group  version kind                           sample model
+1329           all lab_full dyad adult_mutant_minus_adult_control level
+14277          all  visible dyad                    adult_control level
+14581          all  visible dyad                     adult_mutant level
+14769          all  visible dyad adult_mutant_minus_adult_control level
+4017          gain lab_full dyad adult_mutant_minus_adult_control level
+9393  gain_ac_loss lab_full dyad adult_mutant_minus_adult_control level
+      predictor     outcome       current     reference
+1329       mean composition -2.695474e-18  1.467299e-19
+14277      mean composition -2.511102e-18  5.094173e-19
+14581      mean composition -1.163069e-19  1.456654e-19
+14769      mean composition  2.394795e-18 -3.637519e-19
+4017       mean composition -4.679397e-17  2.274809e-18
+9393       mean composition  6.200951e-18 -3.009632e-18
+laboratory_slopes.tsv.gz lo crossings 15 
+        group  version kind      sample model predictor     outcome
+229       all lab_full dyad P12_control level      mean composition
+13669     all  visible dyad P12_control level      mean composition
+13973     all  visible dyad  P12_mutant level      mean composition
+9941  gain_ac lab_full dyad  P12_mutant level      mean composition
+23077 gain_ac  visible dyad P12_control level      mean composition
+23381 gain_ac  visible dyad  P12_mutant level      mean composition
+            current     reference
+229   -3.802789e-19  1.112131e-18
+13669 -9.253694e-19  1.249550e-18
+13973 -1.231947e-18  1.159057e-18
+9941   5.863308e-18 -8.123356e-18
+23077 -1.008620e-17  3.755355e-18
+23381 -1.596197e-17  1.776230e-18
+laboratory_slopes.tsv.gz hi crossings 7 
+             group  version kind                           sample model
+1141           all lab_full dyad                     adult_mutant level
+4017          gain lab_full dyad adult_mutant_minus_adult_control level
+17457         gain  visible dyad adult_mutant_minus_adult_control level
+19045    gain_both  visible dyad                      P12_control level
+8049  gain_neither lab_full dyad adult_mutant_minus_adult_control level
+21489 gain_neither  visible dyad adult_mutant_minus_adult_control level
+      predictor     outcome       current    reference
+1141       mean composition -1.325019e-18 1.764810e-18
+4017       mean composition -2.799293e-17 2.238886e-17
+17457      mean composition -2.397401e-17 8.381763e-18
+19045      mean composition -3.319535e-18 3.105142e-17
+8049       mean composition -1.013698e-17 1.958887e-17
+21489      mean composition -4.170010e-18 1.528602e-17
+laboratory_slopes.tsv.gz split_lo crossings 27 
+             group  version kind                           sample model
+1329           all lab_full dyad adult_mutant_minus_adult_control level
+14277          all  visible dyad                    adult_control level
+14581          all  visible dyad                     adult_mutant level
+14769          all  visible dyad adult_mutant_minus_adult_control level
+9941       gain_ac lab_full dyad                       P12_mutant level
+8293  gain_ac_loss lab_full dyad                      P12_control level
+      predictor     outcome       current     reference
+1329       mean composition -2.695474e-18  1.467299e-19
+14277      mean composition -2.511102e-18  5.094173e-19
+14581      mean composition -1.163069e-19  1.456654e-19
+14769      mean composition  2.394795e-18 -3.637519e-19
+9941       mean composition  2.128654e-17 -1.399428e-17
+8293       mean composition -2.407604e-17  2.377800e-18
+laboratory_slopes.tsv.gz split_hi crossings 17 
+      group  version kind                           sample model predictor
+1329    all lab_full dyad adult_mutant_minus_adult_control level      mean
+14277   all  visible dyad                    adult_control level      mean
+14581   all  visible dyad                     adult_mutant level      mean
+14769   all  visible dyad adult_mutant_minus_adult_control level      mean
+4017   gain lab_full dyad adult_mutant_minus_adult_control level      mean
+17457  gain  visible dyad adult_mutant_minus_adult_control level      mean
+          outcome       current     reference
+1329  composition -2.695474e-18  1.467299e-19
+14277 composition -2.511102e-18  5.094173e-19
+14581 composition -1.163069e-19  1.456654e-19
+14769 composition  2.394795e-18 -3.637519e-19
+4017  composition -2.430125e-17  1.393566e-17
+17457 composition -1.232379e-17  1.822209e-17
+laboratory_differences.tsv.gz value crossings 11 
+                            group  version kind
+1649   gain_ac_loss_minus_gain_ac lab_full dyad
+4273   gain_ac_loss_minus_gain_ac  visible dyad
+4337   gain_ac_loss_minus_gain_ac  visible dyad
+1521 gain_both_minus_gain_neither lab_full dyad
+4145 gain_both_minus_gain_neither  visible dyad
+369             gain_minus_stable lab_full dyad
+                               sample model predictor     outcome       current
+1649                       P12_mutant level      mean composition -2.387053e-17
+4273                      P12_control level      mean composition  2.831427e-18
+4337                       P12_mutant level      mean composition  7.892291e-19
+1521 adult_mutant_minus_adult_control level      mean composition  2.540641e-17
+4145  adult_control_minus_P12_control level      mean composition  2.706254e-17
+369  adult_mutant_minus_adult_control level      mean composition -3.152831e-17
+         reference
+1649  1.259934e-18
+4273 -9.564842e-18
+4337 -6.224360e-18
+1521 -1.885623e-17
+4145 -1.153719e-17
+369   2.009487e-17
+laboratory_differences.tsv.gz lo crossings 8 
+                               group  version kind
+1777      gain_ac_loss_minus_gain_ac lab_full dyad
+2929               gain_minus_stable  visible dyad
+2161 loss_ac_loss_minus_gain_ac_loss lab_full dyad
+625                  loss_minus_gain lab_full dyad
+1137                 loss_minus_gain lab_full dyad
+3825                 loss_minus_gain  visible dyad
+                               sample model predictor     outcome       current
+1777                     adult_mutant level      mean composition  1.568067e-17
+2929                     adult_mutant level      mean composition -3.714922e-18
+2161                       P12_mutant level      mean composition -1.341653e-17
+625                        P12_mutant level      mean composition -1.525297e-17
+1137 adult_mutant_minus_adult_control level      mean composition  2.231373e-17
+3825 adult_mutant_minus_adult_control level      mean composition  2.270932e-17
+         reference
+1777 -3.031740e-17
+2929  1.126647e-17
+2161  4.317971e-18
+625   1.168215e-17
+1137 -8.229699e-17
+3825 -6.778425e-17
+laboratory_differences.tsv.gz hi crossings 12 
+                            group  version kind
+1201 gain_both_minus_gain_neither lab_full dyad
+1393 gain_both_minus_gain_neither lab_full dyad
+3889 gain_both_minus_gain_neither  visible dyad
+49              gain_minus_stable lab_full dyad
+369             gain_minus_stable lab_full dyad
+2737            gain_minus_stable  visible dyad
+                               sample model predictor     outcome       current
+1201                      P12_control level      mean composition -5.554652e-18
+1393                     adult_mutant level      mean composition  4.987283e-17
+3889                      P12_control level      mean composition -1.138477e-17
+49                        P12_control level      mean composition -3.785657e-18
+369  adult_mutant_minus_adult_control level      mean composition -1.086562e-17
+2737                      P12_control level      mean composition  1.245431e-18
+         reference
+1201  1.739533e-17
+1393 -1.001465e-17
+3889  1.609285e-17
+49    1.572729e-18
+369   4.194052e-17
+2737 -5.373883e-19
+laboratory_differences.tsv.gz split_lo crossings 15 
+                               group  version kind
+1777      gain_ac_loss_minus_gain_ac lab_full dyad
+369                gain_minus_stable lab_full dyad
+3057               gain_minus_stable  visible dyad
+2033 loss_ac_loss_minus_gain_ac_loss lab_full dyad
+4721 loss_ac_loss_minus_gain_ac_loss  visible dyad
+4849 loss_ac_loss_minus_gain_ac_loss  visible dyad
+                               sample model predictor     outcome       current
+1777                     adult_mutant level      mean composition  5.066464e-17
+369  adult_mutant_minus_adult_control level      mean composition -4.884534e-17
+3057 adult_mutant_minus_adult_control level      mean composition -6.185811e-17
+2033                      P12_control level      mean composition -6.829749e-17
+4721                      P12_control level      mean composition -3.892798e-17
+4849                       P12_mutant level      mean composition -1.278157e-17
+         reference
+1777 -1.358946e-18
+369   1.861358e-17
+3057  2.172440e-18
+2033  4.354265e-19
+4721  2.990466e-18
+4849  3.606428e-18
+laboratory_differences.tsv.gz split_hi crossings 17 
+                            group  version kind       sample model predictor
+1649   gain_ac_loss_minus_gain_ac lab_full dyad   P12_mutant level      mean
+4273   gain_ac_loss_minus_gain_ac  visible dyad  P12_control level      mean
+1201 gain_both_minus_gain_neither lab_full dyad  P12_control level      mean
+1265 gain_both_minus_gain_neither lab_full dyad   P12_mutant level      mean
+1393 gain_both_minus_gain_neither lab_full dyad adult_mutant level      mean
+3889 gain_both_minus_gain_neither  visible dyad  P12_control level      mean
+         outcome       current     reference
+1649 composition -1.656336e-17  1.356593e-17
+4273 composition  2.219582e-17 -2.437939e-18
+1201 composition -1.430332e-17  2.628827e-17
+1265 composition  1.573653e-17 -7.285430e-18
+1393 composition  3.135087e-17 -2.037110e-17
+3889 composition -9.243277e-18  2.192442e-17
+support_slopes.tsv.gz value crossings 26 
+           group      version kind          sample model predictor     outcome
+22305        all        min10 dyad CBM3_minus_CBM2 level      mean composition
+68548       gain full_context dyad CBM3_minus_CBM2 level      mean composition
+110016      gain     lower_gc dyad CBM3_minus_CBM2 level      mean composition
+25477       gain        min10 dyad CBM3_minus_CBM2 level      mean composition
+46569       gain         mod5 dyad CBM3_minus_CBM2 level      mean composition
+71720  gain_both full_context dyad CBM3_minus_CBM2 level      mean composition
+             current     reference
+22305   5.217953e-18 -1.631036e-18
+68548   1.241842e-17 -8.571242e-18
+110016  1.427773e-17 -3.503613e-18
+25477  -1.543795e-17  1.502627e-18
+46569   8.923402e-20 -4.599344e-18
+71720   5.491345e-18 -1.855934e-17
+support_slopes.tsv.gz lo crossings 17 
+             group      version kind sample model predictor     outcome
+67890         gain full_context dyad   CBM3 level      mean composition
+24325         gain        min10 dyad   CBM2 level      mean composition
+45835         gain         mod5 dyad   CBM3 level      mean composition
+72648 gain_ac_loss full_context dyad   CBM3 level      mean composition
+73142 gain_ac_loss full_context dyad   mice level      mean composition
+93382 gain_ac_loss    full_tile dyad   CBM3 level      mean composition
+           current     reference
+67890 1.748603e-17 -2.955153e-18
+24325 1.298308e-17 -5.117241e-18
+45835 2.447788e-17 -2.706986e-18
+72648 2.213885e-17 -1.950913e-17
+73142 1.337339e-17 -6.672460e-18
+93382 1.069237e-17 -5.066659e-17
+support_slopes.tsv.gz hi crossings 3 
+        group      version kind          sample model predictor     outcome
+65376     all full_context dyad CBM3_minus_CBM2 level      mean composition
+106844    all     lower_gc dyad CBM3_minus_CBM2 level      mean composition
+23891  stable        min10 dyad CBM3_minus_CBM2 level      mean composition
+             current     reference
+65376   3.339125e-18 -9.432474e-19
+106844 -1.941419e-18  6.003809e-19
+23891  -1.229264e-18  2.906460e-18
+support_slopes.tsv.gz split_lo crossings 44 
+              group      version kind          sample model predictor
+22305           all        min10 dyad CBM3_minus_CBM2 level      mean
+89282          gain    full_tile dyad CBM3_minus_CBM2 level      mean
+110016         gain     lower_gc dyad CBM3_minus_CBM2 level      mean
+72154  gain_ac_loss full_context dyad            CBM2 level      mean
+92888  gain_ac_loss    full_tile dyad            CBM2 level      mean
+113622 gain_ac_loss     lower_gc dyad            CBM2 level      mean
+           outcome       current     reference
+22305  composition  5.217953e-18 -1.631036e-18
+89282  composition -5.941414e-18  4.486209e-18
+110016 composition  2.490292e-18 -5.489239e-18
+72154  composition -4.908565e-18  1.924466e-17
+92888  composition  3.442679e-17 -2.089071e-19
+113622 composition -4.500474e-17  1.500351e-19
+support_slopes.tsv.gz split_hi crossings 23 
+             group      version kind          sample model predictor
+22305          all        min10 dyad CBM3_minus_CBM2 level      mean
+68548         gain full_context dyad CBM3_minus_CBM2 level      mean
+46569         gain         mod5 dyad CBM3_minus_CBM2 level      mean
+30235 gain_ac_loss        min10 dyad CBM3_minus_CBM2 level      mean
+91302    gain_both    full_tile dyad            CBM2 level      mean
+92454    gain_both    full_tile dyad CBM3_minus_CBM2 level      mean
+          outcome       current     reference
+22305 composition  5.217953e-18 -1.631036e-18
+68548 composition  2.655791e-17 -5.141181e-18
+46569 composition  1.717496e-17 -8.131548e-19
+30235 composition -1.381435e-17  2.140967e-17
+91302 composition  1.042258e-16 -1.504652e-17
+92454 composition -3.783336e-17  9.574619e-17
+support_differences.tsv.gz value crossings 33 
+                  group      version kind sample model predictor     outcome
+7769  gain_minus_stable full_context dyad   CBM2 level      mean composition
+7873  gain_minus_stable full_context dyad   CBM3 level      mean composition
+7977  gain_minus_stable full_context dyad   mice level      mean composition
+12761 gain_minus_stable     lower_gc dyad   CBM2 level      mean composition
+12865 gain_minus_stable     lower_gc dyad   CBM3 level      mean composition
+12969 gain_minus_stable     lower_gc dyad   mice level      mean composition
+           current     reference
+7769  2.045173e-18 -3.059887e-19
+7873  1.541033e-17 -6.298971e-18
+7977  8.727753e-18 -3.302480e-18
+12761 3.271999e-18 -1.578089e-18
+12865 2.048645e-17 -3.693577e-18
+12969 1.187922e-17 -2.635833e-18
+support_differences.tsv.gz hi crossings 3 
+                  group   version kind sample model predictor     outcome
+10889   loss_minus_gain full_tile dyad   CBM3 level      mean composition
+10785 loss_minus_stable full_tile dyad   CBM3 level      mean composition
+3313  loss_minus_stable     min10 dyad   mice level      mean composition
+            current     reference
+10889 -2.371571e-17  6.427966e-17
+10785 -2.502726e-17  5.307159e-17
+3313   2.492894e-17 -2.414286e-18
+support_differences.tsv.gz split_lo crossings 15 
+                  group      version kind sample model predictor     outcome
+7873  gain_minus_stable full_context dyad   CBM3 level      mean composition
+7977  gain_minus_stable full_context dyad   mice level      mean composition
+12865 gain_minus_stable     lower_gc dyad   CBM3 level      mean composition
+12969 gain_minus_stable     lower_gc dyad   mice level      mean composition
+297   gain_minus_stable         min1 dyad   mice level      mean composition
+5081  gain_minus_stable         mod5 dyad   CBM2 level      mean composition
+            current     reference
+7873   5.587197e-18 -8.992773e-18
+7977   6.820393e-18 -5.212346e-18
+12865  9.090006e-18 -6.037369e-18
+12969  7.132817e-18 -4.419731e-18
+297   -4.741041e-18  1.063514e-18
+5081   9.332793e-18 -5.274197e-18
+support_differences.tsv.gz split_hi crossings 29 
+                                group      version kind sample model predictor
+7873                gain_minus_stable full_context dyad   CBM3 level      mean
+12865               gain_minus_stable     lower_gc dyad   CBM3 level      mean
+5193                gain_minus_stable         mod5 dyad   CBM3 level      mean
+8809  loss_ac_loss_minus_gain_ac_loss full_context dyad   CBM3 level      mean
+8913  loss_ac_loss_minus_gain_ac_loss full_context dyad   mice level      mean
+13801 loss_ac_loss_minus_gain_ac_loss     lower_gc dyad   CBM3 level      mean
+          outcome       current     reference
+7873  composition  2.144017e-17 -4.113798e-18
+12865 composition  3.039779e-17 -1.477700e-18
+5193  composition  3.206652e-17 -1.559509e-19
+8809  composition -7.218542e-17  1.030834e-17
+8913  composition -1.745722e-17  9.081114e-18
+13801 composition -4.446299e-17  1.867452e-17
+specificity_slopes.tsv.gz value crossings 30 
+      group      version kind          sample model predictor     outcome
+93092   all   palindrome dyad            CBM2 level      mean composition
+93586   all   palindrome dyad            CBM3 level      mean composition
+94244   all   palindrome dyad CBM3_minus_CBM2 level      mean composition
+86314  gain    geometric dyad CBM3_minus_CBM2 level      mean composition
+4743   gain      shifted dyad CBM3_minus_CBM2 level      mean composition
+25477  gain site_weights dyad CBM3_minus_CBM2 level      mean composition
+            current     reference
+93092  2.241896e-17 -1.292660e-18
+93586 -2.138523e-17  1.220728e-17
+94244 -4.380419e-17  1.349994e-17
+86314  1.335677e-17 -3.584957e-18
+4743   1.335677e-17 -3.584957e-18
+25477  1.913026e-17 -5.187757e-18
+specificity_slopes.tsv.gz lo crossings 14 
+             group   version kind sample model predictor     outcome
+90414 gain_ac_loss geometric dyad   CBM3 level      mean composition
+90908 gain_ac_loss geometric dyad   mice level      mean composition
+49216 gain_ac_loss  no_extra dyad   CBM3 level      mean composition
+49645 gain_ac_loss  no_extra dyad   mice level      mean composition
+8843  gain_ac_loss   shifted dyad   CBM3 level      mean composition
+9337  gain_ac_loss   shifted dyad   mice level      mean composition
+           current     reference
+90414 5.816973e-17 -1.354951e-17
+90908 4.015251e-17 -9.404758e-18
+49216 5.247176e-17 -9.540307e-18
+49645 2.939860e-17 -1.074801e-17
+8843  5.816973e-17 -1.354951e-17
+9337  4.015251e-17 -9.404758e-18
+specificity_slopes.tsv.gz hi crossings 2 
+       group    version kind          sample model predictor     outcome
+47017   loss   no_extra dyad CBM3_minus_CBM2 level      mean composition
+63994 stable limit_free dyad CBM3_minus_CBM2 level      mean composition
+            current    reference
+47017 -6.859210e-19 7.181864e-17
+63994 -3.703043e-19 2.908202e-18
+specificity_slopes.tsv.gz split_lo crossings 47 
+      group    version kind          sample model predictor     outcome
+93092   all palindrome dyad            CBM2 level      mean composition
+93586   all palindrome dyad            CBM3 level      mean composition
+94244   all palindrome dyad CBM3_minus_CBM2 level      mean composition
+86314  gain  geometric dyad CBM3_minus_CBM2 level      mean composition
+96758  gain palindrome dyad            CBM3 level      mean composition
+4743   gain    shifted dyad CBM3_minus_CBM2 level      mean composition
+            current     reference
+93092  2.241896e-17 -1.292660e-18
+93586 -2.138523e-17  1.220728e-17
+94244 -4.380419e-17  1.349994e-17
+86314  2.807390e-18 -5.557699e-18
+96758 -1.991063e-17  5.702546e-18
+4743   2.807390e-18 -5.557699e-18
+specificity_slopes.tsv.gz split_hi crossings 14 
+          group      version kind          sample model predictor     outcome
+93092       all   palindrome dyad            CBM2 level      mean composition
+93586       all   palindrome dyad            CBM3 level      mean composition
+94244       all   palindrome dyad CBM3_minus_CBM2 level      mean composition
+45626      gain     no_extra dyad CBM3_minus_CBM2 level      mean composition
+28649 gain_both site_weights dyad CBM3_minus_CBM2 level      mean composition
+67166      loss   limit_free dyad CBM3_minus_CBM2 level      mean composition
+            current     reference
+93092  2.241896e-17 -1.292660e-18
+93586 -2.138523e-17  1.220728e-17
+94244 -4.380419e-17  1.349994e-17
+45626  1.454591e-17 -2.622902e-18
+28649 -3.118273e-17  1.702144e-17
+67166 -2.562925e-17  7.381041e-18
+specificity_differences.tsv.gz value crossings 46 
+                  group    version kind sample model predictor     outcome
+10073 gain_minus_stable  geometric dyad   CBM2 level      mean composition
+10177 gain_minus_stable  geometric dyad   CBM3 level      mean composition
+10281 gain_minus_stable  geometric dyad   mice level      mean composition
+7577  gain_minus_stable limit_free dyad   CBM2 level      mean composition
+7785  gain_minus_stable limit_free dyad   mice level      mean composition
+5081  gain_minus_stable   no_extra dyad   CBM2 level      mean composition
+           current     reference
+10073 2.336516e-18 -1.301710e-18
+10177 1.850162e-17 -3.519456e-18
+10281 1.041907e-17 -2.410583e-18
+7577  5.537139e-18 -2.168673e-18
+7785  1.632534e-17 -5.435806e-19
+5081  1.550700e-17 -2.344337e-18
+specificity_differences.tsv.gz lo crossings 4 
+                 group      version kind sample model predictor     outcome
+7681 gain_minus_stable   limit_free dyad   CBM3 level      mean composition
+7785 gain_minus_stable   limit_free dyad   mice level      mean composition
+2689 gain_minus_stable site_weights dyad   CBM3 level      mean composition
+2793 gain_minus_stable site_weights dyad   mice level      mean composition
+          current     reference
+7681 9.659360e-18 -1.874834e-17
+7785 1.715855e-20 -1.425481e-17
+2689 1.526187e-17 -2.475801e-17
+2793 9.674871e-18 -1.427632e-17
+specificity_differences.tsv.gz split_lo crossings 27 
+                  group    version kind sample model predictor     outcome
+10177 gain_minus_stable  geometric dyad   CBM3 level      mean composition
+10281 gain_minus_stable  geometric dyad   mice level      mean composition
+7681  gain_minus_stable limit_free dyad   CBM3 level      mean composition
+7785  gain_minus_stable limit_free dyad   mice level      mean composition
+5289  gain_minus_stable   no_extra dyad   mice level      mean composition
+193   gain_minus_stable    shifted dyad   CBM3 level      mean composition
+           current     reference
+10177 9.955252e-18 -5.857084e-18
+10281 4.693792e-18 -4.196119e-18
+7681  2.029427e-17 -7.187311e-19
+7785  1.076042e-17 -2.027835e-18
+5289  1.000019e-17 -5.906147e-18
+193   9.955252e-18 -5.857084e-18
+specificity_differences.tsv.gz split_hi crossings 32 
+                                group    version kind sample model predictor
+10177               gain_minus_stable  geometric dyad   CBM3 level      mean
+5185                gain_minus_stable   no_extra dyad   CBM3 level      mean
+5289                gain_minus_stable   no_extra dyad   mice level      mean
+193                 gain_minus_stable    shifted dyad   CBM3 level      mean
+12673               gain_minus_stable uninverted dyad   CBM3 level      mean
+11113 loss_ac_loss_minus_gain_ac_loss  geometric dyad   CBM3 level      mean
+          outcome       current     reference
+10177 composition  2.981725e-17 -1.329421e-18
+5185  composition  2.043385e-17 -3.577298e-18
+5289  composition  1.945529e-17 -3.635470e-19
+193   composition  2.981725e-17 -1.329421e-18
+12673 composition  2.882266e-17 -1.185873e-18
+11113 composition -4.148973e-17  1.868702e-17
+levels.tsv value crossings 19 
+            group version kind                           sample model predictor
+109           all primary dyad                     adult_mutant level      mean
+479          gain primary dyad                  CBM3_minus_CBM2 level      mean
+1258      gain_ac primary dyad adult_mutant_minus_adult_control level      mean
+1053 gain_ac_loss primary dyad                       P12_mutant level      mean
+799     gain_both primary dyad                  CBM3_minus_CBM2 level      mean
+725     gain_both primary dyad                      P12_control level      mean
+         outcome       current     reference
+109  composition -2.693553e-18  7.191109e-19
+479  composition  1.335677e-17 -3.584957e-18
+1258 composition -3.545653e-18  2.096868e-17
+1053 composition -9.240018e-18  1.164678e-18
+799  composition  2.184215e-17 -4.163578e-18
+725  composition -8.818415e-18  1.987681e-17
+levels.tsv lo crossings 19 
+       group version kind          sample model predictor     outcome
+405     gain primary dyad     P12_control level      mean composition
+1145 gain_ac primary dyad            CBM3 level      mean composition
+1279 gain_ac primary dyad CBM3_minus_CBM2 level      mean composition
+1242 gain_ac primary dyad            mice level      mean composition
+1184 gain_ac primary dyad        tech_3_1 level      mean composition
+1197 gain_ac primary dyad        tech_3_2 level      mean composition
+           current     reference
+405  -3.834204e-18  7.283201e-18
+1145  2.620757e-17 -2.438062e-17
+1279  5.814474e-18 -4.938139e-17
+1242  1.026008e-17 -1.129215e-17
+1184 -4.273826e-17  3.711703e-17
+1197  3.769028e-17 -8.931229e-18
+levels.tsv hi crossings 4 
+            group version kind                           sample model predictor
+458          gain primary dyad adult_mutant_minus_adult_control level      mean
+1106 gain_ac_loss primary dyad         mice_minus_adult_control level      mean
+610          loss primary dyad  adult_control_minus_P12_control level      mean
+298        stable primary dyad adult_mutant_minus_adult_control level      mean
+         outcome       current     reference
+458  composition -9.163540e-18  1.246166e-17
+1106 composition  3.670901e-17 -4.878469e-18
+610  composition -2.748747e-17  1.668629e-17
+298  composition  5.293139e-20 -9.285615e-18
+levels.tsv split_lo crossings 29 
+            group version kind                          sample model predictor
+109           all primary dyad                    adult_mutant level      mean
+479          gain primary dyad                 CBM3_minus_CBM2 level      mean
+1132      gain_ac primary dyad                            CBM2 level      mean
+1213      gain_ac primary dyad                      P12_mutant level      mean
+1250      gain_ac primary dyad adult_control_minus_P12_control level      mean
+972  gain_ac_loss primary dyad                            CBM2 level      mean
+         outcome       current     reference
+109  composition -2.693553e-18  7.191109e-19
+479  composition  2.807390e-18 -5.557699e-18
+1132 composition -1.130348e-17  9.539957e-18
+1213 composition -1.673496e-18  1.086759e-17
+1250 composition -1.168353e-17  2.717208e-17
+972  composition -4.733042e-17  5.612452e-19
+levels.tsv split_hi crossings 17 
+            group version kind                           sample model predictor
+109           all primary dyad                     adult_mutant level      mean
+458          gain primary dyad adult_mutant_minus_adult_control level      mean
+1266      gain_ac primary dyad         mice_minus_adult_control level      mean
+1053 gain_ac_loss primary dyad                       P12_mutant level      mean
+959  gain_neither primary dyad                  CBM3_minus_CBM2 level      mean
+938  gain_neither primary dyad adult_mutant_minus_adult_control level      mean
+         outcome       current     reference
+109  composition -2.693553e-18  7.191109e-19
+458  composition -2.062874e-17  1.927437e-17
+1266 composition  3.011556e-17 -1.275822e-17
+1053 composition -8.456749e-19  8.295426e-18
+959  composition  9.003645e-18 -2.253704e-17
+938  composition -2.513001e-18  1.064509e-17
+                            table changed failed
+1         core_differences.tsv.gz   69759      0
+2              core_slopes.tsv.gz  786310      0
+3                 eligibility.tsv     256      0
+4                  key_slopes.tsv     480      0
+5   laboratory_differences.tsv.gz   26880      0
+6        laboratory_slopes.tsv.gz  134400      0
+7                      levels.tsv    8000      0
+8                      paired lab   20040      0
+9       preference_comparison.tsv    2550      0
+10            reference_check.tsv       0      0
+11                 replicates.tsv   10710      0
+12         scale_contrasts.tsv.gz   13800      0
+13           sensitivities.tsv.gz   14070      0
+14 specificity_differences.tsv.gz   74880      0
+15      specificity_slopes.tsv.gz  628517      0
+16     support_differences.tsv.gz   75840      0
+17          support_slopes.tsv.gz  630035      0
+Checked 217 fields. Largest absolute difference 6.551375e-09 
+	Command being timed: "Rscript verification/external/check_68nm0508.R"
+	User time (seconds): 11.48
+	System time (seconds): 0.56
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 326024
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 142786
+	Voluntary context switches: 44
+	Involuntary context switches: 20
+	Swaps: 0
+	File system inputs: 1224
+	File system outputs: 517752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 00:15:04 UTC 2026

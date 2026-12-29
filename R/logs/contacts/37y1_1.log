@@ -1,0 +1,102 @@
+Sun Dec 27 15:56:46 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 37_nuclear/section_37y1_selected_contrasts.R
+933c680d5bb5b20040a5335c7733529ee17d2bb1a3a4ba2473a519672b666dc4  37_nuclear/section_37y1_selected_contrasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        sample     u     v observed   to_enh from_enh    total expected
+        <char> <int> <int>    <num>    <num>    <num>    <num>    <num>
+1: P13_ctrl_M1     1     2 165.6691 11911.01 7410.473 925487.7 95.37267
+   observed expected preference
+      <num>    <num>      <num>
+1: 20604.41 12700.42  0.6980772
+          test   percent percent_lo percent_hi
+        <char>     <num>      <num>      <num>
+1:       early -6.420693 -11.987706 -0.5015511
+2:       adult -6.623737 -10.238710 -2.8631766
+3: control_dev 54.469818  45.290045 64.2295907
+4:  mutant_dev 54.134657  47.602865 60.9554976
+5: interaction -0.216975  -6.049651  5.9778079
+    chrom gain_idx loss_idx gain_center loss_center
+   <char>    <int>    <int>       <int>       <int>
+1:   chr1        7       11     7000000    11000000
+    assay  match   mode column     gain     loss        diff
+   <char> <char> <char>  <int>    <num>    <num>       <num>
+1:    hmc    mid  value      0 4.775809 4.876611 -0.10080151
+2:    hmc    mid  value      1 4.795744 4.885695 -0.08995082
+3:    hmc    mid  value      2 4.759606 4.852161 -0.09255498
+4:    hmc    mid  value      3 4.767472 4.872504 -0.10503202
+                        track  difference  early mutant group
+                       <char>       <num> <lgcl> <lgcl> <int>
+1: evoC-Bap1-P12-ctrl-F-1_hmc -0.10080151   TRUE  FALSE     0
+2: evoC-Bap1-P12-ctrl-F-2_hmc -0.08995082   TRUE  FALSE     0
+3: evoC-Bap1-P12-ctrl-M-1_hmc -0.09255498   TRUE  FALSE     0
+4: evoC-Bap1-P12-ctrl-M-2_hmc -0.10503202   TRUE  FALSE     0
+    assay        test n_per_group    estimate         se       df           lo
+   <char>      <char>       <int>       <num>      <num>    <num>        <num>
+1:    hmc interaction           4 -0.70255781 0.02835770 3.972714 -0.781505139
+2:     mc interaction           4  1.04122853 0.05333565 6.541365  0.913294874
+3:     pc interaction           3  0.05172988 0.01522814 2.798521  0.001232235
+           hi n_pairs             units
+        <num>   <int>            <char>
+1: -0.6236105     213 percentage points
+2:  1.1691622     213 percentage points
+3:  0.1022275     213               PC1
+    panel genes  mass
+   <char> <int> <num>
+1:    Brd    65     1
+2:    Etv    33    -1
+     metric  units n_ctrl n_mut         ctrl        mut    estimate    n1    n0
+     <char> <char>  <int> <int>        <num>      <num>       <num> <int> <int>
+1:      enh   log2      3     3 -0.070086883 -0.1678137 -0.09772685    65    33
+2:     gene   log2      3     3  0.005502073 -0.0052683 -0.01077037    65    33
+3: enh_gene   log2      3     3 -0.075588956 -0.1625454 -0.08695647    65    33
+4:       mc points      4     4  1.461951724  3.1480673  1.68611554    65    33
+5:      hmc points      4     4 -1.075273969 -2.6709126 -1.59563862    65    33
+6:    exons   log2      7     7  0.632012069  0.3684320 -0.26358006    65    33
+7:       TE   log2      7     7  0.428216687  0.1320692 -0.29614752    65    33
+Saved individual and combined measurements in 37_nuclear/tables/review 
+	Command being timed: "Rscript 37_nuclear/section_37y1_selected_contrasts.R"
+	User time (seconds): 0.54
+	System time (seconds): 0.04
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 96556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 29361
+	Voluntary context switches: 61
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 18656
+	File system outputs: 3648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:56:47 UTC 2026

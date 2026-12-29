@@ -1,0 +1,153 @@
+Sat Dec 26 14:20:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 32_promoters/section_32j_promoter_features.R
+87fc923089404507d453bef5f9105f85aa994662e883a218584bded21024d8a8  32_promoters/section_32j_promoter_features.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       gene offset partner_bin control_activity mutant_activity first_sample
+     <char>  <int>       <num>            <num>           <num>        <num>
+ 1: Kirrel3     -9        6888         0.000000        0.000000    0.3044398
+ 2: Kirrel3     -8        6889         0.000000        0.000000    0.2558713
+ 3: Kirrel3     -7        6890         0.000000        0.000000    0.3290927
+ 4: Kirrel3     -6        6891         0.000000        0.000000    0.3470486
+ 5: Kirrel3     -5        6892         0.000000        0.000000    0.4084995
+ 6: Kirrel3     -4        6893         0.000000        0.000000    0.3900440
+ 7: Kirrel3      4        6901         1.518501        2.222957    0.4251548
+ 8: Kirrel3      5        6902         0.000000        0.000000    0.4678267
+ 9: Kirrel3      6        6903         1.728173        2.524755    0.4379859
+10: Kirrel3      7        6904         0.000000        0.000000    0.4242671
+11: Kirrel3      8        6905         0.564061        0.610715    0.4189412
+12: Kirrel3      9        6906         0.000000        0.000000    0.5243502
+      age method width variant          label audit_primary     n n_testable
+   <char> <char> <int>  <char>         <char>        <lgcl> <int>      <int>
+1:  adult     vc     3     reg adult_vc_3_reg          TRUE 10324      10324
+2:  adult     vc     3     reg adult_vc_3_reg         FALSE    85         25
+      age method width variant             label audit_primary     n n_testable
+   <char> <char> <int>  <char>            <char>        <lgcl> <int>      <int>
+1:  adult     vc     3  strict adult_vc_3_strict          TRUE 10324      10322
+2:  adult     vc     3  strict adult_vc_3_strict         FALSE    85         25
+      age method width    variant                 label audit_primary     n
+   <char> <char> <int>     <char>                <char>        <lgcl> <int>
+1:  adult     vc     3 extragenic adult_vc_3_extragenic          TRUE 10324
+2:  adult     vc     3 extragenic adult_vc_3_extragenic         FALSE    85
+   n_testable
+        <int>
+1:      10318
+2:         25
+      age method width    variant                 label audit_primary     n
+   <char> <char> <int>     <char>                <char>        <lgcl> <int>
+1:  adult     vc     3 intragenic adult_vc_3_intragenic          TRUE 10324
+2:  adult     vc     3 intragenic adult_vc_3_intragenic         FALSE    85
+   n_testable
+        <int>
+1:       3892
+2:          7
+      age method width    variant                 label audit_primary     n
+   <char> <char> <int>     <char>                <char>        <lgcl> <int>
+1:  adult     vc     3 intergenic adult_vc_3_intergenic          TRUE 10324
+2:  adult     vc     3 intergenic adult_vc_3_intergenic         FALSE    85
+   n_testable
+        <int>
+1:      10288
+2:         21
+      age method width  variant               label audit_primary     n
+   <char> <char> <int>   <char>              <char>        <lgcl> <int>
+1:  adult     vc     3 upstream adult_vc_3_upstream          TRUE 10324
+2:  adult     vc     3 upstream adult_vc_3_upstream         FALSE    85
+   n_testable
+        <int>
+1:      10221
+2:         15
+      age method width    variant                 label audit_primary     n
+   <char> <char> <int>     <char>                <char>        <lgcl> <int>
+1:  adult     vc     3 downstream adult_vc_3_downstream          TRUE 10324
+2:  adult     vc     3 downstream adult_vc_3_downstream         FALSE    85
+   n_testable
+        <int>
+1:      10121
+2:         17
+      age method width           variant                        label
+   <char> <char> <int>            <char>                       <char>
+1:  adult     vc     3 interior_distance adult_vc_3_interior_distance
+2:  adult     vc     3 interior_distance adult_vc_3_interior_distance
+   audit_primary     n n_testable
+          <lgcl> <int>      <int>
+1:          TRUE 10324      10324
+2:         FALSE    85         25
+      age method width variant          label audit_primary     n n_testable
+   <char> <char> <int>  <char>         <char>        <lgcl> <int>      <int>
+1:  adult     vc     1     reg adult_vc_1_reg          TRUE 10324      10324
+2:  adult     vc     1     reg adult_vc_1_reg         FALSE    85         25
+      age method width variant           label audit_primary     n n_testable
+   <char> <char> <int>  <char>          <char>        <lgcl> <int>      <int>
+1:  adult    raw     3     reg adult_raw_3_reg          TRUE 10324      10324
+2:  adult    raw     3     reg adult_raw_3_reg         FALSE    85         25
+      age method width variant           label audit_primary     n n_testable
+   <char> <char> <int>  <char>          <char>        <lgcl> <int>      <int>
+1:  adult    raw     1     reg adult_raw_1_reg          TRUE 10324      10324
+2:  adult    raw     1     reg adult_raw_1_reg         FALSE    85         25
+      age method width variant        label audit_primary     n n_testable
+   <char> <char> <int>  <char>       <char>        <lgcl> <int>      <int>
+1:    P13     vc     3     reg P13_vc_3_reg          TRUE 10317      10317
+2:    P13     vc     3     reg P13_vc_3_reg         FALSE    92         26
+      age method width variant           label audit_primary     n n_testable
+   <char> <char> <int>  <char>          <char>        <lgcl> <int>      <int>
+1:  adult    ice     1     reg adult_ice_1_reg          TRUE 10230      10230
+2:  adult    ice     1     reg adult_ice_1_reg         FALSE   179         46
+      age method width variant           label audit_primary     n n_testable
+   <char> <char> <int>  <char>          <char>        <lgcl> <int>      <int>
+1:  adult    ice     3     reg adult_ice_3_reg          TRUE 10230      10230
+2:  adult    ice     3     reg adult_ice_3_reg         FALSE   179         46
+      age method width variant         label audit_primary     n n_testable
+   <char> <char> <int>  <char>        <char>        <lgcl> <int>      <int>
+1:    P13    ice     1     reg P13_ice_1_reg          TRUE 10221      10221
+2:    P13    ice     1     reg P13_ice_1_reg         FALSE   188         59
+      age method width variant         label audit_primary     n n_testable
+   <char> <char> <int>  <char>        <char>        <lgcl> <int>      <int>
+1:    P13    ice     3     reg P13_ice_3_reg          TRUE 10221      10221
+2:    P13    ice     3     reg P13_ice_3_reg         FALSE   188         59
+Saved 16 promoter feature tables in 32_promoters/tables/contacts 
+	Command being timed: "Rscript 32_promoters/section_32j_promoter_features.R"
+	User time (seconds): 207.00
+	System time (seconds): 3.32
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:30.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1344484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1445322
+	Voluntary context switches: 2387
+	Involuntary context switches: 404
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 261232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:23:50 UTC 2026

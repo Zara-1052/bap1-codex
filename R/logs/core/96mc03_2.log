@@ -1,0 +1,71 @@
+Tue Dec 29 02:27:34 UTC 2026
+Rscript 96_matched_centers/section_96mc03_regional_associations.R
+0d915bd186bf3a8d87e8973d109cfda20e4c8fbfc74619d35fc26416f48ab60f  96_matched_centers/section_96mc03_regional_associations.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom   start     end     adult_T adult_share all_CAC_diff adult_change
+1  chr1 3025000 3050000  0.01665707   0.3559491  -0.06779786    0.1123333
+2  chr1 3050000 3075000 -0.02281828   0.1349396  -0.09052258    0.1626667
+  adult_ub_response
+1          0.512448
+2          1.505122
+Adult CAC and total modification, Spearman rho 0.5405717 
+         analysis   method     outcome         predictor regions correlation
+1 all adult pools spearman     adult_T adult_ub_response   86553  0.42289709
+2 all adult pools spearman adult_share adult_ub_response   86553 -0.05493836
+3 all adult pools spearman     adult_T      all_CAC_diff   86553  0.54057166
+4 all adult pools spearman adult_share      all_CAC_diff   86553  0.20051371
+5 all adult pools spearman     adult_T      adult_change   86553  0.08342834
+6 all adult pools spearman adult_share      adult_change   86553  0.43792521
+    chrom    start      end   P13_change    emseq_CC  emseq_CAC    wgbs_CC
+59   chr1  4500000  4525000 -0.006666667 -0.06694249 -1.1271385 -3.2767857
+277  chr1 10050000 10075000 -0.223666667  0.54081746 -0.2839787 -0.4036986
+409  chr1 13400000 13425000 -0.110333333 -0.57244343  0.4482918 -0.1329787
+515  chr1 16100000 16125000 -0.112666667 -0.70402685 -5.0384184 -1.1061947
+585  chr1 17900000 17925000 -0.029333333 -0.15151515  0.0000000 -0.3164557
+860  chr1 25650000 25675000 -0.106333333 -1.05514158 -0.9320919 -0.2976190
+    wgbs_CAC         F_T    F_share        F_M        F_H
+59        NA -0.24005813  1.1583633 -1.3898879  0.9162515
+277       NA -0.25779935 -2.9616138  2.2248746 -2.7494521
+409       NA -0.51052875  0.3580200 -0.7130190  0.2831599
+515       NA  0.06997407 -2.8072168  1.3804714 -1.3241575
+585       NA  0.46029583  0.6768896 -0.2037427  0.6165505
+860       NA -0.17254010 -3.8665157  3.5944911 -3.5604244
+                            analysis  method outcome  predictor regions
+1 male pilot or P13 versus female CG pearson     F_T  emseq_CAC   85645
+2 male pilot or P13 versus female CG pearson F_share  emseq_CAC   85645
+3 male pilot or P13 versus female CG pearson     F_T P13_change   85645
+4 male pilot or P13 versus female CG pearson F_share P13_change   85645
+  correlation
+1 0.391904042
+2 0.008779074
+3 0.036891185
+4 0.439317904
+    n      F_M        F_H      F_T   F_share     untyped
+1 857 4.490891 -0.5292454 3.963882 -1.889685 0.002236102
+Saved the two correlation matrices and the exact upper tail in 96_matched_centers/tables 
+	Command being timed: "Rscript 96_matched_centers/section_96mc03_regional_associations.R"
+	User time (seconds): 2.82
+	System time (seconds): 0.34
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 550296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 143503
+	Voluntary context switches: 27
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:27:37 UTC 2026

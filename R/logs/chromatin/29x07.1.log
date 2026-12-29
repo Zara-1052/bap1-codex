@@ -1,0 +1,117 @@
+Sun Dec 27 17:43:31 UTC 2026
+Rscript 29_ub_dependence/section_29x07_conditional_effects.R
+                sample lowU_lowK lowU_highK highU_lowK highU_highK    lower_ub
+                <char>     <num>      <num>      <num>       <num>       <num>
+ 1: H3K27me3EarlyCtrl1 3.5864415  3.5300321  2.5592585   3.1584444 -0.02287179
+ 2: H3K27me3EarlyCtrl2 3.6430336  3.5418538  2.4338228   3.1879969 -0.04063566
+ 3: H3K27me3EarlyCtrl3 5.0761078  4.6134984  2.7088064   3.9974943 -0.13786156
+ 4: H3K27me3EarlyCtrl4 4.6930718  4.4062916  2.6555208   3.8728907 -0.09096755
+ 5:  H3K27me3EarlyMut1 3.9547687  3.6068522  3.3475918   3.7397387 -0.13285299
+ 6:  H3K27me3EarlyMut2 4.4162948  4.0905101  3.6057297   4.0682210 -0.11055571
+ 7:  H3K27me3EarlyMut3 5.4103175  5.0259147  4.2912807   4.8914973 -0.10632708
+ 8:  H3K27me3EarlyMut4 5.3132649  4.8536605  4.0944426   4.8678592 -0.13052545
+ 9:        SRR37101551 0.8032882  0.7278046  0.9905560   0.9399562 -0.14236649
+10:        SRR37101550 0.8174485  0.8553995  0.9306015   0.8922093  0.06547044
+11:        SRR37101548 0.7955493  0.7511477  0.8187264   0.7948617 -0.08285464
+12:        SRR37101547 0.9505145  0.9626712  0.9771897   0.9565302  0.01833463
+13:        SRR37101546 1.5664583  0.8943101  2.6162879   1.3332628 -0.80865931
+14:        SRR37101545 1.8998529  1.2563840  2.6951035   1.7523700 -0.59661029
+15:        SRR37101544 1.4707843  0.9126041  2.2809435   1.2153417 -0.68852467
+16:        SRR37101543 1.7907715  1.2787929  2.2927943   1.5148933 -0.48579861
+      higher_ub interaction
+          <num>       <num>
+ 1:  0.30348827  0.32636006
+ 2:  0.38942608  0.43006174
+ 3:  0.56143868  0.69930024
+ 4:  0.54441596  0.63538351
+ 5:  0.15981386  0.29266685
+ 6:  0.17410679  0.28466250
+ 7:  0.18886788  0.29519496
+ 8:  0.24962038  0.38014583
+ 9: -0.07564496  0.06672153
+10: -0.06078126 -0.12625170
+11: -0.04267754  0.04017710
+12: -0.03082807 -0.04916270
+13: -0.97256015 -0.16390084
+14: -0.62103321 -0.02442292
+15: -0.90826866 -0.21974398
+16: -0.59789073 -0.11209212
+   interaction       low      high       df unpaired_low unpaired_high
+         <num>     <num>     <num>    <num>        <num>         <num>
+1:  0.09669783 -0.185239 0.3786347 5.980429   -0.1643769     0.3577726
+        early  early_low early_high     adult  adult_low adult_high  early_min
+        <num>      <num>      <num>     <num>      <num>      <num>      <num>
+1: -0.2096089 -0.4611698 0.04195213 -0.112911 -0.3792992  0.1534771 -0.4041053
+     early_max  adult_min adult_max crossed_min crossed_max p12_n adult_n
+         <num>      <num>     <num>       <num>       <num> <int>   <int>
+1: -0.03369321 -0.2599211 0.1018288  -0.2262279   0.5059341     4       4
+     panel definition   mode      early      adult  adult_low adult_high
+    <char>     <char> <char>      <num>      <num>      <num>      <num>
+1: primary        all   plot -0.3742366 -0.1987781 -0.4965416 0.09898536
+2: primary      split   plot -0.2234056 -0.1307155 -0.3503215 0.08889044
+3: primary        all  map30 -0.3643573 -0.1805930 -0.5542695 0.19308357
+4: primary      split  map30 -0.2096089 -0.1129110 -0.3792992 0.15347713
+5: primary        all unique -0.3380913 -0.1964911 -0.5174674 0.12448525
+6: primary      split unique -0.1905607 -0.1189872 -0.3349214 0.09694699
+   interaction        low      high
+         <num>      <num>     <num>
+1:  0.17545849 -0.1396765 0.4905935
+2:  0.09269004 -0.1526973 0.3380774
+3:  0.18376436 -0.1964946 0.5640233
+4:  0.09669783 -0.1852390 0.3786347
+5:  0.14160021 -0.2041061 0.4873065
+6:  0.07157356 -0.1759104 0.3190575
+      panel definition   mode      early       adult  adult_low adult_high
+     <char>     <char> <char>      <num>       <num>      <num>      <num>
+1: external        all   plot -0.3076710 -0.07562537 -0.1912162 0.03996544
+2: external        all  map30 -0.3017913 -0.06569283 -0.2327696 0.10138399
+3: external        all unique -0.2817171 -0.09273292 -0.2195513 0.03408541
+   interaction           low      high
+         <num>         <num>     <num>
+1:   0.2320456  0.0365990638 0.4274922
+2:   0.2360984  0.0004422389 0.4717546
+3:   0.1889842 -0.0230776387 0.4010460
+    panel definition   mode     early      adult adult_low adult_high
+   <char>     <char> <char>     <num>      <num>     <num>      <num>
+1: acetyl        all   plot -0.213083 -0.3580469 -0.530264 -0.1858298
+   interaction        low       high
+         <num>      <num>      <num>
+1:  -0.1449639 -0.3393999 0.04947212
+    panel definition   mode      early      adult  adult_low  adult_high
+   <char>     <char> <char>      <num>      <num>      <num>       <num>
+1: access        all   plot -0.2314376 -0.3432743 -0.6053582 -0.08119051
+   interaction        low      high
+         <num>      <num>     <num>
+1:  -0.1118367 -0.3784778 0.1548043
+    panel definition   mode      early      adult  adult_low adult_high
+   <char>     <char> <char>      <num>      <num>      <num>      <num>
+1: amount      split   plot -0.1673856 0.11041161 -0.2306108  0.4514340
+2: amount      split  map30 -0.1542085 0.12503936 -0.1719522  0.4220309
+3: amount      split unique -0.1285830 0.04897967 -0.2310387  0.3289980
+   interaction          low      high
+         <num>        <num>     <num>
+1:   0.2777972 -0.042940016 0.5985344
+2:   0.2792479 -0.004994279 0.5634901
+3:   0.1775627 -0.091708648 0.4468340
+     panel definition   mode      early      adult  adult_low adult_high
+    <char>     <char> <char>      <num>      <num>      <num>      <num>
+1: primary        all   plot -0.3742366 -0.1987781 -0.4965416 0.09898535
+2: primary      split   plot -0.2234056 -0.1307155 -0.3503215 0.08889044
+3: primary        all  map30 -0.3643573 -0.1805930 -0.5542696 0.19308356
+4: primary      split  map30 -0.2096089 -0.1129110 -0.3792992 0.15347713
+5: primary        all unique -0.3380913 -0.1964911 -0.5174674 0.12448524
+6: primary      split unique -0.1905607 -0.1189872 -0.3349214 0.09694699
+   interaction        low      high
+         <num>      <num>     <num>
+1:  0.17545849 -0.1396765 0.4905935
+2:  0.09269004 -0.1526973 0.3380774
+3:  0.18376435 -0.1964946 0.5640233
+4:  0.09669783 -0.1852390 0.3786347
+5:  0.14160021 -0.2041061 0.4873065
+6:  0.07157356 -0.1759104 0.3190575
+       n    max_shift intervals
+   <int>        <num>     <int>
+1:   144 7.254495e-09         0
+Saved both age effects and their direct difference in 29_ub_dependence/tables 
+Sun Dec 27 17:43:41 UTC 2026
+status=0

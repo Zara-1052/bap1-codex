@@ -1,0 +1,66 @@
+Sat Dec 26 12:08:11 UTC 2026
+Rscript 45_acquisition/section_45k_directional_rates.R
+b4da71e2f3664d655f81dc19f5d84103baed3cab16f0afc2f1e037cffbf41f1c  45_acquisition/section_45k_directional_rates.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+$rate
+     full      chr1      chr2      chr3      chr4      chr5      chr6      chr7 
+0.6351642 0.6347740 0.6420947 0.6347967 0.6397618 0.6329325 0.6355080 0.6342325 
+     chr8      chr9     chr10     chr11     chr12     chr13     chr14     chr15 
+0.6368370 0.6344850 0.6357745 0.6309682 0.6375602 0.6305466 0.6336317 0.6365674 
+    chr16     chr17     chr18     chr19 
+0.6354962 0.6351438 0.6344982 0.6327613 
+
+$events
+[1] 2070
+
+$n
+[1] 3259
+
+   group     signal reference       event model case_fraction
+1 gain20       both   neither adult_down5  main     0.6518283
+2 gain20   k4_alone   neither adult_down5  main     0.5072633
+3 gain20 ring_alone   neither adult_down5  main     0.3103438
+4 gain20       both  k4_alone adult_down5  main     0.6518283
+5 loss20    ac_loss        ac   adult_up5  main     0.8707772
+6 gain20    ac_loss        ac   adult_up5  main     0.5199183
+  comparison_fraction      delta   delta_lo   delta_hi       RR    RR_lo
+1           0.2658863 0.38594204 0.36340364 0.40848044 2.451530 2.324482
+2           0.2658863 0.24137701 0.22720262 0.25555140 1.907821 1.831614
+3           0.2658863 0.04445753 0.03282602 0.05608903 1.167205 1.124334
+4           0.5072633 0.14456503 0.12272800 0.16640205 1.284990 1.238144
+5           0.3077399 0.56303729 0.52563986 0.60043472 2.829588 2.513599
+6           0.0951267 0.42479160 0.40742666 0.44215655 5.465535 4.936409
+     RR_hi
+1 2.585523
+2 1.987197
+3 1.211711
+4 1.333609
+5 3.185300
+6 6.051378
+Saved frequency differences and relative risks in 45_acquisition/tables 
+	Command being timed: "Rscript 45_acquisition/section_45k_directional_rates.R"
+	User time (seconds): 2.21
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 157920
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45474
+	Voluntary context switches: 28
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 12:08:14 UTC 2026

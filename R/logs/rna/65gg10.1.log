@@ -1,0 +1,60 @@
+Mon Dec 28 23:21:44 UTC 2026
+ Rscript 65_gst_genes/section_65gg10_local_cac.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 5 × 10
+  feature    below_threshold  down    up total fraction_tested up_rate down_rate
+  <chr>                <int> <int> <int> <int>           <dbl>   <dbl>     <dbl>
+1 Distal In…           59772   234  3976 63982         0.316   0.0621    0.00366
+2 Downstream             218     3     4   225         0.00111 0.0178    0.0133 
+3 Exon/UTR             31007   125   383 31515         0.156   0.0122    0.00397
+4 Intron               76004   742  3151 79897         0.394   0.0394    0.00929
+5 Promoter             26763    96   172 27031         0.133   0.00636   0.00355
+# ℹ 2 more variables: fraction_of_gains <dbl>, fraction_of_losses <dbl>
+  SYMBOL  chr     start       end Fold_archive input_row Fold_noncg group
+1 H2al1n chrX  14355210  14355611     2.678983       625         NA  <NA>
+2 Pabpc5 chrX 119723032 119723433     2.279813       972         NA  <NA>
+3  Ldoc1 chrX  61717147  61717548     2.948616      1158         NA  <NA>
+4    Dmd chrX  84333949  84334350     2.316461      1287         NA  <NA>
+5 H2al1n chrX  14600881  14601282     3.380497      1345         NA  <NA>
+6 H2al1n chrX  14603438  14603839     3.303703      1373         NA  <NA>
+  CAC_delta CA_delta adult_mCG_diff adult_hCG_diff overlap_K119ub CAC_n n_CAC
+1        NA       NA             NA             NA             NA    NA    NA
+2        NA       NA             NA             NA             NA    NA    NA
+3        NA       NA             NA             NA             NA    NA    NA
+4        NA       NA             NA             NA             NA    NA    NA
+5        NA       NA             NA             NA             NA    NA    NA
+6        NA       NA             NA             NA             NA    NA    NA
+   SYMBOL   chr     start       end Fold_archive input_row Fold_noncg group
+1   Cdh11  chr8 101462512 101462913    1.5545523      2328  1.5545523    up
+2  Steap1  chr5   6179090   6179491    2.2246567      3892  2.2246566    up
+3 Irf2bp2  chr8 126669739 126670140    1.1298753      4408  1.1298753    up
+4   Eno1b chr18  48522216  48522617    1.6455015      4860  1.6455015    up
+5   Kcnq3 chr15  66344026  66344427    0.9423573      5220  0.9423574    up
+6   Kcnq3 chr15  66308250  66308651    1.0782590      6273  1.0782590    up
+    CAC_delta    CA_delta adult_mCG_diff adult_hCG_diff overlap_K119ub CAC_n
+1 -0.50486574 -0.43974017       1.850000     -1.5750000              1    15
+2 -0.95468830  0.18924900      -6.724998     12.5000019              1     9
+3 -0.02296789  0.38051756       5.687500     -2.6499977              0    10
+4 -0.14917993  0.31926870      10.343750     -8.8374996              0    22
+5 -0.74063129  0.01873338       2.700000     -0.1999999              1    14
+6 -1.00070181 -1.11335765     -16.225002     11.4624996              1    14
+  n_CAC
+1    15
+2     9
+3    10
+4    43
+5    14
+6    14
+                        population n_peaks n_candidate_symbols n_peaks_with_CAC
+1          all_assigned_gain_peaks    1013                 359              972
+2 available_noncg_autosomal_noncre     972                 338              972
+  n_symbols_with_CAC positive_CAC CAC_delta_gt5pp mean_CAC_delta_pp
+1                338          949             793          10.98119
+2                338          949             793          10.98119
+  median_CAC_delta_pp symbols_with_any_CAC_gain
+1            10.19089                       333
+2            10.19089                       333
+Saved peak categories and 1013 assigned gains in 65_gst_genes/tables 
+Mon Dec 28 23:21:49 UTC 2026

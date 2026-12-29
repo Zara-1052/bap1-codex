@@ -1,0 +1,90 @@
+Mon Dec 28 23:15:47 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25l_ring_controls.R
+1e38da47dda0c9ddd1de84ae92682f4064e3b5354de5565f61a9c6197e784a07  25_assays/section_25l_ring_controls.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <sample>
+        sample   date  e_ub_up e_ub_down    e_hox   e_quiet
+        <char> <char>    <num>     <num>    <num>     <num>
+1: Ring1Bctrl1 260810 3.252897 12.585288 39.27628 0.4941761
+2: Ring1Bctrl2 260810 3.386128 16.972300 60.80862 0.3883818
+3: Ring1Bctrl3 260810 3.032917 12.893915 40.20937 0.5132221
+4: Ring1Bctrl4 260430 1.960079  7.479763 21.95284 0.7549889
+5:  Ring1Bmut1 260810 3.899028 12.662592 37.51321 0.4753230
+6:  Ring1Bmut2 260810 4.120567 12.862384 37.63236 0.4449651
+7:  Ring1Bmut3 260810 2.606239  6.377799 16.47536 0.7111120
+8:  Ring1Bmut4 260430 1.849244  5.270501 14.72827 0.8285500
+   e_ub_up_over_ub_down
+                  <num>
+1:            0.2584682
+2:            0.1995091
+3:            0.2352208
+4:            0.2620510
+5:            0.3079170
+6:            0.3203579
+7:            0.4086424
+8:            0.3508668
+       library   R_quiet    adj_hox    adj_ov_up adj_ov_down
+        <char>     <num>      <num>        <num>       <num>
+1: Ring1Bctrl1 0.9210227 -0.2524892  0.146737968 -0.14753183
+2: Ring1Bctrl2 1.2323536  0.3250078 -0.146314282  0.14277236
+3: Ring1Bctrl3 0.8712360 -0.1240265  0.008594497 -0.01336146
+4:  Ring1Bmut1 0.9811814 -0.2984889  0.409833057 -0.14582117
+5:  Ring1Bmut2 1.0379528 -0.3747932  0.434922973 -0.20246459
+6:  Ring1Bmut3 0.5402401 -0.6760159  0.418869715 -0.40170271
+           cohort   R_quiet adj_domains    adj_hox adj_ub_down adj_ub_up
+           <char>     <num>       <num>      <num>       <num>     <num>
+1:   260810 p1-p3 0.8460759 -0.08454834 -0.4255244 -0.24156914 0.4170239
+2: all four pairs 0.8094979 -0.05104331 -0.3429349 -0.20279587 0.3972894
+3:      260430 p4 0.6997641  0.04947178 -0.0951664 -0.08647607 0.3380858
+   raw_domains    raw_hox raw_ub_down   raw_ub_up
+         <num>      <num>       <num>       <num>
+1:  -0.2997966 -0.6819610  -0.4689165  0.10861963
+2:  -0.3106313 -0.6554811  -0.4779504  0.06047072
+3:  -0.3431354 -0.5760414  -0.5050523 -0.08397602
+Saved all RING1B controls and sensitivity results in 92_provenance/tables/overlay/assays/ring 
+	Command being timed: "Rscript 25_assays/section_25l_ring_controls.R"
+	User time (seconds): 0.47
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 81776
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25462
+	Voluntary context switches: 28
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:15:48 UTC 2026

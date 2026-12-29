@@ -1,0 +1,44 @@
+Sat Dec 26 10:50:42 UTC 2026
+Rscript 15_cell_identity/section_15g_carryover.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+by_mouse_region 47 rows
+by_region 16 rows
+by_mouse 6 rows
+by_sub 24 rows
+# A tibble: 2 × 4
+  mouse region g_umis g_cpm
+  <chr> <chr>   <dbl> <dbl>
+1 M006  COP        29  11.2
+2 M006  II        112  17.5
+  reference_UBC_share all_UBCs_removed_log2 observed_log2 required_share
+1          0.04897619           -0.07244663     -1.453637      0.6349001
+  required_odds_ratio
+1             33.7676
+composition_limits 1 rows
+codetection_targets 9 rows
+# A tibble: 6 × 10
+  label   positive      n eomes gabra6   any   two markers eomes_no_marker
+  <chr>   <lgl>     <int> <int>  <int> <int> <int>   <dbl>           <dbl>
+1 Granule FALSE    463952     0 357878 13197   149   14546               0
+2 Granule TRUE      13224 14496  10799   446     4     536           13996
+3 UBC     FALSE      1080     0     76  1078  1063   22004               0
+4 UBC     TRUE        533   763     43   533   530   14037               0
+5 other   FALSE    131937     0   7936  9890   496   19490               0
+6 other   TRUE        308   320     36    27     0      57             293
+# ℹ 1 more variable: eomes_no_marker_gabra6 <dbl>
+codetection 6 rows
+codetection_by_sample 268 rows
+codetection_by_subtype 48 rows
+maximum_fraction_under_proportional_transfer 
+                                  0.02202614 
+ambient_regions 47 rows
+                  predictor regions correlation
+ubc_freq           ubc_freq      47   0.6572230
+marker_cpm       marker_cpm      47   0.5018501
+eomes_ubc_cpm eomes_ubc_cpm      47   0.6341549
+              maximum_fraction_under_proportional_transfer
+ubc_freq                                        0.02202614
+marker_cpm                                      0.02202614
+eomes_ubc_cpm                                   0.02202614
+ambient_diagnostics 3 rows
+Sat Dec 26 10:50:49 UTC 2026

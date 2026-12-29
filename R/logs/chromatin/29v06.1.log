@@ -1,0 +1,49 @@
+Sun Dec 27 14:54:36 UTC 2026
+Rscript 29_visibility/section_29v06_probe_visibility.R
+     spot stratum hard_first hard_second hard_len1 hard_len2 hard_ch hard_mapq
+    <int>   <int>      <int>       <int>     <int>     <int>   <int>     <int>
+1: 466212       0          0           0         0         0       0         0
+   hard_forward hard_state full_first full_second full_len1 full_len2 full_ch
+          <int>      <int>      <int>       <int>     <int>     <int>   <int>
+1:            0          0  118679440   118679367       101       101       1
+   full_mapq full_forward full_state
+       <int>        <int>      <int>
+1:        42            0          3
+       first    second  len1  len2    ch  mapq forward state outcome      left
+       <int>     <int> <int> <int> <int> <int>   <int> <int>   <int>     <int>
+1: 118679440 118679367   101   101     1    42       0     3       5 118679367
+       right  span       mid
+       <int> <int>     <int>
+1: 118679541   174 118679453
+            hard          full pairs identical changed
+          <char>        <char> <int>     <int>   <int>
+1: autosome_high autosome_high  2492      2492       0
+2:          none autosome_high  1337         0       0
+3:      one_mate autosome_high   635         0       0
+4:  proper_other autosome_high     4         0       0
+5:  autosome_low autosome_high    30         0       0
+6:  two_unpaired autosome_high     1         0       0
+       contact   size     n also_HQ identical displaced missing reference
+        <char> <char> <int>   <int>     <int>     <int>   <int>    <char>
+ 1:   one_mate   mono   347      79        79         0     268      full
+ 2: no_contact   mono  1666    1665      1665         0       1      full
+ 3: both_mates   mono  1058       3         3         0    1055      full
+ 4: no_contact   long   468     468       468         0       0      full
+ 5: both_mates   long   303       1         1         0     302      full
+ 6: no_contact  short   229     229       229         0       0      full
+ 7: both_mates  short   139       6         6         0     133      full
+ 8:   one_mate   long   276      28        28         0     248      full
+ 9:   one_mate  short     2       2         2         0       0      full
+10:   gap_only   long    11      11        11         0       0      full
+     spot reference    ch  first second hidden    contact
+    <int>    <char> <int> <lgcl> <lgcl> <lgcl>     <char>
+1: 466212      full     1   TRUE   TRUE   TRUE both_mates
+            hard             full      hard_unique      full_unique 
+             300              551              287              520 
+same_coordinates           gained             lost     changed_full 
+             300              251                0                0 
+    changed_hard 
+               0 
+Saved 6993 direct sequence comparisons and 464 window tests in 29_visibility/tables 
+Sun Dec 27 14:54:48 UTC 2026
+status=0

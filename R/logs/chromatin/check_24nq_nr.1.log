@@ -1,0 +1,56 @@
+Sat Dec 26 17:54:07 UTC 2026
+Rscript verification/chromatin/check_24nq_nr.R
+24n_m8_bound_windows 3 rows, 6 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+24n_m8_bound_windows_list 220 rows, 5 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+24n_m8_quantile_profile 8 rows, 4 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+24n_n4_bound_windows_selection 8 rows, 9 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+24n_csif_binsize 108 rows, 11 fields, maximum error 4.662937e-15 beyond 0 threshold changes 0 
+24n_csif_binsize_offsets 42 rows, 7 fields, maximum error 4.662937e-15 beyond 0 threshold changes 0 
+24n_csif_verify 10 rows, 4 fields, maximum error 3.330669e-15 beyond 0 threshold changes 0 
+24n_csif_bins_verify 12 rows, 5 fields, maximum error 3.996803e-15 beyond 0 threshold changes 0 
+24n_csif_turns_check 8 rows, 5 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+    system      mark release    kb source_bins independent_bins changes at_half
+    <char>    <char>  <char> <int>       <int>            <int>   <int>   <int>
+ 1:    esc H2AK119ub    main     1     2311767          2311767       0     674
+ 2:    esc H2AK119ub    main     5      462501           462501       0     110
+ 3:    esc H2AK119ub    main    10      231395           231389       6      65
+ 4:    esc  H3K27me3    main     1     2311767          2311767       0     674
+ 5:    esc  H3K27me3    main     5      462501           462501       0     110
+ 6:    esc  H3K27me3    main    10      231395           231389       6      65
+ 7:    esc  H3K36me2     k36     1     2311767          2311767       0     674
+ 8:    esc  H3K36me2     k36     5      462501           462501       0     110
+ 9:    esc  H3K36me2     k36    10      231395           231389       6      65
+10:  adult H2AK119ub    main     1     1503623          1503623       0   94696
+11:  adult H2AK119ub    main     5      315476           313790    1992    5961
+12:  adult H2AK119ub    main    10      159065           158640     759    1726
+13:  adult H2AK119ub      s1     1     1503623          1503623       0   94696
+14:  adult H2AK119ub      s1     5      315476           313790    1992    5961
+15:  adult H2AK119ub      s1    10      159065           158640     759    1726
+    exact_bins omitted_at_half fallback
+         <int>           <int>    <int>
+ 1:    2311767               0        0
+ 2:     462501               0        0
+ 3:     231395               0        0
+ 4:    2311767               0        0
+ 5:     462501               0        0
+ 6:     231395               0        0
+ 7:    2311767               0        0
+ 8:     462501               0        0
+ 9:     231395               0        0
+10:    1503623               0        0
+11:     315700             224        0
+12:     159287             222        0
+13:    1503623               0        0
+14:     315700             224        0
+15:     159287             222        0
+    chrom    start source check exact source_keep check_keep exact_keep
+   <char>    <int>  <num> <num> <num>      <lgcl>     <lgcl>     <lgcl>
+1:   chr2 46340000    0.5   0.5   0.5        TRUE      FALSE       TRUE
+2:   chr3  9090000    0.5   0.5   0.5        TRUE      FALSE       TRUE
+3:   chr3 56210000    0.5   0.5   0.5        TRUE      FALSE       TRUE
+4:   chr3 61850000    0.5   0.5   0.5        TRUE      FALSE       TRUE
+5:   chr9  7520000    0.5   0.5   0.5        TRUE      FALSE       TRUE
+6:  chr15 92470000    0.5   0.5   0.5        TRUE      FALSE       TRUE
+The six discrepant low-precision regions are all exactly half readable
+Sat Dec 26 17:54:09 UTC 2026
+status=0

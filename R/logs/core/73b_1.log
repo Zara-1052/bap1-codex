@@ -1,0 +1,98 @@
+Sun Dec 27 11:37:44 UTC 2026
+Rscript 73_prefix_comparisons/section_73b_unmatched_reads.R
+ec32a0838b976bb1e51510a973244b561dac5445881822285e123034f18bd990  73_prefix_comparisons/section_73b_unmatched_reads.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  assay chrom   group window        method   n raw      total
+1  tkOx  chr1 pc_late   core           raw 718 147 147.000000
+2  tkOx  chr1 pc_late   core           all 843 155 155.000000
+3  tkOx  chr1 pc_late   core            p7 684 135 -25.767271
+4  tkOx  chr1 pc_late   core            wt 693 143  21.098134
+5  tkOx  chr1 pc_late   core wt_first_half 375  77  14.708622
+6  tkOx  chr1 pc_late   core  wt_last_half 318  66   6.389512
+7  tkOx  chr1 pc_late   core       matched 170  24   3.157355
+8  tkOx  chr1 pc_late   core       opp_mle 170  24  11.070055
+      tkOx tkBs wtOx wtBs
+chr1   693  575  778  825
+chr2   790  600  774  886
+chr3   583  486  594  750
+chr4   654  461  640  727
+chr5   805  552  810  957
+chr6   498  400  475  576
+chr7   448  363  560  530
+chr8   591  399  601  660
+chr9   553  421  629  673
+chr10  494  418  596  624
+chr11  918  561  937  931
+chr12  480  364  542  514
+chr13  379  332  399  451
+chr14  393  331  414  441
+chr15  511  328  549  577
+chr16  391  298  394  434
+chr17  370  252  440  426
+chr18  415  294  387  477
+chr19  354  275  366  340
+  term      mean        lo        hi
+1    m  6.236051  5.159576  7.280582
+2    s 10.462806  9.425651 11.644353
+3    h  4.226755  2.528861  6.073925
+4 tkOx  3.845514  3.094679  4.593490
+5 tkBs  6.905650  6.107876  7.828233
+6 wtOx -2.390537 -3.063944 -1.739867
+7 wtBs -3.557156 -4.344794 -2.781011
+               group        method window smallest_channel empty_draws eligible
+1                Hox           all   gene              336          24    FALSE
+2  atac_loss_pc_late       matched   core               34           0    FALSE
+3                Hox       matched   gene              164          24    FALSE
+4  atac_loss_pc_late       opp_mle   core               34           0    FALSE
+5                Hox       opp_mle   gene              164          24    FALSE
+6                Hox            p7   gene              303          24    FALSE
+7                Hox           raw   gene              321          24    FALSE
+8                Hox            wt   gene              309          24    FALSE
+9                Hox wt_first_half   gene              187          24    FALSE
+10 atac_loss_pc_late  wt_last_half   core               38           0    FALSE
+11               Hox  wt_last_half   gene              122          24    FALSE
+    group        method         window term      mean         lo        hi tkOx
+1 pc_late           all coreMinusFlank    h -3.505320 -5.7356543 -1.514399   NA
+2 pc_late       matched coreMinusFlank    h  2.644175 -0.7883421  5.978208   NA
+3 pc_late       opp_mle coreMinusFlank    h -1.598060 -4.9264673  1.578123   NA
+4 pc_late            p7 coreMinusFlank    h  4.486935  2.8177186  6.166189   NA
+5 pc_late           raw coreMinusFlank    h -3.126810 -5.4493749 -1.156845   NA
+6 pc_late            wt coreMinusFlank    h  3.527419  1.6908471  5.449887   NA
+7 pc_late wt_first_half coreMinusFlank    h  3.729588  1.8074952  5.532126   NA
+8 pc_late  wt_last_half coreMinusFlank    h  3.319914  0.5398031  6.166052   NA
+  tkBs wtOx wtBs
+1   NA   NA   NA
+2   NA   NA   NA
+3   NA   NA   NA
+4   NA   NA   NA
+5   NA   NA   NA
+6   NA   NA   NA
+7   NA   NA   NA
+8   NA   NA   NA
+2478 unmatched contrasts in 73_prefix_comparisons/tables 
+	Command being timed: "Rscript 73_prefix_comparisons/section_73b_unmatched_reads.R"
+	User time (seconds): 13.87
+	System time (seconds): 0.38
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 367712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 168300
+	Voluntary context switches: 35
+	Involuntary context switches: 22
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:37:58 UTC 2026

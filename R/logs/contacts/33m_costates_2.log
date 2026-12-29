@@ -1,0 +1,98 @@
+Sat Dec 26 15:45:52 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 33_compartments/section_33m_costates.R
+27312044681263bc2c77ec6bf5fead1f928ec211cfc77ca4faf72cce5855551d  33_compartments/section_33m_costates.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        tp         cls    cond     N
+    <char>      <char>  <char> <int>
+ 1:    P13 K27me3-only control  6575
+ 2:    P13 K27me3-only     cKO  6575
+ 3:    P13        cPcG control  6364
+ 4:    P13        cPcG     cKO  6364
+ 5:    P13 K119ub-only control  8026
+ 6:    P13 K119ub-only     cKO  8026
+ 7:    P13        ectA control  6235
+ 8:    P13        ectA     cKO  6235
+ 9:    P13  K27ac-only control 14124
+10:    P13  K27ac-only     cKO 14124
+11:  adult K27me3-only control  5340
+12:  adult K27me3-only     cKO  5340
+13:  adult        cPcG control  4852
+14:  adult        cPcG     cKO  4852
+15:  adult K119ub-only control  9928
+16:  adult K119ub-only     cKO  9928
+17:  adult        ectA control  4797
+18:  adult        ectA     cKO  4797
+19:  adult  K27ac-only control  9152
+20:  adult  K27ac-only     cKO  9152
+        tp         cls    cond     N
+      cls     tp    cond        PC1  chrom   start first_peak n_peaks
+   <char> <char>  <char>      <num> <char>   <int>      <int>   <int>
+1:   cPcG    P13 control -0.8246667   chr1 4475000          1       2
+   definition
+       <char>
+1:   midpoint
+       tp    cond n_bins n_peaks    median peak_median
+   <char>  <char>  <int>   <int>     <num>       <num>
+1:    P13 control   6364    9738 0.7126667   0.7226667
+2:    P13     cKO   6364    9738 0.8298333   0.8573333
+3:  adult control   4852    6733 0.3115000   0.4086667
+4:  adult     cKO   4852    6733 0.5161667   0.6330000
+        tp         cls change_bins change_median
+    <char>      <char>       <int>         <num>
+ 1:    P13 K119ub-only        -299  -0.019666667
+ 2:    P13  K27ac-only        -600   0.003166667
+ 3:    P13 K27me3-only        -388  -0.002666667
+ 4:    P13        cPcG         468   0.011666667
+ 5:    P13        ectA         812   0.005000000
+ 6:  adult K119ub-only        -239  -0.000500000
+ 7:  adult  K27ac-only        -288  -0.001500000
+ 8:  adult K27me3-only        -200  -0.016166667
+ 9:  adult        cPcG         200  -0.025333333
+10:  adult        ectA         360   0.002666667
+Saved all midpoint selections and a separate full-span comparison in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33m_costates.R"
+	User time (seconds): 6.57
+	System time (seconds): 0.33
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 467068
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 124297
+	Voluntary context switches: 56
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 20240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:45:59 UTC 2026

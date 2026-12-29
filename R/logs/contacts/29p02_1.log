@@ -1,0 +1,79 @@
+Sun Dec 27 14:23:59 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p02_restriction_sites.R
+b77f7f489cce703e326f11fff468e9901685f5b8397e90b80ea6e4cf87403931  29_contacts/section_29p02_restriction_sites.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     side shift matches tested
+   <char> <int>   <int>  <int>
+1:  start    -1       0  73651
+2:  start     0   73651  73651
+3:  start     1       0  73651
+4:    end    -1       0  73651
+5:    end     0   73651  73651
+6:    end     1       0  73651
+      name               gene_id strand      tss
+    <char>                <char> <char>    <int>
+1: Gm28703  ENSMUSG00000099512.1      - 90828859
+2:    Zic1 ENSMUSG00000032368.14      - 91365809
+3:    Zic4 ENSMUSG00000036972.14      + 91362412
+4: Gm29478  ENSMUSG00000100341.1      + 91404473
+            bait_position     n marked first_pif
+                   <char> <int>  <int>     <int>
+1: chr9:91353295-91363374    29     13  90203567
+2: chr9:91363375-91366667    27     13  90685392
+            bait_position           PIF_position active
+                   <char>                 <char> <lgcl>
+1: chr9:91353295-91363374 chr9:90826085-90831563   TRUE
+2: chr9:91353295-91363374 chr9:90693219-90695719  FALSE
+3: chr9:91363375-91366667 chr9:90693219-90695719  FALSE
+             bait_ensembl_transcript_name
+                                   <char>
+1: Zic1-003, Zic4-002, Zic1-001, Zic1-002
+2: Zic1-003, Zic4-002, Zic1-001, Zic1-002
+3:           Zic1-001, Zic1-002, Zic4-002
+Saved tests of 73651 autosomal fragments and 56 Zic-area interactions in 29_contacts/tables
+	Command being timed: "Rscript 29_contacts/section_29p02_restriction_sites.R"
+	User time (seconds): 4.62
+	System time (seconds): 0.35
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 404712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 111995
+	Voluntary context switches: 29
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 3112
+	File system outputs: 15384
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:24:04 UTC 2026

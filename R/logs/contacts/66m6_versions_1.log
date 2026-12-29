@@ -1,0 +1,157 @@
+Sat Dec 26 17:37:12 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66m6_spatial_versions.R
+242a117c4f3123f2cf51a0617014d0031fa4c79b50b758498f1b7abf8b9a7a62  66_noncg/section_66m6_spatial_versions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   version             study     N
+    <char>            <char> <int>
+1:  packed density_scenarios   384
+2:   exact density_scenarios   384
+    version             study                   effect     n changed_n
+     <char>            <char>                   <char> <int>     <int>
+ 1:  packed      CH_contrasts                     core  1584       256
+ 2:  packed      CH_contrasts                    inner  1584       256
+ 3:  packed      CH_contrasts                    flank  1584       256
+ 4:  packed      CH_contrasts                    outer  1584       256
+ 5:  packed      CH_contrasts         flank_minus_core  1584       256
+ 6:   exact      CH_contrasts                     core  1584       336
+ 7:   exact      CH_contrasts                    inner  1584       336
+ 8:   exact      CH_contrasts                    flank  1584       336
+ 9:   exact      CH_contrasts                    outer  1584       336
+10:   exact      CH_contrasts         flank_minus_core  1584       336
+11:  packed     GST_contrasts                     core   792       128
+12:  packed     GST_contrasts                    inner   792       128
+13:  packed     GST_contrasts                    flank   792       128
+14:  packed     GST_contrasts core_minus_flank_library   792       128
+15:   exact     GST_contrasts                     core   792       168
+16:   exact     GST_contrasts                    inner   792       168
+17:   exact     GST_contrasts                    flank   792       168
+18:   exact     GST_contrasts core_minus_flank_library   792       168
+19:  packed         GST_tests           diff_log2ratio  1728       168
+20:  packed         GST_tests                 ci95_low  1728       168
+21:  packed         GST_tests                ci95_high  1728       168
+22:   exact         GST_tests           diff_log2ratio  1728       312
+23:   exact         GST_tests                 ci95_low  1728       312
+24:   exact         GST_tests                ci95_high  1728       312
+25:  packed         GST_locus                mean_core   297        63
+26:  packed         GST_locus               mean_flank   297        63
+27:  packed         GST_locus              median_core   297        63
+28:  packed         GST_locus             median_flank   297        63
+29:  packed         GST_locus              median_diff   297        63
+30:  packed         GST_locus                core_up_n   297        63
+31:  packed         GST_locus               flank_up_n   297        63
+32:  packed         GST_locus     flank_exceeds_core_n   297        63
+33:  packed         GST_locus              both_rise_n   297        63
+34:   exact         GST_locus                mean_core   297        63
+35:   exact         GST_locus               mean_flank   297        63
+36:   exact         GST_locus              median_core   297        63
+37:   exact         GST_locus             median_flank   297        63
+38:   exact         GST_locus              median_diff   297        63
+39:   exact         GST_locus                core_up_n   297        63
+40:   exact         GST_locus               flank_up_n   297        63
+41:   exact         GST_locus     flank_exceeds_core_n   297        63
+42:   exact         GST_locus              both_rise_n   297        63
+43:  packed density_scenarios                core_log2  1408       192
+44:  packed density_scenarios               flank_log2  1408       192
+45:  packed density_scenarios         core_minus_flank  1408       192
+46:   exact density_scenarios                core_log2  1408       256
+47:   exact density_scenarios               flank_log2  1408       256
+48:   exact density_scenarios         core_minus_flank  1408       256
+    version             study                   effect     n changed_n
+    changed_value direction_switches     max_abs
+            <int>              <int>       <num>
+ 1:           289                  0 0.106603883
+ 2:           310                  0 0.078068962
+ 3:           320                  0 0.195965984
+ 4:           320                  1 0.084735253
+ 5:           320                  0 0.195965984
+ 6:           301                  1 0.201726590
+ 7:           322                  0 0.078068962
+ 8:           336                  0 0.195965984
+ 9:           336                  0 0.084735253
+10:           336                  1 0.195965984
+11:           160                  0 0.003391009
+12:           160                  0 0.002028416
+13:           160                  0 0.006865345
+14:           160                  0 0.006727125
+15:           168                  0 0.003391009
+16:           168                  0 0.002076662
+17:           168                  0 0.006865345
+18:           168                  0 0.006727125
+19:           264                  0 0.008008320
+20:            NA                 NA          NA
+21:            NA                 NA          NA
+22:           312                  0 0.008008320
+23:            NA                 NA          NA
+24:            NA                 NA          NA
+25:            81                  0 0.004925133
+26:            81                  0 0.001518700
+27:            69                  0 0.009447487
+28:            73                  0 0.010214857
+29:            62                  0 0.025215158
+30:            39                  0 3.000000000
+31:            45                  0 3.000000000
+32:            50                  0 2.000000000
+33:            30                  0 2.000000000
+34:            63                  0 0.004925133
+35:            63                  0 0.001518700
+36:            48                  0 0.009447487
+37:            39                  0 0.010214857
+38:            45                  0 0.025215158
+39:            24                  0 2.000000000
+40:            51                  0 2.000000000
+41:            54                  0 5.000000000
+42:            15                  0 1.000000000
+43:          1408                  2 0.011971093
+44:          1408                  0 0.020201907
+45:          1407                  0 0.026325426
+46:          1408                  2 0.011971090
+47:          1408                  0 0.020201907
+48:          1407                  0 0.026325425
+    changed_value direction_switches     max_abs
+Saved all changed comparisons and per-outcome maxima in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66m6_spatial_versions.R"
+	User time (seconds): 0.48
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 102520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 31247
+	Voluntary context switches: 27
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:37:12 UTC 2026

@@ -1,0 +1,74 @@
+Sun Dec 27 16:12:36 UTC 2026
+Rscript 86_chemical_balance/section_86b_who_contributes.R
+4a1df3288f2d620b141045f1848bfc872e9dbdfb22421ba42318b16aa14be915  86_chemical_balance/section_86b_who_contributes.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  row_id               gene_id       name corrected_sites F0 F1 F2  F3
+1   1265  ENSMUSG00000026961.6     Lrrc26              15 NA NA  0  50
+2   1349  ENSMUSG00000118600.1 AL929275.1               1 NA NA NA  NA
+3   2095  ENSMUSG00000118578.1 AL845275.1               3 NA NA NA  NA
+4   2551  ENSMUSG00000087006.3    Gm13889              10 NA NA NA 100
+5   2833 ENSMUSG00000046229.10     Scand1               4 NA NA NA  NA
+6   4349  ENSMUSG00000078554.2    Fam229a               5 NA NA 50  NA
+, , defined = FALSE
+
+                  clean_v2
+Annotation         FALSE  TRUE
+  K119ub_Down          0    23
+  K119ub_Invariant     4   199
+  K119ub_Up            1    31
+
+, , defined = TRUE
+
+                  clean_v2
+Annotation         FALSE  TRUE
+  K119ub_Down         25  4893
+  K119ub_Invariant   165 18717
+  K119ub_Up          312 16127
+
+    unit           group original_before before     n unavailable  retained
+1  genes             all           20109  20109 20031          78 0.9961211
+2  genes legacy_opposing            5559   5559  5559           0 1.0000000
+3  genes       all_clean           18306  18365 18306          59 0.9967874
+4  genes        opposing            5111   5111  5111           0 1.0000000
+5  genes           depth           17583  17583 17583           0 1.0000000
+6  genes           short            6333   6333  6275          58 0.9908416
+7  genes            long            3987   3987  3987           0 1.0000000
+8  genes      long_clear            3171   3171  3171           0 1.0000000
+9  peaks             all           40497  40497 40239         258 0.9936292
+10 peaks legacy_opposing            1471   1471  1470           1 0.9993202
+11 peaks       all_clean           39737  39990 39737         253 0.9936734
+12 peaks        opposing            1442   1442  1441           1 0.9993065
+13 peaks           depth           34590  34590 34590           0 1.0000000
+14 peaks              Up           16158  16158 16127          31 0.9980814
+15 peaks        Up_depth           14246  14246 14246           0 1.0000000
+16 peaks            Down            4916   4916  4893          23 0.9953214
+17 peaks      Down_depth            4162   4162  4162           0 1.0000000
+18 peaks       Invariant           18916  18916 18717         199 0.9894798
+19 peaks Invariant_depth           16182  16182 16182           0 1.0000000
+19 sets in 86_chemical_balance/tables 
+	Command being timed: "Rscript 86_chemical_balance/section_86b_who_contributes.R"
+	User time (seconds): 0.98
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 150276
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 43644
+	Voluntary context switches: 29
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 16:12:37 UTC 2026

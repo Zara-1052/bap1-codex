@@ -1,0 +1,115 @@
+Mon Dec 28 22:26:28 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 92_provenance/section_92b2_date_effects.R
+9838443ca7809497bb1918478b44a33b41ff28a5522fa6e257b1be73771d4feb  92_provenance/section_92b2_date_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <name>
+                   name    fixed    half left_mate pair_min     ratio
+                 <char>    <num>   <num>     <num>    <num>     <num>
+ 1: H2AK119ubEarlyCtrl1 12003456 6057483  12003456 12003456 0.5046449
+ 2: H2AK119ubEarlyCtrl2 13081197 6571949  13081197 13081197 0.5023966
+ 3: H2AK119ubEarlyCtrl3  6683210 3345222   6683210  6683210 0.5005412
+ 4: H2AK119ubEarlyCtrl4 10604944 5313979  10604944 10604944 0.5010851
+ 5:  H2AK119ubEarlyMut1 19596077 9916611  19596077 19596077 0.5060508
+ 6:  H2AK119ubEarlyMut2 11050995 5576365  11050995 11050995 0.5046030
+ 7:  H2AK119ubEarlyMut3  6964791 3490928   6964791  6964791 0.5012251
+ 8:  H2AK119ubEarlyMut4  4792179 2400057   4792179  4792179 0.5008279
+ 9:   H3K27acEarlyCtrl1 15356269 7779793  15356269 15356269 0.5066200
+10:   H3K27acEarlyCtrl2 17177248 8727697  17177248 17177248 0.5080963
+11:   H3K27acEarlyCtrl3  8472477 4255701   8472477  8472477 0.5022971
+12:   H3K27acEarlyCtrl4  9420292 4736574   9420292  9420292 0.5028054
+13:    H3K27acEarlyMut1 11260304 5713335  11260304 11260304 0.5073873
+14:    H3K27acEarlyMut2  7984574 4087925   7984574  7984574 0.5119778
+15:    H3K27acEarlyMut3  7292027 3667986   7292027  7292027 0.5030132
+16:    H3K27acEarlyMut4  5220815 2624976   5220815  5220815 0.5027905
+    full_over_half_readable full_over_half_peaksum
+                      <num>                  <num>
+ 1:                1.981591               1.979907
+ 2:                1.990459               1.991070
+ 3:                1.997838               1.995911
+ 4:                1.995669               1.996373
+ 5:                1.976086               1.973826
+ 6:                1.981756               1.977543
+ 7:                1.995112               1.996182
+ 8:                1.996694               1.992154
+ 9:                1.973866               1.964060
+10:                1.968131               1.950922
+11:                1.990853               1.981255
+12:                1.988841               1.979214
+13:                1.970881               1.960052
+14:                1.953210               1.942540
+15:                1.988019               1.981812
+16:                1.988900               1.982705
+           group     N
+          <char> <int>
+1:         other 12700
+2:   ubUp_acFlat   945
+3:     canonical  3635
+4:       neither  1184
+5:     ubUp_acUp    25
+6: acDown_ubFlat   561
+7:  insufficient    55
+      version   mark    age       date     group     n     effect
+       <char> <char> <char>     <char>    <char> <int>      <num>
+ 1:      half     ac    P12 2024-12-06 canonical  3635 -0.3867801
+ 2:      half     ac    P12 2023-08-15 canonical  3635 -0.4758549
+ 3:      half     ub    P12 2024-12-06 canonical  3635  0.4879260
+ 4:      half     ub    P12 2023-08-15 canonical  3635  0.4329369
+ 5:     fixed     ac    P12 2024-12-06 canonical  3635 -0.3945627
+ 6:     fixed     ac    P12 2023-08-15 canonical  3635 -0.4837584
+ 7:     fixed     ub    P12 2024-12-06 canonical  3635  0.4696286
+ 8:     fixed     ub    P12 2023-08-15 canonical  3635  0.4369949
+ 9:  pair_min     ac    P12 2024-12-06 canonical  3635 -0.3945627
+10:  pair_min     ac    P12 2023-08-15 canonical  3635 -0.4837584
+11:  pair_min     ub    P12 2024-12-06 canonical  3635  0.4696286
+12:  pair_min     ub    P12 2023-08-15 canonical  3635  0.4369949
+13: left_mate     ac    P12 2024-12-06 canonical  3635 -0.3945627
+14: left_mate     ac    P12 2023-08-15 canonical  3635 -0.4837584
+15: left_mate     ub    P12 2024-12-06 canonical  3635  0.4696286
+16: left_mate     ub    P12 2023-08-15 canonical  3635  0.4369949
+Saved count matrices and 176 date-specific effects in 92_provenance/tables/time 
+	Command being timed: "Rscript 92_provenance/section_92b2_date_effects.R"
+	User time (seconds): 4.51
+	System time (seconds): 0.20
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 177372
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 80606
+	Voluntary context switches: 62
+	Involuntary context switches: 56
+	Swaps: 0
+	File system inputs: 91400
+	File system outputs: 11296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:26:33 UTC 2026

@@ -1,0 +1,59 @@
+Tue Dec 29 01:56:59 UTC 2026
+Rscript verification/core/check_input_integrity.R
+645d1aacc9810f098d118264f2e43502e34c21af20271b466024efbe46cf5c84  verification/core/check_input_integrity.R
+At the review 752 files and 76425488707 bytes
+Current 751 files and 76424121954 bytes
+        basis relocated    status     N
+       <char>    <char>    <char> <int>
+1:     sha256         0     match   756
+2:     sha256         1     match    12
+3:     sha256         0 different     5
+4: size_mtime         0     match    76
+        basis relocated    status     N
+       <char>    <char>    <char> <int>
+1:     sha256         0     match   752
+2:     sha256         1     match     2
+3:     sha256         1 different    10
+4:     sha256         0 different     8
+5:     sha256         0   missing     1
+6: size_mtime         0     match    76
+                                          manifest review_state live_state
+                                            <char>       <char>     <char>
+1: investigations/contacts/results/input_index.tsv        match  different
+2: investigations/contacts/results/input_index.tsv    different  different
+3: investigations/contacts/results/input_index.tsv        match    missing
+       N
+   <int>
+1:    13
+2:     5
+3:     1
+                         table changed failed
+1              original lookup       0      0
+2               stable sources       0      0
+3 three dated contact versions       0      0
+Checked 17 fields. Largest absolute difference 0 
+	Command being timed: "Rscript verification/core/check_input_integrity.R"
+	User time (seconds): 0.29
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24838
+	Voluntary context switches: 32
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 01:56:59 UTC 2026

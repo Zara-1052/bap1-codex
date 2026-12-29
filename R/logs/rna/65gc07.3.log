@@ -1,0 +1,45 @@
+Mon Dec 28 22:18:45 UTC 2026
+OPENBLAS_NUM_THREADS=2 Rscript 65_gst_runs/section_65gc07_recover_fold.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+ashr 2.2.63 
+aug 36804 Wald estimates, 0 unavailable probabilities
+  table     n    coefficient calls   up down signs_changed changed_at_calls
+1   aug 36804 mut minus ctrl  8248 6483 1765             0                0
+  median_absolute_reduction
+1                 0.1403157
+      seqnames    start      end width strand     Conc Conc_mut Conc_ctrl
+7083     chr12 39335082 39336601  1520      * 7.609177 8.564667  3.568482
+27900     chr6 24102782 24104845  2064      * 7.696239 8.637489  4.048930
+23957     chr4 98631315 98634463  3149      * 7.422926 8.317520  4.595800
+          Fold      p.value          FDR
+7083  4.731576 1.283527e-43 4.723894e-39
+27900 4.349538 4.855240e-43 8.934612e-39
+23957 3.567069 6.460436e-42 7.925663e-38
+agectrl 397170 Wald estimates, 3 unavailable probabilities
+    table      n       coefficient calls   up  down signs_changed
+1 agectrl 397170 young minus adult 13752 2822 10930             0
+  changed_at_calls median_absolute_reduction
+1                0                 0.2390925
+       seqnames     start       end width strand     Conc Conc_young Conc_adult
+155938    chr16  89588252  89588652   401      * 7.751288   2.956140   8.633724
+36835     chr10  61247860  61248260   401      * 7.093263   1.886702   7.981805
+386467     chr9 112445263 112445663   401      * 7.940263   3.256419   8.820719
+            Fold      p.value          FDR
+155938 -5.368444 7.419621e-51 2.946829e-45
+36835  -5.582197 5.516498e-40 1.095485e-34
+386467 -5.188931 2.719678e-39 3.600555e-34
+agemut 395715 Wald estimates, 3 unavailable probabilities
+   table      n       coefficient calls    up  down signs_changed
+1 agemut 395715 young minus adult 33763 10646 23117             0
+  changed_at_calls median_absolute_reduction
+1                0                  0.209231
+       seqnames     start       end width strand     Conc Conc_young Conc_adult
+68427     chr11 113800605 113801005   401      * 7.094392   3.528115   7.943297
+296109     chr5 141701018 141701418   401      * 7.644798   3.228219   8.519814
+139116    chr15  87197600  87198000   401      * 7.888719   3.132961   8.770471
+            Fold      p.value          FDR
+68427  -4.313533 3.153448e-78 1.247857e-72
+296109 -5.179222 3.183518e-77 6.298782e-72
+139116 -5.438084 9.617508e-77 1.268588e-71
+Saved reconstructed GST report columns in 65_gst_runs/tables 
+Mon Dec 28 22:19:55 UTC 2026

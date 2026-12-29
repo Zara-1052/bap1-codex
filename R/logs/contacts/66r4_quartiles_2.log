@@ -1,0 +1,133 @@
+Sat Dec 26 16:55:51 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66r4_CH_quartiles.R
+d621855d04acbc9c7c50dcd75060081d3755f71f3b78209fe15901d29bb4cad2  66_noncg/section_66r4_CH_quartiles.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   quartile     n         low        high
+      <int> <int>       <num>       <num>
+1:        1  1922 0.002478821 0.009832358
+2:        3  1921 0.013855551 0.019355460
+3:        4  1922 0.019359969 0.075646893
+4:        2  1921 0.009832815 0.013855523
+              group                             test    statistic      p_value
+             <char>                           <char>        <num>        <num>
+1:   MeCP2-Up (OLS) Jonckheere-Terpstra (increasing) 1.043672e+07 1.000000e+00
+2:   MeCP2-Up (OLS) Jonckheere-Terpstra (decreasing) 1.043672e+07 2.014302e-09
+3:   MeCP2-Up (OLS)                   Kruskal-Wallis 7.158210e+01 1.956286e-15
+4:    MeCP2-Up (QR) Jonckheere-Terpstra (increasing) 1.025444e+07 1.000000e+00
+5:    MeCP2-Up (QR) Jonckheere-Terpstra (decreasing) 1.025444e+07 2.027177e-14
+6:    MeCP2-Up (QR)                   Kruskal-Wallis 9.236824e+01 6.789244e-20
+7: MeCP2-Down (OLS) Jonckheere-Terpstra (increasing) 2.423970e+05 9.999805e-01
+8: MeCP2-Down (OLS) Jonckheere-Terpstra (decreasing) 2.423970e+05 1.954814e-05
+9: MeCP2-Down (OLS)                   Kruskal-Wallis 1.874682e+01 3.084104e-04
+       n
+   <int>
+1:  7686
+2:  7686
+3:  7686
+4:  7686
+5:  7686
+6:  7686
+7:  1200
+8:  1200
+9:  1200
+               group quartile quartile_label     n            ch_range
+              <char>    <int>         <char> <int>              <char>
+ 1:   MeCP2-Up (OLS)        1    Q1 (low CH)  1922 0.002479 - 0.009832
+ 2:   MeCP2-Up (OLS)        2             Q2  1921 0.009833 - 0.013856
+ 3:   MeCP2-Up (OLS)        3             Q3  1921 0.013856 - 0.019355
+ 4:   MeCP2-Up (OLS)        4   Q4 (high CH)  1922 0.019360 - 0.075647
+ 5:    MeCP2-Up (QR)        1    Q1 (low CH)  1922 0.002479 - 0.009832
+ 6:    MeCP2-Up (QR)        2             Q2  1921 0.009833 - 0.013856
+ 7:    MeCP2-Up (QR)        3             Q3  1921 0.013856 - 0.019355
+ 8:    MeCP2-Up (QR)        4   Q4 (high CH)  1922 0.019360 - 0.075647
+ 9: MeCP2-Down (OLS)        1    Q1 (low CH)   300 0.001872 - 0.013451
+10: MeCP2-Down (OLS)        2             Q2   300 0.013481 - 0.021893
+11: MeCP2-Down (OLS)        3             Q3   300 0.022001 - 0.031252
+12: MeCP2-Down (OLS)        4   Q4 (high CH)   300 0.031255 - 0.092308
+      median_ch mean_residual median_residual sd_residual     ci_lo      ci_hi
+          <num>         <num>           <num>       <num>     <num>      <num>
+ 1: 0.007690710      1.630876       1.4559559   0.7619344  1.422091  1.4951366
+ 2: 0.011780299      1.663630       1.5102549   0.7547407  1.473838  1.5513360
+ 3: 0.016187111      1.630765       1.5022304   0.7185913  1.459137  1.5524577
+ 4: 0.024698581      1.459787       1.3378786   0.5951199  1.307226  1.3710808
+ 5: 0.007690710      1.725747       1.5391433   0.7695089  1.500454  1.5872140
+ 6: 0.011780299      1.739421       1.5789780   0.7551310  1.550545  1.6237563
+ 7: 0.016187111      1.699394       1.5795009   0.7205076  1.528580  1.6212526
+ 8: 0.024698581      1.518806       1.3983445   0.5975016  1.365414  1.4310643
+ 9: 0.006065445     -1.044445      -0.9847807   0.2167028 -1.021870 -0.9692169
+10: 0.017470681     -1.078376      -0.9973402   0.2908830 -1.042073 -0.9649651
+11: 0.026286494     -1.129766      -1.0587579   0.3247741 -1.097757 -1.0137463
+12: 0.038563008     -1.169971      -1.0688463   0.3507439 -1.141141 -1.0203294
+    wilcox_p_vs_zero       residual_type
+               <num>              <char>
+ 1:     0.000000e+00                 OLS
+ 2:     0.000000e+00                 OLS
+ 3:     0.000000e+00                 OLS
+ 4:     0.000000e+00                 OLS
+ 5:     0.000000e+00 Quantile Regression
+ 6:     0.000000e+00 Quantile Regression
+ 7:     0.000000e+00 Quantile Regression
+ 8:     0.000000e+00 Quantile Regression
+ 9:     6.114137e-51                 OLS
+10:     6.114137e-51                 OLS
+11:     6.114137e-51                 OLS
+12:     6.114137e-51                 OLS
+   cg_group ch_group     n mean_residual median_residual sd_residual
+     <char>   <char> <int>         <num>           <num>       <num>
+1:   CG Low   CH Low  1970      1.751211        1.601930   0.8032710
+2:   CG Low  CH High  1873      1.653187        1.515916   0.7083426
+3:  CG High  CH High  1970      1.442634        1.315883   0.6038809
+4:  CG High   CH Low  1873      1.537902        1.378033   0.6917474
+   wilcox_p_vs_zero mean_ecker_cg mean_ecker_ch
+              <num>         <num>         <num>
+1:     0.000000e+00   0.005479163   0.009163441
+2:    1.618553e-307   0.005783868   0.021875473
+3:     0.000000e+00   0.022891119   0.021044132
+4:    1.618553e-307   0.023146772   0.009980249
+Saved the three sets of interval assignments and trend, location and joint tests in 66_noncg/tables/legacy58 
+	Command being timed: "Rscript 66_noncg/section_66r4_CH_quartiles.R"
+	User time (seconds): 2.82
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 135252
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39854
+	Voluntary context switches: 29
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:55:54 UTC 2026

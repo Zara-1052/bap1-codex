@@ -1,0 +1,68 @@
+Sat Dec 26 09:54:21 UTC 2026
+Rscript 11_workbooks/section_11d_partial_matches.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+p12_sorted_depth_correspondence_clue   20 rows
+  assignment_old_ids_in_public_order missing_old_id rmse_to_control_median
+1      mut_1,mut_2,mut_3,mut_5,mut_8          mut_6             0.01359709
+2      mut_1,mut_2,mut_5,mut_3,mut_8          mut_6             0.01398703
+3      mut_6,mut_2,mut_3,mut_5,mut_8          mut_1             0.02640354
+4      mut_6,mut_2,mut_5,mut_3,mut_8          mut_1             0.02660645
+5      mut_1,mut_2,mut_8,mut_5,mut_3          mut_6             0.03876690
+6      mut_1,mut_2,mut_8,mut_3,mut_5          mut_6             0.03933980
+  min_fraction max_fraction
+1    0.5353835    0.5733536
+2    0.5353835    0.5750713
+3    0.5353835    0.5992599
+4    0.5353835    0.5992599
+5    0.4971841    0.6174052
+6    0.4971841    0.6192548
+p12_mutant_depth_assignment_heuristic   720 rows
+                    sex_matches_proposed_metadata
+source               FALSE TRUE
+  adult                  0   14
+  adult_te               0   14
+  p12_early_modality     2    8
+  p12_tads               0   10
+workbook_sex_rna_checks   48 rows
+# A tibble: 6 × 6
+# Groups:   group [2]
+  group old_ids_in_public_order           missing_old_ids rmse_to_ctrl_depth_m…¹
+  <chr> <chr>                             <chr>                            <dbl>
+1 ctrl  ctrl_1,ctrl_2,ctrl_4,ctrl_5,ctrl… ""                             0.00799
+2 ctrl  ctrl_8,ctrl_2,ctrl_4,ctrl_5,ctrl… ""                             0.0283 
+3 ctrl  ctrl_5,ctrl_2,ctrl_4,ctrl_1,ctrl… ""                             0.0302 
+4 mut   mut_1,mut_2,mut_3,mut_5,mut_8     "mut_6"                        0.0136 
+5 mut   mut_1,mut_2,mut_8,mut_5,mut_3     "mut_6"                        0.0388 
+6 mut   mut_5,mut_2,mut_3,mut_1,mut_8     "mut_6"                        0.0398 
+# ℹ abbreviated name: ¹​rmse_to_ctrl_depth_median
+# ℹ 2 more variables: min_fraction <dbl>, max_fraction <dbl>
+p12_sex_constrained_depth_assignments   72 rows
+public_salmon_qc_3_libraries   3 rows
+public_salmon_qc_4_libraries   4 rows
+public_salmon_qc_5_libraries   5 rows
+public_salmon_qc_6_libraries   6 rows
+public_salmon_qc_7_libraries   7 rows
+public_salmon_qc_8_libraries   8 rows
+public_salmon_qc_9_libraries   9 rows
+public_salmon_qc_10_libraries   10 rows
+public_salmon_qc_12_libraries   12 rows
+public_salmon_qc_16_libraries   16 rows
+public_salmon_qc_19_libraries   19 rows
+public_salmon_qc_23_libraries   23 rows
+p12_partial_fingerprint_3_libraries   24 rows
+p12_partial_fingerprint_5_libraries   36 rows
+p12_partial_fingerprint_6_libraries   48 rows
+p12_partial_fingerprint_7_libraries   48 rows
+p12_partial_fingerprint_8_libraries   48 rows
+p12_partial_fingerprint_9_libraries   48 rows
+p12_partial_fingerprint_10_libraries   72 rows
+# A tibble: 4 × 4
+# Groups:   group [2]
+  group n_genes historical_assignment              mean_pair_contrast_correlat…¹
+  <chr>   <int> <chr>                                                      <dbl>
+1 ctrl     8475 ctrl_1,ctrl_2,ctrl_4,ctrl_5,ctrl_8                         0.799
+2 ctrl     8475 ctrl_4,ctrl_2,ctrl_1,ctrl_5,ctrl_8                         0.545
+3 mut      8991 mut_1,mut_2,mut_3,mut_5,mut_8                              0.792
+4 mut      8991 mut_1,mut_2,mut_3,mut_5,mut_6                              0.693
+# ℹ abbreviated name: ¹​mean_pair_contrast_correlation
+Sat Dec 26 09:54:33 UTC 2026

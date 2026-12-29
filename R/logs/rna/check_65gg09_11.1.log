@@ -1,0 +1,30 @@
+Mon Dec 28 23:23:07 UTC 2026
+ Rscript verification/rna/check_65gg09_11.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+/data2/codex/repos/mariner_hi-c/biomodal/downstream/peaks/MeCP2_ctrl_adultvsyoung_diffbind_results.txt 
+                                    "c89fa12e924c2bb9e48f6e3b0e6058ca36d4432816a552a7f43d0bbe2845eb83" 
+  /data2/rs_256/workdir/DPA/MeCP2/MeCP2_ctrl_adultvsyoung/MeCP2_ctrl_adultvsyoung_diffbind_results.txt 
+                                    "c89fa12e924c2bb9e48f6e3b0e6058ca36d4432816a552a7f43d0bbe2845eb83" 
+/data2/codex/repos/mariner_hi-c/biomodal/downstream/peaks/MeCP2_mut_adultvsyoung_diffbind_results.txt 
+                                   "a324a33801d322d59f7e8a2b217d239d2920f65e949edf1820f756ca1e2f33a2" 
+   /data2/rs_256/workdir/DPA/MeCP2/MeCP2_mut_adultvsyoung/MeCP2_mut_adultvsyoung_diffbind_results.txt 
+                                   "a324a33801d322d59f7e8a2b217d239d2920f65e949edf1820f756ca1e2f33a2" 
+
+FALSE  TRUE 
+    3    89 
+                                       table          field rows checked
+38 GST_no_mC_candidate_gain_peaks_CAC.tsv.gz     Fold_noncg 1013     972
+42 GST_no_mC_candidate_gain_peaks_CAC.tsv.gz adult_mCG_diff 1013     883
+43 GST_no_mC_candidate_gain_peaks_CAC.tsv.gz adult_hCG_diff 1013     883
+   missing_disagreement outside decision      max_abs largest_key example_key
+38                    0     972        0 1.178589e-07          33           1
+42                    0     803        0 9.155273e-07         839           2
+43                    0     802        0 1.525879e-06         174           2
+            current  reference  pass
+38 4.19488668441772  4.1948867 FALSE
+42 5.85833740234375  5.8583374 FALSE
+43 -3.5583324432373 -3.5583324 FALSE
+Error in write_checks(x, file.path(gst_checks, paste0("65g", id, ".tsv"))) : 
+  Inspect differences in verification/rna/65gg09_11.tsv
+Calls: finish_gst -> write_checks
+Execution halted

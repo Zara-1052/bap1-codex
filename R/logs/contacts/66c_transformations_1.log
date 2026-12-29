@@ -1,0 +1,88 @@
+Sat Dec 26 15:33:53 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66c_equal_library_rates.R
+4a3372ffa73384e0a8a95f3438671c07f807f76ed99f08a0a03bb64164e52143  66_noncg/section_66c_equal_library_rates.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    sample CA_percent lambda_percent
+    <char>      <num>          <num>
+1: ctrl_M1   2.524115      1.0631736
+2: ctrl_M2   2.241051      0.7868544
+3: ctrl_F1   2.226222      0.7900387
+4: ctrl_F2   2.300777      0.8668880
+5:  mut_M1   2.109272      0.6545781
+6:  mut_M2   2.483714      1.2507255
+7:  mut_F1   2.218811      0.9231191
+8:  mut_F2   2.521738      1.2953963
+Xkr4 mutant minus control CA, 0.01034294 percentage points
+   sample_id context     n raw_mean raw_median   raw_sd       q25      q75
+      <char>  <char> <int>    <num>      <num>    <num>     <num>    <num>
+1:   ctrl_M1      CA 19600 2.353101   1.958530 1.387741 1.4961478 2.779050
+2:   ctrl_M2      CA 19600 2.120955   1.675991 1.481745 1.1892231 2.549433
+3:   ctrl_F1      CA 19600 2.114955   1.661485 1.481244 1.1877341 2.531291
+4:   ctrl_F2      CA 19600 2.160143   1.723681 1.440094 1.2539378 2.581912
+5:    mut_M1      CA 19600 1.856017   1.382319 1.422830 0.9679365 2.237968
+6:    mut_M2      CA 19600 2.230668   1.755358 1.402901 1.3541876 2.591609
+7:    mut_F1      CA 19600 2.032415   1.545320 1.411040 1.1475961 2.401505
+8:    mut_F2      CA 19600 2.253656   1.810159 1.403358 1.3833714 2.629532
+   lambda_rate subtract_lambda_mean puc19_CpG
+         <num>                <num>     <num>
+1:   1.0631736            1.2899275     98.57
+2:   0.7868544            1.3341001     98.69
+3:   0.7900387            1.3249160     98.14
+4:   0.8668880            1.2932553     98.74
+5:   0.6545781            1.2014393     90.18
+6:   1.2507255            0.9799422     79.59
+7:   0.9231191            1.1092959     86.36
+8:   1.2953963            0.9582594     84.89
+                gene_id   CA_d_raw CA_d_ols_lambda CA_d_subtract_lambda
+                 <char>      <num>           <num>                <num>
+1: ENSMUSG00000051951.5 0.01034294      -0.1025542           -0.1438731
+   CA_d_quantile CA_edger_logFC CA_edger_fdr
+           <num>          <num>        <num>
+1:     0.0367602    -0.06591695  0.009320491
+Saved equal-library rates, design matrices and gene calls in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66c_equal_library_rates.R"
+	User time (seconds): 4.89
+	System time (seconds): 0.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 207868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 70578
+	Voluntary context switches: 27
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 79816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:33:58 UTC 2026

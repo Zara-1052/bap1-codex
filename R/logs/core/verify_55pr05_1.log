@@ -1,0 +1,50 @@
+Tue Dec 29 01:42:46 UTC 2026
+Rscript verification/external/check_55pr05.R
+a813f7cfa431f94e74cf2c1c94de8dde7491b7c4ebc74d86b54fbbf7114a4e1b  verification/external/check_55pr05.R
+                       table changed failed
+1     binned_assignments.tsv    2304      0
+2        binned_extremes.tsv      63      0
+3        binned_swaps.tsv.gz   32768      0
+4 calibrated_assignments.tsv     144      0
+5    calibrated_extremes.tsv      21      0
+6    calibrated_swaps.tsv.gz    2048      0
+7                  imbalance     256      0
+Checked 79 fields. Largest absolute difference 4.989488e-09 
+$rows
+[1] 16 24
+
+$extra
+character(0)
+
+$absent
+character(0)
+
+Error in compare_tables(actual[c(keys, metrics)], y, method, keys, metrics,  : 
+  calibrated table shape differs
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_55pr05.R"
+	User time (seconds): 1.10
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 115412
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35466
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Tue Dec 29 01:42:47 UTC 2026

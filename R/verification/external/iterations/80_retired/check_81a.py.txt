@@ -1,0 +1,48 @@
+"""Decode the old HDF5 arrays for an ordered, bytewise comparison.
+Run in the astra interpreter. The R extraction records an independent
+digest for each position or value vector, not the HDF5 encoding.
+"""
+from pathlib import Path
+import numpy as np
+import h5py, pandas as pd, hashlib, os
+work=Path(os.getenv("BAP1_WORK","/data2/codex/work"))
+old=work/'retained/discordance'
+tables=Path('81_joint_sites/tables')
+base=Path('81_joint_sites/noncg')
+receipt=pd.read_csv(tables/'CH_files.tsv',sep='\t')
+archived=pd.read_csv('../investigations/discordance/results/em_counts.tsv',sep='\t')
+inputs=pd.read_csv(tables/'CH_inputs.tsv',sep='\t')
+original=pd.read_csv('../investigations/contacts/results/deep_files.tsv',sep='\t')
+for row in inputs.itertuples():
+    target=original[original.path.map(lambda p:Path(p).name==row.file)]
+    assert len(target)==1 and row.bytes==target.bytes.item() and row.sha256==target.sha256.item()
+def digest(a):
+    sha=hashlib.sha256()
+    for start in range(0,len(a),1000000):
+        sha.update(a[start:start+1000000].tobytes())
+    return sha.hexdigest()
+report=[]
+for row in archived.itertuples():
+    chrom=row.chrom
+    src=old/(chrom+'.h5')
+    assert src.stat().st_size==row.bytes
+    with src.open('rb') as f:
+        assert hashlib.file_digest(f,'sha256').hexdigest()==row.sha256
+    with h5py.File(src) as x,h5py.File(base/(chrom+'.h5')) as y:
+        assert x.attrs['chrom']==chrom
+        for context in ['CAC','CC','CTC','other_CA']:
+            for key in ['p','ctrl','mut']:
+                r=receipt[(receipt.chrom==chrom)&(receipt.context==context)&(receipt.field==key)]
+                d=x[context][key]
+                n=getattr(row,context)
+                assert n==len(d)==r.n.item()
+                original=digest(d)
+                stored=digest(y[context][key]) if context in y else None
+                report.append(dict(chrom=chrom,context=context,field=key,n=n,
+                   expected=original,actual=r.sha256.item(),failed=original!=r.sha256.item(),
+                   stored=stored,stored_error=stored is not None and stored!=original))
+    print(chrom,'encoded reference and arrays checked',flush=True)
+result=pd.DataFrame(report)
+result.to_csv('verification/external/81a.tsv',sep='\t',index=False)
+print(result.groupby('field').n.sum())
+assert len(result)==len(receipt) and not result.failed.any() and not result.stored_error.any()

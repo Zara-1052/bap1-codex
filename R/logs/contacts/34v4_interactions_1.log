@@ -1,0 +1,106 @@
+Sun Dec 27 09:59:59 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34v4_competing_interactions.R
+f9d7960c40ce921481b9ada43e726a4feaf67cd6a8f9b32ce085012eda2ad07f  34_regional/section_34v4_competing_interactions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+87793 eligible, 4 lacking at least one outcome
+Warning message:
+In `[.data.table`(x, , ..outcomes) :
+  Both 'outcomes' and '..outcomes' exist in calling scope. Please remove the '..outcomes' variable in calling scope for clarity.
+                        model1                    model2
+                        <char>                    <char>
+ 1:                       main add_adult_k36me2_meanrank
+ 2: drop_adult_k36me2_meanrank                       all
+ 3:                       main add_adult_k36me2_meanrank
+ 4: drop_adult_k36me2_meanrank                       all
+ 5:                       main add_adult_k36me2_meanrank
+ 6: drop_adult_k36me2_meanrank                       all
+ 7:                       main add_adult_k36me2_meanrank
+ 8: drop_adult_k36me2_meanrank                       all
+ 9:                       main add_adult_k36me2_meanrank
+10: drop_adult_k36me2_meanrank                       all
+11:                       main add_adult_k36me2_meanrank
+12: drop_adult_k36me2_meanrank                       all
+13:                       main add_adult_k36me2_meanrank
+14: drop_adult_k36me2_meanrank                       all
+15:                       main add_adult_k36me2_meanrank
+16: drop_adult_k36me2_meanrank                       all
+17:                       main add_adult_k36me2_meanrank
+18: drop_adult_k36me2_meanrank                       all
+                    outcome      delta_q2          p025          p975
+                     <char>         <num>         <num>         <num>
+ 1:    adult_total_response  1.246064e-02  1.037776e-02  1.429943e-02
+ 2:    adult_total_response  4.896567e-04  1.052480e-04  8.507532e-04
+ 3:      adult_hmc_response  1.710611e-03  1.156097e-03  2.348547e-03
+ 4:      adult_hmc_response  3.332136e-04  1.532837e-04  5.141338e-04
+ 5:       adult_mc_response  2.841900e-03  1.986602e-03  3.722680e-03
+ 6:       adult_mc_response -1.741834e-05 -1.135610e-04  7.670167e-05
+ 7: adult_fraction_response  9.800168e-05 -2.025472e-05  2.100737e-04
+ 8: adult_fraction_response  1.465568e-04  2.191837e-05  2.598364e-04
+ 9:            all_CAC_diff  3.771213e-02  3.282316e-02  4.330575e-02
+10:            all_CAC_diff -4.050052e-05 -7.789154e-05 -7.800513e-06
+11:             all_CC_diff  2.509131e-04  1.909612e-05  4.732252e-04
+12:             all_CC_diff  7.197762e-05 -3.850101e-05  1.734184e-04
+13:            all_CTC_diff  3.023845e-02  2.596359e-02  3.525732e-02
+14:            all_CTC_diff  3.391780e-04  1.136382e-04  5.283196e-04
+15:       all_other_CA_diff  3.031059e-02  2.576499e-02  3.566080e-02
+16:       all_other_CA_diff  6.599705e-04  2.720004e-04  9.882119e-04
+17:      adult_gst_response  2.680799e-02  2.322963e-02  3.026457e-02
+18:      adult_gst_response  9.676404e-04  3.514416e-04  1.485357e-03
+83723 eligible, 7 lacking at least one outcome
+Warning message:
+In `[.data.table`(x, , ..outcomes) :
+  Both 'outcomes' and '..outcomes' exist in calling scope. Please remove the '..outcomes' variable in calling scope for clarity.
+87797 eligible, 0 lacking at least one outcome
+87797 eligible, 0 lacking at least one outcome
+Warning messages:
+1: In `[.data.table`(x, , ..outcomes) :
+  Both 'outcomes' and '..outcomes' exist in calling scope. Please remove the '..outcomes' variable in calling scope for clarity.
+2: In `[.data.table`(x, , ..outcomes) :
+  Both 'outcomes' and '..outcomes' exist in calling scope. Please remove the '..outcomes' variable in calling scope for clarity.
+Saved interaction terms, held-out estimates and chromosome support in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34v4_competing_interactions.R"
+	User time (seconds): 65.17
+	System time (seconds): 3.64
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2917672
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 1948280
+	Voluntary context switches: 2071
+	Involuntary context switches: 152
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 3328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 10:01:08 UTC 2026

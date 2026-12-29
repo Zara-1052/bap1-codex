@@ -1,0 +1,142 @@
+Mon Dec 28 22:07:02 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export AUDIT_MACS_IDS=MeCP2adult_S1ctrl1;  Rscript 91_alignment/section_91l2_macs.R
+9979c6e91df9dda87771cee8161c8589bb8ab2b95e1bdd330baf47bcc60d2487  91_alignment/section_91l2_macs.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+macs2 2.2.9.1
+MeCP2adult_S1ctrl1 F0 8022909 fragments
+      ch    left  span quality
+   <int>   <int> <int>   <int>
+1:     1 3006831    80      40
+2:     1 3007354   167      42
+3:     1 3007354   167      42
+4:     1 3007429   139      42
+5:     1 3007509   181      42
+6:     1 3007621   200      42
+2026-12-28 22:07:10 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm -q 0.01 --keep-dup all -n MeCP2adult_S1ctrl1_F0_macs2 --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                           tag   mode format fragments     d lambda_bg
+                        <char> <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_F0_macs2  macs2  BEDPE   8022909   169  0.725065
+   all_lines peaks      bp min_p below3 from3 from3_5 weak_q
+       <int> <int>   <int> <int>  <int> <int>   <int>  <int>
+1:     15438 15438 4596222     6      0     0       0      0
+2026-12-28 22:08:01 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm -q 0.1 --keep-dup all -n MeCP2adult_S1ctrl1_F0_macs2q0.1 --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                               tag      mode format fragments     d lambda_bg
+                            <char>    <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_F0_macs2q0.1 macs2q0.1  BEDPE   8022909   169  0.725065
+   all_lines peaks       bp min_p below3 from3 from3_5 weak_q
+       <int> <int>    <int> <int>  <int> <int>   <int>  <int>
+1:     48108 48108 14027584     5      0     0       0      0
+2026-12-28 22:08:55 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm --broad --broad-cutoff 0.1 --keep-dup all -n MeCP2adult_S1ctrl1_F0_macs2broad --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                                tag       mode format fragments     d lambda_bg
+                             <char>     <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_F0_macs2broad macs2broad  BEDPE   8022909   169  0.725065
+   all_lines peaks       bp   min_p below3 from3 from3_5 weak_q
+       <int> <int>    <int>   <num>  <int> <int>   <int>  <int>
+1:     55408 55408 24426261 3.09806      0  4123   15405   4024
+MeCP2adult_S1ctrl1 Q10 7192684 fragments
+      ch    left  span quality
+   <int>   <int> <int>   <int>
+1:     1 3006831    80      40
+2:     1 3007354   167      42
+3:     1 3007354   167      42
+4:     1 3007429   139      42
+5:     1 3007509   181      42
+6:     1 3007621   200      42
+2026-12-28 22:09:51 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm -q 0.01 --keep-dup all -n MeCP2adult_S1ctrl1_Q10_macs2 --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                            tag   mode format fragments     d lambda_bg
+                         <char> <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_Q10_macs2  macs2  BEDPE   7192684   170 0.6538804
+   all_lines peaks      bp min_p below3 from3 from3_5 weak_q
+       <int> <int>   <int> <int>  <int> <int>   <int>  <int>
+1:     13704 13704 3938565     6      0     0       0      0
+2026-12-28 22:10:35 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm -q 0.1 --keep-dup all -n MeCP2adult_S1ctrl1_Q10_macs2q0.1 --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                                tag      mode format fragments     d lambda_bg
+                             <char>    <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_Q10_macs2q0.1 macs2q0.1  BEDPE   7192684   170 0.6538804
+   all_lines peaks       bp min_p below3 from3 from3_5 weak_q
+       <int> <int>    <int> <int>  <int> <int>   <int>  <int>
+1:     91534 91534 26102404     4      0     0       0      0
+2026-12-28 22:11:19 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm --broad --broad-cutoff 0.1 --keep-dup all -n MeCP2adult_S1ctrl1_Q10_macs2broad --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                                 tag       mode format fragments     d
+                              <char>     <char> <char>     <num> <int>
+1: MeCP2adult_S1ctrl1_Q10_macs2broad macs2broad  BEDPE   7192684   170
+   lambda_bg all_lines  peaks       bp   min_p below3 from3 from3_5 weak_q
+       <num>     <int>  <int>    <int>   <num>  <int> <int>   <int>  <int>
+1: 0.6538804    107316 107316 48422232 2.83372   3179 38192   30624  40821
+MeCP2adult_S1ctrl1 D 7064543 fragments
+      ch    left  span quality
+   <int>   <int> <int>   <int>
+1:     1 3006831    80      40
+2:     1 3007354   167      42
+3:     1 3007429   139      42
+4:     1 3007509   181      42
+5:     1 3007621   200      42
+6:     1 3007626   159      42
+2026-12-28 22:12:09 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm -q 0.01 --keep-dup all -n MeCP2adult_S1ctrl1_D_macs2 --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                          tag   mode format fragments     d lambda_bg all_lines
+                       <char> <char> <char>     <num> <int>     <num>     <int>
+1: MeCP2adult_S1ctrl1_D_macs2  macs2  BEDPE   7064543   167 0.6308977      5772
+   peaks      bp min_p below3 from3 from3_5 weak_q
+   <int>   <int> <int>  <int> <int>   <int>  <int>
+1:  5772 1948292     6      0     0       0      0
+2026-12-28 22:12:57 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm -q 0.1 --keep-dup all -n MeCP2adult_S1ctrl1_D_macs2q0.1 --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                              tag      mode format fragments     d lambda_bg
+                           <char>    <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_D_macs2q0.1 macs2q0.1  BEDPE   7064543   167 0.6308977
+   all_lines peaks      bp min_p below3 from3 from3_5 weak_q
+       <int> <int>   <int> <int>  <int> <int>   <int>  <int>
+1:     16385 16385 5048582     5      0     0       0      0
+2026-12-28 22:13:45 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/RtmpVQlq53/measured_pairs.bedpe -f BEDPE -g mm --broad --broad-cutoff 0.1 --keep-dup all -n MeCP2adult_S1ctrl1_D_macs2broad --outdir /data2/bap1-r/work/contacts/sweep/RtmpVQlq53 
+                               tag       mode format fragments     d lambda_bg
+                            <char>     <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_D_macs2broad macs2broad  BEDPE   7064543   167 0.6308977
+   all_lines peaks      bp   min_p below3 from3 from3_5 weak_q
+       <int> <int>   <int>   <num>  <int> <int>   <int>  <int>
+1:     18649 18649 8370392 3.51916      0     0    2573   2007
+Saved MACS2 fits under 91_alignment/tables/recall 
+	Command being timed: "Rscript 91_alignment/section_91l2_macs.R"
+	User time (seconds): 435.77
+	System time (seconds): 15.98
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:32.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1029016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 136
+	Minor (reclaiming a frame) page faults: 4991112
+	Voluntary context switches: 4230
+	Involuntary context switches: 1339
+	Swaps: 0
+	File system inputs: 62960
+	File system outputs: 11187632
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:14:34 UTC 2026

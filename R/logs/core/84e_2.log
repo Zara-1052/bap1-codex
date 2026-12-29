@@ -1,0 +1,86 @@
+Sun Dec 27 15:10:43 UTC 2026
+Rscript 84_spatial_recount/section_84e_scale_and_selection.R
+2b67ccb65d4acebba9bbd51e2f7d566189ca3f7894e45c8e67c3f56fc0b7e96e  84_spatial_recount/section_84e_scale_and_selection.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       covered
+depth   FALSE  TRUE
+  FALSE    51     4
+  TRUE   5833 13217
+                             id ub  ac
+3343  chr11:101641176-101641753 35 429
+3344  chr11:101645915-101646498 36 503
+7564      chr17:8128317-8129319 51  53
+14561  chr5:124482902-124483798 40 732
+              name mark   age genotype       date readable_total
+1  H3K27acLateMut5   ac adult      mut 2025-04-01       13449414
+2  H3K27acLateMut4   ac adult      mut 2025-04-01       11600334
+3  H3K27acLateMut3   ac adult      mut 2024-08-12       10642571
+4  H3K27acLateMut2   ac adult      mut 2024-08-12       10837934
+5  H3K27acLateMut1   ac adult      mut 2024-01-03        8062921
+6 H3K27acLateCtrl5   ac adult     ctrl 2025-04-01       10695161
+                track condition      batch     T_read
+1  adult_ac_mut_all_5       mut 2025-04-01 3226415707
+2  adult_ac_mut_all_4       mut 2025-04-01 3107911028
+3  adult_ac_mut_all_3       mut 2024-08-12 4341534934
+4  adult_ac_mut_all_2       mut 2024-08-12 3587563006
+5  adult_ac_mut_all_1       mut 2024-01-03 2764838544
+6 adult_ac_ctrl_all_5      ctrl 2025-04-01 2795753062
+  full_ac_2025-04-01_ctrl full_ac_2024-08-12_ctrl full_ac_2024-01-03_ctrl
+1                3.281519                2.796289                2.732481
+2                3.274982                3.330139                3.293438
+3                3.688688                3.708024                3.710894
+4                3.982719                4.188735                4.010908
+5                3.793402                3.210821                3.172302
+6                4.729786                4.631496                4.496334
+  row          u         a group    rank
+1   0 -0.1920232 1.3906427 other   other
+2   1  0.5935789 0.4700464 other   other
+3   2  0.9826134 0.4122295 other       U
+4   3  0.7567366 0.4248731 other       U
+5   4  0.1718202 0.1651239 other neither
+6   5  0.2503156 0.8255184 other   other
+         
+              A  both neither other     U
+  A         381     0       0    22     0
+  both        0  3208       0    70     0
+  neither     0     0     504   154     0
+  other     752   342    1647 10626   560
+  U           0     0       0   203   581
+# A tibble: 8 × 5
+  rule  method   total classified changed_vs_depth
+  <chr> <chr>    <dbl>      <dbl>            <dbl>
+1 group depth    13217      4221.               0 
+2 group geo      13217      4236.             152.
+3 group plot     13217      3056.            3973.
+4 group plot_geo 13217      3058.            3963 
+5 rank  depth    13217      5638.               0 
+6 rank  geo      13217      5633.             163.
+7 rank  plot     13217      5635.             100.
+8 rank  plot_geo 13217      5633.             163.
+951624 labels across 9 date selections in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84e_scale_and_selection.R"
+	User time (seconds): 9.76
+	System time (seconds): 0.51
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 517616
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 302774
+	Voluntary context switches: 1962
+	Involuntary context switches: 32
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 69728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:10:54 UTC 2026

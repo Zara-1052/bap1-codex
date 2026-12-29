@@ -1,0 +1,105 @@
+Sat Dec 26 15:45:12 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_33m.R
+8d1473f2b9b5baaecf28cbf21bab7a5ed5ade7064c5a77ae3d09a1f04e0153e6  verification/contacts/check_33m.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                            staged identical
+                            <char>    <lgcl>
+1:     F4A_distance_decay_10kb.csv      TRUE
+2: F4C_compartment_segregation.csv      TRUE
+3:     F4DE_mark_selfassoc_dev.csv      TRUE
+4:        F4I_flip_loci_master.csv      TRUE
+      cls     tp n_peaks
+   <char> <char>   <int>
+1:   cPcG  adult    4852
+      cls     tp n_peaks
+   <char> <char>   <int>
+1:   cPcG  adult    6733
+      cls     tp PC1_WT_med
+   <char> <char>      <num>
+1:   cPcG  adult     0.3115
+      cls     tp PC1_WT_med
+   <char> <char>      <num>
+1:   cPcG  adult  0.4086667
+      cls     tp PC1_KO_med
+   <char> <char>      <num>
+1:   cPcG  adult  0.5161667
+      cls     tp PC1_KO_med
+   <char> <char>      <num>
+1:   cPcG  adult      0.633
+      cls     tp    frac_B
+   <char> <char>     <num>
+1:   cPcG  adult 0.3849959
+      cls     tp    frac_B
+   <char> <char>     <num>
+1:   cPcG  adult 0.3450171
+               stage fields largest failures
+              <char>  <int>   <num>    <int>
+1:           P13_cis      1       0        0
+2:         P13_trans      1       0        0
+3:         adult_cis      1       0        0
+4:       adult_trans      1       0        0
+5:         4F staged      4       0        0
+6:        4F classes      6     Inf       64
+7: 4H current sorted      5       0        0
+        stage      field     n missing abs_tol rel_tol   max_abs different
+       <char>     <char> <int>   <int>   <num>   <num>     <num>     <int>
+1: 4F classes    n_peaks    16       0   0e+00       0       Inf        16
+2: 4F classes PC1_WT_med    16       0   1e-14       0 0.0975000        16
+3: 4F classes PC1_KO_med    16       0   1e-14       0 0.1168333        16
+4: 4F classes     frac_B    16       0   1e-14       0 0.0399788        16
+   failures   row     record
+      <int> <int>     <char>
+1:       16     1 cPcG|adult
+2:       16     1 cPcG|adult
+3:       16     1 cPcG|adult
+4:       16     1 cPcG|adult
+Error in write_comparisons(tests, "33m.tsv") : 
+  Unresolved comparison in 33m.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_33m.R"
+	User time (seconds): 3.60
+	System time (seconds): 0.51
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 311028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 267768
+	Voluntary context switches: 1931
+	Involuntary context switches: 22
+	Swaps: 0
+	File system inputs: 20544
+	File system outputs: 24344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 15:45:16 UTC 2026

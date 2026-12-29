@@ -1,0 +1,86 @@
+Mon Dec 28 22:28:21 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92f_control_checks.R
+3ddf0749afe760710e95486515b4fd3522eb6c7872baf991968a1901d23f0eb1  92_provenance/section_92f_control_checks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+integer(0)
+    stage  rows missing dirty max_diff reverse
+   <char> <int>   <int> <int>    <num>   <num>
+1:  adult 95394       0  6946        0      -1
+2:    P13 95394       0  6946        0      -1
+                 gene_id gene_symbol log2FoldChange         padj
+                  <char>      <char>          <num>        <num>
+1: ENSMUSG00000004099.15       Dnmt1     0.31586183 3.879745e-03
+2: ENSMUSG00000032446.14       Eomes    -1.45363696 2.331576e-18
+3: ENSMUSG00000021901.10        Bap1    -0.09787965 8.093152e-01
+   sites nonmonotone overlap
+   <int>       <int>   <int>
+1: 16710           0       0
+   genes order_changes edge_changes
+   <int>         <int>        <int>
+1: 20672             0            0
+           set Mb_after_exclusion frac_me3_only frac_quiet frac_flank
+        <char>              <num>         <num>      <num>      <num>
+1:  ctrl_adult           41.37345     1.0000000 0.00000000  0.0000000
+2:   mut_adult           40.52400     0.7761018 0.04596289  0.0714811
+3:    p12_ctrl           44.86330     0.6558044 0.07607109  0.1663576
+4: me3late2022           48.74875     0.7435914 0.05017359  0.1147168
+   frac_ub_other Mb_quiet
+           <num>    <num>
+1:    0.00000000   0.0000
+2:    0.10645420   1.8626
+3:    0.10176692   3.4128
+4:    0.09151824   2.4459
+         class      ctrl       mut
+        <char>     <num>     <num>
+1: quiet_inter 0.6615617 0.6076509
+       b   me3_only      quiet me3_minus_quiet
+   <num>      <num>      <num>           <num>
+1: 0.000 -0.1645376 -0.1618606    -0.002676957
+2: 0.607 -0.2162704 -1.9033866     1.687116176
+Saved sign, region and background checks in 92_provenance/tables/checks 
+	Command being timed: "Rscript 92_provenance/section_92f_control_checks.R"
+	User time (seconds): 34.37
+	System time (seconds): 1.50
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 653752
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 109
+	Minor (reclaiming a frame) page faults: 714176
+	Voluntary context switches: 173
+	Involuntary context switches: 257
+	Swaps: 0
+	File system inputs: 18712
+	File system outputs: 864
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:28:57 UTC 2026

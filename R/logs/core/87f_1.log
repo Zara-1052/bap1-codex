@@ -1,0 +1,123 @@
+Sun Dec 27 16:28:27 UTC 2026
+Rscript 87_activity_precision/section_87f_measured_and_repeatable.R
+0fa96d37a71b5547f62d977c428d8f951dcf6b3f8c4f44f0f411330ac6df2c67  87_activity_precision/section_87f_measured_and_repeatable.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     label        day pair
+1        a 2023-08-15    0
+1.1    a_L 2023-08-15    0
+2        a 2024-12-06    0
+2.1    a_L 2024-12-06    0
+3        u 2023-08-15    0
+3.1    u_L 2023-08-15    0
+4        u 2024-12-06    0
+4.1    u_L 2024-12-06    0
+5        A 2024-01-03    0
+5.1    A_L 2024-01-03    0
+6        A 2024-08-12    0
+6.1    A_L 2024-08-12    0
+7        A 2025-04-01    0
+7.1    A_L 2025-04-01    0
+8        O 2025-03-10    0
+8.1    O_L 2025-03-10    0
+9        O 2025-07-31    0
+9.1    O_L 2025-07-31    0
+10       U 2023-09-27    0
+10.1   U_L 2023-09-27    0
+11       U 2024-01-03    0
+11.1   U_L 2024-01-03    0
+12       U 2024-07-25    0
+12.1   U_L 2024-07-25    0
+13       U 2025-05-14    0
+13.1   U_L 2025-05-14    0
+14       R 2025-01-07    0
+14.1   R_L 2025-01-07    0
+19       R 2024-07-25    0
+19.1   R_L 2024-07-25    0
+     a_2023-08-15_0 a_L_2023-08-15_0 a_2024-12-06_0 a_L_2024-12-06_0
+[1,]     0.60587831       -0.3985298     -0.4032542       -1.4702251
+[2,]     0.03862873        0.3192001      0.7110715        0.4114842
+[3,]    -0.14906043       -0.1964808      0.2304859       -0.7293565
+[4,]     0.04399397        0.3579576     -0.6527489       -0.4082432
+[5,]     0.41793285        0.7207560     -0.3117120        0.3842381
+[6,]     0.36840668        1.4864536      1.2800006        0.9821300
+     u_2023-08-15_0 u_L_2023-08-15_0
+[1,]     -0.9964055       -0.1914067
+[2,]      0.1673633        0.5181062
+[3,]     -0.7405819        0.3709364
+[4,]     -0.5439972        0.3240186
+[5,]     -1.1268160        0.6185206
+[6,]     -0.3531619        1.0164183
+  a_2023-08-15_0 a_L_2023-08-15_0 a_2024-12-06_0 a_L_2024-12-06_0
+2     0.61144543       -2.2656025     -0.4537930       -3.0870231
+3     0.06470806       -1.3489155      0.6547601       -0.9223330
+4    -0.17129862       -1.8748285      0.1427162       -2.1111105
+5     0.02012856       -1.3105572     -0.7400254       -1.8019613
+6     0.42640576       -1.2195781     -0.3939999       -1.2120116
+7     0.31096470        0.3055773      1.1850987        0.0653447
+  model           qr     explicit      partial
+1  grid 2.256528e-14 1.432188e-14 8.104628e-15
+  term   observed different_dates     ratio
+U    U 0.22115145      0.20583020 0.9307205
+u    u 0.12252259      0.08511845 0.6947164
+A    A 0.18863025      0.10488271 0.5560228
+a    a 0.06783686      0.03614169 0.5327736
+O    O 0.06541173      0.01808230 0.2764382
+R    R 0.11456924      0.07799349 0.6807542
+                 a              b permitted
+259 U_2023-09-27_0 A_2024-01-03_0      TRUE
+261 U_2024-01-03_0 A_2024-01-03_0     FALSE
+263 U_2024-07-25_0 A_2024-01-03_0      TRUE
+265 U_2025-05-14_0 A_2024-01-03_0      TRUE
+319 U_2023-09-27_0 A_2024-08-12_0      TRUE
+321 U_2024-01-03_0 A_2024-08-12_0      TRUE
+323 U_2024-07-25_0 A_2024-08-12_0      TRUE
+325 U_2025-05-14_0 A_2024-08-12_0      TRUE
+379 U_2023-09-27_0 A_2025-04-01_0      TRUE
+381 U_2024-01-03_0 A_2025-04-01_0      TRUE
+383 U_2024-07-25_0 A_2025-04-01_0      TRUE
+385 U_2025-05-14_0 A_2025-04-01_0      TRUE
+Smallest predictor eigenvalue -0.09415733 
+     method term   min_eigen valid    partial_r        slope
+1  observed    U  0.06058138  TRUE  0.331325919  1.547663645
+2  observed    A  0.06058138  TRUE -0.209678520 -0.723624785
+3  observed    O  0.06058138  TRUE -0.058244056 -0.313601508
+4  observed    R  0.06058138  TRUE -0.002265627 -0.008830036
+5   halfway    U  0.04767190  TRUE  0.337553541  1.795789032
+6   halfway    A  0.04767190  TRUE -0.213667714 -0.954598043
+7   halfway    O  0.04767190  TRUE -0.053261487 -0.400822386
+8   halfway    R  0.04767190  TRUE  0.024724247  0.107204318
+9  activity    U -0.08507263 FALSE           NA           NA
+10 activity    A -0.08507263 FALSE           NA           NA
+11 activity    O -0.08507263 FALSE           NA           NA
+12 activity    R -0.08507263 FALSE           NA           NA
+13   repeat    U -0.09453031 FALSE           NA           NA
+14   repeat    A -0.09453031 FALSE           NA           NA
+15   repeat    O -0.09453031 FALSE           NA           NA
+16   repeat    R -0.09453031 FALSE           NA           NA
+144 model entries with 72 incompatible estimates in 87_activity_precision/tables 
+	Command being timed: "Rscript 87_activity_precision/section_87f_measured_and_repeatable.R"
+	User time (seconds): 2.39
+	System time (seconds): 0.29
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 440576
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 130615
+	Voluntary context switches: 28
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 16:28:30 UTC 2026

@@ -1,0 +1,102 @@
+Sat Dec 26 12:04:15 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38o4_mutant_preference.R
+a1728b7d4df6f7ed5dc9e65269ddab5190cfd5e899f85bed6d178705fc6601af  38_gene_contacts/section_38o4_mutant_preference.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+310233 common triplets and 3390 focal genes
+other_1.0 ctrl_P13 75405 triplets in 1935 genes
+other_1.0 ctrl_adult 72979 triplets in 2140 genes
+other_1.0 mut_P13 76563 triplets in 1917 genes
+other_1.0 mut_adult 72064 triplets in 2137 genes
+other_1.0 ctrl_both 51973 triplets in 1656 genes
+other_1.0 mut_both 52321 triplets in 1634 genes
+other_1.0 all_four 41195 triplets in 1391 genes
+same_1.0 ctrl_P13 234828 triplets in 3091 genes
+same_1.0 ctrl_adult 237254 triplets in 3024 genes
+same_1.0 mut_P13 233670 triplets in 3106 genes
+same_1.0 mut_adult 238169 triplets in 3043 genes
+same_1.0 ctrl_both 213822 triplets in 2904 genes
+same_1.0 mut_both 213927 triplets in 2930 genes
+same_1.0 all_four 197693 triplets in 2764 genes
+other_1.5 ctrl_P13 30878 triplets in 683 genes
+other_1.5 ctrl_adult 25387 triplets in 745 genes
+other_1.5 mut_P13 32484 triplets in 720 genes
+other_1.5 mut_adult 26126 triplets in 797 genes
+other_1.5 ctrl_both 17907 triplets in 517 genes
+other_1.5 mut_both 18839 triplets in 549 genes
+other_1.5 all_four 14300 triplets in 449 genes
+same_1.5 ctrl_P13 159209 triplets in 1969 genes
+same_1.5 ctrl_adult 157979 triplets in 1932 genes
+same_1.5 mut_P13 160342 triplets in 2021 genes
+same_1.5 mut_adult 163420 triplets in 1955 genes
+same_1.5 ctrl_both 132784 triplets in 1690 genes
+same_1.5 mut_both 136204 triplets in 1727 genes
+same_1.5 all_four 118526 triplets in 1565 genes
+   assignment condition   measured triples genes same_direction_rows direction
+       <char>    <char>     <char>   <int> <int>               <int>     <num>
+1:  ctrl_both other_1.5   ctrl_P13   17907   517               17907 1.0000000
+2:  ctrl_both other_1.5 ctrl_adult   17907   517               17907 1.0000000
+3:  ctrl_both other_1.5    mut_P13   17907   517               17799 0.9898998
+4:  ctrl_both other_1.5  mut_adult   17907   517               17561 0.9872099
+   threshold_agree
+             <num>
+1:       1.0000000
+2:       1.0000000
+3:       0.8001758
+4:       0.7909022
+   condition    group  rows genes chromosomes target    stat      value
+      <char>   <char> <int> <int>       <int> <char>  <char>      <num>
+1: other_1.5 all_four 14300   449          19      T rho_gap -0.1355105
+2: other_1.5 all_four 14300   449          19      F rho_gap  0.1633791
+3: other_1.5 all_four 14300   449          19    F-T rho_gap  0.2988896
+            lo          hi
+         <num>       <num>
+1: -0.21766829 -0.05335277
+2:  0.06783543  0.25892280
+3:  0.19590615  0.40187314
+Saved mutant contact comparisons on common support in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38o4_mutant_preference.R"
+	User time (seconds): 37.37
+	System time (seconds): 0.84
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1076100
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 388250
+	Voluntary context switches: 25
+	Involuntary context switches: 50
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:04:54 UTC 2026

@@ -1,0 +1,89 @@
+Sat Dec 26 14:22:15 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 32_promoters/section_32n1_inside_outside.R
+6d79e5aaf3aba75bd3fccad04b6ee2b950287328c68ac2ec9c554d15522ff522  32_promoters/section_32n1_inside_outside.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom      tss   adult_lfc linear_reg_20_1000_sum
+   <char>    <num>       <num>                  <num>
+1:   chr9 34485893 -0.05560768               3.398607
+   inside_linear_reg_20_1000_sum outside_linear_reg_20_1000_sum
+                           <num>                          <num>
+1:                      3.291687                       1.380923
+    model1           model2     n      delta_q2          p025         p975
+    <char>           <char> <int>         <num>         <num>        <num>
+ 1:   base            split 10324  0.0282536154  0.0214187696 0.0352342300
+ 2:   base             pref 10324  0.0020355506  0.0002702172 0.0036699997
+ 3:   base             both 10324  0.0017039005 -0.0005124409 0.0035767409
+ 4:  split split_preference 10324  0.0006521478 -0.0005555217 0.0019421107
+ 5:  split       split_both 10324  0.0004120433 -0.0011788493 0.0019046583
+ 6:  split             body 10324  0.0438147505  0.0347857482 0.0531803757
+ 7:   body             full 10324  0.0005518359 -0.0009629960 0.0018478500
+ 8:   base            split  2841  0.0250806200  0.0087220213 0.0425782169
+ 9:   base             pref  2841 -0.0009152905 -0.0028262790 0.0012812264
+10:   base             both  2841 -0.0013538625 -0.0052126912 0.0013869265
+11:  split split_preference  2841 -0.0011754325 -0.0023774208 0.0001504840
+12:  split       split_both  2841 -0.0014866150 -0.0044500513 0.0006227025
+13:  split             body  2841  0.0525050007  0.0382204622 0.0741310002
+14:   body             full  2841 -0.0009178208 -0.0032280710 0.0013128703
+    chrom_better chrom_total    phase
+           <int>       <int>   <char>
+ 1:           18          19     full
+ 2:           13          19     full
+ 3:           12          19     full
+ 4:           13          19     full
+ 5:            8          19     full
+ 6:           19          19     full
+ 7:           12          19     full
+ 8:            4           5 reserved
+ 9:            3           5 reserved
+10:            3           5 reserved
+11:            2           5 reserved
+12:            2           5 reserved
+13:            5           5 reserved
+14:            3           5 reserved
+Saved models with the same distances and separate body candidates in 32_promoters/tables 
+	Command being timed: "Rscript 32_promoters/section_32n1_inside_outside.R"
+	User time (seconds): 19.81
+	System time (seconds): 1.76
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 425884
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 862680
+	Voluntary context switches: 1901
+	Involuntary context switches: 66
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:22:36 UTC 2026

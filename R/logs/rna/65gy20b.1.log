@@ -1,0 +1,71 @@
+Mon Dec 28 22:16:26 UTC 2026
+ Rscript 65_gst_young/section_65gy20b_early_refit.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+        id group measured        sf
+1 P12ctrl1  ctrl 21229555 1.1686244
+2  P12mut1   mut 16116506 0.8871661
+3 P12ctrl2  ctrl 17956644 0.9884603
+4  P12mut2   mut 17362403 0.9557491
+         (Intercept) Conditionmut
+P12ctrl1           1            0
+P12mut1            1            1
+P12ctrl2           1            0
+P12mut2            1            1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$Condition
+[1] "contr.treatment"
+
+using 'ashr' for LFC shrinkage. If used in published research, please cite:
+    Stephens, M. (2016) False discovery rates: a new deal. Biostatistics, 18:2.
+    https://doi.org/10.1093/biostatistics/kxw041
+  stage      n calls calls_10 minimum_q missing_q missing_p
+1   p12 164974     0        0 0.9999337         0         0
+      seqnames    start      end width strand     Conc Conc_mut Conc_ctrl
+19565    chr11 20542769 20543169   401      * 6.769700 5.908186  7.305379
+40460    chr13 54693855 54694255   401      * 6.638921 5.660974  7.216457
+               Fold      p.value       FDR
+19565 -0.0007811466 5.579403e-05 0.9999337
+40460 -0.0006254756 1.408239e-04 0.9999337
+         id group measured        sf
+5  P13ctrl1  ctrl 10473219 1.0738523
+6   P13mut1   mut  9453617 0.9693093
+7  P13ctrl2  ctrl  9389360 0.9627208
+8   P13mut2   mut 10410137 1.0673843
+9  P13ctrl3  ctrl  9644411 0.9888720
+10  P13mut3   mut  9782231 1.0030031
+11 P13ctrl4  ctrl  8424259 0.8637659
+12  P13mut4   mut  8390686 0.8603236
+13 P13ctrl5  ctrl 10055448 1.0310169
+14  P13mut5   mut 11506050 1.1797517
+         (Intercept) Conditionmut
+P13ctrl1           1            0
+P13mut1            1            1
+P13ctrl2           1            0
+P13mut2            1            1
+P13ctrl3           1            0
+P13mut3            1            1
+P13ctrl4           1            0
+P13mut4            1            1
+P13ctrl5           1            0
+P13mut5            1            1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$Condition
+[1] "contr.treatment"
+
+using 'ashr' for LFC shrinkage. If used in published research, please cite:
+    Stephens, M. (2016) False discovery rates: a new deal. Biostatistics, 18:2.
+    https://doi.org/10.1093/biostatistics/kxw041
+  stage     n calls calls_10 minimum_q missing_q missing_p
+1   p13 93156     0        0 0.3828666         0         0
+      seqnames     start       end width strand     Conc  Conc_mut Conc_ctrl
+3554      chr1 111006808 111007208   401      * 1.581265 0.0000000  2.581265
+20812    chr12 110478648 110479048   401      * 2.782047 0.7923143  3.587929
+             Fold      p.value       FDR
+3554  -0.02800147 4.109951e-06 0.3828666
+20812 -0.04221836 2.488973e-05 0.7772046
+Saved complete P12 and P13 reports in 65_gst_young/tables 
+Mon Dec 28 22:18:12 UTC 2026

@@ -1,0 +1,69 @@
+Sat Dec 26 12:49:42 UTC 2026
+Rscript 26_background/section_26e_igg_shape.R
+         class   territory    IgG_ctrl     IgG_mut     ub_ctrl      ub_mut
+        <char>       <num>       <num>       <num>       <num>       <num>
+1: quiet_inter 0.394759718 0.401889285 0.405736893 0.265874553 0.244208366
+2: quiet_genic 0.303810631 0.286224820 0.287489218 0.222559825 0.192389206
+3:       flank 0.187362964 0.178054564 0.177715896 0.214917843 0.238845045
+4:    ub_other 0.036683310 0.041356373 0.040519985 0.095661015 0.108431900
+5:      active 0.045226822 0.056697380 0.053534817 0.101863857 0.127606651
+6:    bivalent 0.001424711 0.001953085 0.001775695 0.008173501 0.007372461
+7:    me3_only 0.030731843 0.033824492 0.033227497 0.090949404 0.081146372
+8:       quiet 0.698570349 0.688114105 0.693226110 0.488434379 0.436597572
+   IgG_ctrl_enrich ub_ctrl_enrich IgG_mut_vs_ctrl_log2
+             <num>          <num>                <num>
+1:       1.0180605      0.6735098          0.013746376
+2:       0.9421159      0.7325610          0.006359067
+3:       0.9503189      1.1470668         -0.002746683
+4:       1.1273894      2.6077531         -0.029476047
+5:       1.2536229      2.2522886         -0.082804593
+6:       1.3708641      5.7369534         -0.137371492
+7:       1.1006334      2.9594517         -0.025690671
+8:       0.9850319      0.6991914          0.010678178
+         class upper_bound
+        <char>       <num>
+1: quiet_inter   0.6615617
+2: quiet_genic   0.7775700
+3:       flank   1.2070336
+4:      active   1.7966237
+5:    ub_other   2.3130900
+6:    me3_only   2.6888624
+7:    bivalent   4.1849176
+     valid    domains      quiet     b
+    <lgcl>      <num>      <num> <num>
+ 1:   TRUE -0.1645376 -0.1618606  0.00
+ 2:   TRUE -0.1678437 -0.1748995  0.05
+ 3:   TRUE -0.1712856 -0.1902265  0.10
+ 4:   TRUE -0.1748717 -0.2085028  0.15
+ 5:   TRUE -0.1786114 -0.2306726  0.20
+ 6:   TRUE -0.1825148 -0.2581320  0.25
+ 7:   TRUE -0.1865928 -0.2930379  0.30
+ 8:   TRUE -0.1908575 -0.3389104  0.35
+ 9:   TRUE -0.1953221 -0.4019204  0.40
+10:   TRUE -0.2000008 -0.4939923  0.45
+11:   TRUE -0.2049096 -0.6416871  0.50
+12:   TRUE -0.2100658 -0.9196570  0.55
+13:   TRUE -0.2154887 -1.6710777  0.60
+14:  FALSE -0.2211996         NA  0.65
+       n    pearson   spearman
+   <int>      <num>      <num>
+1:  2343 0.01452017 0.01689091
+    cohort        assay    cell     shape anchor       mean        min
+    <char>       <char>  <char>    <char> <char>      <num>      <num>
+1: primary RING1B_adult   ov_up territory  quiet  0.4170145  0.3109224
+2: primary RING1B_adult ov_down territory  quiet -0.2415560 -0.3923306
+3: primary RING1B_adult     hox territory  quiet -0.4254933 -0.5884716
+4: primary RING1B_adult   ov_up  igg_ctrl  quiet  0.4314763  0.3240394
+5: primary RING1B_adult ov_down  igg_ctrl  quiet -0.2376836 -0.3790407
+6: primary RING1B_adult     hox  igg_ctrl  quiet -0.4138104 -0.5632309
+           max count
+         <num> <int>
+1:  0.52714878     3
+2: -0.04321524     3
+3: -0.12082627     3
+4:  0.54546065     3
+5: -0.04469258     3
+6: -0.12237558     3
+Saved background, regional and paired sensitivity estimates in 26_background/tables/igg 
+Sat Dec 26 12:49:43 UTC 2026
+status=0

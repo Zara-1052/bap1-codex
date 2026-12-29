@@ -1,0 +1,1931 @@
+Tue Dec 29 03:27:51 UTC 2026
+BAP1_RUN_97C=run1 bash verification/chromatin/connected_97c.sh
+Start on Tue Dec 29 03:27:51 UTC 2026, working in /data2/bap1-r/work/chromatin/discussion_Kzr7Qh2W
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/nvme1n1    1.0T  963G   62G  95% /data2/codex/research/R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+[1] "data.table" "1.17.8"    
+[1] "dplyr" "1.1.4"
+[1] "tidyr" "1.3.1"
+[1] "xml2"  "1.4.1"
+[1] "jsonlite" "2.0.0"   
+[1] "GenomicRanges" "1.58.0"       
+[1] "reticulate" "1.45.0"    
+Tue Dec 29 03:27:51 UTC 2026
+Rscript 97_chromatin_discussion/section_97c01_percentile_shift.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    lib p99_input p99_plotted multiplier measured_ratio chr19_median
+1 Ctrl5   13.1623        8.49  0.6450240      0.6454552    0.6457862
+2 Ctrl6   14.8600        8.49  0.5713324      0.5714130    0.5715569
+3  Mut5   15.7400        8.49  0.5393901      0.5393724    0.5395627
+4  Mut6   17.2135        8.49  0.4932175      0.4935319    0.4937997
+       scope     source    control     mutant  log2_ratio      pooled
+1      T_all percentile 2073621346 1805010304 -0.20014540 -0.20025744
+2      T_all rpkm_input 3414416276 3498510661  0.03510193  0.03457646
+3 T_readable percentile 2042042654 1777547160 -0.20012517 -0.20023079
+4 T_readable rpkm_input 3362456696 3445237205  0.03508763  0.03455549
+     percent added_log2 percent_after_rounding
+1 -12.953717 -0.2352473             -12.944944
+2   2.462921  0.0000000               2.455682
+3 -12.952496 -0.2352128             -12.944944
+4   2.461906  0.0000000               2.455682
+# A tibble: 4 × 6
+  date       n_ctrl n_mut offset ratio_of_means percent
+  <chr>       <int> <int>  <dbl>          <dbl>   <dbl>
+1 2023-09-27      1     1 -0.299         -0.299   -18.7
+2 2024-01-03      1     1 -0.435         -0.435   -26.0
+3 2024-07-25      2     2 -0.170         -0.172   -11.1
+4 2025-05-14      2     2 -0.200         -0.200   -13.0
+Equal-date mean -0.275773 log2, equivalent to -17.399%
+# A tibble: 2 × 4
+  type      observed per_fragment per_coverage
+  <chr>        <dbl>        <dbl>        <dbl>
+1 frag_all    -0.276       -0.273       -0.239
+2 frag_q30u   -0.276       -0.275       -0.245
+# A tibble: 4 × 6
+  peak_start genotype me3_percent_min me3_percent_max gain_percent_min
+  <chr>      <chr>              <dbl>           <dbl>            <dbl>
+1 as_read    ctrl                27.6            38.8             17.2
+2 as_read    mut                 15.2            21.3             41.7
+3 workbook   ctrl                27.6            38.8             17.2
+4 workbook   mut                 15.2            21.3             41.7
+# ℹ 1 more variable: gain_percent_max <dbl>
+Saved 12 library identities, dates, denominators and tail fractions in 97_chromatin_discussion/tables 
+Tue Dec 29 03:27:52 UTC 2026
+Rscript 97_chromatin_discussion/section_97c02_other_marks.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        batch               track condition     T_read
+1  2024-01-03 adult_ac_ctrl_all_1      ctrl 2855383646
+2  2024-08-12 adult_ac_ctrl_all_2      ctrl 3120912624
+3  2024-08-12 adult_ac_ctrl_all_3      ctrl 3140950532
+4  2025-04-01 adult_ac_ctrl_all_4      ctrl 2870837424
+5  2025-04-01 adult_ac_ctrl_all_5      ctrl 2795753062
+6  2024-01-03  adult_ac_mut_all_1       mut 2764838544
+7  2024-08-12  adult_ac_mut_all_2       mut 3587563006
+8  2024-08-12  adult_ac_mut_all_3       mut 4341534934
+9  2025-04-01  adult_ac_mut_all_4       mut 3107911028
+10 2025-04-01  adult_ac_mut_all_5       mut 3226415707
+           
+            ctrl mut
+  H2A.Z        5   5
+  H2A.Zub      6   6
+  H2AK119ub    6   6
+  H3K27ac      5   5
+  H3K27me3     4   4
+  H3K36me3     6   6
+  MeCP2-GST    8   8
+[1] -0.04648936
+  mark_name n_ctrl n_mut          method     offset   percent
+1 H2AK119ub      6     6 mean over dates -0.2764747 -17.43941
+2   H3K27ac      5     5 mean over dates  0.1515952  11.07970
+3  H3K27me3      4     4 mean over dates  0.2363664  17.80219
+4     H2A.Z      5     5          pooled -0.2208751 -14.19552
+5   H2A.Zub      6     6          pooled -0.2854157 -17.94949
+6  H3K36me3      6     6          pooled -0.1919052 -12.45512
+7 MeCP2-GST      8     8          pooled -0.2109801 -13.60499
+  mark_name     offset reported_direction moves_in_reported_direction
+1 H2AK119ub -0.2764747               loss                        TRUE
+2   H3K27ac  0.1515952               gain                        TRUE
+3  H3K27me3  0.2363664               loss                       FALSE
+     region control mutant rescaled_mutant initial_percent apparent_percent
+1 unchanged     100    100        83.33333               0        -16.66667
+2    gained     100    150       125.00000              50         25.00000
+3  depleted     100     80        66.66667             -20        -33.33333
+  genotype domain active ratio relative_percent
+1  control    100     10  10.0                0
+2   mutant    100     40   2.5              -75
+Saved mark totals and separate numerical illustrations in 97_chromatin_discussion/tables 
+Tue Dec 29 03:27:53 UTC 2026
+Rscript 97_chromatin_discussion/section_97c02b_cross_mark.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 6
+  mark     class    n_ctrl n_mut lab_scale_pooled share_scale_pooled
+  <chr>    <chr>     <int> <int>            <dbl>              <dbl>
+1 H3K27ac  active        5     5          -0.0391            -0.228 
+2 H3K27ac  me3_only      5     5           0.505              0.350 
+3 H3K27ac  quiet         5     5           0.516              0.263 
+4 H3K27me3 active        4     4           0.836              0.622 
+5 H3K27me3 me3_only      4     4          -0.0387            -0.253 
+6 H3K27me3 quiet         4     4           0.269              0.0547
+            sample    mark genotype       date         run mapq   total ac_peak
+1 H3K27acLateCtrl1 H3K27ac     ctrl 2024-01-03 SRR37101562   q0 8795462 4076918
+2 H3K27acLateCtrl1 H3K27ac     ctrl 2024-01-03 SRR37101562  q15 8589158 4041772
+  me3_peak flank_ac flank_me3  remote     target      flank   distant   outside
+1   290030   922417    233815 1162095 0.03297496 0.02658360 0.1321244 0.5364748
+2   283730   912620    230614 1078385 0.03303351 0.02684943 0.1255519 0.5294333
+      mark mapq    target     flank    remote outside_own excess_vs_flank
+1  H3K27ac   q0 0.2688951 0.1923956 0.1643052   0.1268444      0.07649950
+2  H3K27ac  q15 0.2783184 0.1979379 0.1737442   0.1310258      0.08038047
+3 H3K27me3   q0 0.6823642 0.7003892 0.2074797   0.1332641     -0.01802495
+4 H3K27me3  q15 0.6920736 0.7069106 0.2239010   0.1389717     -0.01483701
+  excess_vs_remote excess_vs_closure
+1        0.1045899         0.1420508
+2        0.1045742         0.1472925
+3        0.4748845         0.5491001
+4        0.4681726         0.5531019
+Saved pooled and date-specific reference comparisons in 97_chromatin_discussion/tables 
+Tue Dec 29 03:27:54 UTC 2026
+Rscript 97_chromatin_discussion/section_97c03_relative_enrichment.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+             library genotype       n        N midpoint_share
+1  H2AK119ubLateMut1      mut 2024637 17646694      0.1147318
+2 H2AK119ubLateCtrl1     ctrl 2813704 27275201      0.1031598
+# A tibble: 4 × 7
+  version    field dates positive_depth positive_shifted  depth shifted_midpoint
+  <chr>      <chr> <int>          <int>            <int>  <dbl>            <dbl>
+1 historical acti…     4              4                3  0.330           0.0538
+2 historical me3_…     4              0                0 -0.165          -0.440 
+3 historical ov_up     4              4                4  0.711           0.435 
+4 historical quiet     4              0                0 -0.164          -0.440 
+# A tibble: 4 × 3
+  date       active_vs_quiet domain_vs_quiet
+  <chr>                <dbl>           <dbl>
+1 2023-09-27           0.292          0.0360
+2 2024-01-03           0.718         -0.0417
+3 2024-07-25           0.543          0.0133
+4 2025-05-14           0.422         -0.0101
+Relative enrichment +0.493531 log2 or +40.79% across 4 dates
+# A tibble: 4 × 6
+  class  date       percentile coverage_share percentile_bar depth_bar
+  <chr>  <chr>           <dbl>          <dbl>          <dbl>     <dbl>
+1 active 2023-09-27    -0.156           0.142         0.0596     0.335
+2 active 2024-01-03     0.0929          0.528         0.0596     0.335
+3 active 2024-07-25     0.213           0.383         0.0596     0.335
+4 active 2025-05-14     0.0890          0.289         0.0596     0.335
+Saved the class estimates and 48 plotted date values in 97_chromatin_discussion/tables 
+Tue Dec 29 03:27:55 UTC 2026
+Rscript 97_chromatin_discussion/section_97c04_domain_references.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  start_rule         density decile n_me3 n_quiet    ros_me3   ros_quiet
+1   original         per_bin      4   157    2748 -0.5091141 -0.22015670
+2   original         per_bin      5  1126    1778 -0.4097369 -0.09750571
+3   original         per_bin      6  2402     502 -0.3089115  0.06983451
+4   original         per_bin      7  2817      88 -0.1898076  0.12157995
+5   original per_readable_bp      4   382    2523 -0.4583234 -0.22391442
+6   original per_readable_bp      5  1239    1665 -0.3987289 -0.09495854
+  domain_minus_quiet
+1         -0.2889574
+2         -0.3122312
+3         -0.3787460
+4         -0.3113875
+5         -0.2344090
+6         -0.3037703
+# A tibble: 2 × 6
+  start_rule     n min_log2 max_log2 min_percent max_percent
+  <chr>      <int>    <dbl>    <dbl>       <dbl>       <dbl>
+1 original      14   -0.407   -0.280       -24.6       -17.6
+2 workbook      14   -0.407   -0.280       -24.6       -17.6
+  chrom   start     end        T localq_bins_local250 m_2023-09-27 c_2023-09-27
+1  chr1 4488208 4502154 221.3165                 4123          293          673
+  off_local250_2023-09-27
+1              -0.6233057
+  start_rule       date release min_abundance     n control observed expected
+1   original 2023-09-27   local            10 14303 2263441  1356513  1211206
+2   original 2024-01-03   local            10 14303 1758660  1308088  1229627
+3   original 2024-07-25   local            10 14303 3536458  4086764  3814458
+4   original 2025-05-14   local            10 14303 2600438  2109590  1993945
+  domain_vs_local
+1      0.16345822
+2      0.08923927
+3      0.09948086
+4      0.08133702
+Saved membership, denominators and contrasts in 97_chromatin_discussion/tables 
+Tue Dec 29 03:27:56 UTC 2026
+Rscript 97_chromatin_discussion/section_97c05_chromhmm.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 6
+  id     rows upstream bin_bp files matrix_names                                
+  <chr> <int>    <int>  <int> <int> <chr>                                       
+1 S12   28110     5000     10     1 matrix_Bullarda__h2ak119ub_state12_activeen…
+2 S3    11901     5000     10     2 matrix_Bullarda__h2ak119ub_state12_bivalent…
+# A tibble: 12 × 5
+   track             date         signal readable_total relative_signal
+   <chr>             <chr>         <dbl>          <dbl>           <dbl>
+ 1 H2AK119ubCtrl1.bw 2023-09-27 1367433.      47731468.          0.0286
+ 2 H2AK119ubCtrl2.bw 2024-01-03 1409156.      46562866.          0.0303
+ 3 H2AK119ubCtrl3.bw 2024-07-25 1355527.      43279607.          0.0313
+ 4 H2AK119ubCtrl4.bw 2024-07-25 1344202.      38306796.          0.0351
+ 5 H2AK119ubCtrl5.bw 2025-05-14 1284790.      41961904.          0.0306
+ 6 H2AK119ubCtrl6.bw 2025-05-14 1316708.      39749752.          0.0331
+ 7 H2AK119ubMut1.bw  2023-09-27 1101440.      38805408.          0.0284
+ 8 H2AK119ubMut2.bw  2024-01-03 1098802.      34447682.          0.0319
+ 9 H2AK119ubMut3.bw  2024-07-25 1251264.      36241955.          0.0345
+10 H2AK119ubMut4.bw  2024-07-25 1188176.      36165301.          0.0329
+11 H2AK119ubMut5.bw  2025-05-14 1174156.      36422660.          0.0322
+12 H2AK119ubMut6.bw  2025-05-14 1110277.      34700089.          0.0320
+S3 segments, percentile -0.22234, equal total +0.02142 log2
+   id               state            region n_ctrl n_mut percentile equal_total
+1 S12 S12_active_enhancer deeptools_windows      6     6  0.1717331  0.41704230
+2 S12 S12_active_enhancer          segments      6     6  0.1706744  0.41509375
+3  S3         S3_bivalent deeptools_windows      6     6 -0.2172202  0.02852159
+4  S3         S3_bivalent          segments      6     6 -0.2223354  0.02142333
+  dates negative      minimum    maximum  date_mean percentile_percent
+1     4        0  0.360895387 0.56466648 0.43575505           12.64109
+2     4        0  0.333852083 0.60963325 0.43013214           12.55845
+3     4        0  0.005082364 0.06567099 0.03575791          -13.97787
+4     4        1 -0.013395779 0.07587378 0.02360641          -14.28233
+  depth_percent changes_sign
+1     33.518745        FALSE
+2     33.338532        FALSE
+3      1.996637         TRUE
+4      1.496033         TRUE
+Saved 16 date-specific observations and 4 pooled estimates in 97_chromatin_discussion/tables 
+Tue Dec 29 03:27:59 UTC 2026
+Rscript 97_chromatin_discussion/section_97c05b_peak_definition.R
+     mark            file autosomal
+   <char>          <char>     <int>
+1:    me3 K27me3_ctrl.bed     15091
+2:     k4  K4me3_ctrl.bed      9367
+3:     ac  K27ac_ctrl.bed     19105
+4:   atac   ATAC_ctrl.bed     36335
+                                                             sha256
+                                                             <char>
+1: 551de3c95c090b3a1538066b341abe1d27e9effdc138548c3573c8809cb44da7
+2: 813fdaeaa5cad85d2b5091b66810e296ad4825ba372af7e4886b2b38cc45f01a
+3: 3af21fe3f974ef073f0d597f7014ae45f66b68b724e3588f9c040b2fe6e1acea
+4: d2ac960a22a06918e5b893c15997e0c31122f1d4195e1f007c47c8e0504f38a7
+chr1 3065 bins in 22a, 2177 with H3K4me3
+    chrom   start     end     k4     ac   atac same_bin shared_base
+   <char>   <int>   <int> <lgcl> <lgcl> <lgcl>   <lgcl>      <lgcl>
+1:   chr1 9648900 9648950  FALSE  FALSE   TRUE    FALSE       FALSE
+2:   chr1 9648950 9649000  FALSE  FALSE   TRUE    FALSE       FALSE
+3:   chr1 9649000 9649050  FALSE  FALSE   TRUE    FALSE       FALSE
+4:   chr1 9649050 9649100  FALSE  FALSE   TRUE    FALSE       FALSE
+5:   chr1 9649100 9649150  FALSE  FALSE   TRUE    FALSE       FALSE
+6:   chr1 9649150 9649200  FALSE  FALSE   TRUE    FALSE       FALSE
+      chr    lib     definition  bins n_midpoint intensity readable_n
+   <char> <char>         <char> <int>      <num>     <num>      <int>
+1:   chr1  Ctrl1   any_activity  3065      16928   1475519    2256175
+2:   chr1  Ctrl1    k4_same_bin  2177      11949   1020473    2256175
+3:   chr1  Ctrl1 k4_shared_base  2177      11949   1020473    2256175
+   readable_intensity
+                <num>
+1:          195089168
+2:          195089168
+3:          195089168
+chr2 2757 bins in 22a, 1924 with H3K4me3
+chr3 2848 bins in 22a, 2265 with H3K4me3
+chr4 2110 bins in 22a, 1299 with H3K4me3
+chr5 1921 bins in 22a, 1297 with H3K4me3
+chr6 2703 bins in 22a, 2129 with H3K4me3
+chr7 1475 bins in 22a, 847 with H3K4me3
+chr8 1965 bins in 22a, 1275 with H3K4me3
+chr9 1769 bins in 22a, 1288 with H3K4me3
+chr10 2462 bins in 22a, 1975 with H3K4me3
+chr11 1928 bins in 22a, 1211 with H3K4me3
+chr12 1863 bins in 22a, 1224 with H3K4me3
+chr13 2197 bins in 22a, 1696 with H3K4me3
+chr14 2407 bins in 22a, 1873 with H3K4me3
+chr15 1831 bins in 22a, 1287 with H3K4me3
+chr16 1393 bins in 22a, 992 with H3K4me3
+chr17 1317 bins in 22a, 884 with H3K4me3
+chr18 1495 bins in 22a, 1113 with H3K4me3
+chr19 855 bins in 22a, 638 with H3K4me3
+       definition  bins dates negative_midpoint negative_plotted   midpoint
+           <char> <int> <int>             <int>            <int>      <num>
+1:   any_activity 38361     4                 4                4 -0.1544120
+2:    k4_same_bin 27394     4                 4                4 -0.1505259
+3: k4_shared_base 27394     4                 4                4 -0.1505259
+     coverage    plotted
+        <num>      <num>
+1: -0.1520171 -0.4273207
+2: -0.1455277 -0.4208808
+3: -0.1455277 -0.4208808
+Saved the coded and text-based definitions in 97_chromatin_discussion/tables 
+Tue Dec 29 03:28:52 UTC 2026
+Rscript 97_chromatin_discussion/section_97c06_regional_calls.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        panel               region       scale n_zero  displayed coefficient
+1     me3late chr1:4488208-4494872  percentile      0 -1.0462860  -1.0288834
+15810 me3late chr1:4488208-4494872 equal_total      0 -0.7971897  -0.7834289
+                 p     adjusted decision
+1     6.647220e-07 3.877709e-05     down
+15810 7.802673e-06 4.800874e-04     down
+    panel       scale intervals tested  down   up median_log2FC
+1 me3late equal_total     15809  15809  4888 1238    -0.2292311
+2 me3late  percentile     15809  15809  9916  456    -0.4735291
+3 pcgenes equal_total     20993  20989  5758 1921    -0.2451618
+4 pcgenes  percentile     20993  20989 11421  707    -0.4907992
+  median_coefficient
+1         -0.2310465
+2         -0.4765010
+3         -0.2467146
+4         -0.4920478
+     panel decision_old decision_new regions
+1  me3late         down         down    4888
+2  me3late         down      no call    5028
+3  me3late      no call      no call    4655
+4  me3late      no call           up     782
+5  me3late           up           up     456
+6  pcgenes         down         down    5758
+7  pcgenes         down      no call    5663
+8  pcgenes      no call      no call    7647
+9  pcgenes      no call           up    1214
+10 pcgenes     untested     untested       4
+11 pcgenes           up           up     707
+# A tibble: 2 × 10
+  panel   down_equal_total down_percentile up_equal_total up_percentile
+  <chr>              <int>           <int>          <int>         <int>
+1 me3late             4888            9916           1238           456
+2 pcgenes             5758           11421           1921           707
+# ℹ 5 more variables: median_log2FC_equal_total <dbl>,
+#   median_log2FC_percentile <dbl>, fewer_down <int>, percent_fewer <dbl>,
+#   percent_smaller_median <dbl>
+# A tibble: 2 × 6
+  any_zero intervals offset max_centering_error min_shift max_shift
+  <lgl>        <int>  <dbl>               <dbl>     <dbl>     <dbl>
+1 FALSE        20422 -0.276                   0    0.245      0.245
+2 TRUE           567 -0.276                   0    0.0799     0.334
+Saved 36802 paired interval records and call transitions in 97_chromatin_discussion/tables 
+Tue Dec 29 03:28:58 UTC 2026
+Rscript 97_chromatin_discussion/section_97c07_gst.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                        (Intercept) Conditionmut
+adult_gst_ctrl_250724_1           1            0
+adult_gst_ctrl_250724_2           1            0
+adult_gst_ctrl_250917_1           1            0
+adult_gst_ctrl_250917_2           1            0
+adult_gst_ctrl_250917_3           1            0
+adult_gst_ctrl_250917_4           1            0
+adult_gst_ctrl_250917_5           1            0
+adult_gst_mut_250724_1            1            1
+adult_gst_mut_250724_2            1            1
+adult_gst_mut_250917_1            1            1
+adult_gst_mut_250917_2            1            1
+adult_gst_mut_250917_3            1            1
+adult_gst_mut_250917_4            1            1
+adult_gst_mut_250917_5            1            1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$Condition
+[1] "contr.treatment"
+
+  peak_id   log2FC     lfcSE     stat       pvalue         padj  baseMean
+1       0 5.226762 0.4068073 12.84825 8.797610e-38 1.380917e-32 108.02279
+2       1 3.915827 0.3262000 12.00438 3.369941e-33 1.763209e-28  50.03732
+3       2 5.075227 0.4165317 12.18449 3.760007e-34 2.950948e-29  78.80098
+4       3 3.977971 0.3385184 11.75112 6.968720e-32 2.293763e-27  59.06052
+5       4 3.576593 0.3051818 11.71955 1.012083e-31 2.293763e-27  50.67857
+6       5 4.091128 0.3496575 11.70039 1.268763e-31 2.489393e-27  52.92140
+  missing_p missing_q
+1     FALSE     FALSE
+2     FALSE     FALSE
+3     FALSE     FALSE
+4     FALSE     FALSE
+5     FALSE     FALSE
+6     FALSE     FALSE
+Full library sizes, 7375 higher and 1318 lower of 199515 windows
+            scale original n_windows ctrl mut missing_q   up down median_log2FC
+1   diffbind_full     TRUE    199515    7   7     42550 7375 1318   -0.09767603
+2      share_q30u     TRUE    199515    7   7     58022 7413 1034   -0.06048629
+3         aut_q15     TRUE    199515    7   7         0 7400 1021   -0.06969530
+4      background     TRUE    199515    7   7     54154 7458 1010   -0.05433380
+5      percentile     TRUE    199515    7   7     30946 6725 2032   -0.20403130
+6       rle_peaks     TRUE    199515    7   7         0 7478 1029   -0.06728143
+7         outside    FALSE    199515    7   7     54154 7458 1010   -0.05432723
+8 percentile_full    FALSE    199515    7   7     30946 6725 2032   -0.20403136
+  gains_per_loss more_gains
+1       5.595599       TRUE
+2       7.169246       TRUE
+3       7.247796       TRUE
+4       7.384158       TRUE
+5       3.309547       TRUE
+6       7.267250       TRUE
+7       7.384158       TRUE
+8       3.309547       TRUE
+   endpoint          kind             pool Tmeff2_log2
+1  original         rnorm    8v8_all_adult  0.01706344
+2  restored         rnorm    8v8_all_adult  0.01706344
+3  original          norm    8v8_all_adult  0.26452662
+4  restored          norm    8v8_all_adult  0.26452662
+5  original         share    8v8_all_adult  0.25175233
+6  restored         share    8v8_all_adult  0.25175233
+9  original         rnorm   7v7_diffbind14  0.10242038
+10 restored         rnorm   7v7_diffbind14  0.10242038
+11 original          norm   7v7_diffbind14  0.26253519
+12 restored          norm   7v7_diffbind14  0.26253519
+13 original         share   7v7_diffbind14  0.23487047
+14 restored         share   7v7_diffbind14  0.23487047
+17 original         rnorm           260404 -0.41144530
+18 restored         rnorm           260404 -0.41144530
+19 original          norm           260404  0.27626865
+20 restored          norm           260404  0.27626865
+21 original         share           260404  0.34400647
+22 restored         share           260404  0.34400647
+25 original         rnorm           250724  0.33489169
+26 restored         rnorm           250724  0.33489169
+27 original          norm           250724  0.43020280
+28 restored          norm           250724  0.43020280
+29 original         share           250724  0.35355374
+30 restored         share           250724  0.35355374
+33 original         rnorm           250917  0.02136972
+34 restored         rnorm           250917  0.02136972
+35 original          norm           250917  0.16725614
+36 restored          norm           250917  0.16725614
+37 original         share           250917  0.17952723
+38 restored         share           250917  0.17952723
+47 original pooled_bigwig MeCP2Ctrl/Mut.bw  0.01706346
+48 restored pooled_bigwig MeCP2Ctrl/Mut.bw  0.01706346
+   endpoint          kind             pool n_genes excluded      median
+1  original         rnorm    8v8_all_adult   20083        4 -0.31878849
+3  original          norm    8v8_all_adult   20083        4 -0.12270590
+5  original         share    8v8_all_adult   20061       26 -0.11101785
+7  original         rnorm   7v7_diffbind14   20083        4 -0.22779794
+9  original          norm   7v7_diffbind14   20083        4 -0.10061806
+11 original         share   7v7_diffbind14   20054       33 -0.09415797
+13 original         rnorm           260404   20083        4 -0.96702328
+15 original          norm           260404   20083        4 -0.27803589
+17 original         share           260404   19982      105 -0.21187373
+19 original         rnorm           250724   20077       10 -0.15758936
+21 original          norm           250724   20077       10 -0.04344437
+23 original         share           250724   19958      129 -0.07686103
+25 original         rnorm           250917   20083        4 -0.24165937
+27 original          norm           250917   20083        4 -0.11903589
+29 original         share           250917   20047       40 -0.09722358
+31 original pooled_bigwig MeCP2Ctrl/Mut.bw   20083        4 -0.31878849
+   frac_negative
+1      0.9611612
+3      0.8346861
+5      0.8213449
+7      0.9278494
+9      0.7847931
+11     0.7777501
+13     0.9804810
+15     0.7853906
+17     0.7399660
+19     0.7248095
+21     0.5704538
+23     0.6262151
+25     0.9311856
+27     0.8220883
+29     0.7835088
+31     0.9611612
+  endpoint  kind           pool n_genes excluded      median frac_negative
+1 original  norm  8v8_all_adult   20083        4 -0.12270590     0.8346861
+2 original share  8v8_all_adult   20061       26 -0.11101785     0.8213449
+3 original  norm 7v7_diffbind14   20083        4 -0.10061806     0.7847931
+4 original share 7v7_diffbind14   20054       33 -0.09415797     0.7777501
+5 restored  norm  8v8_all_adult   20083        4 -0.12270592     0.8346363
+6 restored share  8v8_all_adult   20061       26 -0.11098637     0.8214446
+7 restored  norm 7v7_diffbind14   20083        4 -0.10061806     0.7847931
+8 restored share 7v7_diffbind14   20054       33 -0.09409636     0.7781490
+  pooled_bigwig  rnorm_all pool_change scale_change total_change
+1    -0.3187885 -0.3187885  0.00000000    0.1960826    0.1960826
+2    -0.3187885 -0.3187885  0.00000000    0.2077706    0.2077706
+3    -0.3187885 -0.3187885  0.09099055    0.1271799    0.2181704
+4    -0.3187885 -0.3187885  0.09099055    0.1336400    0.2246305
+5    -0.3187855 -0.3187855  0.00000000    0.1960796    0.1960796
+6    -0.3187855 -0.3187855  0.00000000    0.2077992    0.2077992
+7    -0.3187855 -0.3187855  0.09098761    0.1271799    0.2181675
+8    -0.3187855 -0.3187855  0.09098761    0.1337016    0.2246892
+Saved GST counts and gene medians in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:00 UTC 2026
+Rscript 97_chromatin_discussion/section_97c08_benchmark.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   unit genotype       N p99_cov fly_input fly_only calibrated lab_fragments
+1 pair1     ctrl 1457168       3     31699    10707   21.60138      18.88977
+2 pair2     ctrl 1491987       3     31699    11240   21.56536      18.92384
+3 pair1      mut 1520531       3     39268     5118   23.03540      18.95118
+4 pair2      mut 1561615       3     39268     4432   23.28149      18.98964
+# A tibble: 6 × 9
+  mark      unit  calibrated percentile depth_difference same_percentile   error
+  <chr>     <chr>      <dbl>      <dbl>            <dbl> <lgl>             <dbl>
+1 H2AK119ub pair1     1.43       0.0614           0.0614 TRUE            -1.37  
+2 H2AK119ub pair2     1.72       0.0658           0.0658 TRUE            -1.65  
+3 H3K27me3  pair1     0.458      0.497            0.0816 FALSE            0.0382
+4 H3K27me3  pair2     0.581      0.0596           0.0596 TRUE            -0.522 
+5 H3K36me2  pair1     0.0875     0.0107           0.0107 TRUE            -0.0768
+6 H3K36me2  pair2    -0.0755     0.0120           0.0120 TRUE             0.0874
+# ℹ 2 more variables: percent_log2 <dbl>, percent_linear_excess <dbl>
+       esc
+adult   FALSE TRUE Sum
+  FALSE     0    9   9
+  TRUE      7   15  22
+  Sum       7   24  31
+      esc
+family FALSE TRUE
+    M1     0    1
+    M2     1    1
+    M3     0    2
+    M4     0    2
+    M5     0    1
+    M6     0    2
+    M7     0    1
+    M8     6   12
+    M9     0    2
+# A tibble: 4 × 6
+  version     unit  methods highest recovered   gap
+  <chr>       <chr>   <int>   <dbl>     <dbl> <dbl>
+1 as_reported pair1      24   0.923      64.4 0.511
+2 as_reported pair2      24   0.661      38.5 1.05 
+3 updated     pair1      24   0.923      64.4 0.511
+4 updated     pair2      24   0.661      38.5 1.05 
+        mark  unit   bin         S all_pass calibrated     version      error
+1  H2AK119ub pair1  1000 0.9230767     TRUE   1.434022 as_reported -0.5109454
+2  H2AK119ub pair2  1000 0.6614850     TRUE   1.716128 as_reported -1.0546429
+3  H2AK119ub pair1  5000 1.0220946     TRUE   1.434022 as_reported -0.4119275
+4  H2AK119ub pair2  5000 0.8447004     TRUE   1.716128 as_reported -0.8714274
+5  H2AK119ub pair1 10000 1.0575275     TRUE   1.434022 as_reported -0.3764946
+6  H2AK119ub pair2 10000 0.9340460     TRUE   1.716128 as_reported -0.7820819
+7  H2AK119ub pair1  1000 0.9230767     TRUE   1.434022     updated -0.5109454
+8  H2AK119ub pair2  1000 0.6614850     TRUE   1.716128     updated -1.0546429
+9  H2AK119ub pair1  5000 1.0220946     TRUE   1.434022     updated -0.4119275
+10 H2AK119ub pair2  5000 0.8447004     TRUE   1.716128     updated -0.8714274
+11 H2AK119ub pair1 10000 1.0575275     TRUE   1.434022     updated -0.3764946
+12 H2AK119ub pair2 10000 0.9340460     TRUE   1.716128     updated -0.7820819
+   percent_log2
+1      64.36977
+2      38.54521
+3      71.27468
+4      49.22130
+5      73.74555
+6      54.42753
+7      64.36977
+8      38.54521
+9      71.27468
+10     49.22130
+11     73.74555
+12     54.42753
+Saved paired ESC offsets and recovery percentages in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:01 UTC 2026
+Rscript 97_chromatin_discussion/section_97c09_strong_polycomb.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            P12
+adult        comparison elsewhere strong
+  comparison       4971      3199      9
+  elsewhere        3190     74150    145
+  strong             18       136    276
+  chrom     start       end  adult    P12
+1  chr6   6850000   6875000 strong strong
+2  chr2   9875000   9900000 strong strong
+3  chr3 129200000 129225000 strong strong
+4  chr2 148025000 148050000 strong strong
+5  chr1 138825000 138850000 strong strong
+6  chr2  74725000  74750000 strong strong
+P12_ub_ctrl_230815_1 log2 strong/comparison 1.416682 
+                  track    value   scaled
+1  P12_ub_ctrl_230815_1 1.416682 1.416682
+2  P12_ub_ctrl_230815_2 1.409434 1.409434
+3  P12_ub_ctrl_241206_1 1.131412 1.131412
+4  P12_ub_ctrl_241206_2 1.164202 1.164202
+5   P12_ub_mut_230815_1 1.097246 1.097246
+6   P12_ub_mut_230815_2 1.122053 1.122053
+7   P12_ub_mut_241206_1 1.053564 1.053564
+8   P12_ub_mut_241206_2 1.009418 1.009418
+17  adult_ub_ctrl_all_1 1.451187 1.451187
+18  adult_ub_ctrl_all_2 1.658823 1.658823
+19  adult_ub_ctrl_all_3 1.563325 1.563325
+20  adult_ub_ctrl_all_4 1.711278 1.711278
+21  adult_ub_ctrl_all_5 1.512161 1.512161
+22  adult_ub_ctrl_all_6 1.632572 1.632572
+23   adult_ub_mut_all_1 1.225509 1.225509
+24   adult_ub_mut_all_2 1.418141 1.418141
+25   adult_ub_mut_all_3 1.459412 1.459412
+26   adult_ub_mut_all_4 1.379209 1.379209
+27   adult_ub_mut_all_5 1.294881 1.294881
+28   adult_ub_mut_all_6 1.325698 1.325698
+0 unmatched windows and 0 without complete PC1
+# A tibble: 6 × 5
+  stage batch       ctrl   mut contrast
+  <chr> <chr>      <dbl> <dbl>    <dbl>
+1 P12   230815      1.41  1.11   -0.303
+2 P12   241206      1.15  1.03   -0.116
+3 adult 2023-09-27  1.45  1.23   -0.226
+4 adult 2024-01-03  1.66  1.42   -0.241
+5 adult 2024-07-25  1.64  1.42   -0.218
+6 adult 2025-05-14  1.57  1.31   -0.262
+  assay stage reference quantity n_top n_other n_ctrl n_mut n_dates
+1    ub   P12     adult    value   430    8179      4     4       2
+2    ub adult     adult    value   430    8179      6     6       4
+3   me3 adult       P12    value   430    8179      4     4       3
+4   pc1 adult     adult      top   430    8179      3     3       1
+5   pc1 adult     adult    other   430    8179      3     3       1
+6   pc1 adult     adult    value   430    8179      3     3       1
+         delta          lo          hi         pct
+1 -0.209862459 -0.32293221 -0.09679270 -13.5380343
+2 -0.237749319 -0.31591148 -0.15958716 -15.1932689
+3  0.005665775 -0.24392905  0.25526060   0.3934938
+4  0.118657364  0.08724132  0.15007341          NA
+5  0.122863879  0.10135232  0.14437544          NA
+6 -0.004206515 -0.02243519  0.01402216          NA
+Saved within-library mark ratios, PC1 differences and date contrasts in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:03 UTC 2026
+Rscript 97_chromatin_discussion/section_97c09b_contact_denominators.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      panel  band minimum_Mb all_bins  n_pairs
+1       hub  long          3      430     4822
+2       hub trans         NA      430    86751
+3  ordinary  long          3     8179  1782271
+4  ordinary trans         NA     8179 31531347
+5 early_hub  long          3      430     4800
+6 early_hub trans         NA      430    86774
+         sample   age genotype panel  band all_bins n_pairs observed
+1 adult_ctrl_M1 adult     ctrl   hub trans      430   86751 2819.788
+2 adult_ctrl_M2 adult     ctrl   hub trans      430   86751 4517.373
+3 adult_ctrl_M3 adult     ctrl   hub trans      430   86751 4283.180
+4  adult_mut_M1 adult      mut   hub trans      430   86751 2784.970
+5  adult_mut_M2 adult      mut   hub trans      430   86751 3158.340
+6  adult_mut_M3 adult      mut   hub trans      430   86751 2433.753
+  conditional preference
+1    1116.477  1.3366331
+2    1787.367  1.3376483
+3    1614.430  1.4076573
+4    1480.954  0.9111349
+5    1542.197  1.0341796
+6    1315.645  0.8874122
+# A tibble: 4 × 4
+  panel                 pct loss_lo loss_hi
+  <chr>               <dbl>   <dbl>   <dbl>
+1 early_hub          -23.3    16.1    29.8 
+2 hub                -25.1    16.1    33.1 
+3 hub_minus_ordinary -22.3    13.0    30.6 
+4 ordinary            -3.57    2.12    4.99
+Saved preference changes and denominators in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:04 UTC 2026
+Rscript 97_chromatin_discussion/section_97c10_derepression.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   stage age_days condition n
+1  adult       50      ctrl 2
+2  adult       50       mut 2
+3  adult       82      ctrl 2
+4  adult       82       mut 2
+5  adult      113      ctrl 1
+6  adult      113       mut 1
+7  adult      122      ctrl 1
+8  adult      122       mut 1
+9  adult      126      ctrl 1
+10 adult      126       mut 1
+11   p12       11      ctrl 2
+12   p12       11       mut 2
+13   p12       12      ctrl 3
+14   p12       12       mut 3
+                gene_id log2FoldChange     fold         padj
+1 ENSMUSG00000040797.16      0.5126151 1.426634 2.996147e-06
+  gene_symbol fragments   baseMean log2FoldChange      fold         padj
+1      Hoxd11       101   7.335184     -0.1009913 0.9323921 9.681988e-01
+2      Iqsec3      8706 577.764018      1.3026075 2.4667432 4.839409e-46
+3       Hoxc9       108   8.017410     -0.2090547 0.8651039 9.269219e-01
+              branch        result  n
+1 adult_requantified       no call  2
+2 adult_requantified outside model 37
+3           retained       no call  2
+4           retained outside model 37
+# A tibble: 2 × 6
+  version  n_pairs n_dates per_pair negative per_date
+  <chr>      <int>   <int>    <dbl>    <int>    <dbl>
+1 reported       6       4   -0.632        6   -0.622
+2 span           6       4   -0.632        6   -0.622
+# A tibble: 4 × 10
+  version  designated date   pairs positive_raw positive_adjusted ub_gain_raw
+  <chr>    <lgl>      <chr>  <int>        <int>             <int>       <dbl>
+1 primary  FALSE      260430     1            0                 1     -0.0840
+2 primary  TRUE       260810     3            2                 3      0.109 
+3 reported FALSE      260430     1            0                 1     -0.0840
+4 reported TRUE       260810     3            2                 3      0.109 
+# ℹ 3 more variables: ub_gain_adjusted <dbl>, hox_raw <dbl>, hox_adjusted <dbl>
+Saved expression and separate Hox and RING1B results in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:09 UTC 2026
+Rscript 97_chromatin_discussion/section_97c11_matching.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  pair_id       date genotype           library readable_total
+1       1 2024-01-03     ctrl H3K27me3LateCtrl1        5312075
+2       2 2024-07-25     ctrl H3K27me3LateCtrl2        8265489
+3       3 2025-04-01     ctrl H3K27me3LateCtrl3       14579110
+4       4 2025-04-01     ctrl H3K27me3LateCtrl4        7935442
+5       1 2024-01-03      mut  H3K27me3LateMut1        5564148
+6       2 2024-07-25      mut  H3K27me3LateMut2        5951011
+7       3 2025-04-01      mut  H3K27me3LateMut3       12365965
+8       4 2025-04-01      mut  H3K27me3LateMut4        7973432
+First excess before matching 0.7692884 
+   version pair       date n_treated n_comp gain_bins retained_segments
+1 reported    1 2024-01-03     11545  40620    298491             10502
+2 reported    2 2024-07-25     11545  40620    298491             10438
+3 reported    3 2025-04-01     11545  40620    298491             10384
+4 reported    4 2025-04-01     11545  40620    298491             10384
+  retained_bins excluded_bins treated_territory_kept E_treated E_comp_raw
+1        240729         57762              0.8064866 1.0815074  0.3122190
+2        241025         57466              0.8074783 1.3317113  0.9438854
+3        236926         61565              0.7937459 1.1375321  0.2531953
+4        236926         61565              0.7937459 0.9912304  0.3967872
+  excess_raw E_treated_kept E_comp_adj excess_adj
+1  0.7692884      0.9871825  0.7110543  0.2761282
+2  0.3878259      1.2892978  0.9837995  0.3054982
+3  0.8843368      1.0436217  0.5516701  0.4919516
+4  0.5944432      0.9317418  0.5714150  0.3603268
+     version pairs dates     gain   outside    before raw_area_percent
+1 full_pairs     4     3 1.135495 0.4765217 0.6589736              100
+2   reported     4     3 1.135495 0.4765217 0.6589736              100
+3   workbook     4     3 1.135500 0.4765486 0.6589517              100
+  before_positive     after matched_area_percent after_positive
+1               4 0.3584762             80.03642              4
+2               4 0.3584762             80.03642              4
+3               4 0.3584867             80.03725              4
+  retained_segments_percent
+1                  90.31615
+2                  90.31615
+3                  90.31699
+# A tibble: 3 × 4
+  version    effect positive   ub_gap
+  <chr>       <dbl>    <int>    <dbl>
+1 full_pairs  0.698        4 5.01e-14
+2 reported    0.692        4 3.13e-14
+3 workbook    0.698        4 2.11e-14
+# A tibble: 6 × 4
+  version    term      per_log2 per_sd
+  <chr>      <chr>        <dbl>  <dbl>
+1 full_pairs ac_change   -0.580 -0.422
+2 full_pairs ub_change    0.431  0.245
+3 reported   ac_change   -0.579 -0.421
+4 reported   ub_change    0.434  0.247
+5 workbook   ac_change   -0.580 -0.422
+6 workbook   ub_change    0.431  0.245
+Saved pair comparisons, matching and joint slopes in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:12 UTC 2026
+Rscript 97_chromatin_discussion/section_97c12_peak_evidence.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            (Intercept) date2024-07-25 date2025-04-01 conditionmut
+SRR37101551           1              0              0            0
+SRR37101546           1              0              0            1
+SRR37101550           1              1              0            0
+SRR37101545           1              1              0            1
+SRR37101548           1              0              1            0
+SRR37101544           1              0              1            1
+SRR37101547           1              0              1            0
+SRR37101543           1              0              1            1
+attr(,"assign")
+[1] 0 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$condition
+[1] "contr.treatment"
+
+  fitted  more    n
+1  FALSE FALSE  161
+2   TRUE FALSE 6563
+3   TRUE  TRUE 2408
+  fitted  more   new summits
+1  FALSE FALSE FALSE      82
+2   TRUE FALSE FALSE    2772
+3   TRUE FALSE  TRUE       1
+4   TRUE  TRUE FALSE    1844
+5   TRUE  TRUE  TRUE      53
+  landmark chrom  center peak_start peak_end  new ctrl_total mut_total below
+1  ub_6656 chr18 5162044    5157273  5164039 TRUE        410       403 FALSE
+       logFC    PValue         q fitted  more
+1 0.03878968 0.8410764 0.9281824   TRUE FALSE
+# A tibble: 10 × 9
+   version  preparation antibody          tracks controls min_ctrl_me3_only
+   <chr>    <chr>       <chr>              <int>    <int>             <dbl>
+ 1 reported 260522      EZH2                   4        2              1.06
+ 2 reported 260522      JARID2                 4        2              1.02
+ 3 reported 260522      RING1B                 4        2              1.03
+ 4 reported 260522      SUZ12                  4        2              1.03
+ 5 reported 260810      POS_RING1B_260810      3        3              7.60
+ 6 workbook 260522      EZH2                   4        2              1.06
+ 7 workbook 260522      JARID2                 4        2              1.02
+ 8 workbook 260522      RING1B                 4        2              1.03
+ 9 workbook 260522      SUZ12                  4        2              1.03
+10 workbook 260810      POS_RING1B_260810      3        3              7.60
+# ℹ 3 more variables: min_ctrl_bivalent <dbl>, pass <lgl>, retained <int>
+# A tibble: 2 × 5
+  version  passed total retained_tracks tracks
+  <chr>     <int> <int>           <int>  <int>
+1 reported      0     4               0     16
+2 workbook      0     4               0     16
+Saved per-site decisions, overlap counts and pilot antibody decisions in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:13 UTC 2026
+Rscript 97_chromatin_discussion/section_97c13_half_pairs.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+               sample
+1 H2AK119ubEarlyCtrl2
+                                                                                                       bam
+1 /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam
+  all_pairs   proper autosomes   mapq30  sex_x sex_y disagree_tlen
+1  15777135 15777135  15140945 14213875 583632 35219             0
+  median_length    read1 read1_q30 historical historical_q30 fraction_kept
+1           152 15140945  14213875    7572614        7104932     0.5001414
+      assay   gt n
+1 H2AK119ub ctrl 4
+2 H2AK119ub  mut 4
+3   H3K27ac ctrl 4
+4   H3K27ac  mut 4
+5  H3K27me3 ctrl 4
+6  H3K27me3  mut 4
+7    Ring1B ctrl 4
+8    Ring1B  mut 4
+[1] 49.72776 50.21521
+                       id split ub_select  ac_select                 group
+9    chr1:6766489-6770837     1 0.5517818 -0.7256420 canonical_ubUp_acDown
+11   chr1:6786648-6788583     1 0.9145778 -0.6160869 canonical_ubUp_acDown
+14   chr1:6822981-6823986     1 1.7545429 -1.0289887 canonical_ubUp_acDown
+33 chr1:16111495-16113405     1 0.5349017 -0.8646632 canonical_ubUp_acDown
+38 chr1:17040636-17042651     1 1.1403296 -1.4152776 canonical_ubUp_acDown
+39 chr1:17057760-17061240     1 1.1480080 -0.6061143 canonical_ubUp_acDown
+  split                ub_sel     ac_sel    n  adult_ub  adult_ac    old_ub
+1     1 2023-09-27|2024-01-03 2024-01-03 3278 0.9918226 -1.371871 0.4653275
+2     2 2023-09-27|2024-01-03 2024-08-12 4208 0.9407786 -1.075225 0.4469858
+3     3 2023-09-27|2024-01-03 2025-04-01 3376 0.9733267 -1.445835 0.4643822
+      old_ac    new_ub     new_ac
+1 -0.4386117 0.4573032 -0.4474309
+2 -0.3992614 0.4401794 -0.4050074
+3 -0.4380355 0.4565271 -0.4438179
+  n_splits elements  low high adult_ub adult_ac    old_ub     old_ac    new_ub
+1       36 3647.167 3052 4751 1.000794 -1.29765 0.4571099 -0.4264039 0.4503655
+      new_ac   ub_old   ub_new   ac_old   ac_new
+1 -0.4343461 45.67471 45.00081 32.85969 33.47173
+Saved fragment recoveries and P12 fractions in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:17 UTC 2026
+Rscript 97_chromatin_discussion/section_97c14_peak_deciles.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                    id       date    level decile         ub           ac
+1 chr1:3671650-3672669 2024-01-03 2.732481      1 -0.2723370  0.746139489
+2 chr1:4784918-4786491 2024-01-03 3.293438      3  0.8534969 -0.127210361
+3 chr1:4807113-4809086 2024-01-03 3.710894      5  0.9729227 -0.016203274
+4 chr1:4856646-4859274 2024-01-03 4.010908      6  0.9033558 -0.164314588
+5 chr1:5017791-5021209 2024-01-03 3.172302      2  0.2131903  0.004148683
+6 chr1:6213528-6215957 2024-01-03 4.496334      7  0.4413811  0.163716155
+
+   1    2    3    4    5    6    7    8    9   10 
+1908 1980 1921 1851 1871 1950 1863 1906 1901 1899 
+# A tibble: 10 × 5
+   decile dates     ub     ac  ub_step
+    <int> <int>  <dbl>  <dbl>    <dbl>
+ 1      1     3 0.0762 -0.120 NA      
+ 2      2     3 0.153  -0.190  0.0771 
+ 3      3     3 0.203  -0.227  0.0494 
+ 4      4     3 0.245  -0.254  0.0419 
+ 5      5     3 0.287  -0.307  0.0424 
+ 6      6     3 0.285  -0.308 -0.00210
+ 7      7     3 0.315  -0.345  0.0304 
+ 8      8     3 0.334  -0.368  0.0191 
+ 9      9     3 0.392  -0.416  0.0574 
+10     10     3 0.456  -0.382  0.0643 
+Eligible peaks 19050 of 19105 
+Highest minus lowest decile 0.3798525 log2
+Saved adult activity ranks and all panel D coordinates in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:19 UTC 2026
+Rscript 97_chromatin_discussion/section_97c15_distal_sites.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    age mark genotype libraries
+1   P12   ac     ctrl         4
+2   P12   ac      mut         4
+3   P12   ub     ctrl         4
+4   P12   ub      mut         4
+5 adult   ac     ctrl         5
+6 adult   ac      mut         5
+7 adult   ub     ctrl         6
+8 adult   ub      mut         6
+84977 external sites
+  age    ac_hold    role              sample       date mark genotype
+1 P12 2023-08-15 ranking   H3K27acEarlyCtrl3 2024-12-06   ac     ctrl
+2 P12 2023-08-15 ranking   H3K27acEarlyCtrl4 2024-12-06   ac     ctrl
+3 P12 2023-08-15 test_ub H2AK119ubEarlyCtrl1 2023-08-15   ub     ctrl
+4 P12 2023-08-15 test_ub H2AK119ubEarlyCtrl2 2023-08-15   ub     ctrl
+5 P12 2023-08-15 test_ub  H2AK119ubEarlyMut1 2023-08-15   ub      mut
+6 P12 2023-08-15 test_ub  H2AK119ubEarlyMut2 2023-08-15   ub      mut
+  age    ac_hold n_sites n_controls n_ctl_hold low high inner_exclusive
+1 P12 2023-08-15   84977          2          2   1   10            1000
+  outer_inclusive      ctrl      mut     delta
+1            3000 0.7031761 1.018423 0.3152472
+   age    ac_hold bin    n ctrl_cpm  mut_cpm   log_shift shift_centered
+1  P12 2023-08-15   1 8454 1.934102 2.000532 0.048719949    -0.07107072
+2  P12 2023-08-15   2 8373 2.578594 2.594445 0.008840971    -0.11094970
+3  P12 2023-08-15   3 8608 2.855053 2.897909 0.021494799    -0.09829587
+4  P12 2023-08-15   4 8553 2.986057 3.085734 0.047371924    -0.07241874
+5  P12 2023-08-15   5 8558 3.124358 3.273195 0.067140150    -0.05265052
+6  P12 2023-08-15   6 8452 3.178029 3.400933 0.097798313    -0.02199235
+7  P12 2023-08-15   7 8500 3.178105 3.484303 0.132703072     0.01291240
+8  P12 2023-08-15   8 8485 3.194902 3.599039 0.171840260     0.05204959
+9  P12 2023-08-15   9 8497 3.161947 3.735133 0.240346262     0.12055559
+10 P12 2023-08-15  10 8497 3.153934 4.052476 0.361650977     0.24186031
+# A tibble: 2 × 7
+  age   splits smallest largest mean_log_contrast plotted      gap
+  <chr>  <int>    <dbl>   <dbl>             <dbl>   <dbl>    <dbl>
+1 P12        2    0.315   0.363             0.339   0.338 -0.00103
+2 adult      3    0.561   0.611             0.593   0.591 -0.00143
+     age              sample times_used
+1    P12 H2AK119ubEarlyCtrl1          1
+2    P12 H2AK119ubEarlyCtrl2          1
+3    P12 H2AK119ubEarlyCtrl3          1
+4    P12 H2AK119ubEarlyCtrl4          1
+5    P12  H2AK119ubEarlyMut1          1
+6    P12  H2AK119ubEarlyMut2          1
+7    P12  H2AK119ubEarlyMut3          1
+8    P12  H2AK119ubEarlyMut4          1
+9  adult  H2AK119ubLateCtrl1          3
+10 adult  H2AK119ubLateCtrl2          1
+11 adult  H2AK119ubLateCtrl3          3
+12 adult  H2AK119ubLateCtrl4          3
+13 adult  H2AK119ubLateCtrl5          3
+14 adult  H2AK119ubLateCtrl6          3
+15 adult   H2AK119ubLateMut1          3
+16 adult   H2AK119ubLateMut2          1
+17 adult   H2AK119ubLateMut3          3
+18 adult   H2AK119ubLateMut4          3
+19 adult   H2AK119ubLateMut5          3
+20 adult   H2AK119ubLateMut6          3
+Saved the distal rank comparison, caption and plotted means in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:23 UTC 2026
+Rscript 97_chromatin_discussion/section_97c16_dampening.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    age      ctrl        mut     effect     kappa        version common_kappa
+1   P12 -1.160413 -0.8051738  0.3552388 0.3061314       reported    0.2425039
+2 adult  2.893284  2.3757440 -0.5175400 0.1788763       reported    0.2425039
+3   P12 -1.160414 -0.8051739  0.3552403 0.3061324 full_precision    0.2425045
+4 adult  2.893284  2.3757431 -0.5175407 0.1788766 full_precision    0.2425045
+   predicted observed_reversal predicted_reversal
+1  0.2814045              TRUE               TRUE
+2 -0.7016326              TRUE               TRUE
+3  0.2814056              TRUE               TRUE
+4 -0.7016342              TRUE               TRUE
+high  low 
+7300 7219 
+    high      low 
+2714.644 2537.316 
+       panel source_index chrom   center         high low count       cpm
+...1 lineage          111  chr1  6678521 3.156718e-07   0     0  0.000000
+...2 lineage          146  chr1  6867078 1.271801e-04   0    25  3.274215
+...3 lineage          413  chr1 13197720 1.015228e-04   0    32  4.190995
+...4 lineage          691  chr1 18903399 3.109303e-05   0   234 30.646648
+...5 lineage          692  chr1 18903941 3.528840e-05   0   278 36.409266
+...6 lineage          825  chr1 20905126 1.159741e-04   0    49  6.417461
+[1] 8.223251
+     group  n       delta          lo          hi mark
+1    later 10 -0.25189482 -0.45935447 -0.04443517   ac
+2  earlier 10 -0.52661418 -0.72781729 -0.32541107   ac
+3 observed 10  0.27471936  0.21963493  0.32980379   ac
+4    later 12  0.34011967  0.23459475  0.44564460   ub
+5  earlier 12  0.36375668  0.24709214  0.48042122   ub
+6 observed 12 -0.02363701 -0.04313615 -0.00413787   ub
+  count       high        low lower upper
+1     0 0.01782199 0.02524573     1     0
+2     1 0.01073346 0.01828678     1     1
+3     2 0.01058846 0.02033465     1     2
+4     3 0.01701491 0.01895995     1     3
+5     4 0.01751563 0.01969387     1     4
+6     5 0.01563831 0.01659301     1     5
+       lower        upper 
+-0.002486888  0.141251291 
+            sample         lower     upper shortfall
+1 H3K27acLateCtrl1 -2.486888e-03 0.1412513 0.2311844
+2 H3K27acLateCtrl2 -4.176883e-05 0.2314305 0.1410051
+3 H3K27acLateCtrl3 -2.818227e-04 0.2601229 0.1123127
+4 H3K27acLateCtrl4 -2.465395e-04 0.1637709 0.2086648
+5 H3K27acLateCtrl5 -1.241160e-04 0.1798121 0.1926236
+Smallest adult mutant 0.3724356 largest control limit 0.2601229 
+Saved activity contrasts and control bounds in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:24 UTC 2026
+Rscript 97_chromatin_discussion/section_97c17_call_units.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+      8    1767    2382    2846    3320   44132 
+  seqnames    start      end width      Fold          FDR called
+1     chr4  9516313  9519573  3261 1.8036998 5.456913e-18   TRUE
+2     chr7 92455999 92458232  2234 1.1948319 1.881751e-10   TRUE
+3    chr17 42285385 42287207  1823 1.4061378 2.881887e-09   TRUE
+4    chr13 91368558 91375956  7399 0.8130224 1.400772e-08   TRUE
+5    chr15 52414237 52417034  2798 1.0128979 1.547018e-08   TRUE
+6    chr10 46345959 46348183  2225 1.0105944 1.547018e-08   TRUE
+       
+           -1     1
+  FALSE 14265 23026
+  TRUE    160  1884
+              new_state
+original_state absent  down no call    up
+       absent       0     0       1     0
+       down         0   160     110     0
+       no call      3     0   36496     0
+       up           0     0     684  1884
+  seqnames     start       end width Fold_original FDR_original called_original
+1    chr11 119778058 119779874  1817    -0.0954009    0.6771810           FALSE
+2     chr1  25332000  25332011    12    -0.0373129    0.7864123           FALSE
+3     chr4  20832000  20832007     8     0.0120732    0.8552712           FALSE
+  Fold_new FDR_new called_new   comparison original_state new_state
+1       NA      NA         NA P12_fragment        no call    absent
+2       NA      NA         NA P12_fragment        no call    absent
+3       NA      NA         NA P12_fragment        no call    absent
+       comparison before_rows new_rows original_401 new_401 before after   up
+1    P12_fragment       39337    39335            0       0   2838  2044 1884
+2     RING1B_both       17175    17175            0       0   1850  1013  550
+3    RING1B_dedup       17175    17177            0       0   1850  1310  637
+4 RING1B_fragment       17175    17174            0       0   1850  1788  781
+  down lost gained opposite percent_fewer
+1  160  794      0        0     27.977449
+2  463  903     66        0     45.243243
+3  673  696    156        0     29.189189
+4 1007   77     15        0      3.351351
+Saved full-width calls and changes in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:28 UTC 2026
+Rscript 97_chromatin_discussion/section_97c17b_atac.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     run  rows width_401   sig   up down
+1   full 75867        86 13422 9263 4159
+2 summit 80061     79335 11364 7620 3744
+# A tibble: 6 × 6
+  artifact                rows from_summit from_appended summit_match full_match
+  <chr>                  <int>       <int>         <int> <lgl>        <lgl>     
+1 /data/rs_256/genomewi…  3744        3744          1388 NA           NA        
+2 /data/rs_256/genomewi…  3744        3744          1388 NA           NA        
+3 /data/rs_256/genomewi…  7620        7620          2151 NA           NA        
+4 /data/rs_256/genomewi…  7620        7620          2151 NA           NA        
+5 MA                     11364          NA            NA TRUE         FALSE     
+6 volcano                11364          NA            NA TRUE         FALSE     
+   version libsize  rows reads frags reads_up reads_down frags_up frags_down
+1 reported q15_all 75867 13251 12422     9041       4210     8520       3902
+   both only_reads only_fragments opposite
+1 12132       1119            290        0
+   version         libsize reads frags more_with_reads fewer_with_fragments
+1 reported idxstats_mapped 12024 11355        5.891678             5.563872
+2 reported         q15_all 13251 12422        6.673644             6.256132
+3 reported      q15_proper 14098 13104        7.585470             7.050645
+4 reported    as_run_guess 13727 12677        8.282717             7.649159
+5      bed idxstats_mapped 12013 11358        5.766860             5.452427
+6      bed         q15_all 13249 12418        6.691899             6.272171
+7      bed      q15_proper 14098 13104        7.585470             7.050645
+8      bed    as_run_guess 13729 12663        8.418226             7.764586
+Saved measured call counts and both percentage definitions in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:32 UTC 2026
+Rscript 97_chromatin_discussion/section_97c17c_peak_discovery.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                                                                                peak_file
+1 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+2 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+3 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+4 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+          run     variant   n exact median_ratio    sd_log2
+1 SRR37101575     all_dup 500   421     1.000000 0.03916737
+2 SRR37101575   all_dedup 500    30     1.200000 0.19090540
+3 SRR37101575   lt120_dup 500     0     2.666667 0.90668277
+4 SRR37101575 lt120_dedup 500     0     3.571429 0.88456780
+# A tibble: 3 × 3
+  mark      verdict     n
+  <chr>     <chr>   <int>
+1 H2AK119ub all_dup    12
+2 H3K27ac   all_dup    10
+3 H3K27me3  all_dup     8
+# A tibble: 2 × 5
+  track       old_name                  md5                         bytes copies
+  <chr>       <chr>                     <chr>                       <int>  <int>
+1 IgGnegCtrl1 IgG_aligned_reads_ctrl.bw a803d4e2b49b59c43e864af04… 4.76e7      2
+2 IgGnegCtrl2 IgG_aligned_reads_mut.bw  84c59a53b55cc07c278adf44f… 3.58e7      1
+# A tibble: 5 × 5
+  group     tracks     lo median    hi
+  <chr>      <int>  <dbl>  <dbl> <dbl>
+1 ATAC_ctrl      6 0.228  0.426  0.765
+2 ATAC_mut       6 0.0179 0.0632 0.231
+3 IgG            2 1.52   2.04   2.56 
+4 ub_ctrl        6 0.329  0.648  0.953
+5 ub_mut         6 0.0258 0.0904 0.216
+Saved adult peak assignments and separate IgG evidence in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:33 UTC 2026
+Rscript 97_chromatin_discussion/section_97c18_methylation.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+87797 bins with CG, of which 87793 also have CAC
+  chrom     start       end all_CAC_n
+1 chr10 118325000 118350000        41
+2  chr5  95175000  95200000        40
+3  chr5  95200000  95225000        21
+4  chr5  95525000  95550000        27
+        u
+k_pooled    1    2    3    4    5
+       1 1623 2701 7126 4362 1748
+       2 3183 4418 3157 3280 3521
+       3 5214 4142 2020 2576 3607
+       4 5465 3454 2143 2741 3756
+       5 2075 2844 3113 4600 4928
+# A tibble: 2 × 7
+  k_pooled  bins mean_CG mean_CAC over_one known   pct
+     <int> <int>   <dbl>    <dbl>    <int> <int> <dbl>
+1        1  1748  0.0691  -0.0207      133  1748  7.61
+2        5  4928  2.34     3.27       3612  4928 73.3 
+     spec              outcome  difference  chrom_low chrom_high
+1  pooled adult_total_response  2.56132622  2.3685183   2.782441
+2 control adult_total_response  2.58993536  2.4186911   2.788037
+3   shift adult_total_response -0.03829708 -0.2050654   0.156763
+4  pooled         all_CAC_diff  4.01589171  3.7293333   4.304707
+5 control         all_CAC_diff  3.89477003  3.6180743   4.183769
+6   shift         all_CAC_diff  0.92585197  0.7592666   1.098717
+Saved H3K36me2 definitions, quintiles and chromosome intervals in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:39 UTC 2026
+Rscript 97_chromatin_discussion/section_97c18b_common_support.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  n_quantiles  balance              status minimum_effective maximum_effective
+1           5 sequence                  ok          25.85753          112.2105
+2           5  history insufficientOverlap           0.00000            0.0000
+3           5  changes insufficientOverlap           0.00000            0.0000
+4           5 extended insufficientOverlap           0.00000            0.0000
+5           3 sequence                  ok         500.70681         1340.9208
+6           3  history                  ok         280.55413          512.0962
+7           3  changes                  ok         185.57189          277.3484
+8           3 extended                  ok         102.51566          133.9090
+  arm     n
+1  HH 12159
+2  HL  8993
+3  LH  7843
+4  LL  6860
+# A tibble: 4 × 5
+  arm       n positive effective weighted_CAC
+  <chr> <int>    <int>     <dbl>        <dbl>
+1 HH    12159      215      121.       -0.111
+2 HL     8993      243      134.       -0.957
+3 LH     7843      179      103.       -0.215
+4 LL     6860      201      104.       -1.19 
+   n_quantiles    balance              outcome  difference  chrom_low
+1            5 unweighted adult_total_response  2.56132622  2.3738891
+2            5 unweighted         all_CAC_diff  4.01589171  3.7385039
+3            3 unweighted adult_total_response  1.70529385  1.5907555
+4            3 unweighted         all_CAC_diff  2.54696134  2.3729689
+5            5   sequence adult_total_response  0.69738636 -0.2451250
+6            5   sequence         all_CAC_diff  0.44695361 -0.4880775
+7            3   sequence adult_total_response  0.58546724  0.2843132
+8            3   sequence         all_CAC_diff  0.45845918  0.2847754
+9            3    history adult_total_response  0.59630452  0.3087955
+10           3    history         all_CAC_diff  0.14577220 -0.1571206
+11           3    changes adult_total_response  0.58889222  0.2707218
+12           3    changes         all_CAC_diff  0.02490503 -0.2963641
+13           3   extended adult_total_response  0.28138704 -0.1641495
+14           3   extended         all_CAC_diff -0.13228007 -0.4808080
+   chrom_high
+1   2.7711981
+2   4.3026439
+3   1.8334217
+4   2.7308507
+5   1.8592070
+6   1.6739712
+7   0.8724769
+8   0.6201401
+9   0.9115016
+10  0.4487004
+11  0.8986737
+12  0.3160171
+13  0.6857725
+14  0.1838509
+Saved matching feasibility and interaction estimates in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:43 UTC 2026
+Rscript 97_chromatin_discussion/section_97c19_histone_timing.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  split assignment baseline validation upper lower    cut_lo    cut_hi
+1     0        1,4      2,5        3,6  1188  1188 -0.147053 0.2686822
+  ess_upper ess_lower validation_k36
+1  575.2287  496.8055      0.4729185
+[1] 657.6939616 630.6506930   0.4551775
+       lower
+upper   FALSE TRUE
+  FALSE   450 2060
+  TRUE   1838  404
+  stage mode                sample condition rep    sex collection    upper
+1   P12 plot P12_me3_ctrl_230815_1      ctrl   1 female 2023-08-15 2.670671
+2   P12 plot P12_me3_ctrl_230815_2      ctrl   2 female 2023-08-15 2.235588
+3   P12 plot P12_me3_ctrl_241206_1      ctrl   3   male 2024-12-06 1.937476
+4   P12 plot P12_me3_ctrl_241206_2      ctrl   4 female 2024-12-06 1.778382
+5   P12 plot  P12_me3_mut_230815_1       mut   1 female 2023-08-15 3.495150
+6   P12 plot  P12_me3_mut_230815_2       mut   2 female 2023-08-15 2.924335
+     lower   contrast
+1 2.133506 0.32397600
+2 1.675446 0.41610899
+3 1.272381 0.60664767
+4 1.165739 0.60932064
+5 3.324106 0.07238811
+6 2.719226 0.10491260
+# A tibble: 4 × 6
+  mode  stage     n estimate    low   high
+  <chr> <chr> <int>    <dbl>  <dbl>  <dbl>
+1 map30 P12       4   -0.372 -0.569 -0.175
+2 map30 adult     4   -1.02  -1.36  -0.686
+3 plot  P12       4   -0.381 -0.567 -0.194
+4 plot  adult     4   -1.04  -1.34  -0.739
+# A tibble: 2 × 4
+  mode  estimate    low   high
+  <chr>    <dbl>  <dbl>  <dbl>
+1 map30   -0.652 -0.970 -0.333
+2 plot    -0.658 -0.943 -0.374
+Saved the plotted-track and mapped-fragment age results in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:44 UTC 2026
+Rscript 97_chromatin_discussion/section_97c19b_nearby_positions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     scope mode region where stage               sample condition rep
+1 complete plot  inner inner adult adult_me3_ctrl_all_2      ctrl   1
+2 complete plot  inner inner adult adult_me3_ctrl_all_1      ctrl   2
+3 complete plot  inner inner adult adult_me3_ctrl_all_3      ctrl   3
+4 complete plot  inner inner adult adult_me3_ctrl_all_4      ctrl   4
+5 complete plot  inner inner adult  adult_me3_mut_all_2       mut   1
+6 complete plot  inner inner adult  adult_me3_mut_all_1       mut   2
+7 complete plot  inner inner adult  adult_me3_mut_all_3       mut   3
+8 complete plot  inner inner adult  adult_me3_mut_all_4       mut   4
+       ratio
+1 -0.1955887
+2 -0.1350555
+3 -0.1946013
+4 -0.2035306
+5 -0.5245595
+6 -0.4111621
+7 -0.5462159
+8 -0.4169070
+# A tibble: 12 × 9
+   mode  scope       stage region where pairs  delta    low    high
+   <chr> <chr>       <chr> <chr>  <chr> <int>  <dbl>  <dbl>   <dbl>
+ 1 map30 complete    adult inner  inner     4 -0.292 -0.408 -0.176 
+ 2 map30 complete    adult near   near      4 -0.340 -0.455 -0.224 
+ 3 map30 complete    adult outer  outer     4 -0.549 -0.676 -0.422 
+ 4 map30 within_gene adult inner  inner     4 -0.221 -0.356 -0.0857
+ 5 map30 within_gene adult near   near      4 -0.388 -0.528 -0.248 
+ 6 map30 within_gene adult outer  outer     4 -0.457 -0.614 -0.301 
+ 7 plot  complete    adult inner  inner     4 -0.293 -0.390 -0.195 
+ 8 plot  complete    adult near   near      4 -0.332 -0.436 -0.228 
+ 9 plot  complete    adult outer  outer     4 -0.544 -0.669 -0.418 
+10 plot  within_gene adult inner  inner     4 -0.225 -0.324 -0.126 
+11 plot  within_gene adult near   near      4 -0.386 -0.515 -0.256 
+12 plot  within_gene adult outer  outer     4 -0.452 -0.612 -0.293 
+# A tibble: 6 × 5
+  mode  region   same other_min most_negative
+  <chr> <chr>   <dbl>     <dbl> <lgl>        
+1 map30 inner  -0.292  -0.0196  TRUE         
+2 map30 near   -0.340  -0.102   TRUE         
+3 map30 outer  -0.549  -0.0527  TRUE         
+4 plot  inner  -0.293  -0.00532 TRUE         
+5 plot  near   -0.332  -0.114   TRUE         
+6 plot  outer  -0.544  -0.0636  TRUE         
+     population   id region   age contribution_within contribution_amount
+1 summit flanks ub_1  inner early       -2.525233e-04        1.346088e-04
+2 summit flanks ub_2  inner early        6.485366e-05        1.185227e-04
+3 summit flanks ub_5  inner early       -9.634771e-05       -1.568183e-04
+4 summit flanks ub_6  inner early        3.991200e-05       -8.984104e-05
+5 summit flanks ub_7  inner early        1.588758e-06       -5.320190e-05
+6 summit flanks ub_8  inner early       -6.686198e-05       -5.065239e-04
+       population region               age contributing      within      amount
+1  gene interiors   25kb             adult         1451 -0.13864006 -0.26691751
+2  gene interiors   25kb             early         1451 -0.08121417 -0.09112057
+3   summit flanks  inner             adult         3330 -0.13153333 -0.16062225
+4   summit flanks  inner             early         3330 -0.03607666 -0.01798614
+5   summit flanks   near             adult         3068 -0.19514977 -0.14441980
+6   summit flanks   near             early         3068 -0.07124358 -0.02635105
+7   summit flanks  outer             adult         2418 -0.20244312 -0.34639947
+8   summit flanks  outer             early         2418 -0.11736243 -0.09134243
+9  gene interiors   25kb adult_minus_early         1451 -0.05742589 -0.17579694
+10  summit flanks  inner adult_minus_early         3330 -0.09545667 -0.14263612
+11  summit flanks   near adult_minus_early         3068 -0.12390619 -0.11806875
+12  summit flanks  outer adult_minus_early         2418 -0.08508070 -0.25505704
+         total
+1  -0.40555757
+2  -0.17233474
+3  -0.29215559
+4  -0.05406280
+5  -0.33956957
+6  -0.09759463
+7  -0.54884259
+8  -0.20870486
+9  -0.23322283
+10 -0.23809278
+11 -0.24197494
+12 -0.34013773
+Saved crossed-band measurements and within-locus contributions in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:45 UTC 2026
+Rscript 97_chromatin_discussion/section_97c20_regional_rna.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Storing counts in `nn`, as `n` already present in input
+ℹ Use `name = "new_name"` to pick a new name.
+     n n_upper n_lower nn
+1 4752    1188    1188 30
+  run select baseline validate ess_high  ess_low
+1   0    1,2        0      3,4 648.6057 670.4080
+2   1    1,3        0      2,4 616.4037 645.6905
+3   2    1,4        0      2,3 572.0976 567.8641
+4   3    2,3        0      1,4 642.7350 665.6709
+5   4    2,4        0      1,3 581.6458 587.8406
+6   5    3,4        0      1,2 574.4548 565.0372
+  landmark chrom   center    start      end RNAseqLateCtrl3
+1     ub_0  chr6 51851679 51850000 51875000       2.0394218
+2     ub_1  chr1 23446326 23425000 23450000      -0.7205678
+4752 summits in 3943 RNA bins
+# A tibble: 16 × 3
+   endpoint    track                log2contrast
+   <chr>       <chr>                       <dbl>
+ 1 H3K27me3    adult_me3_ctrl_all_1      0.201  
+ 2 H3K27me3    adult_me3_ctrl_all_2      0.312  
+ 3 H3K27me3    adult_me3_ctrl_all_3      0.231  
+ 4 H3K27me3    adult_me3_ctrl_all_4      0.230  
+ 5 H3K27me3    adult_me3_mut_all_1      -0.476  
+ 6 H3K27me3    adult_me3_mut_all_2      -0.770  
+ 7 H3K27me3    adult_me3_mut_all_3      -0.712  
+ 8 H3K27me3    adult_me3_mut_all_4      -0.454  
+ 9 nuclear_RNA RNAseqLateCtrl3          -0.0261 
+10 nuclear_RNA RNAseqLateCtrl5          -0.0143 
+11 nuclear_RNA RNAseqLateCtrl6          -0.00430
+12 nuclear_RNA RNAseqLateCtrl7           0.0290 
+13 nuclear_RNA RNAseqLateMut3           -0.252  
+14 nuclear_RNA RNAseqLateMut5           -0.292  
+15 nuclear_RNA RNAseqLateMut6           -0.219  
+16 nuclear_RNA RNAseqLateMut7           -0.217  
+# A tibble: 8 × 7
+  version      mark   endpoint    pairs estimate   lower  upper
+  <chr>        <chr>  <chr>       <int>    <dbl>   <dbl>  <dbl>
+1 expression   k36me2 H3K27me3        4   -0.847 -1.17   -0.528
+2 expression   k36me2 nuclear_RNA     4   -0.241 -0.285  -0.197
+3 expression   k36me3 H3K27me3        4    0.357  0.153   0.561
+4 expression   k36me3 nuclear_RNA     4    0.127  0.0964  0.157
+5 six_balanced k36me2 H3K27me3        4   -0.834 -1.15   -0.520
+6 six_balanced k36me2 nuclear_RNA     4   -0.234 -0.272  -0.196
+7 six_balanced k36me3 H3K27me3        4    0.359  0.160   0.559
+8 six_balanced k36me3 nuclear_RNA     4    0.124  0.0922  0.157
+Saved expression-matched and six-pair estimates in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:48 UTC 2026
+Rscript 97_chromatin_discussion/section_97c21_three_marks.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  landmark                  id10   gene_symbol                  id25    name
+1 ub_17454 ENSMUSG00000034156.16        Bzrap1 ENSMUSG00000034156.16 Tspoap1
+2   ub_120 ENSMUSG00000036242.14 3632451O06Rik ENSMUSG00000036242.15   Armh4
+3   ub_174 ENSMUSG00000061859.16         Inadl ENSMUSG00000061859.17    Patj
+4  ub_6366 ENSMUSG00000037172.14 E330009J07Rik ENSMUSG00000037172.14 Dennd11
+5 ub_10389 ENSMUSG00000009569.14          Mkl2 ENSMUSG00000009569.14   Mrtfb
+6  ub_9746 ENSMUSG00000034575.11         Papd7 ENSMUSG00000034575.13  Tent4a
+  sites same_gene displaced selected outside_model below_minimum eligible
+1  4752      2024      1075      949            11           178      760
+  minimum_base_mean fdr_below me1_min_decline k36_min_change
+1               100      0.05            0.25            0.1
+$me1
+[1] 1 3
+
+$me1_hold
+[1] 2 4
+
+$di
+[1] 1 4
+
+$tri
+[1] 2 5
+
+$k36_hold
+[1] 3 6
+
+  landmark chrom   center                 id10                 id25  gene
+1   ub_153 chr14 93826421 ENSMUSG00000055421.8 ENSMUSG00000055421.8 Pcdh9
+  rna_symbol   use_me1  held_me1 use_tri   held_tri     use_k    held_k  me1
+1      Pcdh9 -1.118432 -1.449549 -0.3429 -0.4539254 0.4011188 0.3280211 TRUE
+   tri   di code confirmed baseMean log2FoldChange         padj down
+1 TRUE TRUE    7      TRUE 3166.146     -0.6621009 4.303508e-34 TRUE
+# A tibble: 2 × 7
+  confirmed     n  down low_gain   low  gain percent
+  <lgl>     <int> <int>    <int> <int> <int>   <dbl>
+1 FALSE       716   213      141   676   158    29.7
+2 TRUE         44    35       21    44    21    79.5
+35 of 248 supported decreases
+# A tibble: 4 × 6
+  sample              batch condition sex    mice registered
+  <chr>               <int> <chr>     <chr> <int>      <int>
+1 evoC-Bap1-ctrl-F-B2     2 ctrl      F         3          3
+2 evoC-Bap1-ctrl-M-B2     2 ctrl      M         3          3
+3 evoC-Bap1-mut-F-B2      2 mut       F         3          3
+4 evoC-Bap1-mut-M-B2      2 mut       M         3          3
+   tag sex condition rep        dob             sample batch
+1 3193   F       mut   4 2025-09-11 evoC-Bap1-mut-F-B2     2
+                track_me2               track_me3 mismatch_me2 mismatch_me3
+1 adult_k36me2_mut_main_4 adult_k36me3_mut_main_4         TRUE        FALSE
+       source selection
+1 F0AGSQS8HLL       me2
+Saved the selected genes, RNA event rates and donor labels in 97_chromatin_discussion/tables 
+Tue Dec 29 03:29:49 UTC 2026
+Rscript 97_chromatin_discussion/section_97c21b_risk_ratio.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  code   n down      rate   chr_low  chr_high K27me1 K36me3 K36me2
+1    7  44   35 0.7954545 0.6585366 0.9111111   TRUE   TRUE   TRUE
+2    6  49   27 0.5510204 0.4285053 0.6727273   TRUE   TRUE  FALSE
+3    5  45   27 0.6000000 0.4375000 0.7567568   TRUE  FALSE   TRUE
+4    3  46   24 0.5217391 0.3589744 0.6818182  FALSE   TRUE   TRUE
+5    4  89   37 0.4157303 0.3247835 0.5189873   TRUE  FALSE  FALSE
+6    2 113   22 0.1946903 0.1458333 0.2475248  FALSE   TRUE  FALSE
+7    1 100   34 0.3400000 0.2527473 0.4313725  FALSE  FALSE   TRUE
+8    0 274   42 0.1532847 0.1097985 0.1976307  FALSE  FALSE  FALSE
+Observed ratio 2.673922 
+        feature unweighted_smd  weighted_smd
+1  gene_control    -0.25355825  2.775558e-17
+2     ln_length     0.23328657 -1.665335e-16
+3           pos    -0.32487445  6.938894e-17
+4        hidden     0.37954791 -1.387779e-17
+5            gc    -0.36667389  2.706169e-16
+6        atac_c    -0.42203423  2.359224e-16
+7          ac_c    -0.14430136  1.387779e-16
+8          ac_d    -1.25031602  1.110223e-16
+9          ub_c    -0.06424821  1.110223e-16
+10         ub_d     0.98883261  0.000000e+00
+   method high_all low_all high_events low_events high_fraction low_fraction
+1  direct       44     716          35        213     0.7954545    0.2974860
+2 matched       44     716          35        213     0.7830203    0.5214321
+  high_ess  low_ess    ratio ratio_low ratio_high positive_draws draws
+1  44.0000 716.0000 2.673922  2.187219   3.174790           3000  3000
+2  41.3595 176.2296 1.501672  1.203076   1.837318           3000  3000
+Saved the eight plotted rows and the adjusted RNA comparison in 97_chromatin_discussion/tables 
+/data2/codex/work/environments/astra/bin/python verification/chromatin/check_97c05b_sources.py
+3.12.16 2.3.5 2.3.3 20.0.0 0.3.30
+Mut6 SRR37101563 19 completed chromosome rows
+Mut5 SRR37101564 38 completed chromosome rows
+Mut4 SRR37101565 57 completed chromosome rows
+Mut3 SRR37101566 76 completed chromosome rows
+Mut2 SRR37101567 95 completed chromosome rows
+Mut1 SRR37101568 114 completed chromosome rows
+Ctrl6 SRR37101569 133 completed chromosome rows
+Ctrl5 SRR37101570 152 completed chromosome rows
+Ctrl4 SRR37101572 171 completed chromosome rows
+Ctrl3 SRR37101573 190 completed chromosome rows
+Ctrl2 SRR37101574 209 completed chromosome rows
+Ctrl1 SRR37101575 228 completed chromosome rows
+Tue Dec 29 03:31:36 UTC 2026
+Rscript verification/chromatin/check_97c01.R
+97c01_inputs 12 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c01_scale 12 rows, 7 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+97c01_observed 4 rows, 2 fields, maximum error 0 beyond 0 threshold changes 0 
+97c01_ties 12 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c01 45 quantities, 41 exact at displayed precision
+   location                       quantity  shown  calculated rendered
+3       N50    Ctrl5 multiplier in formula  0.646   0.6450240    0.645
+4       N50 Ctrl5 ratio of measured totals  0.646   0.6454552    0.645
+18      N53     Mut6 multiplier in formula  0.494   0.4932175    0.493
+23      N64           May percentile total −12.9% -12.9524961  -13.000
+Tue Dec 29 03:31:36 UTC 2026
+Rscript verification/chromatin/check_97c02.R
+97c02_marks 7 rows, 5 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+97c02 42 quantities, 42 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:37 UTC 2026
+Rscript verification/chromatin/check_97c02b.R
+97c02b_pooled 6 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+97c02b_counts 36 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+97c02b_dates 12 rows, 10 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+       mark    class n_ctrl n_mut lab_scale_pooled share_scale_pooled
+     <char>   <char>  <int> <int>            <num>              <num>
+1:  H3K27ac   active      5     5      -0.03905790        -0.22764300
+2:  H3K27ac me3_only      5     5       0.50510807         0.35047343
+3:  H3K27ac    quiet      5     5       0.51609422         0.26283179
+4: H3K27me3   active      4     4       0.83599739         0.62164250
+5: H3K27me3 me3_only      4     4      -0.03868877        -0.25345037
+6: H3K27me3    quiet      4     4       0.26856717         0.05472522
+       mark   mapq    target     flank    remote outside_own excess_vs_flank
+     <char> <char>     <num>     <num>     <num>       <num>           <num>
+1:  H3K27ac     q0 0.2688951 0.1923956 0.1643052   0.1268444      0.07649950
+2:  H3K27ac    q15 0.2783184 0.1979379 0.1737442   0.1310258      0.08038047
+3: H3K27me3     q0 0.6823642 0.7003892 0.2074797   0.1332641     -0.01802495
+4: H3K27me3    q15 0.6920736 0.7069106 0.2239010   0.1389717     -0.01483701
+   excess_vs_remote excess_vs_closure
+              <num>             <num>
+1:        0.1045899         0.1420508
+2:        0.1045742         0.1472925
+3:        0.4748845         0.5491001
+4:        0.4681726         0.5531019
+Tue Dec 29 03:31:38 UTC 2026
+Rscript verification/chromatin/check_97c0304.R
+97c03_depth 16 rows, 3 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+97c03_panel 24 rows, 4 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+97c03 19 quantities, 18 exact at displayed precision
+   location            quantity shown calculated rendered
+10     N189 approximate percent   40%   40.78863       41
+97c04_matched 14 rows, 5 fields, maximum error 3.330669e-16 beyond 0 threshold changes 0 
+97c04 4 quantities, 4 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+      release start_rule min_abundance        min       max
+       <char>     <char>         <int>      <num>     <num>
+ 1:     local   original             0 0.08028283 0.1622172
+ 2:     local   original            10 0.08133702 0.1634582
+ 3:     local   original            25 0.08779586 0.1734469
+ 4: corrected   original             0 0.08028103 0.1622125
+ 5: corrected   original            10 0.08133521 0.1634535
+ 6: corrected   original            25 0.08779390 0.1734416
+ 7:     local   workbook             0 0.08028283 0.1622172
+ 8:     local   workbook            10 0.08133702 0.1634582
+ 9:     local   workbook            25 0.08779586 0.1734469
+10: corrected   workbook             0 0.08028103 0.1622125
+11: corrected   workbook            10 0.08133521 0.1634535
+12: corrected   workbook            25 0.08779390 0.1734416
+Tue Dec 29 03:31:39 UTC 2026
+Rscript verification/chromatin/check_97c05.R
+97c05_states 4 rows, 11 fields, maximum error 0 beyond 0 threshold changes 0 
+97c05 20 quantities, 20 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:40 UTC 2026
+Rscript verification/chromatin/check_97c05b.R
+97c05b_bins 38361 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+97c05b_any_activity 228 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c05b_k4_same_bin 228 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c05b_k4_shared_base 228 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c05b_counts 12 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+97c05b_tracks 12 rows, 3 fields, maximum error 7.152557e-07 beyond 0 threshold changes 0 
+       definition  bins dates negative_midpoint negative_plotted   midpoint
+           <char> <int> <int>             <int>            <int>      <num>
+1:   any_activity 38361     4                 4                4 -0.1544120
+2:    k4_same_bin 27394     4                 4                4 -0.1505259
+3: k4_shared_base 27394     4                 4                4 -0.1505259
+     coverage    plotted
+        <num>      <num>
+1: -0.1520171 -0.4273207
+2: -0.1455277 -0.4208808
+3: -0.1455277 -0.4208808
+       ac     k4   atac     N
+   <lgcl> <lgcl> <lgcl> <int>
+1:  FALSE   TRUE  FALSE 22034
+2:  FALSE   TRUE   TRUE  2870
+3:  FALSE  FALSE   TRUE 10053
+4:   TRUE   TRUE  FALSE  2008
+5:   TRUE   TRUE   TRUE   482
+6:   TRUE  FALSE  FALSE   793
+7:   TRUE  FALSE   TRUE   121
+Bins in the original class without K4me3 10967 
+Tue Dec 29 03:31:40 UTC 2026
+Rscript verification/chromatin/check_97c06.R
+97c06_me3late 31618 rows, 8 fields, maximum error 2.380873e-13 beyond 0 threshold changes 0 
+97c06_me3late_summary 2 rows, 5 fields, maximum error 3.330669e-16 beyond 0 threshold changes 0 
+97c06_pcgenes 41986 rows, 8 fields, maximum error 7.049916e-14 beyond 0 threshold changes 0 
+97c06_pcgenes_summary 2 rows, 5 fields, maximum error 8.326673e-16 beyond 0 threshold changes 0 
+97c06 13 quantities, 13 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+     panel fewer_down percent_fewer percent_smaller_median
+    <char>      <int>         <num>                  <num>
+1: me3late       5028      50.70593               51.59093
+2: pcgenes       5663      49.58410               50.04845
+Tue Dec 29 03:31:44 UTC 2026
+Rscript verification/chromatin/check_97c07.R
+97c07_windows 6 rows, 5 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+97c07_pools 7 rows, 5 fields, maximum error 3.608225e-16 beyond 0 threshold changes 0 
+97c07_date 9 rows, 5 fields, maximum error 2.775558e-17 beyond 0 threshold changes 0 
+97c07 4 quantities, 4 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:45 UTC 2026
+Rscript verification/chromatin/check_97c08.R
+97c08_scores 146 rows, 5 fields, maximum error 7.105427e-15 beyond 0 threshold changes 0 
+97c08_width 18 rows, 5 fields, maximum error 4.662937e-15 beyond 0 threshold changes 0 
+97c08_ties 12 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+97c08_pair 6 rows, 4 fields, maximum error 3.552714e-15 beyond 0 threshold changes 0 
+    adult    esc     N
+   <lgcl> <lgcl> <int>
+1:   TRUE   TRUE    15
+2:   TRUE  FALSE     7
+3:  FALSE   TRUE     9
+97c08 8 quantities, 8 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+OPUS 45 and 238 share this 4% result.
+Tue Dec 29 03:31:45 UTC 2026
+Rscript verification/chromatin/check_97c09.R
+97c09_grid 109033 rows, 7 fields, maximum error 0 beyond 0 threshold changes 0 
+97c09_marks 34 rows, 11 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+97c09_dates 6 rows, 5 fields, maximum error 6.661338e-16 beyond 0 threshold changes 0 
+97c09_effects 6 rows, 12 fields, maximum error 9.15934e-16 beyond 0 threshold changes 0 
+97c09 19 quantities, 19 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:47 UTC 2026
+Rscript verification/chromatin/check_97c09b.R
+97c09b_possible 6 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c09b_measured 72 rows, 10 fields, maximum error 1.164153e-09 beyond 0 threshold changes 0 
+97c09b_changes 16 rows, 12 fields, maximum error 3.157474e-13 beyond 0 threshold changes 0 
+97c09b 11 quantities, 11 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:47 UTC 2026
+Rscript verification/chromatin/check_97c10.R
+97c10_salmon_p12_all_import_adjusted 1 rows, 18 fields, maximum error 0 beyond 0 threshold changes 0 
+97c10_salmon_adult_adjusted 40 rows, 18 fields, maximum error 0 beyond 0 threshold changes 0 
+97c10_scope 14 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c10_hox 6 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c10_ring 4 rows, 11 fields, maximum error 0 beyond 0 threshold changes 0 
+97c10 10 quantities, 10 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:49 UTC 2026
+Rscript verification/chromatin/check_97c11.R
+97c11_matched 4 rows, 11 fields, maximum error 0 beyond 0 threshold changes 0 
+97c11_converse 4 rows, 8 fields, maximum error 3.01742e-05 beyond 0 threshold changes 0 
+97c11_joint 8 rows, 8 fields, maximum error 4.831866e-06 beyond 0 threshold changes 0 
+Index: <version>
+      version pairs dates     gain   outside    before raw_area_percent
+       <char> <int> <int>    <num>     <num>     <num>            <int>
+1: full_pairs     4     3 1.135495 0.4765217 0.6589736              100
+2:   reported     4     3 1.135495 0.4765217 0.6589736              100
+3:   workbook     4     3 1.135500 0.4765486 0.6589517              100
+   before_positive     after matched_area_percent after_positive
+             <int>     <num>                <num>          <int>
+1:               4 0.3584762             80.03642              4
+2:               4 0.3584762             80.03642              4
+3:               4 0.3584867             80.03725              4
+   retained_segments_percent
+                       <num>
+1:                  90.31615
+2:                  90.31615
+3:                  90.31699
+97c11 12 quantities, 12 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:50 UTC 2026
+Rscript verification/chromatin/check_97c12.R
+97c12_membership 4752 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+97c12_numbers 4752 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c12_pilot 19 rows, 5 fields, maximum error 3.552714e-15 beyond 0 threshold changes 0 
+97c12_gate 5 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c12 6 quantities, 6 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:50 UTC 2026
+Rscript verification/chromatin/check_97c13.R
+97c13_fragments 32 rows, 7 fields, maximum error 0 beyond 0 threshold changes 0 
+97c13_old 36 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+97c13_current 36 rows, 7 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+97c13 18 quantities, 17 exact at displayed precision
+   location        quantity shown calculated rendered
+16       A5 mean membership 3,650   3647.167     3647
+Tue Dec 29 03:31:51 UTC 2026
+Rscript verification/chromatin/check_97c14.R
+97c14_panel 10 rows, 3 fields, maximum error 5.551115e-17 beyond 0 threshold changes 0 
+97c14_splits 30 rows, 4 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+97c14_ranks 57150 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+97c14 2 quantities, 2 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:53 UTC 2026
+Rscript verification/chromatin/check_97c15.R
+      age    ac_hold positions min_n max_n
+   <char>     <char>     <int> <int> <int>
+1:    P12 2023-08-15     84977  8373  8608
+2:    P12 2024-12-06     84977  8422  8568
+3:  adult 2024-01-03     84977  8485  8510
+4:  adult 2024-08-12     84977  8440  8548
+5:  adult 2025-04-01     84977  8386  8588
+97c15_libraries 400 rows, 7 fields, maximum error 0 beyond 0 threshold changes 0 
+97c15_splits 50 rows, 8 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+97c15_tails 5 rows, 8 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+97c15_means 20 rows, 3 fields, maximum error 5e-12 beyond 0 threshold changes 0 
+97c15_plot 72 rows, 3 fields, maximum error 2.775558e-17 beyond 0 threshold changes 0 
+97c15 10 quantities, 10 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:31:58 UTC 2026
+Rscript verification/chromatin/check_97c16.R
+97c16_frank 1 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+97c16_values 44 rows, 6 fields, maximum error 1.554312e-15 beyond 0 threshold changes 0 
+97c16_effects 6 rows, 5 fields, maximum error 3.774758e-15 beyond 0 threshold changes 0 
+97c16_bounds 5 rows, 3 fields, maximum error 6.418477e-16 beyond 0 threshold changes 0 
+97c16_observed 10 rows, 2 fields, maximum error 1.19349e-15 beyond 0 threshold changes 0 
+97c16_lp 5 rows, 3 fields, maximum error 2.082285e-15 beyond 0 threshold changes 0 
+97c16 7 quantities, 7 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:01 UTC 2026
+Rscript verification/chromatin/check_97c17.R
+97c17_P12_fragment 39338 rows, 8 fields, maximum error 4.884981e-15 beyond 0 threshold changes 0 
+97c17_P12_fragment_q 39338 rows, 5 fields, maximum error 5.551115e-16 beyond 0 threshold changes 0 
+97c17_RING1B_dedup 17177 rows, 8 fields, maximum error 4.884981e-15 beyond 0 threshold changes 0 
+97c17_RING1B_dedup_q 17177 rows, 5 fields, maximum error 5.551115e-16 beyond 0 threshold changes 0 
+97c17_RING1B_fragment 17175 rows, 8 fields, maximum error 4.884981e-15 beyond 0 threshold changes 0 
+97c17_RING1B_fragment_q 17175 rows, 5 fields, maximum error 5.551115e-16 beyond 0 threshold changes 0 
+97c17_RING1B_both 17177 rows, 8 fields, maximum error 4.884981e-15 beyond 0 threshold changes 0 
+97c17_RING1B_both_q 17177 rows, 5 fields, maximum error 5.551115e-16 beyond 0 threshold changes 0 
+97c17 6 quantities, 6 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:05 UTC 2026
+Rscript verification/chromatin/check_97c17b.R
+97c17b_reads 4 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+97c17b_frags 4 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+97c17b_reports 2 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+97c17b_heatmaps 4 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+    version         libsize reads frags more_with_reads fewer_with_fragments
+     <char>          <char> <int> <int>           <num>                <num>
+1: reported idxstats_mapped 12024 11355        5.891678             5.563872
+2: reported         q15_all 13251 12422        6.673644             6.256132
+3: reported      q15_proper 14098 13104        7.585470             7.050645
+4: reported    as_run_guess 13727 12677        8.282717             7.649159
+5:      bed idxstats_mapped 12013 11358        5.766860             5.452427
+6:      bed         q15_all 13249 12418        6.691899             6.272171
+7:      bed      q15_proper 14098 13104        7.585470             7.050645
+8:      bed    as_run_guess 13729 12663        8.418226             7.764586
+    version min_fewer max_fewer min_more max_more
+     <char>     <num>     <num>    <num>    <num>
+1: reported  5.563872  7.649159 5.891678 8.282717
+2:      bed  5.452427  7.764586 5.766860 8.418226
+97c17b 2 quantities, 2 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:06 UTC 2026
+Rscript verification/chromatin/check_97c17c.R
+97c17c_files 30 rows, 10 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+97c17c_igg 26 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+97c17c_igg_names 2 rows, 2 fields, maximum error 0 beyond 0 threshold changes 0 
+       group         lo        hi
+      <char>      <num>     <num>
+1:       IgG 1.52031075 2.5600687
+2: ATAC_ctrl 0.22783272 0.7650139
+3:  ATAC_mut 0.01792659 0.2310383
+4:   ub_ctrl 0.32930610 0.9527763
+5:    ub_mut 0.02583002 0.2155719
+97c17c 2 quantities, 2 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:06 UTC 2026
+Rscript verification/chromatin/check_97c18.R
+97c18_windows 87797 rows, 15 fields, maximum error 0 beyond 0 threshold changes 0 
+97c18_cells 150 rows, 8 fields, maximum error 4.88054e-10 beyond 0 threshold changes 0 
+97c18_effects 6 rows, 7 fields, maximum error 4.457563e-10 beyond 0 threshold changes 0 
+97c18 16 quantities, 16 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:12 UTC 2026
+Rscript verification/chromatin/check_97c18b.R
+97c18b_support 8 rows, 10 fields, maximum error 8.37756e-08 beyond 0 threshold changes 0 
+97c18b_weight 12778 rows, 7 fields, maximum error 0 beyond 0 threshold changes 0 
+97c18b_effects 10 rows, 10 fields, maximum error 4.836864e-10 beyond 0 threshold changes 0 
+97c18b_unweighted 4 rows, 6 fields, maximum error 4.698046e-10 beyond 0 threshold changes 0 
+   n_quantiles    balance  difference  chrom_low chrom_high
+         <int>     <char>       <num>      <num>      <num>
+1:           5 unweighted  4.01589171  3.7385039  4.3026439
+2:           3 unweighted  2.54696134  2.3729689  2.7308507
+3:           5   sequence  0.44695361 -0.4880775  1.6739712
+4:           3   sequence  0.45845918  0.2847754  0.6201401
+5:           3    history  0.14577220 -0.1571206  0.4487004
+6:           3    changes  0.02490503 -0.2963641  0.3160171
+7:           3   extended -0.13228007 -0.4808080  0.1838509
+   n_quantiles              status minimum_effective maximum_effective
+         <int>              <char>             <num>             <num>
+1:           5 insufficientOverlap            0.0000             0.000
+2:           3                  ok          102.5157           133.909
+K50 records an interpretation with no specific zero threshold. The extended fifths failed; thirds estimate a different population.
+Tue Dec 29 03:32:16 UTC 2026
+Rscript verification/chromatin/check_97c19.R
+97c19_rotation 36 rows, 11 fields, maximum error 1.591616e-12 beyond 0 threshold changes 0 
+97c19_weights 4752 rows, 3 fields, maximum error 2.602085e-18 beyond 0 threshold changes 0 
+97c19_libraries_plot 16 rows, 8 fields, maximum error 5.151435e-14 beyond 0 threshold changes 0 
+97c19_ages_plot 2 rows, 5 fields, maximum error 3.819167e-14 beyond 0 threshold changes 0 
+97c19_diff_plot 1 rows, 4 fields, maximum error 2.342571e-14 beyond 0 threshold changes 0 
+97c19_libraries_raw 16 rows, 8 fields, maximum error 9.281464e-14 beyond 0 threshold changes 0 
+97c19_ages_raw 2 rows, 5 fields, maximum error 4.640732e-14 beyond 0 threshold changes 0 
+97c19_diff_raw 1 rows, 4 fields, maximum error 3.563816e-14 beyond 0 threshold changes 0 
+97c19 6 quantities, 6 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Indices: <mode>, <stage__mode>
+     mode  stage     n   estimate        low       high
+   <char> <char> <int>      <num>      <num>      <num>
+1:  map30    P12     4 -0.3718361 -0.5686665 -0.1750057
+2:  map30  adult     4 -1.0234791 -1.3607263 -0.6862318
+3:   plot    P12     4 -0.3805284 -0.5667687 -0.1942881
+4:   plot  adult     4 -1.0389635 -1.3388021 -0.7391248
+Tue Dec 29 03:32:17 UTC 2026
+Rscript verification/chromatin/check_97c19b.R
+97c19b_flanks 48 rows, 9 fields, maximum error 2.903233e-14 beyond 0 threshold changes 0 
+97c19b_components 36 rows, 6 fields, maximum error 1.831868e-14 beyond 0 threshold changes 0 
+       population region               age contributing      within     amount
+           <char> <char>            <char>        <int>       <num>      <num>
+1: gene interiors   25kb adult_minus_early         1451 -0.05742589 -0.1757969
+2:  summit flanks  inner adult_minus_early         3330 -0.09545667 -0.1426361
+3:  summit flanks   near adult_minus_early         3068 -0.12390619 -0.1180687
+4:  summit flanks  outer adult_minus_early         2418 -0.08508070 -0.2550570
+        total
+        <num>
+1: -0.2332228
+2: -0.2380928
+3: -0.2419749
+4: -0.3401377
+K82 amount estimates are confined to flank and within-gene definitions. No center decomposition was reported.
+Tue Dec 29 03:32:18 UTC 2026
+Rscript verification/chromatin/check_97c20.R
+97c20_libraries 32 rows, 6 fields, maximum error 1.64313e-14 beyond 0 threshold changes 0 
+97c20_tests 8 rows, 7 fields, maximum error 1.372513e-14 beyond 0 threshold changes 0 
+97c20_bins 4752 rows, 9 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+        version   mark    endpoint pairs   estimate       lower      upper
+         <char> <char>      <char> <int>      <num>       <num>      <num>
+1:   expression k36me2    H3K27me3     4 -0.8466208 -1.16540955 -0.5278320
+2:   expression k36me2 nuclear_RNA     4 -0.2410097 -0.28530860 -0.1967107
+3:   expression k36me3    H3K27me3     4  0.3571174  0.15278564  0.5614491
+4:   expression k36me3 nuclear_RNA     4  0.1268373  0.09642114  0.1572535
+5: six_balanced k36me2    H3K27me3     4 -0.8343621 -1.14866591 -0.5200584
+6: six_balanced k36me2 nuclear_RNA     4 -0.2343038 -0.27233510 -0.1962726
+7: six_balanced k36me3    H3K27me3     4  0.3594801  0.15998798  0.5589722
+8: six_balanced k36me3 nuclear_RNA     4  0.1243891  0.09220272  0.1565755
+97c20 3 quantities, 3 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:18 UTC 2026
+Rscript verification/chromatin/check_97c21.R
+97c21_genes 760 rows, 16 fields, maximum error 4.884981e-15 beyond 0 threshold changes 0 
+97c21_q 760 rows, 2 fields, maximum error 9.801188e-17 beyond 0 threshold changes 0 
+97c21_endpoints 760 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+97c21_serialized 760 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+97c21_symbols 760 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+    landmark                  id10    gene    rna_symbol
+      <char>                <char>  <char>        <char>
+ 1: ub_17454 ENSMUSG00000034156.16 Tspoap1        Bzrap1
+ 2:   ub_120 ENSMUSG00000036242.14   Armh4 3632451O06Rik
+ 3:   ub_174 ENSMUSG00000061859.16    Patj         Inadl
+ 4:  ub_6366 ENSMUSG00000037172.14 Dennd11 E330009J07Rik
+ 5: ub_10389 ENSMUSG00000009569.14   Mrtfb          Mkl2
+ 6:  ub_9746 ENSMUSG00000034575.11  Tent4a         Papd7
+ 7: ub_15205 ENSMUSG00000031024.13  Denn2b           St5
+ 8:  ub_8938 ENSMUSG00000027425.18   Kat14       Csrp2bp
+ 9:  ub_3470 ENSMUSG00000024754.12  Cemip2         Tmem2
+10: ub_14171 ENSMUSG00000025702.15 Marchf8        March8
+11: ub_21039  ENSMUSG00000050357.8 Carmil2         Rltpr
+12:  ub_1693 ENSMUSG00000023826.14    Prkn         Park2
+13: ub_19864  ENSMUSG00000048458.8   Inka2       Fam212b
+14:  ub_8980 ENSMUSG00000009828.15   Cilk1           Ick
+15: ub_19949 ENSMUSG00000038503.15    Mesd        Mesdc2
+16:   ub_584 ENSMUSG00000028132.15   Tlcd4        Tmem56
+17: ub_19017 ENSMUSG00000021338.17 Carmil1       Lrrc16a
+18: ub_14820 ENSMUSG00000039313.14  Minar1      AF529169
+97c21_codes 760 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+97c21_k36me2 12 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+97c21_k36me3 12 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+97c21 24 quantities, 24 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:23 UTC 2026
+Rscript verification/chromatin/check_97c21b.R
+97c21b_direct 760 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+97c21b_matched 760 rows, 4 fields, maximum error 8.316264e-15 beyond 0 threshold changes 0 
+97c21b_risks 2 rows, 14 fields, maximum error 8.216716e-11 beyond 0 threshold changes 0 
+97c21b_plot 8 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+97c21b_glyphs 8 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+PCG64 multinomial draws regenerated. No source realization was supplied. Interval endpoints compared.
+97c21b 7 quantities, 7 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+Tue Dec 29 03:32:24 UTC 2026
+Rscript verification/chromatin/check_97c22.R
+[1] 1.001545 1.118610
+97c22_roster 12 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+     panel       scale   min_abs calls
+    <char>      <char>     <num> <int>
+1: me3late  percentile 0.2255659 10372
+2: me3late equal_total 0.2707238  6126
+3: pcgenes  percentile 0.2024564 12128
+4: pcgenes equal_total 0.1544483  7679
+     panel down_equal_total down_percentile up_equal_total up_percentile
+    <char>            <int>           <int>          <int>         <int>
+1: me3late             4888            9916           1238           456
+2: pcgenes             5758           11421           1921           707
+   median_log2FC_equal_total median_log2FC_percentile fewer_down percent_fewer
+                       <num>                    <num>      <int>         <num>
+1:                -0.2292311               -0.4735291       5028      50.70593
+2:                -0.2451618               -0.4907992       5663      49.58410
+   percent_smaller_median
+                    <num>
+1:               51.59093
+2:               50.04845
+97c22 17 quantities, 17 exact at displayed precision
+[1] location   quantity   shown      calculated rendered  
+<0 rows> (or 0-length row.names)
+125 fresh tables and R objects
+278 files compared, 0 different
+Finished on Tue Dec 29 03:32:27 UTC 2026
+status=0
+Tue Dec 29 03:32:27 UTC 2026

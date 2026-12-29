@@ -1,0 +1,116 @@
+Sun Dec 27 13:21:18 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_trans/section_39s4_library_effects.R
+afbd351aa827406cd7ed2898839af4e0a74d3326f79dfb3c595bf6289533565a  39_trans/section_39s4_library_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    timepoint     library total_contacts trans_fraction
+       <char>      <char>          <int>          <num>
+ 1:       P13     ctrl_M1      580485689      0.2223691
+ 2:       P13     ctrl_M2      554939573      0.2423133
+ 3:       P13     ctrl_M3      595787200      0.2593496
+ 4:       P13      mut_M1      601029558      0.2480831
+ 5:       P13      mut_M2      602054134      0.2079624
+ 6:       P13      mut_M3      611121345      0.2372923
+ 7:     adult     ctrl_M1      385458608      0.1477959
+ 8:     adult     ctrl_M2      551539568      0.1699633
+ 9:     adult     ctrl_M3      527385372      0.1594755
+10:     adult      mut_M1      467747187      0.1566529
+11:     adult      mut_M2      474490023      0.1607401
+12:     adult      mut_M3      417513506      0.1592837
+13:     adult ctrl_merged     1464074450      0.1603543
+14:     adult  mut_merged     1359503593      0.1588879
+15:       P13 ctrl_merged     1731101552      0.2415275
+16:       P13  mut_merged     1814089850      0.2311726
+    cis_ge_1Mb_fraction_of_cis
+                         <num>
+ 1:                  0.3883780
+ 2:                  0.3941280
+ 3:                  0.4137110
+ 4:                  0.3840689
+ 5:                  0.3554075
+ 6:                  0.4025526
+ 7:                  0.4121644
+ 8:                  0.4418479
+ 9:                  0.4205120
+10:                  0.4222431
+11:                  0.4210051
+12:                  0.4116988
+13:                  0.4262294
+14:                  0.4185737
+15:                  0.3987542
+16:                  0.3805814
+   count_changes largest
+           <int>   <int>
+1:             3       1
+Index: <pooled_min>
+        lib   geno pooled_min     n trans_raw raw_share_per_M   mean_OE
+     <char> <char>      <int> <int>     <int>           <num>     <num>
+ 1: ctrl_M1   ctrl         10  2565  55205160        97.11049  8.888905
+ 2: ctrl_M1   ctrl         15   950  55205160        50.88292 12.557284
+ 3: ctrl_M1   ctrl         20   381  55205160        27.26194 16.618389
+ 4: ctrl_M2   ctrl         10  2565  90920004        94.52265  8.517423
+ 5: ctrl_M2   ctrl         15   950  90920004        50.90189 12.315208
+ 6: ctrl_M2   ctrl         20   381  90920004        27.50770 16.508243
+ 7: ctrl_M3   ctrl         10  2565  81563642       100.15492  9.119303
+ 8: ctrl_M3   ctrl         15   950  81563642        53.20998 13.023819
+ 9: ctrl_M3   ctrl         20   381  81563642        28.98350 17.550782
+10:  mut_M1    mut         10  2565  70958747        74.00074  6.933313
+11:  mut_M1    mut         15   950  70958747        36.16186  9.175305
+12:  mut_M1    mut         20   381  70958747        18.33460 11.622317
+13:  mut_M2    mut         10  2565  73954278        85.40412  7.453296
+14:  mut_M2    mut         15   950  73954278        43.29702 10.211588
+15:  mut_M2    mut         20   381  73954278        22.56800 13.215896
+16:  mut_M3    mut         10  2565  64503479        79.23604  7.234357
+17:  mut_M3    mut         15   950  64503479        41.47063 10.261028
+18:  mut_M3    mut         20   381  64503479        21.61124 13.271006
+   pooled_min  controls   mutants log2_ratio n_lower one_sided two_sided
+        <int>     <num>     <num>      <num>   <int>     <num>     <num>
+1:         10  8.841877  7.206989 -0.2949561       9      0.05       0.1
+2:         15 12.632103  9.882640 -0.3541264       9      0.05       0.1
+3:         20 16.892471 12.703073 -0.4112029       9      0.05       0.1
+Saved individual contact composition and all 20 allocations in 39_trans/tables 
+	Command being timed: "Rscript 39_trans/section_39s4_library_effects.R"
+	User time (seconds): 0.67
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 113832
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32898
+	Voluntary context switches: 28
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 13:21:19 UTC 2026

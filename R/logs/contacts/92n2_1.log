@@ -1,0 +1,70 @@
+Mon Dec 28 22:59:06 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92n2_heldout_effects.R
+311f8ad90d4a60918bc300ffd106f66e9fa93096c292d53427658cfc85f5e9ce  92_provenance/section_92n2_heldout_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   labels quiet_inter quiet_genic     flank  ub_other    active  bivalent
+   <char>       <num>       <num>     <num>     <num>     <num>     <num>
+1:    all  -0.1194697  -0.2013243 0.1657127 0.1777244 0.3295832 -0.154412
+2:     ho  -0.1130117  -0.1957953 0.1664274 0.1892391 0.3295832 -0.154412
+3:   orig  -0.1264855  -0.2101206 0.1614290 0.1986590 0.3295832 -0.154412
+     me3_only      quiet me3_only_minus_quiet            date
+        <num>      <num>                <num>          <char>
+1: -0.1645528 -0.1561566        -0.0083961888 mean_over_dates
+2: -0.1645528 -0.1502991        -0.0142536611 mean_over_dates
+3: -0.1645528 -0.1639476        -0.0006051482 mean_over_dates
+         date        quiet      ub_other       flank me3_only_minus_quiet
+       <char>        <num>         <num>       <num>                <num>
+1: 2023-09-27  0.011535483 -0.0797327229 0.005711537         -0.011535483
+2: 2024-01-03 -0.005263783 -0.0009885657 0.006898098          0.005263783
+3: 2024-07-25 -0.003650189  0.0063677100 0.006411042          0.003650189
+4: 2025-05-14  0.006990026 -0.0467906313 0.002224895         -0.006990026
+         quiet    ub_other       flank me3_only_minus_quiet
+         <num>       <num>       <num>                <num>
+1: 0.002402884 -0.03028605 0.005311393         -0.002402884
+Saved both omitted-date designs under 92_provenance/tables/heldout 
+	Command being timed: "Rscript 92_provenance/section_92n2_heldout_effects.R"
+	User time (seconds): 0.35
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 81032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25771
+	Voluntary context switches: 29
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:59:07 UTC 2026

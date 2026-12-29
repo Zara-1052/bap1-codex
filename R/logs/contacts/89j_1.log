@@ -1,0 +1,69 @@
+Tue Dec 29 02:53:01 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89j_exact_path.R
+fcdbf60f726cd87e314ad206a66e383f0beba3872434093262cb11c53cb83485  89_kinetics/section_89j_exact_path.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  direction unmeasured    h_obs    h_min  h_miss_low
+1      gain        0.5 19.47928 19.50794 -0.02866378
+2      gain        1.0 19.47928 19.38469  0.09459210
+  direction unmeasured   h_obs    h_min h_miss_low
+1      loss       0.10 22.3254 21.97364  0.3517572
+2      loss       0.25 22.3254 22.57670 -0.2512977
+  direction formation first_oxidation further_oxidation     t_min    h_miss_low
+1      gain 0.9357045       0.4857055         0.6195146 0.8951269 -1.065814e-14
+2      loss 0.1872853       1.4787353         1.8489961 0.7115550 -2.238210e-13
+       path fraction    total        m        h
+1    linear        0 67.11958 53.96835 13.15123
+2    linear        1 44.91191 27.35945 17.55246
+3 two_steps        0 67.11958 53.96835 13.15123
+4 two_steps        1 44.91191 23.34561 21.56630
+5     cycle        0 67.11958 53.96835 13.15123
+6     cycle        1 44.91191 22.58651 22.32540
+480 points saved under 89_kinetics/tables 
+	Command being timed: "Rscript 89_kinetics/section_89j_exact_path.R"
+	User time (seconds): 4.67
+	System time (seconds): 0.47
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 317188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 253253
+	Voluntary context switches: 1915
+	Involuntary context switches: 25
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:53:07 UTC 2026

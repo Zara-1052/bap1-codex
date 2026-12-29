@@ -1,0 +1,35 @@
+Sat Dec 26 11:11:10 UTC 2026
+Rscript 16_external_rna/section_16c_exon_counts.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+    assay condition  n
+1    FANS      ctrl 12
+2    FANS      etv1  6
+3    FANS    slc8a1  2
+4    FANS   top1_2b  6
+5 TRAP_KD      brd4 11
+6 TRAP_KD      ctrl  7
+            assay   condition n
+1        TRAP_CD1          d4 6
+2        TRAP_CD1          d8 7
+3 TRAP_background    d4_input 4
+4 TRAP_background d4_nogfp_IP 3
+5 TRAP_background    d8_input 4
+6 TRAP_background d8_nogfp_IP 3
+         gene_id unstranded  R1sense  R2sense
+1     N_unmapped   10354858 10354858 10354858
+2 N_multimapping     224858   224858   224858
+3    N_noFeature    8647441 13618113  8838034
+4    N_ambiguous     308298     4227    67812
+  run_accession mate length_bp    reads q30_numerator_saved
+1   SRR39685817   R1        35  2664518               FALSE
+2   SRR39685817   R1        36  6350046               FALSE
+3   SRR39685817   R1        37 15617069               FALSE
+4   SRR39685817   R2        35  2671082               FALSE
+5   SRR39685817   R2        36  5686800               FALSE
+6   SRR39685817   R2        37 16273751               FALSE
+Error in read_run(included[i, ]) : 
+  qc$bases_R1 + qc$bases_R2 == row$bases is not TRUE
+Calls: lapply -> FUN -> read_run -> stopifnot
+In addition: Warning message:
+In qc$bases_R1 + qc$bases_R2 : NAs produced by integer overflow
+Execution halted

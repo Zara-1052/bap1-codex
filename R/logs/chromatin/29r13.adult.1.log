@@ -1,0 +1,181 @@
+Sun Dec 27 12:22:06 UTC 2026
+Rscript 29_raw/section_29r13_me3_count_changes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+            (Intercept) date2024-07-25 date2025-04-01 conditionmut
+SRR37101551           1              0              0            0
+SRR37101546           1              0              0            1
+SRR37101550           1              1              0            0
+SRR37101545           1              1              0            1
+SRR37101548           1              0              1            0
+SRR37101544           1              0              1            1
+SRR37101547           1              0              1            0
+SRR37101543           1              0              1            1
+attr(,"assign")
+[1] 0 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$condition
+[1] "contr.treatment"
+
+     SRR37101551 SRR37101546 SRR37101550 SRR37101545 SRR37101548 SRR37101544
+ub_0          14         103          37         177          28         209
+ub_1           1          14          11          23           8          18
+ub_2           2           2           5           5           5           7
+ub_3           1           4           3           4           5           5
+     SRR37101547 SRR37101543
+ub_0          27          89
+ub_1           6          20
+ub_2           3           3
+ub_3           5           4
+          key collection_date condition    map30
+1 SRR37101551      2024-01-03      ctrl  6063331
+2 SRR37101546      2024-01-03       mut  6357786
+3 SRR37101550      2024-07-25      ctrl 11074757
+4 SRR37101545      2024-07-25       mut 10261584
+5 SRR37101548      2025-04-01      ctrl 15733555
+6 SRR37101544      2025-04-01       mut 13482675
+7 SRR37101547      2025-04-01      ctrl  8480388
+8 SRR37101543      2025-04-01       mut  8477748
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30     active  depth   date pooled  8971    9132  2408    57
+   gain2 loss2
+   <int> <int>
+1:   666     5
+    stage   mode population  scale    model filter     n n_total  gain  loss
+   <char> <char>     <char> <char>   <char> <char> <int>   <int> <int> <int>
+1:  adult  map30     active  depth unpaired pooled  8971    9132  2083    40
+   gain2 loss2
+   <int> <int>
+1:   554     1
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30     active  depth   pair pooled  8971    9132  2477    58
+   gain2 loss2
+   <int> <int>
+1:   667     4
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30     active  depth   date strict  2710    9132  1430    47
+   gain2 loss2
+   <int> <int>
+1:   591     3
+    stage   mode population  scale  model   filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char>   <char> <int>   <int> <int> <int>
+1:  adult  map30     active  depth   date positive  9132    9132  2412    57
+   gain2 loss2
+   <int> <int>
+1:   666     6
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30     active    tmm   date pooled  8971    9132  2234    61
+   gain2 loss2
+   <int> <int>
+1:   600     1
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30     active historical   date pooled  8971    9132  3264    32
+   gain2 loss2
+   <int> <int>
+1:   916     1
+    stage   mode population               scale  model filter     n n_total
+   <char> <char>     <char>              <char> <char> <char> <int>   <int>
+1:  adult  map30     active historical_disjoint   date pooled  8971    9132
+    gain  loss gain2 loss2
+   <int> <int> <int> <int>
+1:  3263    31   916     1
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30   historic  depth   date pooled 14741   17747  1991    77
+   gain2 loss2
+   <int> <int>
+1:   533     7
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30   historic    tmm   date pooled 14741   17747  1884    76
+   gain2 loss2
+   <int> <int>
+1:   500     5
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  adult  map30   historic historical   date pooled 14741   17747  2912    49
+   gain2 loss2
+   <int> <int>
+1:   705     1
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult unique     active  depth   date pooled  8871    9132  2385    53
+   gain2 loss2
+   <int> <int>
+1:   674     5
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult unique     active    tmm   date pooled  8871    9132  2396    46
+   gain2 loss2
+   <int> <int>
+1:   646     2
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  adult unique     active historical   date pooled  8871    9132  3193    32
+   gain2 loss2
+   <int> <int>
+1:   878     1
+    stage   mode population               scale  model filter     n n_total
+   <char> <char>     <char>              <char> <char> <char> <int>   <int>
+1:  adult unique     active historical_disjoint   date pooled  8871    9132
+    gain  loss gain2 loss2
+   <int> <int> <int> <int>
+1:  3194    32   877     1
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult unique   historic  depth   date pooled 13893   17747  1935    80
+   gain2 loss2
+   <int> <int>
+1:   502     7
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  adult unique   historic    tmm   date pooled 13893   17747  2004    63
+   gain2 loss2
+   <int> <int>
+1:   524     2
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  adult unique   historic historical   date pooled 13893   17747  2759    51
+   gain2 loss2
+   <int> <int>
+1:   677     2
+   landmark     logFC          FDR    p_twofold  fdr_twofold
+     <char>     <num>        <num>        <num>        <num>
+1:     ub_0 2.5054250 4.832573e-23 3.492133e-11 2.725655e-09
+2:     ub_1 1.6478261 4.068128e-04 5.524388e-02 4.145334e-01
+3:     ub_2 0.2703209 8.046515e-01 8.909010e-01 1.000000e+00
+Saved 18 models and 187054 tested rows for raw_adult_change 
+Saved age-specific comparisons under 29_raw/tables/precision 
+Sun Dec 27 12:22:40 UTC 2026
+status=0

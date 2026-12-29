@@ -1,0 +1,49 @@
+Sun Dec 27 17:25:10 UTC 2026
+ Rscript 65_methylation_panels/section_65p06b_coordinated_quadrant.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+
+       Q1 both up Q2 mC down/hmC up      Q3 both down Q4 mC up/hmC down 
+              116              1259               411              6597 
+Observed Q4 percentage 78.69498 and expectation 66.94402 
+                                                 population     n rho_spearman
+1                      co-significant (05, interval-paired)  8383   -0.7523133
+2                                      all tested intervals 20991   -0.6852253
+3                                       neither significant  7086   -0.2387396
+4                                   exactly one significant  5522   -0.4492022
+5 co-significant (05 lab: symbol join, independent q dedup)  8371   -0.7520633
+  pct_mC_up pct_hmC_down pct_Q4_expected_if_signs_independent
+1  80.07873     83.59776                             66.94402
+2  58.27259     72.22619                             42.08808
+3  40.58707     61.67090                             25.03041
+4  47.86309     68.50779                             32.78995
+5  80.09796     83.62203                             66.97954
+  n_Q4 mC up/hmC down pct_Q4 mC up/hmC down n_Q2 mC down/hmC up
+1                6597              78.69498                1259
+2               10895              51.90320                4447
+3                2021              28.52103                1815
+4                2277              41.23506                1373
+5                6589              78.71222                1255
+  pct_Q2 mC down/hmC up n_Q1 both up pct_Q1 both up n_Q3 both down
+1              15.01849          116       1.383753            411
+2              21.18527         1318       6.278881           4262
+3              25.61389          836      11.797911           2345
+4              24.86418          366       6.628033           1506
+5              14.99224          116       1.385736            411
+  pct_Q3 both down n_on an axis pct_on an axis
+1         4.902779            0      0.0000000
+2        20.303940           69      0.3287123
+3        33.093424           69      0.9737511
+4        27.272727            0      0.0000000
+5         4.909808            0      0.0000000
+   source changed_quadrants selection_changes ranks_mc ranks_hmc
+1     raw                 0                 0        0         0
+2 handoff                 0                 0        0         0
+3    full                 0                 0        0         0
+              rho_all            rho_both
+1 -0.6852252595284714 -0.7523132758019923
+2 -0.6852252595284714 -0.7523132758019923
+3 -0.6852252595284714 -0.7523132758019923
+Saved four interval populations and the earlier symbol join in 65_methylation_panels/tables 
+Sun Dec 27 17:25:15 UTC 2026

@@ -1,0 +1,44 @@
+Tue Dec 29 03:21:07 UTC 2026
+ Rscript 97_explanations/section_97ex11_regional_predictors.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  eligible pilot     n
+1    FALSE FALSE  1244
+2     TRUE FALSE   908
+3     TRUE  TRUE 85645
+  chrom    start      end exact_n valid all_CAC_diff    emseq_CC  emseq_CAC
+1  chr1  4500000  4525000     162  TRUE   0.11309858 -0.06694249 -1.1271385
+2  chr1 10050000 10075000     170  TRUE  -0.05788919  0.54081746 -0.2839787
+3  chr1 13400000 13425000     172  TRUE  -0.52353413 -0.57244343  0.4482918
+4  chr1 16100000 16125000     343  TRUE   0.21696999 -0.70402685 -5.0384184
+5  chr1 17900000 17925000     105  TRUE   0.03156901 -0.15151515  0.0000000
+6  chr1 25650000 25675000      80  TRUE  -3.15246859 -1.05514158 -0.9320919
+     wgbs_CC wgbs_CAC adult_ub_response adult_change   P13_change masked
+1 -3.2767857       NA       -16.3451972  0.006333333 -0.006666667  FALSE
+2 -0.4036986       NA        -3.0121277 -0.106666667 -0.223666667  FALSE
+3 -0.1329787       NA         2.6687055  0.038333333 -0.110333333  FALSE
+4 -1.1061947       NA        -0.3333409 -0.247666667 -0.112666667  FALSE
+5 -0.3164557       NA        -1.6680234  0.008333333 -0.029333333  FALSE
+6 -0.2976190       NA         0.3921325  0.026000000 -0.106333333  FALSE
+  adult_ub_raw eligible pilot
+1  -0.75427191     TRUE FALSE
+2  -0.49144328     TRUE FALSE
+3  -0.02745762     TRUE FALSE
+4   0.22174501     TRUE FALSE
+5  -0.69420710     TRUE FALSE
+6  -0.35541879     TRUE FALSE
+                  F_T     F_share
+emseq_CAC  0.39190404 0.008779074
+P13_change 0.03689119 0.439317904
+  chrom bins      same   omitted  estimate        lo        hi
+1  chr1 7399 0.1820826 0.1710885 0.1718466 0.1600374 0.1836557
+2  chr2 6219 0.1684125 0.1721359 0.1718466 0.1600374 0.1836557
+3  chr3 5534 0.1703256 0.1731861 0.1718466 0.1600374 0.1836557
+                     adult_T adult_share
+adult_ub_response 0.42289709 -0.05493836
+adult_ub_raw      0.41287184 -0.03681103
+adult_change      0.08342834  0.43792521
+all_CAC_diff      0.54057166  0.20051371
+Saved the different regions, rank and linear comparisons in 97_explanations/tables 
+Tue Dec 29 03:21:14 UTC 2026

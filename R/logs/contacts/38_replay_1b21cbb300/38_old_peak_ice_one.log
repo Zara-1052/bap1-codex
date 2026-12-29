@@ -1,0 +1,31 @@
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/construction.py", line 939, in _finalize_columns_and_data
+    columns = _validate_or_indexify_columns(contents, columns)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/construction.py", line 986, in _validate_or_indexify_columns
+    raise AssertionError(
+AssertionError: 18 columns passed, passed data had 17 columns
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/data2/bap1-r/work/contacts/RtmpvCWB8A/prior/research/investigations/gene_contacts/code/old_summary.py", line 243, in <module>
+    part(*sys.argv[1:])
+  File "/data2/bap1-r/work/contacts/RtmpvCWB8A/prior/research/investigations/gene_contacts/code/old_summary.py", line 214, in part
+    data=benchmark(t,v,tag,assay)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/bap1-r/work/contacts/RtmpvCWB8A/prior/research/investigations/gene_contacts/code/old_summary.py", line 207, in benchmark
+    return (pd.DataFrame(yield_rows),pd.DataFrame(contacts,columns=BASE[:4]+['rows','genes','chromosomes',
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 855, in __init__
+    arrays, columns, index = nested_data_to_arrays(
+                             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/construction.py", line 520, in nested_data_to_arrays
+    arrays, columns = to_arrays(data, columns, dtype=dtype)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/construction.py", line 845, in to_arrays
+    content, columns = _finalize_columns_and_data(arr, columns, dtype)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/internals/construction.py", line 942, in _finalize_columns_and_data
+    raise ValueError(err) from err
+ValueError: 18 columns passed, passed data had 17 columns

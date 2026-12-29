@@ -1,0 +1,48 @@
+Sat Dec 26 14:57:54 UTC 2026
+Rscript 61_state_mixture/section_61e_atac_effects.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+               name      sample   gt collection     both  neither  log2_ratio
+ATACctrl1 ATACctrl1 SRR37101588 ctrl 2025-03-10 31.76099 30.55503  0.05584600
+ATACctrl2 ATACctrl2 SRR37101587 ctrl 2025-03-10 43.81136 42.35907  0.04863383
+ATACctrl3 ATACctrl3 SRR37101586 ctrl 2025-03-10 19.42674 19.12035  0.02293510
+ATACctrl4 ATACctrl4 SRR37101585 ctrl 2025-07-31 13.69414 14.09825 -0.04195713
+ATACctrl5 ATACctrl5 SRR37101584 ctrl 2025-07-31 12.41392 12.27496  0.01623987
+ATACctrl6 ATACctrl6 SRR37101583 ctrl 2025-07-31 15.13919 15.87786 -0.06872837
+ATACmut1   ATACmut1 SRR37101581  mut 2025-03-10 57.87179 45.74973  0.33909711
+ATACmut2   ATACmut2 SRR37101580  mut 2025-03-10 36.10989 25.82606  0.48356670
+ATACmut3   ATACmut3 SRR37101579  mut 2025-03-10 25.92582 19.03051  0.44607549
+ATACmut4   ATACmut4 SRR37101578  mut 2025-07-31 18.68681 14.40999  0.37495165
+ATACmut5   ATACmut5 SRR37101577  mut 2025-07-31 17.97436 13.52344  0.41047781
+ATACmut6   ATACmut6 SRR37101576  mut 2025-07-31 18.72527 14.99463  0.32054083
+                        Estimate Std. Error   t value     Pr(>|t|)
+(Intercept)           0.03754735 0.02357503  1.592675 1.456972e-01
+collection2025-07-31 -0.06410493 0.02722210 -2.354886 4.295984e-02
+gtmut                 0.39029005 0.02722210 14.337252 1.669249e-07
+   effect        se        lo        hi   ctrl_mean  mut_mean     march
+1 0.39029 0.0272221 0.3287094 0.4518707 0.005494884 0.3957849 0.3804415
+       july permutations sep_up sep_down
+1 0.4001386            2   TRUE    FALSE
+                   name    n1    n2       march       july     effect
+101     R_gain__R_below    69   306  0.62984812  0.9429844  0.7864163
+102   RD_gain__RD_below    45   203  0.79352007  1.0862122  0.9398661
+103   G_both__G_neither  1092 11176  0.38044146  0.4001386  0.3902900
+104 GD_both__GD_neither   650  7355  0.39790265  0.4042323  0.4010675
+105    L_acloss__L_rest   893  3125 -0.42339042 -0.5065925 -0.4649914
+106  LD_acloss__LD_rest   545  1615 -0.44515283 -0.5211016 -0.4831272
+107        G_all__L_all 17191  4018  0.02353285  0.2622992  0.1429160
+108    G_both__L_acloss  1092   893  0.65303533  0.9709949  0.8120151
+109    G_acloss__G_rest  1769 15422 -0.28947748 -0.3881077 -0.3387926
+110   L_both__L_neither    69  3176  0.54058339  0.6849343  0.6127588
+             lo         hi permutations
+101  0.62783635  0.9449962            2
+102  0.78697366  1.0927586            2
+103  0.32870939  0.4518707            2
+104  0.33544772  0.4666872            2
+105 -0.54290836 -0.3870745            2
+106 -0.56507754 -0.4011769            2
+107 -0.06857366  0.3544057           66
+108  0.58694341  1.0370868            2
+109 -0.44584257 -0.2317426            2
+110  0.50565877  0.7198589            2
+250 comparisons per assay saved to 61_state_mixture/tables 
+Sat Dec 26 14:58:00 UTC 2026

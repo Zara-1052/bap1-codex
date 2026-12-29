@@ -1,0 +1,40 @@
+Sun Dec 27 10:06:21 UTC 2026
+RNA_FOUR_WEIGHTS=49_four_dna/tables/fits/genes_original_weights.rds RNA_FOUR_KEYS=29_polycomb/tables/methyl/connected/methyl_keys_genes.tsv RNA_FOUR_OUTPUT=19_long_genes/four_group/signals RNA_MODEL_DIR=10_rna/tables Rscript 19_long_genes/section_19p_four_group_rna.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+0 unmatched landmarks and 0 missing count rows
+       public_name               stratum training_control  held
+11  RNAseqLateMut3    82_male_2025-01-07            FALSE  TRUE
+14 RNAseqLateCtrl7    50_male_2024-07-25            FALSE  TRUE
+15 RNAseqLateCtrl6    50_male_2024-07-25            FALSE  TRUE
+16 RNAseqLateCtrl5 113_female_2025-01-07            FALSE  TRUE
+17 RNAseqLateCtrl4 126_female_2025-01-07             TRUE FALSE
+18 RNAseqLateCtrl3    82_male_2025-01-07            FALSE  TRUE
+19  RNAseqLateMut7    50_male_2024-07-25            FALSE  TRUE
+20  RNAseqLateMut6    50_male_2024-07-25            FALSE  TRUE
+21  RNAseqLateMut5 113_female_2025-01-07            FALSE  TRUE
+23 RNAseqLateCtrl2    82_male_2025-01-07             TRUE FALSE
+24 RNAseqLateCtrl1   122_male_2025-01-07             TRUE FALSE
+                 set   contrast    estimate         lo          hi df  n
+1    adult_held_3567 discordant -0.22509319 -0.2944398 -0.15574653  4  8
+2        adult_all_7 discordant -0.26417254 -0.3153087 -0.21303640  8 14
+3 adult_training_124 discordant -0.31627835 -0.3630134 -0.26954333  2  6
+4        P11_P12_all discordant -0.09877723 -0.1077071 -0.08984732  5 10
+Maximum weight difference with R 1.387779e-17 and historical decimal reader 1.03216e-16 
+     contrast  adult_held adult_df adult_pair_mean     P11_P12 early_df
+1   lowM_lowK -0.11244684        4     -0.11244684 -0.05338780        5
+2  lowM_highK -0.26146978        4     -0.26146978 -0.11659994        5
+3  highM_lowK -0.03637659        4     -0.03637659 -0.01782271        5
+4 highM_highK -0.15405093        4     -0.15405093 -0.06747927        5
+5  discordant -0.22509319        4     -0.22509319 -0.09877723        5
+6  concordant -0.04160408        4     -0.04160408 -0.01409146        5
+  adult_minus_early
+1       -0.05905904
+2       -0.14486983
+3       -0.01855388
+4       -0.08657166
+5       -0.12631596
+6       -0.02751262
+Saved 760 genes and 24 RNA contrasts to 19_long_genes/four_group/signals 
+Sun Dec 27 10:06:25 UTC 2026

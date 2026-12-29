@@ -1,0 +1,65 @@
+Sat Dec 26 14:52:52 UTC 2026
+Rscript 47_progression/section_47m_normal_activity.R
+7a5d8eadbad3c52d8a5c09b4b053b783d5c85f019c90a7f33de119cc3a43fd60  47_progression/section_47m_normal_activity.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        P12_both    P12_both_pool         P12_sign      other_signs 
+            1221              226             9536             8025 
+    not_selected              all       nonoverlap P12_common_large 
+           16187            17561              979             1755 
+# A tibble: 5 × 7
+  group     n switch persist common_switch adult_mc adult_hmc
+  <int> <int>  <int>   <int>         <int>    <dbl>     <dbl>
+1     1   245      0     185             1  -1.48      1.04  
+2     2   244      1     138             5  -1.33      0.636 
+3     3   244     19      79            40  -1.01      0.0785
+4     4   244     93      27           120   0.0102   -0.739 
+5     5   244    125      10           152   1.02     -1.18  
+  name       d14 group early late   panel
+1 Xkr4 -4.044283     3  M-H+ M-H+ persist
+        panel     n tested stage specification eligible lower higher
+1 other_early   544    382 adult           all      382   128    254
+2     persist   439    297 adult           all      297    81    216
+3   remaining 16340   9945 adult           all     9945  4654   5291
+4      switch   238    231 adult           all      231   113    118
+       outcome n_high n_low      high low     delta        lo        hi
+1 adult_switch    244   245 0.5122951   0 0.5122951 0.4345033 0.5900869
+   drop_min drop_max
+1 0.4956897  0.53125
+        population marker groups low high
+1 P12_common_large normal      4 474    0
+             outcome n_high n_low      delta         lo          hi
+1       adult_switch    244   245  0.5122951  0.4345033  0.59008691
+2      adult_persist    244   245 -0.7141184 -0.7875586 -0.64067831
+3    adult_mc_common    244   245  2.5066809  2.1341739  2.87918784
+4   adult_hmc_common    244   245 -2.2149531 -2.4581091 -1.97179706
+5 adult_total_common    244   245  0.2917278 -0.0515243  0.63497992
+6           adult_ac    244   245 -1.4372856 -2.5753578 -0.29921332
+7           adult_ub    244   245  3.4591896  2.1361447  4.78223450
+8          adult_RNA    228   143 -0.1102184 -0.1922902 -0.02814652
+Comparison tables and every reference group in 47_progression/rank_ties 
+	Command being timed: "Rscript 47_progression/section_47m_normal_activity.R"
+	User time (seconds): 5.06
+	System time (seconds): 0.15
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 202256
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62371
+	Voluntary context switches: 28
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 14:52:57 UTC 2026

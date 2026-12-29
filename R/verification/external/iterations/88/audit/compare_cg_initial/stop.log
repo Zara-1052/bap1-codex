@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_88_measurements.py", line 57, in <module>
+    run("logs/"+attempt+".py","cg")
+  File "/data2/codex/research/R/verification/external/replay_88_measurements.py", line 50, in run
+    exec(compile(body,str(path),"exec"),dict(__file__=str(model.BASE/"code"/path.name),__name__="__main__"))
+  File "/data2/codex/research/reviews/synthesis_maturation/logs/compare_cg_initial.py", line 184, in <module>
+    if len(sys.argv)==2:extract(code)
+                        ^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_maturation/logs/compare_cg_initial.py", line 90, in extract
+    reconstructed=lab.groupby(['panel','arm','band']).observed.mean()
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'bool' object has no attribute 'mean'

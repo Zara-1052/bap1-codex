@@ -1,0 +1,27 @@
+Sat Dec 26 10:52:08 UTC 2026
+Rscript 15_cell_identity/section_15h_eomes_reads.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+annotation 99 rows
+  version kind chrom     start       end strand    gene  tid ttype
+1     M10 gene  chr9 118478211 118486132      +   Eomes <NA>  <NA>
+2     M25 gene  chr9 118478211 118486132      +   Eomes <NA>  <NA>
+3     M25 gene  chr9 118485558 118489099      - Gm33460 <NA>  <NA>
+# A tibble: 3 × 3
+  tid                   coding_bp has_start_stop
+  <chr>                     <int> <lgl>         
+1 ENSMUST00000035020.14      2121 TRUE          
+2 ENSMUST00000111763.7       2064 TRUE          
+3 ENSMUST00000150633.1       1185 FALSE         
+# A tibble: 6 × 4
+  intron_start intron_end transcripts                               all_complete
+         <int>      <int> <chr>                                     <lgl>       
+1    118479546  118480466 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+2    118480621  118481264 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+3    118481386  118481988 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+4    118482147  118482232 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+5    118482294  118484273 ENSMUST00000035020.14                     TRUE        
+6    118482294  118484330 ENSMUST00000111763.7                      TRUE        
+isoform_estimates 72 rows
+Error in y - X %*% beta : non-conformable arrays
+Calls: data.frame -> score_model -> estimate
+Execution halted

@@ -1,0 +1,97 @@
+Mon Dec 28 21:43:26 UTC 2026
+Rscript 57_alternatives/section_57x06_hidden_states.R
+2c441301f9fcfab2ab06c3ba13a5cfeab55cb28f277292b1a365e6357a4684b2  57_alternatives/section_57x06_hidden_states.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   chrom    pos0   start plus plus_n      square           d2            K
+4   chr1 3400258 3400000    7     12 0.318181818 -0.040792541 -0.013674772
+22  chr1 5017904 5017500    4     19 0.035087719  0.207017544 -0.004751462
+23  chr1 5021016 5021000    3     32 0.006048387  0.006048387  0.000000000
+26  chr1 5021242 5021000   17     20 0.715789474 -0.011007912 -0.002366701
+27  chr1 5024174 5024000   11     13 0.705128205 -0.038461538 -0.008547009
+28  chr1 5024454 5024000    8     17 0.205882353 -0.019327731  0.003047373
+              B    unchanged fully_modified    unmodified
+4  -0.010661687  0.013257576   -0.031799640 -0.0222504768
+22  0.060380117  0.224342105   -0.016959064 -0.0003654971
+23  0.000000000  0.000000000    0.000000000  0.0060483871
+26 -0.002751978 -0.003888889   -0.002628139 -0.0044908841
+27 -0.007554945 -0.002976190   -0.024725275 -0.0107600733
+28 -0.005097424 -0.035460338    0.007766183  0.0083664235
+         mean_D2_pp2           mean_K_pp4 covariance_floor_pp2 
+        1.568953e+02         8.274098e+04         5.273644e+02 
+      fraction_floor            unchanged       fully_modified 
+        2.450042e-01         6.947019e-01         1.604361e-01 
+          unmodified 
+        1.448621e-01 
+M1_12 22 comparisons and 9 strata
+M1_22 22 comparisons and 9 strata
+M2_11 22 comparisons and 9 strata
+M2_21 22 comparisons and 9 strata
+F2_11 22 comparisons and 9 strata
+F2_21 22 comparisons and 9 strata
+F1_22 22 comparisons and 9 strata
+F1_12 22 comparisons and 9 strata
+  group minimum    method               metric    value    chr_lo   chr_hi
+1  gain       2 other_sex covariance_floor_pp2 534.9641  509.9916 559.9366
+2  gain       2      same covariance_floor_pp2 542.3915  525.0118 559.7713
+3  gain       3 other_sex covariance_floor_pp2 532.8226  509.7832 555.8619
+4  gain       3      same covariance_floor_pp2 543.1251  527.1872 559.0631
+5  gain       5 other_sex covariance_floor_pp2 519.4071  496.3095 542.5048
+6  gain       5      same covariance_floor_pp2 533.4846  515.9655 551.0037
+7  loss       3 other_sex covariance_floor_pp2 582.5741  390.6851 774.4630
+8  loss       3      same covariance_floor_pp2 213.7337 -183.8402 611.3076
+   omit_min omit_max        M1       M2       F1       F2 rms_minimum_points
+1 525.47290 539.3462  525.2328 521.8178 529.3681 563.4377           23.12929
+2 540.15201 547.9690  525.6593 549.1101 547.0265 547.7702           23.28930
+3 526.73610 537.5140  530.2572 518.7482 531.2030 551.0820           23.08295
+4 539.65069 549.4610  524.1175 553.5485 543.9047 550.9298           23.30505
+5 514.84384 523.8241  517.4964 506.1561 520.8790 533.0970           22.79051
+6 530.59553 538.4421  518.6122 536.6662 536.5082 542.1519           23.09729
+7 547.54866 611.6844  495.2431 634.3185 513.0844 687.6503           24.13657
+8  54.55275 464.1769 -537.5959 691.2765 148.7452 552.5089           14.61963
+  start change    metric     value    chr_lo    chr_hi  omit_min  omit_max
+1     0      0 unchanged 0.4932669 0.4554076 0.5311261 0.4848598 0.5062395
+2     0      1 unchanged 0.6652464 0.6250979 0.7053948 0.6584399 0.6797366
+3     0      2 unchanged 0.7206075 0.6795272 0.7616877 0.7105926 0.7335121
+4     1      0 unchanged 0.6254447 0.6022484 0.6486410 0.6130530 0.6342711
+5     1      1 unchanged 0.7432811 0.7302581 0.7563040 0.7411537 0.7449406
+6     1      2 unchanged 0.6972817 0.6698883 0.7246751 0.6940269 0.7026088
+7     2      0 unchanged 0.7156511 0.6824189 0.7488834 0.7012251 0.7246898
+8     2      1 unchanged 0.6980750 0.6749751 0.7211750 0.6933442 0.7032992
+9     2      2 unchanged 0.5684478 0.4810007 0.6558949 0.5266360 0.6279018
+         M1        M2        F1        F2
+1 0.4543489 0.5184879 0.5126161 0.4876146
+2 0.6726691 0.6856659 0.6808749 0.6217756
+3 0.6818935 0.7506521 0.7192164 0.7306680
+4 0.6626198 0.6136854 0.6265082 0.5989654
+5 0.7496632 0.7437587 0.7413999 0.7383025
+6 0.7065920 0.6813002 0.7070460 0.6941885
+7 0.7589292 0.7070482 0.6885353 0.7080919
+8 0.7122675 0.6824024 0.6974148 0.7002152
+9 0.6938830 0.5879895 0.6018329 0.3900856
+Saved covariance and three-state comparisons in 57_alternatives/tables 
+	Command being timed: "Rscript 57_alternatives/section_57x06_hidden_states.R"
+	User time (seconds): 8.83
+	System time (seconds): 0.90
+	Percent of CPU this job got: 137%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 432288
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 387122
+	Voluntary context switches: 1639
+	Involuntary context switches: 43
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Mon Dec 28 21:43:33 UTC 2026

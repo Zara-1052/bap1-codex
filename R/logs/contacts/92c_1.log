@@ -1,0 +1,93 @@
+Mon Dec 28 22:26:33 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 92_provenance/section_92c_timing_splits.R
+25797e712457e8ee4da6af09a18c44587fc8b40521e2199421305c84872e7df4  92_provenance/section_92c_timing_splits.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+[[1]]
+[1] "2023-09-27" "2024-01-03"
+
+[[1]]
+[1] "2024-01-03"
+
+                  ub_sel     ac_sel                 group     n
+                  <char>     <char>                <char> <int>
+1: 2023-09-27|2024-01-03 2024-01-03 canonical_ubUp_acDown  3278
+2: 2023-09-27|2024-01-03 2024-01-03 canonical_ubUp_acDown  3278
+3: 2023-09-27|2024-01-03 2024-01-03 canonical_ubUp_acDown  3278
+4: 2023-09-27|2024-01-03 2024-01-03 canonical_ubUp_acDown  3278
+5: 2023-09-27|2024-01-03 2024-01-03 canonical_ubUp_acDown  3278
+   adult_ub_heldout adult_ac_heldout    p12_ub     p12_ac   held_ub  held_ac
+              <num>            <num>     <num>      <num>     <num>    <num>
+1:        0.9918226        -1.371871 0.4653275 -0.4386117 0.4634760 1.391129
+2:        0.9918226        -1.371871 0.4701486 -0.4530653 0.5052286 1.403935
+3:        0.9918226        -1.371871 0.4573032 -0.4474309 0.4915682 1.400360
+4:        0.9918226        -1.371871 0.4573032 -0.4474309 0.4915682 1.400360
+5:        0.9918226        -1.371871 0.4573032 -0.4474309 0.4915682 1.400360
+   ctrl_dev_ub ctrl_dev_ac      version split
+         <num>       <num>       <char> <int>
+1:   0.4501756    1.469053         half     1
+2:   0.4919283    1.481859 half_quarter     1
+3:   0.4782678    1.478284        fixed     1
+4:   0.4782678    1.478284     pair_min     1
+5:   0.4782678    1.478284         full     1
+       setting     group    dev_ub    dev_ac     p12_ub       p12_ac
+        <char>    <char>     <num>     <num>      <num>        <num>
+1:  half_pc0.5 canonical 0.4206975 1.4382037 0.45710988 -0.426403942
+2:  half_pc0.5   neither 0.1321855 0.8245840 0.07356795  0.009649269
+3: half_pc0.25 canonical 0.4617581 1.4505641 0.46145147 -0.440214835
+4: half_pc0.25   neither 0.1645031 0.8331714 0.06684622  0.004700264
+5:  full_pc0.5 canonical 0.4485458 1.4486561 0.45036549 -0.434346055
+6:  full_pc0.5   neither 0.1605976 0.8388623 0.07723911  0.009719302
+        version p12_fraction_ub p12_fraction_ac dev_diff_ub dev_diff_ac
+         <char>           <num>           <num>       <num>       <num>
+1:         half       0.4567471       0.3285969   0.2885120   0.6136198
+2: half_quarter       0.4610852       0.3392399   0.2972551   0.6173927
+3:        fixed       0.4500081       0.3347173   0.2879482   0.6097938
+4:     pair_min       0.4500081       0.3347173   0.2879482   0.6097938
+5:         full       0.4500081       0.3347173   0.2879482   0.6097938
+Saved split-wise counts, means and timing sensitivities in 92_provenance/tables/time 
+	Command being timed: "Rscript 92_provenance/section_92c_timing_splits.R"
+	User time (seconds): 10.26
+	System time (seconds): 0.16
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 208112
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62896
+	Voluntary context switches: 26
+	Involuntary context switches: 55
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:26:44 UTC 2026

@@ -1,0 +1,143 @@
+Sun Dec 27 16:05:20 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 38_gene_contacts/section_38s1_inside_gain_peaks.R
+98f0d40dfc2306908c4419fbc71389ae34a284895965fa9741060957fb52fcd0  38_gene_contacts/section_38s1_inside_gain_peaks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   inside_defined rest_defined     N
+           <lgcl>       <lgcl> <int>
+1:           TRUE         TRUE  2237
+2:          FALSE         TRUE   106
+3:           TRUE        FALSE     8
+    gene               gene_id  chrom inside_sites rest_sites inside_defined
+   <int>                <char> <char>        <int>      <int>         <lgcl>
+1:   201 ENSMUSG00000026142.15   chr1           57       1038          FALSE
+   rest_defined eligible
+         <lgcl>   <lgcl>
+1:         TRUE    FALSE
+                 gene_id         F1          F2         M1        M2
+                  <char>      <num>       <num>      <num>     <num>
+1: ENSMUSG00000033740.17  4.5317474  3.27648508  5.3118952 3.6826831
+2:  ENSMUSG00000067879.3 -3.5656598  1.24797833  0.1254230 2.3220140
+3: ENSMUSG00000025915.14  1.5216459 -0.02189156 -0.2292306 1.5203888
+4: ENSMUSG00000048960.13  0.3887415  5.13741610  2.5090043 0.9097836
+5: ENSMUSG00000057715.13  3.0284160  1.54632661  0.4389976 2.5712001
+6: ENSMUSG00000016918.15  4.9027473  0.28229709 -0.1223908 0.9201252
+    rise  fall
+   <int> <int>
+1:   502    61
+        arm         label     n   estimate         lo         hi
+     <char>        <char> <int>      <num>      <num>      <num>
+  1: inside       age_P12  2351  0.1680827  0.1393685  0.1967969
+  2: inside       age_P12  2351  0.1680827  0.1393685  0.1967969
+  3: inside       age_P12  2351  0.1680827  0.1393685  0.1967969
+  4: inside       age_P12  2351  0.1680827  0.1393685  0.1967969
+  5: inside       age_P12  2351  0.1680827  0.1393685  0.1967969
+ ---                                                            
+316:   rest H_composition  2237 -1.5077131 -1.6221494 -1.3932769
+317:   rest H_composition  2237 -1.5077131 -1.6221494 -1.3932769
+318:   rest H_composition  2237 -1.5077131 -1.6221494 -1.3932769
+319:   rest H_composition  2237 -1.5077131 -1.6221494 -1.3932769
+320:   rest H_composition  2237 -1.5077131 -1.6221494 -1.3932769
+           method         P12    adult     P12_se P12_df estimate       lo
+           <char>       <num>    <num>      <num>  <num>    <num>    <num>
+1:       original 0.004781834 1.717955 0.02508669      3 1.713173 1.482417
+2: reverse_female 0.004781834 1.717955 0.02029907      3 1.713173 1.479770
+3:   reverse_male 0.004781834 1.717955 0.01944265      3 1.713173 1.479264
+4:   reverse_both 0.004781834 1.717955 0.01267781      3 1.713173 1.475338
+5:   sex_adjusted 0.004781834 1.717955 0.02176599      5 1.713173 1.480912
+         hi  pool_df
+      <num>    <num>
+1: 1.943929 3.647235
+2: 1.946576 3.426637
+3: 1.947083 3.391712
+4: 1.951009 3.167136
+5: 1.945434 3.499114
+         label     n  estimate          lo        hi
+        <char> <int>     <num>       <num>     <num>
+ 1: same_genes   645 2.0899331  1.92153163 2.2583345
+ 2: same_genes   645 2.0899331  1.92153163 2.2583345
+ 3: same_genes   645 2.0899331  1.92153163 2.2583345
+ 4: same_genes   645 2.0899331  1.92153163 2.2583345
+ 5: same_genes   645 2.0899331  1.92153163 2.2583345
+ 6: same_genes   645 2.0899331  1.92153163 2.2583345
+ 7: same_genes   645 2.0899331  1.92153163 2.2583345
+ 8: same_genes   645 2.0899331  1.92153163 2.2583345
+ 9: same_genes   645 2.0899331  1.92153163 2.2583345
+10: same_genes   645 2.0899331  1.92153163 2.2583345
+11: same_genes   645 2.0899331  1.92153163 2.2583345
+12: same_genes   645 2.0899331  1.92153163 2.2583345
+13: same_genes   645 2.0899331  1.92153163 2.2583345
+14: same_genes   645 2.0899331  1.92153163 2.2583345
+15: same_genes   645 2.0899331  1.92153163 2.2583345
+16: same_genes   645 2.0899331  1.92153163 2.2583345
+17: same_genes   645 2.0899331  1.92153163 2.2583345
+18: same_genes   645 2.0899331  1.92153163 2.2583345
+19: same_genes   645 2.0899331  1.92153163 2.2583345
+20: same_genes   645 2.0899331  1.92153163 2.2583345
+21:       ATAC   645 0.1212598 -0.09856993 0.3410894
+22:       ATAC   645 0.1212598 -0.09856993 0.3410894
+23:       ATAC   645 0.1212598 -0.09856993 0.3410894
+24:       ATAC   645 0.1212598 -0.09856993 0.3410894
+25:       ATAC   645 0.1212598 -0.09856993 0.3410894
+26:       ATAC   645 0.1212598 -0.09856993 0.3410894
+27:       ATAC   645 0.1212598 -0.09856993 0.3410894
+28:       ATAC   645 0.1212598 -0.09856993 0.3410894
+29:       ATAC   645 0.1212598 -0.09856993 0.3410894
+30:       ATAC   645 0.1212598 -0.09856993 0.3410894
+31:       ATAC   645 0.1212598 -0.09856993 0.3410894
+32:       ATAC   645 0.1212598 -0.09856993 0.3410894
+33:       ATAC   645 0.1212598 -0.09856993 0.3410894
+34:       ATAC   645 0.1212598 -0.09856993 0.3410894
+35:       ATAC   645 0.1212598 -0.09856993 0.3410894
+36:       ATAC   645 0.1212598 -0.09856993 0.3410894
+37:       ATAC   645 0.1212598 -0.09856993 0.3410894
+38:       ATAC   645 0.1212598 -0.09856993 0.3410894
+39:       ATAC   645 0.1212598 -0.09856993 0.3410894
+40:       ATAC   645 0.1212598 -0.09856993 0.3410894
+         label     n  estimate          lo        hi
+Saved the paired effects and 19 omissions per contrast in 38_gene_contacts/tables/synthesis 
+	Command being timed: "Rscript 38_gene_contacts/section_38s1_inside_gain_peaks.R"
+	User time (seconds): 0.65
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 125284
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36287
+	Voluntary context switches: 25
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:05:21 UTC 2026

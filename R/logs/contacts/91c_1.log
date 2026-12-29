@@ -1,0 +1,92 @@
+Mon Dec 28 21:52:52 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export AUDIT_FILTER_IDS=P12ub_mut4,H2AK119ubLateCtrl1;  Rscript 91_alignment/section_91c_fragment_filters.R
+fc26e21878b3125dfe6b3867d82822b0933ff93b855252a0e0059b95cb87b872  91_alignment/section_91c_fragment_filters.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      ch    left  span  mapq midpoint
+   <int>   <num> <int> <int>    <num>
+1:     1 3006918    70    42  3006953
+2:     1 3006955    42    42  3006976
+3:     1 3006955    42    42  3006976
+4:     1 3007339   114    42  3007396
+5:     1 3007483    51    42  3007508
+6:     1 3007506    95    42  3007553
+   F0   Q10   Q15   Q30     D  Q10D  Q15D  Q30D   L30   L10 
+10000  9951  9948  9876  8879  8837  8834  8775   124    49 
+     chrom    mb quiet_bp
+    <char> <int>    <int>
+ 1:   chr8    29   482450
+ 2:   chr8    30        0
+ 3:   chr8    31        0
+ 4:   chr8    32        0
+ 5:   chr8    33        0
+ 6:   chr8    34        0
+ 7:   chr8    35        0
+ 8:   chr8    36        0
+ 9:   chr8    37        0
+10:   chr8    38        0
+11:   chr8    39        0
+12:   chr8    40        0
+13:   chr8    41        0
+14:   chr8    42        0
+15:   chr8    43   409600
+            run   call     N
+         <char> <char> <int>
+1:  ring1b_3rep     ns    22
+2:  ring1b_3rep   down     1
+3: p12ub_250823     ns    22
+4: p12ub_250823   down     1
+2026-12-28 21:53:06 P12ub_mut4 reading fragments
+2026-12-28 21:53:06 H2AK119ubLateCtrl1 reading fragments
+2026-12-28 21:53:16 P12ub_mut4 6945148 pairs
+2026-12-28 21:53:58 H2AK119ubLateCtrl1 33116886 pairs
+                  lib n_pairs_autosomal frac_mapq_lt15 dup_frac_allmapq
+               <char>             <int>          <num>            <num>
+1:         P12ub_mut4           6722356     0.05082534        0.2402906
+2: H2AK119ubLateCtrl1          33116886     0.05071531        0.1353847
+Saved 2 library-level measurements in 91_alignment/tables/filters 
+	Command being timed: "Rscript 91_alignment/section_91c_fragment_filters.R"
+	User time (seconds): 68.72
+	System time (seconds): 7.50
+	Percent of CPU this job got: 115%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:06.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3389804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 3301803
+	Voluntary context switches: 2668
+	Involuntary context switches: 232
+	Swaps: 0
+	File system inputs: 336304
+	File system outputs: 23056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:53:58 UTC 2026

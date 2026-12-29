@@ -1,0 +1,38 @@
++ date -u
+Tue Dec 29 04:58:33 UTC 2026
++ export BAP1_WORKERS=2
++ BAP1_WORKERS=2
++ Q=verification/external/iterations/48d
++ export BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups
++ BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups
++ for version in retained connected
++ folder=tables
++ '[' retained = connected ']'
++ export BAP1_FOUR_REGIONS=48_inside_genes/tables
++ BAP1_FOUR_REGIONS=48_inside_genes/tables
++ export BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/retained
++ BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/retained
++ export BAP1_FOUR_CHECKS=verification/external/iterations/48d/tables
++ BAP1_FOUR_CHECKS=verification/external/iterations/48d/tables
++ export BAP1_SHARE_ORDER=48_inside_genes/historical
++ BAP1_SHARE_ORDER=48_inside_genes/historical
++ '[' retained = connected ']'
++ bash /data2/bap1-r/work/core/run.sh 48d2_retained_1 48_inside_genes/historical/section_48d2_undefined_shares.R
++ for version in retained connected
++ folder=tables
++ '[' connected = connected ']'
++ folder=connected_regions
++ export BAP1_FOUR_REGIONS=48_inside_genes/connected_regions
++ BAP1_FOUR_REGIONS=48_inside_genes/connected_regions
++ export BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/connected
++ BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/connected
++ export BAP1_FOUR_CHECKS=verification/external/iterations/48d/connected_regions
++ BAP1_FOUR_CHECKS=verification/external/iterations/48d/connected_regions
++ export BAP1_SHARE_ORDER=48_inside_genes/historical
++ BAP1_SHARE_ORDER=48_inside_genes/historical
++ '[' connected = connected ']'
++ export BAP1_SHARE_ORDER=48_inside_genes/historical/connected
++ BAP1_SHARE_ORDER=48_inside_genes/historical/connected
++ bash /data2/bap1-r/work/core/run.sh 48d2_connected_1 48_inside_genes/historical/section_48d2_undefined_shares.R
++ date -u
+Tue Dec 29 04:58:36 UTC 2026

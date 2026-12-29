@@ -1,0 +1,66 @@
+                 sample_id  stage batch    sex condition offset
+                    <char> <char> <int> <char>    <char>  <int>
+ 1: evoC-Bap1-P12-ctrl-F-1    P12     3 female   control      0
+ 2: evoC-Bap1-P12-ctrl-F-2    P12     3 female   control      1
+ 3: evoC-Bap1-P12-ctrl-M-1    P12     3   male   control      2
+ 4: evoC-Bap1-P12-ctrl-M-2    P12     3   male   control      3
+ 5:  evoC-Bap1-P12-mut-F-1    P12     3 female    mutant      4
+ 6:  evoC-Bap1-P12-mut-F-2    P12     3 female    mutant      5
+ 7:  evoC-Bap1-P12-mut-M-1    P12     3   male    mutant      6
+ 8:  evoC-Bap1-P12-mut-M-2    P12     3   male    mutant      7
+ 9:       evoC-Bap1-ctrl-F  adult     1 female   control      8
+10:    evoC-Bap1-ctrl-F-B2  adult     2 female   control      9
+11:       evoC-Bap1-ctrl-M  adult     1   male   control     10
+12:    evoC-Bap1-ctrl-M-B2  adult     2   male   control     11
+13:        evoC-Bap1-mut-F  adult     1 female    mutant     12
+14:     evoC-Bap1-mut-F-B2  adult     2 female    mutant     13
+15:        evoC-Bap1-mut-M  adult     1   male    mutant     14
+16:     evoC-Bap1-mut-M-B2  adult     2   male    mutant     15
+   eligible clean_v2 isolated   keep     N
+     <lgcl>   <lgcl>   <lgcl> <lgcl> <int>
+1:     TRUE     TRUE    FALSE  FALSE  3974
+2:     TRUE     TRUE     TRUE   TRUE 14391
+3:     TRUE    FALSE     TRUE  FALSE  1353
+4:     TRUE    FALSE    FALSE  FALSE   391
+5:    FALSE    FALSE     TRUE  FALSE   155
+6:    FALSE     TRUE    FALSE  FALSE    72
+7:    FALSE     TRUE     TRUE  FALSE   240
+8:    FALSE    FALSE    FALSE  FALSE    17
+    eligible clean_v2       Annotation     N
+      <lgcl>   <lgcl>           <char> <int>
+ 1:     TRUE     TRUE        K119ub_Up 16158
+ 2:     TRUE     TRUE K119ub_Invariant 18916
+ 3:     TRUE     TRUE      K119ub_Down  4916
+ 4:     TRUE    FALSE K119ub_Invariant   169
+ 5:     TRUE    FALSE        K119ub_Up   313
+ 6:     TRUE    FALSE      K119ub_Down    25
+ 7:    FALSE     TRUE        K119ub_Up    88
+ 8:    FALSE     TRUE      K119ub_Down    67
+ 9:    FALSE     TRUE K119ub_Invariant   182
+10:    FALSE    FALSE K119ub_Invariant    17
+11:    FALSE    FALSE        K119ub_Up     1
+                 gene_id  chrom    start      end strand      tss   keep oppose
+                  <char> <char>    <int>    <int> <char>    <int> <lgcl> <lgcl>
+1: ENSMUSG00000032036.15   chr9 34485893 35036716      + 34485893   TRUE   TRUE
+    offset      pos     M     H     T     C depth h_percent
+     <int>    <int> <int> <int> <int> <int> <int>     <num>
+ 1:      0 34485943     0     0     0     9     9         0
+ 2:      1 34485943     0     0     0    12    12         0
+ 3:      2 34485943     0     0     0    12    12         0
+ 4:      3 34485943     0     0     0    10    10         0
+ 5:      4 34485943     0     0     0     7     7         0
+ 6:      5 34485943     0     0     0    13    13         0
+ 7:      6 34485943     0     0     0    11    11         0
+ 8:      7 34485943     0     0     0     4     4         0
+ 9:      8 34485943     0     0     0    10    10         0
+10:      9 34485943     0     0     0    13    13         0
+11:     10 34485943     0     0     0     5     5         0
+12:     11 34485943     0     0     0    12    12         0
+13:     12 34485943     0     0     0    12    12         0
+14:     13 34485943     0     0     0     6     6         0
+15:     14 34485943     0     0     0     9     9         0
+16:     15 34485943     0     0     0    11    11         0
+    chrom reference   dyads  genic in_gain outside_TSS adult_depth5
+   <char>     <int>   <int>  <int>   <int>       <int>        <int>
+1:   chr9   1070707 1002083 343635    4177      307055       301881
+Saved per-CpG memberships and percentages in 38_gene_contacts/tables/genic 

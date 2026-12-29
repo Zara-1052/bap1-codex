@@ -1,0 +1,89 @@
+Mon Dec 28 21:59:56 UTC 2026
+ Rscript 65_gst_young/section_65gy13_selected_peaks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+          lab_up         lab_down            ho_up          ho_down 
+            6418             1757             7401              913 
+          lab_ns tested_september 
+           17640            36413 
+                   track genotype frag_q15  calls weak_evidence log_share
+5  P13_gst_ctrl_260226_1     ctrl 10085911 100118        452469 -6.654496
+6  P13_gst_ctrl_260226_2     ctrl  9001198  95562        358544 -6.557536
+7  P13_gst_ctrl_260226_3     ctrl  9416112  99810        407959 -6.559803
+8  P13_gst_ctrl_260226_4     ctrl  8227159  84595        367419 -6.603678
+9  P13_gst_ctrl_260226_5     ctrl  9662049 107785        477001 -6.486101
+10  P13_gst_mut_260226_1      mut  9238047 107249        448266 -6.428552
+11  P13_gst_mut_260226_2      mut 10028966  97502        427620 -6.684525
+12  P13_gst_mut_260226_3      mut  9552450 100474        374999 -6.570977
+13  P13_gst_mut_260226_4      mut  8063420  91047        345005 -6.468637
+14  P13_gst_mut_260226_5      mut 11078501 105745        460871 -6.711029
+   log_relative
+5     -2.176118
+6     -1.907641
+7     -2.031168
+8     -2.118782
+9     -2.145836
+10    -2.063391
+11    -2.132826
+12    -1.900065
+13    -1.921934
+14    -2.123774
+       estimate         lo        hi       df
+1 -0.0004210319 -0.1549406 0.1540985 5.854172
+   site_set n_sites scale               run n_ctrl n_mut        effect
+1    lab_up    6418   lib           a250917      5     5  1.6013759640
+2    lab_up    6418   lib           a250724      2     2  1.5390305885
+3    lab_up    6418   lib           a260404      1     1  2.0226701586
+4    lab_up    6418   lib               P13      5     5 -0.0004210319
+5    lab_up    6418   lib               P12      2     2  0.0654437359
+6    lab_up    6418   lib ratio_P13/a260404     NA    NA -0.0002081565
+7    lab_up    6418   lib ratio_P13/a250724     NA    NA -0.0002735695
+8    lab_up    6418   lib ratio_P13/a250917     NA    NA -0.0002629188
+9    lab_up    6418   lib ratio_P12/a260404     NA    NA  0.0323551201
+10   lab_up    6418   lib ratio_P12/a250724     NA    NA  0.0425226999
+11   lab_up    6418   lib ratio_P12/a250917     NA    NA  0.0408671900
+          jk_lo       jk_hi     rep_lo    rep_hi welch_df relabel_n
+1   1.560789619 1.641962309  1.1041246 2.0986274 5.500518       252
+2   1.484507343 1.593553834 -0.9845750 4.0626362 1.382939         6
+3   1.988727262 2.056613055         NA        NA       NA        NA
+4  -0.009061145 0.008219082 -0.1549406 0.1540985 5.854172       252
+5   0.047983059 0.082904413 -0.3069910 0.4378784 1.546919         6
+6  -0.004479789 0.004063476         NA        NA       NA        NA
+7  -0.005897355 0.005350216         NA        NA       NA        NA
+8  -0.005664535 0.005138698         NA        NA       NA        NA
+9   0.023623420 0.041086821         NA        NA       NA        NA
+10  0.031479784 0.053565616         NA        NA       NA        NA
+11  0.030276300 0.051458080         NA        NA       NA        NA
+   relabel_p_two
+1    0.007936508
+2    0.333333333
+3             NA
+4    1.000000000
+5    0.666666667
+6             NA
+7             NA
+8             NA
+9             NA
+10            NA
+11            NA
+  site_set scale                    contrast      estimate         lo
+1   lab_up   lib           a250917_minus_P13  1.6017969959  1.1026582
+2   lab_up   lib adult2runs_minus_young2runs  1.5376919243  0.7545709
+3   lab_up   lib                    P13_only -0.0004210319 -0.1549406
+4   lab_up   lib                a250917_only  1.6013759640  1.1041246
+5 lab_down   lib           a250917_minus_P13 -0.5703150865 -0.9971627
+6 lab_down   lib adult2runs_minus_young2runs -0.9049942545 -1.9371727
+7 lab_down   lib                    P13_only -0.1117472967 -0.2593021
+8 lab_down   lib                a250917_only -0.6820623832 -1.1058008
+          hi       df
+1  2.1009358 6.590768
+2  2.3208129 2.445919
+3  0.1540985 5.854172
+4  2.0986274 5.500518
+5 -0.1434675 7.018730
+6  0.1271842 1.733095
+7  0.0358075 7.903587
+8 -0.2583240 5.449523
+Saved all peak shares, deletions, reassignments and contrasts to 65_gst_young/tables 
+Mon Dec 28 21:59:58 UTC 2026

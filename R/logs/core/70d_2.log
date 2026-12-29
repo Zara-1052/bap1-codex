@@ -1,0 +1,130 @@
+Sun Dec 27 09:48:56 UTC 2026
+Rscript 70_purkinje/historical/section_70d_symbol_comparison.R
+22b86db1d97b82b3e8e54632fd499ce82dfd78e1b04db530382f8d4c021671d1  70_purkinje/historical/section_70d_symbol_comparison.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     gene chr_lab start_lab   end_lab chr_tet start_tet   end_tet  same
+1   Ddit3   chr10 127290828 127293752   chr10 127290774 127296287 FALSE
+2 Septin2    chr1  93478992  93509732    chr1  93478964  93510259 FALSE
+3   Zfp91   chr19  12767019  12796125   chr19  12763660  12796125 FALSE
+4   Aldoa    chr7 126800789 126809107    chr7 126795234 126800750 FALSE
+5  Tmigd3    chr3 105904482 105918791    chr3 105870903 105924041 FALSE
+6     Nnt   chr13 119335527 119408951   chr13 119335448 119408996 FALSE
+7   Pakap    chr4  57717656  57896983    chr4  57434247  57712015 FALSE
+8   Dpep2    chr8 105984944 105996422    chr8 105984944 105991758 FALSE
+        positive_knockout_H
+apparent FALSE  TRUE
+   FALSE   705  5854
+   TRUE    215 14077
+    gene  chr   start     end chromatin_state ratio_ctrl_bap1 ratio_mut_bap1
+1 Lypla1 chr1 4807787 4848409 Active_Promoter       0.1448526      0.1114307
+  delta_ratio_bap1 relative_delta_bap1 ratio_wt_tet ratio_ko_tet
+1      -0.03342188          -0.2307303     0.317487            0
+  delta_ratio_tet relative_delta_tet
+1       -0.317487                 -1
+   strong  moderate      weak minus_one      zero     other 
+      164      9409     11278     14292      5630       929 
+                    genes                lab_median                tet_median 
+             2.085100e+04             -8.476552e-03             -2.596730e-01 
+         ratio_of_medians              lab_relative              tet_relative 
+             3.264318e-02             -8.719107e-02             -1.000000e+00 
+ratio_of_relative_medians                 lab_cliff                 tet_cliff 
+             8.719107e-02             -4.298595e-01             -6.798235e-01 
+             lab_pct_down              tet_pct_down     lab_relative_pct_down 
+             7.140665e+01              7.049062e+01              7.140665e+01 
+    tet_relative_pct_down                 lab_cohen                 tet_cohen 
+             7.049062e+01             -7.122473e-01             -1.823759e+00 
+                       ks                      ks_p                       rho 
+             6.741163e-01              0.000000e+00              2.198684e-01 
+                    rho_p              relative_rho                relative_p 
+            1.184123e-226             -1.196551e-02              8.403081e-02 
+                 qq_slope         relative_qq_slope                 minus_one 
+             9.333625e-02              3.478580e-01              6.854348e+01 
+                     zero                     other                    strong 
+             2.700110e+01              4.455422e+00              7.865330e-01 
+                 moderate                      weak              residual_rho 
+             4.512493e+01              5.408853e+01              9.748576e-02 
+               residual_p               baseline_r2                   full_r2 
+             3.314797e-45              8.328121e-01              8.336542e-01 
+                increment              baseline_pct               partial_rho 
+             8.420869e-04              9.989899e+01              1.259402e-01 
+                partial_p 
+             1.201480e-04 
+lab_variance tet_variance  nonconstant rho_fraction constant_pct 
+   0.1264782    0.7324176  929.0000000    0.5566177   95.5445782 
+     chromatin_state     n     wilcox_p  bap1_median tet_median        p_adj
+1    Active_Enhancer    49 2.114118e-08 -0.024842907 -0.3096320 2.114118e-08
+2    Active_Promoter  6355 0.000000e+00 -0.028072401 -0.3097580 0.000000e+00
+3  Bivalent_Promoter   150 1.161840e-18 -0.004604573 -0.2867210 2.033221e-18
+4    Poised_Enhancer    92 2.587883e-11 -0.007319311 -0.2533645 3.623036e-11
+5           Polycomb    56 8.264152e-09  0.002214373 -0.2070470 9.641510e-09
+6 Repressed_Promoter  3240 0.000000e+00  0.005073345 -0.2769555 0.000000e+00
+7           Unmarked 10909 0.000000e+00 -0.005082201 -0.2222900 0.000000e+00
+20851 matched symbols saved in 70_purkinje/historical/connected 
+                    genes                lab_median                tet_median 
+             2.085100e+04             -8.476552e-03             -2.596730e-01 
+         ratio_of_medians              lab_relative              tet_relative 
+             3.264318e-02             -8.719107e-02             -1.000000e+00 
+ratio_of_relative_medians                 lab_cliff                 tet_cliff 
+             8.719107e-02             -4.298595e-01             -6.798235e-01 
+             lab_pct_down              tet_pct_down     lab_relative_pct_down 
+             7.140665e+01              7.049062e+01              7.140665e+01 
+    tet_relative_pct_down                 lab_cohen                 tet_cohen 
+             7.049062e+01             -7.122473e-01             -1.823759e+00 
+                       ks                      ks_p                       rho 
+             6.741163e-01              0.000000e+00              2.198684e-01 
+                    rho_p              relative_rho                relative_p 
+            1.184123e-226             -1.196551e-02              8.403081e-02 
+                 qq_slope         relative_qq_slope                 minus_one 
+             9.333625e-02              3.478580e-01              6.854348e+01 
+                     zero                     other                    strong 
+             2.700110e+01              4.455422e+00              7.865330e-01 
+                 moderate                      weak              residual_rho 
+             4.512493e+01              5.408853e+01              9.748576e-02 
+               residual_p               baseline_r2                   full_r2 
+             3.314797e-45              8.328121e-01              8.336542e-01 
+                increment              baseline_pct               partial_rho 
+             8.420869e-04              9.989899e+01              1.259402e-01 
+                partial_p 
+             1.201480e-04 
+lab_variance tet_variance  nonconstant rho_fraction constant_pct 
+   0.1264782    0.7324176  929.0000000    0.5566177   95.5445782 
+     chromatin_state     n     wilcox_p  bap1_median tet_median        p_adj
+1    Active_Enhancer    49 2.114118e-08 -0.024842907 -0.3096320 2.114118e-08
+2    Active_Promoter  6355 0.000000e+00 -0.028072401 -0.3097580 0.000000e+00
+3  Bivalent_Promoter   150 1.161840e-18 -0.004604573 -0.2867210 2.033221e-18
+4    Poised_Enhancer    92 2.587883e-11 -0.007319311 -0.2533645 3.623036e-11
+5           Polycomb    56 8.264152e-09  0.002214373 -0.2070470 9.641510e-09
+6 Repressed_Promoter  3240 0.000000e+00  0.005073345 -0.2769555 0.000000e+00
+7           Unmarked 10909 0.000000e+00 -0.005082201 -0.2222900 0.000000e+00
+20851 matched symbols saved in 70_purkinje/historical/archived_input 
+Warning messages:
+1: In ks.test.default(a, b) :
+  p-value will be approximate in the presence of ties
+2: In ks.test.default(a, b) :
+  p-value will be approximate in the presence of ties
+	Command being timed: "Rscript 70_purkinje/historical/section_70d_symbol_comparison.R"
+	User time (seconds): 3.89
+	System time (seconds): 0.13
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 192504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 54716
+	Voluntary context switches: 39
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 19672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 09:49:00 UTC 2026

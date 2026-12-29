@@ -1,0 +1,92 @@
+Mon Dec 28 22:54:26 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92m2_subset_rules.R
+2818d699591a144581fd4a48a6a9cd113e6c3fae98704ed195176e5d937264ba  92_provenance/section_92m2_subset_rules.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     mark     k n_libs
+   <char> <int>  <int>
+1: K119ub     1      2
+                                                                                                                                                                                                     libs
+                                                                                                                                                                                                   <char>
+1: 240103_index_1_BAP1_P68_ctrl_1_H2AK119ub_S10_L001_aligned_reads_treat.stringent.sort_subtracted.bed;240725-index-1-BAP1-P51-ctrl-1-H2AK119ub_S1_L007_aligned_reads_treat.stringent.sort_subtracted.bed
+   n_intervals n_consensus bp_jaccard  rank consensus_matched_pm1 same_bases
+         <int>       <int>      <num> <int>                 <int>      <int>
+1:       33408       33258  0.9956641     1                 33258      33258
+    rank     k n_libs n_intervals bp_jaccard consensus_matched_pm1
+   <int> <int>  <int>       <int>      <num>                 <int>
+1:     1     2      4       54787  0.8447909                 26468
+2:     2     2      5       58711  0.8437201                 37093
+3:     3     2      4       50549  0.8417826                 13358
+4:     4     2      3       46226  0.8302229                  8500
+5:     5     2      4       56907  0.8082406                 18425
+   in_consensus     n     mean        sd minimum   q25 median   q75 maximum
+         <lgcl> <int>    <num>     <num>   <int> <num>  <num> <num>   <int>
+1:        FALSE 21618 137.0715  50.23642       1   110    139   167    1244
+2:         TRUE 37093 431.2867 202.62075     200   276    379   536    3978
+Key: <n_batch1, n_batch2>
+   n_batch1 n_batch2 FALSE  TRUE
+      <int>    <int> <int> <int>
+1:        0        2  1579   287
+2:        0        3   113   211
+3:        1        1  6068   306
+4:        1        2  2103  1269
+5:        1        3   641  1557
+6:        2        0  2846   195
+7:        2        1  2616   645
+8:        2        2  2464  2100
+9:        2        3  3188 30523
+   long_absent overlap
+         <int>   <int>
+1:         141     140
+    chrom    start      end in_consensus width   lib0   lib1   lib2   lib3
+   <char>    <int>    <int>       <lgcl> <int> <lgcl> <lgcl> <lgcl> <lgcl>
+1:   chr5 36630420 36630785        FALSE   365   TRUE   TRUE   TRUE   TRUE
+     lib4 n_batch1 n_batch2 cre_overlap predicted
+   <lgcl>    <int>    <int>      <lgcl>    <lgcl>
+1:   TRUE        2        3       FALSE      TRUE
+Saved 224 subset and cutoff comparisons in 92_provenance/tables/consensus 
+	Command being timed: "Rscript 92_provenance/section_92m2_subset_rules.R"
+	User time (seconds): 5.63
+	System time (seconds): 0.32
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 194200
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 181942
+	Voluntary context switches: 28
+	Involuntary context switches: 15
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:54:32 UTC 2026

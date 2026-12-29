@@ -1,0 +1,88 @@
+Sun Dec 27 12:26:11 UTC 2026
+Rscript 77_matched_histories/section_77c_compare_experiments.R
+3cdb54118464ebb0ab883435f9abbd76720da09dac58f396b9a2294b70e2a217  77_matched_histories/section_77c_compare_experiments.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     group window assay eligible    used effective
+1  pc_late   core   lab   217310  217310 129280.58
+2 pc_early   core   lab   113053  113053  97992.56
+3  pc_late  flank   lab  1199842 1199842 587324.35
+4 pc_early  flank   lab   572207  572207 411515.77
+  library           sample_id stage condition    sex batch group fold
+1       8    evoC-Bap1-ctrl-F adult   control female     1    aC    0
+2       9 evoC-Bap1-ctrl-F-B2 adult   control female     2    aC    1
+3      10    evoC-Bap1-ctrl-M adult   control   male     1    aC    0
+4      11 evoC-Bap1-ctrl-M-B2 adult   control   male     2    aC    1
+5      12     evoC-Bap1-mut-F adult    mutant female     1    aK    0
+6      13  evoC-Bap1-mut-F-B2 adult    mutant female     2    aK    1
+7      14     evoC-Bap1-mut-M adult    mutant   male     1    aK    0
+8      15  evoC-Bap1-mut-M-B2 adult    mutant   male     2    aK    1
+[1] 0.1821444 0.1941752 0.2492067 0.1880308
+     spatial_late spatial_other difference
+Bap1  -0.04341398    -0.2468033  0.2033893
+TKO    1.86168437    -1.1928345  3.0545189
+   mode quality            late              other strata     source mark
+1    r1     q20         pc_late           pc_early     40 pc_vs_mean    h
+2    r1     q20         pc_late           pc_early     40        lab    h
+3    r1     q20         pc_late            pc_both     40 pc_vs_mean    h
+4    r1     q20         pc_late            pc_both     40        lab    h
+5    r1     q20    pc_late_p7_0       pc_late_p7_2     36 pc_vs_mean    h
+6    r1     q20    pc_late_p7_0       pc_late_p7_2     36        lab    h
+7    r1     q20      frank_late        frank_early     40 pc_vs_mean    h
+8    r1     q20      frank_late        frank_early     40        lab    h
+9    r1     q20         gc_late           gc_early     40 pc_vs_mean    h
+10   r1     q20         gc_late           gc_early     40        lab    h
+11   r1     q20 gc_late_pc_late gc_late_pc_neither     38 pc_vs_mean    h
+12   r1     q20 gc_late_pc_late gc_late_pc_neither     38        lab    h
+    spatial_late spatial_other difference         lo        hi     pair0
+1   1.8616843659    -1.1928345  3.0545189  1.6042850 4.5051014        NA
+2  -0.0434139815    -0.2468033  0.2033893  0.1137046 0.2900490 0.1821444
+3   1.7243247736    -0.1982161  1.9225408  0.5999195 3.0840714        NA
+4  -0.0008093881    -0.3157791  0.3149697  0.2343539 0.3967398 0.2574705
+5   2.5091424719     2.9203407 -0.4111983 -2.3316353 1.4263460        NA
+6   0.1384500444    -0.1389784  0.2774284  0.1332571 0.4146308 0.4373136
+7   0.3796039307     0.6256461 -0.2460422 -4.5276986 3.5449129        NA
+8   3.3247117745    -0.9713835  4.2960952  3.9687125 4.6366349 4.4846584
+9   1.0705465982     0.6571866  0.4133600 -1.8446406 2.7232640        NA
+10  2.7758083158     0.4949920  2.2808163  2.0049577 2.5879363 2.4351460
+11  0.5845656301    -0.7661495  1.3507151 -3.2153747 6.0745675        NA
+12  3.0590482049     2.5933816  0.4656666  0.1018123 0.9722916 0.3345153
+       pair1     pair2     pair3   pool_lo   pool_hi
+1         NA        NA        NA        NA        NA
+2  0.1941752 0.2492067 0.1880308 0.1541611 0.2526175
+3         NA        NA        NA        NA        NA
+4  0.3176030 0.3353395 0.3494657 0.2505432 0.3793961
+5         NA        NA        NA        NA        NA
+6  0.2092635 0.2104644 0.2526722 0.1048050 0.4500518
+7         NA        NA        NA        NA        NA
+8  4.3839376 4.2164706 4.0993144 4.0230483 4.5691421
+9         NA        NA        NA        NA        NA
+10 2.3465351 2.3411324 2.0004517 1.9755958 2.5860368
+11        NA        NA        NA        NA        NA
+12 0.2561390 0.7393712 0.5326408 0.1213070 0.8100261
+576 initial history comparisons under 77_matched_histories/tables 
+	Command being timed: "Rscript 77_matched_histories/section_77c_compare_experiments.R"
+	User time (seconds): 6.55
+	System time (seconds): 0.32
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 571572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 158099
+	Voluntary context switches: 32
+	Involuntary context switches: 19
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 25192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 12:26:18 UTC 2026

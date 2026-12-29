@@ -1,0 +1,97 @@
+Tue Dec 29 02:04:36 UTC 2026
+Rscript 95_lab_review/section_95lr01_window_and_strand.R
+c897aacb4ac24f6ab1d6517fab8defe26ca9ff157b79efd714184b88e0b3a405  95_lab_review/section_95lr01_window_and_strand.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  early adult group pair total_P12_ctrl total_adult_ctrl total_adult_mut
+1     1     2    Ac   F1       29.79419         64.13212        68.68742
+2     1     2    KR   F1       30.24300         64.39068        55.11037
+3     2     2    Ac   F1       31.11974         64.24947        68.90225
+4     2     2    KR   F1       31.02050         64.71254        55.37857
+  adult_points
+1     4.555301
+2    -9.280318
+3     4.652780
+4    -9.333969
+# A tibble: 6 × 8
+  mode   model      group P12_control adult_control adult_mutant total_points
+  <chr>  <chr>      <chr>       <dbl>         <dbl>        <dbl>        <dbl>
+1 common calibrated Ac           30.8          64.3         68.8        4.46 
+2 common calibrated KR           30.8          64.2         55.5       -8.76 
+3 common full       Ac           33.2          65.5         65.1       -0.413
+4 common full       KR           33.2          65.4         60.2       -5.15 
+5 core   calibrated Ac           30.7          64.2         68.7        4.46 
+6 core   calibrated KR           30.8          64.2         55.4       -8.76 
+# ℹ 1 more variable: hmCG_points <dbl>
+# A tibble: 8 × 5
+  group pair  points exposure_log2 screens
+  <chr> <chr>  <dbl>         <dbl>   <int>
+1 Ac    F1      7.37         0.755       2
+2 Ac    F2      7.63         0.751       2
+3 Ac    M1      6.12         0.753       2
+4 Ac    M2      8.31         0.757       2
+5 KR    F1     -7.54         0.755       2
+6 KR    F2     -7.74         0.751       2
+7 KR    M1     -7.66         0.753       2
+8 KR    M2     -6.91         0.757       2
+# A tibble: 4 × 5
+  mode     model         KR     Ac KR_minus_Ac
+  <chr>    <chr>      <dbl>  <dbl>       <dbl>
+1 common   calibrated -8.76  4.46       -13.2 
+2 common   full       -5.15 -0.413       -4.73
+3 core     calibrated -8.76  4.46       -13.2 
+4 positive ub_reads   -7.46  7.36       -14.8 
+  arm screen pair sites windows original_windows      mass  T_d_mean T_d_slope
+1  KR     12   F1  3395    1921             2861 0.6535038 -9.583035 -1.732805
+2  KR     22   F1  3465    1970             2939 0.6392678 -9.804939 -1.544924
+# A tibble: 2 × 8
+  arm   min_sites max_sites min_windows max_windows min_weight_pct
+  <chr>     <int>     <int>       <int>       <int>          <dbl>
+1 Ac         6074      6378        3779        3999           63.4
+2 KR         3395      3611        1921        2047           63.0
+# ℹ 2 more variables: max_weight_pct <dbl>, adult_control_pct <dbl>
+# A tibble: 16 × 6
+   arm   assay metric  value positive negative
+   <chr> <chr> <chr>   <dbl>    <int>    <int>
+ 1 Ac    EM    mean    4.03         4        0
+ 2 Ac    EM    slope  -1.19         0        4
+ 3 Ac    H     mean   -2.24         0        4
+ 4 Ac    H     slope  -0.306        1        3
+ 5 Ac    M     mean    6.38         4        0
+ 6 Ac    M     slope  -0.659        0        4
+ 7 Ac    T     mean    4.11         4        0
+ 8 Ac    T     slope  -0.942        0        4
+ 9 KR    EM    mean   -9.20         0        4
+10 KR    EM    slope  -1.96         0        4
+11 KR    H     mean   -2.80         0        4
+12 KR    H     slope  -1.17         0        4
+13 KR    M     mean   -6.49         0        4
+14 KR    M     slope  -0.519        1        3
+15 KR    T     mean   -9.29         0        4
+16 KR    T     slope  -1.67         0        4
+Saved the window and shared-site contrasts in 95_lab_review/tables 
+	Command being timed: "Rscript 95_lab_review/section_95lr01_window_and_strand.R"
+	User time (seconds): 0.94
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 119884
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35893
+	Voluntary context switches: 28
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:04:37 UTC 2026

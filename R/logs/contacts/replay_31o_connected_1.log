@@ -1,0 +1,480 @@
+Tue Dec 29 05:10:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_WORKERS=1;  Rscript verification/contacts/replay_31o_connected.R
+6aece3c0b8b43cd0b5970965747e581f3db1a09c7ecd6a50612b1da1aecd2a03  verification/contacts/replay_31o_connected.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Rscript 31_panels/section_31a1_adult_tracks.R ef41fa078e56c5dda25e23b390276b19562170870be4a128530a56fef1274827 
+104386 starting bins. 315 lack at least one score.
+                id  chrom     start       end  sample
+            <char> <char>     <int>     <int>  <char>
+1: chr10-130575000  chr10 130575000 130600000 ctrl_M1
+2: chr11-121975000  chr11 121975000 122000000 ctrl_M1
+3: chr12-120025000  chr12 120025000 120050000 ctrl_M1
+4: chr13-120300000  chr13 120300000 120325000 ctrl_M1
+5: chr14-124800000  chr14 124800000 124825000 ctrl_M1
+6: chr15-103925000  chr15 103925000 103950000 ctrl_M1
+              id  sample   bedgraph     single numerator denominator      fixed
+          <char>  <char>      <num>      <num>     <num>       <int>      <num>
+1: chr10-4750000 ctrl_M1 -0.6515141 -0.6515141 -16287.85       25001 -0.6514881
+2: chr10-4750000 ctrl_M2 -0.6292136 -0.6292136 -15730.34       25001 -0.6291885
+3: chr10-4750000 ctrl_M3 -0.6314350 -0.6314350 -15785.88       25001 -0.6314098
+4: chr10-4750000  mut_M1 -0.6032680 -0.6032680 -15081.70       25001 -0.6032438
+5: chr10-4750000  mut_M2 -0.6334436 -0.6334437 -15836.09       25001 -0.6334183
+6: chr10-4750000  mut_M3 -0.6487799 -0.6487799 -16219.50       25001 -0.6487539
+   recorded    bed
+      <num>  <num>
+1:   -0.651 -0.652
+2:   -0.629 -0.629
+3:   -0.631 -0.631
+4:   -0.603 -0.603
+5:   -0.633 -0.633
+6:   -0.649 -0.649
+    sample measured width_changes storage_changes
+    <char>    <int>         <num>           <num>
+1: ctrl_M1   104071          3897               2
+2: ctrl_M2   104071          3767               1
+3: ctrl_M3   104071          3751               0
+4:  mut_M1   104071          3859               3
+5:  mut_M2   104071          3819               5
+6:  mut_M3   104071          3704               3
+Saved the full library matrix, missing intervals and two width choices in 31_panels/tables/homer 
+Rscript 31_panels/section_31a2_homer_models.R 6caad2cfc8dd000d4ab599ea722f55a883abd8b6519375847fe1af4b16776746 
+        (Intercept) genotypemut
+ctrl_M1           1           0
+ctrl_M2           1           0
+ctrl_M3           1           0
+mut_M1            1           1
+mut_M2            1           1
+mut_M3            1           1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+              id  chrom    start      end    gene ctrl_M1 ctrl_M2 ctrl_M3
+          <char> <char>    <int>    <int>  <char>   <num>   <num>   <num>
+1: chr4-64550000   chr4 64550000 64575000 Gm11217  -1.037  -1.035  -1.037
+   mut_M1 mut_M2 mut_M3 autosome
+    <num>  <num>  <num>   <lgcl>
+1: -0.861 -0.943 -0.847     TRUE
+   autosome  bins
+     <lgcl> <int>
+1:     TRUE 95425
+2:    FALSE  6260
+First P13 PC1 change 0.1526667 raw P 0.002483598 adjusted P 0.01295232 
+        significant
+autosome FALSE  TRUE
+   FALSE  3256  3004
+   TRUE  61945 33480
+Warning messages:
+1: Zero sample variances detected, have been offset away from zero 
+2: Zero sample variances detected, have been offset away from zero 
+3: Zero sample variances detected, have been offset away from zero 
+4: Zero sample variances detected, have been offset away from zero 
+   edition    age  assay   rows exact_ties called rounding_switches
+    <char> <char> <char>  <int>      <int>  <int>             <int>
+1:   paper    P13    PC1 101685        137  36484                 0
+2:   paper  adult    PC1 104071        165  49839                 0
+3:     bed  adult    PC1 104071        164  49837                 0
+4: mariner  adult    PC1 104071        165  49839                 0
+5:   paper  adult     IR   5105         29   1176                 0
+6: mariner  adult     IR   4366         27    943                 0
+7: mariner    P13    PC1 101684        121  42211                 0
+8:   paper    P13     IR   5171         23      0                 0
+9: mariner    P13     IR   5074         23      0                 0
+Saved the complete fits and their separate variance estimates in 31_panels/tables/homer 
+Rscript 31_panels/section_31a3_domain_population.R d66b793f059a39e0d2d6ef5880847253e790ca5f7be49d6f4683ffef3cee7211 
+    category     N
+      <char> <int>
+1: invariant  3682
+2:        up   955
+3:      down   182
+    category in_figure     N
+      <char>    <lgcl> <int>
+1: invariant      TRUE  3572
+2:        up      TRUE   955
+3:      down      TRUE   182
+4: invariant     FALSE   110
+   in_figure    smallest   largest
+      <lgcl>       <num>     <num>
+1:     FALSE 0.506005512 0.9806547
+2:      TRUE 0.001498252 0.4873921
+             comparison_id              changed_id comparison_bp changed_bp
+                    <char>                  <char>         <int>      <int>
+1: chr14:85977000-86840998 chr14:85962000-86807998        863998     845998
+   overlap_bp comparison_fraction changed_fraction reciprocal both_half
+        <int>               <num>            <num>      <num>    <lgcl>
+1:     830998           0.9618055        0.9822695  0.9618055      TRUE
+       age  assay           population      n called_paper called_mariner
+    <char> <char>               <char>  <int>        <int>          <int>
+ 1:    P13    PC1 changed_measurements 100971        36219          41921
+ 2:    P13    PC1             same_six    713          265            290
+ 3:    P13    PC1           paper_only      1            0              0
+ 4:    P13     IR changed_measurements   4250            0              0
+ 5:    P13     IR         mariner_only    811            0              0
+ 6:    P13     IR           paper_only    908            0              0
+ 7:    P13     IR             same_six     13            0              0
+ 8:  adult    PC1             same_six 104071        49839          49839
+ 9:  adult     IR           paper_only    739          213              0
+10:  adult     IR             same_six   4366          963            943
+    changed_decisions changed_direction
+                <int>             <int>
+ 1:              8402              6412
+ 2:                25                 0
+ 3:                 0                 0
+ 4:                 0               217
+ 5:                 0                 0
+ 6:                 0                 0
+ 7:                 0                 0
+ 8:                 0                 0
+ 9:                 0                 0
+10:                20                 0
+Saved individual domain overlaps and source differences in 31_panels/tables/homer 
+Rscript 31_panels/section_31b_compartments.R df7a8f6dc23a910a60d9bd87b7d0fc0ac5b3170b1e62ee53cf05053f95851357 
+adult 95460 bins. Largest difference from rounded PC1 coefficient 3.333339e-10 
+P13 95425 bins. Largest difference from rounded PC1 coefficient 3.333339e-10 
+    chrom    start      end ctrl_M1 ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3
+   <char>    <int>    <int>   <num>   <num>   <num>  <num>  <num>  <num>
+1:   chr8 16850000 16875000  -0.898  -0.898   -0.93  0.002  -0.03 -0.013
+   Difference    p.adj       ctrl         mut ctrl_milli mut_milli change
+        <num>    <num>      <num>       <num>      <num>     <num>  <num>
+1:      0.895 9.75e-06 -0.9086667 -0.01366667      -2726       -41  0.895
+   A_cmpt B_cmpt PC1_up PC1_down  clean
+   <lgcl> <lgcl> <lgcl>   <lgcl> <lgcl>
+1:  FALSE   TRUE   TRUE    FALSE   TRUE
+    stage positions residual_A_or_B
+   <char>     <int>           <int>
+1:  adult        15               3
+2:    P13        10               2
+         target total clean_bins clean_after_merge extra_loss merged
+         <char> <int>      <int>             <int>      <int>  <int>
+1:       A_cmpt 44298      43949             35549       8400   1954
+2:       B_cmpt 51160      50482             38583      11899   2032
+3:       PC1_up 19803      19676             18776        900   2865
+4:     PC1_down 27448      27112             24907       2205   4131
+5:   A_cmpt_P13 44325      43990             27729      16261   1139
+6:   B_cmpt_P13 51098      50410             30659      19751   1239
+7:   PC1_up_P13 15888      15736             14992        744   2661
+8: PC1_down_P13 17592      17454             16793        661   3897
+   retained_merged
+             <int>
+1:            1837
+2:            1814
+3:            2802
+4:            4004
+5:            1033
+6:            1051
+7:            2599
+8:            3831
+    chrom     start       end ctrl_M1 ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3
+   <char>     <int>     <int>   <num>   <num>   <num>  <num>  <num>  <num>
+1:   chr1 118900000 118925000   0.532   0.488   0.509  1.205  1.211  1.256
+   Difference    p.adj      ctrl   mut ctrl_milli mut_milli    change A_cmpt
+        <num>    <num>     <num> <num>      <num>     <num>     <num> <lgcl>
+1:  0.7143333 1.01e-05 0.5096667 1.224       1529      3672 0.7143333   TRUE
+   B_cmpt PC1_up PC1_down  clean lost_A_cmpt lost_B_cmpt lost_PC1_up
+   <lgcl> <lgcl>   <lgcl> <lgcl>      <lgcl>      <lgcl>      <lgcl>
+1:  FALSE   TRUE    FALSE   TRUE        TRUE       FALSE       FALSE
+   lost_PC1_down
+          <lgcl>
+1:         FALSE
+adult 14576 measured genes with 729 higher and 1169 lower RNA
+P13 13849 measured genes with 447 higher and 998 lower RNA
+Saved coordinate keys and masking consequences in 31_panels/tables 
+Rscript 31_panels/historical/section_31o2_domain_candidates.R d5fe546c3aee4d40c1f1e6e978caeab4e9caa347005f9cb08e67b6393fef9946 
+     chrom autosome     N
+    <char>   <lgcl> <int>
+ 1:  chr10     TRUE   250
+ 2:  chr11     TRUE   340
+ 3:  chr12     TRUE   184
+ 4:  chr13     TRUE   203
+ 5:  chr14     TRUE   207
+ 6:  chr15     TRUE   196
+ 7:  chr16     TRUE   165
+ 8:  chr17     TRUE   186
+ 9:  chr18     TRUE   171
+10:  chr19     TRUE   137
+11:   chr3     TRUE   285
+12:   chr4     TRUE   311
+13:   chr5     TRUE   317
+14:   chr6     TRUE   289
+15:   chr7     TRUE   298
+16:   chr8     TRUE   248
+17:   chr9     TRUE   293
+18:   chrX    FALSE   284
+19:   chrY    FALSE     2
+    category     n         bp
+      <char> <int>      <int>
+1: invariant  3176 1233845648
+2:      down   153   80759694
+3:        up   751  395080498
+                          id                     other  chrom     start
+                      <char>                    <char> <char>     <int>
+1: chr13:119490000-119612998 chr13:118398000-119495998  chr13 119490000
+2: chr13:119490000-119612998 chr13:119589000-119846998  chr13 119589000
+         end  width other_width    bp   fraction  reciprocal     jaccard
+       <int>  <int>       <int> <int>      <num>       <num>       <num>
+1: 119495998 122998     1097998  5998 0.04876502 0.005462669 0.004936634
+2: 119612998 122998      257998 23998 0.19510886 0.093016225 0.067221665
+    category   keep masked     N
+      <char> <lgcl> <lgcl> <int>
+1: invariant   TRUE  FALSE  2861
+2: invariant  FALSE  FALSE   173
+3:      down   TRUE  FALSE   144
+4:        up   TRUE  FALSE   708
+5: invariant   TRUE   TRUE   131
+6:        up   TRUE   TRUE    43
+7: invariant  FALSE   TRUE    11
+8:      down   TRUE   TRUE     9
+           method limit     n         bp changed_labels highest_retained
+           <char> <num> <int>      <int>          <int>            <num>
+1: union_fraction   0.2  2992 1118844016              0        0.1928533
+2:   sum_fraction   0.2  2992 1118844016              0        0.1928533
+3:         single   0.2  2993 1118967014              1        0.1951089
+4:     reciprocal   0.2  3025 1121978950             33        0.1928533
+5: other_fraction   0.2  3001 1098812998             57        0.1849680
+6:        jaccard   0.2  3025 1121978950             33        0.1928533
+7:         single   0.5  3027 1149707946             35        0.4761822
+8:     reciprocal   0.5  3088 1158119824             96        0.4761822
+   lowest_excluded
+             <num>
+1:       0.2032499
+2:       0.2032499
+3:       0.2031793
+4:       0.2008628
+5:       0.2008628
+6:       0.2008628
+7:       0.5060055
+8:       0.5060055
+3000 merged intervals spanning 1334208000 bases. Saved files in 31_panels/historical/reconstructed 
+Rscript 31_panels/historical/section_31o3_domain_replay.R a916178b8eeea130a5808bb2d61829a0ff9bb34b1ddce9afb4b6b02f70c3a9ad 
+    chrom    start      end
+   <char>    <int>    <int>
+1:  chr10 70097120 70193200
+    chrom    start      end
+   <char>    <int>    <int>
+1:  chr10 70092000 70172998
+120 RNA increases overlap a domain increase across 142 hits
+   version  input        target eligible   hit multiple
+    <char> <char>        <char>    <int> <int>    <int>
+1: earlier DEG_up        TAD_up      729   120       19
+2:   whole DEG_up        TAD_up      729   166       24
+3: earlier DEG_up      TAD_down      729    12        0
+4:   whole DEG_up      TAD_down      729    14        0
+5: earlier DEG_up TAD_invariant      729   320       54
+6:   whole DEG_up TAD_invariant      729   389       63
+Key: <group, QuerySet, TargetSet>
+                   group QuerySet     TargetSet domain observed_earlier
+                  <char>   <char>        <char> <lgcl>            <int>
+1: Fig1_DEG_in_structure   DEG_up TAD_invariant   TRUE              320
+   observed_whole log2OR_earlier log2OR_whole padj_earlier padj_whole
+            <int>          <num>        <num>        <num>      <num>
+1:            389     0.04167547   -0.0225076     0.819827  0.9656513
+   direction_change decision_change
+             <lgcl>          <lgcl>
+1:             TRUE           FALSE
+53 contrasts, 15 tested against domains, saved in 31_panels/historical/reconstructed 
+Rscript 31_panels/historical/section_31o4_july_labels.R d7cb00a8d4b513ceaa7405f5fbf4c2975f92e244747feda5176b0b0bab6ef228 
+             set     n         bp  used   after_bp
+          <char> <int>      <int> <int>      <int>
+1:        TAD_up   751  395080498   708  358837584
+2:      TAD_down   153   80759694   144   70769712
+3: TAD_invariant  2992 1118844016  2861 1008465278
+4:       TAD_all  3000 1334208000  2846 1181616308
+              group      QuerySet TargetSet original_query n_query n_universe
+             <char>        <char>    <char>          <int>   <int>      <int>
+1: Fig1_TAD_in_cmpt TAD_invariant    A_cmpt           2861    2846       2846
+2: Fig1_TAD_in_cmpt TAD_invariant    B_cmpt           2861    2846       2846
+3: Fig1_TAD_in_cmpt TAD_invariant    PC1_up           2861    2846       2846
+4: Fig1_TAD_in_cmpt TAD_invariant  PC1_down           2861    2846       2846
+   n_target_in_universe observed capped other_hits other_misses impossible
+                  <int>    <int> <lgcl>      <int>        <int>     <lgcl>
+1:                 2094     2128   TRUE        -34           34       TRUE
+2:                 1047      936   TRUE        111         -111       TRUE
+3:                 1149      901   TRUE        248         -248       TRUE
+4:                 1498     1560   TRUE        -62           62       TRUE
+Warning messages:
+1: In k * K : NAs produced by integer overflow
+2: In k * K : NAs produced by integer overflow
+3: In eval(quote(list(...)), env) : NaNs produced
+4: In eval(quote(list(...)), env) : NaNs produced
+5: In eval(quote(list(...)), env) : NaNs produced
+6: In eval(quote(list(...)), env) : NaNs produced
+                   group       QuerySet     TargetSet original_query n_query
+                  <char>         <char>        <char>          <int>   <int>
+1: Fig1_ATAC_in_cmpt_tad ATAC_invariant        A_cmpt          67153   67153
+2: Fig1_ATAC_in_cmpt_tad ATAC_invariant TAD_invariant          67153   67153
+3:      Fig1_TAD_in_cmpt  TAD_invariant        A_cmpt           2861    2846
+4:      Fig1_TAD_in_cmpt  TAD_invariant        B_cmpt           2861    2846
+5:      Fig1_TAD_in_cmpt  TAD_invariant        PC1_up           2861    2846
+6:      Fig1_TAD_in_cmpt  TAD_invariant      PC1_down           2861    2846
+   n_universe n_target_in_universe observed capped other_hits other_misses
+        <int>                <int>    <int> <lgcl>      <int>        <int>
+1:      78253                51280    44774  FALSE       6506         4594
+2:      78253                36459    31813  FALSE       4646         6454
+3:       2846                 2094     2128   TRUE        -34           34
+4:       2846                 1047      936   TRUE        111         -111
+5:       2846                 1149      901   TRUE        248         -248
+6:       2846                 1498     1560   TRUE        -62           62
+   impossible expected      log2FE    log2OR        z      p_perm null_mean
+       <lgcl>    <num>       <num>     <num>    <num>       <num>     <num>
+1:      FALSE       NA          NA 0.4985257 16.54660 9.99999e-07  44006.00
+2:      FALSE       NA          NA 0.3224776 10.79107 9.99999e-07  31287.45
+3:       TRUE     2094  0.02323671       NaN  0.00000 9.99999e-07   2094.00
+4:       TRUE     1047 -0.16168101       NaN  0.00000 9.99999e-07   1047.00
+5:       TRUE     1149 -0.35077979       NaN  0.00000 9.99999e-07   1149.00
+6:       TRUE     1498  0.05850841       NaN  0.00000 9.99999e-07   1498.00
+   direction         padj
+      <char>        <num>
+1:      <NA> 9.999990e-07
+2:      <NA> 9.999990e-07
+3:  enriched 1.199999e-06
+4:  depleted 1.199999e-06
+5:  depleted 1.199999e-06
+6:  enriched 1.199999e-06
+161 historical tests across 11 families in 31_panels/historical/reconstructed 
+Rscript 31_panels/historical/section_31o5_label_repairs.R 04916fbd9fde17188367a87524b744724fa64d4a2046e262ba476ef4ff31f2da 
+         QuerySet     TargetSet observed    product correct_expected
+           <char>        <char>    <int>      <num>            <num>
+1: ATAC_invariant        A_cmpt    44774 3443605840         44006.06
+2: ATAC_invariant TAD_invariant    31813 2448331227         31287.38
+   correct_log2FE correct_direction        padj
+            <num>            <char>       <num>
+1:     0.02495916          enriched 9.99999e-07
+2:     0.02403564          enriched 9.99999e-07
+   TargetSet other_hits other_misses     z         padj
+      <char>      <int>        <int> <num>        <num>
+1:    A_cmpt        -34           34     0 1.199999e-06
+2:    B_cmpt        111         -111     0 1.199999e-06
+3:    PC1_up        248         -248     0 1.199999e-06
+4:  PC1_down        -62           62     0 1.199999e-06
+           label in_merged in_whole     N
+          <char>    <lgcl>   <lgcl> <int>
+1: TAD_invariant      TRUE     TRUE  1961
+2:      TAD_down      TRUE     TRUE   104
+3: TAD_invariant     FALSE     TRUE   899
+4:        TAD_up      TRUE     TRUE   470
+5:        TAD_up     FALSE     TRUE   238
+6:      TAD_down     FALSE     TRUE    40
+7: TAD_invariant      TRUE    FALSE     1
+   TargetSet  padj_merged padj_unmerged   padj_whole log2OR_merged
+      <char>        <num>         <num>        <num>         <num>
+1:    A_cmpt 1.199999e-06  1.115999e-04 6.666660e-06            NA
+2:    B_cmpt 1.199999e-06  1.714284e-06 1.499999e-06            NA
+3:  PC1_down 1.199999e-06  1.049999e-05 3.239997e-05            NA
+4:    PC1_up 1.199999e-06  1.714284e-06 1.499999e-06            NA
+   log2OR_unmerged log2OR_whole
+             <num>        <num>
+1:       0.4923387    0.4869046
+2:      -1.0804766   -1.0057645
+3:       0.5059639    0.4221113
+4:      -1.9698716   -1.8078979
+   decision_repairs decision_population direction_repairs direction_population
+              <int>               <int>             <int>                <int>
+1:                0                   0                 0                    0
+Saved the two repairs and distinct population change in 31_panels/historical/reconstructed 
+Rscript 31_panels/historical/section_31o6_july_target_replacement.R c9973883d16778b04294eedd9cbe8060c7ee80d532d38b3846ba5f7f624fc377 
+       TAD_up      TAD_down TAD_invariant 
+          955           182          3572 
+    chrom   start     end
+   <char>   <int>   <int>
+1:   chr1 3368191 3368591
+2:   chr1 3447232 3447632
+3:   chr1 3497172 3497572
+4:   chr1 3508514 3508914
+5:   chr1 3670734 3671134
+6:   chr1 3916948 3917348
+                   group       QuerySet     TargetSet n_query n_universe
+                  <char>         <char>        <char>   <int>      <int>
+1: Fig1_ATAC_in_cmpt_tad ATAC_invariant        TAD_up   67153      78253
+2: Fig1_ATAC_in_cmpt_tad ATAC_invariant      TAD_down   67153      78253
+3: Fig1_ATAC_in_cmpt_tad ATAC_invariant TAD_invariant   67153      78253
+   observed n_target_in_universe domain
+      <int>                <int> <lgcl>
+1:     9390                11991   TRUE
+2:     2787                 3559   TRUE
+3:    39558                45483   TRUE
+                      group domain tests hit_changes background_changes
+                     <char> <lgcl> <int>       <int>              <int>
+ 1:   Fig1_ATAC_in_cmpt_tad  FALSE    12           0                  0
+ 2:   Fig1_ATAC_in_cmpt_tad   TRUE     9           9                  9
+ 3:   Fig1_DEG_in_structure  FALSE    14           0                  0
+ 4:   Fig1_DEG_in_structure   TRUE     6           6                  6
+ 5: Fig1_K119ub_in_cmpt_tad  FALSE    12           0                  0
+ 6: Fig1_K119ub_in_cmpt_tad   TRUE     9           9                  9
+ 7:  Fig1_K27ac_in_cmpt_tad  FALSE    12           0                  0
+ 8:  Fig1_K27ac_in_cmpt_tad   TRUE     9           9                  9
+ 9: Fig1_K27me3_in_cmpt_tad  FALSE    12           0                  0
+10: Fig1_K27me3_in_cmpt_tad   TRUE     9           8                  9
+11:        Fig1_loop_in_tad   TRUE     9           9                  9
+    direction_changes decision_changes
+                <int>            <int>
+ 1:                 0                0
+ 2:                 0                0
+ 3:                 0                0
+ 4:                 1                0
+ 5:                 0                0
+ 6:                 3                2
+ 7:                 0                0
+ 8:                 0                1
+ 9:                 0                0
+10:                 0                0
+11:                 0                0
+           QuerySet     TargetSet original_q         padj
+             <char>        <char>      <num>        <num>
+1:           DEG_up TAD_invariant  0.8680521 1.000000e+00
+2:      K119ub_down TAD_invariant  0.7713182 2.309998e-05
+3: K119ub_invariant TAD_invariant  0.4780635 3.521406e-01
+4:        K119ub_up TAD_invariant  0.3733210 1.646645e-03
+5:  K27ac_invariant TAD_invariant  0.2505667 4.406496e-03
+Saved 51 domain and 62 other comparisons in 31_panels/historical/reconstructed 
+   exact_bytes identical_contents     N
+        <lgcl>             <lgcl> <int>
+1:        TRUE               TRUE    48
+Verified 48 products including 23 reconstructed domain files
+	Command being timed: "Rscript verification/contacts/replay_31o_connected.R"
+	User time (seconds): 136.48
+	System time (seconds): 2.63
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:19.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 478684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 624
+	Minor (reclaiming a frame) page faults: 1152940
+	Voluntary context switches: 1308
+	Involuntary context switches: 333
+	Swaps: 0
+	File system inputs: 309416
+	File system outputs: 151160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 05:13:07 UTC 2026

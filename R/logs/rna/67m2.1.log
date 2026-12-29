@@ -1,0 +1,57 @@
+Sun Dec 27 09:36:49 UTC 2026
+Rscript 67_snp_blocks/section_67m2_flanking_alleles.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+      pos1 ref_base  A C  G  T alternate_seen
+1 28413905        A 10 8  0  0              C
+2 34492342        A  0 0  0  3              T
+3 29620450        C  0 1  0  6              T
+4 30407439        C  0 9  0 16              T
+5 34425557        C  0 2  0 17              T
+6 27439674        G  0 0 49  0               
+7 36928300        T 20 0  0  4              A
+       pos1       genotype non_reference ref
+1  27439674           ctrl             0  27
+2  28413905           ctrl             4   1
+3  29620450           ctrl             5   1
+4  30407439           ctrl             8   0
+5  34425557           ctrl             9   0
+6  34492342           ctrl             0   0
+7  36928300           ctrl            11   1
+8  27439674            mut             0  21
+9  28413905            mut             3   0
+10 29620450            mut             1   0
+11 30407439            mut             8   0
+12 34425557            mut             8   0
+13 34492342            mut             3   0
+14 36928300            mut             6   0
+15 27439674 wt_development             0   1
+16 28413905 wt_development             1   9
+17 29620450 wt_development             0   0
+18 30407439 wt_development             0   9
+19 34425557 wt_development             0   2
+20 34492342 wt_development             0   0
+21 36928300 wt_development             3   3
+          method       genotype non_reference ref total all_nonref libraries
+1 alignment keys           ctrl            26   2    28         12        14
+2        mpileup           ctrl            39   2    41         12        14
+3 alignment keys            mut            23   0    23         17        17
+4        mpileup            mut            33   0    33         17        17
+5 alignment keys wt_development             1  20    21          1         4
+6        mpileup wt_development             2  23    25          1         4
+           method genotype                lib non_reference ref all_nonref
+27 alignment keys     ctrl H2AK119ubLateCtrl2             0   1      FALSE
+28        mpileup     ctrl H2AK119ubLateCtrl2             0   1      FALSE
+59 alignment keys     ctrl    RNAseqLateCtrl6             0   1      FALSE
+60        mpileup     ctrl    RNAseqLateCtrl6             0   1      FALSE
+   total
+27     1
+28     1
+59     1
+60     1
+                
+                 FALSE TRUE
+  ctrl              20    9
+  mut               19   10
+  wt_development     4    0
+Saved the seven-position evidence and both five-position comparisons in 67_snp_blocks/tables 
+Sun Dec 27 09:36:49 UTC 2026

@@ -1,0 +1,100 @@
+Mon Dec 28 23:35:04 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep PWD=/data2/codex/research/R
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs; export AUDIT_FILTER_WORKERS=2;  Rscript 91_alignment/section_91d_class_changes.R
+328c82993b289fa0209975efbb9422f5956dfd945d1bc1642e578f087d3c6515  91_alignment/section_91d_class_changes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                    lib n_pairs_autosomal frac_mapq_lt15 dup_frac_allmapq
+                 <char>             <int>          <num>            <num>
+1: RING1B_260810_1_ctrl          20543730     0.04701211        0.4220781
+2:  RING1B_260810_2_mut          22663832     0.04284373        0.7710136
+3: RING1B_260810_3_ctrl          19814255     0.03862250        0.6602760
+4:  RING1B_260810_4_mut          15006148     0.04227920        0.7174843
+5: RING1B_260810_5_ctrl          24526371     0.05204145        0.8114664
+6:  RING1B_260810_6_mut          11321095     0.07330333        0.5800358
+7: RING1B_260430_9_ctrl           6587891     0.07581106        0.5358003
+8: RING1B_260430_10_mut           7369465     0.08133955        0.5979727
+              mark genotype observed_450 extrapolated
+            <char>   <char>        <num>        <num>
+ 1:        H3K4me3      mut  0.016158613  0.026076800
+ 2:        H3K4me3     ctrl  0.014400104  0.035530127
+ 3:   H3K27me1Late      mut  0.008004949  0.007196555
+ 4:   H3K27me1Late     ctrl  0.011972271  0.013409088
+ 5:   H3K27me3Late      mut  0.013736071  0.017519874
+ 6:   H3K27me3Late     ctrl  0.008455343  0.008530326
+ 7:    H3K27acLate      mut  0.008047386  0.013589704
+ 8:    H3K27acLate     ctrl  0.011709639  0.022707157
+ 9:  H2AK119ubLate      mut  0.006389886  0.006983228
+10:  H2AK119ubLate     ctrl  0.006871516  0.007794552
+11: MeCP2GST_adult     ctrl  0.005130650  0.006944648
+12: MeCP2GST_adult      mut  0.005464631  0.007559362
+13:   RING1B_adult     ctrl  0.011513585  0.017699883
+14:   RING1B_adult      mut  0.008457113  0.011494314
+15:  H2AK119ub_P12     ctrl  0.011712281  0.014161559
+16:  H2AK119ub_P12      mut  0.010509361  0.011814705
+   genotype n_me3_only  n_quiet n_readable      share
+     <char>      <int>    <int>      <int>      <num>
+1:      mut    4903419 24469121   57488825 0.08529343
+2:     ctrl    4207634 21456010   44594841 0.09435248
+July log2 ratio -0.1456259 
+           mark           class          D         F0        Q10        Q15
+         <char>          <char>      <num>      <num>      <num>      <num>
+1: RING1B_adult        bivalent -0.4736777 -0.5173116 -0.4976054 -0.4968825
+2:      H3K4me3        me3_only  0.1017817  0.1578479  0.1514043  0.1511504
+3: RING1B_adult me3_minus_quiet -0.5111703 -0.5590410 -0.5538562 -0.5536843
+4:      H3K4me3 me3_minus_quiet  0.2719405  0.3199998  0.3115153  0.3112328
+5: RING1B_adult         ov_down -0.4964529 -0.5318911 -0.5220617 -0.5216858
+6: RING1B_adult        me3_only -0.3300199 -0.3568887 -0.3454583 -0.3450979
+          Q30        Q30D Q30D_minus_F0
+        <num>       <num>         <num>
+1: -0.4957114 -0.44764768    0.06966388
+2:  0.1508033  0.09479358   -0.06305428
+3: -0.5530336 -0.49681296    0.06222803
+4:  0.3128269  0.26581657   -0.05418326
+5: -0.5207599 -0.47795041    0.05394073
+6: -0.3440945 -0.31063127    0.04625744
+Saved quality profiles and 290 paired estimates in 92_provenance/tables/overlay/alignment 
+	Command being timed: "Rscript 91_alignment/section_91d_class_changes.R"
+	User time (seconds): 2.47
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 133636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 38361
+	Voluntary context switches: 25
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2808
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:35:07 UTC 2026

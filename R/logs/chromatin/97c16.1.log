@@ -1,0 +1,52 @@
+Tue Dec 29 03:03:07 UTC 2026
+Rscript 97_chromatin_discussion/section_97c16_dampening.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    age      ctrl        mut     effect     kappa        version common_kappa
+1   P12 -1.160413 -0.8051738  0.3552388 0.3061314       reported    0.2425039
+2 adult  2.893284  2.3757440 -0.5175400 0.1788763       reported    0.2425039
+3   P12 -1.160414 -0.8051739  0.3552403 0.3061324 full_precision    0.2425045
+4 adult  2.893284  2.3757431 -0.5175407 0.1788766 full_precision    0.2425045
+   predicted observed_reversal predicted_reversal
+1  0.2814045              TRUE               TRUE
+2 -0.7016326              TRUE               TRUE
+3  0.2814056              TRUE               TRUE
+4 -0.7016342              TRUE               TRUE
+high  low 
+7300 7219 
+    high      low 
+2714.644 2537.316 
+       panel source_index chrom   center         high low count       cpm
+...1 lineage          111  chr1  6678521 3.156718e-07   0     0  0.000000
+...2 lineage          146  chr1  6867078 1.271801e-04   0    25  3.274215
+...3 lineage          413  chr1 13197720 1.015228e-04   0    32  4.190995
+...4 lineage          691  chr1 18903399 3.109303e-05   0   234 30.646648
+...5 lineage          692  chr1 18903941 3.528840e-05   0   278 36.409266
+...6 lineage          825  chr1 20905126 1.159741e-04   0    49  6.417461
+[1] 8.223251
+     group  n       delta          lo          hi mark
+1    later 10 -0.25189482 -0.45935447 -0.04443517   ac
+2  earlier 10 -0.52661418 -0.72781729 -0.32541107   ac
+3 observed 10  0.27471936  0.21963493  0.32980379   ac
+4    later 12  0.34011967  0.23459475  0.44564460   ub
+5  earlier 12  0.36375668  0.24709214  0.48042122   ub
+6 observed 12 -0.02363701 -0.04313615 -0.00413787   ub
+  count       high        low lower upper
+1     0 0.01782199 0.02524573     1     0
+2     1 0.01073346 0.01828678     1     1
+3     2 0.01058846 0.02033465     1     2
+4     3 0.01701491 0.01895995     1     3
+5     4 0.01751563 0.01969387     1     4
+6     5 0.01563831 0.01659301     1     5
+       lower        upper 
+-0.002486888  0.141251291 
+            sample         lower     upper shortfall
+1 H3K27acLateCtrl1 -2.486888e-03 0.1412513 0.2311844
+2 H3K27acLateCtrl2 -4.176883e-05 0.2314305 0.1410051
+3 H3K27acLateCtrl3 -2.818227e-04 0.2601229 0.1123127
+4 H3K27acLateCtrl4 -2.465395e-04 0.1637709 0.2086648
+5 H3K27acLateCtrl5 -1.241160e-04 0.1798121 0.1926236
+Smallest adult mutant 0.3724356 largest control limit 0.2601229 
+Saved activity contrasts and control bounds in 97_chromatin_discussion/tables 
+Tue Dec 29 03:03:09 UTC 2026
+status=0

@@ -1,0 +1,129 @@
+Sat Dec 26 18:12:55 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_66rst_plots.R
+8c8f35bd2f1053569edd3565d24715c5693051f28c7366357c9dfe21d2239076  verification/contacts/check_66rst_plots.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     mark    group
+   <char>   <fctr>
+1:    hmc MeCP2 Up
+     mark      group
+   <char>     <char>
+1:    hmc MeCP2 Down
+     mark    group     n
+   <char>   <fctr> <int>
+1:    hmc MeCP2 Up    78
+     mark      group     n
+   <char>     <char> <int>
+1:    hmc MeCP2 Down    35
+     mark    group        mean
+   <char>   <fctr>       <num>
+1:    hmc MeCP2 Up -0.01747208
+     mark      group         mean
+   <char>     <char>        <num>
+1:    hmc MeCP2 Down -0.003421527
+     mark    group          se
+   <char>   <fctr>       <num>
+1:    hmc MeCP2 Up 0.002648049
+     mark      group          se
+   <char>     <char>       <num>
+1:    hmc MeCP2 Down 0.004066157
+     mark    group       ci_lo
+   <char>   <fctr>       <num>
+1:    hmc MeCP2 Up -0.02266226
+     mark      group       ci_lo
+   <char>     <char>       <num>
+1:    hmc MeCP2 Down -0.01139119
+     mark    group       ci_hi
+   <char>   <fctr>       <num>
+1:    hmc MeCP2 Up -0.01228191
+     mark      group      ci_hi
+   <char>     <char>      <num>
+1:    hmc MeCP2 Down 0.00454814
+     mark    group    sig
+   <char>   <fctr> <char>
+1:    hmc MeCP2 Up      *
+     mark      group    sig
+   <char>     <char> <char>
+1:    hmc MeCP2 Down     ns
+                      stage fields      largest failures
+                     <char>  <int>        <num>    <int>
+ 1:          scatter pooled      7 1.239897e-12        0
+ 2:         OLS band pooled      3 1.554312e-15        0
+ 3:           scatter gains      7 1.239897e-12        0
+ 4:          OLS band gains      3 1.776357e-15        0
+ 5:                   loess      3 1.332268e-15        0
+ 6:       57e selected rows      5 5.204170e-17        0
+ 7:                ecker_ch      5 5.204170e-17        0
+ 8:           evoc_chg_mean      5 5.421011e-19        0
+ 9:           evoc_chh_mean      5 3.903128e-18        0
+10:            62f interval      3 0.000000e+00        0
+11:                62e bars      4 4.551914e-15        0
+12:          86c population      4 0.000000e+00        0
+13: 86d means and intervals      8          Inf       64
+                     stage  field     n missing abs_tol rel_tol   max_abs
+                    <char> <char> <int>   <int>   <num>   <num>     <num>
+1: 86d means and intervals  group    15       0   0e+00       0       Inf
+2: 86d means and intervals      n    15       0   0e+00       0       Inf
+3: 86d means and intervals   mean    15       0   1e-11       0 1.4467096
+4: 86d means and intervals     se    15       0   1e-11       0 0.1891565
+5: 86d means and intervals  ci_lo    15       0   1e-11       0 1.1409144
+6: 86d means and intervals  ci_hi    15       0   1e-11       0 1.8174563
+7: 86d means and intervals    sig    15       0   0e+00       0       Inf
+   different failures   row record
+       <int>    <int> <int> <char>
+1:        10       10     1  hmc|1
+2:        10       10     1  hmc|1
+3:        15       10     1  hmc|1
+4:        14       10     1  hmc|1
+5:        15       10     1  hmc|1
+6:        15       10     1  hmc|1
+7:         4        4     1  hmc|1
+Error in write_comparisons(checks, "66rst_plots.tsv") : 
+  Unresolved comparison in 66rst_plots.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_66rst_plots.R"
+	User time (seconds): 7.47
+	System time (seconds): 0.23
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 329776
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 12
+	Minor (reclaiming a frame) page faults: 101188
+	Voluntary context switches: 89
+	Involuntary context switches: 19
+	Swaps: 0
+	File system inputs: 80488
+	File system outputs: 37040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 18:13:03 UTC 2026

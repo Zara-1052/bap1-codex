@@ -1,0 +1,466 @@
+Tue Dec 29 03:35:35 UTC 2026
+Rscript verification/external/replay_97mt.R
+6101069c582770001f155a21e381716770526260f1b3ce510a31f236c472e500  verification/external/replay_97mt.R
+Inputs linked from /data2/codex/research/R 
+Fresh workspace /data2/bap1-r/work/core/presentation_72ad63323/research/R 
+Rscript 97_meeting/section_97mt01_follow_a_slide.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+layout has 30 pages
+review has 30 pages
+release has 30 pages
+  edition slide                                                  title
+1    html     8 Similar ubiquitin gains accompany opposite DNA changes
+2  layout     8 CAC and compartment shifts track different DNA changes
+3  review     8 CAC and compartment shifts track different DNA changes
+4 release     8 CAC and compartment shifts track different DNA changes
+[1] edition   slide     printed   path      available
+<0 rows> (or 0-length row.names)
+# A tibble: 16 × 2
+   slide     n
+   <int> <int>
+ 1     1     3
+ 2     3     1
+ 3     4     2
+ 4     7     1
+ 5     8     1
+ 6     9     1
+ 7    12     2
+ 8    14     4
+ 9    17     1
+10    20     3
+11    21     1
+12    22     1
+13    23     1
+14    27     1
+15    28     1
+16    30     1
+# A tibble: 1 × 5
+  slide field      layout                                         review release
+  <int> <chr>      <chr>                                          <chr>  <chr>  
+1     8 Comparison The same 85,645 regions of 25 kb, ranked by m… Acros… Across…
+  id                                                         copy
+1  8 ../notebookLM/Figures/08 - Intragenic marks and RNA loss.pdf
+                                            original
+1 ../investigations/polycomb/figures/three_marks.pdf
+                                             question
+1 Connect the joint histone pattern to transcription.
+130 rows in 97_meeting/tables/slides.tsv 
+1921 rows in 97_meeting/tables/wording.tsv 
+25 rows in 97_meeting/tables/revisions.tsv 
+649 rows in 97_meeting/tables/sources.tsv 
+47 rows in 97_meeting/tables/pictures.tsv 
+33 rows in 97_meeting/tables/figure_guide.tsv 
+Rscript 97_meeting/section_97mt02_panel_boundaries.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 8
+  slide panel label       id  left   top right bottom
+  <dbl> <dbl> <chr>    <dbl> <dbl> <dbl> <dbl>  <dbl>
+1    12     1 core        10    16    80   311    293
+2    13     1 activity    10   327    80   621    293
+Slide 12 includes 1278 rows and 1770 columns of pixels
+null device 
+          1 
+47 placements and 16 final panels in 97_meeting/figures/slide_panels.pdf 
+Rscript 97_meeting/section_97mt03_cac_and_compartments.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  condition_donor n
+1            ctrl 2
+2             mut 2
+               sample batch_pool condition_pool n
+1    evoC-Bap1-ctrl-F          1        control 3
+2 evoC-Bap1-ctrl-F-B2          2        control 3
+3     evoC-Bap1-mut-F          1         mutant 3
+4  evoC-Bap1-mut-F-B2          2         mutant 3
+                  F_T     F_share
+emseq_CAC  0.39190404 0.008779074
+P13_change 0.03689119 0.439317904
+  CAC_total   CAC_share  PC1_total PC1_share  contrast     lower     upper
+1  0.391904 0.008779074 0.03689119 0.4393179 0.1718466 0.1600374 0.1836557
+  chrom    start      end emseq_CAC CAC_rank        F_M        F_H        F_T
+1  chr1  6675000  6700000 11.193142 99.45356 -0.1141954 -0.1141831 -0.2333222
+2  chr1 16800000 16825000  9.798705 99.15815  4.4852197 -1.7010887  2.7405008
+3  chr1 17050000 17075000 10.292038 99.27024 13.8197233 -4.9608614  8.9159643
+4  chr1 22925000 22950000 18.854948 99.95446  8.4795936 -2.2787584  6.1394074
+5  chr1 22950000 22975000 13.215352 99.71744  5.5054648 -2.7217996  2.6085126
+6  chr1 22975000 23000000 15.361275 99.84704 10.4490192 -2.2973002  8.0683798
+     F_share joint both_batches
+1  -0.100164 FALSE        FALSE
+2  -2.438174  TRUE         TRUE
+3 -10.315557  TRUE         TRUE
+4  -4.071033  TRUE         TRUE
+5  -3.384411  TRUE         TRUE
+6  -4.367057  TRUE         TRUE
+# A tibble: 2 × 9
+  upper     n joint   two   F_M    F_H    F_T F_share  untyped
+  <lgl> <int> <int> <int> <dbl>  <dbl>  <dbl>   <dbl>    <dbl>
+1 FALSE 84788 17489 10366 0.249 -0.468 -0.224  -0.647 -0.00426
+2 TRUE    857   581   494 4.49  -0.529  3.96   -1.89   0.00224
+Saved the matrix, support, omissions and individual high-CAC bins in 97_meeting/tables 
+Rscript 97_meeting/section_97mt04_three_site_comparisons.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 6
+   site arm   lab_count lab_logFC total_adult   weight
+  <int> <chr>     <dbl>     <dbl>       <dbl>    <dbl>
+1   199 Ac          371     0.959       -4.27 0.00129 
+2   240 Ac          394     0.701        6.59 0.00111 
+3   241 Ac          377     0.797       -2.35 0.000239
+4   242 Ac          342     0.798       15.4  0.00205 
+5   244 Ac          561     0.642        2.68 0.000462
+6   248 Ac          442     1.42        18.7  0.000531
+# A tibble: 6 × 8
+  scenario     arm   assignments lab_logFC young_logFC older_logFC total_adult
+  <chr>        <chr>       <int>     <dbl>       <dbl>       <dbl>       <dbl>
+1 read_only    Ac              8     0.754       0.763       0.749        7.36
+2 read_only    KR              8     0.754       0.725       0.786       -7.46
+3 select_older Ac              8     0.751       0.724       0.781        7.73
+4 select_older KR              8     0.685       0.594       0.781       -7.59
+5 select_young Ac              8     0.705       0.757       0.655        7.29
+6 select_young KR              8     0.694       0.757       0.633       -7.25
+# ℹ 1 more variable: available_libraries <int>
+# A tibble: 6 × 11
+   site chrom   start arm   assignment  weight screen_gain lab_logFC total_adult
+  <int> <chr>   <int> <chr> <chr>        <dbl>       <dbl>     <dbl>       <dbl>
+1  2291 chr1   7.38e7 Ac    w11F       1.43e-4        23.9     0.570        3.87
+2 12367 chr2   5.72e7 Ac    w11F       9.06e-5        20.8     0.764        8.06
+3 15589 chr2   1.30e8 Ac    w11F       7.16e-4        32.1     0.823        7.92
+4 17890 chr2   1.64e8 Ac    w11F       5.22e-4        25.7     0.560        4.68
+5 19681 chr3   8.60e6 Ac    w11F       3.13e-5        23.4     0.787       -6.90
+6 20600 chr3   5.18e7 Ac    w11F       2.05e-4        36.2     0.815        4.99
+# ℹ 2 more variables: retained_weight <dbl>, retained <lgl>
+# A tibble: 2 × 7
+  arm   full_windows windows assignment_rows assignments normal_gain
+  <chr>        <int>   <int>           <int>       <int>       <dbl>
+1 Ac            2833    2733           12704           8          20
+2 KR             785     761            4631           8          20
+# ℹ 1 more variable: excluded_rows <int>
+# A tibble: 8 × 6
+  zone   outcome         Ac     KR separation width_bp
+  <chr>  <chr>        <dbl>  <dbl>      <dbl>    <dbl>
+1 core   adult_T       7.29 -7.52      14.8        500
+2 core   adult_T_ctrl 64.2  63.6        0.615      500
+3 core   adult_M       8.75 -5.26      14.0        500
+4 core   adult_H      -1.46 -2.24       0.776      500
+5 core   P12_T_ctrl   29.5  29.9       -0.380      500
+6 mid    adult_T       3.78  0.254      3.53      2000
+7 outer  adult_T       2.88  1.24       1.64     19000
+8 region adult_T       3.24  0.268      2.97     25000
+        row chrom    center clean has_atac nCG nCAC nCC nother_CA nCTC cg_cac
+3343   3342 chr11 101641502  TRUE     TRUE  26   22  91        31   19   TRUE
+3344   3343 chr11 101646170  TRUE     TRUE  20   20  85        29   18   TRUE
+7564   7563 chr17   8128697  TRUE     TRUE   2    5  21        21    2   TRUE
+14561 14560  chr5 124483377  TRUE     TRUE  22   20 114        43   22   TRUE
+      eligible
+3343      TRUE
+3344      TRUE
+7564      TRUE
+14561     TRUE
+  split   group    n large small
+1     0       A  265   0.5  0.15
+2     0       U  625   0.5  0.15
+3     0    both 2028   0.5  0.15
+4     0 neither  484   0.5  0.15
+5     0   other 9815   0.5  0.15
+6     7       A  748   0.5  0.15
+# A tibble: 4 × 10
+  zone  pair  neither     U     A  both A_vs_neither both_vs_U U_vs_neither
+  <chr> <chr>   <dbl> <dbl> <dbl> <dbl>        <dbl>     <dbl>        <dbl>
+1 core  F1       1.65 1.88   5.72  4.98         4.06      3.10        0.224
+2 core  F2       1.91 2.02   5.21  4.96         3.30      2.94        0.119
+3 core  M1       1.42 0.524  4.46  4.54         3.04      4.01       -0.892
+4 core  M2       2.17 1.42   5.57  5.42         3.39      4.00       -0.753
+# ℹ 1 more variable: both_vs_A <dbl>
+# A tibble: 3 × 6
+  zone  pairs A_vs_neither both_vs_U U_vs_neither both_vs_A
+  <chr> <int>        <dbl>     <dbl>        <dbl>     <dbl>
+1 core      4         3.45      3.51       -0.326    -0.264
+2 mid       4         2.62      2.67        1.17      1.21 
+3 outer     4         1.25      1.33        0.900     0.982
+Saved the three populations and their estimates in 97_meeting/tables 
+Rscript 97_meeting/section_97mt05_shared_positions.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 11 × 5
+   assignment profile     core outer adjusted
+   <chr>      <chr>      <dbl> <dbl>    <dbl>
+ 1 w11F       P7       -0.675  -7.26     6.58
+ 2 w11F       P21      -0.532  -7.69     7.15
+ 3 w11F       Granule  -0.456  -6.46     6.00
+ 4 w11F       weeks7a  -0.385  -6.15     5.77
+ 5 w11F       weeks7b  -0.143  -6.11     5.97
+ 6 w11F       weeks79a -0.198  -5.91     5.71
+ 7 w11F       weeks79b -0.0366 -5.78     5.74
+ 8 w11F       P12_C    -0.676  -8.43     7.75
+ 9 w11F       adult_C   0.798  -5.92     6.72
+10 w11F       P12_M     2.33   -7.47     9.80
+11 w11F       adult_M  16.1    -4.11    20.2 
+# A tibble: 11 × 8
+   profile     core outer adjusted assignments allowed external plotted
+   <chr>      <dbl> <dbl>    <dbl>       <int> <lgl>   <lgl>    <chr>  
+ 1 Granule  -0.232  -5.62     5.38           8 TRUE    TRUE     Granule
+ 2 P12_C    -0.387  -7.60     7.21           8 TRUE    FALSE    P12_C  
+ 3 P12_M     2.43   -6.79     9.22           8 FALSE   FALSE    P12_M  
+ 4 P21      -0.416  -6.90     6.48           8 TRUE    TRUE     P21    
+ 5 P7       -0.641  -6.70     6.06           8 TRUE    TRUE     P7     
+ 6 adult_C   0.517  -5.15     5.67           8 TRUE    FALSE    adult_C
+ 7 adult_M  15.5    -3.49    19.0            8 FALSE   FALSE    adult_M
+ 8 weeks79a -0.0186 -5.14     5.12           8 TRUE    TRUE     weeks79
+ 9 weeks79b -0.0931 -5.02     4.93           8 TRUE    TRUE     weeks79
+10 weeks7a   0.160  -5.38     5.54           8 TRUE    TRUE     weeks7 
+11 weeks7b  -0.0335 -5.35     5.32           8 TRUE    TRUE     weeks7 
+# A tibble: 8 × 7
+  assignment early adult minimum maximum permitted excess
+  <chr>      <dbl> <dbl>   <dbl>   <dbl>     <dbl>  <dbl>
+1 w11F        2.05  13.5    5.71    7.75      2.04   11.5
+2 w11M        2.56  13.9    5.23    7.44      2.21   11.7
+3 w12F        2.14  13.8    3.96    6.71      2.75   11.0
+4 w12M        2.31  12.9    4.71    7.01      2.30   10.6
+5 w21F        1.50  13.6    5.34    7.72      2.39   11.2
+6 w21M        2.34  13.5    4.93    7.26      2.33   11.2
+7 w22F        1.18  13.3    4.33    7.02      2.70   10.6
+8 w22M        2.01  12.4    4.67    6.77      2.09   10.3
+               term  estimate        lo        hi resamples
+early         early  2.011368  1.294683  2.725522      5000
+adult         adult 13.363837 12.222721 14.520945      5000
+permitted permitted  2.349803  1.669043  4.830442      5000
+excess       excess 11.014034  8.740949 11.874745      5000
+  metric     n       slope   fraction fraction_lo fraction_hi
+1  total 87779 -0.04159467 0.01119551 0.002514602  0.01987642
+2  share 87611 -0.18006251 0.46485309 0.445327238  0.48437894
+Saved normal profiles, exchange limits and the distinct 25 kb projection in 97_meeting/tables 
+Rscript 97_meeting/section_97mt06_genes_and_peaks.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   mark       Annotation included called_up called_down     n
+1    mc      K119ub_Down    FALSE     FALSE       FALSE  3882
+2    mc      K119ub_Down    FALSE     FALSE        TRUE   784
+3    mc      K119ub_Down    FALSE      TRUE       FALSE   275
+4    mc K119ub_Invariant     TRUE     FALSE       FALSE 14422
+5    mc K119ub_Invariant     TRUE     FALSE        TRUE  2420
+6    mc K119ub_Invariant     TRUE      TRUE       FALSE  2243
+7    mc        K119ub_Up     TRUE     FALSE       FALSE 10213
+8    mc        K119ub_Up     TRUE     FALSE        TRUE  1291
+9    mc        K119ub_Up     TRUE      TRUE       FALSE  4967
+10 modc      K119ub_Down    FALSE     FALSE       FALSE  3883
+11 modc      K119ub_Down    FALSE     FALSE        TRUE   848
+12 modc      K119ub_Down    FALSE      TRUE       FALSE   210
+13 modc K119ub_Invariant     TRUE     FALSE       FALSE 14614
+14 modc K119ub_Invariant     TRUE     FALSE        TRUE  2252
+15 modc K119ub_Invariant     TRUE      TRUE       FALSE  2219
+16 modc        K119ub_Up     TRUE     FALSE       FALSE 10110
+17 modc        K119ub_Up     TRUE     FALSE        TRUE   895
+18 modc        K119ub_Up     TRUE      TRUE       FALSE  5466
+  mark omit alpha   up     n down reference reference_n     odds
+1 modc none  0.05 5466 16471  895      2219       19085 3.775151
+  mark omit alpha   up     n down reference reference_n     odds  m         se
+1 modc none  0.05 5466 16471  895      2219       19085 3.775151 19 0.05314010
+2   mc none  0.05 4967 16471 1291      2243       19085 3.241975 19 0.04147475
+        half    lower    upper
+1 0.11164320 3.376357 4.221049
+2 0.08713523 2.971442 3.537138
+    long clean_v2 isolated defined   use     n
+1  FALSE    FALSE    FALSE   FALSE FALSE     3
+2  FALSE    FALSE    FALSE    TRUE FALSE   203
+3  FALSE    FALSE     TRUE   FALSE FALSE    16
+4  FALSE    FALSE     TRUE    TRUE FALSE   750
+5  FALSE     TRUE    FALSE   FALSE FALSE     8
+6  FALSE     TRUE    FALSE    TRUE FALSE  3150
+7  FALSE     TRUE     TRUE   FALSE FALSE    51
+8  FALSE     TRUE     TRUE    TRUE FALSE 11169
+9   TRUE    FALSE    FALSE    TRUE FALSE   185
+10  TRUE    FALSE     TRUE    TRUE FALSE   587
+11  TRUE     TRUE    FALSE    TRUE FALSE   816
+12  TRUE     TRUE     TRUE    TRUE  TRUE  3171
+                gene_id          name chrom    start      end long clean_v2
+1 ENSMUSG00000025907.14        Rb1cc1  chr1  6206196  6276648 TRUE     TRUE
+2 ENSMUSG00000033740.17          St18  chr1  6487230  6860940 TRUE     TRUE
+3 ENSMUSG00000051285.17        Pcmtd1  chr1  7088919  7173628 TRUE     TRUE
+4 ENSMUSG00000025915.14          Sgk3  chr1  9798106  9900845 TRUE     TRUE
+5 ENSMUSG00000048960.13         Prex2  chr1 10993464 11303681 TRUE     TRUE
+6 ENSMUSG00000057715.13 A830018L16Rik  chr1 11414104 11975901 TRUE     TRUE
+  isolated defined  use           M           H            T       amount
+1     TRUE    TRUE TRUE  4.10173433 -3.33835129  0.754631257  0.605267065
+2     TRUE    TRUE TRUE  3.79854706 -1.76226959  2.019139801  1.678409925
+3     TRUE    TRUE TRUE  6.21478821 -4.89480106  1.255679690  0.962573598
+4     TRUE    TRUE TRUE -0.12343041 -0.33475860 -0.493154580 -0.421144444
+5     TRUE    TRUE TRUE -0.14591485  0.28144367  0.142358766  0.122956238
+6     TRUE    TRUE TRUE -0.05635218  0.06381968  0.007386142  0.006587495
+  composition
+1  3.49646727
+2  2.12013714
+3  5.25221461
+4  0.29771403
+5 -0.26887109
+6 -0.06293968
+     n        M         H           T      amount composition      untyped
+1 3171 1.158564 -1.147878 0.009240183 -0.04704445    1.205608 -0.001445257
+Saved calls, denominators and classified contributions in 97_meeting/tables 
+Rscript 97_meeting/section_97mt07_fixed_developmental_sites.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        query      target     n hit_peaks pairs archived_mean prefix_expected
+1      Dev_up GenoLate_up 12224      4550  4559       430.777        430.7057
+2      Dev_dn GenoLate_dn 12969       968  1003       117.844        117.6192
+3 GenoLate_up      Dev_up 16412      4257  4559       375.211        374.9840
+4 GenoLate_dn      Dev_dn  5002       948  1003       146.957        147.0060
+  legal_expected reversed
+1      2736.8756    FALSE
+2      3279.3387     TRUE
+3      6433.8039     TRUE
+4       844.1585    FALSE
+     variant       query      target pairs legal_expected reversed
+1 adult_full      Dev_up GenoLate_up  4559      2736.8996    FALSE
+2 adult_full      Dev_dn GenoLate_dn  1003      3279.3974     TRUE
+3 adult_full GenoLate_up      Dev_up  4559      6433.8877     TRUE
+4 adult_full GenoLate_dn      Dev_dn  1003       844.1928    FALSE
+5 ub_reports      Dev_up GenoLate_up  4559      2736.6677    FALSE
+6 ub_reports      Dev_dn GenoLate_dn  1003      3279.3243     TRUE
+7 ub_reports GenoLate_up      Dev_up  4559      6434.2848     TRUE
+8 ub_reports GenoLate_dn      Dev_dn  1003       844.2237    FALSE
+   region eligible developmental_loss adult_loss     n
+1    full    FALSE              FALSE      FALSE     7
+2    full    FALSE               TRUE      FALSE     6
+3    full     TRUE              FALSE      FALSE 21748
+4    full     TRUE              FALSE       TRUE  5559
+5    full     TRUE               TRUE      FALSE  8885
+6    full     TRUE               TRUE       TRUE  4078
+7  summit    FALSE              FALSE      FALSE     8
+8  summit    FALSE               TRUE      FALSE    37
+9  summit     TRUE              FALSE      FALSE 24997
+10 summit     TRUE              FALSE       TRUE  2286
+11 summit     TRUE               TRUE      FALSE 11863
+12 summit     TRUE               TRUE       TRUE  1057
+  dev_id region chrom     start       end width Conc_early Conc_late      Fold
+1  14299   full  chr4 124036009 124036222   213   4.422777 2.0144709 -1.637643
+2  15791   full chr17  59366928  59367101   173   3.118712 0.1625985 -1.680901
+3  16458   full  chr4   6007464   6007631   167   3.689456 1.2991881 -1.556599
+4  17747   full chr19  59707564  59707754   190   3.560457 1.2753928 -1.428738
+5  19888   full chr14 115508026 115508252   226   3.774242 2.0828313 -1.202239
+6  20036   full  chr4 111502630 111502907   277   3.096497 1.0237632 -1.298004
+           FDR group    state method eligible coefficient  p  q
+1 0.0003700273    dn me3_only   none    FALSE          NA NA NA
+2 0.0009147487    dn  neither   none    FALSE          NA NA NA
+3 0.0012857911    dn  neither   none    FALSE          NA NA NA
+4 0.0024945970    dn me3_only   none    FALSE          NA NA NA
+5 0.0065026755    dn me3_only   none    FALSE          NA NA NA
+6 0.0069396528    dn me3_only   none    FALSE          NA NA NA
+  developmental_loss adult_loss tested_width
+1               TRUE      FALSE          213
+2               TRUE      FALSE          173
+3               TRUE      FALSE          167
+4               TRUE      FALSE          190
+5               TRUE      FALSE          226
+6               TRUE      FALSE          277
+# A tibble: 4 × 9
+  region scope      hit     n others other_n   pct other_pct excess
+  <chr>  <chr>    <int> <int>  <int>   <int> <dbl>     <dbl>  <dbl>
+1 full   all       4078 12963   5559   27307 31.5      20.4  11.1  
+2 summit all       1057 12920   2286   27283  8.18      8.38 -0.198
+3 full   me3_only  2340  5759   2559    5850 40.6      43.7  -3.11 
+4 summit me3_only   679  5744   1132    5845 11.8      19.4  -7.55 
+  tested_width     n
+1          401 40248
+Saved pair and fixed-site populations separately in 97_meeting/tables 
+Rscript 97_meeting/section_97mt08_pool_and_endpoint_decisions.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                       (Intercept) male gt
+evoC-Bap1-P12-ctrl-F-1           1    0  0
+evoC-Bap1-P12-ctrl-F-2           1    0  0
+evoC-Bap1-P12-ctrl-M-1           1    1  0
+evoC-Bap1-P12-ctrl-M-2           1    1  0
+evoC-Bap1-P12-mut-F-1            1    0  1
+evoC-Bap1-P12-mut-F-2            1    0  1
+evoC-Bap1-P12-mut-M-1            1    1  1
+evoC-Bap1-P12-mut-M-2            1    1  1
+attr(,"assign")
+[1] 0 1 2
+                    (Intercept) male factor(batch)2 gt
+evoC-Bap1-ctrl-F              1    0              0  0
+evoC-Bap1-ctrl-F-B2           1    0              1  0
+evoC-Bap1-ctrl-M              1    1              0  0
+evoC-Bap1-ctrl-M-B2           1    1              1  0
+evoC-Bap1-mut-F               1    0              0  1
+evoC-Bap1-mut-F-B2            1    0              1  1
+evoC-Bap1-mut-M               1    1              0  1
+evoC-Bap1-mut-M-B2            1    1              1  1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$`factor(batch)`
+[1] "contr.treatment"
+
+    name chrom     start       end       mc_q     auto_q         q
+1  Ddx59  chr1 136415270 136440157 0.05059851 0.04973606 0.3137775
+2  Tyrp1  chr4  80834122  80851718 0.05020205 0.04935000 0.3237978
+3   Hes5  chr4 154960922 154962370 0.05021219 0.04935970 0.1183281
+4 Cfap69  chr5   5579277   5664238 0.05026431 0.04941016 0.3330142
+5 Il17ra  chr6 120463246 120487558 0.05047437 0.04961482 0.3152011
+6   Oca2  chr7  56239759  56536517 0.05074530 0.04987878 0.4557133
+  released binomial called     n
+1    FALSE    FALSE  FALSE 15124
+2    FALSE     TRUE  FALSE    23
+3     TRUE     TRUE  FALSE  3773
+4     TRUE     TRUE   TRUE  1178
+  genes released autosomal edgeR edgeR_loss retained paired_only      drop
+1 20098     4951      4974  1178       1073     1178           0 0.7631685
+  drop_from_release pools
+1         0.7620683     4
+# A tibble: 3 × 5
+  Annotation       width before after extra
+  <chr>            <int>  <int> <int> <int>
+1 K119ub_Down        401    227   227     0
+2 K119ub_Invariant   401  29120 29141    21
+3 K119ub_Up          401   2214  2215     1
+  chrom zero_based_start exclusive_end       Annotation min_depth_corrected
+1  chr1          9699738       9700139        K119ub_Up                   9
+2  chr1        136541327     136541728 K119ub_Invariant                  19
+3  chr1        156931066     156931467 K119ub_Invariant                   9
+4  chr1        172284635     172285036 K119ub_Invariant                   6
+5  chr1        174921466     174921867 K119ub_Invariant                   3
+6 chr12          4874018       4874419 K119ub_Invariant                   5
+  row_id chrom zero_based_start exclusive_end mark original_call call
+1   5113  chr2         94530362      94532251   mc             1    0
+2   5113  chr2         94530362      94532251 modc             1    0
+  original_pp   effect original_q          q
+1    6.663986 5.716319 0.02186067 0.05087683
+2    7.973549 6.011265 0.01850373 0.06694986
+  archived      gene_type     n
+1    FALSE protein_coding   484
+2     TRUE protein_coding 20109
+  name original_joint new_joint
+1 Jpt1           TRUE     FALSE
+  genes within equivalent genome_tested
+1  5559   3627        179         20109
+Saved the family, coordinate and equivalence decisions in 97_meeting/tables 
+[1] output   page     original fresh    match   
+<0 rows> (or 0-length row.names)
+41 files, 56 comparisons from a fresh destination
+	Command being timed: "Rscript verification/external/replay_97mt.R"
+	User time (seconds): 44.98
+	System time (seconds): 4.00
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1038384
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1892392
+	Voluntary context switches: 2215
+	Involuntary context switches: 167
+	Swaps: 0
+	File system inputs: 64
+	File system outputs: 42824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 03:36:24 UTC 2026

@@ -1,0 +1,40 @@
+Tue Dec 29 02:32:36 UTC 2026
+Rscript 97_chromatin_discussion/section_97c04_domain_references.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  start_rule         density decile n_me3 n_quiet    ros_me3   ros_quiet
+1   original         per_bin      4   157    2748 -0.5091141 -0.22015670
+2   original         per_bin      5  1126    1778 -0.4097369 -0.09750571
+3   original         per_bin      6  2402     502 -0.3089115  0.06983451
+4   original         per_bin      7  2817      88 -0.1898076  0.12157995
+5   original per_readable_bp      4   382    2523 -0.4583234 -0.22391442
+6   original per_readable_bp      5  1239    1665 -0.3987289 -0.09495854
+  domain_minus_quiet
+1         -0.2889574
+2         -0.3122312
+3         -0.3787460
+4         -0.3113875
+5         -0.2344090
+6         -0.3037703
+# A tibble: 2 × 6
+  start_rule     n min_log2 max_log2 min_percent max_percent
+  <chr>      <int>    <dbl>    <dbl>       <dbl>       <dbl>
+1 original      14   -0.407   -0.280       -24.6       -17.6
+2 workbook      14   -0.407   -0.280       -24.6       -17.6
+  chrom   start     end        T localq_bins_local250 m_2023-09-27 c_2023-09-27
+1  chr1 4488208 4502154 221.3165                 4123          293          673
+  off_local250_2023-09-27
+1              -0.6233057
+  start_rule       date release min_abundance     n control observed expected
+1   original 2023-09-27   local            10 14303 2263441  1356513  1211206
+2   original 2024-01-03   local            10 14303 1758660  1308088  1229627
+3   original 2024-07-25   local            10 14303 3536458  4086764  3814458
+4   original 2025-05-14   local            10 14303 2600438  2109590  1993945
+  domain_vs_local
+1      0.16345822
+2      0.08923927
+3      0.09948086
+4      0.08133702
+Saved membership, denominators and contrasts in 97_chromatin_discussion/tables 
+Tue Dec 29 02:32:37 UTC 2026
+status=0

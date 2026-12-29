@@ -1,0 +1,15 @@
+source("verification/contacts/synthesis_contact_checks.R")
+files <- c("loops_by_library.tsv","short_loops.tsv","loop_differences.tsv")
+keys <- list(c("selection","panel","scheme","sample"), c("selection","panel","scheme","metric","comparison"),
+             c("selection","scheme","ref","metric","comparison"))
+tests <- lapply(seq_along(files), function(i) contact_review(files[i], keys[[i]]))
+old <- fread(file.path(output,"short_candidates.tsv.gz"))
+new <- fread(file.path(output,"loop_bed/short_candidates.tsv.gz"))
+changed <- fread(file.path(output,"loop_pixel_changes.tsv.gz"))
+known <- c("selection","panel","chrom","left","right")
+restored <- rbind(old[!changed[change == "removed"], on = known],
+                  changed[change == "added", !"change"], use.names = TRUE)
+tests$coordinates <- check_columns(restored,new,"corrected membership from differences",known)
+effects <- fread(file.path(output,"loop_coordinate_effects.tsv"))
+stopifnot(all(is.finite(effects$difference)),all(is.finite(effects$pct_difference)))
+write_comparisons(tests,"39j34.tsv")

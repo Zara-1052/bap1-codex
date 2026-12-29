@@ -1,0 +1,64 @@
+Mon Dec 28 23:35:27 UTC 2026
+ Rscript 65_gst_genes/section_65gg18b_score_ties.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+[1] "2.3.5"
+  step deviance       change
+1    1 13420.79 6.552668e+03
+2    2 13400.29 2.049774e+01
+3    3 13400.24 5.120272e-02
+4    4 13400.24 4.071044e-07
+5    5 13400.24 1.818989e-12
+         gene  case       score
+11932    Mycn  TRUE -1.64109407
+11933    Hes1 FALSE -1.93876104
+11934    Six1 FALSE -2.31937548
+11935    Osr1 FALSE -2.17191332
+11936 Cfap221 FALSE -1.17007000
+11937 Tmem41a FALSE -0.04803079
+    row    gene positive    original      common row_of_first
+1  6216   Actn1    FALSE -0.04803079 -0.04803079         6216
+2  6889    Pdp2     TRUE -0.04803079 -0.04803079         6216
+3 10148  Pmepa1    FALSE -0.04803079 -0.04803079         6216
+4 11937 Tmem41a    FALSE -0.04803079 -0.04803079         6216
+                                                                    model     n
+baseline_hmc                                                 baseline_hmc 18402
+baseline_K119ub                                           baseline_K119ub 18402
+both                                                                 both 18402
+baseline_K119ub_and_ATAC_and_density baseline_K119ub_and_ATAC_and_density 11937
+baseline_hmc_and_ATAC                               baseline_hmc_and_ATAC 11937
+baseline_K119ub_only                                 baseline_K119ub_only 11937
+full                                                                 full 11937
+                                     n_positive       AUC
+baseline_hmc                              10909 0.7617389
+baseline_K119ub                           10909 0.5728339
+both                                      10909 0.7900283
+baseline_K119ub_and_ATAC_and_density       6192 0.6964466
+baseline_hmc_and_ATAC                      6192 0.7930602
+baseline_K119ub_only                       6192 0.6581118
+full                                       6192 0.8607973
+                                                                                                                                                                  standardized_coefficients
+baseline_hmc                                                                                                                                                                 wt_hmc=1.06997
+baseline_K119ub                                                                                                                                                    gb_ctrl_signal=-0.335413
+both                                                                                                                                                wt_hmc=1.16794,gb_ctrl_signal=-0.596989
+baseline_K119ub_and_ATAC_and_density                                                                                             k119ub=-0.931687,atac_count=0.440346,cpg_density=0.0330099
+baseline_hmc_and_ATAC                                                                                                                              baseline_hmc=1.3187,atac_count=-0.196208
+baseline_K119ub_only                                                                                                                                                       k119ub=-0.754093
+full                                 k119ub=-1.04902,atac_count=-0.104614,cpg_density=0.0819866,baseline_mc=0.106819,baseline_hmc=1.25053,log_gene_length=-0.242061,log_expression=0.749133
+                                      native_R corrected_AUC affected_genes
+baseline_hmc                         0.7617389     0.7617389              0
+baseline_K119ub                      0.5728339     0.5728339              0
+both                                 0.7900283     0.7900283              0
+baseline_K119ub_and_ATAC_and_density 0.6964466     0.6964466              0
+baseline_hmc_and_ATAC                0.7930601     0.7930602              4
+baseline_K119ub_only                 0.6581118     0.6581118              0
+full                                 0.8607973     0.8607973              0
+                                     distinct_predictors different_scores
+baseline_hmc                                         735              735
+baseline_K119ub                                    18297            18297
+both                                               18402            18402
+baseline_K119ub_and_ATAC_and_density               11937            11937
+baseline_hmc_and_ATAC                               4410             4411
+baseline_K119ub_only                               11881            11881
+full                                               11937            11937
+Saved the historical rank calculations and their tied-score counterparts in 65_gst_genes/tables 
+Mon Dec 28 23:35:31 UTC 2026

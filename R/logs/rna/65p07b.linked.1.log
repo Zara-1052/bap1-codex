@@ -1,0 +1,47 @@
+Sun Dec 27 17:50:23 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p07b_pool_coupling.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     gene          dm           dh
+1  Lypla1  0.03624407  1.162512990
+2 Gm37988 -0.01553006  0.816992145
+3   Tcea1  0.76214744 -0.003938847
+4 Atp6v1h  0.27380088 -1.288586673
+5   Oprk1 -1.62961954  0.470972179
+6  Rb1cc1 -1.24395205  0.441716308
+Control female, B2 minus B1, Spearman rho -0.3766735 
+                         contrast     kind n_genes spearman_dmC_dhmC
+1          within ctrl F: B2 - B1     null   18589        -0.3766735
+2          within ctrl M: B2 - B1     null   18589        -0.3528639
+3     within ctrl batch-B1: M - F     null   18589        -0.3458205
+4     within ctrl batch-B2: M - F     null   18589        -0.3406402
+5           within mut F: B2 - B1     null   18589        -0.3561416
+6           within mut M: B2 - B1     null   18589        -0.3212185
+7      within mut batch-B1: M - F     null   18589        -0.3497765
+8      within mut batch-B2: M - F     null   18589        -0.3461075
+9     genotype pair F: mut - ctrl genotype   18589        -0.6171671
+10    genotype pair M: mut - ctrl genotype   18589        -0.5738303
+11 genotype pair F-B2: mut - ctrl genotype   18589        -0.5949448
+12 genotype pair M-B2: mut - ctrl genotype   18589        -0.5788062
+   imbalance_pp
+1     13.906073
+2     12.093173
+3      9.430308
+4      8.574964
+5     -7.192426
+6     -7.881005
+7     -7.757276
+8     -8.354403
+9     33.605896
+10    32.944214
+11    26.795417
+12    25.439776
+# A tibble: 3 × 5
+  kind                          n_contrasts minimum median maximum
+  <chr>                               <int>   <dbl>  <dbl>   <dbl>
+1 genotype, matched sex x batch           4  -0.617 -0.587  -0.574
+2 genotype, unmatched                    12  -0.621 -0.592  -0.553
+3 within genotype                        12  -0.384 -0.351  -0.321
+Saved the original 12 contrasts and all 28 pool pairs in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:26 UTC 2026

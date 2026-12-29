@@ -1,0 +1,125 @@
+Mon Dec 28 23:20:57 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25o_uncertainty.R
+88594f250dfd7129805077aa08301a5b09d56dead706d5100c406ba3cfa689bd  25_assays/section_25o_uncertainty.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    geometry               name       date genotype  domain    quiet         L
+      <char>             <char>     <char>   <char>   <num>    <num>     <num>
+ 1:  primary H2AK119ubLateCtrl1 2023-09-27     ctrl 2105662 14097884 -2.743133
+ 2:  primary  H2AK119ubLateMut1 2023-09-27      mut 1269255  8288387 -2.707109
+ 3:  primary H2AK119ubLateCtrl2 2024-01-03     ctrl 1663032  8789279 -2.401929
+ 4:  primary  H2AK119ubLateMut2 2024-01-03      mut 1224424  6660823 -2.443597
+ 5:  primary H2AK119ubLateCtrl3 2024-07-25     ctrl 1596659  8374317 -2.390915
+ 6:  primary H2AK119ubLateCtrl4 2024-07-25     ctrl 1704839  7678904 -2.171265
+ 7:  primary  H2AK119ubLateMut3 2024-07-25      mut 2106126  9883897 -2.230488
+ 8:  primary  H2AK119ubLateMut4 2024-07-25      mut 1693528  8369269 -2.305070
+ 9:  primary H2AK119ubLateCtrl5 2025-05-14     ctrl 1217201  7098374 -2.543921
+10:  primary H2AK119ubLateCtrl6 2025-05-14     ctrl 1208669  6059085 -2.325681
+11:  primary  H2AK119ubLateMut5 2025-05-14      mut 1069560  5925469 -2.469912
+12:  primary  H2AK119ubLateMut6 2025-05-14      mut  899619  4814045 -2.419864
+         date n_ctrl n_mut  difference
+       <char>  <int> <int>       <num>
+1: 2023-09-27      1     1  0.03602344
+2: 2024-01-03      1     1 -0.04166832
+3: 2024-07-25      2     2  0.01331110
+4: 2025-05-14      2     2 -0.01008681
+
+	One Sample t-test
+
+data:  small$difference
+t = -0.036429, df = 3, p-value = 0.9732
+alternative hypothesis: true mean is not equal to 0
+95 percent confidence interval:
+ -0.05347114  0.05226084
+sample estimates:
+    mean of x 
+-0.0006051482 
+
+                                                    Estimate Std. Error
+(Intercept)                                    -2.7251881169 0.06693719
+factor(date)2024-01-03                          0.3023580865 0.08764136
+factor(date)2024-07-25                          0.4506865873 0.07589964
+factor(date)2025-05-14                          0.2852767864 0.07589964
+factor(genotype, levels = c("ctrl", "mut"))mut  0.0001339499 0.05059976
+                                                     t value     Pr(>|t|)
+(Intercept)                                    -40.712613299 1.405976e-09
+factor(date)2024-01-03                           3.449947441 1.069208e-02
+factor(date)2024-07-25                           5.937927521 5.770173e-04
+factor(date)2025-05-14                           3.758605046 7.087815e-03
+factor(genotype, levels = c("ctrl", "mut"))mut   0.002647243 9.979617e-01
+                                     source
+                                     <char>
+1:      primary library_shares (n_* counts)
+2:      primary library_shares (n_* counts)
+3:      primary library_shares (n_* counts)
+4:      primary library_shares (n_* counts)
+5: blind verify library_shares (n_* counts)
+6: blind verify library_shares (n_* counts)
+7: blind verify library_shares (n_* counts)
+8: blind verify library_shares (n_* counts)
+                                    model           est          lo         hi
+                                   <char>         <num>       <num>      <num>
+1:                           date-level t -6.051482e-04 -0.05347114 0.05226084
+2:                            library OLS  1.339499e-04 -0.11951548 0.11978338
+3:                         pure-error GLS  1.339499e-04 -0.18258344 0.18285134
+4: pure-error GLS (genotype-specific var)  1.339499e-04 -0.24750984 0.24777774
+5:                           date-level t -6.865790e-04 -0.05387069 0.05249753
+6:                            library OLS  9.888934e-05 -0.11966459 0.11986237
+7:                         pure-error GLS  9.888934e-05 -0.18275717 0.18295495
+8: pure-error GLS (genotype-specific var)  9.888934e-05 -0.24761793 0.24781571
+         df
+      <num>
+1: 3.000000
+2: 7.000000
+3: 4.000000
+4: 2.334207
+5: 3.000000
+6: 7.000000
+7: 4.000000
+8: 2.335591
+Saved model inputs, intervals and small-sample diagnostics in 92_provenance/tables/overlay/assays/uncertainty 
+	Command being timed: "Rscript 25_assays/section_25o_uncertainty.R"
+	User time (seconds): 0.76
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 85384
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 26095
+	Voluntary context switches: 29
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:20:58 UTC 2026

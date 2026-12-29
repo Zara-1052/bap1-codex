@@ -1,0 +1,63 @@
+Tue Dec 29 04:39:48 UTC 2026
+Rscript 25_assays/section_25v8_class_means.R
+            pair       ctrl        mut  expected   e_ctrl stable       raw
+          <char>      <num>      <num>     <num>    <num> <lgcl>     <num>
+1: 2023-08-15_p1 0.02528647 0.02991247 0.0110858 2.280978   TRUE 0.2423814
+2: 2023-08-15_p2 0.02119477 0.03015176 0.0110858 1.911885   TRUE 0.5085339
+3: 2024-12-06_p3 0.02197746 0.03061700 0.0110858 1.982488   TRUE 0.4783080
+4: 2024-12-06_p4 0.02390196 0.03076951 0.0110858 2.156088   TRUE 0.3643722
+         adj
+       <num>
+1: 0.3058558
+2: 0.4966587
+3: 0.6485146
+4: 0.4826460
+                        assay            quantity pairs n_adjusted    raw_mean
+                       <char>              <char> <int>      <int>       <num>
+ 1:             H2AK119ub_P12      ub_other__none     4          1  0.10948242
+ 2:             H2AK119ub_P12        active__none     4          2  0.12731362
+ 3: H2AK119ub_adult_reference        active__none     6          4  0.21843104
+ 4: H2AK119ub_adult_reference      me3_only__none     6          4 -0.25488961
+ 5:              H3K27me3_P12      ub_other__none     4          0  0.19828562
+ 6:              H3K27me3_P12        ub_other__up     4          0  0.46095650
+ 7:              H3K27me3_P12        active__none     4          0  0.25399560
+ 8:              H3K27me3_P12          active__up     4          0  0.47223132
+ 9:            H3K27me3_adult      ub_other__none     4          3  0.19537010
+10:            H3K27me3_adult        ub_other__up     4          1  0.90451223
+11:            H3K27me3_adult        active__none     4          0  0.47652172
+12:            H3K27me3_adult          active__up     4          0  1.13549530
+13:            H3K27me3_adult        active__down     4          0 -0.01643717
+14:            H3K27me3_adult   active__invariant     4          0  0.32061920
+15:              RING1B_adult      ub_other__none     4          0  0.10747732
+16:              RING1B_adult        ub_other__up     4          3  0.27280037
+17:              RING1B_adult      ub_other__down     4          3 -0.20632503
+18:              RING1B_adult ub_other__invariant     4          0  0.03030349
+19:              RING1B_adult      me3_only__none     4          0 -0.05744533
+    raw_supported adjusted_mean
+            <num>         <num>
+ 1:   0.076600362    0.07840893
+ 2:   0.009707699   -0.13865146
+ 3:   0.188386870    0.12743998
+ 4:  -0.291298053   -1.16260136
+ 5:            NA            NA
+ 6:            NA            NA
+ 7:            NA            NA
+ 8:            NA            NA
+ 9:   0.182593746    0.46819719
+10:   0.889732998    1.68269263
+11:            NA            NA
+12:            NA            NA
+13:            NA            NA
+14:            NA            NA
+15:            NA            NA
+16:   0.322183992    0.95761725
+17:  -0.233356884   -0.44055674
+18:            NA            NA
+19:            NA            NA
+    cohort comparisons counts  largest_raw largest_adjusted sign_changes
+    <char>       <int>  <int>        <num>            <num>        <int>
+1:     all          70      0 0.0001128513     0.0001855328            0
+2: primary          70      0 0.0001174596     0.0001855328            0
+Saved all reported assay means in 25_assays/tables/revisions/class_means 
+Tue Dec 29 04:39:48 UTC 2026
+status=0

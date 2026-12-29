@@ -1,0 +1,110 @@
+Sat Dec 26 09:50:26 UTC 2026
+Rscript 11_workbooks/section_11a_releases.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+11_workbooks/tables/gencode_vM10_gene_annotation.tsv   48440 rows
+      gene_symbol  baseMean log2FoldChange      lfcSE        stat     pvalue
+3162         Tet2 1235.5081    0.052794050 0.07827029  0.67450949 0.49998745
+5777         Tet3 2328.1264    0.005156195 0.06859055  0.07517354 0.94007663
+9583         Tet1  842.7977    0.146072704 0.06614478  2.20837837 0.02721791
+12742        Bap1  258.5747   -0.214184320 0.09509033 -2.25243019 0.02429510
+           padj    ctrl10     ctrl2     ctrl3     ctrl4     ctrl5     ctrl6
+3162  0.7927567 1082.2803 1249.3226 1169.5863 1319.2339 1404.2997 1163.2796
+5777  0.9857399 2368.1688 2146.2122 2358.5813 2402.8902 2056.2960 2529.1882
+9583  0.1502219  755.6364  817.2701  713.0595  841.6541  917.6746  839.9131
+12742 0.1376003  346.2426  222.4661  266.6589  284.8346  248.0568  280.3210
+          ctrl9     mut10      mut2      mut3      mut4      mut5      mut6
+3162  1102.8399 1151.5866 1306.7216 1108.8348 1297.2798 1266.4913 1477.0646
+5777  2405.4624 2649.4990 2023.8543 2465.1942 2198.3021 2263.6287 2254.5765
+9583   721.4369  813.7595  865.1315  870.1055  906.5163  923.1971  928.2327
+12742  296.6468  228.4051  218.9902  267.6281  242.4244  259.8473  224.5221
+           mut9
+3162  1198.2923
+5777  2471.9158
+9583   885.5800
+12742  233.0013
+Candidate labels absent from adult release
+[1] "Dnmt1"   "Dnmt3a"  "Dnmt3b"  "Dnmt3l"  "Cbln1"   "Atoh1"   "Neurod1"
+[8] "Gfap"    "Pcp2"   
+11_workbooks/tables/adult_genes.tsv   16572 rows
+11_workbooks/tables/p12_tads_genes.tsv   15220 rows
+11_workbooks/tables/p12_early_modality_genes.tsv   15704 rows
+11_workbooks/tables/young_vs_adult_ctrl_genes.tsv   20286 rows
+                    n_features n_direction_eligible n_matching_direction
+adult                    16572                 5633                 5633
+p12_tads                 15220                 4892                 4892
+p12_early_modality       15704                 5063                 5063
+young_vs_adult_ctrl      20286                15031                15029
+11_workbooks/tables/workbook_audit.tsv   4 rows
+11_workbooks/tables/workbook_candidates.tsv   224 rows
+11_workbooks/tables/workbook_candidate_sample_counts.tsv   2184 rows
+$tads_only
+[1] "mut_3"
+
+$alternate_only
+[1] "mut_6"
+
+  sample n_nonzero_both median_ratio_earlymod_vs_tads min_ratio max_ratio
+1 ctrl_1          15218                      1.015978  1.015978  1.015978
+2 ctrl_2          15218                      1.019089  1.019089  1.019089
+3 ctrl_4          15215                      1.018541  1.018541  1.018541
+4 ctrl_5          15220                      1.019665  1.019665  1.019665
+5 ctrl_8          15219                      1.016601  1.016601  1.016601
+6  mut_1          15218                      1.019428  1.019428  1.019428
+7  mut_2          15219                      1.018878  1.018878  1.018878
+8  mut_5          15218                      1.018852  1.018852  1.018852
+9  mut_8          15217                      1.019313  1.019313  1.019313
+  cor_raw zero_pattern_identical
+1       1                   TRUE
+2       1                   TRUE
+3       1                   TRUE
+4       1                   TRUE
+5       1                   TRUE
+6       1                   TRUE
+7       1                   TRUE
+8       1                   TRUE
+9       1                   TRUE
+11_workbooks/tables/p12_shared_library_audit.tsv   9 rows
+11_workbooks/tables/p12_workbook_gene_comparison.tsv   15220 rows
+11_workbooks/tables/adult_inferred_integer_counts.tsv   16572 rows
+11_workbooks/tables/p12_tads_inferred_integer_counts.tsv   15220 rows
+11_workbooks/tables/p12_early_modality_inferred_integer_counts.tsv   15704 rows
+11_workbooks/tables/young_vs_adult_ctrl_inferred_integer_counts.tsv   20286 rows
+11_workbooks/tables/workbook_inferred_size_factors.tsv   46 rows
+             comparison shared_genes shared_samples n_values n_identical
+1        early_versions        15220              9   136980      136980
+2     young_tads_vs_age        15220              5    76100       76100
+3 young_earlymod_vs_age        15704              5    78520       78520
+4 adult_genotype_vs_age        16555              7   115885      115878
+  max_abs_difference
+1                  0
+2                  0
+3                  0
+4                473
+11_workbooks/tables/workbook_inferred_integer_overlap.tsv   4 rows
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] readxl_1.4.5
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.4.2   magrittr_2.0.4   cli_3.6.5        tools_4.4.2     
+ [5] pillar_1.11.1    glue_1.8.0       tibble_3.3.0     cellranger_1.1.0
+ [9] vctrs_0.6.5      lifecycle_1.0.4  pkgconfig_2.0.3  rlang_1.1.6     
+Sat Dec 26 09:50:35 UTC 2026

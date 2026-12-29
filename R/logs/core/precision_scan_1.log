@@ -1,0 +1,36 @@
+Sat Dec 26 14:54:59 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/core/number_formats.py
+7d8396ab160fc5070fdc16cfb07d71d56069d96e386aa2453e8015380061247f  verification/core/number_formats.py
+Scanned 7671 files, 3229159718 bytes, 26 columns with exponent from -308 to -324 or read failures
+Counter({'mc_p': 6, 'hmc_p': 4, 'abs_tol': 2, 'p_fixed': 1, 'q_fixed': 1, 'p_scaled': 1, 'q_scaled': 1, 'P7_diff2_vs_GCP_FDR': 1, 'PValue': 1, 'FDR': 1, 'read failure': 1, 'label_p': 1, 'label_q': 1, 'max_abs': 1, 'actual': 1, 'expected': 1, 'bytes': 1})
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/core/number_formats.py", line 54, in <module>
+    assert all(row[1]!="read failure" for row in rows)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B verification/core/number_formats.py"
+	User time (seconds): 55.16
+	System time (seconds): 1.95
+	Percent of CPU this job got: 180%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 47804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 50739
+	Voluntary context switches: 85436
+	Involuntary context switches: 131
+	Swaps: 0
+	File system inputs: 2422680
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 14:55:31 UTC 2026

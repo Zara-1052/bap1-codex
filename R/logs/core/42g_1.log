@@ -1,0 +1,67 @@
+Sat Dec 26 11:28:58 UTC 2026
+Rscript 42_lineage/section_42g_distance_sensitivity.R
+0fdfa0e7293914904f034cf9818214b8b73a5a6958360951900669a49e881a2f  42_lineage/section_42g_distance_sensitivity.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  primary strict      n
+1   FALSE  FALSE  74482
+2    TRUE  FALSE   7608
+3    TRUE   TRUE 175962
+# A tibble: 13 × 4
+   first          second         delta_primary delta_strict
+   <chr>          <chr>                  <dbl>        <dbl>
+ 1 GC_mature_P63  GC_mature_P14         0.0402       0.0347
+ 2 GC_mature_P14  GC_diff_P14          -0.135       -0.130 
+ 3 GC_mature_P63  GC_diff_P14          -0.0947      -0.0953
+ 4 GC_mature_P63  GCP_postnatal        -0.522       -0.517 
+ 5 GC_mature_P4P7 GCP_postnatal        -0.128       -0.118 
+ 6 GC_diff_P4P7   GCP_postnatal        -0.0692      -0.0660
+ 7 GC_mature_P4P7 GC_diff_P4P7         -0.0583      -0.0520
+ 8 GC_mature_P14  GC_mature_P4P7       -0.435       -0.434 
+ 9 GC_mature_P63  GC_mature_P4P7       -0.394       -0.399 
+10 GC_diff_P14    GC_diff_P4P7         -0.358       -0.356 
+11 GC_mature_P14  GCP_postnatal        -0.562       -0.552 
+12 GC_diff_P14    GCP_postnatal        -0.427       -0.422 
+13 GC_mature_P63  GC_diff_P4P7         -0.453       -0.451 
+# A tibble: 3 × 3
+  sign_change interval_change     n
+  <lgl>       <lgl>           <int>
+1 FALSE       FALSE             448
+2 FALSE       TRUE               11
+3 TRUE        FALSE               9
+     mask      train       test     n n_low n_high spatial_hmc      low
+1 primary 2025-03-10 2025-07-31 37983  3799   3799    9.408858 9.120710
+2 primary 2025-07-31 2025-03-10 35694  3570   3570    9.446259 9.418458
+3  strict 2025-03-10 2025-07-31 36310  3631   3631    9.482761 9.195750
+4  strict 2025-07-31 2025-03-10 34131  3414   3413    9.499398 9.429176
+      high test_atac
+1 9.697006 -1.558338
+2 9.474059 -1.336865
+3 9.769773 -1.559481
+4 9.569619 -1.337879
+Both TSS definitions saved in 42_lineage/tables 
+	Command being timed: "Rscript 42_lineage/section_42g_distance_sensitivity.R"
+	User time (seconds): 11.79
+	System time (seconds): 1.01
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1445644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 372452
+	Voluntary context switches: 41
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 88
+	File system outputs: 25528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 11:29:10 UTC 2026

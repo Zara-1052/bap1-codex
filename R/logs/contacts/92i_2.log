@@ -1,0 +1,83 @@
+Mon Dec 28 22:39:09 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92i_pair_influence.R
+6d4b65dd00d3560fd922aa1c0c00a35bc72059363324cd09562d2b76d1ac2260  92_provenance/section_92i_pair_influence.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                name quiet_share ctrl_adult_share log2_quiet_vs_genotype_mean
+              <char>       <num>            <num>                       <num>
+1:  H3K27me3LateMut2   0.3435480        0.3246722                  -0.1223360
+2: H3K27me3LateCtrl2   0.3069811        0.3981340                  -0.2314947
+   log2_domain_vs_genotype_mean
+                          <num>
+1:                    0.1725189
+2:                    0.2307343
+       release             contrast       omitted      value n_remaining
+        <char>               <fctr>        <char>      <num>       <int>
+1:    readable me3_only_minus_quiet 2024-07-25_p2 -0.4566319           3
+2:  historical me3_only_minus_quiet 2024-07-25_p2 -0.4566319           3
+3:    reported me3_only_minus_quiet 2024-07-25_p2 -0.4566320           3
+4: pair_export me3_only_minus_quiet 2024-07-25_p2 -0.4566300           3
+   n_negative       full  excluding percent_change    minimum    maximum
+        <int>      <num>      <num>          <num>      <num>      <num>
+1:          3 -0.2920405 -0.2371767      -18.78637 -0.3863937 -0.2371767
+2:          3 -0.2920405 -0.2371767      -18.78637 -0.3863937 -0.2371767
+3:          3 -0.2920407 -0.2371769      -18.78635 -0.3863940 -0.2371769
+4:          3 -0.2920402 -0.2371769      -18.78621 -0.3863933 -0.2371769
+           set    omitted      value n_remaining n_negative       full
+        <char>     <char>      <num>       <int>      <int>      <num>
+1:  ctrl_adult 2024-07-25 -0.4566319           2          2 -0.3196120
+2:   mut_adult 2024-07-25 -0.3276490           2          2 -0.1721800
+3:    p12_ctrl 2024-07-25 -0.4615442           2          2 -0.3351206
+4: me3late2022 2024-07-25 -0.4358745           2          2 -0.3192808
+     excluding percent_change    minimum     maximum
+         <num>          <num>      <num>       <num>
+1: -0.25110212      -21.43534 -0.3747552 -0.25110212
+2: -0.09444547      -45.14724 -0.2333069 -0.09444547
+3: -0.27190875      -18.86241 -0.3883945 -0.27190875
+4: -0.26098394      -18.25881 -0.3728756 -0.26098394
+Saved 96 pair and 12 date comparisons in 92_provenance/tables/influence 
+	Command being timed: "Rscript 92_provenance/section_92i_pair_influence.R"
+	User time (seconds): 0.28
+	System time (seconds): 0.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 77956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24576
+	Voluntary context switches: 27
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:39:09 UTC 2026

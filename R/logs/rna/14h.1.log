@@ -1,0 +1,55 @@
+Sat Dec 26 10:39:20 UTC 2026
+Rscript 14_perturbations/section_14h_specificity.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+              exclusion
+stage          Bap1 estimate missing eligible independent reference incomplete
+  adult                        21013     8313                             3828
+  adult_salmon                 23548     8246                             3842
+  p12                          22792     8456                             4673
+              exclusion
+stage          low or missing control not autosomal not protein coding
+  adult                          3058          4220               8008
+  adult_salmon                   2772          4220               5812
+  p12                            2240          4220               6059
+specificity_eligibility.tsv.gz 145320 rows
+specificity_complete_genes.tsv.gz 25015 rows
+  stage        contrast                   model n_a n_b effect_A_minus_B
+1 adult Brd4 minus Etv1         baseline_length 135 205       -0.1451286
+2 adult Brd4 minus Etv1             plus_normal 135 205       -0.1491148
+3 adult Brd4 minus Etv1        plus_specificity 135 205       -0.2198139
+4 adult Brd4 minus Etv1 plus_normal_specificity 135 205       -0.2201421
+      ci_low      ci_high         r2 design_rank n_columns     mean_A
+1 -0.2803589 -0.009898416 0.08946422          20        20 -0.2673968
+2 -0.2839162 -0.014313444 0.09156046          23        23 -0.2673968
+3 -0.3678183 -0.071809365 0.17032469          28        28 -0.2673968
+4 -0.3644999 -0.075784338 0.17330892          31        31 -0.2673968
+      mean_B
+1 -0.1050751
+2 -0.1050751
+3 -0.1050751
+4 -0.1050751
+  stage  contrast                matching initial_a initial_b used_a used_b
+1 adult exclusive               unmatched       135       205    135    205
+2 adult exclusive       length_expression       135       205    135    205
+3 adult exclusive plus_normal_specificity       135       205     92    148
+  total_common_stratum_weight mut_minus_ctrl     ci_low    ci_high       pvalue
+1                          NA     -0.1610754 -0.1972396 -0.1249111 3.538985e-05
+2                         115     -0.1604407 -0.1992107 -0.1216707 5.392651e-05
+3                          79     -0.2457828 -0.2969285 -0.1946371 2.283952e-05
+  residual_df control_mean mutant_mean
+1           6   -0.2548556  -0.4159310
+2           6   -0.2081939  -0.3686346
+3           6   -0.1493731  -0.3951559
+specificity_adjusted_gene_models_verified.tsv 156 rows
+specificity_adjusted_library_models_verified.tsv 63 rows
+specificity_adjusted_library_scores_verified.tsv 798 rows
+specificity_adjusted_gene_models_strict.tsv 156 rows
+specificity_adjusted_library_models_strict.tsv 63 rows
+specificity_adjusted_library_scores_strict.tsv 798 rows
+specificity_adjusted_gene_models_parent_id.tsv 156 rows
+specificity_adjusted_library_models_parent_id.tsv 63 rows
+specificity_adjusted_library_scores_parent_id.tsv 798 rows
+specificity_adjusted_gene_models.tsv 156 rows
+specificity_adjusted_library_models.tsv 63 rows
+specificity_adjusted_library_scores.tsv 798 rows
+Sat Dec 26 10:39:46 UTC 2026

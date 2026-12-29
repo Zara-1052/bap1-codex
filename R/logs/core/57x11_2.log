@@ -1,0 +1,85 @@
+Mon Dec 28 21:51:44 UTC 2026
+Rscript 57_alternatives/section_57x11_reversal_tests.R
+989464f36aa0025724fe2d75f1d76c069d432160f15b63f32b7e29f6b2d842a1  57_alternatives/section_57x11_reversal_tests.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     chrom     pos0    start discovery.1 discovery.2  test.plus test.minus
+427   chr1 20997899 20997500   -10.26923    12.05821  -6.666667 -26.388889
+444   chr1 21048450 21048000   -17.39927    12.24185 -36.111111  -8.270677
+529   chr1 23761162 23761000   -29.46429    16.70158 -21.818182  12.252964
+672   chr1 25204962 25204500   -11.57796    20.38462 -26.262626 -16.666667
+1058  chr1 35697698 35697500   -10.50980    11.66667 -25.630252  19.642857
+1101  chr1 35885915 35885500   -16.73213    10.65611 -15.578947  -2.380952
+1155 selected sites, mean held-out product 34.81581 squared points
+M1_22 42 passes among 60 selections
+M1_12 42 passes among 60 selections
+M2_21 42 passes among 60 selections
+M2_11 42 passes among 60 selections
+F1_12 42 passes among 60 selections
+F1_22 42 passes among 60 selections
+F2_21 41 passes among 60 selections
+F2_11 41 passes among 60 selections
+    group     test   discovery minimum_pp pair screen eligible selected
+13   gain neighbor other_three         10   M1     12    34180       63
+73   gain neighbor other_three         10   M1     22    34707       65
+133  gain neighbor other_three         10   M2     11    35666       77
+193  gain neighbor other_three         10   M2     21    36046       81
+253  gain neighbor other_three         10   F1     12    34180       67
+313  gain neighbor other_three         10   F1     22    34707       71
+373  gain neighbor other_three         10   F2     11    35666       58
+433  gain neighbor other_three         10   F2     21    36046       59
+    after_omission windows
+13              55      62
+73              56      64
+133             67      76
+193             70      80
+253             59      65
+313             60      69
+373             48      58
+433             49      59
+    group     test      discovery minimum_pp  metric      value     chr_lo
+8    gain  changes opposite_batch         10 product 43.9454442  36.278889
+33   gain  changes    other_three         10 product 32.4940582  19.999448
+53   gain neighbor opposite_batch         10 product  0.9704562 -14.667413
+78   gain   strand opposite_batch         10 product 40.9747009  36.313696
+103  gain   strand    other_three         10 product 38.3448313  22.547101
+123  loss  changes opposite_batch         10 product 58.6552935  41.014752
+143  loss  changes    other_three         10 product 42.7642417  21.715856
+178  loss   strand opposite_batch         10 product 17.5404864   4.052912
+198  loss   strand    other_three         10 product 17.2295043  -5.183463
+      chr_hi  omit_min omit_max        M1       M2        F1         F2
+8   51.61200 40.805171 48.11799  43.72099 31.42782 47.266706  53.366265
+33  44.98867 30.682274 34.72671  37.92941 32.44726 33.803456  25.796106
+53  16.60833 -6.051728 12.41509 -33.36344 22.03701  1.327299  13.880956
+78  45.63571 35.908523 46.59289  56.17324 45.87558 24.120134  37.729851
+103 54.14256 32.873357 43.33098  54.75925 44.94613 23.386391  30.287547
+123 76.29583 49.895649 66.07909  84.93423 36.38391 75.518836  37.784205
+143 63.81263 27.986648 55.69554  87.09702 18.98009 61.009495   3.970357
+178 31.02806 10.222576 21.50327  39.49422 18.03301  5.652127   6.982587
+198 39.64247  4.118054 32.91922  56.56386 32.25302  9.940793 -29.839652
+41 complete tests and 205 estimates in 57_alternatives/tables 
+	Command being timed: "Rscript 57_alternatives/section_57x11_reversal_tests.R"
+	User time (seconds): 18.19
+	System time (seconds): 0.90
+	Percent of CPU this job got: 211%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 431096
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 406339
+	Voluntary context switches: 1341
+	Involuntary context switches: 70
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 19360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Mon Dec 28 21:51:53 UTC 2026

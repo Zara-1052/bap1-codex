@@ -1,0 +1,26 @@
+Sat Dec 26 12:29:55 UTC 2026
+Rscript 19_long_genes/section_19l_separate_batches.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+19_long_genes/tables/lab100_reference_genes.tsv.gz 1511 rows, 31 columns
+           outcome    feature    n        rho          r
+1 adult_share_diff d14_signal 1511 -0.6984754 -0.5642319
+19_long_genes/tables/lab100_reference_correlations.tsv 464 rows, 5 columns
+Error in `summarise()`:
+ℹ In argument: `across(delta_ac:effect_hmc, mean)`.
+Caused by error in `across()`:
+! `.fns` must be a function, a formula, or a list of functions/formulas.
+Backtrace:
+     ▆
+  1. ├─... %>% mutate(poor_support = n <= 10L)
+  2. ├─dplyr::mutate(., poor_support = n <= 10L)
+  3. ├─dplyr::summarise(...)
+  4. └─dplyr:::summarise.grouped_df(...)
+  5.   └─dplyr:::summarise_cols(.data, dplyr_quosures(...), by, "summarise")
+  6.     ├─base::withCallingHandlers(...)
+  7.     └─dplyr:::expand_across(dot)
+  8.       └─dplyr:::quo_eval_fns(fns, mask = mask, error_call = error_call)
+  9.         └─dplyr (local) validate(out)
+ 10.           └─rlang::abort(...)
+Execution halted

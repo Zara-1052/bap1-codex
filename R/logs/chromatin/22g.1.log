@@ -1,0 +1,94 @@
+Sat Dec 26 10:48:03 UTC 2026
+Rscript 22_ubiquitin/section_22g_early_response.R
+                  name       date genotype count readable_total      cpm
+                <char>     <char>   <char> <int>          <num>    <num>
+ 1:  H2AK119ubLateMut6 2025-05-14      mut    27       11083674 2.481127
+ 2:  H2AK119ubLateMut5 2025-05-14      mut    37       13591905 2.758995
+ 3:  H2AK119ubLateMut4 2024-07-25      mut    64       20069505 3.213831
+ 4:  H2AK119ubLateMut3 2024-07-25      mut    83       23812144 3.506614
+ 5:  H2AK119ubLateMut2 2024-01-03      mut    34       14883991 2.317927
+ 6:  H2AK119ubLateMut1 2023-09-27      mut    44       17646694 2.521719
+ 7: H2AK119ubLateCtrl6 2025-05-14     ctrl    45       12894033 3.528764
+ 8: H2AK119ubLateCtrl5 2025-05-14     ctrl    50       14516566 3.478784
+ 9: H2AK119ubLateCtrl4 2024-07-25     ctrl    67       16866492 4.002018
+10: H2AK119ubLateCtrl3 2024-07-25     ctrl    72       17295366 4.191874
+11: H2AK119ubLateCtrl2 2024-01-03     ctrl    41       17054556 2.433367
+12: H2AK119ubLateCtrl1 2023-09-27     ctrl    85       27275201 3.134716
+         date     effect
+       <char>      <num>
+1: 2025-05-14 -0.4193094
+2: 2024-07-25 -0.2859921
+3: 2024-01-03 -0.0701192
+4: 2023-09-27 -0.3139272
+full 19050 of 19105 adult control elements eligible
+                   group         quantity         mean          min
+                  <char>           <char>        <num>        <num>
+1: canonical_ubUp_acDown                n 3647.1666667 3052.0000000
+2: canonical_ubUp_acDown adult_ub_heldout    1.0007943    0.8297218
+3: canonical_ubUp_acDown adult_ac_heldout   -1.2976505   -1.5852186
+4: canonical_ubUp_acDown           p12_ub    0.4503655    0.4188505
+5: canonical_ubUp_acDown           p12_ac   -0.4343461   -0.4580070
+6: canonical_ubUp_acDown      ctrl_dev_ub    0.4502330    0.3680458
+7: canonical_ubUp_acDown      ctrl_dev_ac    1.4543436    1.2871791
+            max
+          <num>
+1: 4751.0000000
+2:    1.1326717
+3:   -1.0207714
+4:    0.4713684
+5:   -0.3917059
+6:    0.4915682
+7:    1.6986257
+half 19050 of 19105 adult control elements eligible
+                   group         quantity         mean          min
+                  <char>           <char>        <num>        <num>
+1: canonical_ubUp_acDown                n 3647.1666667 3052.0000000
+2: canonical_ubUp_acDown adult_ub_heldout    1.0007943    0.8297218
+3: canonical_ubUp_acDown adult_ac_heldout   -1.2976505   -1.5852186
+4: canonical_ubUp_acDown           p12_ub    0.4571099    0.4227739
+5: canonical_ubUp_acDown           p12_ac   -0.4264039   -0.4505573
+6: canonical_ubUp_acDown      ctrl_dev_ub    0.4206975    0.3840313
+7: canonical_ubUp_acDown      ctrl_dev_ac    1.4382037    1.3627267
+            max
+          <num>
+1: 4751.0000000
+2:    1.1326717
+3:   -1.0207714
+4:    0.4806027
+5:   -0.3844711
+6:    0.4501756
+7:    1.4895299
+restricted 19050 of 19105 adult control elements eligible
+                   group         quantity         mean          min
+                  <char>           <char>        <num>        <num>
+1: canonical_ubUp_acDown                n 3641.5277778 3044.0000000
+2: canonical_ubUp_acDown adult_ub_heldout    1.0010925    0.8296691
+3: canonical_ubUp_acDown adult_ac_heldout   -1.2975599   -1.5846226
+4: canonical_ubUp_acDown           p12_ub    0.4511689    0.4195679
+5: canonical_ubUp_acDown           p12_ac   -0.4362283   -0.4592782
+6: canonical_ubUp_acDown      ctrl_dev_ub    0.4531391    0.3707963
+7: canonical_ubUp_acDown      ctrl_dev_ac    1.4556682    1.2850718
+            max
+          <num>
+1: 4737.0000000
+2:    1.1338730
+3:   -1.0219860
+4:    0.4725237
+5:   -0.3943517
+6:    0.4945277
+7:    1.6989603
+Warning messages:
+1: In melt.data.table(na.omit(display), id.vars = c("ub_sel", "ac_sel",  :
+  'measure.vars' [n, adult_ub_heldout, adult_ac_heldout, p12_ub, ...] are not all of the same type. By order of hierarchy, the molten data value column will be of type 'double'. All measure variables not of type 'double' will be coerced too. Check DETAILS in ?melt.data.table for more on coercion.
+2: In melt.data.table(na.omit(display), id.vars = c("ub_sel", "ac_sel",  :
+  'measure.vars' [n, adult_ub_heldout, adult_ac_heldout, p12_ub, ...] are not all of the same type. By order of hierarchy, the molten data value column will be of type 'double'. All measure variables not of type 'double' will be coerced too. Check DETAILS in ?melt.data.table for more on coercion.
+3: In melt.data.table(na.omit(display), id.vars = c("ub_sel", "ac_sel",  :
+  'measure.vars' [n, adult_ub_heldout, adult_ac_heldout, p12_ub, ...] are not all of the same type. By order of hierarchy, the molten data value column will be of type 'double'. All measure variables not of type 'double' will be coerced too. Check DETAILS in ?melt.data.table for more on coercion.
+      version elements early_share_ub early_share_ac ctrl_dev_ub ctrl_dev_ac
+       <char>    <num>          <num>          <num>       <num>       <num>
+1:       full 3647.167      0.4500081      0.3347173   0.4502330    1.454344
+2:       half 3647.167      0.4567471      0.3285969   0.4206975    1.438204
+3: restricted 3641.528      0.4506765      0.3361912   0.4531391    1.455668
+Saved temporal comparisons in 22_ubiquitin/tables/temporal and 22_ubiquitin/tables/historical/temporal 
+Sat Dec 26 10:48:26 UTC 2026
+status=0

@@ -1,0 +1,76 @@
+Mon Dec 28 22:58:45 UTC 2026
+Rscript 56_mixtures/section_56mx04_compatible_mixtures.R
+a2d15c919a90b7b0d0ca05175ffbd3aca8b302505b6a9f3cf3a1bae5b2b2fe80  56_mixtures/section_56mx04_compatible_mixtures.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+sys:1: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+$minimum
+[1] 0.2
+
+$change
+[1] -0.2  0.0  0.2
+
+$fitted
+[1]  -1 -10
+
+          Astro  Bergmann        Endo     Golgi  Granule      MLI MLI_Cdh22
+gain_A 1.130498 0.4534987 -0.06937857 0.6774888 5.710355 3.569251  4.540786
+             OPC    Oligo       PLI  Purkinje      VLMC
+gain_A 0.4962496 2.426002 0.4598905 0.3435108 0.8780407
+   gain_A 
+0.2660664 
+  population method         pilot   test source tolerance strand_value
+1       both  local paired_normal strand    any    points    -1.537793
+    minimum can_fit
+1 0.2660664    TRUE
+  population method         pilot   test source tolerance    cell net_change
+1       both  local paired_normal strand    any    points    Endo  0.2660664
+2       both  local paired_normal strand    any    points Granule -0.2660664
+252 problems, 182 compatible and 40 without any solution in 56_mixtures/tables 
+              test    tolerance    minimum can_fit
+1           strand       points 0.26606645    TRUE
+2           strand      relaxed 0.17955727    TRUE
+3           strand very_relaxed 0.09304808    TRUE
+4  strand_and_gain       points 0.28138197    TRUE
+5  strand_and_gain      relaxed 0.18831346    TRUE
+6  strand_and_gain very_relaxed 0.09524494    TRUE
+7       age_groups       points 0.36140983    TRUE
+8       age_groups      relaxed 0.18831346    TRUE
+9       age_groups very_relaxed 0.14297223    TRUE
+10          levels       points 0.19800908    TRUE
+11          levels      relaxed 0.16966476    TRUE
+12          levels very_relaxed 0.14297223    TRUE
+13      all_levels       points 4.28867478   FALSE
+14      all_levels      relaxed 3.03640582   FALSE
+15      all_levels very_relaxed 2.20230292   FALSE
+16             all       points 4.39444573   FALSE
+17             all      relaxed 3.18198038   FALSE
+18             all very_relaxed 2.29973859   FALSE
+252 problems, 182 compatible and 40 without any solution in 56_mixtures/tables/full_precision 
+       maximum changed missing
+1 2.628726e-08       0       0
+	Command being timed: "Rscript 56_mixtures/section_56mx04_compatible_mixtures.R"
+	User time (seconds): 5.65
+	System time (seconds): 0.44
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 316968
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 252364
+	Voluntary context switches: 1883
+	Involuntary context switches: 53
+	Swaps: 0
+	File system inputs: 432
+	File system outputs: 224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Mon Dec 28 22:58:51 UTC 2026

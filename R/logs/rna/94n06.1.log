@@ -1,0 +1,84 @@
+Tue Dec 29 01:13:42 UTC 2026
+ Rscript 94_scale_review/section_94n06_percentile_rule.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+ line
+   66
+   68
+   72
+   74
+   75
+  122
+  126
+  160
+                                                                                                                        text
+                                                                    zeros<-rowSums(covg)==0 # which loci have zero coverage?
+                                                              covgz<-covg[!zeros,] #remove bins that are 0 across replicates
+ masked<-read.table("manual.mask.ultimate.bed",sep="\\t",header=FALSE,stringsAsFactors=FALSE) # the regions we want to avoid
+                                                                                             masked$V2<-masked$V2 %/% dx + 1
+                                                                                             masked$V3<-masked$V3 %/% dx + 1
+                                                                               z<-apply(covgf,2,function(x) quantile(x,.99))
+                                                                                                                  nf<-z/z[1]
+                                       sbw@elementMetadata$score<-round(mcols(sbw)$score / nf[s],2) #two-step normalization!
+      lib height       n
+   <char>  <num>   <int>
+1:  Ctrl1   0.00 5157677
+2:  Ctrl1   0.27 2502592
+3:  Ctrl1   0.55 3778705
+4:  Ctrl1   0.82 2417710
+5:  Ctrl1   1.10 2877464
+6:  Ctrl1   1.37 2045454
+       lib     kept    zeros     q99 q99_positive original_top positive_top
+    <char>    <int>    <int>   <num>        <num>        <int>        <int>
+ 1:  Ctrl1 30646344  5157677  8.4900       9.0400       324987       269174
+ 2:  Ctrl2 30646344  6447940  8.1600       8.8100       342813       269231
+ 3:  Ctrl3 30646344  7169573  8.4900       9.3700       329694       241008
+ 4:  Ctrl4 30646344  8153606  8.4900       9.5900       322207       227577
+ 5:  Ctrl5 30646344  8663760 13.1623      14.7417       330873       231197
+ 6:  Ctrl6 30646344  9211243 14.8600      17.1461       339981       220417
+ 7:   Mut1 30646344  8685408  8.4900       9.4400       324754       223652
+ 8:   Mut2 30646344 10094135  8.4900       9.8000       322870       205772
+ 9:   Mut3 30646344  6996408  8.3200       9.0100       324765       249201
+10:   Mut4 30646344  8139519  8.4900       9.3400       320060       230720
+11:   Mut5 30646344 10819586 15.7400      18.0719       342152       210165
+12:   Mut6 30646344 11731636 17.2135      19.2791       306937       203913
+    factor_common factor_individual  delta_log2       date genotype
+            <num>             <num>       <num>     <char>   <char>
+ 1:     1.0000000         1.0000000  0.00000000 2023-09-27     ctrl
+ 2:     0.9611307         0.9745576 -0.02001471 2024-01-03     ctrl
+ 3:     1.0000000         1.0365044 -0.05172626 2024-07-25     ctrl
+ 4:     1.0000000         1.0608407 -0.08520807 2024-07-25     ctrl
+ 5:     1.5503299         1.6307191 -0.07293305 2025-05-14     ctrl
+ 6:     1.7502945         1.8966924 -0.11588805 2025-05-14     ctrl
+ 7:     1.0000000         1.0442477 -0.06246403 2023-09-27      mut
+ 8:     1.0000000         1.0840708 -0.11645901 2024-01-03      mut
+ 9:     0.9799764         0.9966814 -0.02438542 2024-07-25      mut
+10:     1.0000000         1.0331859 -0.04709981 2024-07-25      mut
+11:     1.8539458         1.9991039 -0.10875437 2025-05-14      mut
+12:     2.0275029         2.1326439 -0.07293909 2025-05-14      mut
+         date change_before_rounding   observed hypothetical
+       <char>                  <num>      <num>        <num>
+1: 2023-09-27           -0.062464029 -0.2986830   -0.3611470
+2: 2024-01-03           -0.096444300 -0.4347730   -0.5312173
+3: 2024-07-25            0.032724556 -0.1695104   -0.1367859
+4: 2025-05-14            0.003563816 -0.2001252   -0.1965613
+    selection genotype  version f_ub_up.1 f_ub_up.2
+1 band985_995     ctrl original 0.1964433 0.2570058
+2     top1pct     ctrl original 0.1724038 0.2460467
+3 band985_995      mut original 0.3737907 0.4483700
+4     top1pct      mut original 0.4165473 0.5351906
+5 band985_995     ctrl workbook 0.1964463 0.2570058
+6     top1pct     ctrl workbook 0.1724038 0.2460467
+7 band985_995      mut workbook 0.3737907 0.4483700
+8     top1pct      mut workbook 0.4165473 0.5351906
+        date depth        lab       ecoli       rle       tmm    median
+1 2023-09-27     0 -0.2986830 -0.01597043 0.2156549 0.2649973 0.2698726
+2 2024-01-03     0 -0.4347730  0.31691038 0.2661863 0.2894553 0.2949131
+3 2024-07-25     0 -0.1695104  0.42268265 0.1913180 0.2112189 0.2340019
+4 2025-05-14     0 -0.2001252  0.17708200 0.1585421 0.1847183 0.2087181
+  lab_printed
+1      -0.299
+2      -0.435
+3      -0.170
+4      -0.200
+Saved the percentile support and signed date offsets in 94_scale_review/tables 
+Tue Dec 29 01:13:43 UTC 2026

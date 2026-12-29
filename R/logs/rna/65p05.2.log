@@ -1,0 +1,95 @@
+Sun Dec 27 17:22:30 UTC 2026
+ Rscript 65_methylation_panels/section_65p05_peak_states.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+              
+standard_width MeCP2 Down MeCP2 Up Not Significant
+         FALSE          2        3             328
+         TRUE        1198     7683          193436
+Actual peak widths range from 401 to 800 bp
+    chr     start       end       Fold          FDR     Conc Conc_ctrl   SYMBOL
+1 chr15  57163967  57164367  1.6093934 0.0001144394 3.983071 2.8227330 Slc22a22
+2  chr9  45292982  45293382  2.1273318 0.0002515255 2.631135 0.7908942   Il10ra
+3 chr13  44085409  44085809  0.3196522 0.2528203787 3.224390 2.6865758   Gm5083
+4 chr15  82216977  82217377 -0.1698753 0.4380809032 3.070992 3.3591174   Shisa8
+5 chr14  63684280  63684680 -0.1808440 0.4861180457 2.220247 2.5857142   Mir598
+6  chr8 114650270 114650670  0.1580025 0.5048402657 2.747936 2.3188081     Wwox
+                                           annotation input_row     mecp2_class
+1                                   Distal Intergenic      3016        MeCP2 Up
+2                                   Distal Intergenic      3435        MeCP2 Up
+3                                   Distal Intergenic     16188 Not Significant
+4                                   Distal Intergenic     24261 Not Significant
+5 Intron (ENSMUST00000119973.2/219149, intron 1 of 2)     27261 Not Significant
+6 Intron (ENSMUST00000004756.13/80707, intron 5 of 8)     28463 Not Significant
+  width  CTCF H3K27ac H3K27me3 H3K4me1 H3K4me3 Bivalent dist_to_tss
+1   401 FALSE    TRUE    FALSE    TRUE   FALSE    FALSE       74745
+2   401 FALSE   FALSE    FALSE    TRUE   FALSE    FALSE        8579
+3   401 FALSE   FALSE    FALSE    TRUE   FALSE    FALSE       14150
+4   401 FALSE   FALSE    FALSE    TRUE   FALSE    FALSE        4161
+5   401 FALSE   FALSE    FALSE    TRUE   FALSE    FALSE       25122
+6   401 FALSE   FALSE    FALSE    TRUE   FALSE    FALSE        8155
+  chromatin_state contains_tss n_me3 pc_broad pc_strict   shifted_state
+1 Active_Enhancer        FALSE     0    FALSE     FALSE Poised_Enhancer
+2 Poised_Enhancer        FALSE     0    FALSE     FALSE        Unmarked
+3 Poised_Enhancer        FALSE     0    FALSE     FALSE Poised_Enhancer
+4 Poised_Enhancer        FALSE     0    FALSE     FALSE        Unmarked
+5 Poised_Enhancer        FALSE     0    FALSE     FALSE Poised_Enhancer
+6 Poised_Enhancer        FALSE     0    FALSE     FALSE Poised_Enhancer
+        bed_state me3_bed
+1 Active_Enhancer   FALSE
+2 Poised_Enhancer   FALSE
+3        Unmarked   FALSE
+4 Poised_Enhancer   FALSE
+5        Unmarked   FALSE
+6        Unmarked   FALSE
+            field query reference
+1         H3K27ac     2         2
+2        H3K27me3     0         1
+3         H3K4me1    19        17
+4         H3K4me3     0         0
+5        Bivalent     0         0
+6 chromatin_state    16        15
+7        pc_broad     0         1
+     chromatin_state n_tested_peaks n_down n_up n_below_threshold
+1    Active_Promoter           6643      8   61              6574
+2 Repressed_Promoter           5761     70   29              5662
+3  Bivalent_Promoter            156      6    5               145
+4           Polycomb          11780    205  117             11458
+5    Active_Enhancer           7795     18  893              6884
+6    Poised_Enhancer          24958    158 1400             23400
+7           Unmarked         145557    735 5181            139641
+8                ALL         202650   1200 7686            193764
+  pct_down_of_tested pct_up_of_tested share_of_all_down_peaks_pct
+1          0.1204275        0.9182598                   0.6666667
+2          1.2150668        0.5033848                   5.8333333
+3          3.8461538        3.2051282                   0.5000000
+4          1.7402377        0.9932088                  17.0833333
+5          0.2309173       11.4560616                   1.5000000
+6          0.6330635        5.6094238                  13.1666667
+7          0.5049568        3.5594303                  61.2500000
+8          0.5921540        3.7927461                 100.0000000
+  share_of_all_up_peaks_pct share_of_below_threshold_pct mean_log2_fold_all
+1                0.79365079                    3.3927871        -0.01491828
+2                0.37730939                    2.9221114        -0.04201993
+3                0.06505334                    0.0748333        -0.03111074
+4                1.52224824                    5.9133792        -0.03826918
+5               11.61852719                    3.5527755         0.21785678
+6               18.21493625                   12.0765467         0.08213691
+7               67.40827479                   72.0675667         0.04621524
+8              100.00000000                  100.0000000         0.04775858
+  pct_fold_negative_all median_Conc
+1              70.34472    3.050424
+2              65.96077    2.750894
+3              70.51282    3.106976
+4              62.35993    2.685958
+5              48.71071    2.811346
+6              53.33360    2.598631
+7              55.48136    2.425612
+8              56.15297    2.499461
+        mecp2_class
+pc_broad MeCP2 Down MeCP2 Up Not Significant
+   FALSE        919     7535          176499
+   TRUE         281      151           17265
+Saved 202650 GST states and both denominators in 65_methylation_panels/tables 
+Sun Dec 27 17:22:39 UTC 2026

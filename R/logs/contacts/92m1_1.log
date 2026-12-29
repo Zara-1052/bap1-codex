@@ -1,0 +1,105 @@
+Mon Dec 28 22:53:02 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92m1_consensus_support.R
+0069f27f44a73dc9beec4dd796bcdfd5792564de82a56dc65b37924a7706b106  92_provenance/section_92m1_consensus_support.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom    start      end n_ctrl_libs n_mut_libs
+   <char>    <int>    <int>       <num>      <num>
+1:   chr1  9847733  9849428           2          0
+2:   chr1 12397716 12399256           2          2
+     mark     rule     n   jaccard exact_pm1 same_bases
+   <char>   <char> <int>     <num>     <int>      <int>
+1: K27me3 multi_k2 15292 0.9944521     15147      15147
+      mark     rule     n     jaccard exact_pm1 same_bases
+    <char>   <char> <int>       <num>     <int>      <int>
+ 1: K27me3 merge_k1 35831 0.392913260       467        184
+ 2: K27me3 multi_k1 35831 0.392913260       467        184
+ 3: K27me3 merge_k2 13988 0.856942390       467        184
+ 4: K27me3 multi_k2 15292 0.994452083     15147      15147
+ 5: K27me3 merge_k3 10231 0.753816904       410        169
+ 6: K27me3 multi_k3 11843 0.734772811       426        164
+ 7: K27me3 merge_k4  7036 0.624560753       312        126
+ 8: K27me3 multi_k4  8517 0.496070013         8          1
+ 9: K27me3 merge_k5    33 0.005543609         0          0
+10: K27me3 multi_k5    29 0.001329859         0          0
+    chrom   start     end n_ctrl_libs n_mut_libs
+   <char>   <int>   <int>       <num>      <num>
+1:   chr1 3671650 3672669           2          5
+2:   chr1 4807113 4809086           2          4
+     mark     rule     n  jaccard exact_pm1 same_bases
+   <char>   <char> <int>    <num>     <int>      <int>
+1:  K27ac multi_k2 19671 0.989865     19352      19352
+    chrom   start     end n_ctrl_libs n_mut_libs
+   <char>   <int>   <int>       <num>      <num>
+1:   chr1 4807824 4809012           2          2
+2:   chr1 9699117 9701522           2          2
+     mark     rule     n   jaccard exact_pm1 same_bases
+   <char>   <char> <int>     <num>     <int>      <int>
+1:  K4me3 multi_k2  9652 0.9949845      9605       9605
+    chrom   start     end n_ctrl_libs n_mut_libs
+   <char>   <int>   <int>       <num>      <num>
+1:   chr1 3673349 3674928           1          0
+2:   chr1 6731692 6734600           1          4
+     mark     rule     n  jaccard exact_pm1 same_bases
+   <char>   <char> <int>    <num>     <int>      <int>
+1: K119ub merge_k2 33079 0.746253      6276       5792
+    chrom   start     end n_ctrl_libs n_mut_libs
+   <char>   <int>   <int>       <num>      <num>
+1:   chr1 5072275 5072752           2          1
+2:   chr1 6441111 6441333           2          5
+     mark     rule     n   jaccard exact_pm1 same_bases
+   <char>   <char> <int>     <num>     <int>      <int>
+1:   ATAC multi_k2 58711 0.8437201     37093      37093
+     mark n_intervals frac_intervals_ctrl_support_1 best_rule best_jaccard
+   <char>       <int>                         <num>    <char>        <num>
+1: K27me3       15198                     0.0000000  multi_k2    0.9944521
+2:  K27ac       19463                     0.0000000  multi_k2    0.9898650
+3:  K4me3        9605                     0.0000000  multi_k2    0.9949845
+4: K119ub       33258                     0.1339227  merge_k2    0.7462530
+5:   ATAC       37093                     0.0000000  multi_k2    0.8437201
+Saved 52 proposed threshold rules under 92_provenance/tables/consensus 
+	Command being timed: "Rscript 92_provenance/section_92m1_consensus_support.R"
+	User time (seconds): 16.04
+	System time (seconds): 0.40
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 438868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 186713
+	Voluntary context switches: 26
+	Involuntary context switches: 25
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 28576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:53:18 UTC 2026

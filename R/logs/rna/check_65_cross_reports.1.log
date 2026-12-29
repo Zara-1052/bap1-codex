@@ -1,0 +1,25 @@
+Sun Dec 27 13:01:03 UTC 2026
+ Rscript verification/rna/check_65_cross_reports.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    4   670 
+                            table        field rows checked
+625 bed alternative post hoc fits          arm   24      24
+626 bed alternative post hoc fits           up   24      24
+627 bed alternative post hoc fits         down   24      24
+628 bed alternative post hoc fits median_logFC   24      24
+    missing_disagreement outside decision max_abs largest_key example_key
+625                    0      16        0      NA        <NA>           3
+626                    0      16        0 297.000           4           3
+627                    0      14        0  93.000          16           3
+628                    0      16        0   0.132           3           3
+    current reference  pass
+625  D_bg_g D_quiet_g FALSE
+626    1424      1206 FALSE
+627      59        82 FALSE
+628   0.547     0.415 FALSE
+Error in write_checks(report, file) : 
+  Inspect differences in verification/rna/65_cross_reports.tsv
+Calls: report_cross -> write_checks
+Execution halted

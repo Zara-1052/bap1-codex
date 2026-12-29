@@ -1,0 +1,175 @@
+Mon Dec 28 22:51:47 UTC 2026
+PATH=/home/ubuntu/miniconda3/envs/diffbind/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export AUDIT_NATIVE_TESTS=ring1b_sumFALSE_q15,ring1b_sumTRUE_q15_dedup,ring1b_sumFALSE_q15_dedup;  Rscript 91_alignment/section_91k3_diffbind.R
+b51223fa0b69b97d345f8a15d4b4639f2235b9231e87abe6a0e808b26893153f  91_alignment/section_91k3_diffbind.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+DiffBind 3.16.0 DESeq2 1.46.0 
+                        test summits quality  dedup
+                      <char>  <lgcl>   <int> <lgcl>
+1:       ring1b_sumFALSE_q15   FALSE      15  FALSE
+2:  ring1b_sumTRUE_q15_dedup    TRUE      15   TRUE
+3: ring1b_sumFALSE_q15_dedup   FALSE      15   TRUE
+2026-12-28 22:52:02 measuring ring1b_sumFALSE_q15 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+   library  records
+    <char>    <num>
+1:   ctrl1 19993546
+2:    mut1 22132680
+3:   ctrl2 19601413
+4:    mut2 14781336
+5:   ctrl3 24021878
+6:    mut3 10908311
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 381 of 17555 intervals.
+Removed 381 (of 17555) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       3   ctrl        3      1788
+ring1b_sumFALSE_q15 17174 sites 17174 count rows, 781 gains and 1007 losses
+2026-12-28 23:08:40 measuring ring1b_sumTRUE_q15_dedup 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Computing summits...
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam125 
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam125 
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam125 
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam125 
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam125 
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam125 
+   library  records
+    <char>    <num>
+1:   ctrl1 23037336
+2:    mut1 10008394
+3:   ctrl2 13299246
+4:    mut2  8295966
+5:   ctrl3  8959880
+6:    mut3  9058248
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 379 of 17557 intervals.
+Removed 379 (of 17557) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       3   ctrl        3      1310
+ring1b_sumTRUE_q15_dedup 17177 sites 17178 count rows, 637 gains and 673 losses
+2026-12-28 23:11:03 measuring ring1b_sumFALSE_q15_dedup 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/bap1-r/work/contacts/sweep/ring_dedup/sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+   library  records
+    <char>    <num>
+1:   ctrl1 11518668
+2:    mut1  5004197
+3:   ctrl2  6649623
+4:    mut2  4147983
+5:   ctrl3  4479940
+6:    mut3  4529124
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 377 of 17553 intervals.
+Removed 377 (of 17553) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       3   ctrl        3      1013
+ring1b_sumFALSE_q15_dedup 17175 sites 17176 count rows, 550 gains and 463 losses
+Saved 3 native comparisons under 91_alignment/tables/diffbind 
+	Command being timed: "Rscript 91_alignment/section_91k3_diffbind.R"
+	User time (seconds): 1404.18
+	System time (seconds): 103.70
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 25:08.05
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 7424564
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 48
+	Minor (reclaiming a frame) page faults: 49331762
+	Voluntary context switches: 673
+	Involuntary context switches: 2211
+	Swaps: 0
+	File system inputs: 15480
+	File system outputs: 11392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:16:55 UTC 2026

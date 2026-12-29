@@ -1,0 +1,76 @@
+Sat Dec 26 13:45:41 UTC 2026
+Rscript 16_external_rna/section_16z_brd4_audit.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+         baseline brd4_baseline etv1_baseline top1_2b_baseline statistic
+count 23283.00000  23283.000000  23283.000000     23283.000000     count
+mean    644.55387    105.043099     89.481827        95.065518      mean
+std    1220.07176    248.968360    184.258734       192.879072       std
+min      10.13308      1.027958      1.242002         1.423252       min
+25%     124.62064     17.535326     15.800916        16.752081       25%
+50%     282.40601     41.677946     37.139943        40.262946       50%
+75%     668.09379    100.990679     89.216472        95.635205       75%
+max   29922.49624   5772.344514   4381.865008      4676.603868       max
+         stage        biotype    n
+1        adult protein_coding 7750
+2 adult_salmon protein_coding 7741
+3          p12 protein_coding 7792
+ [1] "chr1"  "chr10" "chr11" "chr12" "chr13" "chr14" "chr15" "chr16" "chr17"
+[10] "chr18" "chr19" "chr2"  "chr3"  "chr4"  "chr5"  "chr6"  "chr7"  "chr8" 
+[19] "chr9" 
+         stage    n
+1        adult 7750
+2 adult_salmon 7741
+3          p12 7792
+         stage    n    r_brd4     r_etv1       r_top diff_brd4_etv1 n_brd4_le
+1        adult 7750 0.1361077 0.02455710 -0.02545947     0.11155055       160
+2 adult_salmon 7741 0.1237891 0.02469699 -0.02415322     0.09909216       163
+3          p12 7792 0.1441825 0.05360896 -0.03009605     0.09057352       168
+  bap1_neg bap1_pos bap1_le_m025  mean_bap1 median_bap1 brd4_loss_sig
+1       99       61           60 -0.2647727 -0.09299625            45
+2      102       61           60 -0.2428327 -0.10894370            45
+3      115       53           81 -0.3231663 -0.21053336            46
+  bap1_down_in_sig background bap1_down_in_bg
+1               19       7705             509
+2               17       7696             441
+3               20       7746             374
+# A tibble: 2 × 3
+  stage            n max_abs
+  <chr>        <int>   <dbl>
+1 adult         7750    0   
+2 adult_salmon  7741    1.77
+# A tibble: 2 × 12
+  stage population n_loss loss_bap1_neg loss_mean loss_median n_gain gain_mean
+  <chr>      <int>  <int>         <int>     <dbl>       <dbl>  <int>     <dbl>
+1 adult      11361    455           249    -0.183     -0.0335    201   -0.0393
+2 p12        11925    576           341    -0.164     -0.0850    219   -0.0389
+# ℹ 4 more variables: fdr01_loss <int>, fdr01_loss_bap1_down <int>,
+#   background_bap1_down <int>, background <int>
+  stage all_three  loss    n
+1 adult     FALSE FALSE 3316
+2 adult     FALSE  TRUE  295
+3 adult      TRUE FALSE 7590
+4 adult      TRUE  TRUE  160
+5   p12     FALSE FALSE 3725
+6   p12     FALSE  TRUE  408
+7   p12      TRUE FALSE 7624
+8   p12      TRUE  TRUE  168
+                    model    n n_terms rank    r_brd4     r_etv1       r_top
+1                  ln_all 7750      12   12 0.1361077 0.02455710 -0.02545947
+2           log2_plus_one 7750      12   12 0.1360953 0.02369396 -0.02427826
+3                 no_top1 7750      11   11 0.1346488 0.02238316 -0.02263784
+4                 no_brd4 7750      11   11 0.1369389 0.02159044 -0.01506909
+5             no_etv1_top 7750      10   10 0.1322545 0.01666466 -0.04696114
+6           joint_deciles 7750      28   28 0.1304914 0.02679409 -0.02685063
+7      normal_specificity 7750      29   29 0.1304486 0.02487613 -0.02635355
+8 plus_pooled_normal_TRAP 7750      30   30 0.1394456 0.01751355 -0.03307364
+  diff_brd4_etv1
+1      0.1115506
+2      0.1124013
+3      0.1122656
+4      0.1153485
+5      0.1155898
+6      0.1036973
+7      0.1055725
+8      0.1219320
+Saved both populations and 8 adjustment specifications to 16_external_rna/audit 
+Sat Dec 26 13:45:45 UTC 2026

@@ -1,0 +1,16 @@
+Tue Dec 29 02:56:51 UTC 2026
+Rscript verification/rna/check_97r_examples.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+> sets <- readRDS("97_rna_discussion/tables/rna_sets.rds")
+
+> one <- sets[["retained adult_12345 common"]]
+
+> vapply(one, length, 0)
+        q_only q_and_1.5_fold  test_1.5_fold 
+           805            462            113 
+
+> head(setdiff(one$q_and_1.5_fold, one$test_1.5_fold))
+[1] "ENSMUSG00000000197.7"  "ENSMUSG00000000632.13" "ENSMUSG00000000876.11"
+[4] "ENSMUSG00000002100.15" "ENSMUSG00000002324.7"  "ENSMUSG00000003153.10"
+Tue Dec 29 02:56:52 UTC 2026

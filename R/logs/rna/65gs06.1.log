@@ -1,0 +1,94 @@
+Mon Dec 28 22:25:26 UTC 2026
+GST_WORKERS=3 Rscript 65_gst_scale/section_65gs06_empirical_percentiles.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         grouping        group n_set
+1           batch       250724     4
+2           batch       250917    10
+3           batch       260226    10
+4           batch       260404     6
+5       age_batch   P12_260404     4
+6       age_batch   P13_260226    10
+7       age_batch adult_250724     4
+8       age_batch adult_250917    10
+9       age_batch adult_260404     2
+10 adult_fall2025   P12_260404     4
+11 adult_fall2025   P13_260226    10
+12 adult_fall2025 adult_260404     2
+13 adult_fall2025     fall2025    14
+14      adult_all   P12_260404     4
+15      adult_all   P13_260226    10
+16      adult_all        adult    16
+17          all30          all    30
+                                                                             roster
+1                                                                       15,16,23,24
+2                                                     17,18,19,20,21,25,26,27,28,29
+3                                                          5,6,7,8,9,10,11,12,13,14
+4                                                                     1,2,3,4,22,30
+5                                                                           1,2,3,4
+6                                                          5,6,7,8,9,10,11,12,13,14
+7                                                                       15,16,23,24
+8                                                     17,18,19,20,21,25,26,27,28,29
+9                                                                             22,30
+10                                                                          1,2,3,4
+11                                                         5,6,7,8,9,10,11,12,13,14
+12                                                                            22,30
+13                                        15,16,17,18,19,20,21,23,24,25,26,27,28,29
+14                                                                          1,2,3,4
+15                                                         5,6,7,8,9,10,11,12,13,14
+16                                  15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30
+17 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30
+chr1 63390 distinct heights across library sets
+  chrom kind                        roster  variant nonzero    kept
+1  chr1 norm                   15,16,23,24 lab_rule 1850337 1848973
+2  chr1 norm 17,18,19,20,21,25,26,27,28,29 lab_rule 2218331 2216856
+3  chr1 norm      5,6,7,8,9,10,11,12,13,14 lab_rule 2226761 2225276
+4  chr1 norm                 1,2,3,4,22,30 lab_rule 2240745 2239255
+5  chr1 norm                       1,2,3,4 lab_rule 2203856 2202380
+6  chr1 norm                         22,30 lab_rule 2038262 2036849
+chr4 42142 distinct heights across library sets
+chr3 36787 distinct heights across library sets
+chr2 44771 distinct heights across library sets
+chr7 43231 distinct heights across library sets
+chr6 48795 distinct heights across library sets
+chr5 42033 distinct heights across library sets
+chr10 49939 distinct heights across library sets
+chr9 44810 distinct heights across library sets
+chr8 39821 distinct heights across library sets
+chr13 38265 distinct heights across library sets
+chr12 39495 distinct heights across library sets
+chr11 47651 distinct heights across library sets
+chr16 33673 distinct heights across library sets
+chr15 34653 distinct heights across library sets
+chr19 24193 distinct heights across library sets
+chr14 34157 distinct heights across library sets
+chr18 32922 distinct heights across library sets
+chr17 43768 distinct heights across library sets
+chrX 32598 distinct heights across library sets
+     grouping group  kind                   track n_set kept_bins  p99
+210 adult_all adult rnorm adult_gst_ctrl_250724_1    16  30364387 9.58
+212 adult_all adult rnorm adult_gst_ctrl_250724_2    16  30364387 9.58
+214 adult_all adult rnorm adult_gst_ctrl_250917_1    16  30364387 9.58
+216 adult_all adult rnorm adult_gst_ctrl_250917_2    16  30364387 9.58
+218 adult_all adult rnorm adult_gst_ctrl_250917_3    16  30364387 9.58
+220 adult_all adult rnorm adult_gst_ctrl_250917_4    16  30364387 9.58
+222 adult_all adult rnorm adult_gst_ctrl_250917_5    16  30364387 9.58
+224 adult_all adult rnorm adult_gst_ctrl_260404_1    16  30364387 9.58
+226 adult_all adult rnorm  adult_gst_mut_250724_1    16  30364387 9.58
+228 adult_all adult rnorm  adult_gst_mut_250724_2    16  30364387 9.58
+230 adult_all adult rnorm  adult_gst_mut_250917_1    16  30364387 9.58
+232 adult_all adult rnorm  adult_gst_mut_250917_2    16  30364387 9.58
+234 adult_all adult rnorm  adult_gst_mut_250917_3    16  30364387 9.58
+236 adult_all adult rnorm  adult_gst_mut_250917_4    16  30364387 9.58
+238 adult_all adult rnorm  adult_gst_mut_250917_5    16  30364387 9.58
+240 adult_all adult rnorm  adult_gst_mut_260404_1    16  30364387 9.58
+                  variant kept_bins
+1                lab_rule  30364387
+2        minus_UP_windows  30297831
+3       minus_all_windows  28586726
+4  minus_UP_windows_withX  30296808
+5 minus_all_windows_withX  28559698
+6        half_open_manual  30364413
+Saved p99 for every library, grouping and mask in 65_gst_scale/tables 
+Mon Dec 28 22:27:04 UTC 2026

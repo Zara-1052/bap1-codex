@@ -1,0 +1,26 @@
+# Rscript verification/external/check_81f.R
+# Exact chromosome, context, ordered positions, multiplicities, all
+# single-precision sums, zero counts and structurally missing mouse columns.
+source("verification/core/compare.R")
+source("81_joint_sites/pilot_positions.R")
+source("shared/geo_records.R")
+work <- Sys.getenv("BAP1_WORK","/data2/codex/work")
+old <- "../investigations/discordance/results"
+replay <- "verification/external/iterations/81"
+folder <- Sys.getenv("BAP1_PILOT_OUT",pilot_directory)
+positions <- read.delim(file.path(folder,"positions.tsv"),colClasses=c(pair="character"))
+ref <- read_tsv(file.path(old,"pilot_files.tsv"))
+tests <- list()
+for (chr in unique(positions$chrom)) {
+  file <- file.path(work,"retained/discordance/pilot",paste0(chr,".parquet"))
+  given <- ref[ref$chrom==chr, ]
+  stopifnot(file_sha(file)==given$sha256,file.size(file)==given$bytes)
+  r <- read.delim(file.path(replay,paste0(chr,".tsv")),colClasses=c(pair="character"))
+  tests[[paste(chr,"sites")]] <- compare_tables(positions[positions$chrom==chr, ],r,
+                         paste(chr,"sites"),c("chrom","context","method","pair"))
+  x <- readRDS(file.path(folder,paste0(chr,".rds")))
+  y <- read_parquet(file)
+  tests[[chr]] <- compare_tables(x,y,chr)
+  cat(chr,nrow(x),"band rows",sum(r$n),"selected occurrences across assays and pairings\n")
+}
+save_comparison(do.call(rbind,tests),"verification/external/81f.tsv")

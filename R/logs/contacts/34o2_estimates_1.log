@@ -1,0 +1,101 @@
+Sun Dec 27 09:23:06 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34o2_matched_effects.R
+0d3a48b3b42b9e4f45b5e4e83ecb04bc89967a83626163b195c87d95381b696e  34_regional/section_34o2_matched_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                       track condition    sex  batch  difference
+                      <char>    <char> <char> <char>       <num>
+1:    evoC-Bap1-ctrl-F_total      ctrl female      1 -0.05412621
+2: evoC-Bap1-ctrl-F-B2_total      ctrl female      2  0.03395857
+3:    evoC-Bap1-ctrl-M_total      ctrl   male      1  0.10210424
+4: evoC-Bap1-ctrl-M-B2_total      ctrl   male      2  0.03364933
+5:     evoC-Bap1-mut-F_total       mut female      1  1.42523985
+6:  evoC-Bap1-mut-F-B2_total       mut female      2  1.38614870
+7:     evoC-Bap1-mut-M_total       mut   male      1  1.45505985
+8:  evoC-Bap1-mut-M-B2_total       mut   male      2  1.39442078
+   contrast         se       lo       hi            p    df
+      <num>      <num>    <num>    <num>        <num> <int>
+1: 1.386321 0.03492593 1.289351 1.483291 2.406871e-06     4
+           test  outcome    contrast  chrom_low chrom_high
+         <char>   <char>       <num>      <num>      <num>
+ 1: U_within_P1       mc  1.41920995  0.9339183  1.9613660
+ 2: U_within_P1      hmc -0.03288913 -0.4111240  0.3754477
+ 3: U_within_P1    total  1.38632081  1.1404892  1.6917684
+ 4: U_within_P1 fraction -0.38199071 -0.8656575  0.1199310
+ 5: U_within_P5       mc  0.72299409  0.5196682  0.9293679
+ 6: U_within_P5      hmc  0.60491208  0.4134130  0.8014285
+ 7: U_within_P5    total  1.32790617  1.1178157  1.5362389
+ 8: U_within_P5 fraction  0.45492790  0.2314232  0.6829060
+ 9: P_within_U1       mc -0.66411090 -0.8668317 -0.4749007
+10: P_within_U1      hmc  0.59750880  0.4088174  0.7935480
+11: P_within_U1    total -0.06660210 -0.1809992  0.0479012
+12: P_within_U1 fraction  0.78459426  0.5582154  1.0255253
+13: P_within_U5       mc -1.00456216 -1.3710668 -0.6902725
+14: P_within_U5      hmc  1.07265341  0.9091267  1.2679236
+15: P_within_U5    total  0.06809125 -0.1654127  0.2692994
+16: P_within_U5 fraction  1.27234829  1.0702394  1.5177830
+Saved group contrasts, library differences, pilot measurements and support in 34_regional/tables 
+           test  outcome    contrast  chrom_low chrom_high
+         <char>   <char>       <num>      <num>      <num>
+ 1: U_within_P1       mc  1.41920995  0.9339183  1.9613660
+ 2: U_within_P1      hmc -0.03288913 -0.4111240  0.3754477
+ 3: U_within_P1    total  1.38632081  1.1404892  1.6917684
+ 4: U_within_P1 fraction -0.38199071 -0.8656575  0.1199310
+ 5: U_within_P5       mc  0.72299409  0.5196682  0.9293679
+ 6: U_within_P5      hmc  0.60491208  0.4134130  0.8014285
+ 7: U_within_P5    total  1.32790617  1.1178157  1.5362389
+ 8: U_within_P5 fraction  0.45492790  0.2314232  0.6829060
+ 9: P_within_U1       mc -0.66411090 -0.8668317 -0.4749007
+10: P_within_U1      hmc  0.59750880  0.4088174  0.7935480
+11: P_within_U1    total -0.06660210 -0.1809992  0.0479012
+12: P_within_U1 fraction  0.78459426  0.5582154  1.0255253
+13: P_within_U5       mc -1.00456216 -1.3710668 -0.6902725
+14: P_within_U5      hmc  1.07265341  0.9091267  1.2679236
+15: P_within_U5    total  0.06809125 -0.1654127  0.2692994
+16: P_within_U5 fraction  1.27234829  1.0702394  1.5177830
+Saved group contrasts, library differences, pilot measurements and support in 34_regional/tables/stable_tail 
+	Command being timed: "Rscript 34_regional/section_34o2_matched_effects.R"
+	User time (seconds): 8.37
+	System time (seconds): 0.94
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 912776
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 438579
+	Voluntary context switches: 1920
+	Involuntary context switches: 32
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:23:15 UTC 2026

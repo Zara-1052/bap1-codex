@@ -1,0 +1,36 @@
+Mon Dec 28 23:28:07 UTC 2026
+ Rscript 65_gst_genes/section_65gg13b_compartment_changes.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        point_state
+shift      A→A   A→B   B→A   B→B
+  A to B   118    45     0    39
+  B to A   243     0   112    72
+  Stable 11746   199    74  3446
+  gene_name   chr    start      end compartment  shift mean_ctrl_pc1 difference
+1      Tshr chr12 91400000 91425000           A Stable         0.167     -0.167
+   adj_pvalue dist_to_tss      mc_diff       mc_q mc_sig   mc_direction
+1 0.009166035       11507 -0.004558339 0.03814982   TRUE Hypomethylated
+     hmc_diff     hmc_q hmc_sig   hmc_direction mut_pc1 point_state
+1 0.001462937 0.2307024   FALSE Hypermethylated       0         A→B
+  difference_threshold   total_diff direction crossed
+1                FALSE -0.003095401    stable    TRUE
+                            label   n mean_mc_pp mean_hmc_pp mean_total_pp
+1            significant negative 202  2.4440357  -2.2492923    0.19474345
+2 significant negative and A to B  45  1.1557794  -1.9791640   -0.82338462
+3                      all A to B 244  0.9056677  -1.1682119   -0.26254425
+4            significant positive 427 -1.0363191   1.2896934    0.25337432
+5 significant positive and B to A 112 -0.9891129   1.2605690    0.27145614
+6                      all B to A 186 -0.9235175   0.8699164   -0.05360103
+       label        first     second        total     indirect proportion
+1 H before M -0.006578872 -0.9374066  0.008629949  0.006167078  0.7146135
+2 M before H  0.008629949 -0.3272146 -0.006578872 -0.002823846  0.4292295
+      n   r_pc1_M    r_pc1_H      r_M_H  pc1_beta_M   pc1_beta_H
+1 16094 0.2799766 -0.3521928 -0.5962247 0.008629949 -0.006578872
+  H_as_mediator_fraction M_as_mediator_fraction
+1              0.7146135              0.4292295
+  ratio_of_reported_mediation_fractions ratio_from_pc1_correlations_only
+1                              1.664875                         1.664875
+Saved 16094 assignments and two representations of the same fractions in 65_gst_genes/tables 
+Mon Dec 28 23:28:09 UTC 2026

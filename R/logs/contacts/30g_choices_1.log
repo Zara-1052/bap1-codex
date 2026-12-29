@@ -1,0 +1,95 @@
+Sat Dec 26 09:59:19 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 30_loops/section_30g_choices.R
+9fc06551a86236986c3656047e2726fa3f3620ae1475456458b758f87d6d04ab  30_loops/section_30g_choices.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <age, cluster>
+      age cluster chr1_source start1_source start2_source resolution_source
+   <char>   <int>      <char>         <int>         <int>             <int>
+1:  adult      15        chr8     106930000     107000000             10000
+   direction_source logFC_source chr1_new start1_new start2_new resolution_new
+             <char>        <num>   <char>      <int>      <int>          <int>
+1:     up_in_mutant    0.2464558     chr8  106935000  106985000           5000
+     direction_new logFC_new shared   same
+            <char>     <num> <lgcl> <lgcl>
+1: non_significant 0.1938852   TRUE  FALSE
+                 
+                  down_in_mutant non_significant up_in_mutant  <NA>
+  down_in_mutant            2739             780            0     0
+  non_significant            183           29410          104     2
+  up_in_mutant                 0             807         4028     0
+  <NA>                         1              14            0     0
+       age           rule     n    up  down common common_moves common_rho
+    <char>         <char> <int> <int> <int>  <int>        <int>      <num>
+ 1:    P13     historical 38854   283   222  38854            0  1.0000000
+ 2:    P13 old_choice_bed 38863   283   222  38854            0  0.9999994
+ 3:    P13            lab 38859   255   211  38854         9049  0.9432052
+ 4:    P13         finest 38866   255   211  38854         9049  0.9432046
+ 5:    P13      singleton 24263   190   159  24257            0  0.9993213
+ 6:    P13        cluster 38867   203   166  38854         7637  0.9573738
+ 7:  adult     historical 38053  4835  3519  38053            0  1.0000000
+ 8:  adult old_choice_bed 38064  4834  3518  38053            0  1.0000000
+ 9:  adult            lab 38055  4133  2925  38051        10738  0.9599157
+10:  adult         finest 38066  4132  2923  38051        10738  0.9599171
+11:  adult      singleton 22387  2723  1951  22378            0  0.9996571
+12:  adult        cluster 38069  4654  3550  38053         7460  0.9718538
+    common_both source_only new_only both_opposite
+          <int>       <int>    <int>         <int>
+ 1:         505           0        0             0
+ 2:         505           0        0             0
+ 3:         403         102       63             0
+ 4:         403         102       63             0
+ 5:         321           4       28             0
+ 6:         334         171       35             0
+ 7:        8354           0        0             0
+ 8:        8351           3        0             0
+ 9:        6770        1584      288             0
+10:        6767        1587      287             0
+11:        4603         189       70             0
+12:        7654         700      549             0
+Saved choices and shared-component comparisons to 30_loops/tables 
+	Command being timed: "Rscript 30_loops/section_30g_choices.R"
+	User time (seconds): 5.51
+	System time (seconds): 0.48
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 319328
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 129368
+	Voluntary context switches: 25
+	Involuntary context switches: 15
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 354400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 09:59:25 UTC 2026

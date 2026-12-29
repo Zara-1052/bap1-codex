@@ -1,0 +1,72 @@
+Sun Dec 27 10:22:08 UTC 2026
+Rscript 28_redteam/section_28r06_width_and_density.R
+                     low      high
+2023-09-27 -0.0613849751 0.5624791
+2024-01-03  0.1664742950 0.9652002
+2024-07-25  0.1204782246 0.7551219
+2025-05-14 -0.0004167194 0.6686940
+                                         table decile    body_all   body_mono
+                                        <char>  <int>       <num>       <num>
+ 1:     H2AK119ubLate by control ac_cpm decile      1  0.13472945  0.15936829
+ 2:     H2AK119ubLate by control ac_cpm decile     10  0.50526432  0.54363631
+ 3: H2AK119ubLate by control ac_density decile      1  0.05628771  0.06266245
+ 4: H2AK119ubLate by control ac_density decile     10  0.73787377  0.82724733
+ 5:       H3K27acLate by control ac_cpm decile      1  0.05655453  0.09461360
+ 6:       H3K27acLate by control ac_cpm decile     10 -0.26978692 -0.22583557
+ 7:   H3K27acLate by control ac_density decile      1  0.19759467  0.23831129
+ 8:   H3K27acLate by control ac_density decile     10 -0.42895819 -0.38440333
+ 9:      H3K27me1Late by control ac_cpm decile      1  0.10591975  0.11106225
+10:      H3K27me1Late by control ac_cpm decile     10  0.23440056  0.27539839
+11:  H3K27me1Late by control ac_density decile      1  0.04760035  0.05459658
+12:  H3K27me1Late by control ac_density decile     10  0.34052597  0.41437606
+13:           H3K4me3 by control ac_cpm decile      1  0.06635180  0.06895776
+14:           H3K4me3 by control ac_cpm decile     10 -0.05947917 -0.02366339
+15:       H3K4me3 by control ac_density decile      1  0.08879257  0.08958742
+16:       H3K4me3 by control ac_density decile     10 -0.07279392 -0.02268348
+       ring_mono
+           <num>
+ 1:  0.300827793
+ 2:  0.672501544
+ 3:  0.123603774
+ 4:  0.971364841
+ 5: -0.025523694
+ 6: -0.325395240
+ 7:  0.161886611
+ 8: -0.542775880
+ 9:  0.059024643
+10: -0.041093587
+11:  0.041547408
+12: -0.055988600
+13:  0.101463447
+14:  0.071686782
+15:  0.135959917
+16: -0.006691798
+Empty data.table (0 rows and 3 cols): width_tertile,ac_density_quintile,n
+   width_tertile ac_density_quintile     n  ub_effect ub_min_date ub_max_date
+          <char>               <int> <int>      <num>       <num>       <num>
+1:          wide                   1  1479 0.06017861 -0.05730345   0.1717191
+2:          wide                   5  1286 0.63543696  0.48764018   0.8355418
+3:        narrow                   5  1651 0.58898449  0.38224083   0.8263820
+4:           mid                   5   873 0.69461249  0.53603680   0.9352482
+5:        narrow                   1   513 0.19132917 -0.01862749   0.3471477
+6:           mid                   1  1818 0.19977370  0.06121740   0.3303033
+                     id                 split initial_share_per_kb initial_rank
+                 <char>                <char>                <num>        <int>
+1: chr1:3671650-3672669 2023-09-27|2024-07-25         3.578025e-06        18246
+2: chr1:3671650-3672669 2024-01-03|2025-05-14         3.001545e-06        17838
+   ctrl_ub_tertile ac_density_quintile
+            <char>               <int>
+1:            high                   3
+2:            high                   3
+Empty data.table (0 rows and 5 cols): split,ctrl_ub_tertile,ac_density_quintile,n,ub_effect_heldout
+   ctrl_ub_tertile ac_density_quintile      n         ub          lo         hi
+            <char>               <int>  <num>      <num>       <num>      <num>
+1:            high                   1 1128.0 0.17865067  0.14863732 0.20866402
+2:             low                   5  795.0 0.67517093  0.55504802 0.79529383
+3:             mid                   5 1353.5 0.65372101  0.58760791 0.71983411
+4:             low                   1 1610.5 0.01087054 -0.02450377 0.04624486
+5:             mid                   1 1071.5 0.12399700  0.07308127 0.17491272
+6:            high                   5 1661.5 0.61907279  0.55656409 0.68158149
+Saved deciles, within-width comparisons and held-out effects in 28_redteam/tables 
+Sun Dec 27 10:22:11 UTC 2026
+status=0

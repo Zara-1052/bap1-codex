@@ -1,0 +1,37 @@
+Tue Dec 29 00:56:31 UTC 2026
+Rscript 29_protocol/section_29pr09_early_replay_sets.R
+                       command              script n_expected       analysis
+                        <char>              <char>      <int>         <char>
+1:                 gene_timing      gene_timing.py          8 29_gene_timing
+2:               side_response    side_response.py          5       29_sides
+3:    side_nonCG_analyze_pilot  side_noncg_test.py          4       29_sides
+4: side_nonCG_analyze_combined  side_noncg_test.py          4       29_sides
+5:                branch_train         branches.py          4    29_polycomb
+6:              k36scale_train count_validation.py          6         29_k36
+7:            forecast_overlap         forecast.py          7    29_polycomb
+8:                   k36_split         k36split.py          6         29_k36
+9:                       ridge           models.py          4    29_polycomb
+    sections
+      <char>
+1: 29gt02–04
+2:  29s01–03
+3:  29s18–19
+4:  29s18–19
+5:    29e1–2
+6:  29k15–16
+7:    29e3–4
+8:  29k13–14
+9:    29d1–4
+                          file changed
+                        <char>  <lgcl>
+1:     timing_gene_effects.tsv    TRUE
+2:    timing_gene_failures.tsv    TRUE
+3:     timing_gene_histone.tsv    TRUE
+4:  timing_gene_rna_models.tsv    TRUE
+5: timing_gene_rna_samples.tsv    TRUE
+6:      timing_gene_splits.tsv    TRUE
+7:  timing_gene_weights.tsv.gz    TRUE
+8:         timing_genes.tsv.gz    TRUE
+48 outputs in 9 sets, 8 changed scripts. Saved in 29_protocol/tables 
+Tue Dec 29 00:56:31 UTC 2026
+status=0

@@ -1,0 +1,77 @@
+Sun Dec 27 11:19:58 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36g2_adult_prediction.R
+32f97ff695817f65c4f29879d5aefb8b3bbdc3bc8f48a6adc4cfa2f64b938647  36_architecture/section_36g2_adult_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     idx chromosome  observed  predicted
+   <int>     <char>     <num>      <num>
+1:     4       chr1 0.5738876 0.06102497
+hmc static ridge held out all 19 chromosomes
+hmc marks ridge held out all 19 chromosomes
+hmc full ridge held out all 19 chromosomes
+fraction static ridge held out all 19 chromosomes
+fraction static tree held out all 19 chromosomes
+fraction marks ridge held out all 19 chromosomes
+fraction full ridge held out all 19 chromosomes
+fraction full tree held out all 19 chromosomes
+total static ridge held out all 19 chromosomes
+total static tree held out all 19 chromosomes
+total marks ridge held out all 19 chromosomes
+total full ridge held out all 19 chromosomes
+total full tree held out all 19 chromosomes
+RNA_sum static ridge held out all 19 chromosomes
+RNA_sum marks ridge held out all 19 chromosomes
+   response baseline  model addition  bins        Q2    increment
+     <char>   <char> <char>   <char> <int>     <num>        <num>
+1:      hmc     full  ridge     null  1690 0.7436625 0.0000000000
+2:      hmc     full  ridge       pc  1690 0.7764542 0.0327917350
+3:      hmc     full  ridge    range  1690 0.7444016 0.0007391631
+4:      hmc     full  ridge    trans  1690 0.7557095 0.0120470395
+5:      hmc     full  ridge pc_trans  1690 0.7777248 0.0340623032
+6:      hmc     full  ridge      all  1690 0.7768834 0.0332209344
+Saved 90 prediction comparisons in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36g2_adult_prediction.R"
+	User time (seconds): 58.79
+	System time (seconds): 1.54
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:00.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 464376
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 313136
+	Voluntary context switches: 2060
+	Involuntary context switches: 122
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:20:58 UTC 2026

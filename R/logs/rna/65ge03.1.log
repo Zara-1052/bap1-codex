@@ -1,0 +1,48 @@
+Mon Dec 28 23:57:23 UTC 2026
+ Rscript 65_gst_exposure/section_65ge03_nearest_ties.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       
+        FALSE  TRUE
+  FALSE 14369  6580
+  TRUE     25    17
+# A tibble: 2 × 8
+  SYMBOL input_row    start   Fold        FDR  dist first by_position
+  <chr>      <int>    <int>  <dbl>      <dbl> <int> <lgl> <lgl>      
+1 Patj      130572 98395802 0.0102 0.967          0 FALSE TRUE       
+2 Patj        1959 98546967 1.76   0.00000393     0 TRUE  FALSE      
+        known_gene
+assigned FALSE  TRUE
+   FALSE  2522  1503
+   TRUE     38 16886
+     gene n_tied first_peak position_peak GST_nearest_gain GST_by_position
+1   Gm973      3       5137         54634             TRUE           FALSE
+2    Patj      2       1959        130572             TRUE           FALSE
+3   Prom1      2        816         45116             TRUE           FALSE
+4    Il16      4       4064         50689             TRUE           FALSE
+5    Vwa8      2       1180        150445             TRUE           FALSE
+6 Tbc1d31      2       6503        186283             TRUE           FALSE
+  cg_coordination
+1            TRUE
+2            TRUE
+3            TRUE
+4            TRUE
+5            TRUE
+6            TRUE
+               gst_overlaps_dna
+GST_by_position FALSE  TRUE
+          FALSE  1882 14914
+          TRUE     38    52
+1503 tied symbols, 10 with both statuses, 19 inconsistent annotations
+# A tibble: 6 × 6
+  gain  flag             genes median_peaks median_width median_CpGs
+  <lgl> <chr>            <int>        <dbl>        <dbl>       <dbl>
+1 FALSE GST_nearest_gain 16790          5         22572.        209 
+2 TRUE  GST_nearest_gain    96         12         63208         416.
+3 FALSE GST_by_position  16796          5         22598         209 
+4 TRUE  GST_by_position     90         10.5       57506.        358 
+5 FALSE GST_any_gain     15327          4         20581         193 
+6 TRUE  GST_any_gain      1559         24         81472         690 
+Saved 16886 joint measurements and all candidate ties in 65_gst_exposure/tables 
+Mon Dec 28 23:57:29 UTC 2026

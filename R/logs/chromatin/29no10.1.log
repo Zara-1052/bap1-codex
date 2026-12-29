@@ -1,0 +1,64 @@
+Mon Dec 28 21:19:08 UTC 2026
+Rscript 29_normal_reference/section_29no10_matched_effects.R
+   population   scale  sets
+       <char>  <char> <int>
+1:       long density     2
+2:       long    half     2
+3:       long    rank     2
+4:      sites density     7
+5:      sites    half     7
+6:      sites    rank     7
+           key condition    age    sex   rep collection    map30   mark
+        <char>    <char> <char> <char> <int>     <IDat>    <int> <char>
+1: SRR37101542      ctrl    P63   male     1 2024-08-12 11386708    me1
+2: SRR37101541      ctrl    P63 female     2 2024-08-12 15343366    me1
+3: SRR37101540      ctrl    P78   male     3 2024-10-25 10758985    me1
+4: SRR37101539      ctrl    P78   male     4 2024-10-25 10519399    me1
+5: SRR37101537       mut    P63   male     1 2024-08-12 11728303    me1
+6: SRR37101536       mut    P63 female     2 2024-08-12 14796173    me1
+7: SRR37101535       mut    P78   male     3 2024-10-25 12204423    me1
+8: SRR37101534       mut    P78   male     4 2024-10-25 11164704    me1
+      upper    lower    contrast
+      <num>    <num>       <num>
+1: 2.066396 1.887592  0.17880397
+2: 2.009025 1.910932  0.09809280
+3: 2.574754 2.285469  0.28928478
+4: 2.587618 2.309555  0.27806360
+5: 1.714263 1.745795 -0.03153227
+6: 1.757001 1.800297 -0.04329683
+7: 2.026484 2.008788  0.01769593
+8: 2.044986 2.030367  0.01461901
+     estimate     variance    df        low       high chr_low chr_high
+        <num>        <num> <num>      <num>      <num>   <num>    <num>
+1: -0.2216898 0.0006820385     4 -0.2941991 -0.1491806      NA       NA
+   population       rule held_me1    estimate        low       high    df
+       <char>     <char>   <char>       <num>      <num>      <num> <num>
+1:       long        raw     both -0.05780533 -0.2788484  0.1632378     4
+2:       long    genomic     both -0.05515571 -0.2804215  0.1701101     4
+3:      sites        raw     both -0.48754911 -0.6892575 -0.2858407     4
+4:      sites    genomic     both -0.46172191 -0.6503243 -0.2731196     4
+5:      sites     normal     both -0.22168982 -0.2941991 -0.1491806     4
+6:      sites        P63      P78 -0.39709896 -0.4067845 -0.3874134     2
+7:      sites        P78      P63 -0.20092280 -0.8726825  0.4708369     1
+8:      sites normal_P63      P78 -0.26718979 -0.2850533 -0.2493263     2
+9:      sites normal_P78      P63 -0.16996682 -0.7386972  0.3987636     1
+      chr_low    chr_high
+        <num>       <num>
+1: -0.1045737 -0.01842226
+2: -0.1071498 -0.01395136
+3: -0.5429178 -0.43096087
+4: -0.5133102 -0.41046854
+5: -0.2674745 -0.17602200
+6: -0.4551189 -0.34094126
+7: -0.2373732 -0.15740601
+8: -0.3310213 -0.20693065
+9: -0.2061213 -0.12835865
+   population           outcome    estimate         low       high
+       <char>            <char>       <num>       <num>      <num>
+1:      sites               me1  0.26585929  0.13373385 0.39798472
+2:      sites             early  0.05594404 -0.05205287 0.16394095
+3:      sites             adult  0.03333788 -0.04131103 0.10798679
+4:      sites adult_minus_early -0.02260616 -0.13406269 0.08885037
+Saved 192 library contrasts and age interactions in 29_normal_reference/tables 
+Mon Dec 28 21:19:12 UTC 2026
+status=0

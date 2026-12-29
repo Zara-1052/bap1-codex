@@ -1,0 +1,131 @@
+Sun Dec 27 10:25:00 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34t5_donor_overlap.R
+251a790c68cbfe0fa5e4cf9b814795016fac075044e71befcbb533a304b5425b  34_regional/section_34t5_donor_overlap.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     tag    sex condition   rep        dob   mark prep_row
+   <int> <char>    <char> <int>     <IDat> <char>    <int>
+1:  3200      M      ctrl     1 2025-09-20 k36me2       17
+2:  3200      M      ctrl     1 2025-09-20 k36me3      101
+3:  3201      M       mut     1 2025-09-20 k36me2       18
+4:  3201      M       mut     1 2025-09-20 k36me3      102
+5:  3202      M      ctrl     2 2025-09-20 k36me2       19
+6:  3202      M      ctrl     2 2025-09-20 k36me3      103
+                                   prep_name assay_sheet       reagent
+                                      <char>      <char>        <char>
+1: 260221 index 14 Bap1 Math1 ctrl1 H3K36me2 F0AGU51MFU1 H3K36me2 (AM)
+2:  260221 index 1 Bap1 Math1 ctrl1 H3K36me3 F0AGU51MFU1 H3K36me3 (AM)
+3:  260221 index 15 Bap1 Math1 mut1 H3K36me2 F0AGU51MFU1 H3K36me2 (AM)
+4:   260221 index 2 Bap1 Math1 mut1 H3K36me3 F0AGU51MFU1 H3K36me3 (AM)
+5: 260221 index 16 Bap1 Math1 ctrl2 H3K36me2 F0AGU51MFU1 H3K36me2 (AM)
+6:  260221 index 3 Bap1 Math1 ctrl2 H3K36me3 F0AGU51MFU1 H3K36me3 (AM)
+   reagent_row    manifest manifest_row
+         <int>      <char>        <int>
+1:          61 F0AKA8QB58T           27
+2:         171 F0AKA8QB58T           40
+3:          61 F0AKA8QB58T           28
+4:         171 F0AKA8QB58T           41
+5:          61 F0AKA8QB58T           29
+6:         171 F0AKA8QB58T           42
+                             submitted_label mismatch                    track
+                                      <char>   <lgcl>                   <char>
+1: 260221 index 14 Bap1 Math1 ctrl1 H3K36me2    FALSE adult_k36me2_ctrl_main_1
+2: 260221 index 37 Bap1 Math1 ctrl1 H3K36me3    FALSE adult_k36me3_ctrl_main_1
+3:  260221 index 15 Bap1 Math1 mut1 H3K36me2    FALSE  adult_k36me2_mut_main_1
+4:  260221 index 38 Bap1 Math1 mut1 H3K36me3    FALSE  adult_k36me3_mut_main_1
+5: 260221 index 16 Bap1 Math1 ctrl2 H3K36me2    FALSE adult_k36me2_ctrl_main_2
+6: 260221 index 39 Bap1 Math1 ctrl2 H3K36me3    FALSE adult_k36me3_ctrl_main_2
+      role              sample batch
+    <char>              <char> <int>
+1: primary evoC-Bap1-ctrl-M-B2     2
+2: primary evoC-Bap1-ctrl-M-B2     2
+3: primary  evoC-Bap1-mut-M-B2     2
+4: primary  evoC-Bap1-mut-M-B2     2
+5: primary evoC-Bap1-ctrl-M-B2     2
+6: primary evoC-Bap1-ctrl-M-B2     2
+five H3K36me2 pairs, H3K36me3 included TRUE 
+five H3K36me2 pairs, H3K36me3 included FALSE 
+six H3K36me2 pairs, H3K36me3 included TRUE 
+six H3K36me2 pairs, H3K36me3 included FALSE 
+    n_pairs include_me3   metric    batch    add   full     n        q2
+     <char>      <lgcl>   <char>   <char> <char> <char> <int>     <num>
+ 1:    five        TRUE    total response  H2Aub   full 87797 0.3821900
+ 2:    five        TRUE fraction response  H2Aub   full 87797 0.6957707
+ 3:    five        TRUE    total response    PC1   full 87797 0.3821900
+ 4:    five        TRUE fraction response    PC1   full 87797 0.6957707
+ 5:    five       FALSE    total response  H2Aub   full 87797 0.3801331
+ 6:    five       FALSE fraction response  H2Aub   full 87797 0.6954518
+ 7:    five       FALSE    total response    PC1   full 87797 0.3801331
+ 8:    five       FALSE fraction response    PC1   full 87797 0.6954518
+ 9:     six        TRUE    total response  H2Aub   full 87797 0.3818050
+10:     six        TRUE fraction response  H2Aub   full 87797 0.6959097
+11:     six        TRUE    total response    PC1   full 87797 0.3818050
+12:     six        TRUE fraction response    PC1   full 87797 0.6959097
+13:     six       FALSE    total response  H2Aub   full 87797 0.3797257
+14:     six       FALSE fraction response  H2Aub   full 87797 0.6955795
+15:     six       FALSE    total response    PC1   full 87797 0.3797257
+16:     six       FALSE fraction response    PC1   full 87797 0.6955795
+       increment positive         rho
+           <num>    <int>       <num>
+ 1: 3.459025e-02       19  0.41977836
+ 2: 9.100784e-05       13 -0.05396990
+ 3: 6.842446e-03       16  0.08459959
+ 4: 8.937680e-03       19  0.43656130
+ 5: 3.302361e-02       18  0.41977836
+ 6: 2.443004e-04       15 -0.05396990
+ 7: 7.152510e-03       16  0.08459959
+ 8: 8.742809e-03       18  0.43656130
+ 9: 3.484658e-02       19  0.41977836
+10: 7.509895e-05       13 -0.05396990
+11: 6.801467e-03       15  0.08459959
+12: 8.704682e-03       19  0.43656130
+13: 3.328817e-02       18  0.41977836
+14: 2.235173e-04       15 -0.05396990
+15: 7.086448e-03       16  0.08459959
+16: 8.511345e-03       18  0.43656130
+Saved pooled, batch-specific and chromosome gains in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34t5_donor_overlap.R"
+	User time (seconds): 48.43
+	System time (seconds): 2.24
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2339300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1084984
+	Voluntary context switches: 2009
+	Involuntary context switches: 107
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 12328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 10:25:50 UTC 2026

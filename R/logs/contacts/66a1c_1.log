@@ -1,0 +1,76 @@
+Sun Dec 27 16:48:41 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 66_noncg/section_66a1c_pilot_EM.R
+ea2b1d0e8a0a381ab4e04dbc077043caabde5c308b064151967daa61c8c8a311  66_noncg/section_66a1c_pilot_EM.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      sample raw_reads  q30_pct mapping_pct duplication_pct unique_pairs
+      <char>     <int>    <num>       <num>           <num>        <int>
+1: ctrl_3139  29613538 96.30149    99.98121        16.45963     12363107
+2: ctrl_3200  28099972 96.49506    99.98271        15.45218     11872717
+3:  mut_3201  26139688 96.82243    99.98579        13.50191     11299878
+4:  mut_3391  22488164 96.44586    99.98302        13.68319      9700154
+    coverage
+       <num>
+1: 0.9001464
+2: 0.8655982
+3: 0.8246724
+4: 0.7058524
+      sample method context modified unmethylated      pct
+      <char> <char>  <char>    <int>        <int>    <num>
+1: ctrl_3139 EM-seq      CH  5723743    405253497 1.392715
+2: ctrl_3200 EM-seq      CH  5241754    394907378 1.309950
+3:  mut_3201 EM-seq      CH  5101016    375901613 1.338840
+4:  mut_3391 EM-seq      CH  4479687    319165367 1.384136
+Key: <sample>
+      sample phage_T4 phage_Xp12 phage_lambda plasmid_puc19c
+      <char>    <int>      <int>        <int>          <int>
+1: ctrl_3139        0          0           42              5
+2: ctrl_3200        0          0           18              6
+3:  mut_3201        0          0           27              3
+4:  mut_3391        0          0           17              7
+Saved all four pilot EM-seq comparison records in 66_noncg/tables/pilot_quality 
+	Command being timed: "Rscript 66_noncg/section_66a1c_pilot_EM.R"
+	User time (seconds): 0.57
+	System time (seconds): 0.04
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 93192
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 28421
+	Voluntary context switches: 39
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 936
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:48:42 UTC 2026

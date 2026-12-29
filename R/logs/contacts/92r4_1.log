@@ -1,0 +1,138 @@
+Mon Dec 28 23:56:21 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92r4_sheet_versions.R
+feb03a6b796ca8ddb6b357721a1edfc3021f017fdc3707dc702a1f212296d336  92_provenance/section_92r4_sheet_versions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                       file  rows bam_on_EC2 peaks_on_EC2
+                                     <char> <int>      <int>        <int>
+ 1:                     260221_H3K36me2.csv    12          0            0
+ 2:                     260221_H3K36me3.csv    12          0            0
+ 3:              ATAC_instance_peakonly.csv    12          0            0
+ 4:                       ATAC_instance.csv    12          0           11
+ 5:   earlylate_K119ub_samples_instance.csv     8          0            8
+ 6:                  H2AK119ub_ctrl_dev.csv     8          8            0
+ 7:             H2AZ_ctrl_developmental.csv     9          9            0
+ 8:        H2Az_mut_developmental_fixed.csv    10         10            0
+ 9:           H2AZac_ctrl_developmental.csv     9          9            0
+10:            H2AzAc_mut_developmental.csv    10         10            0
+11:              H2AZacsamples_instance.csv    12          0           12
+12:      H2Azsamples_instance_peaksonly.csv    10          0            0
+13:                H2Azsamples_instance.csv    10          0           10
+14:           H2AZub_ctrl_developmental.csv    10         10            0
+15:            H2AzUb_mut_developmental.csv    11         11            0
+16:           H2AZubsamples_instance_v2.csv    11          0           11
+17:              H2AZubsamples_instance.csv    12          0           12
+18:          H3K4me3samples_instance_v2.csv     7          0            7
+19:             H3K4me3samples_instance.csv    10          0           10
+20:          Juan_K27acsamples_instance.csv     6          0            0
+21: K119ubsamples_instance_peaksonly_v3.csv     8          0            0
+22:    K119ubsamples_instance_peaksonly.csv    12          0            0
+23:           K119ubsamples_instance_v3.csv     8          0            8
+24:              K119ubsamples_instance.csv    12          0           12
+25:          K119ubsamples_P12_08052025.csv     8          0            0
+26:     K119ubsamples_peakonly_instance.csv     8          0            0
+27:     K27acsamples_instance_peaksonly.csv    10          0            0
+28:               K27acsamples_instance.csv    10          0           10
+29:           K27acsamples_P12_08052025.csv     8          0            8
+30:            K27me1_instance_peakonly.csv     8          0            0
+31:    K27me3samples_instance_peaksonly.csv     8          0            0
+32:              K27me3samples_instance.csv     8          0            8
+33:          K27me3samples_P12_08052025.csv    21          0            0
+34:         K27me3samples_P12_peaksonly.csv     8          0            0
+35:           P12_K27acsamples_instance.csv     6          0            6
+36:          P12_K27acsamples_peaksonly.csv     8          8            0
+37:          P12_K27me3samples_instance.csv     8          0            8
+38:         P12_K27me3samples_peaksonly.csv     8          8            0
+                                       file  rows bam_on_EC2 peaks_on_EC2
+   sample  bam_run peak_run   same
+   <char>   <char>   <char> <lgcl>
+1:  ctrl1 S39_L001 S11_L004  FALSE
+2:   mut1 S43_L001 S12_L004  FALSE
+3:  ctrl2 S40_L001 S13_L004  FALSE
+4:   mut2 S44_L001 S14_L004  FALSE
+5:  ctrl3 S41_L001 S25_L004  FALSE
+6:   mut3 S45_L001 S26_L004  FALSE
+7:  ctrl4 S42_L001 S27_L004  FALSE
+8:   mut4 S46_L001 S28_L004  FALSE
+                                                                                                                        file
+                                                                                                                      <char>
+1: /data2/rs_256/workdir/DPA/MeCP2/260806_MeCP2_adult_filtered_final/260806_MeCP2_adult_filtered_final_normalized_counts.csv
+2:                                                       /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/MeCP2_DiffBind_260323.csv
+3:                                         /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/MeCP2_DiffBind_260323_FILTERED_USED.csv
+4:                     /data2/rs_256/workdir/DPA/MeCP2/MeCP2_ctrl_adultvsyoung/MeCP2_ctrl_adultvsyoung_normalized_counts.csv
+5:                       /data2/rs_256/workdir/DPA/MeCP2/MeCP2_mut_adultvsyoung/MeCP2_mut_adultvsyoung_normalized_counts.csv
+   source     N
+   <char> <int>
+1: counts    14
+2:  sheet    10
+3:  sheet    10
+4: counts    15
+5: counts    15
+2026-12-28 23:56:21 /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P12_260528/diffbind_object.rds 
+2026-12-28 23:56:23 /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/diffbind_meCP2_object.rds 
+    stage     design  first second minimum library_method normalization_method
+   <char>     <char> <char> <char>   <num>         <char>               <char>
+1:    P12 ~Condition    mut   ctrl       2           full                  lib
+2:    P13 ~Condition    mut   ctrl       2           full                  lib
+     stage       ID Condition Replicate Treatment
+    <char>   <char>    <char>    <char>    <char>
+ 1:    P12 P12ctrl1      ctrl         1          
+ 2:    P12  P12mut1       mut         1          
+ 3:    P12 P12ctrl2      ctrl         2          
+ 4:    P12  P12mut2       mut         2          
+ 5:    P13 P13ctrl1      ctrl         1          
+ 6:    P13  P13mut1       mut         1          
+ 7:    P13 P13ctrl2      ctrl         2          
+ 8:    P13  P13mut2       mut         2          
+ 9:    P13 P13ctrl3      ctrl         3          
+10:    P13  P13mut3       mut         3          
+11:    P13 P13ctrl4      ctrl         4          
+12:    P13  P13mut4       mut         4          
+13:    P13 P13ctrl5      ctrl         5          
+14:    P13  P13mut5       mut         5          
+Saved sample and design records in 92_provenance/tables/read_scope 
+	Command being timed: "Rscript 92_provenance/section_92r4_sheet_versions.R"
+	User time (seconds): 3.63
+	System time (seconds): 0.24
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 311620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 103977
+	Voluntary context switches: 264
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 149248
+	File system outputs: 288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:56:25 UTC 2026

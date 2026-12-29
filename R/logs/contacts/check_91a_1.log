@@ -1,0 +1,84 @@
+Mon Dec 28 21:25:40 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript verification/contacts/check_91a.R
+6a00acde6ec6f32f4c3d5c9435a266ad714589a25aba953caf715c751efb0c31  verification/contacts/check_91a.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                                       path
+                                                     <char>
+1: /data2/codex/work/retained/fragments/SRR37101552.parquet
+                                                                      path
+                                                                    <char>
+1: /data2/codex/work/retained/opus/fragments_me3_adult/SRR37101543.parquet
+               lib
+            <char>
+1: H3K27acLateMut5
+                lib
+             <char>
+1: H3K27me3LateMut4
+                       stage fields largest failures
+                      <char>  <int>   <num>    <int>
+1:           all assignments      5       0        0
+2:   public source and order      3     Inf       60
+3:   laboratory sample paths      2       0        0
+4:               mecp2_adult      5       0        0
+5:               ring1b_3rep      5       0        0
+6:              p12ub_250823      5       0        0
+7:          adultub_fullpeak      5       0        0
+8: libraries that reached QC      4       0        0
+                     stage  field     n missing abs_tol rel_tol max_abs
+                    <char> <char> <int>   <int>   <num>   <num>   <num>
+1: public source and order   path    45       0       0       0     Inf
+2: public source and order    lib    45       0       0       0     Inf
+   different failures   row record
+       <int>    <int> <int> <char>
+1:        30       30    16       
+2:        30       30    16       
+Error in write_comparisons(checks, "91a.tsv") : 
+  Unresolved comparison in 91a.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_91a.R"
+	User time (seconds): 0.35
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 24531
+	Voluntary context switches: 27
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 56
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Mon Dec 28 21:25:41 UTC 2026

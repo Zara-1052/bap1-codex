@@ -1,0 +1,71 @@
+Sat Dec 26 10:48:03 UTC 2026
+Rscript 22_ubiquitin/section_22e_shares.R
+    stage     assay     n     count  readable midpoint_cells_moved
+   <char>    <char> <int>     <num>     <num>                <int>
+1:    P12 H2AK119ub     8  85181453  84776849                10790
+2:  adult H2AK119ub    12 207592597 206990127                26958
+3:    P12   H3K27ac     8  82607486  82184006                11322
+4:  adult   H3K27ac    10 105236276 104897876                11913
+5:  adult  H3K27me1     8  78563056  78237035                 7096
+6:    P12  H3K27me3     8  72818207  72509968                 8084
+7:  adult  H3K27me3     8  68212389  67946672                 6011
+8:  adult   H3K4me3     7  77398504  77240461                 9394
+9:  adult    RING1B     8  39903098  39794069                 4499
+H2AK119ubLateCtrl1 H3K27me3-only share 0.0772006 quiet share 0.5168755 
+Key: <cls>
+           cls   down invariant    none     up
+        <char>  <int>     <int>   <int>  <int>
+1:      active  98269    761113 1062936 891386
+2:    bivalent  40124    129612    4960  24758
+3:       flank  31778    182783 5223983 287102
+4:    me3_only 618126    816416  477945 193175
+5: quiet_genic   9666     41347 6225157  64139
+6: quiet_inter   3669     25144 7632634  96128
+7:    ub_other 198225   1064907  333847 735872
+8:  unreadable   1315      3861   53096   2620
+Key: <public_name>
+      mark       date genotype  public_name
+    <char>     <char>   <char>       <char>
+1: H3K4me3 2024-01-03     ctrl H3K4me3Ctrl1
+Key: <mark, date>
+             mark       date  change_ov_up change_ov_down change_ov_invariant
+           <char>     <char>         <num>          <num>               <num>
+ 1: H2AK119ubLate 2023-09-27 -1.021293e-03  -9.245247e-04       -9.336137e-04
+ 2: H2AK119ubLate 2024-01-03  6.549175e-04   4.487921e-04        6.998742e-04
+ 3: H2AK119ubLate 2024-07-25  1.937843e-04   3.762746e-04        3.914296e-04
+ 4: H2AK119ubLate 2025-05-14  2.105430e-04   3.403056e-04        2.342241e-04
+ 5:   H3K27acLate 2024-01-03  1.154933e-03   9.272780e-04        1.051998e-03
+ 6:   H3K27acLate 2024-08-12  8.774707e-04   5.483312e-04        6.581412e-04
+ 7:   H3K27acLate 2025-04-01 -8.445991e-05  -2.160715e-04       -9.422314e-05
+ 8:  H3K27me1Late 2024-08-12  9.197694e-04   7.526062e-04        8.410761e-04
+ 9:  H3K27me1Late 2024-10-25  4.450327e-04   4.445084e-04        6.475930e-04
+10:       H3K4me3 2024-07-25 -7.963772e-04  -6.126245e-03       -2.429850e-03
+11:       H3K4me3 2025-05-14 -2.800989e-05  -7.841853e-05       -3.472768e-05
+         date n_ctrl n_mut   me3_only      quiet    active me3_minus_quiet
+       <char>  <int> <int>      <num>      <num>     <num>           <num>
+1: 2023-09-27      1     1 -0.1021000 -0.1381235 0.1533846      0.03602344
+2: 2024-01-03      1     1 -0.2453169 -0.2036486 0.5145712     -0.04166832
+3: 2024-07-25      2     2 -0.1611126 -0.1744237 0.3681107      0.01331110
+4: 2025-05-14      2     2 -0.1496816 -0.1395948 0.2822663     -0.01008681
+            mark    me3_only       quiet      active me3_minus_quiet
+          <char>       <num>       <num>       <num>           <num>
+1: H2AK119ubLate -0.16455280 -0.16394765  0.32958321   -0.0006051482
+2:   H3K27acLate  0.25943614  0.23904117 -0.19532452    0.0203949724
+3:  H3K27me1Late -0.01166852  0.01405471  0.11211062   -0.0257232333
+4:       H3K4me3  0.09734797 -0.17767492  0.03717844    0.2750228895
+              class all_libraries without_Ctrl3   difference
+             <char>         <num>         <num>        <num>
+ 1:     quiet_inter -0.1264854618   -0.11475388  0.011731583
+ 2:     quiet_genic -0.2101205798   -0.19976053  0.010360046
+ 3:           flank  0.1614290017    0.15816317 -0.003265833
+ 4:        ub_other  0.1986590411    0.18887549 -0.009783551
+ 5:          active  0.3295832086    0.31345959 -0.016123614
+ 6:        bivalent -0.1544119577   -0.17773250 -0.023320542
+ 7:        me3_only -0.1645527965   -0.18090341 -0.016350609
+ 8:           ov_up  0.7110721020    0.69585278 -0.015219322
+ 9:         ov_down -0.5118417385   -0.53122779 -0.019386054
+10:           quiet -0.1639476482   -0.15284196  0.011105690
+11: me3_minus_quiet -0.0006051482   -0.02806145 -0.027456299
+Saved adult library shares, date comparisons and sensitivity tables in 22_ubiquitin/tables 
+Sat Dec 26 10:48:07 UTC 2026
+status=0

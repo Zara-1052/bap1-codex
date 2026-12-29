@@ -1,0 +1,21 @@
+Sat Dec 26 13:40:44 UTC 2026
+Rscript 27_esc/section_27h_reference_effects.R
+         subset         run      n new_N_at_midpoint new_N_anywhere_in_span
+         <char>      <char>  <int>             <int>                  <int>
+1:    both_same SRR14552224 544669             43305                  89819
+2:          new SRR14552224 821504            492461                 821491
+3: both_changed SRR14552224    129               127                    129
+                sample      group     n hard_empty full_empty       rho
+                <char>     <char> <int>      <int>      <int>     <num>
+1:    WT-plus-EV-input        all 42941        448        203 0.6760766
+2:    WT-plus-EV-input     active  8648         27          1 0.6007445
+3:    WT-plus-EV-input intergenic  9096        118         34 0.6182487
+4: WT-EV-H3K36me2-rep1        all 42941        851        209 0.7679871
+5: WT-EV-H3K36me2-rep1     active  8648         43          0 0.6475017
+6: WT-EV-H3K36me2-rep1 intergenic  9096        310         30 0.7378342
+Error in `[.data.table`(windows, !masked) : 
+  'masked' is not found in calling scope, but it is a column of type logical. If you wish to select rows where that column contains TRUE, or perhaps that column contains row numbers of itself to select, try DT[(col)], DT[DT$col], or DT[col==TRUE] is particularly clear and is optimized. When the first argument inside DT[...] is a single symbol (e.g. DT[var]), data.table looks for var in calling scope.
+Calls: [ ... [ -> [.data.table -> stopf -> raise_condition -> signal
+Execution halted
+Sat Dec 26 13:40:49 UTC 2026
+status=1

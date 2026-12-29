@@ -1,0 +1,67 @@
+Tue Dec 29 04:14:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export HIC_NUCLEAR_STUDIES=lab25 HIC_NUCLEAR_SAMPLES=P13_ctrl_M1;  Rscript verification/contacts/check_37_order_rebuilt.R
+c17b46cd84c1ae4297915da31b95c3d6ec1a60110981d8a2d87b7fd21e2c3d2b  verification/contacts/check_37_order_rebuilt.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Independent reference for 37 in /data2/bap1-r/work/contacts/sweep/network_reference 
+    study      sample positions    used different_used   other      largest
+   <char>      <char>     <int>   <int>          <int>   <int>        <num>
+1:  lab25 P13_ctrl_M1     87196 2441488              0 1100281 1.776357e-15
+   failures
+      <int>
+1:        0
+                               stage fields      largest failures
+                              <char>  <int>        <num>    <int>
+1:                 lab25/P13_ctrl_M1    136 1.776357e-15        0
+2:      lab25/P13_ctrl_M1 raw blocks      1 0.000000e+00        0
+3: lab25/P13_ctrl_M1 balanced blocks      1 0.000000e+00        0
+4:     lab25/P13_ctrl_M1 size blocks      1 0.000000e+00        0
+All checked fields met the specified criteria. See verification/contacts/rebuilt/37_order_fields_lab25_P13_ctrl_M1.tsv
+    study libraries    used   other      largest
+   <char>     <int>   <int>   <int>        <num>
+1:  lab25         1 2441488 1100281 1.776357e-15
+	Command being timed: "Rscript verification/contacts/check_37_order_rebuilt.R"
+	User time (seconds): 6.33
+	System time (seconds): 1.00
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1163108
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 491231
+	Voluntary context switches: 1988
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 105208
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 04:14:54 UTC 2026

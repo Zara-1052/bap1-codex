@@ -1,0 +1,106 @@
+Sat Dec 26 11:46:41 UTC 2026
+Rscript 24_scale/section_24g_regional_share.R
+    chrom     start       end Ctrl1 Ctrl2 Ctrl3 Ctrl4 Ctrl5 Ctrl6  Mut1  Mut2
+   <char>     <int>     <int> <num> <num> <num> <num> <num> <num> <num> <num>
+1:   chr1 134199214 134235457  2784  1561  2243  2220  2017  1981  1303   976
+    Mut3  Mut4  Mut5  Mut6
+   <num> <num> <num> <num>
+1:  2988  2467  1592  1203
+Warning message:
+In `[.data.table`(gene, , ..libs) :
+  Both 'libs' and '..libs' exist in calling scope. Please remove the '..libs' variable in calling scope for clarity.
+       lib share_q30u depth_q30u covered share_per_million
+    <char>      <int>      <int>   <num>             <num>
+ 1:  Ctrl1   87232634   27336093    2784          31.91466
+ 2:  Ctrl2   72542387   17131517    1561          21.51845
+ 3:  Ctrl3   69514590   17368201    2243          32.26661
+ 4:  Ctrl4   65917983   16932039    2220          33.67821
+ 5:  Ctrl5   57832491   14533092    2017          34.87659
+ 6:  Ctrl6   56016904   12908821    1981          35.36433
+ 7:   Mut1   64622444   17703158    1303          20.16327
+ 8:   Mut2   58688266   14937770     976          16.63024
+ 9:   Mut3   96068478   23896058    2988          31.10281
+10:   Mut4   81380905   20146909    2467          30.31424
+11:   Mut5   55044020   13603840    1592          28.92231
+12:   Mut6   47642064   11095099    1203          25.25080
+    historical_per_million
+                     <num>
+ 1:              101.84338
+ 2:               91.11861
+ 3:              129.14406
+ 4:              131.11238
+ 5:              138.78671
+ 6:              153.46096
+ 7:               73.60269
+ 8:               65.33773
+ 9:              125.04154
+10:              122.45055
+11:              117.02578
+12:              108.42625
+       lib     n different      max_abs     mean_abs
+    <char> <int>     <num>        <num>        <num>
+ 1:  Ctrl1 15000     14976 0.0013134766 2.949557e-07
+ 2:  Ctrl2 15000     14961 0.0014746094 3.147689e-07
+ 3:  Ctrl3 15000     14989 0.0002124023 3.966804e-07
+ 4:  Ctrl4 15000     14945 0.0010375977 2.417610e-07
+ 5:  Ctrl5 15000     14947 0.0004394531 2.052251e-07
+ 6:  Ctrl6 15000     14958 0.0007910156 3.849378e-07
+ 7:   Mut1 15000     14861 0.0006274414 2.191091e-07
+ 8:   Mut2 15000     14886 0.0008007812 2.340531e-07
+ 9:   Mut3 15000     14974 0.0020751953 2.979850e-07
+10:   Mut4 15000     14939 0.0003808594 1.561721e-07
+11:   Mut5 15000     14828 0.0006762695 1.887005e-07
+12:   Mut6 15000     14874 0.0002343750 1.623089e-07
+Empty data.table (0 rows and 3 cols): chrom,start,end
+Empty data.table (0 rows and 3 cols): chrom,start,end
+    chrom    start      end
+   <char>    <int>    <int>
+1:   chr7 59982494 60005199
+2:   chr9 44101769 44109187
+3:  chr14  8080312  8091846
+Empty data.table (0 rows and 3 cols): chrom,start,end
+               scale n_tested median_lfc frac_negative
+              <char>    <int>      <num>         <num>
+1:         share_all    19991 -0.2304830     0.7039168
+2:        share_q30u    19790 -0.2422127     0.7134411
+3:             rnorm    19991 -0.4828137     0.8710420
+4: midpoint_readable    19788 -0.2502615     0.7245300
+5:   midpoint_unique    19788 -0.2500678     0.7242268
+6:         depth_all    19991 -0.1989871     0.6809564
+7:        depth_q30u    19790 -0.2162599     0.6904497
+   ratio_of_sums_mean_over_dates
+                           <num>
+1:                  -0.035501924
+2:                  -0.042938933
+3:                  -0.312220791
+4:                  -0.042042009
+5:                  -0.041870261
+6:                  -0.001549501
+7:                  -0.012903000
+     frag      set       date  ros_rnorm   ros_share ros_perfrag    offset
+   <char>   <char>     <char>      <num>       <num>       <num>     <num>
+1:    all  me3ctrl 2023-09-27 -0.4277929 -0.11282659  0.08683292 -0.298683
+2:    all  me3late 2023-09-27 -0.4551873 -0.14157678  0.05808273 -0.298683
+3:    all  pcgenes 2023-09-27 -0.3496600 -0.04810185  0.15155766 -0.298683
+4:    all quietwin 2023-09-27 -0.4482785 -0.14387270  0.05578681 -0.298683
+5:   q30u  me3ctrl 2023-09-27 -0.4277929 -0.12362413  0.07034356 -0.298683
+6:   q30u  me3late 2023-09-27 -0.4551873 -0.15122623  0.04274145 -0.298683
+7:   q30u  pcgenes 2023-09-27 -0.3496600 -0.05731272  0.13665496 -0.298683
+8:   q30u quietwin 2023-09-27 -0.4482785 -0.14029875  0.05366893 -0.298683
+    resid_share resid_perfrag correction changed_sign
+          <num>         <num>      <num>       <lgcl>
+1: -0.016283260    -0.2159428 -0.1996595         TRUE
+2: -0.014927538    -0.2145870 -0.1996595         TRUE
+3: -0.002875197    -0.2025347 -0.1996595         TRUE
+4: -0.005722751    -0.2053823 -0.1996595         TRUE
+5: -0.005485723    -0.1994534 -0.1939677         TRUE
+6: -0.005278087    -0.1992458 -0.1939677         TRUE
+7:  0.006335676    -0.1876320 -0.1939677         TRUE
+8: -0.009296707    -0.2032644 -0.1939677         TRUE
+     frag  previous    current
+   <char>     <num>      <num>
+1:    all 0.2159428 0.01628326
+2:   q30u 0.2032644 0.01876715
+Saved region data and effects under each denominator in 24_scale/tables/regions 
+Sat Dec 26 11:46:46 UTC 2026
+status=0

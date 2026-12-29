@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width,initial-scale=1" name="viewport">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>BAP1 | Source and evidence map</title>
+<style>
+:root{color-scheme:light;--paper:#f8f9f6;--ink:#19333d;--note:#465d64;--sea:#05665e;--line:#d2dedb;--warm:#944413}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{margin:auto;max-width:1480px;padding:26px clamp(16px,4vw,70px) 48px}
+a{color:var(--sea);text-decoration:underline;text-underline-offset:.2em;text-decoration-color:#729f95;overflow-wrap:anywhere}
+a:hover{text-decoration-color:currentColor}a:focus-visible,input:focus,select:focus,button:focus-visible,summary:focus-visible{outline:3px solid #dd9936;outline-offset:3px}
+nav{display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap;font-size:.86rem}
+.brand{font-weight:700;color:var(--ink);margin-right:auto;letter-spacing:.04em}
+header{border-top:3px solid var(--sea);margin:20px 0 24px;padding-top:24px}
+h1{font:normal clamp(32px,3.6vw,51px)/1.08 Georgia,serif;margin:0 0 .32em;letter-spacing:-.02em}
+header p{max-width:82ch;margin:.6em 0;color:var(--note)}
+.tools{display:grid;grid-template-columns:minmax(250px,2fr) minmax(185px,1.1fr) minmax(190px,1fr) auto;gap:14px;align-items:end}
+label,.heading{text-transform:uppercase;font-size:.72rem;display:block;letter-spacing:.09em;font-weight:700;color:var(--note)}
+input,select,button{appearance:auto;font:inherit;font-size:.94rem;border:1px solid #8da7a3;border-radius:5px;background:white;color:var(--ink);padding:8px 11px;height:43px}
+input,select{width:100%;min-width:0}label{margin-bottom:5px}button{cursor:pointer;font-weight:600;color:var(--sea)}
+button:disabled{opacity:.47;cursor:default}button:enabled:hover{color:white;background:var(--sea)}
+.examples{display:flex;gap:6px 16px;flex-wrap:wrap;font-size:.87rem;margin:13px 0 18px;color:var(--note)}
+.pager{display:flex;align-items:center;gap:9px;margin:13px 0;font-size:.9rem}
+.pager button{font-size:.82rem;height:auto;padding:6px 10px}
+.count{margin-right:auto;font-variant-numeric:tabular-nums}
+.heading,article{display:grid;grid-template-columns:1.02fr 1.64fr 1.01fr;gap:13px 30px}
+.heading{padding:11px 18px;background:#e0ece8;color:#254a46}
+article{padding:19px 18px 20px;background:white;border-bottom:1px solid var(--line);font-size:.91rem;align-items:start}
+article>div{min-width:0;overflow-wrap:anywhere}
+h2{font-size:1.01rem;line-height:1.4;margin:0 0 7px}
+p{margin:.5em 0 0}summary{cursor:pointer;color:var(--note);font-size:.82rem}
+code,.source{font: .84rem/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:normal;overflow-wrap:anywhere}
+details{margin-top:11px}code{font-size:.78rem}
+.badge{font-size:.78rem;font-weight:650;display:inline-block;margin-bottom:6px;color:var(--sea)}
+.caution{color:var(--warm)}.limit{font-size:.86rem;color:var(--note)}
+.targets{display:grid;gap:6px;font-size:.84rem}.targets span{font-size:.73rem;color:var(--note);font-weight:600;display:block}
+.number{color:var(--note);font-size:.77rem;display:block;margin-bottom:6px}
+.message{background:white;padding:2em 1em;text-align:center}
+footer{padding-top:22px;font-size:.85rem;max-width:80ch;color:var(--note)}
+@media(max-width:960px){.tools{grid-template-columns:1fr 1fr}.heading{display:none}article{grid-template-columns:1fr 1.85fr}.targets{grid-column:1/-1;grid-template-columns:1fr 1fr}}
+@media(max-width:640px){main{padding:18px 14px}.brand{width:100%}nav{gap:.5em 1em}.tools{grid-template-columns:1fr}.targets,article{grid-template-columns:1fr}article{padding:16px 14px;margin-top:10px}header{padding-top:18px}header p{font-size:.92rem}.pager{flex-wrap:wrap}.count{width:100%}.tools{gap:9px}.examples{margin-bottom:11px}}
+@media print{body{background:white}.tools,.examples,button,nav{display:none}article{break-inside:avoid}}
+</style></head>
+<body><main>
+<nav><span class="brand">FERGUSON LAB &nbsp; / &nbsp; BAP1</span>
+<a href="../README.md">Reading guide</a><a href="README.md">How to verify</a><a href="coverage.tsv">Full table</a></nav>
+<header><h1>Source and evidence map</h1>
+<p>Trace a question to the original program, its R section, the saved result and the comparison. One source can contribute to several results. The row number refers to <a href="coverage.tsv">coverage.tsv</a>, including its header.</p></header>
+<div class="tools" role="search">
+<div><label for="query">Search all fields</label><input type="search" id="query" placeholder="Gene, assay, section or file name" autocomplete="off"></div>
+<div><label for="chapter">R chapter</label><select id="chapter"><option value="">All chapters</option></select></div>
+<div><label for="scope">Comparison</label><select id="scope">
+<option value="">All records</option><option value="limits">Missing or supplied inputs</option><option value="differences">Corrections and differences</option>
+<option value="historical">Earlier versions and stops</option><option value="tools">Retained tools and copies</option>
+<option value="sensitivity">Sensitivity and extensions</option><option value="agreement">Agreement</option><option value="records">Documentation</option></select></div>
+<button type="button" id="clear">Reset</button></div>
+<div class="examples"><span>Try</span><a href="#q=brd4_loss">Brd4 loss</a><a href="#q=site+coverage">Site coverage</a><a href="#q=5hmCG+share">5hmCG share</a><a href="#q=ubiquitin+peak">Ubiquitin peaks</a><a href="#q=position&amp;scope=differences">Position changes</a></div>
+<div class="pager"><strong class="count" id="count" aria-live="polite"></strong><button type="button" id="back">Previous</button><button type="button" id="forward">Next</button></div>
+<div class="heading" aria-hidden="true"><span>Original source</span><span>Question and comparison</span><span>R project files</span></div>
+<section id="rows" aria-label="Matching responsibilities"></section>
+<div class="pager" id="bottom"><span class="count"></span><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+<footer>All links point inside the research tree. Open R and Markdown files in VS Code if the browser offers to download them. The SHA-256 digest identifies the recorded source file. See the <a href="core/history/reviewed_versions.tsv">earlier version comparisons</a> and <a href="core/history/unavailable_versions.tsv">unresolved program identities</a> for historical runs.</footer>
+<script type="application/json" id="data">
+@COVERAGE@
+</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), q=el("query"), chapter=el("chapter"), scope=el("scope");
+const data=JSON.parse(el("data").textContent);
+const norm=s=>s.toLowerCase().normalize("NFKC").replace(/[_/.,-]+/g," ").replace(/\s+/g," ").trim();
+const searchable=data.map(r=>norm(Object.values(r).join(" ")));
+for(const name of [...new Set(data.map(r=>r.chapter))].sort()){
+ const opt=document.createElement("option");opt.value=name;opt.textContent=name==="shared"?"Shared code and checks":name.replace(/_/g," ");chapter.appendChild(opt);
+}
+function node(type,cls,value){const n=document.createElement(type);if(cls)n.className=cls;if(value!==undefined)n.textContent=value;return n}
+function link(path,label,prefix="../"){const a=node("a","",label);a.setAttribute("href",prefix+encodeURI(path));return a}
+const size=25;
+let start=0,found=[];
+function entry(r){
+ const row=node("article"),src=node("div"),story=node("div"),files=node("div","targets");
+ src.append(node("span","number","Row "+r.entry),link(r.source,r.source,"../../"));src.lastChild.className="source";
+ const id=node("details");id.append(node("summary","","SHA-256"),node("code","",r.version));src.append(id);
+ story.append(node("span","badge"+(/limits|differences/.test(r.filters)?" caution":""),r.status.replace(/_/g," ")),node("h2","",r.question),node("p","",r.responsibility),node("p","limit",r.limits));
+ for(const [label,path,name] of [["Guide",r.guide,r.chapter==="shared"?"Verification":r.chapter.replace(/_/g," ")],["Calculation or check",r.section],["Saved result",r.output],["Evidence",r.evidence]]){
+  const d=node("div");d.append(node("span","",label),link(path+(label==="Saved result"&&r.folder?"/":""),name||path.split("/").pop()));files.append(d);
+ }
+ row.append(src,story,files);return row;
+}
+function show(){
+ const body=el("rows");body.textContent="";
+ const n=found.length,end=Math.min(start+size,n);
+ const msg=n?(start+1).toLocaleString("en-US")+"–"+end.toLocaleString("en-US")+" of "+n.toLocaleString("en-US")+" records":"No matching records";
+ el("count").textContent=msg;el("bottom").firstChild.textContent=msg;
+ for(const b of [el("back"),el("prev")])b.disabled=start===0;
+ for(const b of [el("forward"),el("next")])b.disabled=end>=n;
+ for(const r of found.slice(start,end))body.appendChild(entry(r));
+ if(!n)body.appendChild(node("p","message","Try fewer words or reset the filters."));
+}
+function filter(){
+ const words=norm(q.value).split(" ").filter(Boolean);
+ found=data.filter((r,i)=>(!chapter.value||chapter.value===r.chapter)&&(!scope.value||r.filters.split(" ").includes(scope.value))&&words.every(w=>searchable[i].includes(w)));
+ start=0;show();
+}
+function fromHash(){
+ const p=new URLSearchParams(location.hash.slice(1));q.value=p.get("q")||"";
+ chapter.value=p.get("chapter")||"";scope.value=p.get("scope")||"";filter();
+}
+function go(delta){start+=delta*size;show();el("count").scrollIntoView({block:"start"})}
+q.addEventListener("input",filter);
+chapter.addEventListener("change",filter);scope.addEventListener("change",filter);
+el("clear").onclick=()=>{q.value="";chapter.value="";scope.value="";filter();q.focus()};
+for(const b of [el("back"),el("prev")])b.onclick=()=>go(-1);
+for(const b of [el("forward"),el("next")])b.onclick=()=>go(1);
+document.querySelectorAll(".examples a").forEach(a=>a.addEventListener("click",event=>{
+ event.preventDefault();const p=new URLSearchParams(a.hash.slice(1));q.value=p.get("q")||"";chapter.value="";scope.value=p.get("scope")||"";filter();
+}));
+window.addEventListener("hashchange",fromHash);fromHash();
+</script></main></body></html>

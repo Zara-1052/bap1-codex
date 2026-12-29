@@ -1,0 +1,37 @@
+# From research/R   Rscript verification/rna/check_65gs14_15.R
+source("verification/rna/gst_checks.R")
+source("65_gst_scale/signal_grid.R")
+root <- file.path(gst_replay,"windows")
+x <- read_scale("read_selection.rds")
+v <- read4("selection.tsv.gz",root)
+checks <- arrays <- list()
+arrays$rows <- part4("all sorted IDs",x$positions$row,v$row)
+for (field in c("eligible","A_ns","B_ns")) arrays[[field]] <- part4(field,x[[field]],v[[field]])
+arrays$effect <- part4("Welch differences",x$delta,v$delta,1e-12,sign_test=TRUE)
+for (field in c("p","q")) arrays[[field]] <- part4(field,x[[field]],v[[field]],1e-8,TRUE,cut=c(.001,.05,.5))
+for (field in names(x$groups)) arrays[[field]] <- part4(field,x$groups[[field]],v[[field]])
+draw <- read4("draws.tsv",root)
+for (label in names(x$draws)) {
+  arrays[[paste0(label,"_bin")]] <- part4(paste(label,"membership"),x$draws[[label]]$assignment,
+                                            v[[paste0(label,"_bin")]])
+  arrays[[paste0(label,"_order")]] <- part4(paste(label,"draw order"),x$draws[[label]]$order,
+                                              draw$peak_id[draw$set==label])
+}
+checks$lib <- check_gst(old_scale,"v_heldout_libraries.tsv",read_scale("read_heldout_libraries.tsv"),"track",TRUE)
+contrasts <- read_scale("read_heldout_contrasts.tsv")
+checks$groups <- check_gst(old_scale,"v_heldout_contrasts.tsv",contrasts,"grp",TRUE)
+checks$earlier <- check_gst(old_scale,"v_heldout_contrasts_run1.tsv",contrasts,"grp",TRUE)
+tests <- read_scale("young_perm.tsv")
+checks$perm <- check_gst(old_scale,"v_young_perm.tsv",tests,c("test","statistic"),TRUE,hits="p_one_sided")
+checks$noise <- check_gst(old_scale,"v_young_noise.tsv",read_scale("young_noise.tsv"),c("grp","genotype","set"),TRUE)
+first <- readLines(file.path(old_scale,"verify/logs/v_young_perm_run1.log"))
+lines <- grep("^ *[0-9]+ +[a-zA-Z]",first,value=TRUE)
+before <- read.table(text=lines,row.names=1,header=FALSE)
+names(before) <- names(tests)
+i <- match(paste(before$test,before$statistic),paste(tests$test,tests$statistic))
+stopifnot(length(i)==12L,!anyNA(i))
+current <- tests[i,]
+current[4:6] <- lapply(current[4:6],round,4)
+checks$published <- compare_sheet(current,before,"first 12 published relabelings")
+finish_gst(checks,"s14_15")
+finish_arrays(arrays,"s14_15_assignments")

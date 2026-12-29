@@ -1,0 +1,130 @@
+Sun Dec 27 11:25:18 UTC 2026
+ATAC_REPLAY_MEAN=arithmetic ATAC_REFERENCE=fullpeak Rscript verification/rna/replay_64_models.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+Sensitivity only. Replaced the divisor in line 21 with mean(x).
+Replaying ../reviews/opus_audit/atac_counts/code/de.R under verification/rna/iterations/64_arithmetic/fullpeak 
+2026-12-27 11:26:00 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_01.rds 
+11:26:00 diffbind_full_library sig 11507 up 7658 down 3849 
+2026-12-27 11:26:38 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_02.rds 
+11:26:38 diffbind_full_library+date sig 12634 up 8447 down 4187 
+2026-12-27 11:27:04 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_03.rds 
+11:27:04 full_library_minus_chrM sig 12088 up 8130 down 3958 
+2026-12-27 11:27:41 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_04.rds 
+11:27:41 full_library_minus_chrM+date sig 12956 up 8730 down 4226 
+2026-12-27 11:28:07 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_05.rds 
+11:28:07 autosomal_fragments sig 12837 up 8898 down 3939 
+2026-12-27 11:28:44 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_06.rds 
+11:28:44 autosomal_fragments+date sig 13732 up 9508 down 4224 
+2026-12-27 11:29:13 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_07.rds 
+11:29:13 reads_in_peaks sig 16993 up 9793 down 7200 
+2026-12-27 11:29:54 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_08.rds 
+11:29:55 reads_in_peaks+date sig 20648 up 11980 down 8668 
+2026-12-27 11:30:24 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_09.rds 
+11:30:24 RLE_peaks sig 17025 up 7841 down 9184 
+2026-12-27 11:31:06 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_10.rds 
+11:31:06 RLE_peaks+date sig 20055 up 9118 down 10937 
+2026-12-27 11:31:35 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_11.rds 
+11:31:35 TMM_peaks sig 17140 up 8229 down 8911 
+2026-12-27 11:32:16 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_12.rds 
+11:32:16 TMM_peaks+date sig 19977 up 9518 down 10459 
+2026-12-27 11:32:41 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_13.rds 
+11:32:41 TMM_bins10k sig 5472 up 3942 down 1530 
+2026-12-27 11:33:16 captured verification/rna/iterations/64_arithmetic/fullpeak/fit_14.rds 
+11:33:16 TMM_bins10k+date sig 5403 up 3919 down 1484 
+calibration Pearson r: conc_ctrl 0.998807  conc_mut 0.9986176  (conc_mut-conc_ctrl) vs lab (Conc_mut-Conc_ctrl) 0.9867956  my DESeq2 lfc vs lab Fold 0.9540039 
+median (my conc - lab conc): ctrl -1.019646  mut -1.024905 
+    universe            size_factors         design     N   sig    up  down
+      <char>                  <char>         <char> <int> <int> <int> <int>
+ 1: fullpeak   diffbind_full_library      ~genotype 74435 11507  7658  3849
+ 2: fullpeak   diffbind_full_library ~date+genotype 74435 12634  8447  4187
+ 3: fullpeak full_library_minus_chrM      ~genotype 74435 12088  8130  3958
+ 4: fullpeak full_library_minus_chrM ~date+genotype 74435 12956  8730  4226
+ 5: fullpeak     autosomal_fragments      ~genotype 74435 12837  8898  3939
+ 6: fullpeak     autosomal_fragments ~date+genotype 74435 13732  9508  4224
+ 7: fullpeak          reads_in_peaks      ~genotype 74435 16993  9793  7200
+ 8: fullpeak          reads_in_peaks ~date+genotype 74435 20648 11980  8668
+ 9: fullpeak               RLE_peaks      ~genotype 74435 17025  7841  9184
+10: fullpeak               RLE_peaks ~date+genotype 74435 20055  9118 10937
+11: fullpeak               TMM_peaks      ~genotype 74435 17140  8229  8911
+12: fullpeak               TMM_peaks ~date+genotype 74435 19977  9518 10459
+13: fullpeak             TMM_bins10k      ~genotype 74435  5472  3942  1530
+14: fullpeak             TMM_bins10k ~date+genotype 74435  5403  3919  1484
+    pct_up pct_down up_share median_lfc lab_sig both_sig_same_dir lab_only
+     <num>    <num>    <num>      <num>   <int>             <int>    <int>
+ 1:  10.29     5.17    0.666     0.1537   13161             11286     1875
+ 2:  11.35     5.63    0.669     0.1535   13161             11821     1340
+ 3:  10.92     5.32    0.673     0.1547   13161             11656     1505
+ 4:  11.73     5.68    0.674     0.1571   13161             12008     1153
+ 5:  11.95     5.29    0.693     0.1667   13161             12079     1082
+ 6:  12.77     5.67    0.692     0.1697   13161             12346      815
+ 7:  13.16     9.67    0.576     0.0772   13161             12249      912
+ 8:  16.09    11.65    0.580     0.0761   13161             12652      509
+ 9:  10.53    12.34    0.461     0.0049   13161             11508     1653
+10:  12.25    14.69    0.455     0.0067   13161             12041     1120
+11:  11.06    11.97    0.480     0.0174   13161             11734     1427
+12:  12.79    14.05    0.476     0.0190   13161             12195      966
+13:   5.30     2.06    0.720     0.1879   13161              5450     7711
+14:   5.26     1.99    0.725     0.1949   13161              5359     7802
+    new_only lab_up_lost lab_down_lost sf_mut_over_ctrl_log2
+       <int>       <int>         <int>                 <num>
+ 1:      221        1531           344               -0.0547
+ 2:      813        1101           239               -0.0547
+ 3:      432        1196           309               -0.0558
+ 4:      948         927           226               -0.0558
+ 5:      758         746           336               -0.0683
+ 6:     1386         578           237               -0.0683
+ 7:     4744         876            36                0.0413
+ 8:     7996         488            21                0.0413
+ 9:     5517        1634            19                0.1163
+10:     8014        1107            13                0.1163
+11:     5406        1409            18                0.1042
+12:     7782         951            15                0.1042
+13:       22        5152          2559               -0.1242
+14:       44        5194          2608               -0.1242
+Captured 14 complete result tables.
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] edgeR_4.4.0                 limma_3.62.1               
+ [3] DESeq2_1.46.0               SummarizedExperiment_1.36.0
+ [5] Biobase_2.66.0              MatrixGenerics_1.18.0      
+ [7] matrixStats_1.5.0           GenomicRanges_1.58.0       
+ [9] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+[11] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+[13] data.table_1.17.0          
+
+loaded via a namespace (and not attached):
+ [1] generics_0.1.4          SparseArray_1.6.0       lattice_0.22-6         
+ [4] magrittr_2.0.3          grid_4.4.2              RColorBrewer_1.1-3     
+ [7] R.oo_1.27.1             jsonlite_2.0.0          Matrix_1.7-3           
+[10] R.utils_2.13.0          httr_1.4.7              UCSC.utils_1.2.0       
+[13] scales_1.4.0            codetools_0.2-20        abind_1.4-8            
+[16] cli_3.6.5               rlang_1.1.6             crayon_1.5.3           
+[19] XVector_0.46.0          R.methodsS3_1.8.2       DelayedArray_0.32.0    
+[22] S4Arrays_1.6.0          tools_4.4.2             parallel_4.4.2         
+[25] BiocParallel_1.40.0     dplyr_1.1.4             colorspace_2.1-1       
+[28] ggplot2_3.5.2           locfit_1.5-9.12         GenomeInfoDbData_1.2.13
+[31] vctrs_0.6.5             R6_2.6.1                lifecycle_1.0.4        
+[34] zlibbioc_1.52.0         pkgconfig_2.0.3         pillar_1.11.0          
+[37] gtable_0.3.6            glue_1.8.0              Rcpp_1.1.0             
+[40] statmod_1.5.0           tibble_3.3.0            tidyselect_1.2.1       
+[43] dichromat_2.0-0.1       farver_2.1.2            compiler_4.4.2         
+Sun Dec 27 11:33:19 UTC 2026

@@ -1,0 +1,24 @@
+Sat Dec 26 13:53:42 UTC 2026
+Rscript verification/rna/check_19p_weights.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    4    18 
+               table       field rows checked missing_disagreement outside
+1 four_group_weights   lowM_lowK 1520    1520                    0     334
+2 four_group_weights  lowM_highK 1520    1520                    0     370
+3 four_group_weights  highM_lowK 1520    1520                    0     370
+4 four_group_weights highM_highK 1520    1520                    0     360
+  decision     max_abs      largest_key     example_key             current
+1       35 0.009233669 ub_20325|1|no_S8  ub_374|1|no_S8 0.00145269011257096
+2       28 0.013138591 ub_20325|1|no_S8  ub_127|1|no_S8   0.014499254928957
+3       32 0.005744053  ub_1230|1|no_S8 ub_9560|1|no_S8 0.00551368880123496
+4       41 0.005757575  ub_8869|1|no_S8  ub_127|1|no_S8 0.00021115964549887
+             reference  pass
+1  0.00170211763977941 FALSE
+2   0.0138765080492591 FALSE
+3  0.00407938133230505 FALSE
+4 0.000264523888110846 FALSE
+Error in write_checks(checks, "verification/rna/19p_weights.tsv") : 
+  Inspect differences in verification/rna/19p_weights.tsv
+Execution halted

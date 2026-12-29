@@ -1,0 +1,77 @@
+Sun Dec 27 10:42:49 UTC 2026
+Rscript 72_tet_changes/section_72a_center_and_flank.R
+f6721723ba9eb86f667178bbaddc1991fefdfe069b1fec00d4ef8526cc407f8d  72_tet_changes/section_72a_center_and_flank.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       eligible
+late     FALSE   TRUE
+  FALSE  36198 117567
+  TRUE   18636  29469
+         id chrom  center eligible n_core n_flank  core_wt core_tko  flank_wt
+94472 94471  chr1 3120229     TRUE      1       4 0.000000        0  8.655529
+94473 94472  chr1 3121522     TRUE      1       5 1.666665        0  5.141736
+94478 94477  chr1 3248689    FALSE      0       3       NA       NA 61.111101
+94479 94478  chr1 3395692    FALSE      0       0       NA       NA        NA
+94483 94482  chr1 3525950    FALSE      0       2       NA       NA  0.000000
+94484 94483  chr1 3543792    FALSE      0       1       NA       NA 66.666698
+      flank_tko core_delta flank_delta  spatial
+94472         0   0.000000   -8.655529 8.655529
+94473         0  -1.666665   -5.141736 3.475071
+94478        50         NA  -11.111101       NA
+94479        NA         NA          NA       NA
+94483       100         NA  100.000000       NA
+94484         0         NA  -66.666698       NA
+    Min.  1st Qu.   Median     Mean  3rd Qu.     Max. 
+-180.000  -19.976    3.356    6.269   31.332  200.000 
+estimate     2.5%    97.5% 
+6.269236 5.749937 6.855934 
+common 1 : 147036 eligible anchors
+pconly 1 : 158545 eligible anchors
+strict 1 : 36571 eligible anchors
+common 3 : 79426 eligible anchors
+  support minimum   group n_selected     n core_sites flank_sites
+1  common       1 pc_late      48105 29469      74303      275398
+2  pconly       1 pc_late      48105 32904      93172      388028
+3  strict       1 pc_late      48105  3350       5456        8857
+4  common       3 pc_late      48105 10331      45632      116309
+          window    key estimate       lo       hi   pos   neg
+1 coreMinusFlank pcKO_h 6.269236 5.749937 6.855934 15825 13532
+2 coreMinusFlank pcKO_h 6.361880 5.857359 6.936494 17741 15083
+3 coreMinusFlank pcKO_h 5.132352 3.785337 6.602819  1823  1514
+4 coreMinusFlank pcKO_h 6.425019 5.817088 7.134986  5930  4396
+  support minimum  group1   group0         window    key estimate       lo
+1  common       1 pc_late pc_early coreMinusFlank pcKO_h 5.368240 4.391356
+2  pconly       1 pc_late pc_early coreMinusFlank pcKO_h 5.066959 4.267004
+3  strict       1 pc_late pc_early coreMinusFlank pcKO_h 4.961290 2.986680
+4  common       3 pc_late pc_early coreMinusFlank pcKO_h 5.388708 4.558876
+        hi
+1 6.533110
+2 5.930062
+3 6.953457
+4 6.250856
+Saved regional effects and exclusions in 72_tet_changes/tables 
+	Command being timed: "Rscript 72_tet_changes/section_72a_center_and_flank.R"
+	User time (seconds): 18.19
+	System time (seconds): 1.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1030144
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 482471
+	Voluntary context switches: 1883
+	Involuntary context switches: 95
+	Swaps: 0
+	File system inputs: 240
+	File system outputs: 46016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 10:43:08 UTC 2026

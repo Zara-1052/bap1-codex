@@ -1,0 +1,84 @@
+Sat Dec 26 14:47:22 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/external/replay_47_initial.py
+0b80d1e5586f21e2efd0bbed63094b22af90aae1ac25355748e15f5a4807355b  verification/external/replay_47_initial.py
+reversals 2f176936460e37d3e297f665e135b46d68ca7a3d4a957048d4a5fa61d6919b89
+shared availability _merge
+both          20971
+left_only        23
+right_only       20
+Name: count, dtype: int64
+fixed grid match 17561
+P12_mc 17561 0.6916904972743005
+P12_hmc 17561 0.7637718963859719
+adult_mc 17561 0.9273885060822087
+adult_hmc 17561 0.9377857164785216
+cohort measurement  threshold  selection early adult    n  early_total  adult_total  population
+vendor      vendor        0.0        all  M-H+  M+H- 5444        11404        10892       20971
+vendor      vendor        0.0   P12_both  M-H+  M+H-  390         1404          522        1586
+vendor      vendor        0.0 adult_both  M-H+  M+H- 3287         4740         6597        8382
+vendor      vendor        0.0  both_ages  M-H+  M+H-  278          873          403        1019
+vendor      vendor        0.0   P12_only  M-H+  M+H-  112          531          119         567
+vendor      vendor        0.0 adult_only  M-H+  M+H- 3009         3867         6194        7363
+all adult  M+H+  M+H-  M-H+  M-H-  zero
+early                              
+M+H+    332  1205   637   555     8
+M+H-    207  1661   326   523     6
+M-H+    583  5444  3031  2336    10
+M-H-    189  2570   434   830     6
+zero      4    12    13    11    38
+both_ages adult  M+H+  M+H-  M-H+  M-H-  zero
+early                              
+M+H+      7    34     5     0     0
+M+H-      4    85     0     1     0
+M-H+     11   278   509    75     0
+M-H-      0     6     0     4     0
+zero      0     0     0     0     0
+Stopped on zero standard errors [16 11  8  7] largest effect 0.0
+switching 5a4d8395b89d94d056cc4952d57bb2a5cc954fc5eae89c4e3186d5f61672bfd9
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_47_initial.py", line 60, in <module>
+    case["build"]()
+  File "/data2/codex/research/R/verification/external/iterations/47_initial/switching.py", line 65, in build
+    source=read(LEG/'P12_genes.tsv.gz').reset_index(names='source_idx')
+                ^^^
+NameError: name 'LEG' is not defined
+curvature 43b3fc7299908493bc1b297f9a8416e57285a483c4aed9470b07e6490a9ba46c
+genes hmc {'both_changes': 0.4301, 'hinge': 0.3106, 'linear': 0.3109, 'separate_ages': 0.4472, 'spline': 0.3349, 'spline_early': 0.3804}
+genes total {'both_changes': 0.2561, 'hinge': 0.1742, 'linear': 0.1637, 'separate_ages': 0.2307, 'spline': 0.1837, 'spline_early': 0.2219}
+genes share {'both_changes': 0.5174, 'hinge': 0.4287, 'linear': 0.4281, 'separate_ages': 0.526, 'spline': 0.454, 'spline_early': 0.4937}
+long hmc {'both_changes': 0.5558, 'hinge': 0.3398, 'linear': 0.3398, 'separate_ages': 0.5579, 'spline': 0.381, 'spline_early': 0.5231}
+long total {'both_changes': 0.2861, 'hinge': 0.0492, 'linear': 0.0342, 'separate_ages': 0.2434, 'spline': 0.0507, 'spline_early': 0.225}
+long share {'both_changes': 0.5713, 'hinge': 0.3933, 'linear': 0.3933, 'separate_ages': 0.5718, 'spline': 0.4325, 'spline_early': 0.5651}
+grid hmc {'both_changes': 0.4451, 'hinge': 0.2897, 'linear': 0.287, 'separate_ages': 0.4582, 'spline': 0.3207, 'spline_early': 0.4007}
+grid total {'both_changes': 0.1803, 'hinge': 0.0405, 'linear': 0.003, 'separate_ages': 0.1243, 'spline': 0.0524, 'spline_early': 0.1397}
+grid share {'both_changes': 0.5244, 'hinge': 0.3984, 'linear': 0.3949, 'separate_ages': 0.5363, 'spline': 0.4395, 'spline_early': 0.5075}
+Warning counts Mean of empty slice.                          90
+invalid value encountered in scalar divide    90
+Name: count, dtype: int64
+nonlinear.tsv 432 identical, missing {'panel': 0, 'metric': 0, 'model': 0, 'test_batch': 0, 'control_split': 0, 'n': 0, 'q2': 0, 'rho': 0, 'sign_negative': 0, 'mean_if_development_negative': 90, 'mean_if_development_positive': 0}
+curve_summary.tsv 108 identical, missing {'panel': 0, 'metric': 0, 'model': 0, 'test_batch': 0, 'n': 0, 'q2': 0, 'rho': 0}
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B verification/external/replay_47_initial.py"
+	User time (seconds): 146.65
+	System time (seconds): 1.79
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:28.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 621556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 341710
+	Voluntary context switches: 396
+	Involuntary context switches: 389
+	Swaps: 0
+	File system inputs: 74016
+	File system outputs: 4544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 14:49:50 UTC 2026

@@ -1,0 +1,2150 @@
+Sun Dec 27 11:42:33 UTC 2026
+ Rscript verification/rna/inspect_65_diffbind.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+
+## dba.count 
+function (DBA, peaks, minOverlap = 2, score = DBA_SCORE_NORMALIZED, 
+    fragmentSize = DBA$config$fragmentSize, summits = 200, filter = 1, 
+    bRemoveDuplicates = FALSE, bScaleControl = TRUE, bSubControl = is.null(DBA$greylist), 
+    mapQCth = DBA$config$mapQCth, filterFun = max, minCount = 0, 
+    bLog = FALSE, bUseSummarizeOverlaps = TRUE, readFormat = DBA_READS_DEFAULT, 
+    bParallel = DBA$config$RunParallel) 
+{
+    DBA <- pv.check(DBA, missing(peaks))
+    if (!is.null(DBA$resultObject)) {
+        if (DBA$resultObject == TRUE) {
+            return(pv.ResetResultScores(DBA, score))
+        }
+    }
+    if (minOverlap > length(DBA$peaks) && missing(peaks)) {
+        minOverlap <- length(DBA$peaks)
+    }
+    if (is.null(DBA$config$mergeOverlap)) {
+        maxGap <- as.integer(-1)
+    }
+    else {
+        maxGap <- as.integer(-DBA$config$mergeOverlap)
+    }
+    bUseLast <- FALSE
+    res <- NULL
+    resetContrasts <- TRUE
+    if (is.logical(summits)) {
+        if (summits == FALSE) {
+            DBA$summits = NULL
+            summits <- -1
+        }
+        else {
+            summits <- 0
+        }
+    }
+    if (!missing(peaks)) {
+        if (is.null(peaks) && missing(summits)) {
+            summits <- -1
+        }
+        else if (is.null(peaks) && summits == 0) {
+            summits <- -1
+        }
+    }
+    if ((summits > -1) && missing(peaks) && !is.null(DBA$summits)) {
+        if (DBA$summits == 0) {
+            peaks = NULL
+        }
+        else {
+            if (summits != DBA$summits) {
+                stop("Can not change value of summits. Re-run from peaks.")
+            }
+            else {
+                warning("No action taken, returning passed object...")
+                res <- DBA
+            }
+        }
+    }
+    if (!missing(peaks)) {
+        if (is.null(peaks)) {
+            if (!is.null(DBA$minCount)) {
+                if (DBA$minCount != minCount) {
+                  warning("Unable to reset minCount without re-counting (peaks can not be NULL).", 
+                    call. = FALSE)
+                }
+            }
+            else {
+                DBA$minCount <- minCount
+            }
+        }
+    }
+    if (!missing(peaks) || length(filter) > 1) {
+        if (is.null(peaks) || length(filter) > 1) {
+            callers <- unique(DBA$class[DBA_CALLER, ])
+            if ((length(callers) == 1) & (callers[1] == "counts")) {
+                DBA <- pv.check(DBA)
+                if (summits != -1) {
+                  if (summits > 0) {
+                    res <- pv.Recenter(DBA, summits, 1:length(DBA$peaks), 
+                      DBA$called)
+                    res <- pv.counts(res, peaks = res$merged, 
+                      defaultScore = score, bLog = bLog, insertLength = fragmentSize, 
+                      bOnlyCounts = TRUE, bCalledMasks = TRUE, 
+                      minMaxval = filter, bParallel = bParallel, 
+                      bUseLast = bUseLast, bWithoutDupes = bRemoveDuplicates, 
+                      bScaleControl = bScaleControl, filterFun = filterFun, 
+                      bLowMem = bUseSummarizeOverlaps, readFormat = readFormat, 
+                      summits = 0, minMappingQuality = mapQCth, 
+                      bRecentered = TRUE, minCount = minCount, 
+                      bSubControl = bSubControl, maxGap = maxGap)
+                    res$summits <- summits
+                    res$norm <- DBA$norm
+                    res <- pv.reNormalize(res)
+                  }
+                }
+                else {
+                  if (length(filter) > 1) {
+                    DBA <- pv.setScore(DBA, score = score, bLog = bLog, 
+                      minMaxval = 0, filterFun = filterFun)
+                    res <- pv.filterRate(DBA, filter, filterFun = filterFun)
+                  }
+                  else {
+                    res <- pv.setScore(DBA, score = score, bLog = bLog, 
+                      minMaxval = filter, filterFun = filterFun)
+                  }
+                  resetContrasts = FALSE
+                }
+            }
+            else {
+                stop("DBA object must contain only counts")
+            }
+        }
+        else {
+            peaks <- pv.DataType2Peaks(peaks)
+        }
+    }
+    if (is.null(res)) {
+        res <- pv.counts(DBA, peaks = peaks, minOverlap = minOverlap, 
+            defaultScore = score, bLog = bLog, insertLength = fragmentSize, 
+            bOnlyCounts = TRUE, bCalledMasks = TRUE, minMaxval = filter, 
+            bParallel = bParallel, bUseLast = bUseLast, bWithoutDupes = bRemoveDuplicates, 
+            bScaleControl = bScaleControl, filterFun = filterFun, 
+            bLowMem = bUseSummarizeOverlaps, readFormat = readFormat, 
+            summits = summits, minMappingQuality = mapQCth, minCount = minCount, 
+            bSubControl = bSubControl, maxGap = maxGap)
+        if (summits != -1) {
+            res$summits <- summits
+        }
+        res$norm <- DBA$norm
+        res <- pv.reNormalize(res)
+    }
+    if (resetContrasts && length(res$contrasts) > 0) {
+        for (i in 1:length(res$contrasts)) {
+            res$contrasts[[i]]$edgeR <- NULL
+            res$contrasts[[i]]$DESeq <- NULL
+        }
+    }
+    if (!is(res, "integer")) {
+        if (DBA$config$bCorPlot) {
+            try(dba.plotHeatmap(res, correlations = TRUE), silent = TRUE)
+        }
+        if (is(res, "DBA")) {
+            res$SN <- pv.checkSN(res)
+        }
+        if (!is(res, "DBA")) {
+            class(res) <- "DBA"
+        }
+        if (!is.null(DBA$ChIPQCobj)) {
+            res <- checkQCobj(DBA$ChIPQCobj, res)
+        }
+    }
+    pv.gc(force = FALSE)
+    return(res)
+}
+
+## pv.counts 
+function (pv, peaks, minOverlap = 2, defaultScore = PV_SCORE_NORMALIZED, 
+    bLog = TRUE, insertLength = 0, bOnlyCounts = TRUE, bCalledMasks = TRUE, 
+    minMaxval = PV_DEFAULT_FILTER, filterFun = max, bParallel = FALSE, 
+    bUseLast = FALSE, bWithoutDupes = FALSE, bScaleControl = FALSE, 
+    bSignal2Noise = TRUE, bLowMem = FALSE, readFormat = PV_READS_DEFAULT, 
+    summits, minMappingQuality = 0, maxGap = -1, bRecentered = FALSE, 
+    minCount = 0, bSubControl = FALSE) 
+{
+    pv <- pv.check(pv)
+    if (sum(is.na(pv$class[PV_BAMREADS, ]))) {
+        stop("Can't count: some peaksets are not associated with a .bam file.", 
+            call. = FALSE)
+    }
+    pv$class[PV_BAMCONTROL, pv$class[PV_BAMCONTROL, ] == ""] = NA
+    if (minOverlap > 0 && minOverlap < 1) {
+        minOverlap <- ceiling(length(pv$peaks) * minOverlap)
+    }
+    bRecenter <- FALSE
+    saveLowMem <- bLowMem
+    if (is.logical(summits) && summits == FALSE) {
+        summits <- -1
+    }
+    if (summits != -1) {
+        if (bLowMem == TRUE) {
+            bLowMem <- bRecentered
+            if (bRecentered == TRUE) {
+                summits <- -1
+            }
+            else {
+                message("Computing summits...")
+            }
+        }
+        if (is.logical(summits) && summits == TRUE) {
+            summits = 0
+        }
+        if (summits > 0) {
+            bRecenter = TRUE
+        }
+    }
+    bed <- NULL
+    called <- NULL
+    if (!missing(peaks)) {
+        if (is.vector(peaks)) {
+            if (is.character(peaks)) {
+                tmp <- pv.peakset(NULL, peaks)
+                pv$chrmap <- tmp$chrmap
+                peaks <- tmp$peaks[[1]]
+                if (is.character(peaks[1, 1])) {
+                  peaks[, 1] <- factor(peaks[, 1], pv$chrmap)
+                }
+            }
+            else {
+                saveCorPlot <- pv$config$bCorPlot
+                pv$config$bCorPlot <- FALSE
+                tmp <- dba(pv, mask = peaks, minOverlap = minOverlap)
+                pv$config$bCorPlot <- saveCorPlot
+                pv$chrmap <- tmp$chrmap
+                bed <- tmp$binding[, 1:3]
+                if (!is.null(tmp$allcalled)) {
+                  tmp$called <- tmp$allcalled
+                }
+                called <- tmp$called[pv.overlaps(tmp, minOverlap), 
+                  ]
+            }
+        }
+        else {
+            pv$chrmap <- unique(as.character(peaks[, 1]))
+            rownames(peaks) <- 1:nrow(peaks)
+            if (is.character(peaks[1, 1])) {
+                peaks[, 1] <- factor(peaks[, 1], pv$chrmap)
+            }
+            if (!is.null(pv$called)) {
+                if (nrow(peaks) == do.nrow(pv$called)) {
+                  called <- pv$called
+                }
+                else {
+                  pv$allcalled <- pv$called <- called <- NULL
+                }
+            }
+            peaks <- pv.peaksort(peaks)
+        }
+        if (is.null(bed)) {
+            colnames(peaks)[1:3] <- c("CHR", "START", "END")
+            bed <- mergePeaks(peaks[, 1:3], maxGap)
+        }
+    }
+    else {
+        overlaps <- pv.overlaps(pv, minOverlap)
+        if (minOverlap == pv$minOverlap) {
+            bed <- pv$binding[, 1:3]
+        }
+        else {
+            bed <- pv$merged[overlaps, ]
+        }
+        if (!is.null(pv$allcalled)) {
+            pv$called <- pv$allcalled[overlaps, ]
+        }
+        else {
+            called <- pv$called[overlaps, ]
+        }
+    }
+    bed <- pv.check1(bed)
+    called <- pv.check1(called)
+    if (nrow(bed) == 0) {
+        stop("Zero peaks to count!", call. = FALSE)
+    }
+    bed <- as.data.frame(pv.peaksort(bed, pv$chrmap))
+    bed[, 1] <- pv$chrmap[bed[, 1]]
+    numChips <- ncol(pv$class)
+    chips <- unique(pv$class[PV_BAMREADS, ])
+    chips <- unique(chips[!is.na(chips)])
+    inputs <- pv$class[PV_BAMCONTROL, ]
+    inputs <- unique(inputs[!is.na(inputs)])
+    todo <- unique(c(chips, inputs))
+    if (!pv.checkExists(todo)) {
+        stop("Some read files could not be accessed. See warnings for details.", 
+            call. = FALSE)
+    }
+    if (length(insertLength) == 1) {
+        insertLength <- rep(insertLength, length(todo))
+    }
+    if (length(insertLength) < length(todo)) {
+        warning("Fewer fragment sizes than libraries -- using mean fragment size for missing values", 
+            call. = FALSE)
+        insertLength <- c(insertLength, rep(mean(insertLength), 
+            length(todo) - length(insertLength)))
+    }
+    if (length(insertLength) > length(todo)) {
+        warning("More fragment sizes than libraries", call. = FALSE)
+    }
+    todorecs <- NULL
+    for (i in 1:length(todo)) {
+        newrec = NULL
+        newrec$bamfile <- todo[i]
+        newrec$insert <- insertLength[1]
+        todorecs <- pv.listadd(todorecs, newrec)
+    }
+    yieldSize <- 5e+06
+    mode <- "IntersectionNotEmpty"
+    singleEnd <- NULL
+    interfeature <- TRUE
+    scanbamparam <- NULL
+    addfuns <- NULL
+    if (bLowMem) {
+        requireNamespace("Rsamtools", quietly = TRUE)
+        addfuns <- c("BamFileList", "summarizeOverlaps", "ScanBamParam", 
+            "scanBamFlag", "countBam", "SummarizedExperiment")
+        if (insertLength[1] != 0) {
+        }
+        bAllBam <- TRUE
+        if (!is.null(pv$config$yieldSize)) {
+            yieldSize <- pv$config$yieldSize
+        }
+        if (!is.null(pv$config$intersectMode)) {
+            mode <- pv$config$intersectMode
+        }
+        if (!is.null(pv$config$inter.feature)) {
+            interfeature <- pv$config$inter.feature
+        }
+        if (is.null(pv$config$singleEnd)) {
+        }
+        else {
+            singleEnd <- pv$config$singleEnd
+        }
+        if (!is.null(singleEnd)) {
+            if (singleEnd) {
+                message("Reads will be counted as Single-end.")
+            }
+            else {
+                message("Reads will be counted as Paired-end.")
+            }
+        }
+        if (!is.null(pv$config$fragments)) {
+            fragments <- pv$config$fragments
+        }
+        else fragments <- FALSE
+        scanbamparam <- pv$config$scanbamparam
+    }
+    if (!bUseLast) {
+        pv <- dba.parallel(pv)
+        if ((pv$config$parallelPackage > 0) && bParallel) {
+            params <- dba.parallel.params(pv$config, c("pv.do_getCounts", 
+                "pv.getCounts", "pv.bamReads", "pv.BAMstats", 
+                "fdebug", addfuns))
+            results <- dba.parallel.lapply(pv$config, params, 
+                todorecs, pv.do_getCounts, bed, bWithoutDupes = bWithoutDupes, 
+                bLowMem, yieldSize, mode, singleEnd, scanbamparam, 
+                readFormat, summits, fragments, minMappingQuality, 
+                minCount, interfeature)
+        }
+        else {
+            results <- NULL
+            for (job in todorecs) {
+                message("Sample: ", job, " ")
+                results <- pv.listadd(results, pv.do_getCounts(job, 
+                  bed, bWithoutDupes = bWithoutDupes, bLowMem, 
+                  yieldSize, mode, singleEnd, scanbamparam, readFormat, 
+                  summits, fragments, minMappingQuality, minCount, 
+                  interfeature))
+            }
+        }
+        if (PV_DEBUG) {
+        }
+    }
+    else {
+        if (PV_DEBUG) {
+            load("dba_last_result.RData")
+        }
+        else {
+            warning("Can't load last result: debug off")
+        }
+    }
+    pv.gc()
+    redoScore <- defaultScore
+    if (bSubControl) {
+        defaultScore <- PV_SCORE_RPKM_MINUS
+    }
+    else {
+        defaultScore <- PV_SCORE_RPKM
+    }
+    if (defaultScore == redoScore) 
+        redoScore <- 0
+    errors <- vapply(results, function(x) if (is.list(x)) 
+        return(FALSE)
+    else return(TRUE), TRUE)
+    if (sum(errors)) {
+        errors <- which(errors)
+        for (err in errors) {
+            if (is(results[[err]], "try-error")) {
+                warning(strsplit(results[[err]][1], "\n")[[1]][2], 
+                  call. = FALSE)
+            }
+            else {
+                warning(results[[err]], call. = FALSE)
+            }
+        }
+        stop("Error processing one or more read files. Check warnings().", 
+            call. = FALSE)
+    }
+    allchips <- unique(pv$class[c(PV_BAMREADS, PV_BAMCONTROL), 
+        ])
+    numAdded <- 0
+    mergedsamps <- NULL
+    for (chipnum in 1:numChips) {
+        if (pv.nodup(pv, chipnum)) {
+            jnum <- which(todo %in% pv$class[PV_BAMREADS, chipnum])
+            cond <- results[[jnum]]
+            if (length(cond$counts) == 0) {
+                warning("ERROR IN PROCESSING ", todo[jnum], call. = FALSE)
+            }
+            if (length(cond$libsize) == 0) {
+                warning("ERROR IN PROCESSING ", todo[jnum], call. = FALSE)
+            }
+            if (!is.na(pv$class[PV_BAMCONTROL, chipnum])) {
+                cnum <- which(todo %in% pv$class[PV_BAMCONTROL, 
+                  chipnum])
+                cont <- results[[cnum]]
+                if (length(cont$counts) == 0) {
+                  warning("ERROR IN PROCESSING ", todo[cnum], 
+                    call. = FALSE)
+                }
+                if (bScaleControl == TRUE) {
+                  if (cond$libsize > 0) {
+                    scale <- cond$libsize/cont$libsize
+                    if (scale > 1) 
+                      scale <- 1
+                    if (scale != 0) {
+                      cont$counts <- ceiling(cont$counts * scale)
+                    }
+                  }
+                }
+            }
+            else {
+                cont <- NULL
+                cont$counts <- rep(minCount, length(cond$counts))
+                cont$rpkm <- rep(minCount, length(cond$rpkm))
+            }
+            cond$counts[cond$counts < minCount] <- minCount
+            rpkm_fold <- cond$rpkm/cont$rpkm
+            reads_fold <- cond$counts/cont$counts
+            rpkm_minus <- cond$rpkm - cont$rpkm
+            rpkm_minus[rpkm_minus < minCount] <- minCount
+            reads_minus <- cond$counts - cont$counts
+            reads_minus[reads_minus < minCount] <- minCount
+            if (bLog) {
+                rpkm_fold <- log2(rpkm_fold)
+                reads_fold <- log2(reads_fold)
+            }
+            if (defaultScore == PV_RES_RPKM) {
+                scores <- cond$rpkm
+            }
+            else if (defaultScore == PV_RES_RPKM_FOLD) {
+                scores <- rpkm_fold
+            }
+            else if (defaultScore == PV_RES_RPKM_MINUS) {
+                scores <- rpkm_minus
+            }
+            else if (defaultScore == PV_RES_READS) {
+                scores <- cond$counts
+            }
+            else if (defaultScore == PV_RES_READS_FOLD) {
+                scores <- reads_fold
+            }
+            else if (defaultScore == PV_RES_READS_MINUS) {
+                scores <- reads_minus
+            }
+            if (summits != -1) {
+                res <- cbind(bed, scores, cond$rpkm, cond$counts, 
+                  cont$rpkm, cont$counts, cond$summits, cond$heights)
+                colnames(res) <- c("Chr", "Start", "End", "Score", 
+                  "RPKM", "Reads", "cRPKM", "cReads", "Summits", 
+                  "Heights")
+            }
+            else {
+                res <- cbind(bed, scores, cond$rpkm, cond$counts, 
+                  cont$rpkm, cont$counts)
+                colnames(res) <- c("Chr", "Start", "End", "Score", 
+                  "RPKM", "Reads", "cRPKM", "cReads")
+            }
+            pv <- pv.peakset(pv, peaks = res, sampID = pv$class[PV_ID, 
+                chipnum], tissue = pv$class[PV_TISSUE, chipnum], 
+                factor = pv$class[PV_FACTOR, chipnum], condition = pv$class[PV_CONDITION, 
+                  chipnum], treatment = pv$class[PV_TREATMENT, 
+                  chipnum], consensus = TRUE, peak.caller = "counts", 
+                control = pv$class[PV_CONTROL, chipnum], reads = cond$libsize, 
+                replicate = pv$class[PV_REPLICATE, chipnum], 
+                readBam = pv$class[PV_BAMREADS, chipnum], controlBam = pv$class[PV_BAMCONTROL, 
+                  chipnum], spikein = pv$class[PV_SPIKEIN, chipnum], 
+                scoreCol = 0, bRemoveM = FALSE, bRemoveRandom = FALSE, 
+                bMakeMasks = FALSE)
+            numAdded <- numAdded + 1
+        }
+        else {
+            mergedsamps <- c(mergedsamps, chipnum)
+        }
+    }
+    pv.gc()
+    if (redoScore > 0) {
+        pv$score <- redoScore
+    }
+    else {
+        pv$score <- defaultScore
+    }
+    pv$maxFilter <- minMaxval
+    pv$filterFun <- filterFun
+    pv$bSubControl <- bSubControl
+    if (bOnlyCounts) {
+        if (!is.null(mergedsamps)) {
+            warning("Samples have been merged or lost during counting. ", 
+                "Check for duplicate bam files.", call. = FALSE)
+            pv$called <- pv$called[, -mergedsamps]
+            pv$class <- pv$class[, -mergedsamps]
+            if (!is.null(pv$called)) {
+                pv$allcalled <- pv$allcalled[, -mergedsamps]
+            }
+            pv$peaks <- pv$peaks[-mergedsamps]
+            pv$binding < pv$binding[, -(mergedsamps + 3)]
+        }
+        numpeaks <- length(pv$peaks)
+        if (bRecenter) {
+            if (is.null(called)) {
+                called <- pv$called
+            }
+            res <- pv.Recenter(pv, summits, (numpeaks - numAdded + 
+                1):numpeaks, called)
+            if (redoScore > 0) {
+                defaultScore <- redoScore
+                redoScore <- 0
+            }
+            res <- pv.counts(res, peaks = res$merged, defaultScore = defaultScore, 
+                bLog = bLog, insertLength = insertLength, bOnlyCounts = TRUE, 
+                bCalledMasks = TRUE, minMaxval = minMaxval, filterFun = filterFun, 
+                bParallel = bParallel, bWithoutDupes = bWithoutDupes, 
+                bScaleControl = bScaleControl, bSignal2Noise = bSignal2Noise, 
+                bLowMem = saveLowMem, readFormat = readFormat, 
+                summits = 0, bRecentered = TRUE, minMappingQuality = minMappingQuality, 
+                maxGap = maxGap)
+            pv.gc()
+            return(res)
+        }
+        else {
+            savecalled <- pv$called
+            if (!is.null(savecalled)) {
+                if (ncol(savecalled) == numAdded) {
+                  pv$called <- pv$allcalled <- NULL
+                }
+            }
+            res <- pv.vectors(pv, (numpeaks - numAdded + 1):numpeaks, 
+                minOverlap = 1, bAllSame = TRUE)
+            if (is.null(res$called)) {
+                if (!is.null(savecalled)) {
+                  if (nrow(savecalled) == nrow(res$peaks[[length(res$peaks)]])) {
+                    res$called <- savecalled
+                  }
+                }
+                else if (!is.null(called)) {
+                  if (nrow(called) == nrow(res$peaks[[length(res$peaks)]])) {
+                    res$called <- called
+                  }
+                }
+            }
+            if (bRecentered) {
+                if (!is.null(res$called)) {
+                  if (nrow(res$called) == nrow(res$peaks[[length(res$peaks)]])) {
+                    called <- res$called
+                  }
+                  else {
+                    called <- pv$called
+                  }
+                }
+            }
+        }
+        if (!missing(minMaxval)) {
+            data <- pv.check1(res$binding[, 4:ncol(res$binding)])
+            maxs <- apply(data, 1, filterFun)
+            tokeep <- maxs >= minMaxval
+            if (sum(tokeep) < length(tokeep)) {
+                if (sum(tokeep) > 1) {
+                  res$binding <- pv.check1(res$binding[tokeep, 
+                    ])
+                  rownames(res$binding) <- 1:sum(tokeep)
+                  for (i in 1:length(res$peaks)) {
+                    res$peaks[[i]] <- res$peaks[[i]][tokeep, 
+                      ]
+                    rownames(res$peaks[[i]]) <- 1:sum(tokeep)
+                  }
+                  if (!is.null(res$called)) {
+                    res$called <- res$called[tokeep, ]
+                  }
+                  res <- pv.vectors(res, minOverlap = 1, bAllSame = pv.allSame(res))
+                }
+                else {
+                  stop("No sites have activity greater than filter value.", 
+                    call. = FALSE)
+                }
+            }
+        }
+        else {
+            minMaxval <- PV_DEFAULT_FILTER
+        }
+        if (redoScore > 0) {
+            res <- pv.setScore(res, redoScore, minMaxval = minMaxval, 
+                filterFun = filterFun, bSignal2Noise = bSignal2Noise)
+        }
+        if (is.null(res$called)) {
+            res$called <- called
+        }
+    }
+    else {
+        if (redoScore > 0) {
+            res <- pv.setScore(res, redoScore, minMaxval = minMaxval, 
+                filterFun = filterFun, bSignal2Noise = bSignal2Noise)
+        }
+        res <- pv.vectors(pv, bAllSame = pv.allSame(pv))
+    }
+    if (bSignal2Noise) {
+        res$SN <- pv.Signal2Noise(res)
+    }
+    res$minCount <- minCount
+    pv.gc()
+    return(res)
+}
+
+## pv.getPlotData 
+function (pv, attributes = PV_GROUP, contrast = 1, method = DBA_DESEQ2, 
+    th = 0.05, bUsePval = FALSE, bNormalized = TRUE, report, 
+    bPCA = FALSE, bLog = TRUE, minval, maxval, mask, fold = 0, 
+    bFlip = FALSE, precision = 2:3) 
+{
+    if (contrast > length(pv$contrasts)) {
+        stop("Specified contrast number is greater than number of contrasts", 
+            call. = FALSE)
+        return(NULL)
+    }
+    con <- pv$contrasts[[contrast]]
+    if (is.null(con$group1)) {
+        pv <- pv.getPlotDataComplexContrast(pv = pv, attributes - 
+            attributes, contrast = contrast, method = method, 
+            bUsePval = bUsePval, mask = mask, bNormalized = bNormalized, 
+            report = report, bLog = bLog, minval = minval, maxval = maxval, 
+            fold = fold, precision = precision)
+        return(pv)
+    }
+    if (missing(report)) {
+        report <- pv.DBAreport(pv, contrast = contrast, method = method, 
+            th = th, bUsePval = bUsePval, bNormalized = bNormalized, 
+            bCounts = TRUE, bSupressWarning = TRUE, minFold = fold, 
+            bFlip = bFlip, precision = precision)
+        if (is.null(report)) {
+            stop("Unable to plot -- no sites within threshold", 
+                call. = FALSE)
+        }
+    }
+    else {
+        report <- report[abs(report$Fold) >= fold, ]
+    }
+    if (nrow(report) == 1) {
+        stop("Only one site to plot -- need at least 2!", call. = FALSE)
+    }
+    if (!missing(mask)) {
+        if (!is.logical(mask)) {
+            if (max(mask) > length(pv$peaks)) {
+                stop("Invalid sample number in mask.", call. = FALSE)
+            }
+            temp <- rep(FALSE, length(pv$peaks))
+            temp[mask] <- TRUE
+            mask <- temp
+        }
+        if (!bFlip) {
+            group1 <- con$group1 & mask
+            group2 <- con$group2 & mask
+        }
+        else {
+            group1 <- con$group2 & mask
+            group2 <- con$group1 & mask
+        }
+        sites <- as.numeric(rownames(report))
+        extra <- mask & !(group1 | group2)
+        allsamps <- c(which(group1), which(group2), which(extra))
+        numsamps <- length(allsamps)
+        domap <- matrix(0, length(sites), 0)
+        if (sum(group1)) {
+            domap <- cbind(domap, pv$binding[sites, 3 + which(group1)])
+        }
+        if (sum(group2)) {
+            domap <- cbind(domap, pv$binding[sites, 3 + which(group2)])
+        }
+        if (sum(extra)) {
+            domap <- cbind(domap, pv$binding[sites, 3 + which(extra)])
+        }
+        rownames(domap) <- rownames(report)
+        colnames(domap) <- pv$class[PV_ID, allsamps]
+        con$group1 <- group1
+        con$group2 <- group2
+        peaks <- pv$peaks[allsamps]
+        for (i in 1:length(peaks)) {
+            peaks[[i]] <- peaks[[i]][sites, ]
+        }
+    }
+    else {
+        if (!bFlip) {
+            group1 <- con$group1
+            group2 <- con$group2
+        }
+        else {
+            group1 <- con$group2
+            group2 <- con$group1
+        }
+        allsamps <- c(which(group1), which(group2))
+        extra <- rep(FALSE, ncol(pv$class))
+        repcols <- colnames(report)
+        numsamps <- sum(group1) + sum(group2)
+        if (length(repcols) < (numsamps + 9)) {
+            stop("Report does not have count data, re-run dba.report with bCounts=TRUE", 
+                call. = FALSE)
+        }
+        first <- 10
+        if (repcols[10] == "Called1") {
+            if (length(repcols) < (numsamps + 11)) {
+                stop("Report does not have count data, re-run dba.report with bCounts=TRUE", 
+                  call. = FALSE)
+            }
+            first <- 12
+        }
+        domap <- report[, first:(first + numsamps - 1)]
+        group1 <- rep(FALSE, numsamps)
+        group2 <- rep(TRUE, numsamps)
+        group1[1:sum(con$group1)] <- TRUE
+        group2[1:sum(con$group1)] <- FALSE
+        con$group1 <- group1
+        con$group2 <- group2
+        sites <- as.numeric(rownames(report))
+        peaks <- pv$peaks[allsamps]
+        for (i in 1:length(peaks)) {
+            peaks[[i]] <- peaks[[i]][sites, ]
+        }
+    }
+    if (bLog) {
+        domap[domap <= 0] = 1
+        domap <- log2(domap)
+        if (missing(minval)) {
+            minval <- 0
+        }
+        else {
+            minval <- max(0, minval)
+        }
+    }
+    if (!missing(minval)) {
+        domap[domap < minval] = minval
+    }
+    if (!missing(maxval)) {
+        domap[domap > maxval] <- maxval
+    }
+    pv$binding <- cbind(report[, 1:3], domap)
+    pv$class <- pv$class[, allsamps]
+    pv$peaks <- peaks
+    pv$called <- pv$called[sites, allsamps]
+    pv$merged <- pv$binding[, 1:3]
+    pv$totalMerged <- do.nrow(pv$merged)
+    pv$contrasts <- list(pv$contrasts[[contrast]])
+    pv$contrasts[[1]]$group1 <- rep(FALSE, ncol(pv$class))
+    pv$contrasts[[1]]$group2 <- rep(FALSE, ncol(pv$class))
+    if (sum(con$group1)) {
+        pv$contrasts[[1]]$group1[1:sum(con$group1)] <- TRUE
+    }
+    if (sum(con$group2)) {
+        pv$contrasts[[1]]$group2[(sum(con$group1) + 1):(sum(con$group1) + 
+            sum(con$group2))] <- TRUE
+    }
+    if (bPCA) {
+        if (attributes[1] == PV_GROUP) {
+            pv$class[PV_ID, ] <- c(rep(con$name1, sum(con$group1)), 
+                rep(con$name2, sum(con$group2)), rep("other", 
+                  sum(extra)))
+        }
+    }
+    return(pv)
+}
+
+## dba.plotPCA 
+function (DBA, attributes, minval, maxval, contrast, method = DBA$config$AnalysisMethod, 
+    th = DBA$config$th, bUsePval = DBA$config$bUsePval, report, 
+    score, bLog = TRUE, mask, sites, label, cor = FALSE, b3D = FALSE, 
+    vColors, dotSize, labelSize, labelCols, components = 1:3, 
+    ...) 
+{
+    DBA <- pv.check(DBA, bCheckEmpty = TRUE)
+    mask <- pv.setMask(DBA, mask, contrast)
+    if (missing(contrast) && !missing(score)) {
+        saveCorPlot <- DBA$config$bCorPlot
+        DBA$config$bCorPlot <- FALSE
+        DBA <- dba.count(DBA, peaks = NULL, score = score)
+        DBA$config$bCorPlot <- saveCorPlot
+    }
+    else if (!missing(score)) {
+        warning("score parameter ignored when contrast is specified")
+    }
+    if (missing(label)) {
+        label <- NULL
+    }
+    else {
+        if (missing(labelSize)) {
+            labelSize = 0.8
+        }
+        if (missing(labelCols)) {
+            labelCols = "black"
+        }
+    }
+    if (!missing(contrast)) {
+        if (missing(attributes)) {
+            attributes <- DBA_GROUP
+        }
+        if (missing(dotSize)) {
+            dotSize <- NULL
+        }
+        if (!missing(report)) {
+            report <- pv.DataType2Peaks(report)
+        }
+        DBA <- pv.getPlotData(DBA, attributes = attributes, contrast = contrast, 
+            report = report, method = method, th = th, bUsePval = bUsePval, 
+            bNormalized = TRUE, bPCA = TRUE, minval = minval, 
+            maxval = maxval, mask = mask, bLog = FALSE)
+        if (attributes[1] == PV_GROUP) {
+            if (length(unique(DBA$class[PV_ID, ])) != ncol(DBA$class)) {
+                attributes <- PV_ID
+            }
+            else {
+                attributes <- pv.attributePCA(DBA)
+            }
+        }
+        res <- pv.plotPCA(DBA, attributes = attributes, size = dotSize, 
+            cor = cor, b3D = b3D, vColors = vColors, label = label, 
+            bLog = bLog, labelSize = labelSize, labelCols = labelCols, 
+            comps = components, ...)
+    }
+    else {
+        if (missing(attributes)) {
+            attributes <- pv.attributePCA(DBA)
+        }
+        res <- pv.plotPCA(DBA, attributes = attributes, size = dotSize, 
+            mask = mask, sites = sites, b3D = b3D, vColors = vColors, 
+            label = label, bLog = bLog, labelSize = labelSize, 
+            labelCols = labelCols, comps = components, ...)
+    }
+    invisible(res)
+}
+
+## pv.plotPCA 
+function (pv, attributes = PV_ID, second, third, fourth, size, 
+    mask, numSites, sites, cor = FALSE, comps = 1:3, b3D = TRUE, 
+    vColors, label = NULL, bLog = TRUE, labelSize = 0.8, labelCols = "black", 
+    ...) 
+{
+    pv <- pv.check(pv)
+    if (length(comps) == 1) {
+        c1 <- comps
+        c2 <- comps + 1
+        c3 <- comps + 2
+    }
+    else {
+        c1 <- comps[1]
+        c2 <- comps[2]
+        if (length(comps) == 2) {
+            c3 <- comps[2] + 1
+        }
+        else {
+            c3 <- comps[3]
+        }
+    }
+    compnums <- c(c1, c2, c3)
+    class <- attributes[1]
+    if (length(attributes) > 1) {
+        second <- attributes[2]
+        if (length(attributes) > 2) {
+            third <- attributes[3]
+        }
+        if (length(attributes) > 3) {
+            fourth <- attributes[4]
+        }
+    }
+    if (missing(sites)) 
+        sites <- NULL
+    if (missing(numSites)) {
+        numSites <- do.nrow(pv$binding)
+    }
+    config <- pv$config
+    if (!missing(mask) || !missing(numSites)) {
+        if (missing(mask)) {
+            mask <- rep(TRUE, ncol(pv$class))
+        }
+        pv <- pv.pcmask(pv, numSites, mask, sites, cor = cor, 
+            bLog = bLog)
+    }
+    pv$config <- config
+    pc <- pv$pc
+    if (is.null(pc)) {
+        warning("Unable to perform PCA. Make sure there aren't fewer sites than there are samples.", 
+            call. = FALSE)
+        return(NULL)
+    }
+    classes <- pv$class[, mask]
+    if (max(class) > nrow(classes)) {
+        return(FALSE)
+    }
+    vr <- rep(0, length(pc$sdev))
+    for (i in 1:length(vr)) {
+        vr[i] <- pc$sdev[i]^2
+    }
+    if (b3D) {
+        pvar <- sum(vr[compnums[1:3]])/sum(vr) * 100
+    }
+    else {
+        pvar <- sum(vr[compnums[1:2]])/sum(vr) * 100
+    }
+    c1p <- vr[c1]/sum(vr) * 100
+    c2p <- vr[c2]/sum(vr) * 100
+    c3p <- vr[c3]/sum(vr) * 100
+    if (!missing(second)) {
+        if (!missing(third)) {
+            if (!missing(fourth)) {
+                classvec <- sprintf("%s:%s:%s:%s", classes[class, 
+                  ], classes[second, ], classes[third, ], classes[fourth, 
+                  ])
+                thetitle <- sprintf("PCA: %s+%s+%s+%s", pv.attname(class, 
+                  pv), pv.attname(second, pv), pv.attname(third, 
+                  pv), pv.attname(fourth, pv))
+            }
+            else {
+                classvec <- sprintf("%s:%s:%s", classes[class, 
+                  ], classes[second, ], classes[third, ])
+                thetitle <- sprintf("PCA: %s+%s+%s", pv.attname(class, 
+                  pv), pv.attname(second, pv), pv.attname(third, 
+                  pv))
+            }
+        }
+        else {
+            classvec <- sprintf("%s:%s", classes[class, ], classes[second, 
+                ])
+            thetitle <- sprintf("PCA: %s+%s", pv.attname(class, 
+                pv), pv.attname(second, pv))
+        }
+    }
+    else {
+        classvec <- classes[class, ]
+        thetitle <- sprintf("PCA: %s", pv.attname(class, pv))
+    }
+    if (!is.null(label)) {
+        addlabels <- classes[label, ]
+    }
+    else addlabels <- NULL
+    numsamps <- ncol(classes)
+    if (numsamps <= 10) {
+        sval <- 2.25
+    }
+    else if (numsamps <= 25) {
+        sval <- 1.75
+    }
+    else {
+        sval <- 1.5
+    }
+    if (!missing(size)) {
+        if (!is.null(size)) {
+            sval <- size
+        }
+    }
+    if (missing(vColors)) {
+        vColors <- pv.colsv
+    }
+    if (b3D) {
+        if (requireNamespace("rgl", quietly = TRUE)) {
+            rgl::plot3d(pc$x[, compnums[c(1, 3, 2)]], col = pv.colorv(classvec, 
+                vColors), type = "s", size = sval, xlab = sprintf("PC #%d [%2.0f%%]", 
+                c1, c1p), ylab = sprintf("PC #%d [%2.0f%%]", 
+                c3, c3p), zlab = sprintf("PC #%d [%2.0f%%]", 
+                c2, c2p), aspect = c(1, 1, 1), main = thetitle, 
+                ...)
+            uclass <- unique(classvec)
+            p <- matrix(vColors[1:length(uclass)], length(uclass), 
+                1)
+            rownames(p) <- uclass
+            colnames(p) <- "Legend"
+            for (i in 1:nrow(p)) {
+                if (p[i] == crukBlue) 
+                  p[i] <- "crukBlue"
+                if (p[i] == crukMagenta) 
+                  p[i] <- "crukMagenta"
+                if (p[i] == crukCyan) 
+                  p[i] <- "crukCyan"
+            }
+            print(p)
+        }
+        else {
+            warning("Package rgl not installed", call. = FALSE)
+            p <- pv.doPCAplot(pc, classvec, c1, c2, sval, vColors, 
+                thetitle, c1p, c2p, addlabels, ...)
+        }
+    }
+    else {
+        if (!missing(size)) {
+        }
+        p <- pv.doPCAplot(pc, classvec, c1, c2, sval, vColors, 
+            thetitle, c1p, c2p, addlabels, labelSize, labelCols, 
+            ...)
+    }
+    return(p)
+}
+
+## pv.getCounts 
+function (bamfile, intervals, insertLength = 0, bWithoutDupes = FALSE, 
+    bLowMem = FALSE, yieldSize, mode, singleEnd, scanbamparam, 
+    fileType = 0, summits = -1, fragments, minMappingQuality = 0, 
+    minCount = 0, interfeature = TRUE) 
+{
+    bufferSize <- 1e+06
+    fdebug(sprintf("pv.getCounts: ENTER %s", bamfile))
+    if (bLowMem) {
+        if (minMappingQuality > 0) {
+        }
+        if (is.null(singleEnd)) {
+            bfile <- pv.BamFile(bamfile, bIndex = TRUE)
+            singleEnd <- !suppressMessages(Rsamtools::testPairedEndBam(bfile))
+        }
+        if (!is.null(singleEnd)) {
+            if (singleEnd) {
+                message("Reads will be counted as Single-end.")
+            }
+            else {
+                message("Reads will be counted as Paired-end.")
+            }
+        }
+        else {
+            message("End not detected.")
+        }
+        res <- pv.getCountsLowMem(bamfile, intervals, bWithoutDupes, 
+            mode, yieldSize, singleEnd, fragments, scanbamparam, 
+            minCount = minCount, minQC = minMappingQuality, interfeature = interfeature)
+        return(res)
+    }
+    fdebug("Starting croi_count_reads...")
+    result <- cpp_count_reads(bamfile, insertLength, fileType, 
+        bufferSize, intervals, bWithoutDupes, summits, minMappingQuality, 
+        minVal = minCount)
+    fdebug("Done croi_count_reads...")
+    fdebug(sprintf("Counted %d reads...", result$libsize))
+    return(result)
+}
+
+## pv.Recenter 
+function (pv, summits, peakrange, called = NULL) 
+{
+    peaklist <- pv$peaks[peakrange]
+    if (is.null(peaklist[[1]]$Summits)) {
+        stop("Summits not available; re-run dba.count with summits=TRUE", 
+            call. = FALSE)
+    }
+    if (is.null(pv$config$mergeOverlap)) {
+        maxGap <- as.integer(-1)
+    }
+    else {
+        maxGap <- as.integer(-pv$config$mergeOverlap)
+    }
+    message("Re-centering peaks...")
+    positions <- sapply(peaklist, function(x) x$Summits)
+    heights <- sapply(peaklist, function(x) pmax.int(1, x$Heights))
+    if (!is.null(called)) {
+        if (ncol(heights) != ncol(called)) {
+            warning("Samples have been merged or lost during counting. Check for duplicate bam files.", 
+                call. = FALSE)
+        }
+        else {
+            called <- split(called, rep(1:ncol(called), each = nrow(called)))
+            heights <- heights * sapply(called, function(x) x)
+        }
+    }
+    centers <- sapply(1:nrow(positions), function(x) round(weighted.mean(positions[x, 
+        ], heights[x, ])))
+    starts <- centers - summits
+    ends <- centers + summits
+    bed <- peaklist[[1]][, 1:3]
+    bed[, 2] <- starts
+    bed[, 3] <- ends
+    pv$peaks <- peaklist
+    pv$class <- pv$class[, peakrange]
+    if (!is.null(called)) {
+        peaklist <- lapply(called, function(x) cbind(bed, x))
+        res <- pv.merge(bed, peaklist, pv$class, maxgap = maxGap)
+        pv$merged <- res$merged[, 1:3]
+        pv$called <- res$merged[, 4:ncol(res$merged)]
+        pv$chrmap <- res$chrmap
+    }
+    else {
+        res <- pv.merge(bed, maxgap = maxGap)
+        pv$merged <- res$merged
+        pv$chrmap <- res$chrmap
+    }
+    pv$merged <- data.frame(pv$merged)
+    pv$merged[, 1] <- pv$chrmap[pv$merged[, 1]]
+    pv$binding <- pv$merged
+    return(pv)
+}
+
+## pv.pcmask 
+function (pv, numSites, mask, sites, removeComps, cor = FALSE, 
+    bLog = TRUE) 
+{
+    if (missing(numSites)) 
+        numSites <- do.nrow(pv$binding)
+    if (is.null(numSites)) 
+        numSites <- do.nrow(pv$binding)
+    numSites <- min(numSites, do.nrow(pv$binding))
+    if (missing(sites)) 
+        sites <- 1:numSites
+    if (is.null(sites)) 
+        sites <- 1:numSites
+    if (missing(mask)) 
+        mask <- rep(TRUE, ncol(pv$class))
+    for (i in which(mask)) {
+        if (nrow(pv$peaks[[i]]) == 0) {
+            mask[i] <- FALSE
+        }
+    }
+    if (sum(mask) < 2) {
+        stop("Need at least two samples for PCA.", call. = FALSE)
+    }
+    res <- NULL
+    res$class <- pv$class
+    pv$values <- pv$binding[sites, c(FALSE, FALSE, FALSE, mask)]
+    active <- apply(pv$values, 1, pv.activefun)
+    numSites <- min(numSites, sum(active))
+    pv$values <- pv$values[active, ][1:numSites, ]
+    if (!missing(removeComps)) {
+        pv$values <- pv.removeComp(pv$values, numRemove = removeComps)
+    }
+    if (bLog) {
+        if (max(pv$values) > 1) {
+            pv$values[pv$values <= 1] <- 1
+            pv$values <- log2(pv$values)
+        }
+    }
+    if (nrow(pv$values) >= sum(mask)) {
+        res$pc <- prcomp(t(pv$values))
+    }
+    res$mask <- mask
+    return(res)
+}
+
+## pv.setScore 
+function (pv, score, bLog = FALSE, minMaxval = 0, rescore = FALSE, 
+    filterFun = max, bSignal2Noise = TRUE) 
+{
+    doscore <- TRUE
+    if (rescore == TRUE) {
+        if (!is.null(pv$score)) {
+            if (pv$score == score) {
+                if (!is.null(pv$maxFilter)) {
+                  if (pv$maxFilter == minMaxval) {
+                    return(pv)
+                  }
+                }
+                doscore <- FALSE
+            }
+        }
+    }
+    if (!is.null(pv$maxFilter)) {
+        if (pv$maxFilter != minMaxval) {
+            pv <- pv.doSetScore(pv, DBA_SCORE_RPKM)
+            pv <- pv.doFilter(pv, minMaxval, filterFun, bSignal2Noise)
+            doscore <- TRUE
+        }
+    }
+    if (doscore) {
+        pv <- pv.doSetScore(pv, score, noSub = !rescore)
+    }
+    pv$score <- score
+    pv$maxFilter <- minMaxval
+    pv$filterFun <- filterFun
+    return(pv)
+}
+
+## pv.DBAreport 
+function (pv, contrast = 1, method = "edgeR", th = 0.05, bUsePval = FALSE, 
+    bCalled = FALSE, bCounts = FALSE, bCalledDetail = FALSE, 
+    file, initString = "reports/DBA", bNormalized = TRUE, ext = "csv", 
+    minFold = 0, bSupressWarning = FALSE, bFlip = FALSE, precision = 2:3, 
+    lfc = minFold) 
+{
+    if (length(contrast) > 1) {
+        stop("Can only specify one contrast unless requesting a report-based DBA.", 
+            call. = FALSE)
+    }
+    if (contrast > length(pv$contrasts)) {
+        stop("Specified contrast number is greater than number of contrasts", 
+            call. = FALSE)
+        return(NULL)
+    }
+    con <- pv$contrasts[[contrast]]
+    if (is.null(con$group1)) {
+        groups <- FALSE
+    }
+    else {
+        groups <- TRUE
+    }
+    group1 <- con$group1
+    name1 <- con$name1
+    group2 <- con$group2
+    name2 <- con$name2
+    facs <- 1:(sum(group1) + sum(group2))
+    if (bFlip) {
+        group1 <- con$group2
+        name1 <- con$name2
+        group2 <- con$group1
+        name2 <- con$name1
+        facs <- (sum(group2) + 1):length(facs)
+        facs <- c(facs, 1:sum(group2))
+    }
+    if (method == "edgeR" || method == "edgeRGLM") {
+        if (is.null(con$edgeR) || is(con$edgeR, "try-error")) {
+            stop("edgeR analysis has not been run for this contrast", 
+                call. = FALSE)
+            return(NULL)
+        }
+        filter <- pv$norm$edgeR$filter.val
+        filterFun <- pv$norm$edgeR$filter.fun
+        normalized <- FALSE
+        if (!is.null(con$contrast)) {
+            if (is.null(pv$edgeR$DEdata)) {
+                message("edgeR analysis missing -- re-running...")
+                if (is.null(pv$config$edgeR$bTagwise)) {
+                  bTagwise <- TRUE
+                }
+                else {
+                  bTagwise <- pv$config$edgeR$bTagwise
+                }
+                edger <- pv.edgeRdesign(pv, bSubControl = pv$norm$edgeR$bSubControl, 
+                  bTagwise = bTagwise, existing = pv$edgeR, filter = pv$norm$edgeR$filter.val, 
+                  filterFun = pv$norm$edgeR$filter.fun)
+                pv$edgeR$DEdata <- edger$DEdata
+            }
+            counts <- pv.edgeRCounts(pv, method, bNormalized)
+            normalized <- TRUE
+            if (groups) {
+                facs <- c(which(group1), which(group2))
+                counts <- counts[, facs]
+            }
+            else {
+                facs <- 1:ncol(counts)
+            }
+        }
+        else {
+            if (is.null(con$edgeR$counts)) {
+                counts <- pv.DEinit(pv, group1, group2, name1, 
+                  name2, method = "edgeR", bSubControl = con$edgeR$bSubControl, 
+                  bFullLibrarySize = con$edgeR$bFullLibrarySize, 
+                  bRawCounts = TRUE, filter = filter, filterFun = filterFun)
+            }
+            else {
+                counts <- con$edgeR$counts
+            }
+        }
+        if ("id" %in% names(con$edgeR$de)) {
+            siteCol <- 1
+            pvCol <- 2
+            fdrCol <- 3
+            data <- con$edgeR$de
+            if (is.null(pv$edgeR$DEdata$pseudo.lib.size)) {
+                sizes <- pv$edgeR$DEdata$samples$norm.factors[facs]
+                pls <- 1
+            }
+            else {
+                sizes <- pv$edgeR$DEdata$samples$lib.size[facs] * 
+                  pv$edgeR$DEdata$samples$norm.factors[facs]
+                pls <- pv$edgeR$DEdata$pseudo.lib.size[facs]
+            }
+        }
+        else {
+            if (!is.null(con$edgeR$LRT)) {
+                siteCol <- 1
+                pvCol <- 5
+                fdrCol <- 6
+                data <- edgeR::topTags(con$edgeR$LRT, nrow(counts))$table
+            }
+            else {
+                siteCol <- 1
+                pvCol <- 4
+                fdrCol <- 5
+                data <- edgeR::topTags(con$edgeR$db, nrow(counts))$table
+            }
+            sizes <- con$edgeR$samples$lib.size[facs] * con$edgeR$samples$norm.factors[facs]
+            pls <- con$edgeR$pseudo.lib.size
+        }
+        if (bNormalized && !normalized) {
+            counts <- t(t(counts)/sizes)
+            counts <- counts * pls
+        }
+        if (lfc > 0) {
+            if (!is.null(con$contrast)) {
+                data <- pv.edgeRContrastResults(pv, con, lfc = lfc)$de
+            }
+            else {
+                warning("Contrast has no explicit design; assuming fold=0.", 
+                  call. = FALSE)
+            }
+        }
+    }
+    else if (method == "edgeRlm") {
+        filter <- pv$norm$edgeR$filter.val
+        filterFun <- pv$norm$edgeR$filter.fun
+        if (is.null(con$edgeR$counts)) {
+            counts <- pv.DEinit(pv, group1, group2, name1, name2, 
+                method = "edgeR", bSubControl = con$edgeR$block$bSubControl, 
+                bFullLibrarySize = con$edgeR$block$bFullLibrarySize, 
+                bRawCounts = TRUE, filter = filter, filterFun = filterFun)
+        }
+        else {
+            counts <- con$edgeR$counts
+        }
+        siteCol <- 1
+        pvCol <- 5
+        fdrCol <- 6
+        data <- edgeR::topTags(con$edgeR$block$LRT, nrow(counts))$table
+        if (bNormalized) {
+            sizes <- con$edgeR$samples$lib.size[facs] * con$edgeR$samples$norm.factors[facs]
+            counts <- t(t(counts)/sizes)
+            counts <- counts * con$edgeR$pseudo.lib.size
+        }
+    }
+    else if (method == "DESeq2" || method == "DESeq2Block") {
+        if (!requireNamespace("DESeq2", quietly = TRUE)) {
+            stop("Package DESeq2 not installed", call. = FALSE)
+        }
+        if (is.null(con$DESeq2) || is(con$DESeq2, "try-error")) {
+            stop("DESeq2 analysis has not been run for this contrast", 
+                call. = FALSE)
+            return(NULL)
+        }
+        filter <- pv$norm$DESeq2$filter.val
+        filterFun <- pv$norm$DESeq2$filter.fun
+        siteCol <- 1
+        pvCol <- 2
+        fdrCol <- 3
+        if (!is.null(con$contrast)) {
+            if (is.null(pv$DESeq2$DEdata)) {
+                message("DESeq2 analysis missing -- re-running...")
+                deseq2 <- pv.DESeq2design(pv, bSubControl = pv$norm$DESeq2$bSubControl, 
+                  existing = pv$DESeq2, filter = pv$norm$DESeq2$filter.val, 
+                  filterFun = pv$norm$DESeq2$filter.fun)
+                pv$DESeq2$DEdata <- deseq2$DEdata
+            }
+            counts <- DESeq2::counts(pv$DESeq2$DEdata, normalized = bNormalized)
+            data <- con$DESeq2$de
+            normfacs <- pv$DESeq2$facs
+            if (groups) {
+                counts <- cbind(counts[, group1], counts[, group2])
+                normfacs <- c(normfacs[group1], normfacs[group2])
+            }
+            if (lfc > 0) {
+                data <- pv.DESeq2ContrastResults(pv, con, lfc = lfc)$de
+            }
+        }
+        else {
+            counts <- pv.countsMA(pv, method = DBA_DESEQ2, contrast = NULL, 
+                bNormalized = bNormalized, bCountsOnly = TRUE, 
+                filter = 0, noSub = !pv$norm$DESeq2$bSubControl)
+            counts <- cbind(counts[, group1], counts[, group2])
+            if (method == "DESeq2Block") {
+                data <- con$DESeq2$block$de
+                normfacs <- con$DESeq2$block$facs[facs]
+            }
+            else {
+                data <- con$DESeq2$de
+                normfacs <- con$DESeq2$facs[facs]
+            }
+            if (minFold > 0) {
+                warning("Contrast has no explicit design; assuming fold=0.", 
+                  call. = FALSE)
+            }
+        }
+    }
+    else {
+        stop("Unknown DE method: ", method, call. = FALSE)
+        return(NULL)
+    }
+    if (bUsePval) {
+        thCol <- pvCol
+    }
+    else {
+        thCol <- fdrCol
+    }
+    x <- which(is.na(data[, pvCol]))
+    if (length(x) > 0) {
+        data[x, pvCol] <- 1
+    }
+    x <- which(is.na(data[, fdrCol]))
+    if (length(x) > 0) {
+        data[x, fdrCol] <- 1
+    }
+    keep <- data[, thCol] <= th
+    sites <- as.numeric(data[keep, siteCol])
+    sites <- match(sites, as.integer(rownames(counts)))
+    if (sum(keep) == 0) {
+        if (!bSupressWarning) {
+            warning("No sites above threshold", call. = FALSE)
+        }
+        return(NULL)
+    }
+    else if (sum(keep) == 1) {
+        cnames <- colnames(counts)
+        counts <- matrix(counts[sites, ], nrow = 1, ncol = ncol(counts))
+        colnames(counts) <- cnames
+        rownames(counts) <- sites
+    }
+    else {
+        counts <- counts[sites, ]
+    }
+    siteids <- as.numeric(rownames(counts))[1:length(sites)]
+    if (groups) {
+        if (length(sites) == 1) {
+            conc <- log2(mean(counts))
+            if (sum(group1) > 1) {
+                con1 <- log2(mean(counts[, 1:sum(group1)]))
+            }
+            else {
+                con1 <- log2(counts[, 1])
+            }
+            if (sum(group2) > 1) {
+                con2 <- log2(mean(counts[, (sum(group1) + 1):ncol(counts)]))
+            }
+            else {
+                con2 <- log2(counts[, sum(group1) + 1])
+            }
+        }
+        else {
+            conc <- log2(apply(counts, 1, mean))
+            if (sum(group1) > 1) {
+                con1 <- log2(apply(counts[, 1:sum(group1)], 1, 
+                  mean))
+            }
+            else {
+                con1 <- log2(counts[, 1])
+            }
+            if (sum(group2) > 1) {
+                con2 <- log2(apply(counts[, (sum(group1) + 1):ncol(counts)], 
+                  1, mean))
+            }
+            else {
+                con2 <- log2(counts[, sum(group1) + 1])
+            }
+        }
+        con1[con1 < 0] <- 0
+        con2[con2 < 0] <- 0
+        conc[conc < 0] <- 0
+        if (!bNormalized || is.null(data$fold)) {
+            fold <- con1 - con2
+        }
+        else {
+            fold <- data$fold[keep]
+            if (bFlip == TRUE) {
+                fold <- fold * -1
+            }
+        }
+        data <- cbind(pv.getsites(pv, siteids), conc, con1, con2, 
+            fold, data[keep, c(pvCol, fdrCol)])
+        conc1 <- sprintf("Conc_%s", name1)
+        conc2 <- sprintf("Conc_%s", name2)
+        colnames(data) <- c("Chr", "Start", "End", "Conc", conc1, 
+            conc2, "Fold", "p-value", "FDR")
+    }
+    else {
+        conc <- log2(apply(counts, 1, mean))
+        conc[conc < 0] <- 0
+        fold <- data$fold[keep]
+        data <- cbind(pv.getsites(pv, siteids), conc, fold, data[keep, 
+            c(pvCol, fdrCol)])
+        colnames(data) <- c("Chr", "Start", "End", "Conc", "Fold", 
+            "p-value", "FDR")
+    }
+    if (bCounts) {
+        counts <- round(counts, 2)
+        if (groups) {
+            colnames(counts) <- c(pv$class[PV_ID, group1], pv$class[PV_ID, 
+                group2])
+        }
+        else {
+            colnames(counts) <- pv$class[PV_ID, ]
+        }
+        if (length(sites) > 1) {
+            data <- cbind(data, counts)
+        }
+        else {
+            dnames <- colnames(data)
+            cnames <- colnames(counts)
+            data <- cbind(data, matrix(counts, 1, ncol(counts)))
+            colnames(data) <- c(dnames, cnames)
+        }
+    }
+    if (groups) {
+        if (is.null(pv$called) & (bCalled || bCalledDetail)) {
+            warning("No Called information available.", call. = FALSE)
+        }
+        else {
+            if (bCalled && !is.null(pv$called)) {
+                Called1 <- apply(pv$called[siteids, group1], 
+                  1, sum)
+                Called2 <- apply(pv$called[siteids, group2], 
+                  1, sum)
+                data <- cbind(data, Called1, Called2)
+            }
+            if (bCalledDetail && !is.null(pv$called)) {
+                newd <- pv$called[siteids, c(which(group1), which(group2))]
+                newd[newd == 1] <- "+"
+                newd[newd == 0] <- "-"
+                colnames(newd) <- c(pv$class[PV_ID, group1], 
+                  pv$class[PV_ID, group2])
+                data <- cbind(data, newd)
+            }
+        }
+    }
+    if (minFold > 0) {
+        data <- data[abs(data$Fold) >= minFold, ]
+    }
+    if (bUsePval) {
+        data <- data[order(data$"p-value"), ]
+    }
+    else {
+        data <- data[order(data$FDR, data$"p-value"), ]
+    }
+    if (length(precision == 1) && precision[1] > 0) {
+        precision <- c(precision, precision)
+    }
+    if (length(precision) == 2) {
+        if (groups) {
+            data[, 4:7] <- round(data[, 4:7], precision[1])
+            data[, 8:9] <- signif(data[, 8:9], precision[2])
+        }
+        else {
+            data[, 4:5] <- round(data[, 4:5], precision[1])
+            data[, 6:7] <- signif(data[, 6:7], precision[2])
+        }
+    }
+    if (!missing(file)) {
+        if (!is.null(initString)) {
+            initString <- sprintf("%s_", initString)
+        }
+        else {
+            initString <- ""
+        }
+        if (is.null(file)) {
+            file = sprintf("%s%s_vs_%s_%s.%s", initString, name1, 
+                name2, method, ext)
+        }
+        else {
+            file = sprintf("%s%s.%s", initString, file, ext)
+        }
+        write.csv(data, row.names = FALSE, file = file)
+    }
+    return(data)
+}
+
+## pv.do_getCounts 
+function (countrec, intervals, bWithoutDupes = FALSE, bLowMem = FALSE, 
+    yieldSize, mode, singleEnd, scanbamparam, fileType = 0, summits, 
+    fragments, minMappingQuality = 0, minCount = 0, interfeature = TRUE) 
+{
+    res <- pv.getCounts(bamfile = countrec$bamfile, intervals = intervals, 
+        insertLength = countrec$insert, bWithoutDupes = bWithoutDupes, 
+        bLowMem = bLowMem, yieldSize = yieldSize, mode = mode, 
+        singleEnd = singleEnd, scanbamparam = scanbamparam, fileType = fileType, 
+        summits = summits, fragments = fragments, minMappingQuality = minMappingQuality, 
+        minCount = minCount, interfeature = interfeature)
+    pv.gc()
+    return(res)
+}
+
+## pv.DESeq2 
+function (pv, group1, group2, label1 = "Group 1", label2 = "Group 2", 
+    bSubControl = TRUE, bFullLibrarySize = FALSE, bTagwise = TRUE, 
+    bGLM = TRUE, blockList = NULL, filter = 0, filterFun = max) 
+{
+    if (!requireNamespace("DESeq2", quietly = TRUE)) {
+        stop("Package DESeq2 not installed", call. = FALSE)
+    }
+    res <- NULL
+    targets <- NULL
+    if (!is.null(blockList)) {
+        targets <- pv.blockFactors(pv, group1, group2, label1, 
+            label2, blockList)
+        if (is.null(targets)) {
+            return(res)
+        }
+    }
+    res$DEdata <- pv.DEinit(pv, group1, group2, label1, label2, 
+        method = "DESeq2", bSubControl = bSubControl, bFullLibrarySize = bFullLibrarySize, 
+        targets = targets, filter = filter, filterFun = filterFun)
+    res$counts <- DESeq2::counts(res$DEdata)
+    if (!is.null(blockList)) {
+        message("DESeq2 multi-factor analysis")
+        attr <- blockList[[1]]$attribute
+        if (attr == "Replicate") {
+            DESeq2::design(res$DEdata) <- formula(~Replicate + 
+                group)
+        }
+        else if (attr == "Tissue") {
+            DESeq2::design(res$DEdata) <- formula(~Tissue + group)
+        }
+        else if (attr == "Factor") {
+            DESeq2::design(res$DEdata) <- formula(~Factor + group)
+        }
+        else if (attr == "Condition") {
+            DESeq2::design(res$DEdata) <- formula(~Condition + 
+                group)
+        }
+        else if (attr == "Caller") {
+            DESeq2::design(res$DEdata) <- formula(~Caller + group)
+        }
+        else if (attr == "Treatment") {
+            DESeq2::design(res$DEdata) <- formula(~Treatment + 
+                group)
+        }
+        else if (attr == "Block") {
+            DESeq2::design(res$DEdata) <- formula(~Block + group)
+        }
+        else {
+            warning("Unsupported blocking attribute: ", attr, 
+                call. = FALSE)
+            return(NULL)
+        }
+        fdebug(sprintf("pv.DESeq blocking analysis: %d db (%s/%s)", 
+            sum(res$de$padj < 0.05), label1, label2))
+    }
+    if (!bFullLibrarySize) {
+        res$DEdata <- DESeq2::estimateSizeFactors(res$DEdata)
+    }
+    res$facs <- DESeq2::sizeFactors(res$DEdata)
+    res$DEdata <- DESeq2::estimateDispersions(res$DEdata, fitType = "local")
+    res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+    res$de <- DESeq2::results(res$DEdata)
+    res$de$pvalue[is.na(res$de$pvalue)] = 1
+    res$de$padj[is.na(res$de$padj)] = 1
+    res$de <- res$de[order(res$de$padj), ]
+    res$de <- cbind(as.numeric(rownames(res$de)), res$de$pvalue, 
+        res$de$padj)
+    colnames(res$de) <- c("id", "pval", "padj")
+    rownames(res$de) <- res$de[, 1]
+    res$de <- data.frame(res$de)
+    res$bSubControl <- bSubControl
+    res$bFullLibrarySize <- bFullLibrarySize
+    return(res)
+}
+
+## pv.DESeq2ContrastResults 
+function (pv, contrast, shrink = TRUE, lfc = 0) 
+{
+    if (is.null(pv$DESeq2)) {
+        stop("Can not test contrast: model has not been run", 
+            call. = FALSE)
+    }
+    res <- NULL
+    if (contrast$contrastType != "byname") {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    else {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    if (shrink) {
+        if (contrast$contrastType == "byname") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else if (contrast$contrastType == "results1") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast[[1]], lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                contrast = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "ashr"))
+        }
+    }
+    res$de$pvalue[is.na(res$de$pvalue)] = 1
+    res$de$padj[is.na(res$de$padj)] = 1
+    res$de <- res$de[order(res$de$padj), ]
+    res$de <- cbind(as.numeric(rownames(res$de)), res$de$pvalue, 
+        res$de$padj, res$de$log2FoldChange)
+    colnames(res$de) <- c("id", "pval", "padj", "fold")
+    rownames(res$de) <- res$de[, 1]
+    res$de <- data.frame(res$de)
+    return(res)
+}
+
+## pv.normalize 
+function (pv, method = DBA_ALL_METHODS, libSizes = PV_LIBSIZE_FULL, 
+    normalize = PV_NORM_DEFAULT, filter = 0, filterFun = max, 
+    background = FALSE, offsets = FALSE, spikein = FALSE, libFun = PV_NORM_LIBFUN, 
+    bRetrieve = FALSE, ...) 
+{
+    if (bRetrieve == TRUE) {
+        res <- pv.normalizeRetrieve(pv, method)
+        return(res)
+    }
+    if (is.null(pv$score)) {
+        pv$score <- DBA_SCORE_NORMALIZED
+    }
+    dospikein <- TRUE
+    back.calc <- ""
+    if (is(spikein, "logical")) {
+        if (spikein[1] == FALSE) {
+            dospikein <- FALSE
+        }
+    }
+    else if (is(spikein, "GRanges")) {
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+    }
+    else if (is(spikein, "list")) {
+        if (!is.null(spikein$back.calc)) {
+            if (spikein$back.calc == "Spike-in bins" || spikein$back.calc == 
+                "Spike-in chromosomes" || spikein$back.calc == 
+                "Parallel factor") {
+                background <- spikein
+                spikein <- TRUE
+            }
+            else {
+                stop("spikein: invalid background record.", call. = FALSE)
+            }
+        }
+        else {
+            stop("spikein: invalid background record.", call. = FALSE)
+        }
+    }
+    if (dospikein) {
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+    }
+    dobackground <- TRUE
+    if (is(background, "logical")) {
+        if (background[1] == FALSE) {
+            if (dospikein) {
+                background <- TRUE
+                libSizes <- DBA_LIBSIZE_BACKGROUND
+            }
+            else {
+                dobackground <- FALSE
+            }
+        }
+        else {
+            libSizes <- DBA_LIBSIZE_BACKGROUND
+        }
+    }
+    else if (is(background, "list")) {
+        if (!is.null(background$binned)) {
+            pv$norm$background <- background
+            background <- TRUE
+        }
+        else {
+            stop("Invalid background record.", call. = FALSE)
+        }
+    }
+    if (all(method == DBA_ALL_METHODS)) {
+        if (dobackground) {
+            pv$norm$background <- pv.getBackground(pv, background, 
+                spikein)
+        }
+        for (method in c(DBA_DESEQ2, DBA_EDGER)) {
+            pv <- pv.normalize(pv, method = method, libSizes = libSizes, 
+                normalize = normalize, filter = filter, filterFun = filterFun, 
+                background = background, offsets = offsets, spikein = spikein, 
+                libFun = libFun, bRetrieve = FALSE)
+        }
+        return(pv)
+    }
+    else if (method == DBA_DESEQ2) {
+        pv$norm$DESeq2 <- NULL
+    }
+    else if (method == DBA_EDGER) {
+        pv$norm$edgeR <- NULL
+    }
+    else {
+        stop("Invalid method.", call. = FALSE)
+    }
+    norm <- NULL
+    if (is.null(pv$bSubControl)) {
+        norm$bSubControl <- is.null(pv$greylist)
+    }
+    else {
+        norm$bSubControl <- pv$bSubControl
+    }
+    bSubControl <- norm$bSubControl
+    if (is.null(pv$maxFilter)) {
+        norm$filter.val <- PV_DEFAULT_FILTER
+    }
+    else {
+        norm$filter.val <- pv$maxFilter
+    }
+    filter <- norm$filter.val
+    if (filter > 0) {
+        if (is.null(pv$filterFun)) {
+            norm$filter.fun <- max
+        }
+        else {
+            norm$filter.fun <- pv$filterFun
+        }
+        filterFun <- norm$filter.fun
+    }
+    norm$lib.method <- libSizes
+    norm$background <- FALSE
+    doOffsets <- FALSE
+    if (is(offsets, "logical")) {
+        if (offsets) {
+            doOffsets <- TRUE
+        }
+    }
+    else if (is(offsets, "matrix")) {
+        doOffsets <- TRUE
+    }
+    else if (is(offsets, "SummarizedExperiment")) {
+        if ("offsets" %in% names(assays(offsets))) {
+            offsets <- assay(offsets, "offsets")
+            doOffsets <- TRUE
+        }
+        else {
+            stop("No assay named offsets in passes SummarizedExperiment", 
+                call. = FALSE)
+        }
+    }
+    else {
+        stop("offsets must be a logical, matrix, or SummarizedExperiment", 
+            call. = FALSE)
+    }
+    if (dobackground) {
+        norm.background <- pv.getBackground(pv, background, spikein)
+        binned <- norm.background$binned
+        bin.size <- norm.background$bin.size
+        back.calc <- norm.background$back.calc
+    }
+    else {
+        binned <- pv$norm$background$binned
+        bin.size <- pv$norm$background$bin.size
+        back.calc <- pv$norm.background$back.calc
+    }
+    if (length(normalize) == 1) {
+        if (normalize == PV_NORM_DEFAULT) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                if (norm$lib.method != "Reads in peaks") {
+                  normalize <- PV_NORM_LIB
+                }
+                else {
+                  normalize <- PV_NORM_RLE
+                }
+            }
+        }
+        else if (normalize == PV_NORM_NATIVE) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                normalize <- PV_NORM_RLE
+            }
+        }
+        if (normalize == DBA_NORM_TMM || normalize == DBA_NORM_RLE || 
+            doOffsets == TRUE) {
+            if (is(libSizes, "character")) {
+                if (libSizes == DBA_LIBSIZE_FULL) {
+                  libSizes <- DBA_LIBSIZE_PEAKREADS
+                }
+            }
+        }
+        norm$lib.method <- libSizes
+        norm$background <- FALSE
+    }
+    if (is.null(back.calc)) {
+        back.calc <- ""
+    }
+    if (length(libSizes) == ncol(pv$class)) {
+        norm$lib.calc <- "User supplied"
+        norm$lib.sizes <- libSizes
+        norm$lib.method <- PV_LIBSIZE_USER
+    }
+    else if (length(libSizes) == 1) {
+        if (libSizes == PV_LIBSIZE_FULL) {
+            norm$lib.calc <- "Full library"
+            norm$lib.sizes <- as.numeric(pv$class[PV_READS, ])
+        }
+        else if (libSizes == PV_LIBSIZE_PEAKREADS) {
+            norm$lib.calc <- "Reads in peaks"
+            norm$lib.sizes <- pv.readsInPeaks(pv, bSubControl = bSubControl, 
+                filter = filter, filterFun = filterFun)
+        }
+        else if (libSizes == PV_LIBSIZE_CHRREADS) {
+            norm$lib.calc <- "Reads in Background"
+            if (back.calc == "Spike-in bins") {
+                norm$lib.sizes <- binned$totals + as.numeric(pv$class[PV_READS, 
+                  ])
+            }
+            else if (back.calc == "Spike-in chromosomes") {
+                norm$lib.sizes <- as.numeric(pv$class[PV_READS, 
+                  ])
+            }
+            else {
+                norm$lib.sizes <- binned$totals
+            }
+        }
+        else {
+            stop("Invalid libSizes", call. = FALSE)
+        }
+    }
+    else {
+        stop("libSizes invalid length", call. = FALSE)
+    }
+    if (doOffsets) {
+        if (normalize != DBA_NORM_OFFSETS_ADJUST) {
+            norm$norm.method <- DBA_NORM_OFFSETS
+        }
+        else {
+            norm$norm.method <- DBA_NORM_OFFSETS_ADJUST
+        }
+        pv <- pv.normalizeOffsets(pv, offsets = offsets, norm, 
+            method = method, bSubControl = bSubControl, filter = filter, 
+            filterFun = filterFun, libFun = libFun)
+        return(pv)
+    }
+    if (length(normalize) == ncol(pv$class)) {
+        norm$norm.calc <- "User supplied"
+        norm$norm.facs <- normalize
+        norm$norm.method <- PV_NORM_USER
+    }
+    else if (length(normalize) == 1) {
+        norm$norm.method <- normalize
+        if (normalize == PV_NORM_LIB) {
+            norm$norm.calc <- "Library size"
+            if (back.calc == "Spike-in bins" || back.calc == 
+                "Spike-in chromosomes") {
+                spikelibs <- binned$totals
+            }
+            else {
+                spikelibs <- NULL
+            }
+            norm <- pv.normfacsLIB(pv, norm = norm, method = method, 
+                libFun = libFun, background = background, spikes = spikelibs)
+        }
+        else if (normalize == PV_NORM_TMM) {
+            norm$norm.calc <- "edgeR/TMM"
+            norm <- pv.normfacsTMM(pv, norm = norm, method = method, 
+                bSubControl = bSubControl, filter = filter, filterFun = filterFun, 
+                libFun = libFun, binned = binned, background = background)
+        }
+        else if (normalize == PV_NORM_RLE) {
+            norm$norm.calc <- "DESeq2/RLE"
+            norm <- pv.normfacsRLE(pv, norm = norm, method = method, 
+                bSubControl = bSubControl, filter = filter, filterFun = filterFun, 
+                libFun = libFun, binned = binned, background = background)
+        }
+        else {
+            stop("Invalid normalization", call. = FALSE)
+        }
+    }
+    else {
+        stop("normalize invalid length", call. = FALSE)
+    }
+    if (method == DBA_DESEQ2) {
+        pv$norm$DESeq2 <- norm
+        pv <- pv.removeResults(pv, DBA_DESEQ2)
+    }
+    else if (method == DBA_EDGER) {
+        pv$norm$edgeR <- norm
+        pv <- pv.removeResults(pv, DBA_EDGER)
+    }
+    if (!is.null(binned)) {
+        pv$norm$background$binned <- binned
+        pv$norm$background$bin.size <- bin.size
+        pv$norm$background$back.calc <- back.calc
+    }
+    return(pv)
+}
+
+## pv.normfacsLIB 
+function (pv, norm = norm, method = method, libFun = libFun, 
+    background = background, spikes = "") 
+{
+    norm$lib.fun <- libFun
+    if (background[1] != FALSE) {
+        norm$background <- TRUE
+    }
+    if (method == DBA_DESEQ2) {
+        if (is.null(spikes)) {
+            norm$norm.facs <- norm$lib.sizes/libFun(norm$lib.sizes)
+        }
+        else {
+            norm$norm.facs <- spikes/libFun(spikes)
+        }
+    }
+    else if (method == DBA_EDGER) {
+        if (is.null(spikes)) {
+            norm$norm.facs <- rep(1, length(norm$lib.sizes))
+        }
+        else {
+            stop(paste("Library normalization invalid for edgeR when using spike-ins.", 
+                "Try normalize=DBA_NORM_TMM."), call. = FALSE)
+        }
+    }
+    return(norm)
+}
+
+
+cpp_count_reads
+
+
+    libsize <- .Call("croi_count_reads", PACKAGE = "DiffBind", 
+
+
+dba
+
+
+        fragmentSize = 125, bCorPlot = FALSE, reportInit = "DBA", 
+
+
+dba.count
+
+
+    fragmentSize = DBA$config$fragmentSize, summits = 200, filter = 1, 
+                      defaultScore = score, bLog = bLog, insertLength = fragmentSize, 
+            defaultScore = score, bLog = bLog, insertLength = fragmentSize, 
+
+
+dba.load
+
+
+    if (is.null(res$config$fragmentSize)) {
+        res$config$fragmentSize <- 125
+
+
+mergePeaks
+
+
+    .Call("_DiffBind_mergePeaks", PACKAGE = "DiffBind", data, 
+
+
+mergeScores
+
+
+    .Call("_DiffBind_mergeScores", PACKAGE = "DiffBind", sMerged, 
+
+
+peakOrder
+
+
+    .Call("_DiffBind_peakOrder", PACKAGE = "DiffBind", schrom, 
+
+
+pv.analysis
+
+
+        pv$pc <- princomp(values)
+
+
+pv.check
+
+
+    if (is.null(pv$config$fragmentSize)) {
+        pv$config$fragmentSize <- 125
+
+
+pv.counts
+
+
+                message("Reads will be counted as Single-end.")
+                message("Reads will be counted as Paired-end.")
+
+
+pv.getCounts
+
+
+                message("Reads will be counted as Single-end.")
+                message("Reads will be counted as Paired-end.")
+
+
+pv.model
+
+
+            if (length(model$config$fragmentSize) > 1) {
+                model$config$fragmentSize <- model$config$fragmentSize[mask]
+
+
+pv.pcmask
+
+
+        res$pc <- prcomp(t(pv$values))
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] DiffBind_3.16.0             SummarizedExperiment_1.36.0
+ [3] Biobase_2.66.0              MatrixGenerics_1.18.0      
+ [5] matrixStats_1.5.0           GenomicRanges_1.58.0       
+ [7] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+ [9] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] amap_0.8-20              tidyselect_1.2.1         dplyr_1.1.4             
+ [4] Biostrings_2.74.0        bitops_1.0-9             RCurl_1.98-1.16         
+ [7] fastmap_1.2.0            apeglm_1.28.0            GenomicAlignments_1.42.0
+[10] XML_3.99-0.17            digest_0.6.37            lifecycle_1.0.4         
+[13] pwalign_1.2.0            statmod_1.5.0            invgamma_1.1            
+[16] magrittr_2.0.3           compiler_4.4.2           rlang_1.1.5             
+[19] tools_4.4.2              yaml_2.3.10              rtracklayer_1.66.0      
+[22] S4Arrays_1.6.0           htmlwidgets_1.6.4        curl_6.2.2              
+[25] interp_1.1-6             DelayedArray_0.32.0      plyr_1.8.9              
+[28] RColorBrewer_1.1-3       ShortRead_1.64.0         abind_1.4-5             
+[31] BiocParallel_1.40.0      KernSmooth_2.23-26       numDeriv_2016.8-1.1     
+[34] hwriter_1.3.2.1          grid_4.4.2               latticeExtra_0.6-30     
+[37] caTools_1.18.3           colorspace_2.1-1         ggplot2_3.5.1           
+[40] scales_1.3.0             gtools_3.9.5             MASS_7.3-64             
+[43] bbmle_1.0.25.1           cli_3.6.4                mvtnorm_1.3-3           
+[46] crayon_1.5.3             generics_0.1.3           rjson_0.2.23            
+[49] httr_1.4.7               bdsmatrix_1.3-7          stringr_1.5.1           
+[52] zlibbioc_1.52.0          parallel_4.4.2           restfulr_0.0.15         
+[55] XVector_0.46.0           vctrs_0.6.5              Matrix_1.7-3            
+[58] jsonlite_2.0.0           mixsqp_0.3-54            ggrepel_0.9.6           
+[61] irlba_2.3.5.1            systemPipeR_2.12.0       jpeg_0.1-11             
+[64] locfit_1.5-9.12          limma_3.62.1             glue_1.8.0              
+[67] emdbook_1.3.13           codetools_0.2-20         stringi_1.8.7           
+[70] gtable_0.3.6             deldir_2.0-4             BiocIO_1.16.0           
+[73] UCSC.utils_1.2.0         munsell_0.5.1            tibble_3.2.1            
+[76] pillar_1.10.1            htmltools_0.5.8.1        gplots_3.2.0            
+[79] BSgenome_1.74.0          GenomeInfoDbData_1.2.13  truncnorm_1.0-9         
+[82] R6_2.6.1                 GreyListChIP_1.38.0      lattice_0.22-6          
+[85] png_0.1-8                Rsamtools_2.22.0         SQUAREM_2021.1          
+[88] ashr_2.2-63              Rcpp_1.0.14              coda_0.19-4.1           
+[91] SparseArray_1.6.0        pkgconfig_2.0.3         
+Sun Dec 27 11:42:44 UTC 2026

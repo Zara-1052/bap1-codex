@@ -1,0 +1,62 @@
+Sun Dec 27 13:25:46 UTC 2026
+Rscript verification/external/check_59m.R
+cd014fb4ec1d82ec06413fe8a35671372e84391cf03d474fe453cf065a9617ce  verification/external/check_59m.R
+# A tibble: 24 × 6
+   run          pair gt      group   cpm mean_cpm
+   <chr>       <int> <chr>   <chr> <dbl>    <dbl>
+ 1 SRR37101575     1 control Ac     1.58     1.64
+ 2 SRR37101574     2 control Ac     1.65     1.64
+ 3 SRR37101573     3 control Ac     1.57     1.64
+ 4 SRR37101572     4 control Ac     1.69     1.64
+ 5 SRR37101570     5 control Ac     1.63     1.64
+ 6 SRR37101569     6 control Ac     1.68     1.64
+ 7 SRR37101568     1 mutant  Ac     2.87     2.94
+ 8 SRR37101567     2 mutant  Ac     3.17     2.94
+ 9 SRR37101566     3 mutant  Ac     2.93     2.94
+10 SRR37101565     4 mutant  Ac     2.96     2.94
+# ℹ 14 more rows
+# A tibble: 2 × 3
+  arm   small large
+  <chr> <int> <int>
+1 Ac     1540  1665
+2 KR      568   592
+   tag       method                    label y    effect        lo        hi
+1 ub_6    read_only            All six pairs 5 -14.81771 -16.05611 -13.57931
+2 ub_3    read_only   Three pairs, both maps 4 -14.96120 -16.33757 -13.58484
+3 ub_6 select_young    Select on P50 and P55 3 -14.53801 -15.84270 -13.23332
+4 ub_6 select_older    Select on P60 and P68 2 -15.32119 -16.39674 -14.24565
+5 ub_6         high Also require a gain peak 1 -15.55085 -17.09162 -14.01008
+Saved all five panels and their plotting tables in 59_masking/figures 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      table changed failed
+1       DNA      24      0
+2     final    1378      0
+3   initial    1378      0
+4 intervals      15      0
+Checked 19 fields. Largest absolute difference 4.325091e-10 
+	Command being timed: "Rscript verification/external/check_59m.R"
+	User time (seconds): 4.62
+	System time (seconds): 0.49
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 453496
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 246732
+	Voluntary context switches: 1895
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 13:25:51 UTC 2026

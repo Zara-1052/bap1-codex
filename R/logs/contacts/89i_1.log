@@ -1,0 +1,105 @@
+Tue Dec 29 02:52:53 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89i_return_flow.R
+857e50fe290c269087c519fade2ad41c75b024791463d23ae04715e530dc7ffb  89_kinetics/section_89i_return_flow.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     U         M         H
+U -0.1  0.000000  1.682945
+M  0.1 -1.312081  0.000000
+H  0.0  1.312081 -1.682945
+  initial_a initial_b        a        b    residual_M    residual_H evaluations
+1  1.132361  1.488743 1.312081 1.682945  7.105427e-15  0.000000e+00           5
+2  2.232361  2.588743 1.312081 1.682945 -3.552714e-15 -3.552714e-15           6
+  accepted
+1     TRUE
+2     TRUE
+         a        b formation first_oxidation further_oxidation initializations
+1 1.312081 1.682945       0.1        1.312081          1.682945               2
+  grid_hmax   h_obs roots control_error status     t_min     t_max    h_min
+1    22.822 22.3254     1  9.787726e-12 fitted 0.7257633 0.7257633 21.97364
+     h_max h_miss_low h_miss_high
+1 21.97364  0.3517572   0.3517572
+   time        U        M        H       gap_U
+1 0.720 54.90646 23.08057 22.01297 -0.18162466
+2 0.724 55.03257 22.98168 21.98575 -0.05551743
+3 0.728 55.15844 22.88336 21.95819  0.07035504
+4 0.732 55.28408 22.78561 21.93031  0.19599062
+9 gain at_least_20 
+18 gain ac_down 
+27 gain ac_up 
+36 gain k4_and_ring 
+45 loss at_least_20 
+54 loss ac_down 
+63 loss ac_up 
+72 loss k4_and_ring 
+# A tibble: 8 × 4
+  direction selection   status                                     n
+  <chr>     <chr>       <chr>                                  <int>
+1 gain      ac_down     no crossing between observed endpoints     9
+2 gain      ac_up       fitted                                     9
+3 gain      at_least_20 fitted                                     9
+4 gain      k4_and_ring fitted                                     9
+5 loss      ac_down     fitted                                     9
+6 loss      ac_up       fitted                                     9
+7 loss      at_least_20 fitted                                     9
+8 loss      k4_and_ring fitted                                     9
+# A tibble: 9 × 8
+  unmeasured     a     b roots t_min h_obs h_min h_miss_low
+       <dbl> <dbl> <dbl> <int> <dbl> <dbl> <dbl>      <dbl>
+1      0      1.13  1.49     1 0.740  22.3  21.6      0.759
+2      0.025  1.18  1.54     1 0.737  22.3  21.7      0.657
+3      0.05   1.22  1.59     1 0.733  22.3  21.8      0.555
+4      0.1    1.31  1.68     1 0.726  22.3  22.0      0.352
+5      0.25   1.60  1.97     1 0.700  22.3  22.6     -0.251
+6      0.5    2.17  2.44     1 0.646  22.3  23.6     -1.24 
+7      1      3.64  3.49     1 0.500  22.3  25.3     -2.95 
+8      2      7.29  6.46     1 0.271  22.3  26.2     -3.85 
+9      4     14.6  12.9      1 0.135  22.3  26.2     -3.86 
+72 return-flow scenarios saved under 89_kinetics/tables 
+	Command being timed: "Rscript 89_kinetics/section_89i_return_flow.R"
+	User time (seconds): 8.31
+	System time (seconds): 0.39
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 331428
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 258006
+	Voluntary context switches: 1929
+	Involuntary context switches: 40
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:53:01 UTC 2026

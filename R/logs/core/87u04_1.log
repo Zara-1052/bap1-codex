@@ -1,0 +1,50 @@
+Sun Dec 27 17:04:32 UTC 2026
+Rscript 87_activity_limits/section_87u04_pool_or_omit.R
+c28b084ce0ad234c16c3921265e4fa64d13e73779e23da3ea4972e1fab204dcf  87_activity_limits/section_87u04_pool_or_omit.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  target        model  c  h   age   subset date   denominator       ctrl
+1   Zhao all_measured -1 -1   P12 original  all equal_library -0.1363657
+2   Zhao all_measured -1 -1   P12 original  all   pooled_read -0.1378160
+3   Zhao all_measured -1 -1 adult original  all equal_library  0.1875957
+4   Zhao all_measured -1 -1 adult original  all   pooled_read  0.1907412
+         mut      lo_bound    hi_bound gap_lower  gap_upper
+1 0.03835731 -0.1365938134 0.003145228 0.1749511 0.03521208
+2 0.04005555 -0.1381004384 0.003152385 0.1781560 0.03690317
+3 0.45855667 -0.0001102877 0.189736340 0.4586670 0.26882033
+4 0.45231187 -0.0001075789 0.192576794 0.4524194 0.25973507
+# A tibble: 6 × 9
+  target   age   parameter   delta     se      lo     hi min_dropped max_dropped
+  <chr>    <chr> <chr>       <dbl>  <dbl>   <dbl>  <dbl>       <dbl>       <dbl>
+1 Frank    P12   gap_upper -0.352  0.0341 -0.424  -0.281     -0.370      -0.332 
+2 Frank    adult gap_upper -0.220  0.0308 -0.285  -0.155     -0.233      -0.204 
+3 FrankPe… P12   gap_upper -0.805  0.0281 -0.864  -0.746     -0.819      -0.787 
+4 FrankPe… adult gap_upper -0.518  0.0293 -0.579  -0.456     -0.533      -0.504 
+5 Zhao     P12   gap_upper  0.0366 0.0371 -0.0414  0.115      0.0221      0.0550
+6 Zhao     adult gap_upper  0.270  0.0391  0.187   0.352      0.250       0.284 
+Saved 178 pools and 114 genomic omissions in 87_activity_limits/tables 
+	Command being timed: "Rscript 87_activity_limits/section_87u04_pool_or_omit.R"
+	User time (seconds): 19.02
+	System time (seconds): 0.36
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 365012
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 185589
+	Voluntary context switches: 36
+	Involuntary context switches: 43
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 17:04:51 UTC 2026

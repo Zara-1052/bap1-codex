@@ -1,0 +1,75 @@
+Sun Dec 27 17:11:38 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_30j24.R
+94e1c0b191f139a66ba549285193b9013590bb6a73a39dcc9846efa4340e21ae  verification/contacts/check_30j24.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   records changed
+     <int>   <int>
+1:   31015   30406
+   cluster anchor  chrom    start      end   loop_id initial_label disagreed
+     <int>  <int> <char>    <int>    <int>    <char>        <char>    <lgcl>
+1:       4      2   chr8 13750000 13760000 loop_7554        loop_5      TRUE
+F2K_k27ac_contact_scatter.pdf ρ=-0.140 (p=6.6e-128), n=29,227 
+F2K_k27ac_contact_scatter.pdf ρ=-0.103 (p=3.4e-69), n=28,795 
+F2K_delta_k27ac_scatter.pdf ρ=0.302 (p=2.3e-628), n=28,795 
+                               stage fields      largest failures
+                              <char>  <int>        <num>    <int>
+ 1:         old merged component IDs      9 3.053113e-15        0
+ 2: default and exact BigWig queries      5 1.776357e-15        0
+ 3:         current occurrence order     10 1.776357e-15        0
+ 4:            earlier VC recreation     11 3.053113e-15        0
+ 5:               earlier from audit      6 1.110223e-16        0
+ 6:          earlier_wide from audit      6 1.110223e-16        0
+ 7:         all plotting coordinates     10 3.053113e-15        0
+ 8:                all panel deciles     11 3.552714e-15        0
+ 9:              original CSV bigwig      5 2.220446e-16        0
+10:            original CSV diffbind      5 2.775558e-17        0
+11:          original CSV delta_fold      5 3.642919e-17        0
+12:      original plotting functions     14 2.220446e-16        0
+13:        scaled Student t integral      3 3.410605e-13        0
+All checked fields met the specified criteria. See verification/contacts/30j24.tsv
+	Command being timed: "Rscript verification/contacts/check_30j24.R"
+	User time (seconds): 9.68
+	System time (seconds): 0.55
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 482972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 203601
+	Voluntary context switches: 48
+	Involuntary context switches: 28
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 344784
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:11:48 UTC 2026

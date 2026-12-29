@@ -1,0 +1,106 @@
+Mon Dec 28 21:45:20 UTC 2026
+ Rscript 65_gst_runs/section_65gc03_disjoint_samples.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+ctrl 34009 of 397170 regions pass the mean-count screen
+    seqnames   start     end          D          W
+82      chr1 3671838 3672238  0.4842119 -0.4894194
+217     chr1 5082873 5083273  0.1776825 -0.3805425
+269     chr1 6214505 6214905  0.1117632 -0.3576257
+328     chr1 6819843 6820243 -0.3209969 -0.4733735
+350     chr1 7088690 7089090 -0.3590874 -0.6514209
+374     chr1 7397920 7398320 -0.6190686 -0.7550419
+    run         one                    pair
+ 250917 adult_ctrl1 adult_ctrl2+adult_ctrl3
+ 250917 adult_ctrl1 adult_ctrl2+adult_ctrl4
+                                               ratio                   adult
+ null 250917: adult_ctrl1 vs adult_ctrl2+adult_ctrl3 adult_ctrl4+adult_ctrl5
+ null 250917: adult_ctrl1 vs adult_ctrl2+adult_ctrl4 adult_ctrl3+adult_ctrl5
+                                             young
+ P13_ctrl1+P13_ctrl2+P13_ctrl3+P13_ctrl4+P13_ctrl5
+ P13_ctrl1+P13_ctrl2+P13_ctrl3+P13_ctrl4+P13_ctrl5
+  genotype     kind                            ratio n_expr       sd
+1     ctrl observed W: 260404 adult vs 260404 P12 x2  34009 1.174909
+  frac_positive_all slope_on_D  r_with_D n_D_adult_gt2fold
+1         0.4664648  0.9176098 0.7092142              6488
+  frac_positive_at_D_adult_gt2fold
+1                        0.9591554
+mut 32735 of 395715 regions pass the mean-count screen
+    seqnames   start     end           D          W
+69      chr1 3671937 3672337  0.07199360 -0.4887256
+127     chr1 4492230 4492630  0.35634750 -0.3339792
+234     chr1 5916682 5917082 -0.45850127 -0.5385286
+245     chr1 6214693 6215093  0.08587251 -0.3365913
+272     chr1 6440637 6441037  0.64938787  0.8593372
+294     chr1 6728156 6728556  0.83868809  2.6346944
+    run        one                  pair
+ 250917 adult_mut1 adult_mut2+adult_mut3
+ 250917 adult_mut1 adult_mut2+adult_mut4
+                                            ratio                 adult
+ null 250917: adult_mut1 vs adult_mut2+adult_mut3 adult_mut4+adult_mut5
+ null 250917: adult_mut1 vs adult_mut2+adult_mut4 adult_mut3+adult_mut5
+                                        young
+ P13_mut1+P13_mut2+P13_mut3+P13_mut4+P13_mut5
+ P13_mut1+P13_mut2+P13_mut3+P13_mut4+P13_mut5
+  genotype     kind                            ratio n_expr       sd
+1      mut observed W: 260404 adult vs 260404 P12 x2  32735 1.410075
+  frac_positive_all slope_on_D r_with_D n_D_adult_gt2fold
+1          0.805346  0.9923893 0.846069             13033
+  frac_positive_at_D_adult_gt2fold
+1                        0.9988491
+   genotype                                       selection     n  same
+1      ctrl        age_x_run adult-higher, |log2 ratio| > 1  6488  6223
+2      ctrl        age_x_run young-higher, |log2 ratio| > 1   849   726
+3      ctrl        age_x_run adult-higher, |log2 ratio| > 2  2120  2116
+4      ctrl        age_x_run young-higher, |log2 ratio| > 2    13    13
+5      ctrl all regions mean >= 10: slope of W on age_x_run 34009 23409
+6       mut        age_x_run adult-higher, |log2 ratio| > 1 13033 13018
+7       mut        age_x_run young-higher, |log2 ratio| > 1   342   228
+8       mut        age_x_run adult-higher, |log2 ratio| > 2  6150  6150
+9       mut        age_x_run young-higher, |log2 ratio| > 2     3     3
+10      mut all regions mean >= 10: slope of W on age_x_run 32735 26086
+   frac_W_same_sign  median_D   median_W     slope         r
+1         0.9591554  1.646619  1.6875569        NA        NA
+2         0.8551237 -1.165831 -0.7082678        NA        NA
+3         0.9981132  2.494953  2.4066184        NA        NA
+4         1.0000000 -2.302626 -0.9797706        NA        NA
+5         0.6883178        NA         NA 0.9176098 0.7092142
+6         0.9988491  1.928663  2.5593762        NA        NA
+7         0.6666667 -1.167139 -0.3344678        NA        NA
+8         1.0000000  2.673011  3.1759710        NA        NA
+9         1.0000000 -2.584586 -1.7369547        NA        NA
+10        0.7968841        NA         NA 0.9923893 0.8460690
+# A tibble: 4 × 18
+  genotype kind         n sd_median sd_min sd_max frac_positive_all_median
+  <chr>    <chr>    <int>     <dbl>  <dbl>  <dbl>                    <dbl>
+1 ctrl     null        60     0.816  0.555  0.922                    0.496
+2 ctrl     observed     1     1.17   1.17   1.17                     0.466
+3 mut      null        60     0.878  0.562  1.06                     0.463
+4 mut      observed     1     1.41   1.41   1.41                     0.805
+  frac_positive_all_min frac_positive_all_max slope_on_D_median slope_on_D_min
+                  <dbl>                 <dbl>             <dbl>          <dbl>
+1                 0.182                 0.744           -0.0159         -0.192
+2                 0.466                 0.466            0.918           0.918
+3                 0.340                 0.641           -0.0247         -0.351
+4                 0.805                 0.805            0.992           0.992
+  slope_on_D_max r_with_D_median r_with_D_min r_with_D_max
+           <dbl>           <dbl>        <dbl>        <dbl>
+1          0.236         -0.0179       -0.274        0.284
+2          0.918          0.709         0.709        0.709
+3          0.484         -0.0345       -0.515        0.563
+4          0.992          0.846         0.846        0.846
+  frac_positive_at_D_adult_gt2fold_median frac_positive_at_D_adult_gt2fold_min
+                                    <dbl>                                <dbl>
+1                                   0.473                               0.0713
+2                                   0.959                               0.959 
+3                                   0.448                               0.104 
+4                                   0.999                               0.999 
+  frac_positive_at_D_adult_gt2fold_max
+                                 <dbl>
+1                                0.842
+2                                0.959
+3                                0.892
+4                                0.999
+Saved region ratios and every peer comparison in 65_gst_runs/tables 
+Mon Dec 28 21:45:45 UTC 2026

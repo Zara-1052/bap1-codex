@@ -1,0 +1,110 @@
+Tue Dec 29 01:27:06 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q30_adjacent_marks.R
+d2a46f3b7fc672507e0f72d65ea82db2efd662ba0042c9c465af3b76bcb0fcee  94_claims/section_94q30_adjacent_marks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 3 × 5
+  date       pairs    up  none excess
+  <chr>      <int> <dbl> <dbl>  <dbl>
+1 2024-01-03     1  1.08 0.312  0.769
+2 2024-07-25     1  1.33 0.944  0.388
+3 2025-04-01     2  1.06 0.325  0.739
+          question       low      high
+1          ub gain 0.1312355 0.4494406
+2 acetylation loss 0.4696141 0.5618125
+# A tibble: 6 × 4
+  question                   version    method            estimate
+  <chr>                      <chr>      <chr>                <dbl>
+1 H3K27ac loss versus stable Full pairs Entropy balancing    0.698
+2 H3K27ac loss versus stable Full pairs Stratified runs      0.482
+3 H3K27ac loss versus stable Full pairs Unadjusted           0.718
+4 H3K27ac loss versus stable Historical Entropy balancing    0.692
+5 H3K27ac loss versus stable Historical Stratified runs      0.483
+6 H3K27ac loss versus stable Historical Unadjusted           0.718
+# A tibble: 4 × 7
+  cls           raw   none difference positive    ac active_over_class
+  <chr>       <dbl>  <dbl>      <dbl>    <int> <dbl>             <dbl>
+1 active      1.14  0.477       0.659        4 3.82               1   
+2 quiet_genic 0.984 0.0328      0.951        4 0.940              7.37
+3 quiet_inter 1.05  0.0470      1.01         4 0.215             12.2 
+4 ub_other    0.905 0.195       0.709        4 0.351             11.1 
+   panel reference design     n   up down up_per_down
+1     4C     depth      g 17817 1602   68   23.558824
+2     4C     depth     dg 17817 1651   77   21.441558
+3     4C   closure      g 17817 1344   75   17.920000
+4     4C   closure     dg 17817 1386   92   15.065217
+5     4C     flank      g 17817  646  192    3.364583
+6     4C     flank     dg 17817  718  271    2.649446
+7     4C    remote      g 17817 1185   80   14.812500
+8     4C    remote     dg 17817 1288  102   12.627451
+9     4H     depth      g 15125  783   40   19.575000
+10    4H     depth     dg 15125 1096   47   23.319149
+11    4H   closure      g 15125  282   43    6.558140
+12    4H   closure     dg 15125  541   64    8.453125
+13    4H     flank      g 15125   98   22    4.454545
+14    4H     flank     dg 15125  374   79    4.734177
+15    4H    remote      g 15125   73   18    4.055556
+16    4H    remote     dg 15125  380   73    5.205479
+# A tibble: 2 × 7
+  mark    target flank remote excess_vs_flank excess_vs_remote excess_vs_closure
+  <chr>    <dbl> <dbl>  <dbl>           <dbl>            <dbl>             <dbl>
+1 H3K27ac  0.278 0.198  0.174          0.0804            0.105             0.147
+2 H3K27m…  0.692 0.707  0.224         -0.0148            0.468             0.553
+        date excess_vs_flank
+1 2024-01-03      0.04702959
+2 2024-08-12     -0.01839428
+3 2025-04-01      0.21250610
+     mark      cls n_dates ctrl_share mut_share mean_of_dates pooled_log2
+1 H3K27ac inK27me3       3  0.0247297 0.0306907     0.2776798   0.3115572
+2 H3K27ac    quiet       3  0.2365438 0.2817181     0.1911516   0.2521448
+              per_date
+1 -0.019;+0.328;+0.523
+2 -0.034;+0.345;+0.263
+Saved mark, reference and direction comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q30_adjacent_marks.R"
+	User time (seconds): 0.74
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 118688
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35582
+	Voluntary context switches: 26
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 96
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:27:07 UTC 2026

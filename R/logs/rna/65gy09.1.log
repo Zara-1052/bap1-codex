@@ -1,0 +1,60 @@
+Mon Dec 28 21:50:33 UTC 2026
+ Rscript 65_gst_young/section_65gy09_aligned_interactions.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+              (Intercept) ageP13 condmut ageP13:condmut
+a250917_mut5            1      0       1              0
+a250917_ctrl1           1      0       0              0
+a250917_mut1            1      0       1              0
+a250917_ctrl2           1      0       0              0
+a250917_mut2            1      0       1              0
+a250917_ctrl3           1      0       0              0
+a250917_mut3            1      0       1              0
+a250917_ctrl4           1      0       0              0
+a250917_mut4            1      0       1              0
+a250917_ctrl5           1      0       0              0
+P13_ctrl1               1      1       0              0
+P13_mut1                1      1       1              1
+P13_ctrl2               1      1       0              0
+P13_mut2                1      1       1              1
+P13_ctrl3               1      1       0              0
+P13_mut3                1      1       1              1
+P13_ctrl4               1      1       0              0
+P13_mut4                1      1       1              1
+P13_ctrl5               1      1       0              0
+P13_mut5                1      1       1              1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$age
+[1] "contr.treatment"
+
+attr(,"contrasts")$cond
+[1] "contr.treatment"
+
+                                                                          test
+1 interaction P13 minus adult250917 (DESeq2 Wald; pos/neg are P13 minus adult)
+  n_tested calls pos  neg    min_padj shared_with_lab lab_calls
+1    36413  4702 246 4456 1.07063e-22            4131      8175
+                                                                                  test
+          interaction P13 minus adult250917 (DESeq2 Wald; pos/neg are P13 minus adult)
+ interaction P13 minus adult250917 (20-lib edgeR QL, lib; pos/neg are P13 minus adult)
+ interaction P13 minus adult250917 (20-lib edgeR QL, TMM; pos/neg are P13 minus adult)
+                            30-lib edgeR QL a250917_minus_P13 (lib), adult minus young
+                            30-lib edgeR QL a260404_minus_P12 (lib), adult minus young
+                            30-lib edgeR QL a250917_minus_P13 (TMM), adult minus young
+                            30-lib edgeR QL a260404_minus_P12 (TMM), adult minus young
+ n_tested calls  pos  neg     min_padj shared_with_lab lab_calls
+    36413  4702  246 4456 1.070630e-22            4131      8175
+    36401  4395  175 4220 4.123593e-12            3924      8169
+    36401  4025  402 3623 3.056514e-12            3576      8169
+    36413  4599 4400  199 2.687231e-12            4089      8175
+    36413  2101 2101    0 2.949511e-05            1824      8175
+    36413  4338 3847  491 1.414429e-12            3788      8175
+    36413   240  233    7 6.123364e-04             237      8175
+                   run    set n_rows common_dispersion
+P13 all            P13    all  32329        0.05856526
+P13 lab_up         P13 lab_up   4669        0.06250253
+a250917 all    a250917    all  36382        0.05830701
+a250917 lab_up a250917 lab_up   6402        0.08077289
+Saved the two interaction designs and dispersion diagnostics in 65_gst_young/tables 
+Mon Dec 28 21:52:40 UTC 2026

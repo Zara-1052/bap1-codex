@@ -1,0 +1,64 @@
+Sun Dec 27 09:38:39 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34r5_annotation_sensitivity.R
+066357bda74cba7849207f39c031f176037eb57f2ea3d4bf6afd1fd8c1fea0e8  34_regional/section_34r5_annotation_sensitivity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                   cohort coding_only all_genes
+                   <char>       <num>     <num>
+1:                no_gene       40777     27405
+2:            gene_gap100       22801      4408
+3:         unmeasured_gap       19104     14320
+4:    no_ATAC_gene_gap100       22801      4408
+5: no_ATAC_unmeasured_gap       19104     14320
+        model1         model2     n  delta_q2       p025       p975
+        <char>         <char> <int>     <num>      <num>      <num>
+1: base_allRNA base_allRNA_PC 22801 0.0199089 0.01230855 0.02709246
+   chrom_better chrom_total  outcome
+          <int>       <int>   <char>
+1:           18          19 fraction
+Saved coding-only sensitivity results in 34_regional/tables/coding_only 
+	Command being timed: "Rscript 34_regional/section_34r5_annotation_sensitivity.R"
+	User time (seconds): 17.61
+	System time (seconds): 1.21
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:18.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1292044
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 634674
+	Voluntary context switches: 1872
+	Involuntary context switches: 64
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1984
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:38:58 UTC 2026

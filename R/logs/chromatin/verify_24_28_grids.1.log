@@ -1,0 +1,237 @@
+Tue Dec 29 03:41:22 UTC 2026
+BAP1_GRID_RUN=run1 BAP1_SOURCE_BINS=/data2/bap1-r/work/chromatin/source_24_28_1 bash verification/chromatin/verify_24_28_grids.sh
+Checking 24aa, 24lm and 28r01b in /data2/bap1-r/work/chromatin/grid_check_HEhtMEJi
+Tue Dec 29 03:41:22 UTC 2026
+Rscript verification/chromatin/check_24aa_ac.R
+24aa_totals 230 rows, 11 fields, maximum error 4.768372e-06 beyond 0 threshold changes 0 
+24ac_offsets 127 rows, 7 fields, maximum error 7.105427e-15 beyond 0 threshold changes 0 
+24ac_direct 70 rows, 8 fields, maximum error 9.536743e-07 beyond 0 threshold changes 0 
+24ab_p99 20 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+24ac_factors 38 rows, 5 fields, maximum error 0 beyond 0 threshold changes 0 
+    stage   mark    role    pairkey n_ctrl_before n_mut_before
+   <char> <char>  <char>     <char>         <int>        <int>
+1:  adult    me3 primary 2024-01-03             1            1
+2:  adult    me3 primary 2024-07-25             1            1
+   offset_log2_before n_ctrl_after n_mut_after offset_log2_after      shift
+                <num>        <int>       <int>             <num>      <num>
+1:          0.3784871            1           1         0.1602106 -0.2182765
+2:          0.1602106            1           1         0.3784871  0.2182765
+None
+Attempt 1 incorrect value 0.5698505 actual mean 1.136581 
+Attempt 2 incorrect value 0.5989124 actual mean 1.136581 
+Both misplaced-column failures and the corrected mean were confirmed
+Tue Dec 29 03:41:25 UTC 2026
+Rscript verification/chromatin/check_24lm.R
+24l_sqrt_ub 288 rows, 11 fields, maximum error 2.109424e-15 beyond 0 threshold changes 0 
+24l_contained_ub_chr19 72 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_sqrt_ac 200 rows, 11 fields, maximum error 3.774758e-15 beyond 0 threshold changes 0 
+24l_contained_ac_chr19 50 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_sqrt_me3 128 rows, 11 fields, maximum error 2.775558e-15 beyond 0 threshold changes 0 
+24l_contained_me3_chr19 32 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_contained_me3_chr2 32 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_best 30 rows, 6 fields, maximum error 2.775558e-15 beyond 0 threshold changes 0 
+24l_selected_ac 10 rows, 11 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_residual_ac 10 rows, 11 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_selected_me3 8 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_residual_me3 8 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+24l_zoom_chr17_genotype 8 rows, 6 fields, maximum error 5.551115e-16 beyond 0 threshold changes 0 
+24l_zoom_chr18_all 8 rows, 6 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+24l_zoom_chr18_genotype 8 rows, 6 fields, maximum error 3.330669e-16 beyond 0 threshold changes 0 
+24l_zoom_chr19_all 8 rows, 6 fields, maximum error 3.330669e-16 beyond 0 threshold changes 0 
+24l_zoom_chr19_genotype 8 rows, 6 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+    chrom    scope changed max_change
+   <char>   <char>   <int>      <num>
+1:  chr17      all       0  0.1233299
+2:  chr18      all       0  0.1014346
+3:  chr19      all       0  0.1749770
+4:  chr17 genotype       0  0.1480721
+5:  chr18 genotype       0  0.1619465
+6:  chr19 genotype       0  0.2133031
+         key original readback        change
+      <char>    <num>    <num>         <num>
+1: me3_ctrl3    31.47    31.47 -3.552714e-15
+2:  ub_ctrl5     9.85     9.85  1.776357e-15
+3:   ub_mut6     9.85     9.85  1.776357e-15
+24m_annotated 30 rows, 15 fields, maximum error 7.450581e-09 beyond 0 threshold changes 0 
+24m_shards 30 rows, 11 fields, maximum error 0 beyond 0 threshold changes 0 
+24m_lab_bins 30 rows, 7 fields, maximum error 1.490116e-08 beyond 0 threshold changes 0 
+24m_mask 22 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+24m_totals_ub 12 rows, 11 fields, maximum error 4.768372e-07 beyond 0 threshold changes 0 
+24m_assays_ub 12 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+24m_totals_ac 10 rows, 11 fields, maximum error 9.536743e-07 beyond 0 threshold changes 0 
+24m_assays_ac 10 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+24m_totals_me3 8 rows, 11 fields, maximum error 4.768372e-07 beyond 0 threshold changes 0 
+24m_assays_me3 8 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+24m_verifier_tracks 30 rows, 8 fields, maximum error 9.536743e-07 beyond 0 threshold changes 0 
+24m_offsets 32 rows, 7 fields, maximum error 3.552714e-15 beyond 0 threshold changes 0 
+24m_verifier 52 rows, 5 fields, maximum error 4.926615e-16 beyond 0 threshold changes 0 
+24m_variants 12 rows, 10 fields, maximum error 4.894871e-05 beyond 0 threshold changes 0 
+24m_float32 10 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+Tue Dec 29 03:41:34 UTC 2026
+Rscript verification/chromatin/check_28r01b.R
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr1 3909440 2067655       2290611 1488276          1476505    1957044
+   outside_up_and_active
+                   <int>
+1:               1590685
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr2 3642265 2035624       2249557 1329347          1319634    1924809
+   outside_up_and_active
+                   <int>
+1:               1457848
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr3 3200794 1666000       1837311 1241318          1232320    1572092
+   outside_up_and_active
+                   <int>
+1:               1307055
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr4 3130163 1617993       1793763 1058621          1050164    1536122
+   outside_up_and_active
+                   <int>
+1:               1158803
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr5 3036694 1636164       1815266 1148094          1139748    1571448
+   outside_up_and_active
+                   <int>
+1:               1220599
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr6 2994731 1602863       1774718 1127466          1119181    1524038
+   outside_up_and_active
+                   <int>
+1:               1215782
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr7 2908830 1458098       1604318 1009627          1007891    1437954
+   outside_up_and_active
+                   <int>
+1:               1088282
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:   chr8 2588025 1430943       1580614 1014143           999270    1368004
+   outside_up_and_active
+                   <int>
+1:               1085646
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:   chr9 2491903 1355820       1500158 946154           943303    1328624
+   outside_up_and_active
+                   <int>
+1:               1012648
+    chrom       n   valid lab_autosomes   quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>   <int>            <int>      <int>
+1:  chr10 2613900 1404988       1558928 1000875           990206    1325649
+   outside_up_and_active
+                   <int>
+1:               1049504
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:  chr11 2441651 1378523       1526336 898514           896532    1358956
+   outside_up_and_active
+                   <int>
+1:                971726
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:  chr12 2402581 1296703       1427723 907084           902056    1236475
+   outside_up_and_active
+                   <int>
+1:                990450
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:  chr13 2408433 1293441       1426015 932874           926557    1213938
+   outside_up_and_active
+                   <int>
+1:                990730
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:  chr14 2498045 1348879       1486341 985375           977862    1274019
+   outside_up_and_active
+                   <int>
+1:               1046061
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:  chr15 2080874 1137260       1254569 751018           745747    1081632
+   outside_up_and_active
+                   <int>
+1:                832093
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:  chr16 1964156 1066243       1177664 783037           774028    1004765
+   outside_up_and_active
+                   <int>
+1:                816665
+    chrom       n   valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>   <int>         <int>  <int>            <int>      <int>
+1:  chr17 1899746 1004375       1103812 671345           669287     978048
+   outside_up_and_active
+                   <int>
+1:                729929
+    chrom       n  valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>  <int>         <int>  <int>            <int>      <int>
+1:  chr18 1814053 980737       1083852 670448           664447     912452
+   outside_up_and_active
+                   <int>
+1:                715657
+    chrom       n  valid lab_autosomes  quiet quiet_outside_up outside_up
+   <char>   <int>  <int>         <int>  <int>            <int>      <int>
+1:  chr19 1228632 671151        739290 467244           465177     648795
+   outside_up_and_active
+                   <int>
+1:                500460
+          n    valid lab_autosomes    quiet quiet_outside_up outside_up
+      <int>    <int>         <int>    <int>            <int>      <int>
+1: 49254916 26453460      29230846 18430860         18299915   25254864
+   outside_up_and_active
+                   <int>
+1:              19780623
+All 12 replayed and R-derived autosomal tracks and bin decisions agree exactly.
+fields/24aa_totals.tsv: OK
+fields/24ab_p99.tsv: OK
+fields/24ab_p99_unrounded.tsv: OK
+fields/24ac_direct.tsv: OK
+fields/24ac_factors.tsv: OK
+fields/24ac_factors_unrounded.tsv: OK
+fields/24ac_offsets.tsv: OK
+fields/24l_best.tsv: OK
+fields/24l_contained_ac_chr19.tsv: OK
+fields/24l_contained_me3_chr19.tsv: OK
+fields/24l_contained_me3_chr2.tsv: OK
+fields/24l_contained_ub_chr19.tsv: OK
+fields/24l_residual_ac.tsv: OK
+fields/24l_residual_me3.tsv: OK
+fields/24l_selected_ac.tsv: OK
+fields/24l_selected_me3.tsv: OK
+fields/24l_sqrt_ac.tsv: OK
+fields/24l_sqrt_me3.tsv: OK
+fields/24l_sqrt_ub.tsv: OK
+fields/24l_zoom_chr17_genotype.tsv: OK
+fields/24l_zoom_chr18_all.tsv: OK
+fields/24l_zoom_chr18_genotype.tsv: OK
+fields/24l_zoom_chr19_all.tsv: OK
+fields/24l_zoom_chr19_genotype.tsv: OK
+fields/24m_annotated.tsv: OK
+fields/24m_assays_ac.tsv: OK
+fields/24m_assays_me3.tsv: OK
+fields/24m_assays_ub.tsv: OK
+fields/24m_float32.tsv: OK
+fields/24m_lab_bins.tsv: OK
+fields/24m_mask.tsv: OK
+fields/24m_offsets.tsv: OK
+fields/24m_shards.tsv: OK
+fields/24m_totals_ac.tsv: OK
+fields/24m_totals_me3.tsv: OK
+fields/24m_totals_ub.tsv: OK
+fields/24m_variants.tsv: OK
+fields/24m_verifier.tsv: OK
+fields/24m_verifier_tracks.tsv: OK
+fields/28r01b_support.tsv: OK
+24l_zoom_change.tsv: OK
+24m_serialization.tsv: OK
+Tue Dec 29 03:42:28 UTC 2026
+status=0
+Tue Dec 29 03:42:28 UTC 2026

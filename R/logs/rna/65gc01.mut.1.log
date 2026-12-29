@@ -1,0 +1,104 @@
+Mon Dec 28 21:17:13 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst GST_GENOTYPE=mut Rscript 65_gst_runs/section_65gc01_age_models.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+, , run = 250724
+
+        age
+genotype adult young
+    ctrl     2     0
+    mut      2     0
+
+, , run = 250917
+
+        age
+genotype adult young
+    ctrl     5     0
+    mut      5     0
+
+, , run = 260226
+
+        age
+genotype adult young
+    ctrl     0     5
+    mut      0     5
+
+, , run = 260404
+
+        age
+genotype adult young
+    ctrl     1     2
+    mut      1     2
+
+DESeq2 1.46.0 
+calls
+    -1      0      1 
+ 10646 361952  23117 
+              run   age
+P90_mut1   250724 adult
+P90_mut2   250724 adult
+adult_mut1 250917 adult
+adult_mut2 250917 adult
+adult_mut3 250917 adult
+adult_mut4 250917 adult
+adult_mut5 250917 adult
+adult_mut6 260404 adult
+P13_mut1   260226 young
+P13_mut2   260226 young
+P13_mut3   260226 young
+P13_mut4   260226 young
+P13_mut5   260226 young
+P12_mut1   260404 young
+P12_mut2   260404 young
+           (Intercept) ageadult
+P90_mut1             1        1
+P90_mut2             1        1
+adult_mut1           1        1
+adult_mut2           1        1
+adult_mut3           1        1
+adult_mut4           1        1
+adult_mut5           1        1
+adult_mut6           1        1
+P13_mut1             1        0
+P13_mut2             1        0
+P13_mut3             1        0
+P13_mut4             1        0
+P13_mut5             1        0
+P12_mut1             1        0
+P12_mut2             1        0
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$age
+[1] "contr.treatment"
+
+mut M0 calls 33767 with 4 label differences relative to the lab table
+           (Intercept) run250917 run260226 run260404 ageadult
+P90_mut1             1         0         0         0        1
+P90_mut2             1         0         0         0        1
+adult_mut1           1         1         0         0        1
+adult_mut2           1         1         0         0        1
+adult_mut3           1         1         0         0        1
+adult_mut4           1         1         0         0        1
+adult_mut5           1         1         0         0        1
+adult_mut6           1         0         0         1        1
+P13_mut1             1         0         1         0        0
+P13_mut2             1         0         1         0        0
+P13_mut3             1         0         1         0        0
+P13_mut4             1         0         1         0        0
+P13_mut5             1         0         1         0        0
+P12_mut1             1         0         0         1        0
+P12_mut2             1         0         0         1        0
+attr(,"assign")
+[1] 0 1 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$age
+[1] "contr.treatment"
+
+mut M1 calls 14203 with 21124 label differences relative to the lab table
+mut A calls 12044 
+mut B calls 0 
+mut C calls 1033 
+mut D calls 14749 

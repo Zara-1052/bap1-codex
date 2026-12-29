@@ -1,0 +1,134 @@
+Sun Dec 27 10:58:28 UTC 2026
+Rscript 29_polycomb/section_29e3_candidate_matching.R
+$n
+[1] 1253
+
+$lower
+[1] 0.3034217
+
+$upper
+[1] 0.8500433
+
+[1] "raw"    "loc"    "early"  "joint"  "region"
+   landmark  chrom    e_me3_d     me3_d
+     <char> <char>      <num>     <num>
+1:    ub_27  chr12 2.37795186 2.1382143
+2:    ub_59  chr13 0.08853595 2.1837554
+3:    ub_73   chr2 0.14717458 0.2488193
+4:    ub_74   chr6 1.16384017 1.8684558
+5:    ub_76   chr2 0.85881877 2.3830533
+6:    ub_99   chr1 0.11049501 0.1200476
+ [1] "Fold"         "Conc_ctrl"    "lnwidth"      "ub_c"         "ub_d"        
+ [6] "n_ub_d"       "n_ub_c"       "ac_c"         "ac_d"         "n_ac_c"      
+[11] "n_ac_d"       "gc"           "lnref"        "depth"        "lntss"       
+[16] "protein_body" "cgi"          "e_me3_c"      "atac_c"       "Fold_sq"     
+[21] "ub_c_sq"      "ub_d_sq"      "ac_c_sq"      "ac_d_sq"      "atac_c_sq"   
+[26] "e_me3_c_sq"   "gc_sq"        "lnref_sq"     "lntss_sq"     "ub_c_by_ub_d"
+[31] "ac_c_by_ac_d" "ub_d_by_ac_d" "chr10"        "chr12"        "chr13"       
+[36] "chr14"        "chr16"        "chr17"        "chr18"        "chr2"        
+[41] "chr4"         "chr5"         "chr6"         "chr8"         "chr9"        
+e_me3_d 628 selected
+k36me2_d 628 selected
+k36me3_d 628 selected
+ring_d 628 selected
+z_c region not estimable weighted standardized difference 1.7887823469385 
+z_c 628 selected
+k27me1_c 628 selected
+      score n_upper n_lower eff_upper eff_lower
+     <char>   <int>   <int>     <num>     <num>
+1:  e_me3_d     314     314  187.6841  182.9584
+2: k36me2_d     314     314  192.8038  188.5818
+3: k36me3_d     314     314  267.9902  263.7843
+4:   ring_d     314     314  229.4341  242.9485
+5:      z_c     314     314  110.9707  105.9623
+6: k27me1_c     314     314  203.1214  196.3535
+    score   mode                                           reason
+   <char> <char>                                           <char>
+1:    z_c region weighted standardized difference 1.7887823469385
+e_me3_d early not estimable Perfect separation or prediction detected, parameter may not be identified 
+e_me3_d joint not estimable Perfect separation or prediction detected, parameter may not be identified 
+e_me3_d region not estimable Perfect separation or prediction detected, parameter may not be identified 
+e_me3_d 128 selected
+k36me2_d joint not estimable logistic fit did not converge 
+k36me2_d region not estimable logistic fit did not converge 
+k36me2_d 128 selected
+k36me3_d joint not estimable weighted standardized difference 0.936942379248373 
+k36me3_d region not estimable logistic fit did not converge 
+k36me3_d 128 selected
+ring_d early not estimable Perfect separation or prediction detected, parameter may not be identified 
+ring_d joint not estimable Perfect separation or prediction detected, parameter may not be identified 
+ring_d region not estimable Perfect separation or prediction detected, parameter may not be identified 
+ring_d 128 selected
+z_c loc not estimable logistic fit did not converge 
+z_c early not estimable Perfect separation or prediction detected, parameter may not be identified 
+z_c joint not estimable Perfect separation or prediction detected, parameter may not be identified 
+z_c region not estimable Perfect separation or prediction detected, parameter may not be identified 
+z_c 128 selected
+k27me1_c early not estimable Perfect separation or prediction detected, parameter may not be identified 
+k27me1_c joint not estimable Perfect separation or prediction detected, parameter may not be identified 
+k27me1_c region not estimable Perfect separation or prediction detected, parameter may not be identified 
+k27me1_c 128 selected
+      score n_upper n_lower eff_upper eff_lower
+     <char>   <int>   <int>     <num>     <num>
+1:  e_me3_d      64      64  18.43571  16.37622
+2: k36me2_d      64      64  28.66646  35.16986
+3: k36me3_d      64      64  29.11632  35.08217
+4:   ring_d      64      64  19.33508  22.34416
+5: k27me1_c      64      64  15.61688  18.71213
+       score   mode
+      <char> <char>
+ 1:  e_me3_d  early
+ 2:  e_me3_d  joint
+ 3:  e_me3_d region
+ 4: k36me2_d  joint
+ 5: k36me2_d region
+ 6: k36me3_d  joint
+ 7: k36me3_d region
+ 8:   ring_d  early
+ 9:   ring_d  joint
+10:   ring_d region
+11:      z_c    loc
+12:      z_c  early
+13:      z_c  joint
+14:      z_c region
+15: k27me1_c  early
+16: k27me1_c  joint
+17: k27me1_c region
+                                                                        reason
+                                                                        <char>
+ 1: Perfect separation or prediction detected, parameter may not be identified
+ 2: Perfect separation or prediction detected, parameter may not be identified
+ 3: Perfect separation or prediction detected, parameter may not be identified
+ 4:                                              logistic fit did not converge
+ 5:                                              logistic fit did not converge
+ 6:                         weighted standardized difference 0.936942379248373
+ 7:                                              logistic fit did not converge
+ 8: Perfect separation or prediction detected, parameter may not be identified
+ 9: Perfect separation or prediction detected, parameter may not be identified
+10: Perfect separation or prediction detected, parameter may not be identified
+11:                                              logistic fit did not converge
+12: Perfect separation or prediction detected, parameter may not be identified
+13: Perfect separation or prediction detected, parameter may not be identified
+14: Perfect separation or prediction detected, parameter may not be identified
+15: Perfect separation or prediction detected, parameter may not be identified
+16: Perfect separation or prediction detected, parameter may not be identified
+17: Perfect separation or prediction detected, parameter may not be identified
+e_me3_d 756 selected
+k36me2_d 756 selected
+k36me3_d 756 selected
+ring_d 756 selected
+z_c 756 selected
+k27me1_c 756 selected
+      score n_upper n_lower eff_upper eff_lower
+     <char>   <int>   <int>     <num>     <num>
+1:  e_me3_d     378     378  219.0409  213.5362
+2: k36me2_d     378     378  232.1188  231.8436
+3: k36me3_d     378     378  320.7702  316.8498
+4:   ring_d     378     378  272.5048  284.8305
+5:      z_c     378     378  142.0520  129.0954
+6: k27me1_c     378     378  232.7245  230.9858
+Empty data.table (0 rows and 3 cols): score,mode,reason
+There were 27 warnings (use warnings() to see them)
+Saved selection, departures from balance and failed comparisons in 29_polycomb/tables/matching/additional/promoter 
+Sun Dec 27 10:58:31 UTC 2026
+status=0

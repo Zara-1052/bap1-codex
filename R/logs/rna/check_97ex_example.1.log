@@ -1,0 +1,25 @@
+Tue Dec 29 03:38:31 UTC 2026
+ Rscript verification/rna/check_97ex_example.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+> genes <- read.delim("97_explanations/tables/activity_membership.tsv.gz")
+
+> subset(genes, name == "Kirrel3", select = c(gene_id, 
++     long_body, paired, tier))
+                    gene_id long_body paired tier
+10589 ENSMUSG00000032036.15      TRUE   TRUE high
+
+> inside <- read.delim("97_explanations/tables/same_gene_example.tsv.gz")
+
+> aggregate(change_8 ~ Up, inside, mean)
+     Up  change_8
+1 FALSE -3.002787
+2  TRUE -7.084446
+
+> bins <- read.delim("97_explanations/tables/activity_positions.tsv.gz")
+
+> with(subset(bins, name == "Kirrel3"), table(local))
+local
+  high    low middle 
+    21     21     67 
+Tue Dec 29 03:38:31 UTC 2026

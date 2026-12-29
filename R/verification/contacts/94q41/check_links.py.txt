@@ -1,0 +1,60 @@
+# research/reviews/opus_audit/factcheck/check_links.py
+# Resolve every relative Markdown link (and image) in the Opus report files
+# from each file's own directory. Anchors are checked against GitHub-style
+# heading slugs when the target is a Markdown file.
+import re
+import sys
+from pathlib import Path
+
+FILES = [
+    "/data2/codex/research/OPUS_REPORT.md",
+    "/data2/codex/research/OPUS_HANDOFF.md",
+    "/data2/codex/research/investigations/ub_composition/README.md",
+    "/data2/codex/research/investigations/ub_composition/REPRODUCE.md",
+]
+
+LINK = re.compile(r"\]\(([^)\s]+)\)")
+
+
+def slugify(heading):
+    s = heading.strip().lower()
+    s = re.sub(r"[^\w\- ]", "", s)
+    return s.replace(" ", "-")
+
+
+def anchors(md_path):
+    out = set()
+    for line in md_path.read_text(encoding="utf-8").splitlines():
+        m = re.match(r"^#{1,6}\s+(.*)$", line)
+        if m:
+            out.add(slugify(m.group(1)))
+    return out
+
+
+def main():
+    bad = 0
+    total = 0
+    for f in FILES:
+        p = Path(f)
+        text = p.read_text(encoding="utf-8")
+        for lineno, line in enumerate(text.splitlines(), 1):
+            for target in LINK.findall(line):
+                if target.startswith(("http://", "https://", "mailto:")):
+                    continue
+                total += 1
+                path_part, _, anchor = target.partition("#")
+                dest = (p.parent / path_part).resolve() if path_part else p
+                status = "ok"
+                if not dest.exists():
+                    status = "MISSING"
+                elif anchor and dest.suffix == ".md":
+                    if anchor not in anchors(dest):
+                        status = "ANCHOR_MISSING"
+                if status != "ok":
+                    bad += 1
+                print(f"{status}\t{f}:{lineno}\t{target}")
+    print(f"# checked {total} relative links, {bad} problems", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

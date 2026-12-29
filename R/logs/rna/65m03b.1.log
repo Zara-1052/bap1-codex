@@ -1,0 +1,27 @@
+Sun Dec 27 16:45:10 UTC 2026
+Rscript 65_methylation_context/section_65m03b_compact_models.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                  context chrom_class   row mark  method                  beta
+14581...229875  promoters        auto  1844   mc percent -0.097656250000000014
+17104...401313        tss        auto  1593   mc percent -0.195312500000000028
+113996...412026       tss        auto 12306   mc percent  0.097656250000000028
+6788...441062         tss        auto   569  hmc percent  0.195312500000000028
+113996...452799       tss        auto 12306  hmc percent  0.097656250000000028
+121728...453859       tss        auto 13366  hmc percent -0.195312500000000028
+                after_first                direct            after_both
+14581...229875  -0.09765625 -0.097656300000000001 -0.097656199999999999
+17104...401313  -0.19531250 -0.195312999999999987 -0.195312000000000013
+113996...412026  0.09765625  0.097656300000000001  0.097656199999999999
+6788...441062    0.19531250  0.195312999999999987  0.195312000000000013
+113996...452799  0.09765625  0.097656300000000001  0.097656199999999999
+121728...453859 -0.19531250 -0.195312999999999987 -0.195312000000000013
+       after
+before   FALSE   TRUE
+  FALSE 990897      0
+  TRUE       0 144237
+Error in gene_agreement(first) : 
+  nrow(compared) == nrow(independent) is not TRUE
+Calls: gene_agreement -> stopifnot
+Execution halted

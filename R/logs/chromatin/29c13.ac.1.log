@@ -1,0 +1,78 @@
+Sun Dec 27 09:44:47 UTC 2026
+Rscript 29_coding/section_29c13_relative_abundance.R
+            key condition    age    sex collection    map30   unique
+         <char>    <char> <char> <char>     <IDat>    <int>    <int>
+ 1: SRR37101562      ctrl    P68   male 2024-01-03  8536567  7635419
+ 2: SRR37101561      ctrl    P63   male 2024-08-12 11088304  7936570
+ 3: SRR37101559      ctrl    P63 female 2024-08-12 14703920 12065967
+ 4: SRR37101558      ctrl    P61   male 2025-04-01 13269985 12138306
+ 5: SRR37101557      ctrl    P61   male 2025-04-01 11671210 10711076
+ 6: SRR37101556       mut    P68   male 2024-01-03  8958105  8086422
+ 7: SRR37101555       mut    P63   male 2024-08-12 13464653 10883384
+ 8: SRR37101554       mut    P63 female 2024-08-12 13152338 10693126
+ 9: SRR37101553       mut    P60   male 2025-04-01 12817029 11619372
+10: SRR37101552       mut    P60   male 2025-04-01 14797955 13466634
+            (Intercept) date2024-08-12 date2025-04-01 sexmale group
+SRR37101562           1              0              0       1     0
+SRR37101561           1              1              0       1     0
+SRR37101559           1              1              0       0     0
+SRR37101558           1              0              1       1     0
+SRR37101557           1              0              1       1     0
+SRR37101556           1              0              0       1     1
+SRR37101555           1              1              0       1     1
+SRR37101554           1              1              0       0     1
+SRR37101553           1              0              1       1     1
+SRR37101552           1              0              1       1     1
+attr(,"assign")
+[1] 0 1 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$sex
+[1] "contr.treatment"
+
+                   SRR37101562 SRR37101561 SRR37101559 SRR37101558 SRR37101557
+ENSMUSG00000051951        1024        1598        1628        1866        1621
+ENSMUSG00000025900         114         380         525         156          89
+ENSMUSG00000025902          41          45          35          17           8
+                   SRR37101556 SRR37101555 SRR37101554 SRR37101553 SRR37101552
+ENSMUSG00000051951        2365        3105        2965        3902        4429
+ENSMUSG00000025900          86         578         656         138         249
+ENSMUSG00000025902          25          40          41          18          25
+ac coding_map30_depth_main 17776 fitted, 3868 up, 1535 down
+ac coding_map30_TMM_main 17776 fitted, 1016 up, 2481 down
+ac coding_unique_depth_main 17749 fitted, 3849 up, 1571 down
+ac coding_mono_depth_main 17474 fitted, 3659 up, 1550 down
+ac coding_all_depth_main 17923 fitted, 3694 up, 1543 down
+ac coding_map30_depth_pair 17776 fitted, 3374 up, 1430 down
+ac coding_map30_depth_group 17776 fitted, 1004 up, 920 down
+Saved fits and inputs for ac in 29_coding/tables 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2    tools_4.4.2       R.methodsS3_1.8.2 grid_4.4.2       
+[5] locfit_1.5-9.12   R.utils_2.13.0    R.oo_1.27.1       lattice_0.22-7   
+[9] statmod_1.5.0    
+Sun Dec 27 09:45:04 UTC 2026
+status=0

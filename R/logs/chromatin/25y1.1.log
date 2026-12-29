@@ -1,0 +1,52 @@
+Sat Dec 26 18:18:19 UTC 2026
+Rscript 25_ring1b/section_25y1_bap1_intervals.R
+   retention  lo_binom  hi_binom lo_overdisp hi_overdisp phi_controls
+       <num>     <num>     <num>       <num>       <num>        <num>
+1: 0.4810692 0.2417726 0.9572115   0.1669537    1.386178     2.366026
+   fragments flank_def      phi
+      <char>    <char>    <num>
+1:       all     flank 2.366026
+2:       all flankwide 1.188647
+3:     dedup     flank 1.189202
+4:     dedup flankwide 1.000000
+   fragments   pair retention   lo_binom  hi_binom
+      <char> <char>     <num>      <num>     <num>
+1:       all     p1 1.2909015 0.54905181 3.0350994
+2:       all     p2 0.8844213 0.34384485 2.2748665
+3:       all     p3 0.2646084 0.08375982 0.8359328
+4:       all     p4 0.3204609 0.09046514 1.1351909
+5:     dedup     p1 1.8116505 0.53998352 6.0781068
+6:     dedup     p2 0.7464789 0.16906985 3.2958609
+7:     dedup     p3 0.3180662 0.06438897 1.5711710
+8:     dedup     p4 0.3043478 0.04506839 2.0552674
+                pairs               counts odds_ratio   exact_lo  exact_hi
+               <char>               <char>      <num>      <num>     <num>
+1: p1+p2 (undetected)        fragments_all  1.0016747 0.49926641 1.9645780
+2: p1+p2 (undetected)      fragments_dedup  1.1655699 0.35541927 3.3566353
+3: p1+p2 (undetected) bam_reads_both_mates  1.0067626 0.62411068 1.6070884
+4:   p3+p4 (detected)        fragments_all  0.2738528 0.09152964 0.6849758
+5:   p3+p4 (detected)      fragments_dedup  0.2595205 0.04282270 1.1303162
+6:   p3+p4 (detected) bam_reads_both_mates  0.2734917 0.13222164 0.5217523
+      full_lo  full_hi
+        <num>    <num>
+1: 0.37912632 2.646485
+2: 0.39693060 3.422646
+3: 0.50650440 2.001110
+4: 0.06919508 1.083825
+5: 0.05874299 1.146535
+6: 0.10340572 0.723342
+   counts      test                     ref  core flank ref_core ref_flank
+   <char>    <char>                  <char> <int> <int>    <int>     <int>
+1:    all mut1+mut2       ctrl2+ctrl3+ctrl4    17   334       44       551
+2:    all mut1+mut2 ctrl1+ctrl2+ctrl3+ctrl4    17   334       54       821
+3:  dedup mut1+mut2       ctrl2+ctrl3+ctrl4     6    86       15       147
+4:  dedup mut1+mut2 ctrl1+ctrl2+ctrl3+ctrl4     6    86       22       302
+          OR        lo       hi
+       <num>     <num>    <num>
+1: 0.6376701 0.3358212 1.160814
+2: 0.7739950 0.4143061 1.379651
+3: 0.6846952 0.2095813 1.954541
+4: 0.9578151 0.3077786 2.536986
+Saved all core intervals in 25_ring1b/tables/core 
+Sat Dec 26 18:18:20 UTC 2026
+status=0

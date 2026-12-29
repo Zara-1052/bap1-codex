@@ -1,0 +1,91 @@
+Tue Dec 29 03:08:07 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 97_contact_discussion/section_97d03_partner_choices.R
+ecd0e8a9da6de3c03cf47cb34bc071f7751d3936cbe0cfeab416be719a798d6b  97_contact_discussion/section_97d03_partner_choices.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom center  same other focal partner   row distance_bp
+   <char>  <int> <int> <int> <int>   <int> <int>       <int>
+1:   chr1   1979  1975  1983    12      13     1       20000
+        same     other
+       <num>     <num>
+1: 0.9359239 0.9490605
+    chrom    arm   start        F_1        F_2        T_1       T_2
+   <char> <char>   <num>      <num>      <num>      <num>     <num>
+1:   chr1  focal 9895000  1.1640592  0.9429817 -1.1824951 -1.375122
+2:   chr1   same 9875000 -0.7163919 -0.7422705 -0.9502602 -2.666958
+3:   chr1  other 9915000 -0.6708061 -1.2473929 -1.1553345 -2.218376
+  range0   range1   range2   range3   range4   range5    other all_four 
+   15894    15061    44601    75795    47369   112524    75556    14300 
+   target  rows genes assignment  rho_same rho_other   rho_gap    closer
+   <char> <int> <int>     <char>     <num>     <num>     <num>     <num>
+1:      F 75556  1938      first 0.4574801 0.2213137 0.2361664 0.5411578
+2:      F 75556  1938     second 0.4642569 0.2215594 0.2426976 0.5449172
+3:      F 75556  1938     pooled 0.4608685 0.2214366 0.2394320 0.5430375
+   percent_closer
+            <num>
+1:       54.11578
+2:       54.49172
+3:       54.30375
+      group target  rows genes assignment   rho_same  rho_other     rho_gap
+     <char> <char> <int> <int>     <char>      <num>      <num>       <num>
+1:    other      F 75556  1938     pooled 0.46086855 0.22143657  0.23943198
+2:    other      T 75556  1938     pooled 0.06807957 0.08503901 -0.01695943
+3: all_four      F 14300   449     pooled 0.38218524 0.21880613  0.16337911
+4: all_four      T 14300   449     pooled 0.02648688 0.16199741 -0.13551053
+      closer percent_closer
+       <num>          <num>
+1: 0.5430375       54.30375
+2: 0.4848449       48.48449
+3: 0.5325955       53.25955
+4: 0.4743296       47.43296
+      favored  target    estimate       lower      upper
+       <char>  <char>       <num>       <num>      <num>
+1: difference       F  0.06377469 -0.03636851 0.16391789
+2: difference       T  0.20722637  0.06146940 0.35298335
+3: difference FminusT -0.14345168 -0.33198813 0.04508477
+Saved P13 preference groups and the stricter assignments in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d03_partner_choices.R"
+	User time (seconds): 3.91
+	System time (seconds): 0.33
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 476512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 143134
+	Voluntary context switches: 48
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 68360
+	File system outputs: 2072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:08:11 UTC 2026

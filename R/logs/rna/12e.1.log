@@ -1,0 +1,102 @@
+Sat Dec 26 10:07:06 UTC 2026
+Rscript 12_splicing/section_12e_animal_contrasts.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+            sample long_diagnostic_BAM_fragments short_diagnostic_BAM_fragments
+1   RNAseqLateMut3                            13                              0
+2   RNAseqLateMut2                            30                              0
+3   RNAseqLateMut1                            17                              0
+4  RNAseqLateCtrl7                            13                              0
+5  RNAseqLateCtrl6                            21                              0
+6  RNAseqLateCtrl5                            13                              0
+7  RNAseqLateCtrl4                             6                              0
+8  RNAseqLateCtrl3                            14                              0
+9   RNAseqLateMut7                            13                              0
+10  RNAseqLateMut6                            16                              0
+11  RNAseqLateMut5                            21                              0
+12  RNAseqLateMut4                            27                              0
+13 RNAseqLateCtrl2                            14                              0
+14 RNAseqLateCtrl1                            11                              0
+     response             formula n_ctrl n_mut ctrl_geometric_mean
+1   norm_long         x~condition      7     7            13.36545
+2   norm_long x~stratum+condition      7     7            13.36545
+3 norm_common         x~condition      7     7           154.40200
+4 norm_common x~stratum+condition      7     7           154.40200
+  mut_geometric_mean log2FoldChange     lfcSE     pvalue      ci_low   ci_high
+1           16.91168      0.3395118 0.2567286 0.21066828 -0.21985180 0.8988754
+2           16.91168      0.3395118 0.2985237 0.28832637 -0.34888503 1.0279086
+3          186.80367      0.2748314 0.1098085 0.02777107  0.03557931 0.5140835
+4          186.80367      0.2748314 0.1069604 0.03315501  0.02818018 0.5214826
+dnmt3a_junction_sensitivity   4 rows
+                                                                        feature
+Tet1_upstream_vs_downstream                         Tet1_upstream_vs_downstream
+Tet3_short_vs_long                                           Tet3_short_vs_long
+Tet1_long_junction_BAM_fragments               Tet1_long_junction_BAM_fragments
+Tet1_downstream_junctions_BAM_fragments Tet1_downstream_junctions_BAM_fragments
+Tet3_long_junction_BAM_fragments               Tet3_long_junction_BAM_fragments
+Tet3_short_junction_BAM_fragments             Tet3_short_junction_BAM_fragments
+Tet3_shared_junctions_BAM_fragments         Tet3_shared_junctions_BAM_fragments
+                                                                 measurement
+Tet1_upstream_vs_downstream                                       log2 ratio
+Tet3_short_vs_long                                                log2 ratio
+Tet1_long_junction_BAM_fragments        log2(fragment count/sizefactor + .5)
+Tet1_downstream_junctions_BAM_fragments log2(fragment count/sizefactor + .5)
+Tet3_long_junction_BAM_fragments        log2(fragment count/sizefactor + .5)
+Tet3_short_junction_BAM_fragments       log2(fragment count/sizefactor + .5)
+Tet3_shared_junctions_BAM_fragments     log2(fragment count/sizefactor + .5)
+                                        control_total mutant_total
+Tet1_upstream_vs_downstream                        NA           NA
+Tet3_short_vs_long                                 NA           NA
+Tet1_long_junction_BAM_fragments                    6            6
+Tet1_downstream_junctions_BAM_fragments           240          349
+Tet3_long_junction_BAM_fragments                   10           10
+Tet3_short_junction_BAM_fragments                  51           85
+Tet3_shared_junctions_BAM_fragments               582          682
+                                        control_log2_mean mutant_log2_mean
+Tet1_upstream_vs_downstream                  -3.283362782       -2.9243521
+Tet3_short_vs_long                            1.883346059        2.8774103
+Tet1_long_junction_BAM_fragments             -0.007554048       -0.1320551
+Tet1_downstream_junctions_BAM_fragments       5.183120101        5.4662763
+Tet3_long_junction_BAM_fragments              0.831453947        0.4923712
+Tet3_short_junction_BAM_fragments             2.751767075        3.3273453
+Tet3_shared_junctions_BAM_fragments           6.391688964        6.3977327
+                                         log2_effect    ci95_low ci95_high
+Tet1_upstream_vs_downstream              0.359010712 -0.24855106 0.9665725
+Tet3_short_vs_long                       0.994064198 -0.68458442 2.6727128
+Tet1_long_junction_BAM_fragments        -0.124501019 -1.56253979 1.3135378
+Tet1_downstream_junctions_BAM_fragments  0.283156181  0.02152386 0.5447885
+Tet3_long_junction_BAM_fragments        -0.339082718 -1.72109772 1.0429323
+Tet3_short_junction_BAM_fragments        0.575578241 -0.29491718 1.4460737
+Tet3_shared_junctions_BAM_fragments      0.006043753 -0.44585080 0.4579383
+                                            pvalue
+Tet1_upstream_vs_downstream             0.21011882
+Tet3_short_vs_long                      0.20922998
+Tet1_long_junction_BAM_fragments        0.84673809
+Tet1_downstream_junctions_BAM_fragments 0.03718961
+Tet3_long_junction_BAM_fragments        0.58705296
+Tet3_short_junction_BAM_fragments       0.16583019
+Tet3_shared_junctions_BAM_fragments     0.97615182
+tet_isoform_sensitivity   7 rows
+    gene_symbol normalization                   feature mean_raw_fragments
+117      Dnmt3a            sf     n_fragments_gene_body          2766.0000
+118      Dnmt3a            sf      n_exon_any_fragments          1177.0714
+119      Dnmt3a            sf n_intronic_only_fragments          1588.9286
+120      Dnmt3a            sf       n_spliced_fragments           310.0714
+121      Dnmt3a            sf  intronic_to_exonic_ratio                 NA
+122      Dnmt3a       star_sf     n_fragments_gene_body          2766.0000
+123      Dnmt3a       star_sf      n_exon_any_fragments          1177.0714
+124      Dnmt3a       star_sf n_intronic_only_fragments          1588.9286
+125      Dnmt3a       star_sf       n_spliced_fragments           310.0714
+126      Dnmt3a       star_sf  intronic_to_exonic_ratio                 NA
+     log2_effect     ci95_low ci95_high      pvalue
+117  0.149927487  0.053848846 0.2460061 0.006998117
+118  0.155676455  0.069258034 0.2420949 0.003190965
+119  0.151822915 -0.005545039 0.3091909 0.056760014
+120  0.221444231  0.074844699 0.3680438 0.008279326
+121 -0.003823724 -0.185017230 0.1773698 0.962380390
+122  0.195761132  0.053648447 0.3378738 0.013065436
+123  0.201498040  0.019143672 0.3838524 0.034276417
+124  0.197650940  0.040390950 0.3549109 0.019944160
+125  0.267221769  0.068710109 0.4657334 0.014573425
+126 -0.003823724 -0.185017230 0.1773698 0.962380390
+adult_targeted_gene_body_effects   152 rows
+Sat Dec 26 10:07:07 UTC 2026

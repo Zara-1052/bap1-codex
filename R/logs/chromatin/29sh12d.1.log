@@ -1,0 +1,35 @@
+Tue Dec 29 00:24:43 UTC 2026
+Rscript 29_shipman/section_29sh12d_cutoff_identity.R
+     row0  chrom     start       end                          id     signal
+    <int> <char>     <int>     <int>                      <char>      <num>
+1: 163834  chr11 112550000 112560000 no_islands_QuiKO_H3K27me3_1 0.08278672
+2: 213599  chr16  18640000  18650000 no_islands_QuiKO_H3K27me3_1 0.08278672
+3: 215067  chr16  33320000  33330000 no_islands_QuiKO_H3K27me3_1 0.08278672
+4: 241565  chr19  14420000  14430000 no_islands_QuiKO_H3K27me3_1 0.08278672
+   low_before  low_after high_before high_after in_low_before in_low_after
+        <num>      <num>       <num>      <num>        <lgcl>       <lgcl>
+1: 0.02242492 0.02242492  0.08278672 0.08278672         FALSE        FALSE
+2: 0.02242492 0.02242492  0.08278672 0.08278672         FALSE        FALSE
+3: 0.02242492 0.02242492  0.08278672 0.08278672         FALSE        FALSE
+4: 0.02242492 0.02242492  0.08278672 0.08278672         FALSE        FALSE
+   in_high_before in_high_after quintile_before quintile_after
+           <lgcl>        <lgcl>           <int>          <int>
+1:           TRUE         FALSE               4              4
+2:           TRUE         FALSE               3              3
+3:           TRUE         FALSE               3              3
+4:           TRUE         FALSE               3              3
+                            id tail_precision other_precision   method   rule
+                        <char>         <char>          <char>   <char> <char>
+1: no_islands_QuiKO_H3K27me3_1         single          single adjusted   mq30
+2: no_islands_QuiKO_H3K27me3_1         single          double adjusted   mq30
+3: no_islands_QuiKO_H3K27me3_1         double          single adjusted   mq30
+4: no_islands_QuiKO_H3K27me3_1         double          double adjusted   mq30
+    high   low    effect
+   <int> <int>     <num>
+1:  1687   515 0.3439919
+2:  1687   515 0.3439919
+3:  1686   515 0.3421561
+4:  1686   515 0.3421561
+Saved every changed assignment and its two-factor check in 29_shipman/tables/historical 
+Tue Dec 29 00:24:55 UTC 2026
+status=0

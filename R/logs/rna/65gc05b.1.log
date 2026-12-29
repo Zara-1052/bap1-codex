@@ -1,0 +1,43 @@
+Tue Dec 29 04:40:45 UTC 2026
+Rscript 65_gst_runs/section_65gc05b_peer_ranges.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  genotype coordinates   strength    run         one                    pair
+1     ctrl  historical otheryoung 250917 adult_ctrl1 adult_ctrl2+adult_ctrl4
+2     ctrl  historical otheryoung 250917 adult_ctrl5 adult_ctrl2+adult_ctrl4
+3     ctrl  historical otheryoung 250917 adult_ctrl5 adult_ctrl2+adult_ctrl3
+                                                ratio                   adult
+1 null 250917: adult_ctrl1 vs adult_ctrl2+adult_ctrl4 adult_ctrl3+adult_ctrl5
+2 null 250917: adult_ctrl5 vs adult_ctrl2+adult_ctrl4 adult_ctrl1+adult_ctrl3
+3 null 250917: adult_ctrl5 vs adult_ctrl2+adult_ctrl3 adult_ctrl1+adult_ctrl4
+                                              young slope_single  r_single
+1 P13_ctrl1+P13_ctrl2+P13_ctrl3+P13_ctrl4+P13_ctrl5    0.1421376 0.1609482
+2 P13_ctrl1+P13_ctrl2+P13_ctrl3+P13_ctrl4+P13_ctrl5    0.1380223 0.2042167
+3 P13_ctrl1+P13_ctrl2+P13_ctrl3+P13_ctrl4+P13_ctrl5    0.1295931 0.1775207
+      slope         r
+1 0.1421376 0.1609482
+2 0.1380223 0.2042167
+3 0.1295931 0.1775207
+# A tibble: 6 × 11
+  genotype coordinates strength   comparisons negative positive     n
+  <chr>    <chr>       <chr>            <int>    <dbl>    <dbl> <int>
+1 ctrl     historical  othergen            60   -0.166    0.194 27377
+2 ctrl     historical  otheryoung          60   -0.200    0.142 27377
+3 ctrl     historical  p90                 60   -0.116    0.177 34009
+4 mut      historical  othergen            60   -0.337    0.464 24890
+5 mut      historical  otheryoung          60   -0.214    0.297 24890
+6 mut      historical  p90                 60   -0.188    0.242 32735
+# ℹ 4 more variables: partial_slope <dbl>, null_partial_slope_max <dbl>,
+#   gap <dbl>, exceeds <lgl>
+# A tibble: 4 × 12
+  subset genotype coordinates proxies min_observed max_observed reference_at_min
+  <chr>  <chr>    <chr>         <int>        <dbl>        <dbl> <chr>           
+1 all_t… ctrl     historical        3        0.448        0.797 otheryoung      
+2 all_t… mut      historical        3        0.616        0.934 p90             
+3 witho… ctrl     historical        2        0.448        0.797 p90             
+4 witho… mut      historical        2        0.616        0.934 p90             
+# ℹ 5 more variables: min_positive_maximum <dbl>, reference_at_max <chr>,
+#   max_positive_maximum <dbl>, min_gap <dbl>, all_exceed <lgl>
+Saved the same-age envelopes and strength-adjusted comparisons in 65_gst_runs/tables 
+Tue Dec 29 04:40:45 UTC 2026

@@ -1,0 +1,94 @@
+Sun Dec 27 16:22:19 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_38v.R
+7abd8a8fb40d1218a9f99b8acc3fb138fa695616d7039e3cf32cc7514d6dcab0  verification/contacts/check_38v.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <condition, target>
+   condition target    rho_gap          lo          hi    fixed_lo    fixed_hi
+      <char> <char>      <num>       <num>       <num>       <num>       <num>
+1: other_1.0      F  0.1727373  0.13243747  0.21303708  0.13202172  0.21345283
+2: other_1.0    F-T  0.2260082  0.17914052  0.27287582  0.17827070  0.27374564
+3: other_1.0      T -0.0532709 -0.09075117 -0.01579062 -0.09058826 -0.01595353
+4: other_1.5      F  0.1633791  0.06891572  0.25784251  0.06783543  0.25892280
+5: other_1.5    F-T  0.2988896  0.19723791  0.40054138  0.19590615  0.40187314
+6: other_1.5      T -0.1355105 -0.21778872 -0.05323234 -0.21766829 -0.05335277
+   decision_changed
+             <lgcl>
+1:            FALSE
+2:            FALSE
+3:            FALSE
+4:            FALSE
+5:            FALSE
+6:            FALSE
+                                              stage fields      largest
+                                             <char>  <int>        <num>
+ 1:                             control coordinates      6 0.000000e+00
+ 2:             all regenerated control assignments     12 0.000000e+00
+ 3:                 direct ratio vs control margins     12 0.000000e+00
+ 4:              weighted ranks by direct summation      5 1.526557e-15
+ 5:                       control means and support      6 1.477013e-13
+ 6:                earlier direct control reranking      3 4.535261e-14
+ 7:                           shared-grid positions      6 0.000000e+00
+ 8: mutant directions under the control restriction      7 4.962697e-14
+ 9:  all four groups after each chromosome omission     22 7.147061e-16
+10:                    earlier genotype comparisons      6 8.526513e-14
+11:                      printed reranked intervals      5 1.082467e-15
+    failures
+       <int>
+ 1:        0
+ 2:        0
+ 3:        0
+ 4:        0
+ 5:        0
+ 6:        0
+ 7:        0
+ 8:        0
+ 9:        0
+10:        0
+11:        0
+All checked fields met the specified criteria. See verification/contacts/38v.tsv
+	Command being timed: "Rscript verification/contacts/check_38v.R"
+	User time (seconds): 8.07
+	System time (seconds): 0.82
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 766032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 432930
+	Voluntary context switches: 1922
+	Involuntary context switches: 44
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6000
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:22:28 UTC 2026

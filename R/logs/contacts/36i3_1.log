@@ -1,0 +1,90 @@
+Sun Dec 27 11:33:46 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36i3_marked_switches.R
+09e90dbbe0ea17c2433724cd224c26b973f6635aae8d886d8ba008c4bbd9320f  36_architecture/section_36i3_marked_switches.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+1376 full-cohort switches and 1374 with both reference values
+     mask      selection  bins regions retained higher mean_reference     early
+   <char>         <char> <int>   <int>    <int>  <int>          <num>     <num>
+1:    all          total  1374     328      417    587      -333.3337 0.2082618
+2:    all reference_down  1195     267      343    507      -399.4333 0.2159191
+3:    all          other   179      61       74     80       107.9452 0.1571415
+4:    all   reference_up    65      17       33     43       235.8808 0.1492462
+5: strict          total  1178     271      359    509      -344.4817 0.2080509
+6: strict reference_down  1032     221      295    443      -407.5819 0.2172552
+7: strict          other   146      50       64     66       101.5419 0.1429909
+8: strict   reference_up    59      15       31     40       222.4539 0.1540960
+       adult  interaction
+       <num>        <num>
+1: 0.2012285 -0.007033236
+2: 0.2044480 -0.011471130
+3: 0.1797356  0.022594041
+4: 0.2653641  0.116117949
+5: 0.2055789 -0.002471986
+6: 0.2110662 -0.006188953
+7: 0.1667922  0.023801370
+8: 0.2700000  0.115903955
+       quantity       down      other  difference    min_fold     max_fold
+         <char>      <num>      <num>       <num>       <num>        <num>
+1:        early  0.2166196  0.1632203  0.05339925  0.04546432  0.065111667
+2:        adult  0.2024817  0.1779944  0.02448724  0.01407809  0.037596498
+3:  interaction -0.0141379  0.0147741 -0.02891200 -0.04950743 -0.009440246
+4:     retained  0.2789698  0.4146235 -0.13565372 -0.16739130 -0.107716985
+5:       higher  0.4250340  0.4391535 -0.01411952 -0.04978215  0.039637681
+6:  development -0.9951924 -0.5736270 -0.42156535 -0.43448107 -0.403902657
+7: exact_higher  0.4250340  0.4385644 -0.01353039 -0.04688645  0.039637681
+        chr_lo      chr_hi
+         <num>       <num>
+1:  0.01046222  0.10199013
+2: -0.02288796  0.07243303
+3: -0.09703099  0.04017066
+4: -0.22911304 -0.04853867
+5: -0.11551783  0.11079142
+6: -0.48576948 -0.33845675
+7: -0.11551783  0.11109026
+Saved original and exact PC1 comparisons for 81 rotations in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36i3_marked_switches.R"
+	User time (seconds): 4.32
+	System time (seconds): 0.48
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 469528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 269024
+	Voluntary context switches: 1881
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 19968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:33:51 UTC 2026

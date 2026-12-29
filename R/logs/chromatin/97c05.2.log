@@ -1,0 +1,43 @@
+Tue Dec 29 02:38:14 UTC 2026
+Rscript 97_chromatin_discussion/section_97c05_chromhmm.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 6
+  id     rows upstream bin_bp files matrix_names                                
+  <chr> <int>    <int>  <int> <int> <chr>                                       
+1 S12   28110     5000     10     1 matrix_Bullarda__h2ak119ub_state12_activeen…
+2 S3    11901     5000     10     2 matrix_Bullarda__h2ak119ub_state12_bivalent…
+# A tibble: 12 × 5
+   track             date         signal readable_total relative_signal
+   <chr>             <chr>         <dbl>          <dbl>           <dbl>
+ 1 H2AK119ubCtrl1.bw 2023-09-27 1367433.      47731468.          0.0286
+ 2 H2AK119ubCtrl2.bw 2024-01-03 1409156.      46562866.          0.0303
+ 3 H2AK119ubCtrl3.bw 2024-07-25 1355527.      43279607.          0.0313
+ 4 H2AK119ubCtrl4.bw 2024-07-25 1344202.      38306796.          0.0351
+ 5 H2AK119ubCtrl5.bw 2025-05-14 1284790.      41961904.          0.0306
+ 6 H2AK119ubCtrl6.bw 2025-05-14 1316708.      39749752.          0.0331
+ 7 H2AK119ubMut1.bw  2023-09-27 1101440.      38805408.          0.0284
+ 8 H2AK119ubMut2.bw  2024-01-03 1098802.      34447682.          0.0319
+ 9 H2AK119ubMut3.bw  2024-07-25 1251264.      36241955.          0.0345
+10 H2AK119ubMut4.bw  2024-07-25 1188176.      36165301.          0.0329
+11 H2AK119ubMut5.bw  2025-05-14 1174156.      36422660.          0.0322
+12 H2AK119ubMut6.bw  2025-05-14 1110277.      34700089.          0.0320
+S3 segments, percentile -0.22234, equal total +0.02142 log2
+   id               state            region n_ctrl n_mut percentile equal_total
+1 S12 S12_active_enhancer deeptools_windows      6     6  0.1717331  0.41704230
+2 S12 S12_active_enhancer          segments      6     6  0.1706744  0.41509375
+3  S3         S3_bivalent deeptools_windows      6     6 -0.2172202  0.02852159
+4  S3         S3_bivalent          segments      6     6 -0.2223354  0.02142333
+  dates negative      minimum    maximum  date_mean percentile_percent
+1     4        0  0.360895387 0.56466648 0.43575505           12.64109
+2     4        0  0.333852083 0.60963325 0.43013214           12.55845
+3     4        0  0.005082364 0.06567099 0.03575791          -13.97787
+4     4        1 -0.013395779 0.07587378 0.02360641          -14.28233
+  depth_percent changes_sign
+1     33.518745        FALSE
+2     33.338532        FALSE
+3      1.996637         TRUE
+4      1.496033         TRUE
+Saved 16 date-specific observations and 4 pooled estimates in 97_chromatin_discussion/tables 
+Tue Dec 29 02:38:16 UTC 2026
+status=0

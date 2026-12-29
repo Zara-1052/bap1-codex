@@ -1,0 +1,120 @@
+Sun Dec 27 17:05:42 UTC 2026
+Rscript 29_me1_design/section_29md02_collection_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2    R.methodsS3_1.8.2 grid_4.4.2        locfit_1.5-9.12  
+[5] R.utils_2.13.0    R.oo_1.27.1       lattice_0.22-7    statmod_1.5.0    
+            (Intercept) date female group
+SRR37101542           1    0      0     0
+SRR37101541           1    0      1     0
+SRR37101540           1    1      0     0
+SRR37101539           1    1      0     0
+SRR37101537           1    0      0     1
+SRR37101536           1    0      1     1
+SRR37101535           1    1      0     1
+SRR37101534           1    1      0     1
+attr(,"assign")
+[1] 0 1 2 3
+            (Intercept) date female group date:group
+SRR37101542           1    0      0     0          0
+SRR37101541           1    0      1     0          0
+SRR37101540           1    1      0     0          0
+SRR37101539           1    1      0     0          0
+SRR37101537           1    0      0     1          0
+SRR37101536           1    0      1     1          0
+SRR37101535           1    1      0     1          1
+SRR37101534           1    1      0     1          1
+attr(,"assign")
+[1] 0 1 2 3 4
+coding_depth_main 17834 fits, 5834 calls
+coding_depth_group 17834 fits, 185 calls
+coding_depth_collection 17834 fits, 3953 calls
+coding_depth_interaction 17834 fits, 266 calls
+coding_depth_P63 17814 fits, 4562 calls
+coding_depth_P78 17303 fits, 4823 calls
+coding_depth_omit1 17823 fits, 4609 calls
+coding_depth_omit2 17810 fits, 5346 calls
+coding_depth_omit3 17834 fits, 5002 calls
+coding_depth_omit4 17831 fits, 5434 calls
+coding_depth_omit5 17821 fits, 4610 calls
+coding_depth_omit6 17810 fits, 5352 calls
+coding_depth_omit7 17832 fits, 4975 calls
+coding_depth_omit8 17830 fits, 5281 calls
+coding_TMM_main 17834 fits, 5193 calls
+coding_TMM_group 17834 fits, 129 calls
+coding_TMM_collection 17834 fits, 3495 calls
+coding_TMM_interaction 17834 fits, 474 calls
+coding_TMM_P63 17814 fits, 3228 calls
+coding_TMM_P78 17303 fits, 4546 calls
+coding_TMM_omit1 17823 fits, 4450 calls
+coding_TMM_omit2 17810 fits, 5233 calls
+coding_TMM_omit3 17834 fits, 4527 calls
+coding_TMM_omit4 17831 fits, 4647 calls
+coding_TMM_omit5 17821 fits, 4447 calls
+coding_TMM_omit6 17810 fits, 4872 calls
+coding_TMM_omit7 17832 fits, 4261 calls
+coding_TMM_omit8 17830 fits, 4764 calls
+                       model  kept n_sig  gain  loss gain_half loss_half
+                      <char> <int> <int> <int> <int>     <int>     <int>
+ 1:        coding_depth_main 17834  5834  3921  1913       342       171
+ 2:       coding_depth_group 17834   185   101    84         2         2
+ 3:  coding_depth_collection 17834  3953  2756  1197       202       126
+ 4: coding_depth_interaction 17834   266    73   193         0         0
+ 5:         coding_depth_P63 17814  4562  3327  1235       310        74
+ 6:         coding_depth_P78 17303  4823  3026  1797       362       315
+ 7:          coding_TMM_main 17834  5193  2612  2581       206       227
+ 8:         coding_TMM_group 17834   129    46    83         0         0
+ 9:    coding_TMM_collection 17834  3495  1783  1712       137       159
+10:   coding_TMM_interaction 17834   474    51   423         0         0
+11:           coding_TMM_P63 17814  3228  1693  1535        84        56
+12:           coding_TMM_P78 17303  4546  2217  2329       268       394
+ref_raw_depth_main 19295 fits, 5623 calls
+ref_raw_depth_group 19295 fits, 129 calls
+ref_raw_depth_collection 19295 fits, 3761 calls
+ref_raw_depth_interaction 19295 fits, 254 calls
+ref_raw_depth_P63 19137 fits, 4321 calls
+ref_raw_depth_P78 17673 fits, 4571 calls
+ref_raw_TMM_main 19295 fits, 5001 calls
+ref_raw_TMM_group 19295 fits, 75 calls
+ref_raw_TMM_collection 19295 fits, 3226 calls
+ref_raw_TMM_interaction 19295 fits, 363 calls
+ref_raw_TMM_P63 19137 fits, 2933 calls
+ref_raw_TMM_P78 17673 fits, 4289 calls
+                        model  kept n_sig  gain  loss gain_half loss_half
+                       <char> <int> <int> <int> <int>     <int>     <int>
+ 1:        ref_raw_depth_main 19295  5623  3751  1872       325       159
+ 2:       ref_raw_depth_group 19295   129    72    57         1         2
+ 3:  ref_raw_depth_collection 19295  3761  2618  1143       186       115
+ 4: ref_raw_depth_interaction 19295   254    64   190         0         0
+ 5:         ref_raw_depth_P63 19137  4321  3162  1159       267        60
+ 6:         ref_raw_depth_P78 17673  4571  2826  1745       337       310
+ 7:          ref_raw_TMM_main 19295  5001  2545  2456       197       214
+ 8:         ref_raw_TMM_group 19295    75    32    43         0         0
+ 9:    ref_raw_TMM_collection 19295  3226  1676  1550       127       149
+10:   ref_raw_TMM_interaction 19295   363    39   324         0         0
+11:           ref_raw_TMM_P63 19137  2933  1551  1382        73        50
+12:           ref_raw_TMM_P78 17673  4289  2069  2220       252       381
+Saved both families in 29_me1_design/tables 
+Sun Dec 27 17:07:06 UTC 2026
+status=0

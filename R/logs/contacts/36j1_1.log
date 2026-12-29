@@ -1,0 +1,100 @@
+Sun Dec 27 11:35:17 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36j1_boundary_rows.R
+6c508c10b91586c69e4a9ad494d60284964db2849bb36b26db140b8b8a727c24  36_architecture/section_36j1_boundary_rows.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chromosome start (bp)  end (bp) center (bp)           FDR chi-squared
+        <char>      <num>     <num>       <num>         <num>       <num>
+ 1:       chr5  131875000 131900000   131887500 3.230998e-240    1183.781
+ 2:       chr5  131925000 131950000   131937500 6.396798e-237    1167.042
+ 3:       chr5  131900000 131925000   131912500 2.711255e-234    1153.998
+ 4:       chr5  131850000 131875000   131862500 1.554558e-230    1135.925
+ 5:      chr16   34275000  34300000    34287500 8.083047e-228    1125.205
+ 6:       chr5  131825000 131850000   131837500 7.463447e-224    1104.373
+ 7:      chr16   34250000  34275000    34262500 1.753364e-223    1103.618
+ 8:      chr17    5600000   5625000     5612500 3.829151e-220    1089.404
+ 9:      chr16   34225000  34250000    34237500 6.734133e-217    1072.138
+10:      chr16   34200000  34225000    34212500 1.032056e-214    1061.377
+    recomputed        p_raw
+         <num>        <num>
+ 1:   58.03587 2.585238e-07
+ 2:   64.46656 1.904349e-08
+ 3:   60.52857 9.475109e-08
+ 4:   49.92813 6.277862e-06
+ 5:   41.88277 1.290350e-04
+ 6:   51.28297 3.716771e-06
+ 7:   47.13766 1.824456e-05
+ 8:   40.19241 2.380769e-04
+ 9:   53.23334 1.736183e-06
+10:   92.24605 1.426242e-13
+       n descending matching         rho same_sorted p_over raw_neighbor
+   <int>     <lgcl>    <int>       <num>       <int>  <int>        <num>
+1: 41028      FALSE       17 -0.06582692       41028      0    0.1763564
+   genomic_neighbor
+              <num>
+1:        0.2176783
+  0%  10%  50%  90% 100% 
+   1    1    1    1    1 
+   candidates     N
+        <int> <int>
+1:          1 41014
+2:         12    12
+3:          2     2
+Maximum absolute discrepancy after ordering 9.549694e-12 
+In inferred count order 37065 chromosome runs and 21659 increasing positions
+   chromosome  pictured offset count_row_excel          S4      PCS2
+       <char>     <num>  <num>           <int>       <num>     <num>
+1:       chr5 131987500 -1e+05           32812 0.010819165 0.3640351
+2:      chr16  34287500  0e+00           19006 0.023956723 0.4035088
+3:       chr4 104512500  0e+00           18076 0.002318393 0.2719298
+4:      chr15 103287500  0e+00           40579 0.079598145 0.3991228
+    score assignment neighbors         r
+   <char>     <char>     <int>     <num>
+1:  delta  recovered     36480 0.9423081
+2:  delta       old_     36480 0.1347523
+Saved the original sheet and 41014 uniquely inferred boundary rows in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36j1_boundary_rows.R"
+	User time (seconds): 5.81
+	System time (seconds): 0.63
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1159296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 328436
+	Voluntary context switches: 31
+	Involuntary context switches: 27
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 21952
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:35:24 UTC 2026

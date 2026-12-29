@@ -1,0 +1,5 @@
+source("verification/contacts/architecture.R")
+checks <- list(verify_architecture("ratios.tsv", absolute = 1e-11, source = "../reviews/architecture"))
+sources <- fread("verification/contacts/36_sources.tsv")
+stopifnot(nrow(sources[group == "hashes"]) == 268L, all(sources$equal))
+write_comparisons(checks, "36o.tsv")

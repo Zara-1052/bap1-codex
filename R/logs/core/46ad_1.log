@@ -1,0 +1,68 @@
+Sat Dec 26 14:25:46 UTC 2026
+Rscript 46_ring_dna/section_46ad_direct_review.R
+e7d82d5ac9d121d7072dc5f7fccd4d880987a2615eea4a637a1487b88bfd3601  46_ring_dna/section_46ad_direct_review.R
+Warning messages:
+1: package ‘Rsamtools’ was built under R version 4.4.3 
+2: package ‘dplyr’ was built under R version 4.4.3 
+Shift -1 changed labels 0 
+Shift 1 changed labels 0 
+        group    n
+1 both_active  102
+2  both_other  396
+3   ub_active 3021
+4    ub_other 1508
+evoC-Bap1-P12-ctrl-F-1 276125 peak and position pairs
+evoC-Bap1-P12-ctrl-M-2 276791 peak and position pairs
+evoC-Bap1-P12-ctrl-F-2 278559 peak and position pairs
+evoC-Bap1-P12-mut-F-1 279112 peak and position pairs
+evoC-Bap1-P12-ctrl-M-1 282939 peak and position pairs
+evoC-Bap1-P12-mut-M-1 279179 peak and position pairs
+evoC-Bap1-P12-mut-M-2 276840 peak and position pairs
+evoC-Bap1-ctrl-F 280931 peak and position pairs
+evoC-Bap1-P12-mut-F-2 279941 peak and position pairs
+evoC-Bap1-ctrl-F-B2 281567 peak and position pairs
+evoC-Bap1-mut-F 282056 peak and position pairs
+evoC-Bap1-ctrl-M-B2 282445 peak and position pairs
+evoC-Bap1-ctrl-M 278991 peak and position pairs
+evoC-Bap1-mut-F-B2 281409 peak and position pairs
+evoC-Bap1-mut-M 281861 peak and position pairs
+evoC-Bap1-mut-M-B2 282839 peak and position pairs
+Error in `count()`:
+! Must group by variables found in `.data`.
+✖ Column `eligible` is not found.
+Backtrace:
+    ▆
+ 1. ├─base::print(count(q, group, eligible))
+ 2. ├─dplyr::count(q, group, eligible)
+ 3. └─dplyr:::count.data.frame(q, group, eligible)
+ 4.   ├─dplyr::group_by(x, ..., .add = TRUE, .drop = .drop)
+ 5.   └─dplyr:::group_by.data.frame(x, ..., .add = TRUE, .drop = .drop)
+ 6.     └─dplyr::group_by_prepare(.data, ..., .add = .add, error_call = current_env())
+ 7.       └─rlang::abort(bullets, call = error_call)
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 46_ring_dna/section_46ad_direct_review.R"
+	User time (seconds): 62.18
+	System time (seconds): 9.78
+	Percent of CPU this job got: 293%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 564092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 96
+	Minor (reclaiming a frame) page faults: 3965338
+	Voluntary context switches: 16680
+	Involuntary context switches: 134
+	Swaps: 0
+	File system inputs: 2944248
+	File system outputs: 296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 14:26:10 UTC 2026

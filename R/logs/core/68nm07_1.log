@@ -1,0 +1,1034 @@
+Tue Dec 29 00:14:41 UTC 2026
+Rscript 68_amount/section_68nm07_preference_sensitivity.R
+9f21f095cae87d0df5d062d3db2915f61e0869fb877b0b9526cd4a8016a46544  68_amount/section_68nm07_preference_sensitivity.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 10 × 14
+   group       stage base_tiles_min base_tiles_max base_dyads_min base_dyads_max
+   <chr>       <chr>          <int>          <int>          <int>          <int>
+ 1 all         prim…        1486012        1486012       11838557       11838557
+ 2 gain        prim…          80315          84860         629684         665444
+ 3 gain_ac     prim…          10080          10670          85539          90624
+ 4 gain_ac_lo… prim…           7114           7250          54534          55806
+ 5 gain_both   prim…           3158           3295          31397          32866
+ 6 gain_neith… prim…          58692          62213         445054         471923
+ 7 loss        prim…          15601          16400         122622         128379
+ 8 loss_ac     prim…           2241           2395          17595          18839
+ 9 loss_ac_lo… prim…           2952           3075          22911          23762
+10 stable      prim…         877403         911693        7312421        7570486
+# ℹ 8 more variables: tiles2_min <int>, tiles2_max <int>, dyads2_min <int>,
+#   dyads2_max <int>, tile_pct_min <dbl>, tile_pct_max <dbl>,
+#   dyad_pct_min <dbl>, dyad_pct_max <dbl>
+     kind        outcome      value         lo        hi
+1    dyad              T -6.2431649 -6.3924690 -6.093861
+2    dyad              H -2.6850471 -2.8198881 -2.550206
+3    dyad         amount -3.2065593 -3.3184438 -3.094675
+4    dyad    composition  0.5215122  0.4564184  0.586606
+5    dyad share_weighted  1.3672617  1.2064703  1.528053
+6  strand              T -4.0303716 -4.2014220 -3.859321
+7  strand              H -1.1472746 -1.2890926 -1.005456
+8  strand         amount -2.2675264 -2.3733586 -2.161694
+9  strand    composition  1.1202518  1.0231842  1.217319
+10 strand share_weighted  2.9415159  2.7002541  3.182778
+           group                           sample        outcome        value
+1            all                      P12_control              T  72.83353886
+2            all                      P12_control              M  66.76234784
+3            all                      P12_control              H   5.86442342
+4            all                      P12_control share_weighted   8.05181722
+5            all                    adult_control              T  77.83608820
+6            all                    adult_control              M  64.99824385
+7            all                    adult_control              H  12.67648712
+8            all                    adult_control share_weighted  16.28613078
+9            all                     adult_mutant              T  77.77859073
+10           all                     adult_mutant              M  65.41694028
+11           all                     adult_mutant              H  12.20122822
+12           all                     adult_mutant share_weighted  15.68712946
+13           all                             mice              T  75.93259826
+14           all                             mice              M  64.83544187
+15           all                             mice              H  11.09715639
+16           all                             mice share_weighted  14.61432804
+17           all adult_mutant_minus_adult_control              T  -0.05749747
+18           all adult_mutant_minus_adult_control              M   0.41869643
+19           all adult_mutant_minus_adult_control              H  -0.47525890
+20           all adult_mutant_minus_adult_control share_weighted  -0.59900132
+21        stable                      P12_control              T  78.26709290
+22        stable                      P12_control              M  73.34573633
+23        stable                      P12_control              H   4.70837824
+24        stable                      P12_control share_weighted   6.01577943
+25        stable                    adult_control              T  80.35826081
+26        stable                    adult_control              M  69.93092481
+27        stable                    adult_control              H  10.26751338
+28        stable                    adult_control share_weighted  12.77691866
+29        stable                     adult_mutant              T  80.27015008
+30        stable                     adult_mutant              M  70.42131090
+31        stable                     adult_mutant              H   9.69013584
+32        stable                     adult_mutant share_weighted  12.07194916
+33        stable                             mice              T  79.14504515
+34        stable                             mice              M  70.07017405
+35        stable                             mice              H   9.07487110
+36        stable                             mice share_weighted  11.46608398
+37        stable adult_mutant_minus_adult_control              T  -0.08811073
+38        stable adult_mutant_minus_adult_control              M   0.49038608
+39        stable adult_mutant_minus_adult_control              H  -0.57737754
+40        stable adult_mutant_minus_adult_control share_weighted  -0.70496951
+41          gain                      P12_control              T  39.89264033
+42          gain                      P12_control              M  31.81788676
+43          gain                      P12_control              H   7.94161434
+44          gain                      P12_control share_weighted  19.90878287
+45          gain                    adult_control              T  70.56257906
+46          gain                    adult_control              M  49.59986342
+47          gain                    adult_control              H  20.80418798
+48          gain                    adult_control share_weighted  29.48185518
+49          gain                     adult_mutant              T  68.82703761
+50          gain                     adult_mutant              M  49.04215116
+51          gain                     adult_mutant              H  19.62748839
+52          gain                     adult_mutant share_weighted  28.51724771
+53          gain                             mice              T  63.83673111
+54          gain                             mice              M  46.98305610
+55          gain                             mice              H  16.85367501
+56          gain                             mice share_weighted  26.40060328
+57          gain adult_mutant_minus_adult_control              T  -1.73554145
+58          gain adult_mutant_minus_adult_control              M  -0.55771226
+59          gain adult_mutant_minus_adult_control              H  -1.17669960
+60          gain adult_mutant_minus_adult_control share_weighted  -0.96460748
+61          loss                      P12_control              T  66.81725482
+62          loss                      P12_control              M  53.08951168
+63          loss                      P12_control              H  13.52062691
+64          loss                      P12_control share_weighted  20.23543029
+65          loss                    adult_control              T  35.96539270
+66          loss                    adult_control              M  16.69467932
+67          loss                    adult_control              H  19.17843397
+68          loss                    adult_control share_weighted  53.32196607
+69          loss                     adult_mutant              T  44.09362172
+70          loss                     adult_mutant              M  21.94537285
+71          loss                     adult_mutant              H  22.03669075
+72          loss                     adult_mutant share_weighted  49.97914253
+73          loss                             mice              T  39.29958058
+74          loss                             mice              M  20.07775860
+75          loss                             mice              H  19.22182198
+76          loss                             mice share_weighted  48.91215842
+77          loss adult_mutant_minus_adult_control              T   8.12822902
+78          loss adult_mutant_minus_adult_control              M   5.25069353
+79          loss adult_mutant_minus_adult_control              H   2.85825679
+80          loss adult_mutant_minus_adult_control share_weighted  -3.34282354
+81     gain_both                      P12_control              T  26.74965958
+82     gain_both                      P12_control              M  20.10712379
+83     gain_both                      P12_control              H   6.54498433
+84     gain_both                      P12_control share_weighted  24.46773265
+85     gain_both                    adult_control              T  60.98501668
+86     gain_both                    adult_control              M  40.32633087
+87     gain_both                    adult_control              H  20.52286107
+88     gain_both                    adult_control share_weighted  33.64888844
+89     gain_both                     adult_mutant              T  50.78217496
+90     gain_both                     adult_mutant              M  32.85682507
+91     gain_both                     adult_mutant              H  17.80298544
+92     gain_both                     adult_mutant share_weighted  35.05760006
+93     gain_both                             mice              T  52.57346608
+94     gain_both                             mice              M  36.81606784
+95     gain_both                             mice              H  15.75739823
+96     gain_both                             mice share_weighted  29.97157836
+97     gain_both adult_mutant_minus_adult_control              T -10.20284173
+98     gain_both adult_mutant_minus_adult_control              M  -7.46950580
+99     gain_both adult_mutant_minus_adult_control              H  -2.71987564
+100    gain_both adult_mutant_minus_adult_control share_weighted   1.40871162
+101 gain_neither                      P12_control              T  41.61492753
+102 gain_neither                      P12_control              M  33.38163445
+103 gain_neither                      P12_control              H   8.09559813
+104 gain_neither                      P12_control share_weighted  19.45497740
+105 gain_neither                    adult_control              T  71.83539511
+106 gain_neither                    adult_control              M  50.98630875
+107 gain_neither                    adult_control              H  20.68802481
+108 gain_neither                    adult_control share_weighted  28.79774921
+109 gain_neither                     adult_mutant              T  71.10667571
+110 gain_neither                     adult_mutant              M  51.23852370
+111 gain_neither                     adult_mutant              H  19.70749390
+112 gain_neither                     adult_mutant share_weighted  27.71546518
+113 gain_neither                             mice              T  65.25306591
+114 gain_neither                             mice              M  48.37744192
+115 gain_neither                             mice              H  16.87562400
+116 gain_neither                             mice share_weighted  25.86121413
+117 gain_neither adult_mutant_minus_adult_control              T  -0.72871941
+118 gain_neither adult_mutant_minus_adult_control              M   0.25221495
+119 gain_neither adult_mutant_minus_adult_control              H  -0.98053091
+120 gain_neither adult_mutant_minus_adult_control share_weighted  -1.08228402
+121 gain_ac_loss                      P12_control              T  37.81295609
+122 gain_ac_loss                      P12_control              M  28.89830721
+123 gain_ac_loss                      P12_control              H   8.78729643
+124 gain_ac_loss                      P12_control share_weighted  23.23958370
+125 gain_ac_loss                    adult_control              T  69.85043055
+126 gain_ac_loss                    adult_control              M  41.05539793
+127 gain_ac_loss                    adult_control              H  28.63227491
+128 gain_ac_loss                    adult_control share_weighted  40.99152116
+129 gain_ac_loss                     adult_mutant              T  76.52123341
+130 gain_ac_loss                     adult_mutant              M  49.62923825
+131 gain_ac_loss                     adult_mutant              H  26.71763432
+132 gain_ac_loss                     adult_mutant share_weighted  34.91614628
+133 gain_ac_loss                             mice              T  63.84224575
+134 gain_ac_loss                             mice              M  41.43205236
+135 gain_ac_loss                             mice              H  22.41019339
+136 gain_ac_loss                             mice share_weighted  35.10182993
+137 gain_ac_loss adult_mutant_minus_adult_control              T   6.67080285
+138 gain_ac_loss adult_mutant_minus_adult_control              M   8.57384031
+139 gain_ac_loss adult_mutant_minus_adult_control              H  -1.91464059
+140 gain_ac_loss adult_mutant_minus_adult_control share_weighted  -6.07537488
+141      gain_ac                      P12_control              T  36.99182150
+142      gain_ac                      P12_control              M  29.18452586
+143      gain_ac                      P12_control              H   7.68410934
+144      gain_ac                      P12_control share_weighted  20.77358625
+145      gain_ac                    adult_control              T  67.44611249
+146      gain_ac                    adult_control              M  46.59250076
+147      gain_ac                    adult_control              H  20.69709237
+148      gain_ac                    adult_control share_weighted  30.68511454
+149      gain_ac                     adult_mutant              T  61.57246401
+150      gain_ac                     adult_mutant              M  41.94503397
+151      gain_ac                     adult_mutant              H  19.47936047
+152      gain_ac                     adult_mutant share_weighted  31.63727463
+153      gain_ac                             mice              T  60.54491350
+154      gain_ac                             mice              M  43.92092593
+155      gain_ac                             mice              H  16.62398757
+156      gain_ac                             mice share_weighted  27.45627780
+157      gain_ac adult_mutant_minus_adult_control              T  -5.87364848
+158      gain_ac adult_mutant_minus_adult_control              M  -4.64746679
+159      gain_ac adult_mutant_minus_adult_control              H  -1.21773190
+160      gain_ac adult_mutant_minus_adult_control share_weighted   0.95216009
+161 loss_ac_loss                      P12_control              T  64.51708055
+162 loss_ac_loss                      P12_control              M  51.26450717
+163 loss_ac_loss                      P12_control              H  13.05696955
+164 loss_ac_loss                      P12_control share_weighted  20.23856746
+165 loss_ac_loss                    adult_control              T  33.95903332
+166 loss_ac_loss                    adult_control              M  16.28534787
+167 loss_ac_loss                    adult_control              H  17.58859298
+168 loss_ac_loss                    adult_control share_weighted  51.78771885
+169 loss_ac_loss                     adult_mutant              T  51.94807001
+170 loss_ac_loss                     adult_mutant              M  27.15068203
+171 loss_ac_loss                     adult_mutant              H  24.66436293
+172 loss_ac_loss                     adult_mutant share_weighted  47.47906229
+173 loss_ac_loss                             mice              T  36.56145677
+174 loss_ac_loss                             mice              M  19.42928486
+175 loss_ac_loss                             mice              H  17.13217191
+176 loss_ac_loss                             mice share_weighted  46.85709303
+177 loss_ac_loss adult_mutant_minus_adult_control              T  17.98903669
+178 loss_ac_loss adult_mutant_minus_adult_control              M  10.86533416
+179 loss_ac_loss adult_mutant_minus_adult_control              H   7.07576995
+180 loss_ac_loss adult_mutant_minus_adult_control share_weighted  -4.30865655
+181      loss_ac                      P12_control              T  71.04098503
+182      loss_ac                      P12_control              M  57.31731021
+183      loss_ac                      P12_control              H  13.51656430
+184      loss_ac                      P12_control share_weighted  19.02634177
+185      loss_ac                    adult_control              T  42.11097232
+186      loss_ac                    adult_control              M  19.41813974
+187      loss_ac                    adult_control              H  22.58762069
+188      loss_ac                    adult_control share_weighted  53.63700164
+189      loss_ac                     adult_mutant              T  43.12735814
+190      loss_ac                     adult_mutant              M  21.04792410
+191      loss_ac                     adult_mutant              H  21.97792695
+192      loss_ac                     adult_mutant share_weighted  50.96332781
+193      loss_ac                             mice              T  46.14851907
+194      loss_ac                             mice              M  23.58446464
+195      loss_ac                             mice              H  22.56405443
+196      loss_ac                             mice share_weighted  48.89551497
+197      loss_ac adult_mutant_minus_adult_control              T   1.01638583
+198      loss_ac adult_mutant_minus_adult_control              M   1.62978436
+199      loss_ac adult_mutant_minus_adult_control              H  -0.60969374
+200      loss_ac adult_mutant_minus_adult_control share_weighted  -2.67367383
+      kind        group predictor    model        outcome        value
+1     dyad          all         A marginal              T  3.076273131
+2     dyad          all        TM marginal              T -4.013516321
+3     dyad          all         A   common              T  2.182367702
+4     dyad          all        TM   common              T -3.359793619
+5     dyad          all         A marginal              H  0.475667733
+6     dyad          all        TM marginal              H  0.272949248
+7     dyad          all         A   common              H  0.547438440
+8     dyad          all        TM   common              H  0.621585093
+9     dyad          all         A marginal share_weighted -0.209046223
+10    dyad          all        TM marginal share_weighted  1.458246295
+11    dyad          all         A   common share_weighted  0.109053280
+12    dyad          all        TM   common share_weighted  1.741921512
+13    dyad       stable         A marginal              T  2.147774853
+14    dyad       stable        TM marginal              T -3.138491830
+15    dyad       stable         A   common              T  1.412831444
+16    dyad       stable        TM   common              T -2.765748273
+17    dyad       stable         A marginal              H  0.158538658
+18    dyad       stable        TM marginal              H  0.612172440
+19    dyad       stable         A   common              H  0.281889584
+20    dyad       stable        TM   common              H  0.841235418
+21    dyad       stable         A marginal share_weighted -0.233781122
+22    dyad       stable        TM marginal share_weighted  1.424013491
+23    dyad       stable         A   common share_weighted  0.056541794
+24    dyad       stable        TM   common share_weighted  1.646276744
+25    dyad         gain         A marginal              T  6.930843647
+26    dyad         gain        TM marginal              T -6.102634968
+27    dyad         gain         A   common              T  5.831552884
+28    dyad         gain        TM   common              T -3.866442908
+29    dyad         gain         A marginal              H  2.141223243
+30    dyad         gain        TM marginal              H -1.152567819
+31    dyad         gain         A   common              H  2.025096940
+32    dyad         gain        TM   common              H -0.193692679
+33    dyad         gain         A marginal share_weighted  0.446135854
+34    dyad         gain        TM marginal share_weighted  0.828152242
+35    dyad         gain         A   common share_weighted  0.746062810
+36    dyad         gain        TM   common share_weighted  1.383948559
+37    dyad         loss         A marginal              T  3.605437100
+38    dyad         loss        TM marginal              T -6.768830786
+39    dyad         loss         A   common              T  1.973946854
+40    dyad         loss        TM   common              T -6.243164874
+41    dyad         loss         A marginal              H  1.665336676
+42    dyad         loss        TM marginal              H -3.091140460
+43    dyad         loss         A   common              H  0.937961947
+44    dyad         loss        TM   common              H -2.685047123
+45    dyad         loss         A marginal share_weighted -0.422780400
+46    dyad         loss        TM marginal share_weighted  1.020749478
+47    dyad         loss         A   common share_weighted -0.123661476
+48    dyad         loss        TM   common share_weighted  1.367261666
+49    dyad    gain_both         A marginal              T  7.354028383
+50    dyad    gain_both        TM marginal              T -6.067652543
+51    dyad    gain_both         A   common              T  6.286098326
+52    dyad    gain_both        TM   common              T -3.736776927
+53    dyad    gain_both         A marginal              H  2.487089584
+54    dyad    gain_both        TM marginal              H -1.442958513
+55    dyad    gain_both         A   common              H  2.323638816
+56    dyad    gain_both        TM   common              H -0.420988854
+57    dyad    gain_both         A marginal share_weighted  0.504873504
+58    dyad    gain_both        TM marginal share_weighted  0.790869071
+59    dyad    gain_both         A   common share_weighted  0.835812863
+60    dyad    gain_both        TM   common share_weighted  1.407624344
+61    dyad gain_neither         A marginal              T  6.878448790
+62    dyad gain_neither        TM marginal              T -6.059064398
+63    dyad gain_neither         A   common              T  5.784426144
+64    dyad gain_neither        TM   common              T -3.845236671
+65    dyad gain_neither         A marginal              H  2.080932361
+66    dyad gain_neither        TM marginal              H -1.094418900
+67    dyad gain_neither         A   common              H  1.970275333
+68    dyad gain_neither        TM   common              H -0.151463019
+69    dyad gain_neither         A marginal share_weighted  0.431743444
+70    dyad gain_neither        TM marginal share_weighted  0.823851505
+71    dyad gain_neither         A   common share_weighted  0.723309467
+72    dyad gain_neither        TM   common share_weighted  1.374056348
+73    dyad gain_ac_loss         A marginal              T  7.014673704
+74    dyad gain_ac_loss        TM marginal              T -6.515975141
+75    dyad gain_ac_loss         A   common              T  5.816412672
+76    dyad gain_ac_loss        TM   common              T -4.268768191
+77    dyad gain_ac_loss         A marginal              H  2.838766636
+78    dyad gain_ac_loss        TM marginal              H -1.783385942
+79    dyad gain_ac_loss         A   common              H  2.619248165
+80    dyad gain_ac_loss        TM   common              H -0.508537848
+81    dyad gain_ac_loss         A marginal share_weighted  0.523429993
+82    dyad gain_ac_loss        TM marginal share_weighted  0.995657092
+83    dyad gain_ac_loss         A   common share_weighted  0.895958812
+84    dyad gain_ac_loss        TM   common share_weighted  1.736161170
+85    dyad      gain_ac         A marginal              T  7.072514801
+86    dyad      gain_ac        TM marginal              T -6.183494371
+87    dyad      gain_ac         A   common              T  5.935054784
+88    dyad      gain_ac        TM   common              T -3.806733658
+89    dyad      gain_ac         A marginal              H  2.244428338
+90    dyad      gain_ac        TM marginal              H -1.256429789
+91    dyad      gain_ac         A   common              H  2.116189404
+92    dyad      gain_ac        TM   common              H -0.229830138
+93    dyad      gain_ac         A marginal share_weighted  0.433986035
+94    dyad      gain_ac        TM marginal share_weighted  0.863429308
+95    dyad      gain_ac         A   common share_weighted  0.769913540
+96    dyad      gain_ac        TM   common share_weighted  1.450109875
+97    dyad loss_ac_loss         A marginal              T  3.544789112
+98    dyad loss_ac_loss        TM marginal              T -5.603675630
+99    dyad loss_ac_loss         A   common              T  2.265033693
+100   dyad loss_ac_loss        TM   common              T -5.115710679
+101   dyad loss_ac_loss         A marginal              H  1.581622750
+102   dyad loss_ac_loss        TM marginal              H -2.469271931
+103   dyad loss_ac_loss         A   common              H  1.035839847
+104   dyad loss_ac_loss        TM   common              H -2.073847836
+105   dyad loss_ac_loss         A marginal share_weighted -0.371249642
+106   dyad loss_ac_loss        TM marginal share_weighted  0.737631362
+107   dyad loss_ac_loss         A   common share_weighted -0.169409340
+108   dyad loss_ac_loss        TM   common share_weighted  1.156942732
+109   dyad      loss_ac         A marginal              T  4.215216910
+110   dyad      loss_ac        TM marginal              T -7.681097646
+111   dyad      loss_ac         A   common              T  2.348474945
+112   dyad      loss_ac        TM   common              T -6.865749201
+113   dyad      loss_ac         A marginal              H  1.896688488
+114   dyad      loss_ac        TM marginal              H -3.327022345
+115   dyad      loss_ac         A   common              H  1.130220117
+116   dyad      loss_ac        TM   common              H -2.707195829
+117   dyad      loss_ac         A marginal share_weighted -0.547030491
+118   dyad      loss_ac        TM marginal share_weighted  1.325758575
+119   dyad      loss_ac         A   common share_weighted -0.116528499
+120   dyad      loss_ac        TM   common share_weighted  1.773882764
+121 strand          all         A marginal              T  0.708857947
+122 strand          all        TM marginal              T -0.700851552
+123 strand          all         A   common              T  1.096398190
+124 strand          all        TM   common              T -1.137622626
+125 strand          all         A marginal              H  0.372936491
+126 strand          all        TM marginal              H  1.587189876
+127 strand          all         A   common              H -0.017138796
+128 strand          all        TM   common              H  1.217408877
+129 strand          all         A marginal share_weighted  0.264154909
+130 strand          all        TM marginal share_weighted  2.408148965
+131 strand          all         A   common share_weighted -0.397586897
+132 strand          all        TM   common share_weighted  2.070930797
+133 strand       stable         A marginal              T  0.223060833
+134 strand       stable        TM marginal              T -0.553108794
+135 strand       stable         A   common              T  0.439802824
+136 strand       stable        TM   common              T -0.667988490
+137 strand       stable         A marginal              H  0.222211702
+138 strand       stable        TM marginal              H  1.427885843
+139 strand       stable         A   common              H -0.203545568
+140 strand       stable        TM   common              H  1.127054141
+141 strand       stable         A marginal share_weighted  0.216897991
+142 strand       stable        TM marginal share_weighted  1.982516716
+143 strand       stable         A   common share_weighted -0.391420551
+144 strand       stable        TM   common share_weighted  1.636152193
+145 strand         gain         A marginal              T  3.502174351
+146 strand         gain        TM marginal              T -0.401607722
+147 strand         gain         A   common              T  4.682774126
+148 strand         gain        TM   common              T -3.049102870
+149 strand         gain         A marginal              H  1.490122715
+150 strand         gain        TM marginal              H  2.161737633
+151 strand         gain         A   common              H  1.365195760
+152 strand         gain        TM   common              H  1.052674523
+153 strand         gain         A marginal share_weighted  0.875383079
+154 strand         gain        TM marginal share_weighted  3.883483301
+155 strand         gain         A   common share_weighted  0.111041495
+156 strand         gain        TM   common share_weighted  3.275891045
+157 strand         loss         A marginal              T -0.193129567
+158 strand         loss        TM marginal              T -3.980532052
+159 strand         loss         A   common              T  0.506132394
+160 strand         loss        TM   common              T -4.030371609
+161 strand         loss         A marginal              H -0.006949453
+162 strand         loss        TM marginal              H -1.044091628
+163 strand         loss         A   common              H  0.102958760
+164 strand         loss        TM   common              H -1.147274551
+165 strand         loss         A marginal share_weighted  0.274013996
+166 strand         loss        TM marginal share_weighted  3.071199065
+167 strand         loss         A   common share_weighted -0.469385923
+168 strand         loss        TM   common share_weighted  2.941515914
+169 strand    gain_both         A marginal              T  3.261561495
+170 strand    gain_both        TM marginal              T -0.565343500
+171 strand    gain_both         A   common              T  4.386413754
+172 strand    gain_both        TM   common              T -2.919959601
+173 strand    gain_both         A marginal              H  1.656940672
+174 strand    gain_both        TM marginal              H  1.620686645
+175 strand    gain_both         A   common              H  1.689850408
+176 strand    gain_both        TM   common              H  0.454071038
+177 strand    gain_both         A marginal share_weighted  1.321684064
+178 strand    gain_both        TM marginal share_weighted  3.824419962
+179 strand    gain_both         A   common share_weighted  0.668370861
+180 strand    gain_both        TM   common share_weighted  2.900313131
+181 strand gain_neither         A marginal              T  3.531873406
+182 strand gain_neither        TM marginal              T -0.387301548
+183 strand gain_neither         A   common              T  4.723357933
+184 strand gain_neither        TM   common              T -3.057586517
+185 strand gain_neither         A marginal              H  1.451885642
+186 strand gain_neither        TM marginal              H  2.181351799
+187 strand gain_neither         A   common              H  1.305801142
+188 strand gain_neither        TM   common              H  1.089590424
+189 strand gain_neither         A marginal share_weighted  0.812393451
+190 strand gain_neither        TM marginal share_weighted  3.823297913
+191 strand gain_neither         A   common share_weighted  0.035187746
+192 strand gain_neither        TM   common share_weighted  3.251904130
+193 strand gain_ac_loss         A marginal              T  2.481585858
+194 strand gain_ac_loss        TM marginal              T -1.827215476
+195 strand gain_ac_loss         A   common              T  3.539248966
+196 strand gain_ac_loss        TM   common              T -3.729669221
+197 strand gain_ac_loss         A marginal              H  1.824137161
+198 strand gain_ac_loss        TM marginal              H  2.197880874
+199 strand gain_ac_loss         A   common              H  1.792449054
+200 strand gain_ac_loss        TM   common              H  0.858378631
+201 strand gain_ac_loss         A marginal share_weighted  1.506559853
+202 strand gain_ac_loss        TM marginal share_weighted  4.748687440
+203 strand gain_ac_loss         A   common share_weighted  0.802698941
+204 strand gain_ac_loss        TM   common share_weighted  3.665250408
+205 strand      gain_ac         A marginal              T  3.559306264
+206 strand      gain_ac        TM marginal              T -0.106912896
+207 strand      gain_ac         A   common              T  4.731934707
+208 strand      gain_ac        TM   common              T -2.860241181
+209 strand      gain_ac         A marginal              H  1.579680588
+210 strand      gain_ac        TM marginal              H  2.107992099
+211 strand      gain_ac         A   common              H  1.550768690
+212 strand      gain_ac        TM   common              H  0.936143996
+213 strand      gain_ac         A marginal share_weighted  0.954556939
+214 strand      gain_ac        TM marginal share_weighted  3.921087490
+215 strand      gain_ac         A   common share_weighted  0.268599570
+216 strand      gain_ac        TM   common share_weighted  3.277136548
+217 strand loss_ac_loss         A marginal              T  0.005151848
+218 strand loss_ac_loss        TM marginal              T -3.225781974
+219 strand loss_ac_loss         A   common              T  0.648053861
+220 strand loss_ac_loss        TM   common              T -3.312407871
+221 strand loss_ac_loss         A marginal              H  0.134580692
+222 strand loss_ac_loss        TM marginal              H -0.520287513
+223 strand loss_ac_loss         A   common              H  0.190764284
+224 strand loss_ac_loss        TM   common              H -0.680447623
+225 strand loss_ac_loss         A marginal share_weighted  0.387626133
+226 strand loss_ac_loss        TM marginal share_weighted  3.324562380
+227 strand loss_ac_loss         A   common share_weighted -0.379122036
+228 strand loss_ac_loss        TM   common share_weighted  3.060920415
+229 strand      loss_ac         A marginal              T -0.133375439
+230 strand      loss_ac        TM marginal              T -4.443960779
+231 strand      loss_ac         A   common              T  0.715897822
+232 strand      loss_ac        TM   common              T -4.540242894
+233 strand      loss_ac         A marginal              H -0.013687133
+234 strand      loss_ac        TM marginal              H -0.959876955
+235 strand      loss_ac         A   common              H  0.120528009
+236 strand      loss_ac        TM   common              H -1.046960185
+237 strand      loss_ac         A marginal share_weighted  0.163722047
+238 strand      loss_ac        TM marginal share_weighted  3.329595436
+239 strand      loss_ac         A   common share_weighted -0.610473782
+240 strand      loss_ac        TM   common share_weighted  3.306046872
+      kind                           group predictor    model        outcome
+1     dyad               gain_minus_stable         A marginal              T
+2     dyad               gain_minus_stable        TM marginal              T
+3     dyad               gain_minus_stable         A   common              T
+4     dyad               gain_minus_stable        TM   common              T
+5     dyad               gain_minus_stable         A marginal              H
+6     dyad               gain_minus_stable        TM marginal              H
+7     dyad               gain_minus_stable         A   common              H
+8     dyad               gain_minus_stable        TM   common              H
+9     dyad               gain_minus_stable         A marginal share_weighted
+10    dyad               gain_minus_stable        TM marginal share_weighted
+11    dyad               gain_minus_stable         A   common share_weighted
+12    dyad               gain_minus_stable        TM   common share_weighted
+13    dyad               loss_minus_stable         A marginal              T
+14    dyad               loss_minus_stable        TM marginal              T
+15    dyad               loss_minus_stable         A   common              T
+16    dyad               loss_minus_stable        TM   common              T
+17    dyad               loss_minus_stable         A marginal              H
+18    dyad               loss_minus_stable        TM marginal              H
+19    dyad               loss_minus_stable         A   common              H
+20    dyad               loss_minus_stable        TM   common              H
+21    dyad               loss_minus_stable         A marginal share_weighted
+22    dyad               loss_minus_stable        TM marginal share_weighted
+23    dyad               loss_minus_stable         A   common share_weighted
+24    dyad               loss_minus_stable        TM   common share_weighted
+25    dyad                 loss_minus_gain         A marginal              T
+26    dyad                 loss_minus_gain        TM marginal              T
+27    dyad                 loss_minus_gain         A   common              T
+28    dyad                 loss_minus_gain        TM   common              T
+29    dyad                 loss_minus_gain         A marginal              H
+30    dyad                 loss_minus_gain        TM marginal              H
+31    dyad                 loss_minus_gain         A   common              H
+32    dyad                 loss_minus_gain        TM   common              H
+33    dyad                 loss_minus_gain         A marginal share_weighted
+34    dyad                 loss_minus_gain        TM marginal share_weighted
+35    dyad                 loss_minus_gain         A   common share_weighted
+36    dyad                 loss_minus_gain        TM   common share_weighted
+37    dyad    gain_both_minus_gain_neither         A marginal              T
+38    dyad    gain_both_minus_gain_neither        TM marginal              T
+39    dyad    gain_both_minus_gain_neither         A   common              T
+40    dyad    gain_both_minus_gain_neither        TM   common              T
+41    dyad    gain_both_minus_gain_neither         A marginal              H
+42    dyad    gain_both_minus_gain_neither        TM marginal              H
+43    dyad    gain_both_minus_gain_neither         A   common              H
+44    dyad    gain_both_minus_gain_neither        TM   common              H
+45    dyad    gain_both_minus_gain_neither         A marginal share_weighted
+46    dyad    gain_both_minus_gain_neither        TM marginal share_weighted
+47    dyad    gain_both_minus_gain_neither         A   common share_weighted
+48    dyad    gain_both_minus_gain_neither        TM   common share_weighted
+49    dyad      gain_ac_loss_minus_gain_ac         A marginal              T
+50    dyad      gain_ac_loss_minus_gain_ac        TM marginal              T
+51    dyad      gain_ac_loss_minus_gain_ac         A   common              T
+52    dyad      gain_ac_loss_minus_gain_ac        TM   common              T
+53    dyad      gain_ac_loss_minus_gain_ac         A marginal              H
+54    dyad      gain_ac_loss_minus_gain_ac        TM marginal              H
+55    dyad      gain_ac_loss_minus_gain_ac         A   common              H
+56    dyad      gain_ac_loss_minus_gain_ac        TM   common              H
+57    dyad      gain_ac_loss_minus_gain_ac         A marginal share_weighted
+58    dyad      gain_ac_loss_minus_gain_ac        TM marginal share_weighted
+59    dyad      gain_ac_loss_minus_gain_ac         A   common share_weighted
+60    dyad      gain_ac_loss_minus_gain_ac        TM   common share_weighted
+61    dyad      loss_ac_loss_minus_loss_ac         A marginal              T
+62    dyad      loss_ac_loss_minus_loss_ac        TM marginal              T
+63    dyad      loss_ac_loss_minus_loss_ac         A   common              T
+64    dyad      loss_ac_loss_minus_loss_ac        TM   common              T
+65    dyad      loss_ac_loss_minus_loss_ac         A marginal              H
+66    dyad      loss_ac_loss_minus_loss_ac        TM marginal              H
+67    dyad      loss_ac_loss_minus_loss_ac         A   common              H
+68    dyad      loss_ac_loss_minus_loss_ac        TM   common              H
+69    dyad      loss_ac_loss_minus_loss_ac         A marginal share_weighted
+70    dyad      loss_ac_loss_minus_loss_ac        TM marginal share_weighted
+71    dyad      loss_ac_loss_minus_loss_ac         A   common share_weighted
+72    dyad      loss_ac_loss_minus_loss_ac        TM   common share_weighted
+73    dyad loss_ac_loss_minus_gain_ac_loss         A marginal              T
+74    dyad loss_ac_loss_minus_gain_ac_loss        TM marginal              T
+75    dyad loss_ac_loss_minus_gain_ac_loss         A   common              T
+76    dyad loss_ac_loss_minus_gain_ac_loss        TM   common              T
+77    dyad loss_ac_loss_minus_gain_ac_loss         A marginal              H
+78    dyad loss_ac_loss_minus_gain_ac_loss        TM marginal              H
+79    dyad loss_ac_loss_minus_gain_ac_loss         A   common              H
+80    dyad loss_ac_loss_minus_gain_ac_loss        TM   common              H
+81    dyad loss_ac_loss_minus_gain_ac_loss         A marginal share_weighted
+82    dyad loss_ac_loss_minus_gain_ac_loss        TM marginal share_weighted
+83    dyad loss_ac_loss_minus_gain_ac_loss         A   common share_weighted
+84    dyad loss_ac_loss_minus_gain_ac_loss        TM   common share_weighted
+85    dyad          P20_high_minus_P20_low         A marginal              T
+86    dyad          P20_high_minus_P20_low        TM marginal              T
+87    dyad          P20_high_minus_P20_low         A   common              T
+88    dyad          P20_high_minus_P20_low        TM   common              T
+89    dyad          P20_high_minus_P20_low         A marginal              H
+90    dyad          P20_high_minus_P20_low        TM marginal              H
+91    dyad          P20_high_minus_P20_low         A   common              H
+92    dyad          P20_high_minus_P20_low        TM   common              H
+93    dyad          P20_high_minus_P20_low         A marginal share_weighted
+94    dyad          P20_high_minus_P20_low        TM marginal share_weighted
+95    dyad          P20_high_minus_P20_low         A   common share_weighted
+96    dyad          P20_high_minus_P20_low        TM   common share_weighted
+97  strand               gain_minus_stable         A marginal              T
+98  strand               gain_minus_stable        TM marginal              T
+99  strand               gain_minus_stable         A   common              T
+100 strand               gain_minus_stable        TM   common              T
+101 strand               gain_minus_stable         A marginal              H
+102 strand               gain_minus_stable        TM marginal              H
+103 strand               gain_minus_stable         A   common              H
+104 strand               gain_minus_stable        TM   common              H
+105 strand               gain_minus_stable         A marginal share_weighted
+106 strand               gain_minus_stable        TM marginal share_weighted
+107 strand               gain_minus_stable         A   common share_weighted
+108 strand               gain_minus_stable        TM   common share_weighted
+109 strand               loss_minus_stable         A marginal              T
+110 strand               loss_minus_stable        TM marginal              T
+111 strand               loss_minus_stable         A   common              T
+112 strand               loss_minus_stable        TM   common              T
+113 strand               loss_minus_stable         A marginal              H
+114 strand               loss_minus_stable        TM marginal              H
+115 strand               loss_minus_stable         A   common              H
+116 strand               loss_minus_stable        TM   common              H
+117 strand               loss_minus_stable         A marginal share_weighted
+118 strand               loss_minus_stable        TM marginal share_weighted
+119 strand               loss_minus_stable         A   common share_weighted
+120 strand               loss_minus_stable        TM   common share_weighted
+121 strand                 loss_minus_gain         A marginal              T
+122 strand                 loss_minus_gain        TM marginal              T
+123 strand                 loss_minus_gain         A   common              T
+124 strand                 loss_minus_gain        TM   common              T
+125 strand                 loss_minus_gain         A marginal              H
+126 strand                 loss_minus_gain        TM marginal              H
+127 strand                 loss_minus_gain         A   common              H
+128 strand                 loss_minus_gain        TM   common              H
+129 strand                 loss_minus_gain         A marginal share_weighted
+130 strand                 loss_minus_gain        TM marginal share_weighted
+131 strand                 loss_minus_gain         A   common share_weighted
+132 strand                 loss_minus_gain        TM   common share_weighted
+133 strand    gain_both_minus_gain_neither         A marginal              T
+134 strand    gain_both_minus_gain_neither        TM marginal              T
+135 strand    gain_both_minus_gain_neither         A   common              T
+136 strand    gain_both_minus_gain_neither        TM   common              T
+137 strand    gain_both_minus_gain_neither         A marginal              H
+138 strand    gain_both_minus_gain_neither        TM marginal              H
+139 strand    gain_both_minus_gain_neither         A   common              H
+140 strand    gain_both_minus_gain_neither        TM   common              H
+141 strand    gain_both_minus_gain_neither         A marginal share_weighted
+142 strand    gain_both_minus_gain_neither        TM marginal share_weighted
+143 strand    gain_both_minus_gain_neither         A   common share_weighted
+144 strand    gain_both_minus_gain_neither        TM   common share_weighted
+145 strand      gain_ac_loss_minus_gain_ac         A marginal              T
+146 strand      gain_ac_loss_minus_gain_ac        TM marginal              T
+147 strand      gain_ac_loss_minus_gain_ac         A   common              T
+148 strand      gain_ac_loss_minus_gain_ac        TM   common              T
+149 strand      gain_ac_loss_minus_gain_ac         A marginal              H
+150 strand      gain_ac_loss_minus_gain_ac        TM marginal              H
+151 strand      gain_ac_loss_minus_gain_ac         A   common              H
+152 strand      gain_ac_loss_minus_gain_ac        TM   common              H
+153 strand      gain_ac_loss_minus_gain_ac         A marginal share_weighted
+154 strand      gain_ac_loss_minus_gain_ac        TM marginal share_weighted
+155 strand      gain_ac_loss_minus_gain_ac         A   common share_weighted
+156 strand      gain_ac_loss_minus_gain_ac        TM   common share_weighted
+157 strand      loss_ac_loss_minus_loss_ac         A marginal              T
+158 strand      loss_ac_loss_minus_loss_ac        TM marginal              T
+159 strand      loss_ac_loss_minus_loss_ac         A   common              T
+160 strand      loss_ac_loss_minus_loss_ac        TM   common              T
+161 strand      loss_ac_loss_minus_loss_ac         A marginal              H
+162 strand      loss_ac_loss_minus_loss_ac        TM marginal              H
+163 strand      loss_ac_loss_minus_loss_ac         A   common              H
+164 strand      loss_ac_loss_minus_loss_ac        TM   common              H
+165 strand      loss_ac_loss_minus_loss_ac         A marginal share_weighted
+166 strand      loss_ac_loss_minus_loss_ac        TM marginal share_weighted
+167 strand      loss_ac_loss_minus_loss_ac         A   common share_weighted
+168 strand      loss_ac_loss_minus_loss_ac        TM   common share_weighted
+169 strand loss_ac_loss_minus_gain_ac_loss         A marginal              T
+170 strand loss_ac_loss_minus_gain_ac_loss        TM marginal              T
+171 strand loss_ac_loss_minus_gain_ac_loss         A   common              T
+172 strand loss_ac_loss_minus_gain_ac_loss        TM   common              T
+173 strand loss_ac_loss_minus_gain_ac_loss         A marginal              H
+174 strand loss_ac_loss_minus_gain_ac_loss        TM marginal              H
+175 strand loss_ac_loss_minus_gain_ac_loss         A   common              H
+176 strand loss_ac_loss_minus_gain_ac_loss        TM   common              H
+177 strand loss_ac_loss_minus_gain_ac_loss         A marginal share_weighted
+178 strand loss_ac_loss_minus_gain_ac_loss        TM marginal share_weighted
+179 strand loss_ac_loss_minus_gain_ac_loss         A   common share_weighted
+180 strand loss_ac_loss_minus_gain_ac_loss        TM   common share_weighted
+181 strand          P20_high_minus_P20_low         A marginal              T
+182 strand          P20_high_minus_P20_low        TM marginal              T
+183 strand          P20_high_minus_P20_low         A   common              T
+184 strand          P20_high_minus_P20_low        TM   common              T
+185 strand          P20_high_minus_P20_low         A marginal              H
+186 strand          P20_high_minus_P20_low        TM marginal              H
+187 strand          P20_high_minus_P20_low         A   common              H
+188 strand          P20_high_minus_P20_low        TM   common              H
+189 strand          P20_high_minus_P20_low         A marginal share_weighted
+190 strand          P20_high_minus_P20_low        TM marginal share_weighted
+191 strand          P20_high_minus_P20_low         A   common share_weighted
+192 strand          P20_high_minus_P20_low        TM   common share_weighted
+           value
+1    4.783068794
+2   -2.964143138
+3    4.418721440
+4   -1.100694635
+5    1.982684585
+6   -1.764740259
+7    1.743207356
+8   -1.034928097
+9    0.679916976
+10  -0.595861249
+11   0.689521016
+12  -0.262328185
+13   1.457662247
+14  -3.630338956
+15   0.561115410
+16  -3.477416601
+17   1.506798018
+18  -3.703312900
+19   0.656072363
+20  -3.526282541
+21  -0.188999278
+22  -0.403264013
+23  -0.180203270
+24  -0.279015078
+25  -3.325406547
+26  -0.666195818
+27  -3.857606030
+28  -2.376721966
+29  -0.475886567
+30  -1.938572641
+31  -1.087134993
+32  -2.491354444
+33  -0.868916254
+34   0.192597236
+35  -0.869724287
+36  -0.016686893
+37   0.475579593
+38  -0.008588144
+39   0.501672182
+40   0.108459744
+41   0.406157223
+42  -0.348539612
+43   0.353363484
+44  -0.269525835
+45   0.073130060
+46  -0.032982434
+47   0.112503397
+48   0.033567996
+49  -0.057841096
+50  -0.332480770
+51  -0.118642112
+52  -0.462034534
+53   0.594338298
+54  -0.526956154
+55   0.503058761
+56  -0.278707709
+57   0.089443958
+58   0.132227784
+59   0.126045271
+60   0.286051295
+61  -0.670427798
+62   2.077422016
+63  -0.083441252
+64   1.750038521
+65  -0.315065738
+66   0.857750413
+67  -0.094380270
+68   0.633347993
+69   0.175780849
+70  -0.588127213
+71  -0.052880841
+72  -0.616940033
+73  -3.469884592
+74   0.912299511
+75  -3.551378979
+76  -0.846942488
+77  -1.257143886
+78  -0.685885989
+79  -1.583408318
+80  -1.565309989
+81  -0.894679635
+82  -0.258025730
+83  -1.065368151
+84  -0.579218438
+85   0.422213929
+86  -1.036234773
+87   0.154264643
+88  -0.909142036
+89   0.629480376
+90  -0.463765134
+91   0.579801066
+92  -0.144853469
+93  -0.429004837
+94   1.589730621
+95   0.034122918
+96   1.809058009
+97   3.279113518
+98   0.151501072
+99   4.242971302
+100 -2.381114380
+101  1.267911012
+102  0.733851790
+103  1.568741328
+104 -0.074379617
+105  0.658485088
+106  1.900966585
+107  0.502462047
+108  1.639738852
+109 -0.416190400
+110 -3.427423258
+111  0.066329570
+112 -3.362383119
+113 -0.229161155
+114 -2.471977471
+115  0.306504328
+116 -2.274328692
+117  0.057116005
+118  1.088682349
+119 -0.077965371
+120  1.305363720
+121 -3.695303918
+122 -3.578924330
+123 -4.176641732
+124 -0.981268739
+125 -1.497072168
+126 -3.205829261
+127 -1.262237000
+128 -2.199949074
+129 -0.601369083
+130 -0.812284236
+131 -0.580427418
+132 -0.334375132
+133 -0.270311911
+134 -0.178041953
+135 -0.336944178
+136  0.137626916
+137  0.205055030
+138 -0.560665154
+139  0.384049266
+140 -0.635519385
+141  0.509290614
+142  0.001122050
+143  0.633183115
+144 -0.351591000
+145 -1.077720407
+146 -1.720302580
+147 -1.192685741
+148 -0.869428039
+149  0.244456572
+150  0.089888775
+151  0.241680364
+152 -0.077765364
+153  0.552002914
+154  0.827599950
+155  0.534099371
+156  0.388113860
+157  0.138527286
+158  1.218178805
+159 -0.067843961
+160  1.227835023
+161  0.148267826
+162  0.439589443
+163  0.070236276
+164  0.366512562
+165  0.223904086
+166 -0.005033056
+167  0.231351745
+168 -0.245126457
+169 -2.476434010
+170 -1.398566498
+171 -2.891195105
+172  0.417261350
+173 -1.689556468
+174 -2.718168386
+175 -1.601684770
+176 -1.538826254
+177 -1.118933720
+178 -1.424125060
+179 -1.181820978
+180 -0.604329993
+181 -0.065979758
+182 -1.642689253
+183  0.198620577
+184 -1.768966737
+185  0.304679453
+186  0.839453027
+187  0.281297859
+188  0.714906778
+189  0.379907270
+190  2.824736087
+191 -0.035305403
+192  2.781738914
+   version group sample  model predictor outcome                  comparison
+1  primary  gain   mice common        TM       T           strand_minus_dyad
+2  primary  gain   mice common        TM       H           strand_minus_dyad
+3  primary  gain   mice common        TM       T strand_minus_dyad_vs_stable
+4  primary  gain   mice common        TM       H strand_minus_dyad_vs_stable
+5  primary  loss   mice common        TM       T           strand_minus_dyad
+6  primary  loss   mice common        TM       H           strand_minus_dyad
+7  primary  loss   mice common        TM       T strand_minus_dyad_vs_stable
+8  primary  loss   mice common        TM       H strand_minus_dyad_vs_stable
+9  primary  gain   mice common         A       T           strand_minus_dyad
+10 primary  gain   mice common         A       H           strand_minus_dyad
+11 primary  gain   mice common         A       T strand_minus_dyad_vs_stable
+12 primary  gain   mice common         A       H strand_minus_dyad_vs_stable
+13 primary  loss   mice common         A       T           strand_minus_dyad
+14 primary  loss   mice common         A       H           strand_minus_dyad
+15 primary  loss   mice common         A       T strand_minus_dyad_vs_stable
+16 primary  loss   mice common         A       H strand_minus_dyad_vs_stable
+        value         lo         hi   split_lo   split_hi
+1   1.0256445  0.9231096  1.1281794  0.9646917  1.0681052
+2   1.2568024  1.2006918  1.3129130  1.2529777  1.2595139
+3  -1.2211199 -1.3365522 -1.1056875 -1.2969413 -1.1644968
+4   1.0163052  0.9523522  1.0802582  1.0125109  1.0218139
+5   2.5491435  2.3690555  2.7292316  2.5257566  2.5864348
+6   1.6824294  1.5227232  1.8421356  1.6583286  1.7089756
+7   0.3023792  0.1213424  0.4834159  0.2773110  0.3248017
+8   1.4419322  1.2755497  1.6083146  1.4139004  1.4675388
+9  -7.2849862 -7.4052733 -7.1646991 -7.3318764 -7.2221919
+10 -2.7907941 -2.8583515 -2.7232368 -2.8036104 -2.7818178
+11 -4.8253164 -4.9514174 -4.6992154 -4.8792819 -4.7499577
+12 -2.0087428 -2.0733637 -1.9441219 -2.0230408 -1.9974900
+13 -3.5448851 -3.9282260 -3.1615442 -3.5996203 -3.4889871
+14 -1.8219666 -2.0888081 -1.5551251 -1.8723821 -1.7842607
+15 -1.0852153 -1.4534533 -0.7169772 -1.1470258 -1.0167529
+16 -1.0399152 -1.3082505 -0.7715800 -1.0912048 -1.0021301
+     kind      version        outcome        value          lo         hi
+1    dyad      primary              H -2.685047123 -2.81988807 -2.5502062
+2    dyad      primary share_weighted  1.367261666  1.20647031  1.5280530
+3  strand      primary              H -1.147274551 -1.28909262 -1.0054565
+4  strand      primary share_weighted  2.941515914  2.70025410  3.1827777
+5    dyad     positive              H -2.547848125 -2.69761155 -2.3980847
+6    dyad     positive share_weighted  1.380889882  1.23391241  1.5278674
+7  strand     positive              H -1.294010392 -1.45050866 -1.1375121
+8  strand     positive share_weighted  2.914045197  2.67366654  3.1544239
+9    dyad         min1              H -2.678738154 -2.81643939 -2.5410369
+10   dyad         min1 share_weighted  1.361214875  1.20648312  1.5159466
+11 strand         min1              H -1.261415742 -1.38367693 -1.1391545
+12 strand         min1 share_weighted  2.844314926  2.62211734  3.0665125
+13   dyad        min10              H -2.622846132 -2.79728992 -2.4484023
+14   dyad        min10 share_weighted  1.462040217  1.30365071  1.6204297
+15 strand        min10              H -1.110007849 -1.29017558 -0.9298401
+16 strand        min10 share_weighted  3.040752943  2.69974280  3.3817631
+17   dyad         mod5              H -1.962585480 -2.12054444 -1.8046265
+18   dyad         mod5 share_weighted  1.720336905  1.55330052  1.8873733
+19 strand         mod5              H -1.313616908 -1.54980413 -1.0774297
+20 strand         mod5 share_weighted  3.130103854  2.87013657  3.3900711
+21   dyad full_context              H -2.682052951 -2.81644984 -2.5476561
+22   dyad full_context share_weighted  1.357040775  1.19935186  1.5147297
+23 strand full_context              H -1.150401629 -1.30920520 -0.9915981
+24 strand full_context share_weighted  2.891107405  2.62971984  3.1524950
+25   dyad    full_tile              H -2.722229096 -2.86906878 -2.5753894
+26   dyad    full_tile share_weighted  1.423747467  1.25550564  1.5919893
+27 strand    full_tile              H -1.130017203 -1.30771689 -0.9523175
+28 strand    full_tile share_weighted  3.033851825  2.68976055  3.3779431
+29   dyad     lower_gc              H -2.685659219 -2.82077297 -2.5505455
+30   dyad     lower_gc share_weighted  1.367342830  1.20653420  1.5281515
+31 strand     lower_gc              H -1.147406511 -1.28908499 -1.0057280
+32 strand     lower_gc share_weighted  2.941835964  2.70069242  3.1829795
+33   dyad      shifted              H  0.162991656  0.02584324  0.3001401
+34   dyad      shifted share_weighted  0.071018190 -0.08927646  0.2313128
+35 strand      shifted              H  0.005987955 -0.07473599  0.0867119
+36 strand      shifted share_weighted  0.023053388 -0.15453929  0.2006461
+37   dyad site_weights              H -2.591710294 -2.71352198 -2.4698986
+38   dyad site_weights share_weighted  1.391530593  1.24335537  1.5397058
+39 strand site_weights              H -1.063457652 -1.20960745 -0.9173079
+40 strand site_weights share_weighted  2.967720583  2.75475631  3.1806849
+41   dyad     no_extra              H -2.763837131 -2.90047234 -2.6272019
+42   dyad     no_extra share_weighted  1.337767282  1.19119886  1.4843357
+43 strand     no_extra              H -1.155043698 -1.30197749 -1.0081099
+44 strand     no_extra share_weighted  2.995596347  2.72768921  3.2635035
+45   dyad   limit_free              H -2.689236794 -2.82468898 -2.5537846
+46   dyad   limit_free share_weighted  1.360626515  1.20419546  1.5170576
+47 strand   limit_free              H -1.151472807 -1.29370716 -1.0092385
+48 strand   limit_free share_weighted  2.911877494  2.66671038  3.1570446
+49   dyad    geometric              H -2.801971378 -2.91993833 -2.6840044
+50   dyad    geometric share_weighted  1.368582480  1.21594812  1.5212168
+51   dyad   palindrome              H -3.446037863 -5.61793203 -1.2741437
+52   dyad   palindrome share_weighted  0.421712091 -2.02922402  2.8726482
+53   dyad   uninverted              H -2.686774205 -2.82043182 -2.5531166
+54   dyad   uninverted share_weighted  1.363735988  1.20405583  1.5234161
+55 strand   uninverted              H -1.148694751 -1.29086931 -1.0065202
+56 strand   uninverted share_weighted  2.939736521  2.69672154  3.1827515
+   dyads_min dyads_max
+1      94188     98640
+2      94188     98640
+3      94188     98640
+4      94188     98640
+5      81716     85916
+6      81716     85916
+7      81716     85916
+8      81716     85916
+9     101912    106590
+10    101912    106590
+11    101912    106590
+12    101912    106590
+13     60505     63497
+14     60505     63497
+15     60505     63497
+16     60505     63497
+17     54425     58152
+18     54425     58152
+19     54425     58152
+20     54425     58152
+21     93348     97747
+22     93348     97747
+23     93348     97747
+24     93348     97747
+25     48422     50737
+26     48422     50737
+27     48422     50737
+28     48422     50737
+29     94175     98631
+30     94175     98631
+31     94175     98631
+32     94175     98631
+33     94188     98640
+34     94188     98640
+35     94188     98640
+36     94188     98640
+37     94188     98640
+38     94188     98640
+39     94188     98640
+40     94188     98640
+41     88357     92657
+42     88357     92657
+43     88357     92657
+44     88357     92657
+45     93140     97514
+46     93140     97514
+47     93140     97514
+48     93140     97514
+49     94188     98640
+50     94188     98640
+51       318       359
+52       318       359
+53     94107     98545
+54     94107     98545
+55     94107     98545
+56     94107     98545
+Saved 2814 sensitivity estimates in 68_amount/tables 
+	Command being timed: "Rscript 68_amount/section_68nm07_preference_sensitivity.R"
+	User time (seconds): 2.10
+	System time (seconds): 0.21
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 236100
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 78633
+	Voluntary context switches: 28
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 167496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 00:14:43 UTC 2026

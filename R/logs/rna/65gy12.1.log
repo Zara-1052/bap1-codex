@@ -1,0 +1,99 @@
+Mon Dec 28 21:56:28 UTC 2026
+ Rscript 65_gst_young/section_65gy12_adult_heterogeneity.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                               item     n   up down overlap_with_lab
+1                     calls_adult14  8195 6349 1846             8094
+2                 calls_adult14_run 10041 7569 2472             8161
+3                 calls_a250917_5v5  8314 7401  913             6797
+4                 calls_a250724_2v2  4321 2902 1419             3894
+5                 calls_adult16_run 10886 8725 2161             8036
+6      calls_lab_archived_autosomal  8175 6418 1757               NA
+7  lfc_250917_vs_250724_all_regions 36413   NA   NA               NA
+8      lfc_250917_vs_250724_lab_sig  8175   NA   NA               NA
+9  a250917_5v5_calls_in_a250724_2v2  8314   NA   NA               NA
+10 a250724_2v2_calls_in_a250917_5v5  4321   NA   NA               NA
+   frac_of_lab sign_agree_with_lab   pearson spearman sign_agree same_sign
+1    0.9900917                   1        NA       NA         NA        NA
+2    0.9982875                   1        NA       NA         NA        NA
+3    0.8314373                   1        NA       NA         NA        NA
+4    0.4763303                   1        NA       NA         NA        NA
+5    0.9829969                   1        NA       NA         NA        NA
+6           NA                  NA        NA       NA         NA        NA
+7           NA                  NA 0.8019648 0.641672  0.6956581        NA
+8           NA                  NA 0.9089681 0.824989  0.9984098        NA
+9           NA                  NA        NA       NA         NA 0.9417849
+10          NA                  NA        NA       NA         NA 0.9835686
+   also_sig_same_sign
+1                  NA
+2                  NA
+3                  NA
+4                  NA
+5                  NA
+6                  NA
+7                  NA
+8                  NA
+9                3409
+10               3409
+# A tibble: 24 × 6
+   method               design       adult             p12            
+   <chr>                <chr>        <chr>             <chr>          
+ 1 DESeq2_lib(DiffBind) adult14      8195 (6349/1846)  1929 (1307/622)
+ 2 edgeR_QL_lib         adult14      7404 (5923/1481)  1413 (956/457) 
+ 3 edgeR_QL_TMM         adult14      8635 (6599/2036)  1180 (969/211) 
+ 4 DESeq2_lib(DiffBind) adult14_run  10041 (7569/2472) 2295 (1561/734)
+ 5 edgeR_QL_lib         adult14_run  9616 (7380/2236)  2294 (1519/775)
+ 6 edgeR_QL_TMM         adult14_run  10519 (7649/2870) 2453 (1964/489)
+ 7 DESeq2_lib(DiffBind) adult16_run  10886 (8725/2161) 2843 (2230/613)
+ 8 edgeR_QL_lib         adult16_run  10449 (8474/1975) 2529 (2010/519)
+ 9 edgeR_QL_TMM         adult16_run  14246 (7137/7109) 3123 (2783/340)
+10 DESeq2_lib(DiffBind) a250917_5v5  8314 (7401/913)   1363 (1182/181)
+11 edgeR_QL_lib         a250917_5v5  7941 (7178/763)   1234 (1082/152)
+12 edgeR_QL_TMM         a250917_5v5  8378 (6047/2331)  1514 (1398/116)
+13 DESeq2_lib(DiffBind) a250724_2v2  4321 (2902/1419)  518 (252/266)  
+14 edgeR_QL_lib         a250724_2v2  4274 (2990/1284)  698 (343/355)  
+15 edgeR_QL_TMM         a250724_2v2  5991 (4467/1524)  404 (310/94)   
+16 DESeq2_lib(DiffBind) P13_5v5      0 (0/0)           0 (0/0)        
+17 edgeR_QL_lib         P13_5v5      0 (0/0)           0 (0/0)        
+18 edgeR_QL_TMM         P13_5v5      0 (0/0)           0 (0/0)        
+19 DESeq2_lib(DiffBind) P12_2v2      45 (0/45)         0 (0/0)        
+20 edgeR_QL_lib         P12_2v2      210 (5/205)       0 (0/0)        
+21 edgeR_QL_TMM         P12_2v2      109 (11/98)       0 (0/0)        
+22 DESeq2_lib(DiffBind) young7v7_run 57 (0/57)         11 (0/11)      
+23 edgeR_QL_lib         young7v7_run 16 (0/16)         0 (0/0)        
+24 edgeR_QL_TMM         young7v7_run 24 (1/23)         0 (0/0)        
+   p13             union            
+   <chr>           <chr>            
+ 1 984 (724/260)   8413 (6512/1901) 
+ 2 566 (406/160)   7497 (5979/1518) 
+ 3 578 (471/107)   6990 (6036/954)  
+ 4 1189 (856/333)  10228 (7725/2503)
+ 5 1154 (812/342)  9966 (7594/2372) 
+ 6 1225 (981/244)  9893 (8219/1674) 
+ 7 1436 (1209/227) 11063 (8978/2085)
+ 8 1531 (1268/263) 11033 (8929/2104)
+ 9 1779 (1603/176) 11335 (9804/1531)
+10 663 (598/65)    7606 (6885/721)  
+11 592 (526/66)    7876 (7136/740)  
+12 709 (655/54)    7958 (7344/614)  
+13 200 (125/75)    4264 (2899/1365) 
+14 394 (246/148)   4411 (3043/1368) 
+15 375 (287/88)    3488 (2908/580)  
+16 0 (0/0)         0 (0/0)          
+17 0 (0/0)         0 (0/0)          
+18 0 (0/0)         0 (0/0)          
+19 0 (0/0)         0 (0/0)          
+20 0 (0/0)         118 (4/114)      
+21 0 (0/0)         123 (8/115)      
+22 40 (0/40)       48 (1/47)        
+23 4 (0/4)         66 (0/66)        
+24 0 (0/0)         38 (1/37)        
+# A tibble: 3 × 10
+  design          n  mean    sd   min   q10 median   q90   max frac_zero
+  <chr>       <int> <dbl> <dbl> <int> <dbl>  <dbl> <dbl> <int>     <dbl>
+1 s2v2_250917   100 3159. 1003.  1393 2134.  2994. 4650.  5890         0
+2 s2v2_7v7       20 2614. 1900.   111  430.  2478  4954.  7511         0
+3 s5v5_7v7       20 7417  1904.  5139 5427.  6978. 9677. 11843         0
+Saved the adult comparison and fixed-set summaries in 65_gst_young/tables 
+Mon Dec 28 21:56:30 UTC 2026

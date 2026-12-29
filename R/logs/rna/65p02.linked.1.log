@@ -1,0 +1,33 @@
+Sun Dec 27 17:50:07 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p02_peak_assignment.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     gene input_row    Chr     Start       End     Fold         FDR
+   <char>     <int> <char>     <int>     <int>    <num>       <num>
+1:  Plcb1      4721   chr2 134787880 134788280 -1.49136 0.002144041
+                                            annotation distanceToTSS chosen
+                                                <char>         <int> <lgcl>
+1: Intron (ENSMUST00000131552.4/18795, intron 1 of 32)          1350   TRUE
+108 unassigned peaks and 1583 ties resolved by the first source row
+                     GST_any_direction
+GST_nearest_direction below_threshold  both gain_only loss_only
+      below_threshold           18625   149      1729       449
+      gain                          0     5       158         0
+      loss                          0    11         0        69
+Key: <gene>
+     gene mecp2_n_peaks mecp2_n_up mecp2_n_down mecp2_mean_fold
+   <char>         <int>      <int>        <int>           <num>
+1:  Plcb1            74          7            2       0.1013653
+   mecp2_weighted_fold mecp2_nearest_fold mecp2_nearest_fdr GST_peak_chr
+                 <num>              <num>             <num>       <char>
+1:           0.1854081           -1.49136       0.002144041         chr2
+   GST_peak_start GST_peak_end
+            <int>        <int>
+1:      134787880    134788280
+                                        GST_annotation GST_distance_to_TSS
+                                                <char>               <int>
+1: Intron (ENSMUST00000131552.4/18795, intron 1 of 32)                1350
+   GST_nearest_direction GST_any_direction
+                  <char>            <char>
+1:                  loss              both
+Saved 21195 assigned genes in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:10 UTC 2026

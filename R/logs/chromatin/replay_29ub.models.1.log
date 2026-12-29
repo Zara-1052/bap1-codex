@@ -1,0 +1,92 @@
+Sun Dec 27 14:14:56 UTC 2026
+Rscript verification/chromatin/replay_29ub_models.R
+Original ../investigations/polycomb/code/coding_models.R 8eb207319653a5ea8d387fa7e3ec087e327f158fb121b5264b4180ae0741eafc 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0       limma_3.62.1      data.table_1.17.8
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 digest_0.6.37  
+[5] lattice_0.22-7  statmod_1.5.0  
+[1] "ub"
+           key condition age    sex collection    map30   unique
+1  SRR37101575      ctrl P55 female 2023-09-27 31200634 27336093
+2  SRR37101574      ctrl P68   male 2024-01-03 20189865 17131517
+3  SRR37101573      ctrl P50   male 2024-07-25 21694456 17368201
+4  SRR37101572      ctrl P50   male 2024-07-25 21023692 16932039
+5  SRR37101570      ctrl P60 female 2025-05-14 16316954 14533092
+6  SRR37101569      ctrl P60 female 2025-05-14 14906929 12908821
+7  SRR37101568       mut P55 female 2023-09-27 20259011 17703158
+8  SRR37101567       mut P68   male 2024-01-03 16395882 14937770
+9  SRR37101566       mut P50   male 2024-07-25 30330057 23896058
+10 SRR37101565       mut P50   male 2024-07-25 25119656 20146909
+11 SRR37101564       mut P60 female 2025-05-14 15116537 13603840
+12 SRR37101563       mut P60 female 2025-05-14 12608061 11095099
+            (Intercept) date2024-01-03 date2024-07-25 date2025-05-14 group
+SRR37101575           1              0              0              0     0
+SRR37101574           1              1              0              0     0
+SRR37101573           1              0              1              0     0
+SRR37101572           1              0              1              0     0
+SRR37101570           1              0              0              1     0
+SRR37101569           1              0              0              1     0
+SRR37101568           1              0              0              0     1
+SRR37101567           1              1              0              0     1
+SRR37101566           1              0              1              0     1
+SRR37101565           1              0              1              0     1
+SRR37101564           1              0              0              1     1
+SRR37101563           1              0              0              1     1
+attr(,"assign")
+[1] 0 1 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+                    model     n fitted positive negative gain loss     median
+1 coding_map30_depth_main 17936  17834     4921    12913 2658 9198 -0.2447845
+   dispersion shrinkage      ql  df_min df_median
+1 0.001808004  42.74455 1.61079 10.6279  49.74431
+                  model     n fitted positive negative gain loss     median
+1 coding_map30_TMM_main 17936  17834     8125     9709 4988 5468 -0.0459265
+   dispersion shrinkage       ql   df_min df_median
+1 0.003178427   62.1305 1.280079 9.842025  69.13029
+                     model     n fitted positive negative gain loss     median
+1 coding_unique_depth_main 17936  17831     4848    12983 2709 9507 -0.2504453
+   dispersion shrinkage       ql   df_min df_median
+1 0.001633824  40.15166 1.219028 10.62741  47.15148
+                   model     n fitted positive negative gain loss     median
+1 coding_mono_depth_main 17936  17773     5182    12591 2555 8052 -0.2436093
+   dispersion shrinkage       ql   df_min df_median
+1 0.002151955  65.60471 1.374485 24.95068  72.60424
+                  model     n fitted positive negative gain loss     median
+1 coding_all_depth_main 17936  17930     5056    12874 2764 9211 -0.2371493
+   dispersion shrinkage      ql   df_min df_median
+1 0.001837967  42.00215 1.59977 9.990236   49.0019
+                    model     n fitted positive negative gain loss     median
+1 coding_map30_depth_pair 17936  17834     4906    12928 2619 9224 -0.2459086
+   dispersion shrinkage       ql   df_min df_median
+1 0.002023898  40.02834 1.568957 12.76456  45.02819
+                     model     n fitted positive negative gain loss     median
+1 coding_map30_depth_group 17936  17834     5011    12823 1782 6311 -0.2394714
+  dispersion shrinkage       ql   df_min df_median
+1 0.01346387  6.510833 1.735187 16.22664  16.51103
+Completed original H2AK119ub fits in /data2/bap1-r/work/chromatin/ub_291 
+Sun Dec 27 14:15:17 UTC 2026
+status=0

@@ -1,0 +1,35 @@
+Tue Dec 29 04:29:36 UTC 2026
+Rscript 25_assays/section_25v4_earlier_diagnostics.R
+   e_ctrl_quiet_genic R_quiet_genic adj_quiet_genic warning_first warning_later
+                <num>         <num>           <num>        <lgcl>        <lgcl>
+1:          0.6414284     0.9958967      0.05337446         FALSE          TRUE
+   first_table unit_type cells flagged_first flagged_later changed
+        <lgcl>    <char> <int>         <int>         <int>   <int>
+1:       FALSE      pair   176            21            76      55
+2:        TRUE      pair   154            14            68      54
+3:       FALSE      date    99            12            42      30
+4:        TRUE      date    88             8            37      29
+   changed_finite depleted_now_flagged
+            <int>                <int>
+1:             55                   47
+2:             54                   45
+3:             30                   27
+4:             29                   25
+           assay  route          unit first_assays early_pairs all_pairs
+          <char> <char>        <char>       <lgcl>      <lgcl>    <lgcl>
+1: H2AK119ub_P12  pairs 2023-08-15_p1        FALSE        TRUE      TRUE
+2: H2AK119ub_P12  pairs 2023-08-15_p2        FALSE        TRUE      TRUE
+3: H2AK119ub_P12  pairs 2024-12-06_p3        FALSE        TRUE      TRUE
+4: H2AK119ub_P12  pairs 2024-12-06_p4        FALSE        TRUE      TRUE
+   first_diagnostic later_diagnostic
+             <lgcl>           <lgcl>
+1:            FALSE             TRUE
+2:            FALSE             TRUE
+3:            FALSE             TRUE
+4:            FALSE             TRUE
+            assay          pair control mutant available
+           <char>        <char>   <int>  <int>    <lgcl>
+1: H3K27me3_adult 2024-01-03_p1       1      0     FALSE
+22 pair and date rows in the earlier diagnostic. Saved in 25_assays/tables/revisions/first_reports 
+Tue Dec 29 04:29:36 UTC 2026
+status=0

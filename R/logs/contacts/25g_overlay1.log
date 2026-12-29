@@ -1,0 +1,117 @@
+Mon Dec 28 23:14:24 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25g_excess.R
+9efce2b5054710458e86efbd3588500a54b8dbd78e4d76e27e9e005e86136b04  25_assays/section_25g_excess.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        ctrl       mut   expected quiet_ratio domain_ratio  adjusted
+       <num>     <num>      <num>       <num>        <num>     <num>
+1: 0.2203928 0.2422744 0.03073184    1.037272     1.115372 0.1047313
+                             assay   R_quiet         me3     ub_up
+                            <char>     <num>       <num>     <num>
+1:             H2AK119ub_P12|pairs 1.1630835 -0.33987549 0.4257840
+2: H2AK119ub_adult_reference|pairs 1.2530549 -0.57271389 0.6702510
+3:              H3K27me3_P12|pairs 0.8931656 -0.20789013 1.0814225
+4:            H3K27me3_adult|pairs 0.9616518 -0.20470740 1.1652505
+5:              RING1B_adult|pairs 0.8094979 -0.05104331 0.3980937
+                        assay     quantity     n    mean_raw
+                       <char>       <char> <int>       <num>
+ 1:             H2AK119ub_P12 active__none     4  0.12730846
+ 2:             H2AK119ub_P12   active__up     4  0.39840746
+ 3:             H2AK119ub_P12     me3_only     4 -0.08274758
+ 4:             H2AK119ub_P12        quiet     4 -0.06402611
+ 5:             H2AK119ub_P12          hox     4 -0.44479331
+ 6: H2AK119ub_adult_reference active__none     6  0.21842665
+ 7: H2AK119ub_adult_reference   active__up     6  0.73799701
+ 8: H2AK119ub_adult_reference     me3_only     6 -0.16150090
+ 9: H2AK119ub_adult_reference        quiet     6 -0.16163485
+10: H2AK119ub_adult_reference          hox     6 -0.63197246
+11:              H3K27me3_P12 active__none     4  0.25399762
+12:              H3K27me3_P12   active__up     4  0.47222553
+13:              H3K27me3_P12     me3_only     4 -0.33925718
+14:              H3K27me3_P12        quiet     4  0.19649546
+15:              H3K27me3_P12          hox     4 -0.42388491
+16:            H3K27me3_adult active__none     4  0.47654858
+17:            H3K27me3_adult   active__up     4  1.13550033
+18:            H3K27me3_adult     me3_only     4 -0.23736090
+19:            H3K27me3_adult        quiet     4  0.05467956
+20:            H3K27me3_adult          hox     4 -0.07051120
+21:              RING1B_adult active__none     3 -0.24831663
+22:              RING1B_adult   active__up     3 -0.03125224
+23:              RING1B_adult     me3_only     3 -0.29979656
+24:              RING1B_adult        quiet     3  0.20353114
+25:              RING1B_adult          hox     3 -0.68192771
+                        assay     quantity     n    mean_raw
+    mean_difference_from_closure n_interpretable    mean_adj
+                           <num>           <int>       <num>
+ 1:                   0.11933289               2 -0.13867417
+ 2:                   0.39043189               4  0.48345507
+ 3:                  -0.09072315               4 -0.33987549
+ 4:                  -0.07200168               0         NaN
+ 5:                  -0.45276888               4 -0.88091661
+ 6:                   0.20291711               4  0.12739211
+ 7:                   0.72248746               6  0.69065855
+ 8:                  -0.17701045               6 -0.57271389
+ 9:                  -0.17714440               0         NaN
+10:                  -0.64748200               6 -1.16434385
+11:                   0.10405955               0         NaN
+12:                   0.32228746               0         NaN
+13:                  -0.48919526               4 -0.20789013
+14:                   0.04655739               0         NaN
+15:                  -0.57382298               4 -0.27142064
+16:                   0.36803808               0         NaN
+17:                   1.02698983               0         NaN
+18:                  -0.34587141               4 -0.20470740
+19:                  -0.05383095               0         NaN
+20:                  -0.17902170               4 -0.01599325
+21:                  -0.31797331               3 -0.06984623
+22:                  -0.10090892               3  0.23419649
+23:                  -0.36945323               3 -0.08454834
+24:                   0.13387446               0         NaN
+25:                  -0.75158439               3 -0.42549333
+    mean_difference_from_closure n_interpretable    mean_adj
+Saved all signal-fraction and raw comparisons in 92_provenance/tables/overlay/assays/excess 
+	Command being timed: "Rscript 25_assays/section_25g_excess.R"
+	User time (seconds): 0.63
+	System time (seconds): 0.03
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 82808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25821
+	Voluntary context switches: 27
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:14:25 UTC 2026

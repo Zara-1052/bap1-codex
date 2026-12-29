@@ -1,0 +1,86 @@
+Sat Dec 26 14:49:36 UTC 2026
+Rscript verification/chromatin/check_28cd.R
+    space release  runs     bins no_gaps
+   <char>  <char> <int>    <int>   <int>
+1:    q01   local 31096 18648916 1915112
+2:     q0   local 22351 10533781 1152740
+28_window_me3_q01_primary 45273 rows, 35 fields, maximum error 1.136868e-13 beyond 0 threshold changes 0 
+28_window_me3_q01_samewidth 15091 rows, 35 fields, maximum error 5.684342e-14 beyond 0 threshold changes 0 
+28_window_me3_q0_primary 45273 rows, 35 fields, maximum error 1.136868e-13 beyond 0 threshold changes 0 
+28_window_me3_q0_samewidth 15091 rows, 35 fields, maximum error 5.684342e-14 beyond 0 threshold changes 0 
+28_window_ub_q01_primary 40852 rows, 35 fields, maximum error 1.136868e-13 beyond 0 threshold changes 0 
+28_window_ub_q01_samewidth 40852 rows, 35 fields, maximum error 5.684342e-14 beyond 0 threshold changes 0 
+28_window_ub_q0_primary 40852 rows, 35 fields, maximum error 1.136868e-13 beyond 0 threshold changes 0 
+28_window_ub_q0_samewidth 40852 rows, 35 fields, maximum error 4.263256e-14 beyond 0 threshold changes 0 
+    space release  runs     bins no_gaps
+   <char>  <char> <int>    <int>   <int>
+1:    q01  global 30970 18660267 1916103
+2:     q0  global 22251 10542193 1153354
+    space   release  runs     bins no_gaps
+   <char>    <char> <int>    <int>   <int>
+1:    q01 corrected 31095 18649035 1915128
+2:     q0 corrected 22350 10533900 1152756
+    space release  runs     bins no_gaps
+   <char>  <char> <int>    <int>   <int>
+1:    q01 float32 30967 18809328 1930269
+2:     q0 float32 22296 10629087 1162410
+    space    release  runs     bins no_gaps
+   <char>     <char> <int>    <int>   <int>
+1:    q01 width_only 30967 18809328 1930269
+2:     q0 width_only 22296 10629087 1162410
+    release               key   old   new changed_width new_position
+     <char>            <char> <int> <int>         <int>        <int>
+ 1:   local   me3_q01_primary 45273 45273             3        45271
+ 2:   local me3_q01_samewidth 15091 15091             0        15091
+ 3:   local    me3_q0_primary 45273 45273            27        45272
+ 4:   local  me3_q0_samewidth 15091 15091             0        15091
+ 5:   local    ub_q01_primary 40852 40852             8        40849
+ 6:   local  ub_q01_samewidth 40852 40852             0        40852
+ 7:   local     ub_q0_primary 40852 40852             4        40850
+ 8:   local   ub_q0_samewidth 40852 40852             0        40852
+ 9: float32   me3_q01_primary 45273 45273         45273        45273
+10: float32 me3_q01_samewidth 15091 15091         14815        15090
+11: float32    me3_q0_primary 45273 45273         45273        45273
+12: float32  me3_q0_samewidth 15091 15091         14815        15090
+13: float32    ub_q01_primary 40852 40852         40849        40852
+14: float32  ub_q01_samewidth 40852 40852         39783        40851
+15: float32     ub_q0_primary 40852 40852         40849        40852
+16: float32   ub_q0_samewidth 40852 40852         39783        40851
+    old_one_bin new_one_bin old_empty new_empty threshold old_pass new_pass
+          <int>       <int>     <int>     <int>     <int>    <num>    <num>
+ 1:           0           0       119       134        10    43060    42975
+ 2:           0           0        70        91        10     7220     7164
+ 3:           0           0       125       123        10    42939    42970
+ 4:           0           0        96       101        10     6983     6927
+ 5:           3           3       105        89        10    39261    39203
+ 6:           4           4       251       227        10    19869    19927
+ 7:           3           3       106       100        10    39191    39148
+ 8:           4           4       269       280        10    19351    19382
+ 9:       14046           0      2027       122        10    30238    43019
+10:        4682           0       753        84        10     5644     7147
+11:       14046           0      2239       127        10    30202    42912
+12:        4682           0       793        89        10     5455     6830
+13:       12676           3      1823        96        10    27412    39215
+14:       12676           4      1906       228        10    15886    19883
+15:       12676           3      1956       108        10    27406    39186
+16:       12676           4      2180       286        10    15480    19328
+    eligibility_change
+                 <num>
+ 1:               4013
+ 2:               5224
+ 3:               4107
+ 4:               5282
+ 5:               2918
+ 6:              14922
+ 7:               3043
+ 8:              15175
+ 9:              15697
+10:               6027
+11:              15762
+12:               5865
+13:              13963
+14:              16693
+15:              13906
+16:              16536
+Sat Dec 26 14:49:43 UTC 2026
+status=0

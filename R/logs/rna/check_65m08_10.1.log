@@ -1,0 +1,20 @@
+Sun Dec 27 16:54:09 UTC 2026
+ Rscript verification/rna/check_65m08_10.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+40 component checks, 12805045 values, maximum difference 4.314371e-11 
+
+TRUE 
+  40 
+
+FALSE  TRUE 
+    2   292 
+                            table field   rows checked missing_disagreement
+280    v1_info_deciles_lab_mc.tsv  size     60      60                    0
+291 BED row and decile membership   dec 121952  121952                    0
+    outside decision max_abs largest_key example_key current reference  pass
+280       2        0       1    7|shores    7|shores    5708      5707 FALSE
+291       1        0       1       34559       34559       7         8 FALSE
+Error in write_checks(records, file.path(audit4, paste0("65m", step, ".tsv"))) : 
+  Inspect differences in verification/rna/65m08_10.tsv
+Calls: finish4 -> write_checks
+Execution halted

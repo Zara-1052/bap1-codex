@@ -1,0 +1,342 @@
+Sat Dec 26 10:18:40 UTC 2026
+Rscript 08_pool_models/section_08a_replication.R
+aa53c26c2f875c349f0aaba11214670519b3ecfad08b7aa87ae39f91c8b04f94  08_pool_models/section_08a_replication.R
+                       (Intercept) male gt
+evoC-Bap1-P12-ctrl-F-1           1    0  0
+evoC-Bap1-P12-ctrl-F-2           1    0  0
+evoC-Bap1-P12-ctrl-M-1           1    1  0
+evoC-Bap1-P12-ctrl-M-2           1    1  0
+evoC-Bap1-P12-mut-F-1            1    0  1
+evoC-Bap1-P12-mut-F-2            1    0  1
+evoC-Bap1-P12-mut-M-1            1    1  1
+evoC-Bap1-P12-mut-M-2            1    1  1
+attr(,"assign")
+[1] 0 1 2
+                       (Intercept) male gt diagnostic
+evoC-Bap1-P12-ctrl-F-1           1    0  0          0
+evoC-Bap1-P12-ctrl-F-2           1    0  0          1
+evoC-Bap1-P12-ctrl-M-1           1    1  0          0
+evoC-Bap1-P12-ctrl-M-2           1    1  0          1
+evoC-Bap1-P12-mut-F-1            1    0  1          0
+evoC-Bap1-P12-mut-F-2            1    0  1          1
+evoC-Bap1-P12-mut-M-1            1    1  1          0
+evoC-Bap1-P12-mut-M-2            1    1  1          1
+                    (Intercept) male factor(batch)2 gt
+evoC-Bap1-ctrl-F              1    0              0  0
+evoC-Bap1-ctrl-F-B2           1    0              1  0
+evoC-Bap1-ctrl-M              1    1              0  0
+evoC-Bap1-ctrl-M-B2           1    1              1  0
+evoC-Bap1-mut-F               1    0              0  1
+evoC-Bap1-mut-F-B2            1    0              1  1
+evoC-Bap1-mut-M               1    1              0  1
+evoC-Bap1-mut-M-B2            1    1              1  1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$`factor(batch)`
+[1] "contr.treatment"
+
+                    pool methylated other      rate
+1 evoC-Bap1-P12-ctrl-F-1       6575  1186 0.8471846
+2 evoC-Bap1-P12-ctrl-F-2       7927  1338 0.8555855
+3 evoC-Bap1-P12-ctrl-M-1      11422  1967 0.8530884
+4 evoC-Bap1-P12-ctrl-M-2       6823  1120 0.8589953
+5  evoC-Bap1-P12-mut-F-1       7686  1375 0.8482507
+6  evoC-Bap1-P12-mut-F-2       7807  1419 0.8461955
+7  evoC-Bap1-P12-mut-M-1       7797  1338 0.8535304
+8  evoC-Bap1-P12-mut-M-2       7149  1222 0.8540198
+   Sample1 Sample2 Sample3 Sample4 Sample5 Sample6 Sample7 Sample8 (Intercept)
+1        1       0       0       0       0       0       0       0           1
+2        1       0       0       0       0       0       0       0           0
+3        0       1       0       0       0       0       0       0           1
+4        0       1       0       0       0       0       0       0           0
+5        0       0       1       0       0       0       0       0           1
+6        0       0       1       0       0       0       0       0           0
+7        0       0       0       1       0       0       0       0           1
+8        0       0       0       1       0       0       0       0           0
+9        0       0       0       0       1       0       0       0           1
+10       0       0       0       0       1       0       0       0           0
+11       0       0       0       0       0       1       0       0           1
+12       0       0       0       0       0       1       0       0           0
+13       0       0       0       0       0       0       1       0           1
+14       0       0       0       0       0       0       1       0           0
+15       0       0       0       0       0       0       0       1           1
+16       0       0       0       0       0       0       0       1           0
+   male gt
+1     0  0
+2     0  0
+3     0  0
+4     0  0
+5     1  0
+6     0  0
+7     1  0
+8     0  0
+9     0  1
+10    0  0
+11    0  1
+12    0  0
+13    1  1
+14    0  0
+15    1  1
+16    0  0
+P12 genes at q < 0.05 using unweighted percentages 884 
+P12_genes exact mc genotype arcsine 1053 calls
+P12_genes rounded mc genotype arcsine 1063 calls
+P12_genes rounded mc genotype unweighted 884 calls
+P12_genes exact mc genotype unweighted 884 calls
+P12_peaks exact mc genotype arcsine 8 calls
+P12_genes rounded mc pseudo_01010101 arcsine 0 calls
+P12_genes rounded mc pseudo_01010101 unweighted 0 calls
+P12_genes rounded mc pseudo_01010110 arcsine 0 calls
+P12_peaks exact mc genotype unweighted 0 calls
+P12_genes rounded mc pseudo_01010110 unweighted 0 calls
+P12_genes rounded mc pseudo_01011001 arcsine 0 calls
+P12_genes rounded mc pseudo_01011001 unweighted 0 calls
+P12_genes rounded mc pseudo_01011010 arcsine 0 calls
+P12_genes rounded mc pseudo_01011010 unweighted 0 calls
+P12_genes rounded mc pseudo_01100101 arcsine 0 calls
+P12_genes rounded mc pseudo_01100101 unweighted 0 calls
+P12_genes rounded mc pseudo_01100110 arcsine 0 calls
+P12_genes rounded mc pseudo_01100110 unweighted 0 calls
+P12_genes rounded mc pseudo_01101001 arcsine 0 calls
+P12_genes rounded mc pseudo_01101001 unweighted 0 calls
+P12_genes rounded mc pseudo_01101010 arcsine 0 calls
+P12_genes rounded mc pseudo_01101010 unweighted 0 calls
+P12_genes rounded hmc genotype arcsine 833 calls
+P12_genes rounded hmc genotype unweighted 330 calls
+P12_genes rounded hmc pseudo_01010101 arcsine 0 calls
+P12_genes rounded hmc pseudo_01010101 unweighted 0 calls
+P12_genes rounded hmc pseudo_01010110 arcsine 0 calls
+P12_genes rounded hmc pseudo_01010110 unweighted 0 calls
+P12_genes rounded hmc pseudo_01011001 arcsine 0 calls
+P12_genes rounded hmc pseudo_01011001 unweighted 0 calls
+P12_genes rounded hmc pseudo_01011010 arcsine 0 calls
+edgeR dispersion 0.0001705725 estimable 20065 of 20098 
+P12_genes exact mc genotype edgeR 1178 calls
+P12_genes exact mc pseudo_01010101 arcsine 0 calls
+P12_genes rounded hmc pseudo_01011010 unweighted 0 calls
+P12_genes exact mc pseudo_01010101 unweighted 0 calls
+P12_genes rounded hmc pseudo_01100101 arcsine 0 calls
+P12_genes rounded hmc pseudo_01100101 unweighted 0 calls
+P12_genes rounded hmc pseudo_01100110 arcsine 0 calls
+P12_genes rounded hmc pseudo_01100110 unweighted 0 calls
+P12_genes rounded hmc pseudo_01101001 arcsine 0 calls
+P12_genes rounded hmc pseudo_01101001 unweighted 1 calls
+P12_genes rounded hmc pseudo_01101010 arcsine 0 calls
+P12_genes rounded hmc pseudo_01101010 unweighted 0 calls
+edgeR dispersion 0.009820068 estimable 30539 of 31561 
+P12_peaks exact mc genotype edgeR 64 calls
+P12_peaks rounded mc genotype arcsine 8 calls
+P12_peaks exact mc pseudo_01010101 arcsine 0 calls
+P12_peaks exact mc pseudo_01010101 unweighted 0 calls
+P12_peaks rounded mc genotype unweighted 0 calls
+P12_peaks rounded mc pseudo_01010101 arcsine 0 calls
+edgeR dispersion 0.0001916711 estimable 20065 of 20098 
+P12_genes exact mc pseudo_01010101 edgeR 0 calls
+P12_peaks rounded mc pseudo_01010101 unweighted 0 calls
+P12_genes exact mc pseudo_01010110 arcsine 0 calls
+P12_peaks rounded mc pseudo_01010110 arcsine 0 calls
+P12_genes exact mc pseudo_01010110 unweighted 0 calls
+P12_genes exact mc pseudo_01011001 arcsine 0 calls
+P12_peaks rounded mc pseudo_01010110 unweighted 0 calls
+P12_genes exact mc pseudo_01011001 unweighted 0 calls
+P12_genes exact mc pseudo_01011010 arcsine 0 calls
+P12_peaks rounded mc pseudo_01011001 arcsine 0 calls
+P12_genes exact mc pseudo_01011010 unweighted 0 calls
+P12_peaks rounded mc pseudo_01011001 unweighted 0 calls
+P12_genes exact mc pseudo_01100101 arcsine 0 calls
+P12_genes exact mc pseudo_01100101 unweighted 0 calls
+P12_peaks rounded mc pseudo_01011010 arcsine 0 calls
+P12_genes exact mc pseudo_01100110 arcsine 0 calls
+P12_genes exact mc pseudo_01100110 unweighted 0 calls
+P12_peaks rounded mc pseudo_01011010 unweighted 0 calls
+P12_genes exact mc pseudo_01101001 arcsine 0 calls
+P12_genes exact mc pseudo_01101001 unweighted 0 calls
+P12_peaks rounded mc pseudo_01100101 arcsine 0 calls
+P12_genes exact mc pseudo_01101010 arcsine 0 calls
+P12_genes exact mc pseudo_01101010 unweighted 0 calls
+P12_peaks rounded mc pseudo_01100101 unweighted 0 calls
+P12_peaks rounded mc pseudo_01100110 arcsine 0 calls
+P12_peaks rounded mc pseudo_01100110 unweighted 0 calls
+P12_peaks rounded mc pseudo_01101001 arcsine 0 calls
+P12_peaks rounded mc pseudo_01101001 unweighted 0 calls
+P12_peaks rounded mc pseudo_01101010 arcsine 0 calls
+P12_peaks rounded mc pseudo_01101010 unweighted 0 calls
+P12_peaks rounded hmc genotype arcsine 0 calls
+P12_peaks rounded hmc genotype unweighted 0 calls
+P12_peaks rounded hmc pseudo_01010101 arcsine 0 calls
+P12_peaks rounded hmc pseudo_01010101 unweighted 0 calls
+P12_peaks rounded hmc pseudo_01010110 arcsine 0 calls
+P12_peaks rounded hmc pseudo_01010110 unweighted 0 calls
+P12_peaks rounded hmc pseudo_01011001 arcsine 0 calls
+edgeR dispersion 0.0002012156 estimable 20065 of 20098 
+P12_genes exact mc pseudo_01101010 edgeR 0 calls
+P12_peaks rounded hmc pseudo_01011001 unweighted 0 calls
+P12_genes exact hmc genotype arcsine 878 calls
+P12_genes exact hmc genotype unweighted 344 calls
+P12_peaks rounded hmc pseudo_01011010 arcsine 0 calls
+P12_peaks rounded hmc pseudo_01011010 unweighted 0 calls
+P12_peaks rounded hmc pseudo_01100101 arcsine 0 calls
+edgeR dispersion 0.009588341 estimable 30539 of 31561 
+P12_peaks exact mc pseudo_01010101 edgeR 5 calls
+P12_peaks exact mc pseudo_01010110 arcsine 0 calls
+P12_peaks rounded hmc pseudo_01100101 unweighted 0 calls
+P12_peaks exact mc pseudo_01010110 unweighted 0 calls
+P12_peaks rounded hmc pseudo_01100110 arcsine 0 calls
+P12_peaks exact mc pseudo_01011001 arcsine 0 calls
+P12_peaks rounded hmc pseudo_01100110 unweighted 0 calls
+P12_peaks exact mc pseudo_01011001 unweighted 0 calls
+P12_peaks rounded hmc pseudo_01101001 arcsine 0 calls
+P12_peaks exact mc pseudo_01011010 arcsine 0 calls
+P12_peaks rounded hmc pseudo_01101001 unweighted 0 calls
+P12_peaks exact mc pseudo_01011010 unweighted 0 calls
+P12_peaks rounded hmc pseudo_01101010 arcsine 0 calls
+P12_peaks exact mc pseudo_01100101 arcsine 0 calls
+P12_peaks rounded hmc pseudo_01101010 unweighted 0 calls
+P12_peaks exact mc pseudo_01100101 unweighted 0 calls
+P12_peaks exact mc pseudo_01100110 arcsine 0 calls
+P12_peaks exact mc pseudo_01100110 unweighted 0 calls
+P12_peaks exact mc pseudo_01101001 arcsine 0 calls
+P12_peaks exact mc pseudo_01101001 unweighted 0 calls
+P12_peaks exact mc pseudo_01101010 arcsine 0 calls
+P12_peaks exact mc pseudo_01101010 unweighted 0 calls
+adult_genes rounded mc genotype arcsine 8353 calls
+adult_genes rounded mc genotype unweighted 8061 calls
+edgeR dispersion 0.00040053 estimable 20034 of 20098 
+P12_genes exact hmc genotype edgeR 1106 calls
+adult_genes rounded mc pseudo_00111100 arcsine 0 calls
+P12_genes exact hmc pseudo_01010101 arcsine 0 calls
+adult_genes rounded mc pseudo_00111100 unweighted 0 calls
+P12_genes exact hmc pseudo_01010101 unweighted 0 calls
+adult_genes rounded mc pseudo_01011010 arcsine 0 calls
+adult_genes rounded mc pseudo_01011010 unweighted 0 calls
+adult_genes rounded mc pseudo_01100110 arcsine 0 calls
+adult_genes rounded mc pseudo_01100110 unweighted 0 calls
+adult_genes rounded mc pseudo_01101001 arcsine 0 calls
+adult_genes rounded mc pseudo_01101001 unweighted 0 calls
+adult_genes rounded hmc genotype arcsine 10351 calls
+adult_genes rounded hmc genotype unweighted 9531 calls
+adult_genes rounded hmc pseudo_00111100 arcsine 0 calls
+adult_genes rounded hmc pseudo_00111100 unweighted 0 calls
+adult_genes rounded hmc pseudo_01011010 arcsine 2 calls
+adult_genes rounded hmc pseudo_01011010 unweighted 0 calls
+adult_genes rounded hmc pseudo_01100110 arcsine 0 calls
+adult_genes rounded hmc pseudo_01100110 unweighted 0 calls
+adult_genes rounded hmc pseudo_01101001 arcsine 0 calls
+adult_genes rounded hmc pseudo_01101001 unweighted 0 calls
+adult_peaks rounded mc genotype arcsine 11458 calls
+edgeR dispersion 0.0004352197 estimable 20034 of 20098 
+P12_genes exact hmc pseudo_01010101 edgeR 0 calls
+P12_genes exact hmc pseudo_01010110 arcsine 0 calls
+P12_genes exact hmc pseudo_01010110 unweighted 0 calls
+adult_peaks rounded mc genotype unweighted 10615 calls
+P12_genes exact hmc pseudo_01011001 arcsine 0 calls
+P12_genes exact hmc pseudo_01011001 unweighted 0 calls
+adult_peaks rounded mc pseudo_00111100 arcsine 0 calls
+P12_genes exact hmc pseudo_01011010 arcsine 0 calls
+P12_genes exact hmc pseudo_01011010 unweighted 0 calls
+P12_genes exact hmc pseudo_01100101 arcsine 0 calls
+edgeR dispersion 0.009605169 estimable 30539 of 31561 
+P12_peaks exact mc pseudo_01101010 edgeR 1 calls
+adult_peaks rounded mc pseudo_00111100 unweighted 0 calls
+P12_genes exact hmc pseudo_01100101 unweighted 0 calls
+P12_genes exact hmc pseudo_01100110 arcsine 0 calls
+P12_peaks exact hmc genotype arcsine 0 calls
+P12_genes exact hmc pseudo_01100110 unweighted 0 calls
+adult_peaks rounded mc pseudo_01011010 arcsine 0 calls
+P12_genes exact hmc pseudo_01101001 arcsine 0 calls
+P12_peaks exact hmc genotype unweighted 0 calls
+P12_genes exact hmc pseudo_01101001 unweighted 1 calls
+P12_genes exact hmc pseudo_01101010 arcsine 0 calls
+adult_peaks rounded mc pseudo_01011010 unweighted 0 calls
+P12_genes exact hmc pseudo_01101010 unweighted 0 calls
+adult_peaks rounded mc pseudo_01100110 arcsine 1 calls
+adult_peaks rounded mc pseudo_01100110 unweighted 0 calls
+adult_peaks rounded mc pseudo_01101001 arcsine 0 calls
+adult_peaks rounded mc pseudo_01101001 unweighted 0 calls
+adult_peaks rounded hmc genotype arcsine 6530 calls
+adult_peaks rounded hmc genotype unweighted 5139 calls
+adult_peaks rounded hmc pseudo_00111100 arcsine 0 calls
+adult_peaks rounded hmc pseudo_00111100 unweighted 0 calls
+adult_peaks rounded hmc pseudo_01011010 arcsine 0 calls
+adult_peaks rounded hmc pseudo_01011010 unweighted 0 calls
+adult_peaks rounded hmc pseudo_01100110 arcsine 0 calls
+edgeR dispersion 0.0004532201 estimable 20034 of 20098 
+P12_genes exact hmc pseudo_01101010 edgeR 0 calls
+adult_peaks rounded hmc pseudo_01100110 unweighted 0 calls
+adult_peaks rounded hmc pseudo_01101001 arcsine 0 calls
+adult_peaks rounded hmc pseudo_01101001 unweighted 0 calls
+edgeR dispersion 0.007515333 estimable 30096 of 31561 
+P12_peaks exact hmc genotype edgeR 1 calls
+P12_peaks exact hmc pseudo_01010101 arcsine 0 calls
+P12_peaks exact hmc pseudo_01010101 unweighted 0 calls
+edgeR dispersion 0.007881104 estimable 30096 of 31561 
+P12_peaks exact hmc pseudo_01010101 edgeR 0 calls
+P12_peaks exact hmc pseudo_01010110 arcsine 0 calls
+P12_peaks exact hmc pseudo_01010110 unweighted 0 calls
+P12_peaks exact hmc pseudo_01011001 arcsine 0 calls
+P12_peaks exact hmc pseudo_01011001 unweighted 0 calls
+P12_peaks exact hmc pseudo_01011010 arcsine 0 calls
+P12_peaks exact hmc pseudo_01011010 unweighted 0 calls
+P12_peaks exact hmc pseudo_01100101 arcsine 0 calls
+P12_peaks exact hmc pseudo_01100101 unweighted 0 calls
+P12_peaks exact hmc pseudo_01100110 arcsine 0 calls
+P12_peaks exact hmc pseudo_01100110 unweighted 0 calls
+P12_peaks exact hmc pseudo_01101001 arcsine 0 calls
+P12_peaks exact hmc pseudo_01101001 unweighted 0 calls
+P12_peaks exact hmc pseudo_01101010 arcsine 0 calls
+P12_peaks exact hmc pseudo_01101010 unweighted 0 calls
+edgeR dispersion 0.007791743 estimable 30096 of 31561 
+P12_peaks exact hmc pseudo_01101010 edgeR 0 calls
+Saved 6 model families under 08_pool_models/historical 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.4.2    parallel_4.4.2    splines_4.4.2     R.methodsS3_1.8.2
+ [5] grid_4.4.2        locfit_1.5-9.12   data.table_1.17.8 R.utils_2.13.0   
+ [9] R.oo_1.27.1       lattice_0.22-7    statmod_1.5.0    
+	Command being timed: "Rscript 08_pool_models/section_08a_replication.R"
+	User time (seconds): 184.70
+	System time (seconds): 1.12
+	Percent of CPU this job got: 222%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 246636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 10
+	Minor (reclaiming a frame) page faults: 381069
+	Voluntary context switches: 152
+	Involuntary context switches: 374
+	Swaps: 0
+	File system inputs: 4568
+	File system outputs: 222544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 10:20:04 UTC 2026

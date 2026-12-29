@@ -1,0 +1,107 @@
+Tue Dec 29 03:48:41 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_contact_discussion/section_97d13_midpoint_pairs.R
+f76420db6247e1ee758af6791c1008770a021196f0bb7730a65ecae0fb64de21  97_contact_discussion/section_97d13_midpoint_pairs.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   eligible     N
+     <lgcl> <int>
+1:     TRUE  1690
+2:    FALSE     1
+403 candidate gains and 395 candidate losses
+   eligible selected     N
+     <lgcl>   <lgcl> <int>
+1:    FALSE    FALSE  9004
+2:     TRUE     TRUE   213
+3:     TRUE    FALSE   602
+     form  chrom gain_idx loss_idx  distance   max_gap eligible selected
+   <char> <char>    <int>    <int>     <num>     <num>   <lgcl>   <lgcl>
+1:    mid   chr1        7       11 0.3839069 0.3267900     TRUE     TRUE
+2:    mid   chr1        7       20 0.4371252 0.3542669     TRUE    FALSE
+3:    mid   chr1        7      140 0.5737814 0.4102299     TRUE    FALSE
+4:    mid   chr1        7       70 0.6266136 0.5134290    FALSE    FALSE
+5:    mid   chr1        7       22 0.6406515 0.5377617    FALSE    FALSE
+6:    mid   chr1        7       12 0.6539041 0.5302712    FALSE    FALSE
+     idx  chrom   center    logCpG  localCpG    score    change  residual
+   <int> <char>    <int>     <num>     <num>    <num>     <num>     <num>
+1:     7   chr1  7000000 -5.128912 0.0059396 14659.03  457.3264  1.256215
+2:    11   chr1 11000000 -5.172390 0.0067002 14212.22 -400.2449 -1.859503
+     gain   lose assigned midpoint n_common
+   <lgcl> <lgcl>   <lgcl>    <num>    <int>
+1:   TRUE  FALSE     TRUE 7329.513     5427
+2:  FALSE   TRUE     TRUE 7106.111     5124
+    assay                      track column    age genotype  pair     gain
+   <char>                     <char>  <int> <char>   <char> <int>    <num>
+1:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     1 3.739009
+2:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     2 4.173025
+3:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     3 4.911100
+4:    hmc evoC-Bap1-P12-ctrl-F-1_hmc      0    P12  control     4 4.267506
+       loss separation
+      <num>      <num>
+1: 3.960265 -0.2212568
+2: 2.762871  1.4101539
+3: 5.679023 -0.7679231
+4: 1.456578  2.8109283
+       assay    age genotype libraries  separation
+      <char> <char>   <char>     <int>       <num>
+ 1:       pc    P13  control         3 -0.11938586
+ 2:       pc    P13   mutant         3 -0.25348858
+ 3:       pc  adult  control         3  0.62842527
+ 4:       pc  adult   mutant         3  0.54605243
+ 5: u10_near    P13  control         3  0.25979522
+ 6: u10_near    P13   mutant         3  0.30684912
+ 7: u10_near  adult  control         3 -0.09117412
+ 8: u10_near  adult   mutant         3  0.03526242
+ 9:      hmc    P12  control         4 -0.09708483
+10:      hmc    P12   mutant         4 -0.17038506
+11:      hmc  adult  control         4  2.36642718
+12:      hmc  adult   mutant         4  1.59056914
+13:       mc    P12  control         4 -1.35884743
+14:       mc    P12   mutant         4 -1.38631142
+15:       mc  adult  control         4 -4.22495403
+16:       mc  adult   mutant         4 -3.21118949
+213 pairs, 148 library readouts saved under 97_contact_discussion/tables/early 
+	Command being timed: "Rscript 97_contact_discussion/section_97d13_midpoint_pairs.R"
+	User time (seconds): 3.48
+	System time (seconds): 0.51
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 346300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 254322
+	Voluntary context switches: 1915
+	Involuntary context switches: 32
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 2856
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:48:46 UTC 2026

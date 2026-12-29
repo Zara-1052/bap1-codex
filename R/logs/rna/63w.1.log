@@ -1,0 +1,51 @@
+Sat Dec 26 17:29:40 UTC 2026
+Rscript 63_chromatin_identity/section_63w_disagreements.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                 library core_any_mapq flankB_q30
+1       H2AZ_adult_ctrl1            14         76
+2       H2AZ_adult_ctrl2            12         92
+3       H2AZ_adult_ctrl3            19        153
+4       H2AZ_adult_ctrl4            13         81
+5       H2AZ_adult_ctrl5             0         72
+6  gen1:H2AZ_ctrl_1_late            14         87
+7  gen1:H2AZ_ctrl_2_late            15         96
+8  gen1:H2AZ_ctrl_3_late            19        157
+9  gen1:H2AZ_ctrl_4_late            13         86
+10 gen1:H2AZ_ctrl_5_late             0         75
+2 verdict changes when ctrl5 returns
+  retention core flank control_count observed_counts probability_binomial
+1       1.0    0    33           119              89          0.006176692
+2       0.5    0    33           119              89          0.071260767
+  probability_poisson
+1         0.004086771
+2         0.063927861
+           method      value       lo        hi
+1 pUC19 junctions 0.08549166       NA        NA
+2   Atoh1 density 0.23257607       NA        NA
+3  Bap1 depletion 0.51578246 0.124187 0.7822784
+          original          halved  n
+2    below_mutants   below_mutants  1
+10   control_level   control_level 55
+11 flanks_disagree   control_level  3
+15  above_controls flanks_disagree  1
+17   control_level flanks_disagree  3
+18 flanks_disagree flanks_disagree  2
+19    mutant_level flanks_disagree 11
+23   below_mutants    mutant_level  1
+26    mutant_level    mutant_level 40
+33    mutant_level    no_reference  1
+34    no_reference    no_reference  1
+38   control_level      unresolved 16
+39 flanks_disagree      unresolved  1
+40    mutant_level      unresolved 17
+42      unresolved      unresolved  1
+                         library total_pairs index   r1_bytes
+1 H2AK119ub_260812_i13_Bap1_ctrl    53022867    13 3902561370
+2    H3K27ac_260812_i18_Bap1_mut    51998319    18 3852500330
+3  H3K27me3_260812_i21_Bap1_ctrl    46221032    21 3416059912
+  million_pairs_per_GB predicted_pairs
+1             13.58668        52848437
+2             13.49729        52170511
+3             13.53051        46260241
+Saved the disagreement checks to 63_chromatin_identity/tables 
+Sat Dec 26 17:29:44 UTC 2026

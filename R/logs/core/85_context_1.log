@@ -1,0 +1,136 @@
+Sun Dec 27 15:27:24 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_85_context.py
+b0968daf094cbba6fb736df5d673450d31dda5c78bb11dc015af29dd11a09a01  verification/external/replay_85_context.py
+verified 90f978ea57fde36ad161395d1abc5888a99917a16ba93b1629ec99dad6e331f5
+/data2/codex/research/investigations/discordance/code/context_data.py f4dec6d85c2a24cc11727768f7d12395ac72ac109176c4349e8d0717439ac660 context_data
+clean panel 128440
+Reconstructed table (128440, 177)
+all new me3 landmarks 54 with cross 51
+gain11 and positive U arm
+other      5317
+Ac         2641
+KR          673
+overlap      71
+Name: count, dtype: int64
+ context_frozen.tsv (1920, 8)
+group                         Ac       KR
+field                                    
+P60                        1.456    0.283
+P7                         1.726    1.253
+Ub_size                    0.754    0.753
+ac12_d                    -0.449   -0.196
+center1k_P12_ac_C          1.666    1.211
+center1k_P12_ac_D         -0.447   -0.194
+center1k_P12_k27_C        -0.285   -0.229
+center1k_P12_k27_D         0.578    0.513
+center1k_P12_ub_C          0.468    0.536
+center1k_P12_ub_D          0.402    0.289
+center1k_adult_ac_C        1.415    0.300
+center1k_adult_ac_D       -1.011    0.207
+center1k_adult_atac_C      0.205   -0.020
+center1k_adult_atac_D     -0.162    0.357
+center1k_adult_k27_C      -0.847   -0.372
+center1k_adult_k27_D       1.189    0.966
+center1k_adult_k36me2_C    2.471    2.032
+center1k_adult_k36me2_D   -0.265    0.056
+center1k_adult_k4_C        0.125   -0.265
+center1k_adult_k4_D       -0.266    1.255
+center1k_adult_ring_C      0.735    0.387
+center1k_adult_ring_D      0.119    1.013
+center1k_adult_ub_C        0.781    0.773
+center1k_adult_ub_D        0.754    0.754
+center1k_adult_z_C         2.742    2.637
+center1k_adult_z_D        -0.726    0.352
+d14                       -2.102   -2.775
+d4                        -1.621   -2.075
+d8                        -2.009   -2.663
+distal                     0.662    0.641
+gc                       227.998  228.154
+island                     0.000    0.001
+k27_12_d                   0.575    0.510
+k4_12_ref                  1.676    1.398
+nref                       8.464    8.432
+oe                         0.331    0.329
+outer_P12_ac_C             0.457   -0.276
+outer_P12_ac_D            -0.265   -0.088
+outer_P12_k27_C           -0.725   -0.832
+outer_P12_k27_D            0.419    0.323
+outer_P12_ub_C            -0.216   -0.354
+outer_P12_ub_D             0.281    0.172
+outer_adult_ac_C           0.518   -0.550
+outer_adult_ac_D          -0.577   -0.098
+outer_adult_atac_C         0.026   -0.630
+outer_adult_atac_D        -0.133   -0.030
+outer_adult_k27_C         -1.100   -0.972
+outer_adult_k27_D          0.845    0.580
+outer_adult_k36me2_C       1.600    1.061
+outer_adult_k36me2_D      -0.145   -0.036
+outer_adult_k4_C          -0.373   -0.979
+outer_adult_k4_D          -0.097    0.000
+outer_adult_ring_C        -0.048   -0.599
+outer_adult_ring_D         0.123    0.119
+outer_adult_ub_C           0.076   -0.178
+outer_adult_ub_D           0.498    0.305
+outer_adult_z_C            1.416    0.641
+outer_adult_z_D           -0.458   -0.283
+prom                       0.062    0.064
+ub12_d                     0.254    0.150
+ context_overlap.tsv (12, 8)
+ context_sources.tsv (3, 2)
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_85_context.py", line 59, in <module>
+    build.panel()
+  File "/data2/codex/research/investigations/discordance/code/context_data.py", line 112, in panel
+    write(pd.DataFrame([[f,hash_file(f)] for f in [PANEL,LAB,SETS]],columns=['path','sha256']),TAB/'context_sources.tsv')
+  File "/data2/codex/research/R/verification/external/replay_85_context.py", line 55, in write
+    old_write(df,dest/(prefix+Path(path).stem+'.parquet'),index=False,compression='zstd')
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 3124, in to_parquet
+    return to_parquet(
+           ^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parquet.py", line 482, in to_parquet
+    impl.write(
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parquet.py", line 191, in write
+    table = self.api.Table.from_pandas(df, **from_pandas_kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pyarrow/table.pxi", line 4793, in pyarrow.lib.Table.from_pandas
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/pandas_compat.py", line 639, in dataframe_to_arrays
+    arrays = [convert_column(c, f)
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/pandas_compat.py", line 626, in convert_column
+    raise e
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/pandas_compat.py", line 620, in convert_column
+    result = pa.array(col, type=type_, from_pandas=True, safe=safe)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pyarrow/array.pxi", line 365, in pyarrow.lib.array
+  File "pyarrow/array.pxi", line 90, in pyarrow.lib._ndarray_to_array
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+pyarrow.lib.ArrowInvalid: ("Could not convert PosixPath('/data2/codex/work/retained/acquisition/full_panel.parquet') with type PosixPath: did not recognize Python value type when inferring an Arrow data type", 'Conversion failed for column path with type object')
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_85_context.py"
+	User time (seconds): 11.15
+	System time (seconds): 1.27
+	Percent of CPU this job got: 92%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1416912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 321804
+	Voluntary context switches: 2353
+	Involuntary context switches: 22
+	Swaps: 0
+	File system inputs: 963664
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+Sun Dec 27 15:27:38 UTC 2026
+exit 1

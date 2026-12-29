@@ -1,0 +1,898 @@
+Sat Dec 26 15:16:22 UTC 2026
+Rscript 28_spike/section_28p_candidate_alignments.R
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut4.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 3764 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut4.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 144 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut4.cand_mm10.bam' - 
+1882 reads; of these:
+  1882 (100.00%) were paired; of these:
+    1468 (78.00%) aligned concordantly 0 times
+    7 (0.37%) aligned concordantly exactly 1 time
+    407 (21.63%) aligned concordantly >1 times
+    ----
+    1468 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    1468 pairs aligned 0 times concordantly or discordantly; of these:
+      2936 mates make up the pairs; of these:
+        2933 (99.90%) aligned 0 times
+        2 (0.07%) aligned exactly 1 time
+        1 (0.03%) aligned >1 times
+22.08% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut4.nonmouse.bam' - 
+1882 reads; of these:
+  1882 (100.00%) were paired; of these:
+    0 (0.00%) aligned concordantly 0 times
+    1445 (76.78%) aligned concordantly exactly 1 time
+    437 (23.22%) aligned concordantly >1 times
+100.00% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut4.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut4.vectors.bam' - 
+144 reads; of these:
+  144 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    87 (60.42%) aligned exactly 1 time
+    57 (39.58%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:26 H3K27me1LateMut4 1882 candidate pairs and 144 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut3.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 3200 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut3.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 141 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut3.cand_mm10.bam' - 
+1600 reads; of these:
+  1600 (100.00%) were paired; of these:
+    1241 (77.56%) aligned concordantly 0 times
+    4 (0.25%) aligned concordantly exactly 1 time
+    355 (22.19%) aligned concordantly >1 times
+    ----
+    1241 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    1241 pairs aligned 0 times concordantly or discordantly; of these:
+      2482 mates make up the pairs; of these:
+        2466 (99.36%) aligned 0 times
+        3 (0.12%) aligned exactly 1 time
+        13 (0.52%) aligned >1 times
+22.94% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut3.nonmouse.bam' - 
+1600 reads; of these:
+  1600 (100.00%) were paired; of these:
+    29 (1.81%) aligned concordantly 0 times
+    1198 (74.88%) aligned concordantly exactly 1 time
+    373 (23.31%) aligned concordantly >1 times
+98.19% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut3.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut3.vectors.bam' - 
+141 reads; of these:
+  141 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    82 (58.16%) aligned exactly 1 time
+    59 (41.84%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:29 H3K27me1LateMut3 1600 candidate pairs and 141 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut2.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 13886 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut2.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 507 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut2.cand_mm10.bam' - 
+6943 reads; of these:
+  6943 (100.00%) were paired; of these:
+    6157 (88.68%) aligned concordantly 0 times
+    9 (0.13%) aligned concordantly exactly 1 time
+    777 (11.19%) aligned concordantly >1 times
+    ----
+    6157 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    6157 pairs aligned 0 times concordantly or discordantly; of these:
+      12314 mates make up the pairs; of these:
+        12309 (99.96%) aligned 0 times
+        4 (0.03%) aligned exactly 1 time
+        1 (0.01%) aligned >1 times
+11.36% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut2.nonmouse.bam' - 
+6943 reads; of these:
+  6943 (100.00%) were paired; of these:
+    112 (1.61%) aligned concordantly 0 times
+    6015 (86.63%) aligned concordantly exactly 1 time
+    816 (11.75%) aligned concordantly >1 times
+98.39% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut2.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut2.vectors.bam' - 
+507 reads; of these:
+  507 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    295 (58.19%) aligned exactly 1 time
+    212 (41.81%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:33 H3K27me1LateMut2 6943 candidate pairs and 507 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 14676 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 326 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut1.cand_mm10.bam' - 
+7338 reads; of these:
+  7338 (100.00%) were paired; of these:
+    6894 (93.95%) aligned concordantly 0 times
+    4 (0.05%) aligned concordantly exactly 1 time
+    440 (6.00%) aligned concordantly >1 times
+    ----
+    6894 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    6894 pairs aligned 0 times concordantly or discordantly; of these:
+      13788 mates make up the pairs; of these:
+        13773 (99.89%) aligned 0 times
+        3 (0.02%) aligned exactly 1 time
+        12 (0.09%) aligned >1 times
+6.15% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut1.nonmouse.bam' - 
+7338 reads; of these:
+  7338 (100.00%) were paired; of these:
+    55 (0.75%) aligned concordantly 0 times
+    6721 (91.59%) aligned concordantly exactly 1 time
+    562 (7.66%) aligned concordantly >1 times
+99.25% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateMut1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateMut1.vectors.bam' - 
+326 reads; of these:
+  326 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    186 (57.06%) aligned exactly 1 time
+    140 (42.94%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:37 H3K27me1LateMut1 7338 candidate pairs and 326 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl4.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 3308 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl4.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 194 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl4.cand_mm10.bam' - 
+1654 reads; of these:
+  1654 (100.00%) were paired; of these:
+    1243 (75.15%) aligned concordantly 0 times
+    2 (0.12%) aligned concordantly exactly 1 time
+    409 (24.73%) aligned concordantly >1 times
+    ----
+    1243 pairs aligned concordantly 0 times; of these:
+      1 (0.08%) aligned discordantly 1 time
+    ----
+    1242 pairs aligned 0 times concordantly or discordantly; of these:
+      2484 mates make up the pairs; of these:
+        2478 (99.76%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        6 (0.24%) aligned >1 times
+25.09% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl4.nonmouse.bam' - 
+1654 reads; of these:
+  1654 (100.00%) were paired; of these:
+    44 (2.66%) aligned concordantly 0 times
+    1194 (72.19%) aligned concordantly exactly 1 time
+    416 (25.15%) aligned concordantly >1 times
+97.34% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl4.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl4.vectors.bam' - 
+194 reads; of these:
+  194 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    112 (57.73%) aligned exactly 1 time
+    82 (42.27%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:40 H3K27me1LateCtrl4 1654 candidate pairs and 194 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl3.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 2652 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl3.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 120 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl3.cand_mm10.bam' - 
+1326 reads; of these:
+  1326 (100.00%) were paired; of these:
+    963 (72.62%) aligned concordantly 0 times
+    5 (0.38%) aligned concordantly exactly 1 time
+    358 (27.00%) aligned concordantly >1 times
+    ----
+    963 pairs aligned concordantly 0 times; of these:
+      1 (0.10%) aligned discordantly 1 time
+    ----
+    962 pairs aligned 0 times concordantly or discordantly; of these:
+      1924 mates make up the pairs; of these:
+        1919 (99.74%) aligned 0 times
+        1 (0.05%) aligned exactly 1 time
+        4 (0.21%) aligned >1 times
+27.64% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl3.nonmouse.bam' - 
+1326 reads; of these:
+  1326 (100.00%) were paired; of these:
+    45 (3.39%) aligned concordantly 0 times
+    935 (70.51%) aligned concordantly exactly 1 time
+    346 (26.09%) aligned concordantly >1 times
+96.61% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl3.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl3.vectors.bam' - 
+120 reads; of these:
+  120 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    63 (52.50%) aligned exactly 1 time
+    57 (47.50%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:43 H3K27me1LateCtrl3 1326 candidate pairs and 120 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl2.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 11966 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl2.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 435 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl2.cand_mm10.bam' - 
+5983 reads; of these:
+  5983 (100.00%) were paired; of these:
+    5017 (83.85%) aligned concordantly 0 times
+    9 (0.15%) aligned concordantly exactly 1 time
+    957 (16.00%) aligned concordantly >1 times
+    ----
+    5017 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    5017 pairs aligned 0 times concordantly or discordantly; of these:
+      10034 mates make up the pairs; of these:
+        10029 (99.95%) aligned 0 times
+        1 (0.01%) aligned exactly 1 time
+        4 (0.04%) aligned >1 times
+16.19% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl2.nonmouse.bam' - 
+5983 reads; of these:
+  5983 (100.00%) were paired; of these:
+    131 (2.19%) aligned concordantly 0 times
+    5000 (83.57%) aligned concordantly exactly 1 time
+    852 (14.24%) aligned concordantly >1 times
+97.81% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl2.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl2.vectors.bam' - 
+435 reads; of these:
+  435 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    310 (71.26%) aligned exactly 1 time
+    125 (28.74%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:48 H3K27me1LateCtrl2 5983 candidate pairs and 435 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 13482 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me1LateCtrl1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 548 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl1.cand_mm10.bam' - 
+6741 reads; of these:
+  6741 (100.00%) were paired; of these:
+    5644 (83.73%) aligned concordantly 0 times
+    18 (0.27%) aligned concordantly exactly 1 time
+    1079 (16.01%) aligned concordantly >1 times
+    ----
+    5644 pairs aligned concordantly 0 times; of these:
+      1 (0.02%) aligned discordantly 1 time
+    ----
+    5643 pairs aligned 0 times concordantly or discordantly; of these:
+      11286 mates make up the pairs; of these:
+        11269 (99.85%) aligned 0 times
+        3 (0.03%) aligned exactly 1 time
+        14 (0.12%) aligned >1 times
+16.41% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl1.nonmouse.bam' - 
+6741 reads; of these:
+  6741 (100.00%) were paired; of these:
+    83 (1.23%) aligned concordantly 0 times
+    5513 (81.78%) aligned concordantly exactly 1 time
+    1145 (16.99%) aligned concordantly >1 times
+98.77% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me1LateCtrl1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me1LateCtrl1.vectors.bam' - 
+548 reads; of these:
+  548 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    379 (69.16%) aligned exactly 1 time
+    169 (30.84%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:52 H3K27me1LateCtrl1 6741 candidate pairs and 548 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me3LateMut1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 31522 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me3LateMut1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 1059 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me3LateMut1.cand_mm10.bam' - 
+15761 reads; of these:
+  15761 (100.00%) were paired; of these:
+    15045 (95.46%) aligned concordantly 0 times
+    6 (0.04%) aligned concordantly exactly 1 time
+    710 (4.50%) aligned concordantly >1 times
+    ----
+    15045 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    15045 pairs aligned 0 times concordantly or discordantly; of these:
+      30090 mates make up the pairs; of these:
+        30089 (100.00%) aligned 0 times
+        1 (0.00%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+4.55% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me3LateMut1.nonmouse.bam' - 
+15761 reads; of these:
+  15761 (100.00%) were paired; of these:
+    70 (0.44%) aligned concordantly 0 times
+    14884 (94.44%) aligned concordantly exactly 1 time
+    807 (5.12%) aligned concordantly >1 times
+99.56% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateMut1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me3LateMut1.vectors.bam' - 
+1059 reads; of these:
+  1059 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    823 (77.71%) aligned exactly 1 time
+    236 (22.29%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:16:57 H3K27me3LateMut1 15761 candidate pairs and 1059 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27me3LateCtrl1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 11244 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27me3LateCtrl1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 312 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me3LateCtrl1.cand_mm10.bam' - 
+5622 reads; of these:
+  5622 (100.00%) were paired; of these:
+    5189 (92.30%) aligned concordantly 0 times
+    7 (0.12%) aligned concordantly exactly 1 time
+    426 (7.58%) aligned concordantly >1 times
+    ----
+    5189 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    5189 pairs aligned 0 times concordantly or discordantly; of these:
+      10378 mates make up the pairs; of these:
+        10376 (99.98%) aligned 0 times
+        1 (0.01%) aligned exactly 1 time
+        1 (0.01%) aligned >1 times
+7.72% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me3LateCtrl1.nonmouse.bam' - 
+5622 reads; of these:
+  5622 (100.00%) were paired; of these:
+    34 (0.60%) aligned concordantly 0 times
+    5064 (90.07%) aligned concordantly exactly 1 time
+    524 (9.32%) aligned concordantly >1 times
+99.40% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27me3LateCtrl1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27me3LateCtrl1.vectors.bam' - 
+312 reads; of these:
+  312 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    98 (31.41%) aligned exactly 1 time
+    214 (68.59%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:00 H3K27me3LateCtrl1 5622 candidate pairs and 312 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27acLateMut1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 76624 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27acLateMut1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 610 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27acLateMut1.cand_mm10.bam' - 
+38312 reads; of these:
+  38312 (100.00%) were paired; of these:
+    37713 (98.44%) aligned concordantly 0 times
+    8 (0.02%) aligned concordantly exactly 1 time
+    591 (1.54%) aligned concordantly >1 times
+    ----
+    37713 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    37713 pairs aligned 0 times concordantly or discordantly; of these:
+      75426 mates make up the pairs; of these:
+        75426 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+1.56% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27acLateMut1.nonmouse.bam' - 
+38312 reads; of these:
+  38312 (100.00%) were paired; of these:
+    72 (0.19%) aligned concordantly 0 times
+    37262 (97.26%) aligned concordantly exactly 1 time
+    978 (2.55%) aligned concordantly >1 times
+99.81% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateMut1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27acLateMut1.vectors.bam' - 
+610 reads; of these:
+  610 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    408 (66.89%) aligned exactly 1 time
+    202 (33.11%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:06 H3K27acLateMut1 38312 candidate pairs and 610 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H3K27acLateCtrl1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 125230 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H3K27acLateCtrl1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 878 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27acLateCtrl1.cand_mm10.bam' - 
+62615 reads; of these:
+  62615 (100.00%) were paired; of these:
+    61568 (98.33%) aligned concordantly 0 times
+    10 (0.02%) aligned concordantly exactly 1 time
+    1037 (1.66%) aligned concordantly >1 times
+    ----
+    61568 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    61568 pairs aligned 0 times concordantly or discordantly; of these:
+      123136 mates make up the pairs; of these:
+        123135 (100.00%) aligned 0 times
+        1 (0.00%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+1.67% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27acLateCtrl1.nonmouse.bam' - 
+62615 reads; of these:
+  62615 (100.00%) were paired; of these:
+    128 (0.20%) aligned concordantly 0 times
+    60799 (97.10%) aligned concordantly exactly 1 time
+    1688 (2.70%) aligned concordantly >1 times
+99.80% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H3K27acLateCtrl1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H3K27acLateCtrl1.vectors.bam' - 
+878 reads; of these:
+  878 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    602 (68.56%) aligned exactly 1 time
+    276 (31.44%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:15 H3K27acLateCtrl1 62615 candidate pairs and 878 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut6.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 3198 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut6.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 264 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut6.cand_mm10.bam' - 
+1599 reads; of these:
+  1599 (100.00%) were paired; of these:
+    1021 (63.85%) aligned concordantly 0 times
+    10 (0.63%) aligned concordantly exactly 1 time
+    568 (35.52%) aligned concordantly >1 times
+    ----
+    1021 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    1021 pairs aligned 0 times concordantly or discordantly; of these:
+      2042 mates make up the pairs; of these:
+        2041 (99.95%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        1 (0.05%) aligned >1 times
+36.18% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut6.nonmouse.bam' - 
+1599 reads; of these:
+  1599 (100.00%) were paired; of these:
+    62 (3.88%) aligned concordantly 0 times
+    1060 (66.29%) aligned concordantly exactly 1 time
+    477 (29.83%) aligned concordantly >1 times
+96.12% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut6.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut6.vectors.bam' - 
+264 reads; of these:
+  264 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    220 (83.33%) aligned exactly 1 time
+    44 (16.67%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:19 H2AK119ubLateMut6 1599 candidate pairs and 264 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut5.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 3172 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut5.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 233 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut5.cand_mm10.bam' - 
+1586 reads; of these:
+  1586 (100.00%) were paired; of these:
+    730 (46.03%) aligned concordantly 0 times
+    12 (0.76%) aligned concordantly exactly 1 time
+    844 (53.22%) aligned concordantly >1 times
+    ----
+    730 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    730 pairs aligned 0 times concordantly or discordantly; of these:
+      1460 mates make up the pairs; of these:
+        1459 (99.93%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        1 (0.07%) aligned >1 times
+54.00% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut5.nonmouse.bam' - 
+1586 reads; of these:
+  1586 (100.00%) were paired; of these:
+    114 (7.19%) aligned concordantly 0 times
+    777 (48.99%) aligned concordantly exactly 1 time
+    695 (43.82%) aligned concordantly >1 times
+92.81% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut5.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut5.vectors.bam' - 
+233 reads; of these:
+  233 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    208 (89.27%) aligned exactly 1 time
+    25 (10.73%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:22 H2AK119ubLateMut5 1586 candidate pairs and 233 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut4.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 101126 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut4.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 1086 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut4.cand_mm10.bam' - 
+50563 reads; of these:
+  50563 (100.00%) were paired; of these:
+    49624 (98.14%) aligned concordantly 0 times
+    12 (0.02%) aligned concordantly exactly 1 time
+    927 (1.83%) aligned concordantly >1 times
+    ----
+    49624 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    49624 pairs aligned 0 times concordantly or discordantly; of these:
+      99248 mates make up the pairs; of these:
+        99248 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+1.86% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut4.nonmouse.bam' - 
+50563 reads; of these:
+  50563 (100.00%) were paired; of these:
+    131 (0.26%) aligned concordantly 0 times
+    49000 (96.91%) aligned concordantly exactly 1 time
+    1432 (2.83%) aligned concordantly >1 times
+99.74% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut4.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut4.vectors.bam' - 
+1086 reads; of these:
+  1086 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    937 (86.28%) aligned exactly 1 time
+    149 (13.72%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:31 H2AK119ubLateMut4 50563 candidate pairs and 1086 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut3.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 156670 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut3.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 1412 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut3.cand_mm10.bam' - 
+78335 reads; of these:
+  78335 (100.00%) were paired; of these:
+    77344 (98.73%) aligned concordantly 0 times
+    10 (0.01%) aligned concordantly exactly 1 time
+    981 (1.25%) aligned concordantly >1 times
+    ----
+    77344 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    77344 pairs aligned 0 times concordantly or discordantly; of these:
+      154688 mates make up the pairs; of these:
+        154686 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        2 (0.00%) aligned >1 times
+1.27% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut3.nonmouse.bam' - 
+78335 reads; of these:
+  78335 (100.00%) were paired; of these:
+    0 (0.00%) aligned concordantly 0 times
+    76262 (97.35%) aligned concordantly exactly 1 time
+    2073 (2.65%) aligned concordantly >1 times
+100.00% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut3.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut3.vectors.bam' - 
+1412 reads; of these:
+  1412 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    1194 (84.56%) aligned exactly 1 time
+    218 (15.44%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:41 H2AK119ubLateMut3 78335 candidate pairs and 1412 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut2.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 54376 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut2.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 546 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut2.cand_mm10.bam' - 
+27188 reads; of these:
+  27188 (100.00%) were paired; of these:
+    25484 (93.73%) aligned concordantly 0 times
+    21 (0.08%) aligned concordantly exactly 1 time
+    1683 (6.19%) aligned concordantly >1 times
+    ----
+    25484 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    25484 pairs aligned 0 times concordantly or discordantly; of these:
+      50968 mates make up the pairs; of these:
+        50967 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        1 (0.00%) aligned >1 times
+6.27% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut2.nonmouse.bam' - 
+27188 reads; of these:
+  27188 (100.00%) were paired; of these:
+    0 (0.00%) aligned concordantly 0 times
+    25387 (93.38%) aligned concordantly exactly 1 time
+    1801 (6.62%) aligned concordantly >1 times
+100.00% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut2.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut2.vectors.bam' - 
+546 reads; of these:
+  546 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    385 (70.51%) aligned exactly 1 time
+    161 (29.49%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:48 H2AK119ubLateMut2 27188 candidate pairs and 546 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 25162 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateMut1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 309 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut1.cand_mm10.bam' - 
+12581 reads; of these:
+  12581 (100.00%) were paired; of these:
+    10773 (85.63%) aligned concordantly 0 times
+    10 (0.08%) aligned concordantly exactly 1 time
+    1798 (14.29%) aligned concordantly >1 times
+    ----
+    10773 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    10773 pairs aligned 0 times concordantly or discordantly; of these:
+      21546 mates make up the pairs; of these:
+        21544 (99.99%) aligned 0 times
+        1 (0.00%) aligned exactly 1 time
+        1 (0.00%) aligned >1 times
+14.38% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut1.nonmouse.bam' - 
+12581 reads; of these:
+  12581 (100.00%) were paired; of these:
+    201 (1.60%) aligned concordantly 0 times
+    10887 (86.54%) aligned concordantly exactly 1 time
+    1493 (11.87%) aligned concordantly >1 times
+98.40% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateMut1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateMut1.vectors.bam' - 
+309 reads; of these:
+  309 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    280 (90.61%) aligned exactly 1 time
+    29 (9.39%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:54 H2AK119ubLateMut1 12581 candidate pairs and 309 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl6.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 3088 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl6.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 54 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl6.cand_mm10.bam' - 
+1544 reads; of these:
+  1544 (100.00%) were paired; of these:
+    899 (58.23%) aligned concordantly 0 times
+    16 (1.04%) aligned concordantly exactly 1 time
+    629 (40.74%) aligned concordantly >1 times
+    ----
+    899 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    899 pairs aligned 0 times concordantly or discordantly; of these:
+      1798 mates make up the pairs; of these:
+        1798 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+41.77% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl6.nonmouse.bam' - 
+1544 reads; of these:
+  1544 (100.00%) were paired; of these:
+    71 (4.60%) aligned concordantly 0 times
+    947 (61.33%) aligned concordantly exactly 1 time
+    526 (34.07%) aligned concordantly >1 times
+95.40% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl6.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl6.vectors.bam' - 
+54 reads; of these:
+  54 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    52 (96.30%) aligned exactly 1 time
+    2 (3.70%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:17:58 H2AK119ubLateCtrl6 1544 candidate pairs and 54 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl5.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 4164 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl5.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 28 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl5.cand_mm10.bam' - 
+2082 reads; of these:
+  2082 (100.00%) were paired; of these:
+    912 (43.80%) aligned concordantly 0 times
+    15 (0.72%) aligned concordantly exactly 1 time
+    1155 (55.48%) aligned concordantly >1 times
+    ----
+    912 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    912 pairs aligned 0 times concordantly or discordantly; of these:
+      1824 mates make up the pairs; of these:
+        1823 (99.95%) aligned 0 times
+        1 (0.05%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+56.22% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl5.nonmouse.bam' - 
+2082 reads; of these:
+  2082 (100.00%) were paired; of these:
+    147 (7.06%) aligned concordantly 0 times
+    1019 (48.94%) aligned concordantly exactly 1 time
+    916 (44.00%) aligned concordantly >1 times
+92.94% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl5.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl5.vectors.bam' - 
+28 reads; of these:
+  28 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    28 (100.00%) aligned exactly 1 time
+    0 (0.00%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:18:02 H2AK119ubLateCtrl5 2082 candidate pairs and 28 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl4.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 133502 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl4.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 1052 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl4.cand_mm10.bam' - 
+66751 reads; of these:
+  66751 (100.00%) were paired; of these:
+    65309 (97.84%) aligned concordantly 0 times
+    17 (0.03%) aligned concordantly exactly 1 time
+    1425 (2.13%) aligned concordantly >1 times
+    ----
+    65309 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    65309 pairs aligned 0 times concordantly or discordantly; of these:
+      130618 mates make up the pairs; of these:
+        130614 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        4 (0.00%) aligned >1 times
+2.16% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl4.nonmouse.bam' - 
+66751 reads; of these:
+  66751 (100.00%) were paired; of these:
+    159 (0.24%) aligned concordantly 0 times
+    64527 (96.67%) aligned concordantly exactly 1 time
+    2065 (3.09%) aligned concordantly >1 times
+99.76% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl4.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl4.vectors.bam' - 
+1052 reads; of these:
+  1052 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    891 (84.70%) aligned exactly 1 time
+    161 (15.30%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:18:12 H2AK119ubLateCtrl4 66751 candidate pairs and 1052 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl3.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 207322 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl3.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 1666 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl3.cand_mm10.bam' - 
+103661 reads; of these:
+  103661 (100.00%) were paired; of these:
+    102446 (98.83%) aligned concordantly 0 times
+    16 (0.02%) aligned concordantly exactly 1 time
+    1199 (1.16%) aligned concordantly >1 times
+    ----
+    102446 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    102446 pairs aligned 0 times concordantly or discordantly; of these:
+      204892 mates make up the pairs; of these:
+        204890 (100.00%) aligned 0 times
+        2 (0.00%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+1.17% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl3.nonmouse.bam' - 
+103661 reads; of these:
+  103661 (100.00%) were paired; of these:
+    143 (0.14%) aligned concordantly 0 times
+    101097 (97.53%) aligned concordantly exactly 1 time
+    2421 (2.34%) aligned concordantly >1 times
+99.86% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl3.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl3.vectors.bam' - 
+1666 reads; of these:
+  1666 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    1465 (87.94%) aligned exactly 1 time
+    201 (12.06%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:18:24 H2AK119ubLateCtrl3 103661 candidate pairs and 1666 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl2.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 64962 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl2.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 731 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl2.cand_mm10.bam' - 
+32481 reads; of these:
+  32481 (100.00%) were paired; of these:
+    31409 (96.70%) aligned concordantly 0 times
+    10 (0.03%) aligned concordantly exactly 1 time
+    1062 (3.27%) aligned concordantly >1 times
+    ----
+    31409 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    31409 pairs aligned 0 times concordantly or discordantly; of these:
+      62818 mates make up the pairs; of these:
+        62818 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        0 (0.00%) aligned >1 times
+3.30% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl2.nonmouse.bam' - 
+32481 reads; of these:
+  32481 (100.00%) were paired; of these:
+    110 (0.34%) aligned concordantly 0 times
+    31007 (95.46%) aligned concordantly exactly 1 time
+    1364 (4.20%) aligned concordantly >1 times
+99.66% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl2.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl2.vectors.bam' - 
+731 reads; of these:
+  731 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    405 (55.40%) aligned exactly 1 time
+    326 (44.60%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:18:31 H2AK119ubLateCtrl2 32481 candidate pairs and 731 vector mates replayed
+'/data2/codex/work/environments/mariner_env/bin/samtools' collate -O -u '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl1.nonmouse.bam' '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1.collate' | '/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1_2.fq' -0 /dev/null -s /dev/null -n - 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 27332 reads
+'/data2/codex/work/environments/mariner_env/bin/samtools' fastq -F 0x900 -n '/data2/codex/work/scratch/opus/spike/bam/H2AK119ubLateCtrl1.vectors.bam' > '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1.single.fq' 
+[M::bam2fq_mainloop] discarded 0 singletons
+[M::bam2fq_mainloop] processed 164 reads
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --very-sensitive --dovetail -I 10 -X 700 --phred33 -x '/data2/codex/work/reference_data/mm10_full/mm10' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl1.cand_mm10.bam' - 
+13666 reads; of these:
+  13666 (100.00%) were paired; of these:
+    10611 (77.65%) aligned concordantly 0 times
+    30 (0.22%) aligned concordantly exactly 1 time
+    3025 (22.14%) aligned concordantly >1 times
+    ----
+    10611 pairs aligned concordantly 0 times; of these:
+      0 (0.00%) aligned discordantly 1 time
+    ----
+    10611 pairs aligned 0 times concordantly or discordantly; of these:
+      21222 mates make up the pairs; of these:
+        21221 (100.00%) aligned 0 times
+        0 (0.00%) aligned exactly 1 time
+        1 (0.00%) aligned >1 times
+22.36% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --dovetail --no-mixed --no-discordant --no-unal -I 10 -X 700 --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/nonmouse' -1 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1_1.fq' -2 '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1_2.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl1.nonmouse.bam' - 
+13666 reads; of these:
+  13666 (100.00%) were paired; of these:
+    0 (0.00%) aligned concordantly 0 times
+    10986 (80.39%) aligned concordantly exactly 1 time
+    2680 (19.61%) aligned concordantly >1 times
+100.00% overall alignment rate
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' -p 4 --local --no-unal --phred33 -x '/data2/bap1-r/work/chromatin/spike_rebuilt/refs/vectors' -U '/data2/bap1-r/work/chromatin/spike_rebuilt/reads/H2AK119ubLateCtrl1.single.fq' | '/data2/codex/work/environments/mariner_env/bin/samtools' view -b -o '/data2/bap1-r/work/chromatin/spike_rebuilt/bam/H2AK119ubLateCtrl1.vectors.bam' - 
+164 reads; of these:
+  164 (100.00%) were unpaired; of these:
+    0 (0.00%) aligned 0 times
+    153 (93.29%) aligned exactly 1 time
+    11 (6.71%) aligned >1 times
+100.00% overall alignment rate
+2026-12-26 15:18:38 H2AK119ubLateCtrl1 13666 candidate pairs and 164 vector mates replayed
+        role libraries   mates
+      <char>     <int>   <num>
+1: cand_mm10        24 1095628
+2:  nonmouse        24 1095628
+3:   vectors        24   12819
+Saved positive-input replay receipts in 28_spike/tables/input 
+Sat Dec 26 15:18:38 UTC 2026
+status=0

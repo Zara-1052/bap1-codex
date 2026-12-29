@@ -1,0 +1,131 @@
+Sun Dec 27 17:31:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_31q2.R
+d5a6feeb5a732799680edf9adb356e68005f8f49a8cae40e43df802b14565aa3  verification/contacts/check_31q2.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Python /data2/codex/work/environments/astra/bin/python replaying verification/contacts/restore_31_stages.py 51017eea98acf4c8da6f989cdc914dd0defe7b7b2de679b02b5e595b03a1b5c3 
+Executing Figure1_domain_remodeling/scripts/build_panelC_table.py
+wrote F1C_overlap_enrichment.csv (68 cells, 2 n.s.)
+       row           col  log2OR    padj
+H2Aub down        PC1 up  0.0020 0.98054
+  RNA down B compartment  0.0069 1.00000
+Executing Supplementary/S1_data_quality_compartments/stage_s1_data.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+  adult: 93492 -> 93326 bins after autosome + artifact + 250123 mask (dropped 166)
+A/B/C adult: 93326 bins, sig up 19622, down 26753
+  P13: 93533 -> 93366 bins after autosome + artifact + 250123 mask (dropped 167)
+A/B/C P13: 93366 bins, sig up 15732, down 17449
+D/E adult: PC1=89% PC2=4%
+D/E P13: PC1=77% PC2=12%
+F: 32 cells, 7 n.s.
+done
+Executing earlier/Figure2_active_cis_loops/scripts/stage_fig2_data.py
+A: {'non_significant': 29699, 'up_in_mutant': 4835, 'down_in_mutant': 3519} total 38053
+C, F: copied
+E: 42 cells, 4 n.s.
+         row             col    log2OR     padj
+      RNA up      loops down -0.302500 0.071956
+      RNA up loops invariant -0.051400 0.870077
+    RNA down        loops up -0.006600 0.976084
+H3K27ac down        loops up -1.548808 0.255274
+Executing revision/Figure2_active_cis_loops/scripts/stage_fig2_data.py
+A: {'non_significant': 29699, 'up_in_mutant': 4835, 'down_in_mutant': 3519} total 38053
+C, F: copied
+E: 42 cells, 4 n.s.
+         row             col    log2OR     padj
+      RNA up      loops down -0.302500 0.071956
+      RNA up loops invariant -0.051400 0.870077
+    RNA down        loops up -0.006600 0.976084
+H3K27ac down        loops up -1.548808 0.255274
+Executing dec20/Figure2_active_cis_loops/scripts/stage_fig2_data.py
+A: {'non_significant': 30997, 'up_in_mutant': 4133, 'down_in_mutant': 2925} total 38055
+C, F: copied
+E: 42 cells, 4 n.s.
+     row             col  log2OE  log2OR     padj
+  RNA up      loops down -0.2845 -0.3374 0.061489
+  RNA up loops invariant  0.0247  0.0998 0.535690
+RNA down        loops up -0.0337 -0.0394 0.774116
+H2Aub up        loops up  0.0255  0.0485 0.300837
+F1C_overlap_enrichment.csv 68 True
+F2A_loop_volcano.csv 38053 True
+F2C_anchor_type_composition.csv 8 True
+F2E_overlap_enrichment.csv 42 True
+F2F_loop_fate_by_class.csv 5 True
+S1_overlap_cmpt_P13.csv 32 True
+S1_pc1_diff_P13.csv 93366 True
+S1_pc1_diff_adult.csv 93326 True
+S1_pca_P13.csv 6 False
+S1_pca_adult.csv 6 False
+S1_pca_variance.csv 2 True
+                                    stage fields      largest failures
+                                   <char>  <int>        <num>    <int>
+ 1:          dec19 F1C_overlap_enrichment     15 9.020562e-17        0
+ 2:      later_lab F1C_overlap_enrichment     15 9.020562e-17        0
+ 3:                dec19 F2A_loop_volcano     10 9.904187e-17        0
+ 4:            later_lab F2A_loop_volcano     10 9.909608e-17        0
+ 5:     dec19 F2C_anchor_type_composition      4 0.000000e+00        0
+ 6: later_lab F2C_anchor_type_composition      4 0.000000e+00        0
+ 7:          dec19 F2E_overlap_enrichment     15 2.199575e-17        0
+ 8:      later_lab F2E_overlap_enrichment     16 5.984796e-17        0
+ 9:          dec19 F2F_loop_fate_by_class      7 3.108624e-15        0
+10:      later_lab F2F_loop_fate_by_class      7 4.440892e-15        0
+11:             dec19 S1_overlap_cmpt_P13     10 8.700722e-17        0
+12:         later_lab S1_overlap_cmpt_P13     10 9.992007e-16        0
+13:                 dec19 S1_pc1_diff_P13      8 3.774758e-15        0
+14:             later_lab S1_pc1_diff_P13      8 3.774758e-15        0
+15:               dec19 S1_pc1_diff_adult      8 3.774758e-15        0
+16:           later_lab S1_pc1_diff_adult      8 3.774758e-15        0
+17:                      dec19 S1_pca_P13      3 2.131628e-14        0
+18:                  later_lab S1_pca_P13      3 2.486900e-14        0
+19:                    dec19 S1_pca_adult      3 1.498801e-14        0
+20:                later_lab S1_pca_adult      3 1.110223e-13        0
+21:                 dec19 S1_pca_variance      3 0.000000e+00        0
+22:             later_lab S1_pca_variance      3 0.000000e+00        0
+                                    stage fields      largest failures
+All checked fields met the specified criteria. See verification/contacts/31q2.tsv
+	Command being timed: "Rscript verification/contacts/check_31q2.R"
+	User time (seconds): 11.38
+	System time (seconds): 1.14
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.62
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 411788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 60
+	Minor (reclaiming a frame) page faults: 355279
+	Voluntary context switches: 119
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 5632
+	File system outputs: 258408
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:31:32 UTC 2026

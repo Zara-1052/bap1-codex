@@ -1,0 +1,81 @@
+Mon Dec 28 21:52:52 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 91_alignment/section_91b2_unfiltered.R
+ab9e6979e9d3477dcedda32e04c1ef94ff1e403b631703cb1dd32110eb62e951  91_alignment/section_91b2_unfiltered.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                                                       path
+                                                                     <char>
+1: 250724_index_42_Bap1_Math1_P90_mut1_GST-MeCP2_S48_L007_aligned_reads.bam
+     mapped unmapped placed_unmapped
+      <int>    <int>           <int>
+1: 15788575 21217205         1405817
+                   lib
+                <char>
+1: MeCP2adult_S47ctrl1
+2: MeCP2adult_S47ctrl1
+3: MeCP2adult_S47ctrl1
+4:  MeCP2adult_S48mut1
+5:  MeCP2adult_S48mut1
+6:  MeCP2adult_S48mut1
+                                                                                                     command
+                                                                                                      <char>
+1:  @PG\tID:bowtie2\tPN:bowtie2\tVN:2.4.2\tCL:"/home/ubuntu/miniconda3/bin/bowtie2-align-s --wrapper basic-0
+2: @PG\tID:samtools\tPN:samtools\tPP:bowtie2\tVN:1.14\tCL:/home/ubuntu/miniconda3/bin/samtools view -bS -@ 1
+3: @PG\tID:samtools.1\tPN:samtools\tPP:samtools\tVN:1.14\tCL:/home/ubuntu/miniconda3/bin/samtools view -bh -
+4:  @PG\tID:bowtie2\tPN:bowtie2\tVN:2.4.2\tCL:"/home/ubuntu/miniconda3/bin/bowtie2-align-s --wrapper basic-0
+5: @PG\tID:samtools\tPN:samtools\tPP:bowtie2\tVN:1.14\tCL:/home/ubuntu/miniconda3/bin/samtools view -bS -@ 1
+6: @PG\tID:samtools.1\tPN:samtools\tPP:samtools\tVN:1.14\tCL:samtools sort -o 250724_index_42_Bap1_Math1_P90
+                   lib   missed q15_primary q15_proper any_div2 proper_div2
+                <char>    <int>       <int>      <int>    <num>       <num>
+1: MeCP2adult_S47ctrl1        0    13238370   13238370  6619185     6619185
+2:  MeCP2adult_S48mut1 23129402    14293669   12511754  7146834     6255877
+   relative_size
+           <num>
+1:      1.000000
+2:      1.142419
+Saved independent library-size checks in 91_alignment/tables 
+	Command being timed: "Rscript 91_alignment/section_91b2_unfiltered.R"
+	User time (seconds): 0.75
+	System time (seconds): 0.39
+	Percent of CPU this job got: 91%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 77740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 139415
+	Voluntary context switches: 501
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 83336
+	File system outputs: 392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:52:53 UTC 2026

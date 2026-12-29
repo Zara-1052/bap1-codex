@@ -1,0 +1,90 @@
+Sun Dec 27 10:46:42 UTC 2026
+Rscript 72_tet_changes/section_72d_active_genes.R
+da1d23a304e5d308cd3fabdeb437a82cd411e341bfd37164d2a7e20bd32601d9  72_tet_changes/section_72d_active_genes.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     id  name chrom     start       end segment clean overlapping_gene    n
+1  4090 Calb1  chr4  15881263  15908064    body  TRUE            FALSE   71
+2  7002 Grid2  chr6  63255875  64704323    body FALSE            FALSE 1544
+3  7281 Itpr1  chr6 108213095 108551109    body  TRUE            FALSE 1341
+4 20688 Itpr1  chr6 108272646 108358260     DMV  TRUE               NA  282
+5 20689 Itpr1  chr6 108209931 108265472     DMV  TRUE               NA  263
+6 20697 Grid2  chr6  63300485  63382702     DMV  TRUE               NA   81
+7 20708 Grid2  chr6  63468817  63494400     DMV  TRUE               NA   18
+8 20712 Calb1  chr4  15880335  15906914     DMV  TRUE               NA   80
+9 20715 Grid2  chr6  63254687  63299184     DMV  TRUE               NA  135
+   length      pc56  pc56_min       gc56 active_pc active_gc both_assayed
+1   26801  563.4052  540.2376   38.13230      TRUE      TRUE         TRUE
+2 1448448  801.3864  706.0886 1480.18395      TRUE      TRUE         TRUE
+3  338014 4181.1574 3746.4728   71.05937      TRUE      TRUE         TRUE
+4      NA        NA        NA         NA     FALSE     FALSE        FALSE
+5      NA        NA        NA         NA     FALSE     FALSE        FALSE
+6      NA        NA        NA         NA     FALSE     FALSE        FALSE
+7      NA        NA        NA         NA     FALSE     FALSE        FALSE
+8      NA        NA        NA         NA     FALSE     FALSE        FALSE
+9      NA        NA        NA         NA     FALSE     FALSE        FALSE
+  usable  long shorter panel same_span
+1   TRUE FALSE    TRUE  <NA>     FALSE
+2  FALSE FALSE   FALSE other      TRUE
+3   TRUE  TRUE   FALSE other      TRUE
+4  FALSE FALSE   FALSE  <NA>        NA
+5  FALSE FALSE   FALSE  <NA>        NA
+6  FALSE FALSE   FALSE  <NA>        NA
+7  FALSE FALSE   FALSE  <NA>        NA
+8  FALSE FALSE   FALSE  <NA>        NA
+9  FALSE FALSE   FALSE  <NA>        NA
+       GC
+PC      FALSE TRUE
+  FALSE   279  646
+  TRUE     41  764
+            all            long         shorter       long_both         long_pc 
+          12577            1843            6209             764              41 
+        long_gc    long_neither    shorter_both      shorter_pc      shorter_gc 
+            646             279            2229             162            1460 
+shorter_neither             DMV             Hox             Brd             Etv 
+           1521              43              39              53              30 
+         Etv_up           other    pc_expressed    gc_expressed   shared_active 
+             91            1322            4182            7496            3825 
+      name segment    n     pcKO_h      baKO_h     pcKO_r     baKO_r
+4091 Calb1    body   71  0.9638593 -1.05035211  -1.664733 -2.2642992
+4120 Gpr63    body  131 20.1386102 -0.32022899   9.068829 -0.5458995
+6916 Hoxa1    body   48 -0.3436234  0.18281250 -28.505106  6.0089738
+6919 Hoxa3    body  591  1.4453469 -0.03138748  16.962561  2.1114143
+7003 Grid2    body 1544 11.7194194 -1.25403173  -3.146106 -1.4123367
+7282 Itpr1    body 1341 10.4855985 -0.75288963  19.383009 -0.8282451
+   panel             group n_selected n chromosomes reported
+1 test_0   long_both_clear          0 0           0    FALSE
+2 test_0     long_ba_clear          0 0           0    FALSE
+3 test_0 active_both_clear          0 0           0    FALSE
+4 test_0   active_ba_clear          0 0           0    FALSE
+5 test_1   long_both_clear          0 0           0    FALSE
+6 test_1     long_ba_clear          0 0           0    FALSE
+7 test_1 active_both_clear          0 0           0    FALSE
+8 test_1   active_ba_clear          0 0           0    FALSE
+9 test_1 active_pc_opposed          3 3           3    FALSE
+Gene choices and both folds in 72_tet_changes/tables 
+	Command being timed: "Rscript 72_tet_changes/section_72d_active_genes.R"
+	User time (seconds): 4.28
+	System time (seconds): 0.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 212392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 64125
+	Voluntary context switches: 28
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 10:46:46 UTC 2026

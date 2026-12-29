@@ -1,0 +1,122 @@
+Mon Dec 28 22:14:06 UTC 2026
+Rscript verification/chromatin/check_29pm06_08.R
+29pm06_late 15790 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm06_figure 15790 rows, 3 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29pm06_supplement 15809 rows, 3 fields, maximum error 1.387779e-17 beyond 0 threshold changes 0 
+29pm06_early 12452 rows, 9 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm06_counts 16 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+Mask total, two overlaps definitions, early header and four sheet exports checked
+code/reverse_engineer_parmar_limma.R 
+groups: early early early early late late late late 
+                                        candidate     n max_abs_adjP_diff
+log2(x), zeros NA               log2(x), zeros NA 15790         0.0004521
+log2(x), zeros NA, trend log2(x), zeros NA, trend 15790         0.2339884
+log2(x+1)                               log2(x+1) 15790         0.9044359
+log2(x+1), trend                 log2(x+1), trend 15790         0.9097334
+cpm log, libsize                 cpm log, libsize 15790         0.9012185
+cpm log, libsize, trend   cpm log, libsize, trend 15790         0.9096672
+cpm log, TMM                         cpm log, TMM 15790         0.9032542
+cpm log, TMM, trend           cpm log, TMM, trend 15790         0.9378782
+voom libsize                         voom libsize 15790         0.9122053
+voom TMM                                 voom TMM 15790         0.9402883
+                         cor_log10_adjP calls_agree_0.05 n_sig_candidate
+log2(x), zeros NA                1.0000           1.0000            9024
+log2(x), zeros NA, trend         0.9881           0.9672            9102
+log2(x+1)                        0.9998           0.9982            9013
+log2(x+1), trend                 0.9884           0.9677            9096
+cpm log, libsize                 0.8861           0.8056            9150
+cpm log, libsize, trend          0.8697           0.8044            9236
+cpm log, TMM                     0.8539           0.7782            9217
+cpm log, TMM, trend              0.8387           0.7759            9234
+voom libsize                     0.8661           0.8039            9288
+voom TMM                         0.8341           0.7747            9295
+                         n_sig_published max_abs_logFC_vs_pub
+log2(x), zeros NA                   9024                4.822
+log2(x), zeros NA, trend            9024                4.822
+log2(x+1)                           9024                2.545
+log2(x+1), trend                    9024                2.545
+cpm log, libsize                    9024                2.511
+cpm log, libsize, trend             9024                2.511
+cpm log, TMM                        9024                2.539
+cpm log, TMM, trend                 9024                2.539
+voom libsize                        9024                2.963
+voom TMM                            9024                2.997
+TMM norm factors: 1.0052 1.0137 1.0068 1.0192 0.9806 0.9972 0.9876 0.9903 
+column sums: 178132462 167818035 163379321 187724703 144538070 145723351 153789315 149438692 
+rows with any zero: 2 
+drop-zero rows: max |adjP - published| over kept rows = 0.007499847 ; n sig 9018 vs published 9023 
+-Inf kept: max |adjP - published| = 0.0004521497 
+candidate A: rows with |diff|>1e-6: 12395 ; of which rows with a zero: 2 
+candidate A: quantiles of |diff|: 3.26e-05 0.00032 4e-04 0.000452 
+published log2 FC equals log2(mean late / mean early): max abs diff = 1.110223e-15 
+S5B rows not in 3D: 19 ; their published adj.P range: 4.84e-06 0.885 
+BH over 15809 tests ( p=1 ): max |adjP - published| = 0.0012 
+BH over 15809 tests ( p=S5B adj.P ): max |adjP - published| = 0.000237 
+verify/code/s3_limma_check.R 
+2026-12-28 22:14:24 UTC ; rows 15790 ; zeros 6 in 2 rows
+                      candidate     agree n_sig n_pub_sig max_abs_dadjP
+ log2(x), nonfinite->NA, eBayes 1.0000000  9024      9024  0.0004521497
+            log2(x), trend=TRUE 0.9671944  9102      9024  0.2339884397
+                      log2(x+1) 0.9981634  9013      9024  0.9044358703
+    edgeR cpm(log) library size 0.8055731  9150      9024  0.9012184824
+             edgeR TMM cpm(log) 0.7781507  9217      9024  0.9032541577
+ median_abs_dadjP
+     3.262862e-05
+     3.820962e-03
+     3.503361e-04
+     4.977393e-02
+     5.887147e-02
+published 3D 'log2 FC' minus log2(mean late/mean early): max abs 1.110223e-15 
+published 3D 'log2 FC' minus limma coefficient: median abs 0.01248188 max abs 4.821762 
+S5B rows matched to 3D: 15790 ; identical adj.P on shared rows: 15790 
+S5B logFC minus limma coef: max abs 1.885953 
+S5B logFC minus 3D log2 FC: median abs 0.1622511 max abs 2.935808 
+3D calls: down 6238 up 2786 ; with 1.5x: down 5321 up 1967 
+limma 3.62.1 edgeR 4.4.0 
+29pm07_summary 10 rows, 8 fields, maximum error 4.440892e-15 beyond 0 threshold changes 0 
+29pm07_fit1 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit1 log-value inputs 126320 maximum 0 
+29pm07_fit2 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit2 log-value inputs 126320 maximum 0 
+29pm07_fit3 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit3 log-value inputs 126320 maximum 0 
+29pm07_fit4 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit4 log-value inputs 126320 maximum 0 
+29pm07_fit5 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit5 log-value inputs 126320 maximum 0 
+29pm07_fit6 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit6 log-value inputs 126320 maximum 0 
+29pm07_fit7 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit7 log-value inputs 126320 maximum 0 
+29pm07_fit8 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit8 log-value inputs 126320 maximum 0 
+29pm07_fit9 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit9 log-value inputs 126320 maximum 0 
+29pm07_fit10 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_fit10 log-value inputs 126320 maximum 0 
+29pm07_review1 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_review2 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_review3 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_review4 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_review5 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm07_review6 15790 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+Drop-zero shared records with changes
+   before  after     N
+   <lgcl> <lgcl> <int>
+1:   TRUE   TRUE  9010
+2:  FALSE  FALSE  6757
+3:  FALSE   TRUE     8
+4:   TRUE  FALSE    13
+Rows outside the 19-extra raw P bounds at a 1e-12 numerical margin 14837 
+     scope  definition     n significant  down    up down_1.5 up_1.5
+    <char>      <char> <int>       <int> <int> <int>    <int>  <int>
+1:  shared      figure 15790        9024  6238  2786     5321   1967
+2:  shared       ratio 15790        9024  6238  2786     5321   1967
+3:  shared coefficient 15790        9024  6238  2786     5357   1995
+4:  shared  supplement 15790        9024  6238  2786     3764    986
+5:  shared   converted 15790        9024  6238  2786     5357   1995
+6: all S5B  supplement 15809        9029  6238  2791     3764    988
+7: all S5B   converted 15809        9029  6238  2791     5357   1998
+All effect units, published and corrected 1.5-fold decisions verified
+Mon Dec 28 22:14:30 UTC 2026
+status=0

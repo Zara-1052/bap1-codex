@@ -1,0 +1,123 @@
+Sun Dec 27 14:39:39 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29z11_rna_assignments.R
+04ddd5e1096b7245ca096017d60ebf85e69816ee7b2125ed562048f1a55e2987  29_contacts/section_29z11_rna_assignments.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    gene_symbol                                                      source
+         <char>                                                      <char>
+ 1:        Zic1                                    p12_early_modality_genes
+ 2:        Zic4                                    p12_early_modality_genes
+ 3:        Zic1                                                 adult_genes
+ 4:        Zic4                                                 adult_genes
+ 5:        Zic1 p12_early_modality_recovered_joint_genotype_age_interaction
+ 6:        Zic4 p12_early_modality_recovered_joint_genotype_age_interaction
+ 7:        Zic1                             adult_te_age_sex_adjusted_genes
+ 8:        Zic4                             adult_te_age_sex_adjusted_genes
+ 9:        Zic1                     salmon_p12_original_only_adjusted_genes
+10:        Zic4                     salmon_p12_original_only_adjusted_genes
+11:        Zic1                        salmon_p12_no_largest_adjusted_genes
+12:        Zic4                        salmon_p12_no_largest_adjusted_genes
+    log2FoldChange         padj
+             <num>        <num>
+ 1:    -0.04740753 8.874057e-01
+ 2:    -0.10373411 6.642586e-01
+ 3:    -0.42721755 1.599163e-05
+ 4:    -0.66336816 3.677201e-06
+ 5:    -0.38264037 1.641550e-01
+ 6:    -0.56106172 4.516975e-02
+ 7:    -0.41255534 1.455319e-09
+ 8:    -0.51543587 3.134974e-11
+ 9:    -0.04273187 9.977638e-01
+10:    -0.06052199 9.977638e-01
+11:    -0.17231916 7.838238e-01
+12:    -0.11825849 8.307761e-01
+             sample    wb  body opposite  exon
+             <char> <int> <int>    <int> <int>
+ 1:  RNAseqLateMut3    22     0       25     0
+ 2:  RNAseqLateMut2    30     0       36     0
+ 3:  RNAseqLateMut1    42     0       43     0
+ 4: RNAseqLateCtrl7    28     0       29     0
+ 5: RNAseqLateCtrl6    23     0       26     0
+ 6: RNAseqLateCtrl5    23     0       24     0
+ 7: RNAseqLateCtrl4    14     0       14     0
+ 8: RNAseqLateCtrl3    11     0       12     0
+ 9:  RNAseqLateMut7     8     0        8     0
+10:  RNAseqLateMut6    19     0       20     0
+11:  RNAseqLateMut5    24     0       25     0
+12:  RNAseqLateMut4    16     0       18     0
+13: RNAseqLateCtrl2    32     0       35     0
+14: RNAseqLateCtrl1    36     2       40     0
+       gene   strand     n   workbook          raw   pearson         mae
+     <char>   <char> <int>      <num>        <num>     <num>       <num>
+ 1: Gm28652     body    14   23.42857    0.1428571 0.3766949   23.285714
+ 2: Gm28652 opposite    14   23.42857   25.3571429 0.9901014    1.928571
+ 3: Gm28652   either    14   23.42857   25.5000000 0.9880835    2.071429
+ 4: Gm28652     exon    14   23.42857    0.0000000        NA   23.428571
+ 5:    Zic1     body    14 3352.64286 5153.7857143 0.9645175 1801.142857
+ 6:    Zic1 opposite    14 3352.64286   45.7142857 0.6317223 3306.928571
+ 7:    Zic1   either    14 3352.64286 5199.5000000 0.9638784 1846.857143
+ 8:    Zic1     exon    14 3352.64286 4829.9285714 0.9678057 1477.285714
+ 9:    Zic4     body    14  535.42857  521.4285714 0.9893922   21.142857
+10:    Zic4 opposite    14  535.42857 2466.7142857 0.7856988 1931.285714
+11:    Zic4   either    14  535.42857 2988.1428571 0.8443196 2452.714286
+12:    Zic4     exon    14  535.42857  290.6428571 0.9713666  244.785714
+           rmse
+          <num>
+ 1:   24.991427
+ 2:    2.521338
+ 3:    2.790289
+ 4:   25.190701
+ 5: 1875.526021
+ 6: 3368.414496
+ 7: 1922.249241
+ 8: 1541.481986
+ 9:   26.210685
+10: 2006.868456
+11: 2538.685515
+12:  256.225208
+Saved RNA estimates and strand agreement in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29z11_rna_assignments.R"
+	User time (seconds): 0.56
+	System time (seconds): 0.08
+	Percent of CPU this job got: 74%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 102992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 286
+	Minor (reclaiming a frame) page faults: 30661
+	Voluntary context switches: 330
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 40008
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:39:40 UTC 2026

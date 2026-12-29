@@ -1,0 +1,74 @@
+Mon Dec 28 21:54:32 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_90m.R
+bbfe6879c28fef52d048f4add347f96e162750903a575e45e9c1a90a0340c14f  verification/contacts/check_90m.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           library floxed_vs_other_depth
+            <char>                 <num>
+1: RNAseqLateCtrl2                 1.376
+           library floxed_vs_other_depth
+            <char>                 <num>
+1: RNAseqLateCtrl2                 1.375
+                              stage fields      largest failures
+                             <char>  <int>        <num>    <int>
+1:               four-digit release     22 0.000000e+00        0
+2:                without EarlyMut2     12 1.000000e-03        1
+3: provisional control Poisson odds      3 0.000000e+00        0
+4:                    log agreement      2 1.110223e-16        0
+5:              Pearson probability      1 9.996445e-27        0
+6:     mixed odds and control count      2 0.000000e+00        0
+               stage                 field     n missing abs_tol rel_tol
+              <char>                <char> <int>   <int>   <num>   <num>
+1: without EarlyMut2 floxed_vs_other_depth    23       0       0       0
+   max_abs different failures   row          record
+     <num>     <int>    <int> <int>          <char>
+1:   0.001         1        1    11 RNAseqLateCtrl2
+Error in write_comparisons(checks, "90m.tsv") : 
+  Unresolved comparison in 90m.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_90m.R"
+	User time (seconds): 0.37
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.43
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 77676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24449
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Mon Dec 28 21:54:33 UTC 2026

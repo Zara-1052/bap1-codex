@@ -1,0 +1,94 @@
+Sun Dec 27 17:06:28 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH4_HISTORY=verification/rna/iterations/65_context/connected/historical METH4_FIGURES=verification/rna/iterations/65_context/connected/figures Rscript 65_methylation_context/historical/section_65m06h_design_errors.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   sample1 sample2 sample3 sample4 sample5 sample6 sample7 sample8  G  S  B
+1        1       0       0       0       0       0       0       0 -1  1 -1
+2        0       1       0       0       0       0       0       0  1  1 -1
+3        0       0       1       0       0       0       0       0 -1 -1 -1
+4        0       0       0       1       0       0       0       0  1 -1 -1
+5        0       0       0       0       1       0       0       0 -1  1  1
+6        0       0       0       0       0       1       0       0  1  1  1
+7        0       0       0       0       0       0       1       0 -1 -1  1
+8        0       0       0       0       0       0       0       1  1 -1  1
+9        1       0       0       0       0       0       0       0  0  0  0
+10       0       1       0       0       0       0       0       0  0  0  0
+11       0       0       1       0       0       0       0       0  0  0  0
+12       0       0       0       1       0       0       0       0  0  0  0
+13       0       0       0       0       1       0       0       0  0  0  0
+14       0       0       0       0       0       1       0       0  0  0  0
+15       0       0       0       0       0       0       1       0  0  0  0
+16       0       0       0       0       0       0       0       1  0  0  0
+   sample1 sample2 sample3 sample4 sample5 sample6 sample7 sample8 Me  G  S  B
+1        1       0       0       0       0       0       0       0  1 -1  1 -1
+2        0       1       0       0       0       0       0       0  1  1  1 -1
+3        0       0       1       0       0       0       0       0  1 -1 -1 -1
+4        0       0       0       1       0       0       0       0  1  1 -1 -1
+5        0       0       0       0       1       0       0       0  1 -1  1  1
+6        0       0       0       0       0       1       0       0  1  1  1  1
+7        0       0       0       0       0       0       1       0  1 -1 -1  1
+8        0       0       0       0       0       0       0       1  1  1 -1  1
+9        1       0       0       0       0       0       0       0  0  0  0  0
+10       0       1       0       0       0       0       0       0  0  0  0  0
+11       0       0       1       0       0       0       0       0  0  0  0  0
+12       0       0       0       1       0       0       0       0  0  0  0  0
+13       0       0       0       0       1       0       0       0  0  0  0  0
+14       0       0       0       0       0       1       0       0  0  0  0  0
+15       0       0       0       0       0       0       1       0  0  0  0  0
+16       0       0       0       0       0       0       0       1  0  0  0  0
+islands_mc 8724 rows, edgeR 0 angular 0 
+islands_hmc 8724 rows, edgeR 0 angular 3 
+tss_mc 13581 rows, edgeR 0 angular 0 
+tss_hmc 13581 rows, edgeR 0 angular 7 
+islands_mc 8724 rows, edgeR 0 angular 200 
+islands_hmc 8724 rows, edgeR 0 angular 139 
+tss_mc 13581 rows, edgeR 0 angular 76 
+tss_hmc 13581 rows, edgeR 0 angular 26 
+   version context mark     n limma_asin_calls limma_asin_pct edgeR_QL_calls
+1       v8 islands   mc  8724                0      0.0000000              0
+2       v8 islands  hmc  8724                3      0.0343879              0
+3       v8     tss   mc 13581                0      0.0000000              0
+4       v8     tss  hmc 13581                7      0.0515426              0
+5      v8b islands   mc  8724              200      2.2925264              0
+6      v8b islands  hmc  8724              139      1.5933058              0
+7      v8b     tss   mc 13581               76      0.5596053              0
+8      v8b     tss  hmc 13581               26      0.1914439              0
+9      v8e islands   mc  8724              200      2.2925264            163
+10     v8e islands  hmc  8724              139      1.5933058             52
+11     v8e     tss   mc 13581               76      0.5596053             98
+12     v8e     tss  hmc 13581               26      0.1914439             19
+   edgeR_QL_pct edgeR_fit edgeR_na limma_fit median_ctrl_pct
+1     0.0000000      8724        0      8724        0.000000
+2     0.0000000      8724        0      8724        0.000000
+3     0.0000000     13581        0     13581       10.493827
+4     0.0000000     13581        0     13581        1.357466
+5     0.0000000      4830        0      4830        0.000000
+6     0.0000000      4989        0      4989        0.000000
+7     0.0000000     10066        0     10066       10.493827
+8     0.0000000     10034        0     10034        1.357466
+9     1.8684090      4830        0      4830        0.000000
+10    0.5960569      4989        0      4989        0.000000
+11    0.7215963     10066        0     10066       10.493827
+12    0.1399013     10034        0     10034        1.357466
+# A tibble: 16 × 7
+   step              context mark  test    added  lost max_q_change
+   <chr>             <chr>   <chr> <chr>   <int> <int>        <dbl>
+ 1 add_success       islands hmc   edgeR_q    52     0        1.000
+ 2 add_success       islands hmc   limma_q     0     0        0    
+ 3 add_success       islands mc    edgeR_q   163     0        1    
+ 4 add_success       islands mc    limma_q     0     0        0    
+ 5 add_success       tss     hmc   edgeR_q    19     0        1.000
+ 6 add_success       tss     hmc   limma_q     0     0        0    
+ 7 add_success       tss     mc    edgeR_q    98     0        1.000
+ 8 add_success       tss     mc    limma_q     0     0        0    
+ 9 filter_and_robust islands hmc   edgeR_q     0     0        0    
+10 filter_and_robust islands hmc   limma_q   138     2        1.000
+11 filter_and_robust islands mc    edgeR_q     0     0        0    
+12 filter_and_robust islands mc    limma_q   200     0        0.887
+13 filter_and_robust tss     hmc   edgeR_q     0     0        0    
+14 filter_and_robust tss     hmc   limma_q    26     7        0.914
+15 filter_and_robust tss     mc    edgeR_q     0     0        0    
+16 filter_and_robust tss     mc    limma_q    76     0        0.673
+Saved both historical fits and their measured consequences in verification/rna/iterations/65_context/connected/historical 
+Sun Dec 27 17:12:17 UTC 2026

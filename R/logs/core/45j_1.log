@@ -1,0 +1,63 @@
+Sat Dec 26 12:07:56 UTC 2026
+Rscript 45_acquisition/section_45j_signal_contributions.R
+16259f6aeba3c1edcf10cdd64b16ac4961983e16869ee9d44a62cb305dd1eb55  45_acquisition/section_45j_signal_contributions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 4
+  signal     n effect  down
+  <chr>  <int>  <dbl> <dbl>
+1 all    83834  -1.39 24529
+2 both    3259  -9.51  2070
+Share with both increases 0.03887444 
+   model  group  signal n_min n_max                    measure        value
+1   main gain20     all 80315 84860                total_adult  -1.64477315
+2   main gain20     all 80315 84860          total_interaction  -1.84894088
+3   main gain20     all 80315 84860              tile_fraction   1.00000000
+4   main gain20     all 80315 84860 total_interaction_fraction   1.00000000
+5   main gain20    both  3158  3295                total_adult -10.00506337
+6   main gain20    both  3158  3295          total_interaction  -9.34344895
+7   main gain20    both  3158  3295              tile_fraction   0.03899313
+8   main gain20    both  3158  3295 total_interaction_fraction   0.20015907
+9   main gain20 neither 58692 62213                total_adult  -0.68844141
+10  main gain20 neither 58692 62213          total_interaction  -1.03683324
+11  main gain20 neither 58692 62213              tile_fraction   0.73203796
+12  main gain20 neither 58692 62213 total_interaction_fraction   0.40345159
+            lo          hi    min_split   max_split
+1   -1.9261802 -1.36336609  -1.93268433 -1.34571331
+2   -2.0848280 -1.61305372  -2.20048789 -1.51587553
+3    1.0000000  1.00000000   1.00000000  1.00000000
+4    1.0000000  1.00000000   1.00000000  1.00000000
+5  -10.6384153 -9.37171144 -10.56140465 -9.41272744
+6  -10.0010511 -8.68584683 -10.01539076 -8.74828890
+7    0.0359950  0.04199126   0.03882866  0.03932018
+8    0.1734216  0.22689655   0.17727523  0.22434880
+9   -0.9788466 -0.39803619  -0.95825820 -0.40615454
+10  -1.2742397 -0.79942682  -1.36902630 -0.72495443
+11   0.7255736  0.73850226   0.73077258  0.73333015
+12   0.3546883  0.45221484   0.35070884  0.45474193
+Saved absolute effects, fractions and group differences in 45_acquisition/tables 
+	Command being timed: "Rscript 45_acquisition/section_45j_signal_contributions.R"
+	User time (seconds): 15.54
+	System time (seconds): 0.16
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 260556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 74376
+	Voluntary context switches: 36
+	Involuntary context switches: 49
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 12:08:11 UTC 2026

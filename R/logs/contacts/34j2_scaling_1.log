@@ -1,0 +1,84 @@
+Sat Dec 26 17:44:53 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34j2_recalibrated_effects.R
+aa638cbf554ceae67577a623a25fb164b9ff1fd34c9af40882f4c61367ae36cd  34_regional/section_34j2_recalibrated_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    version   mark      fixed   contrast   scale_shift           lo         hi
+     <char> <char>      <num>      <num>         <num>        <num>      <num>
+1: exchange    zac 0.14519185 0.14514535 -4.650087e-05  0.119132314 0.17115839
+2: exchange    zub 0.01954375 0.01954440  6.521533e-07 -0.005692109 0.04478091
+3:  exclude    zac 0.14596504 0.14592435 -4.068558e-05  0.113689267 0.17815944
+4:  exclude    zub 0.02509023 0.02509023  0.000000e+00 -0.001358090 0.05153855
+5: recorded    zac 0.10348456 0.10348456  0.000000e+00 -0.003657565 0.21062668
+6: recorded    zub 0.06125105 0.06125105  0.000000e+00 -0.029753664 0.15225576
+   q_across_all     p_perm
+          <num>      <num>
+1: 4.330591e-05 0.02857143
+2: 1.300220e-01 0.11428571
+3: 2.645292e-04 0.02857143
+4: 7.483069e-02 0.02857143
+5: 7.488464e-02 0.14285714
+6: 1.753570e-01 0.02857143
+Key: <version, boundary>
+    version   boundary intervals overall within
+     <char>     <char>     <int>   <int>  <int>
+1: exchange      exact         0       0      0
+2: exchange historical         0       0      0
+3:  exclude      exact         0       0      0
+4:  exclude historical         0       0      0
+5: recorded      exact         0       0      0
+6: recorded historical         0       0      0
+          assay     n changed    max_abs direction_switches
+         <char> <int>   <int>      <num>              <int>
+1: recorded_zac 88448       0 0.00000000                  0
+2: recorded_zub 88448       0 0.00000000                  0
+3: exchange_zac 88448   87497 0.16224222                178
+4: exchange_zub 88448   86097 0.03363558                 45
+5:  exclude_zac 88448   87886 0.21778333                203
+6:  exclude_zub 88448       0 0.00000000                  0
+Saved recalibrated regional comparisons under 34_regional/identity/rescaled 
+	Command being timed: "Rscript 34_regional/section_34j2_recalibrated_effects.R"
+	User time (seconds): 4.47
+	System time (seconds): 0.45
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 755660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 195104
+	Voluntary context switches: 29
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10080
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:44:59 UTC 2026

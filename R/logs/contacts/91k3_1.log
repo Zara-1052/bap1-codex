@@ -1,0 +1,216 @@
+Mon Dec 28 22:14:55 UTC 2026
+PATH=/home/ubuntu/miniconda3/envs/diffbind/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 91_alignment/section_91k3_diffbind.R
+b51223fa0b69b97d345f8a15d4b4639f2235b9231e87abe6a0e808b26893153f  91_alignment/section_91k3_diffbind.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+DiffBind 3.16.0 DESeq2 1.46.0 
+                        test summits quality  dedup
+                      <char>  <lgcl>   <int> <lgcl>
+1:           p12_sumTRUE_q15    TRUE      15  FALSE
+2:            p12_sumTRUE_q0    TRUE       0  FALSE
+3:          p12_sumFALSE_q15   FALSE      15  FALSE
+4:        ring1b_sumTRUE_q15    TRUE      15  FALSE
+5:       ring1b_sumFALSE_q15   FALSE      15  FALSE
+6:  ring1b_sumTRUE_q15_dedup    TRUE      15   TRUE
+7: ring1b_sumFALSE_q15_dedup   FALSE      15   TRUE
+2026-12-28 22:15:09 measuring p12_sumTRUE_q15 
+ctrl1  H2AK119ub ctrl  1 bed
+mut1  H2AK119ub mut  1 bed
+ctrl2  H2AK119ub ctrl  2 bed
+mut2  H2AK119ub mut  2 bed
+ctrl3  H2AK119ub ctrl  3 bed
+mut3  H2AK119ub mut  3 bed
+ctrl4  H2AK119ub ctrl  4 bed
+mut4  H2AK119ub mut  4 bed
+Computing summits...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_7_early_ctrl_1_H2AK119ub_S39_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_8_early_mut_1_H2AK119ub_S43_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_10_early_mut_2_H2AK119ub_S44_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_26_early_mut_3_H2AK119ub_S45_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_27_early_ctrl_4_H2AK119ub_S42_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+   library  records
+    <char>    <num>
+1:   ctrl1 26726054
+2:    mut1 43666216
+3:   ctrl2 29432874
+4:    mut2 24707792
+5:   ctrl3 17898684
+6:    mut3 18632916
+7:   ctrl4 29734022
+8:    mut4 13064488
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 452 of 39790 intervals.
+Removed 452 (of 39790) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       4   ctrl        4      2838
+p12_sumTRUE_q15 39337 sites 39338 count rows, 2568 gains and 270 losses
+2026-12-28 22:20:32 measuring p12_sumTRUE_q0 
+ctrl1  H2AK119ub ctrl  1 bed
+mut1  H2AK119ub mut  1 bed
+ctrl2  H2AK119ub ctrl  2 bed
+mut2  H2AK119ub mut  2 bed
+ctrl3  H2AK119ub ctrl  3 bed
+mut3  H2AK119ub mut  3 bed
+ctrl4  H2AK119ub ctrl  4 bed
+mut4  H2AK119ub mut  4 bed
+Computing summits...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_7_early_ctrl_1_H2AK119ub_S39_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_8_early_mut_1_H2AK119ub_S43_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_10_early_mut_2_H2AK119ub_S44_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_26_early_mut_3_H2AK119ub_S45_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_27_early_ctrl_4_H2AK119ub_S42_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+   library  records
+    <char>    <num>
+1:   ctrl1 28445712
+2:    mut1 46258282
+3:   ctrl2 31554270
+4:    mut2 26185562
+5:   ctrl3 19431722
+6:    mut3 19763914
+7:   ctrl4 31980376
+8:    mut4 13890296
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 744 of 40234 intervals.
+Removed 744 (of 40234) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       4   ctrl        4      3093
+p12_sumTRUE_q0 39490 sites 39490 count rows, 2851 gains and 242 losses
+2026-12-28 22:25:52 measuring p12_sumFALSE_q15 
+ctrl1  H2AK119ub ctrl  1 bed
+mut1  H2AK119ub mut  1 bed
+ctrl2  H2AK119ub ctrl  2 bed
+mut2  H2AK119ub mut  2 bed
+ctrl3  H2AK119ub ctrl  3 bed
+mut3  H2AK119ub mut  3 bed
+ctrl4  H2AK119ub ctrl  4 bed
+mut4  H2AK119ub mut  4 bed
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_7_early_ctrl_1_H2AK119ub_S39_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_8_early_mut_1_H2AK119ub_S43_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_9_early_ctrl_2_H2AK119ub_S40_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_10_early_mut_2_H2AK119ub_S44_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_26_early_mut_3_H2AK119ub_S45_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_27_early_ctrl_4_H2AK119ub_S42_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+   library  records
+    <char>    <num>
+1:   ctrl1 13363027
+2:    mut1 21833108
+3:   ctrl2 14716437
+4:    mut2 12353896
+5:   ctrl3  8949342
+6:    mut3  9316458
+7:   ctrl4 14867011
+8:    mut4  6532244
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 451 of 39787 intervals.
+Removed 451 (of 39787) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       4   ctrl        4      2044
+p12_sumFALSE_q15 39335 sites 39336 count rows, 1884 gains and 160 losses
+2026-12-28 22:40:17 measuring ring1b_sumTRUE_q15 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Computing summits...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_3_Bap1Math1_adult_ctrl_RING1B_S11_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_4_Bap1Math1_adult_mut_RING1B_S12_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_5_Bap1Math1_adult_ctrl_RING1B_S13_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_6_Bap1Math1_adult_mut_RING1B_S14_aligned_reads.bam125 
+   library  records
+    <char>    <num>
+1:   ctrl1 39987092
+2:    mut1 44265360
+3:   ctrl2 39202826
+4:    mut2 29562672
+5:   ctrl3 48043756
+6:    mut3 21816622
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 382 of 17558 intervals.
+Removed 382 (of 17558) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       3   ctrl        3      1850
+ring1b_sumTRUE_q15 17175 sites 17176 count rows, 789 gains and 1061 losses
+2026-12-28 22:45:54 measuring ring1b_sumFALSE_q15 
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_1_Bap1Math1_adult_ctrl_RING1B_S9_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260810_index_2_Bap1Math1_adult_mut_RING1B_S10_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Exit 143 observed by parent process of the session during ring1b_sumFALSE_q15 before any counts were written. First four tests had completed. The remaining sample sheet is preserved with the resume manifest.

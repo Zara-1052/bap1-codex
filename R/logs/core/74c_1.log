@@ -1,0 +1,112 @@
+Sun Dec 27 11:51:21 UTC 2026
+Rscript 74_tet_reads/section_74c_position_contrasts.R
+302728e0dec27c4f2c89446cf42eeb27537e724f14b25028f856eb36636e4b0d  74_tet_reads/section_74c_position_contrasts.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom reference   n     tkOx     tkBs    wt1Ox    wt1Bs    wt2Ox    wt2Bs
+1  chr1     16973 118 27.83333 48.83333  9.70000 27.80000 30.33333 39.03333
+2  chr2     16981 142 49.66667 75.00000 31.07619 50.65000 45.20000 50.00000
+3  chr3     14069 105 32.50000 56.33333 23.38333 47.03571 31.53333 53.30000
+4  chr4     13628 141 41.50000 72.50000 25.02778 43.69524 33.66667 50.10000
+5  chr5     17093 180 51.66667 86.00000 26.78333 56.58333 34.32143 62.91667
+6  chr6     11579  83 28.03333 43.16667 10.08333 30.70952 17.78333 32.55000
+    tkOx     tkBs    wt1Ox    wt1Bs    wt2Ox    wt2Bs 
+28.54383 44.62770 16.05930 31.07037 23.17838 34.26867 
+TKO minus mean WT in points. M 8.924994 S 11.95818 H 3.033189 
+      n blocks contrast      mark      value         lo        hi
+1  2019     19   vs_WT1         m 12.4845319 10.6854043 14.620980
+2  2019     19   vs_WT1         s 13.5573363 11.5216788 15.380925
+3  2019     19   vs_WT1         h  1.0728044 -1.7583939  3.579187
+4  2019     19   vs_WT2         m  5.3654567  3.3354729  7.683919
+5  2019     19   vs_WT2         s 10.3590297  8.2036491 12.371671
+6  2019     19   vs_WT2         h  4.9935730  1.7816228  7.876258
+7  2019     19  vs_mean         m  8.9249943  7.1897183 10.970919
+8  2019     19  vs_mean         s 11.9581830 10.0197231 13.802570
+9  2019     19  vs_mean         h  3.0331887  0.2617817  5.584571
+10 2019     19  WT2_WT1         m  7.1190751  5.7448563  8.759687
+11 2019     19  WT2_WT1         s  3.1983066  2.0508679  4.432174
+12 2019     19  WT2_WT1         h -3.9207686 -5.8347439 -2.187232
+13 2019     19  vs_mean projected  5.7161824  3.6592681  7.585988
+14 2019     19  vs_mean  one_each  5.2626349  3.1908712  7.122990
+15 2019     19  vs_mean  conflict  0.2971768 -1.3416966  2.175142
+# A tibble: 12 × 6
+   mode  support           group   window blocks     n
+   <chr> <chr>             <chr>   <chr>   <int> <dbl>
+ 1 r1    dyad4_pool        pc_late core       19  7434
+ 2 r1    dyad4_pool        pc_late flank      19 36939
+ 3 r1    dyad4_pool_depth2 pc_late core       19   255
+ 4 r1    dyad4_pool_depth2 pc_late flank      19  1480
+ 5 r1    dyad4_wt1         pc_late core       19  4697
+ 6 r1    dyad4_wt1         pc_late flank      19 24316
+ 7 r1    dyad4_wt2         pc_late core       19  3785
+ 8 r1    dyad4_wt2         pc_late flank      19 18850
+ 9 r1    dyad6             pc_late core       19  2019
+10 r1    dyad6             pc_late flank      19 10591
+11 r1    strand6           pc_late core       19   318
+12 r1    strand6           pc_late flank      19  1680
+   mode     kind support   group         window subtract     n blocks contrast
+1    r1 position   dyad6 pc_late           core     none  2019     19   vs_WT1
+2    r1 position   dyad6 pc_late           core     none  2019     19   vs_WT2
+3    r1 position   dyad6 pc_late           core     none  2019     19  vs_mean
+4    r1 position   dyad6 pc_late           core     none  2019     19  WT2_WT1
+5    r1 position   dyad6 pc_late          flank     none 10591     19   vs_WT1
+6    r1 position   dyad6 pc_late          flank     none 10591     19   vs_WT2
+7    r1 position   dyad6 pc_late          flank     none 10591     19  vs_mean
+8    r1 position   dyad6 pc_late          flank     none 10591     19  WT2_WT1
+9    r1 position   dyad6 pc_late coreMinusFlank     none  2019     19   vs_WT1
+10   r1 position   dyad6 pc_late coreMinusFlank     none  2019     19   vs_WT2
+11   r1 position   dyad6 pc_late coreMinusFlank     none  2019     19  vs_mean
+12   r1 position   dyad6 pc_late coreMinusFlank     none  2019     19  WT2_WT1
+   mark      value            lo         hi
+1     h  1.0728044 -1.7583938514  3.5791866
+2     h  4.9935730  1.7816227788  7.8762577
+3     h  3.0331887  0.2617817492  5.5845710
+4     h -3.9207686 -5.8347438979 -2.1872320
+5     h -1.7136040 -2.9108959201 -0.4538667
+6     h  0.9231612  0.0005947648  1.9083905
+7     h -0.3952214 -1.3780540012  0.6744395
+8     h -2.6367653 -3.3975487254 -1.9384487
+9     h  2.7864084 -0.2354959165  5.5457802
+10    h  4.0704117  1.0514076922  6.8152839
+11    h  3.4284101  0.5714594195  5.9592535
+12    h -1.2840033 -3.4962591177  0.9108980
+  mode     kind           support              group window         subtract
+1   r1 position        dyad4_pool paired_strong_loss   gene paired_weak_loss
+2   r1 position dyad4_pool_depth2 paired_strong_loss   gene paired_weak_loss
+3   r1 position         dyad4_wt1 paired_strong_loss   gene paired_weak_loss
+4   r1 position         dyad4_wt2 paired_strong_loss   gene paired_weak_loss
+5   r1 position             dyad6 paired_strong_loss   gene paired_weak_loss
+6   r1 position           strand6 paired_strong_loss   gene paired_weak_loss
+     n blocks      contrast mark      value         lo       hi
+1 5003     19 vs_comparator    h  0.8173554  -1.018080 2.909361
+2  234     18 vs_comparator    h  1.7005410  -1.721572 5.885291
+3 3290     19 vs_comparator    h  0.5306131  -1.508826 2.581995
+4 2486     19 vs_comparator    h -0.6047006  -3.122320 2.079249
+5 1438     19       vs_mean    h  0.2524552  -2.618078 2.964881
+6  293     19       vs_mean    h -5.4526275 -14.468255 2.658559
+53610 position estimates in 74_tet_reads/tables 
+	Command being timed: "Rscript 74_tet_reads/section_74c_position_contrasts.R"
+	User time (seconds): 20.40
+	System time (seconds): 0.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 277848
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 75483
+	Voluntary context switches: 32
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:51:41 UTC 2026

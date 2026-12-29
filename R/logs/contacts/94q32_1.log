@@ -1,0 +1,104 @@
+Tue Dec 29 01:32:25 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q32_GST_age_and_scale.R
+ef6c8f7923568b4a28a24f43440f0839c5f1912ad2b8211c96d7059da12220b6  94_claims/section_94q32_GST_age_and_scale.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  scale P13_sites n_P13 adult_sites n_adult   adult P13_upper adult_estimate
+1   lib    lab_up  6418      lab_up    6418 a250917 0.1540985       1.601376
+2   lib    lab_up  6418      lab_up    6418 a260404 0.1540985       2.022670
+3   lib    lab_up  6418       ho_up    7401 a250724 0.1540985       1.167503
+4   lib     ho_up  7401       ho_up    7401 a250724 0.1573802       1.167503
+5   rel    lab_up  6418      lab_up    6418 a250917 0.2073834       1.504932
+  upper_fraction
+1     0.09622882
+2     0.07618569
+3     0.13198979
+4     0.13480067
+5     0.13780250
+  run n_sites n_ctrl n_mut        effect     rep_lo    rep_hi allocations
+1 P13    6418      5     5 -0.0004210319 -0.1549406 0.1540985         252
+2 P12    6418      2     2  0.0654437359 -0.3069910 0.4378784           6
+    minimum_p
+1 0.003968254
+2 0.166666667
+# A tibble: 4 × 7
+  test                      sets    low  high assignments  p_low p_high
+  <chr>                    <int>  <dbl> <dbl>       <int>  <dbl>  <dbl>
+1 P12_260404                   4 0.227  0.312           6 0.167  0.167 
+2 P13_260226                   4 0.0517 0.101         252 0.119  0.206 
+3 adult_250724                 4 1.47   2.29            6 0.167  0.167 
+4 young_P12xP13_stratified     4 0.139  0.207        1512 0.0198 0.0344
+                           model calls   up down
+1 lab counts, ~cond (lab design)  8248 6483 1765
+2        lab counts, ~run + cond 10177 7748 2429
+            pool n_genes        lab lab_percent_negative read_share
+1  8v8_all_adult   20064 -0.3187885             96.11612 -0.1166782
+2 7v7_diffbind14   20058 -0.3187885             96.11612 -0.1005438
+  percent_attenuation displayed_lab displayed_share displayed_attenuation
+1            63.39948        -0.319          -0.117              63.32288
+2            68.46064        -0.319          -0.100              68.65204
+                 kind   pool n_genes      median frac_negative
+1               rnorm 250724   20077 -0.15758936     0.7248095
+2               rnorm 250917   20083 -0.24165937     0.9311856
+3               rnorm 260404   20083 -0.96702328     0.9804810
+4               share 250724   19958 -0.07686103     0.6262151
+5               share 250917   20047 -0.09722358     0.7835088
+6               share 260404   19982 -0.21187373     0.7399660
+7  share_reads_bedcov 250724   19979 -0.09392633     0.6455278
+8  share_reads_bedcov 250917   20051 -0.10056793     0.7775173
+9  share_reads_bedcov 260404   19993 -0.20833844     0.7265043
+10        bigwig_norm 250724   20077 -0.04333754     0.5703541
+11        bigwig_norm 250917   20083 -0.11889971     0.8215406
+12        bigwig_norm 260404   20083 -0.28069873     0.7876313
+  endpoint statistic n_assignments   observed p_one_sided p_two_sided perm_q025
+1 original    S_pool          3024 -0.1166782  0.01984127  0.03968254  -0.11276
+  perm_q975
+1   0.11276
+Saved the GST age and scale comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q32_GST_age_and_scale.R"
+	User time (seconds): 0.64
+	System time (seconds): 0.10
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 113344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34251
+	Voluntary context switches: 29
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:32:26 UTC 2026

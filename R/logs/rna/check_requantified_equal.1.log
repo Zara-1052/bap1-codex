@@ -1,0 +1,21 @@
+Sat Dec 26 11:57:47 UTC 2026
+Rscript verification/rna/check_requantified_equal.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+10333 10333 common genes, 0 membership changes
+# A tibble: 12 × 8
+   model      scope    criterion     old_median new_median min_change max_change
+   <chr>      <chr>    <chr>              <int>      <int>      <int>      <int>
+ 1 adjusted   common   q_and_1.5_fo…        448        448         -5          4
+ 2 adjusted   common   q_only               831        837         -4         11
+ 3 adjusted   common   test_1.5_fold         99         99         -1          2
+ 4 adjusted   standard q_and_1.5_fo…        614        614         -3          7
+ 5 adjusted   standard q_only               984        988         -4         19
+ 6 adjusted   standard test_1.5_fold        117        117         -1          4
+ 7 unadjusted common   q_and_1.5_fo…        428        427         -3          2
+ 8 unadjusted common   q_only               722        725         -5          7
+ 9 unadjusted common   test_1.5_fold         75         75         -1          2
+10 unadjusted standard q_and_1.5_fo…        646        647         -6          7
+11 unadjusted standard q_only               929        928        -14         19
+12 unadjusted standard test_1.5_fold        103        104         -2          3
+# ℹ 1 more variable: reversed_calls <int>
+Sat Dec 26 11:57:58 UTC 2026

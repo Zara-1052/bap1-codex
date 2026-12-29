@@ -1,0 +1,74 @@
+Tue Dec 29 02:47:35 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89c_measurement_sensitivity.R
+05f1c5e7406921ead48e0435838d500def1d864a5d8a2396fa7434b3e1215b9d  89_kinetics/section_89c_measurement_sensitivity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+               sample_id       U_to_M       U_to_H    H_to_H
+1 evoC-Bap1-P12-ctrl-F-1 0.0004170000 0.0003650000 0.9828582
+9       evoC-Bap1-ctrl-F 0.0001472031 0.0003925417 0.9865979
+             M            H          U
+M 0.9864210000 0.0027350000 0.01084400
+H 0.0000000000 0.9865979437 0.01340206
+U 0.0001472031 0.0003925417 0.99946026
+             version          sample_id        U        M        H
+1                raw evoC-Bap1-mut-F-B2 53.92627 23.20369 22.87004
+2      all_unknown_h evoC-Bap1-mut-F-B2 53.81598 23.20369 22.98033
+3      all_unknown_m evoC-Bap1-mut-F-B2 53.81598 23.31398 22.87004
+4      error_control evoC-Bap1-mut-F-B2 53.17299 23.59793 23.22908
+5 error_missing_to_m evoC-Bap1-mut-F-B2 53.67204 23.09675 23.23121
+# A tibble: 5 × 3
+  version             rows outside
+  <chr>              <int>   <int>
+1 all_unknown_h      19200       0
+2 all_unknown_m      19200       0
+3 error_control      19200       0
+4 error_missing_to_m 19200       0
+5 raw                61440       0
+138240 per-pool states saved under 89_kinetics/tables 
+	Command being timed: "Rscript 89_kinetics/section_89c_measurement_sensitivity.R"
+	User time (seconds): 2.30
+	System time (seconds): 0.14
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 169904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 53182
+	Voluntary context switches: 40
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 31544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:47:38 UTC 2026

@@ -1,0 +1,81 @@
+Sat Dec 26 10:33:55 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_31j.R
+74324fc7cfcb5cbe4e73b2cf2a1d80acd392d84709331226175c2de064fbb46a  verification/contacts/check_31j.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+In data.table(model = parts[, 1], same_chromosome = as.logical(parts[,  :
+  NAs introduced by coercion
+       model same_chromosome lower
+      <char>          <lgcl> <int>
+1: ac_common           FALSE   372
+       model same_chromosome lower
+      <char>          <lgcl> <int>
+1: ac_common           FALSE    NA
+                               stage fields      largest failures
+                              <char>  <int>        <num>    <int>
+ 1:       acetylation_queries.tsv.gz      8 0.000000e+00        0
+ 2: acetylation_opportunities.tsv.gz     16 0.000000e+00        0
+ 3:           acetylation_counts.tsv      5 0.000000e+00        0
+ 4:                query_support.tsv      9 0.000000e+00        0
+ 5:          acetylation_parents.tsv      9 0.000000e+00        0
+ 6:                parent_labels.tsv     11 4.662937e-15        0
+ 7:                 same_support.tsv     20 5.911716e-12        0
+ 8:            acetylation_space.tsv      9 3.979039e-12        0
+ 9:         exact model count ranges      7          Inf        6
+10:        12 spot-check simulations     12 0.000000e+00        0
+                      stage  field     n missing abs_tol rel_tol max_abs
+                     <char> <char> <int>   <int>   <num>   <num>   <num>
+1: exact model count ranges  lower     6       0       0       0     Inf
+   different failures   row          record
+       <int>    <int> <int>          <char>
+1:         6        6     1 ac_common|FALSE
+Error in write_comparisons(checks, "31j_fixed_queries.tsv") : 
+  Unresolved comparison in 31j_fixed_queries.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_31j.R"
+	User time (seconds): 4.48
+	System time (seconds): 0.19
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 330556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 88997
+	Voluntary context switches: 31
+	Involuntary context switches: 11
+	Swaps: 0
+	File system inputs: 512
+	File system outputs: 3296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 10:34:00 UTC 2026

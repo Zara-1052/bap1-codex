@@ -1,0 +1,63 @@
+Tue Dec 29 00:34:08 UTC 2026
+Rscript 68_orientation/section_68no07_context_exclusions.R
+aaf7b94efad806280296bbb556ef7d9c924e65099e21cc3b2eb9b5fd63ae073f  68_orientation/section_68no07_context_exclusions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 8 × 12
+  profile  subset minimum words weight reversal pc_reversal higher_gain
+  <chr>    <chr>    <dbl> <dbl>  <dbl>    <dbl>       <dbl>       <dbl>
+1 TET1     both         1  670.  7230.    263          45.4        556.
+2 TET1     both        20  107.  3222      52.6        51.0        106.
+3 TET2     both         1  820. 10066.    368.         50.7        684.
+4 TET2     both        20  164.  4867.     88.5        54.6        154.
+5 combined both         1  725.  8681.    329.         52.0        607.
+6 combined both        20  142.  4245.     77.4        55.6        134.
+7 first    both         1  647.  8223.    233          40.6        493 
+8 first    both        20  142.  4474.     60          42.7        115 
+# ℹ 4 more variables: pc_higher_gain <dbl>, gain <dbl>, loss <dbl>,
+#   difference <dbl>
+# A tibble: 16 × 7
+   subset  excluded words weight  gain  loss difference
+   <chr>   <chr>    <dbl>  <dbl> <dbl> <dbl>      <dbl>
+ 1 both    ACGA      523.  6710.  5.56 -2.31       7.87
+ 2 both    ACGC      524.  6264   2.21 -4.12       6.34
+ 3 both    ACGG      679.  7880.  4.59 -3.04       7.63
+ 4 both    CCGA      586.  7202.  4.46 -2.59       7.05
+ 5 both    CCGC      622.  6899.  3.79 -2.85       6.63
+ 6 both    CCGG      719.  8633   4.23 -2.94       7.17
+ 7 both    GCGA      699.  8503.  4.38 -2.85       7.23
+ 8 both    TCGA      723.  8677.  4.21 -2.95       7.15
+ 9 opposed ACGA      262.  3297   6.91  1.45       5.47
+10 opposed ACGC      271.  3720. 10.2   3.57       6.66
+11 opposed ACGG      314.  4018.  9.35  3.10       6.25
+12 opposed CCGA      318.  3902.  9.54  3.12       6.42
+13 opposed CCGC      304.  3902. 10.6   3.61       6.95
+14 opposed CCGG      292   3525.  9.40  3.01       6.39
+15 opposed GCGA      268.  3618.  9.10  2.75       6.35
+16 opposed TCGA      312.  4148.  9.61  3.10       6.51
+Saved 128 profiles and 128 exclusions in 68_orientation/tables 
+	Command being timed: "Rscript 68_orientation/section_68no07_context_exclusions.R"
+	User time (seconds): 1.35
+	System time (seconds): 0.12
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 147860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 50002
+	Voluntary context switches: 26
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 18448
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 00:34:10 UTC 2026

@@ -1,0 +1,75 @@
+Sat Dec 26 13:45:37 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 32_promoters/section_32e_peak_windows.R
+686bc9389436f89021eda0ca290e25ff15b74a6a9a8e7431e68528c45f8b336a  32_promoters/section_32e_peak_windows.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning messages:
+1: Coercing text to numeric in L17170 / R17170C12: '8.49978972985991e-05' 
+2: Coercing text to numeric in L17172 / R17172C12: '4.66408532987482e-05' 
+3: Coercing text to numeric in L17173 / R17173C12: '1.27511070610416e-05' 
+    summit_s  summit_e  chrom     start       end  Conc_mut Conc_ctrl     Fold
+       <num>     <num> <char>     <num>     <num>     <num>     <num>    <num>
+1:  51851480  51851880   chr6  51839734  51855094 10.836848  9.501013 1.325286
+2:  23446127  23446527   chr1  23443203  23448253  9.750943  7.924311 1.792597
+3: 136674072 136674472   chr2 136673490 136676610  9.289132  7.154961 2.078835
+            FDR       mid  clean
+          <num>     <int> <lgcl>
+1: 1.479828e-81  51851679   TRUE
+2: 9.481892e-80  23446326   TRUE
+3: 2.462748e-78 136674271   TRUE
+             assay tested clean       rho
+            <char>  <int> <int>     <num>
+1: adult_H2AK119ub  40852 40643 0.9994783
+2:  adult_H3K27me3  18198 18116 0.9988937
+3:   adult_H3K27ac  25148 25046 0.9995934
+4:      adult_ATAC  74245 73964 0.9904179
+5:    adult_Ring1B  16862 16775 0.9934915
+6:   P12_H2AK119ub  38942 38748 0.9891368
+7:    P12_H3K27me3  25169 25074 0.9988637
+8:     P12_H3K27ac  28771 28671 0.9973550
+Saved 8 complete mark tables and the combined mask in 32_promoters/tables 
+	Command being timed: "Rscript 32_promoters/section_32e_peak_windows.R"
+	User time (seconds): 7.66
+	System time (seconds): 0.45
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 580048
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 158819
+	Voluntary context switches: 29
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 26712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 13:45:45 UTC 2026

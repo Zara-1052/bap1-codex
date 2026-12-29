@@ -1,0 +1,76 @@
+Mon Dec 28 21:33:21 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_runs/section_65gb02_call_overlap.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        version      n   up down    ratio fraction_down     agree among_called
+1           feb 202650 7686 1200 6.405000     0.1350439 0.9742512            1
+2           aug  36804 6483 1765 3.673088     0.2139913 0.9923106            1
+3 feb_autosomes 199515 7571 1195 6.335565     0.1363222 0.9742776            1
+4 aug_autosomes  36413 6418 1757 3.652817     0.2149235 0.9922555            1
+Blacklisted 757 of 199515 and 134 of 36413 
+
+     0      1      2 
+162977  36537      1 
+
+    0     1     2 
+   37 36213   163 
+        f     a feb_id aug_id  bp feb_call aug_call    feb_FDR feb_Fold
+5162 7720  7331   7823   7398 336        1        1 0.02960608 0.749005
+5163 7720 14804   7823  14924   6        1        0 0.02960608 0.749005
+     feb_dconc feb_start aug_start
+5162  1.024262  29477033  29476530
+5163  1.024262  29477033  29477428
+autosomes ties for longest overlap 0 and minimum FDR 0 
+        set direction           group      n not_tested tested_not_called
+1 autosomes  Feb->Aug          Feb up   7571       2665                97
+2 autosomes  Feb->Aug        Feb down   1195        406                63
+3 autosomes  Feb->Aug Feb all windows 199515     162977             28350
+4 autosomes  Aug->Feb          Aug up   6418         10              1605
+5 autosomes  Aug->Feb        Aug down   1757          3              1028
+6 autosomes  Aug->Feb Aug all regions  36413         37             30686
+  called_same called_opposite called_(ref_not_called) called_mixed
+1        4809               0                       0           NA
+2         726               0                       0           NA
+3        5535               0                    2653           NA
+4        4803               0                       0            0
+5         726               0                       0            0
+6        5529               0                     161            0
+        set            group   feb_statistic     n sign_agree   pearson
+1 autosomes   jointly tested feb_fold_minfdr 36376  0.8664229 0.9556313
+2 autosomes   jointly tested   feb_fold_mean 36376  0.8664504 0.9556130
+3 autosomes   jointly tested  feb_dconc_mean 36376  0.8662305 0.9530596
+4 autosomes called in either feb_fold_minfdr  8323  0.9983179 0.9468614
+5 autosomes called in either   feb_fold_mean  8323  0.9983179 0.9468409
+6 autosomes called in either  feb_dconc_mean  8323  0.9983179 0.9688975
+   spearman slope_aug_on_feb  median_aug   median_feb
+1 0.9043601        0.9107885 -0.01997012 -0.001353192
+2 0.9045990        0.9114826 -0.01997012 -0.001349158
+3 0.9019585        0.8129538 -0.05120316 -0.011819564
+4 0.9347872        0.8796925  1.01624698  0.982861440
+5 0.9349942        0.8801868  1.01624698  0.979048065
+6 0.9372306        0.8444256  1.14689717  1.338266477
+autosomes minus Cre blacklist ties for longest overlap 0 and minimum FDR 0 
+                            set direction           group      n not_tested
+1 autosomes minus Cre blacklist  Feb->Aug          Feb up   7518       2645
+2 autosomes minus Cre blacklist  Feb->Aug        Feb down   1194        405
+3 autosomes minus Cre blacklist  Feb->Aug Feb all windows 198758     162354
+4 autosomes minus Cre blacklist  Aug->Feb          Aug up   6374         10
+5 autosomes minus Cre blacklist  Aug->Feb        Aug down   1756          3
+6 autosomes minus Cre blacklist  Aug->Feb Aug all regions  36279         37
+  tested_not_called called_same called_opposite called_(ref_not_called)
+1                96        4777               0                       0
+2                63         726               0                       0
+3             28261        5503               0                    2640
+4              1593        4771               0                       0
+5              1027         726               0                       0
+6             30585        5497               0                     160
+  called_mixed
+1           NA
+2           NA
+3           NA
+4            0
+5            0
+6            0
+Saved window and peak classifications in 65_gst_runs/tables 
+Mon Dec 28 21:33:49 UTC 2026

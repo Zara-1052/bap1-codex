@@ -1,0 +1,42 @@
+Sat Dec 26 17:44:38 UTC 2026
+ Rscript 19_long_genes/section_19q3_recalibration.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   version    tag metric   design estimate_fixed    lo_fixed   hi_fixed
+1 exchange lab100    zac external   -0.066859897 -0.14480027 0.01108048
+2 exchange lab100    zub external    0.005143057 -0.01789045 0.02817657
+3  exclude lab100    zac external   -0.057243205 -0.14225944 0.02777303
+4  exclude lab100    zub external    0.006426639 -0.01658715 0.02944043
+  estimate_rescaled lo_rescaled hi_rescaled        change direction_change
+1      -0.066975317 -0.14500498  0.01105435 -1.154198e-04            FALSE
+2       0.005138936 -0.01789378  0.02817165 -4.120858e-06            FALSE
+3      -0.057251489 -0.14225307  0.02775010 -8.283654e-06            FALSE
+4       0.006426639 -0.01658715  0.02944043  0.000000e+00            FALSE
+  interval_change
+1           FALSE
+2           FALSE
+3           FALSE
+4           FALSE
+# A tibble: 16 × 9
+   version  tag    contrast          metric     n sign_changes interval_changes
+   <chr>    <chr>  <chr>             <chr>  <int>        <int>            <int>
+ 1 exchange lab100 adult_minus_early zac       22            0                0
+ 2 exchange lab100 adult_minus_early zub       22            0                0
+ 3 exchange lab100 early             zac       22            0                0
+ 4 exchange lab100 early             zub       22            0                0
+ 5 exchange lab100 gene              zac     1745          314               14
+ 6 exchange lab100 gene              zub     1745          518               11
+ 7 exchange lab100 within            zac       10            0                0
+ 8 exchange lab100 within            zub       10            0                0
+ 9 exclude  lab100 adult_minus_early zac       22            0                0
+10 exclude  lab100 adult_minus_early zub       22            0                0
+11 exclude  lab100 early             zac       22            0                0
+12 exclude  lab100 early             zub       22            0                0
+13 exclude  lab100 gene              zac     1745           21                2
+14 exclude  lab100 gene              zub     1745            0                0
+15 exclude  lab100 within            zac       10            0                0
+16 exclude  lab100 within            zub       10            0                0
+# ℹ 2 more variables: median_change <dbl>, largest_absolute_change <dbl>
+10272 gene-level and 432 panel-level comparisons saved to 19_long_genes/identity/rescaled 
+Sat Dec 26 17:44:40 UTC 2026

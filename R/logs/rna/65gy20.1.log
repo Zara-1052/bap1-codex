@@ -1,0 +1,167 @@
+Mon Dec 28 22:11:10 UTC 2026
+ Rscript 65_gst_young/section_65gy20_saved_objects.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+DiffBind 3.16.0 DESeq2 1.46.0 
+       procedure              argument                   setting
+1  dba.normalize             normalize          DBA_NORM_DEFAULT
+2  dba.normalize               library       DBA_LIBSIZE_DEFAULT
+3  dba.normalize            background                     FALSE
+4  dba.normalize                method DBA$config$AnalysisMethod
+5      dba.count               summits                       200
+6      dba.count     bRemoveDuplicates                     FALSE
+7      dba.count            minOverlap                         2
+8      dba.count                 score      DBA_SCORE_NORMALIZED
+9      dba.count               mapQCth        DBA$config$mapQCth
+10     dba.count bUseSummarizeOverlaps                      TRUE
+11   dba.analyze                method DBA$config$AnalysisMethod
+12   dba.analyze            bBlacklist    DBA$config$doBlacklist
+13   dba.analyze             bGreylist     DBA$config$doGreylist
+4 Samples, 164974 sites in matrix:
+        ID Factor Condition Replicate    Reads FRiP
+1 P12ctrl1  MeCP2      ctrl         1 21229555 0.14
+2  P12mut1  MeCP2       mut         1 16116506 0.12
+3 P12ctrl2  MeCP2      ctrl         2 17956644 0.13
+4  P12mut2  MeCP2       mut         2 17362403 0.12
+
+Design: [~Condition] | 1 Contrast:
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       2   ctrl        2         0
+  stage       id                 track group observed measured    depth
+1   p12 P12ctrl1 P12_gst_ctrl_260404_1  ctrl 21229555 21229555 21229555
+2   p12  P12mut1  P12_gst_mut_260404_1   mut 16116506 16116506 16116506
+3   p12 P12ctrl2 P12_gst_ctrl_260404_2  ctrl 17956644 17956644 17956644
+4   p12  P12mut2  P12_gst_mut_260404_2   mut 17362403 17362403 17362403
+     factor
+1 1.1686244
+2 0.8871661
+3 0.9884603
+4 0.9557491
+  seqnames   start     end P12ctrl1 P12mut1 P12ctrl2 P12mut2
+1     chr1 3162221 3162621        9       9        5      15
+2     chr1 3203724 3204124       19       6       15       4
+3     chr1 3210086 3210486       11       8       17      14
+  stage                                                                 path
+1   p12 /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P12_260528/diffbind_object.rds
+  method mapq blacklist greylist summits minOverlap     design first second
+1 DESeq2   15      TRUE     TRUE     200          2 ~Condition   mut   ctrl
+    type library_method normalization filter_value      n   min_fdr calls
+1 simple           full           lib            1 164974 0.9999337     0
+  calls_10
+1        0
+10 Samples, 93156 sites in matrix:
+         ID    Factor Condition Replicate    Reads FRiP
+1  P13ctrl1 MeCP2_5mC      ctrl         1 10473219 0.06
+2   P13mut1 MeCP2_5mC       mut         1  9453617 0.06
+3  P13ctrl2 MeCP2_5mC      ctrl         2  9389360 0.06
+4   P13mut2 MeCP2_5mC       mut         2 10410137 0.05
+5  P13ctrl3 MeCP2_5mC      ctrl         3  9644411 0.06
+6   P13mut3 MeCP2_5mC       mut         3  9782231 0.06
+7  P13ctrl4 MeCP2_5mC      ctrl         4  8424259 0.06
+8   P13mut4 MeCP2_5mC       mut         4  8390686 0.06
+9  P13ctrl5 MeCP2_5mC      ctrl         5 10055448 0.07
+10  P13mut5 MeCP2_5mC       mut         5 11506050 0.05
+
+Design: [~Condition] | 1 Contrast:
+     Factor Group Samples Group2 Samples2 DB.DESeq2
+1 Condition   mut       5   ctrl        5         0
+   stage       id                 track group observed measured    depth
+1    p13 P13ctrl1 P13_gst_ctrl_260226_1  ctrl 10473219 10473219 10473219
+2    p13  P13mut1  P13_gst_mut_260226_1   mut  9453617  9453617  9453617
+3    p13 P13ctrl2 P13_gst_ctrl_260226_2  ctrl  9389360  9389360  9389360
+4    p13  P13mut2  P13_gst_mut_260226_2   mut 10410137 10410137 10410137
+5    p13 P13ctrl3 P13_gst_ctrl_260226_3  ctrl  9644411  9644411  9644411
+6    p13  P13mut3  P13_gst_mut_260226_3   mut  9782231  9782231  9782231
+7    p13 P13ctrl4 P13_gst_ctrl_260226_4  ctrl  8424259  8424259  8424259
+8    p13  P13mut4  P13_gst_mut_260226_4   mut  8390686  8390686  8390686
+9    p13 P13ctrl5 P13_gst_ctrl_260226_5  ctrl 10055448 10055448 10055448
+10   p13  P13mut5  P13_gst_mut_260226_5   mut 11506050 11506050 11506050
+      factor
+1  1.0738523
+2  0.9693093
+3  0.9627208
+4  1.0673843
+5  0.9888720
+6  1.0030031
+7  0.8637659
+8  0.8603236
+9  1.0310169
+10 1.1797517
+  seqnames   start     end P13ctrl1 P13mut1 P13ctrl2 P13mut2 P13ctrl3 P13mut3
+1     chr1 3094394 3094794        4       5        4       5        3       0
+2     chr1 3097972 3098372        6       3        6      13        5       2
+3     chr1 3164799 3165199        5       5        5       2        0       4
+  P13ctrl4 P13mut4 P13ctrl5 P13mut5
+1        1       7        5       2
+2        6       3        4       5
+3        1       3        6       3
+  stage                                                                path
+1   p13 /data2/rs_256/workdir/DPA/MeCP2/MeCP2_P13/diffbind_meCP2_object.rds
+  method mapq blacklist greylist summits minOverlap     design first second
+1 DESeq2   15      TRUE     TRUE     200          2 ~Condition   mut   ctrl
+    type library_method normalization filter_value     n   min_fdr calls
+1 simple           full           lib            1 93156 0.3828666     0
+  calls_10
+1        0
+Saved both DiffBind measurement sets and settings in 65_gst_young/tables 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] DESeq2_1.46.0               DiffBind_3.16.0            
+ [3] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [5] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+ [7] GenomicRanges_1.58.0        GenomeInfoDb_1.42.0        
+ [9] IRanges_2.40.0              S4Vectors_0.44.0           
+[11] BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] amap_0.8-20              tidyselect_1.2.1         dplyr_1.1.4             
+ [4] farver_2.1.2             Biostrings_2.74.0        bitops_1.0-9            
+ [7] RCurl_1.98-1.16          fastmap_1.2.0            apeglm_1.28.0           
+[10] GenomicAlignments_1.42.0 XML_3.99-0.17            digest_0.6.37           
+[13] lifecycle_1.0.4          pwalign_1.2.0            statmod_1.5.0           
+[16] invgamma_1.1             magrittr_2.0.3           compiler_4.4.2          
+[19] rlang_1.1.6              tools_4.4.2              yaml_2.3.10             
+[22] data.table_1.17.0        rtracklayer_1.66.0       S4Arrays_1.6.0          
+[25] htmlwidgets_1.6.4        curl_6.2.2               interp_1.1-6            
+[28] DelayedArray_0.32.0      plyr_1.8.9               RColorBrewer_1.1-3      
+[31] ShortRead_1.64.0         abind_1.4-8              BiocParallel_1.40.0     
+[34] KernSmooth_2.23-26       numDeriv_2016.8-1.1      hwriter_1.3.2.1         
+[37] grid_4.4.2               latticeExtra_0.6-30      caTools_1.18.3          
+[40] colorspace_2.1-1         ggplot2_3.5.2            scales_1.4.0            
+[43] gtools_3.9.5             MASS_7.3-64              dichromat_2.0-0.1       
+[46] bbmle_1.0.25.1           cli_3.6.5                mvtnorm_1.3-3           
+[49] crayon_1.5.3             generics_0.1.4           rjson_0.2.23            
+[52] httr_1.4.7               bdsmatrix_1.3-7          stringr_1.5.1           
+[55] zlibbioc_1.52.0          parallel_4.4.2           restfulr_0.0.15         
+[58] XVector_0.46.0           vctrs_0.6.5              Matrix_1.7-3            
+[61] jsonlite_2.0.0           mixsqp_0.3-54            ggrepel_0.9.6           
+[64] irlba_2.3.5.1            systemPipeR_2.12.0       jpeg_0.1-11             
+[67] locfit_1.5-9.12          limma_3.62.1             glue_1.8.0              
+[70] emdbook_1.3.13           codetools_0.2-20         stringi_1.8.7           
+[73] gtable_0.3.6             deldir_2.0-4             BiocIO_1.16.0           
+[76] UCSC.utils_1.2.0         tibble_3.3.0             pillar_1.11.0           
+[79] htmltools_0.5.8.1        gplots_3.2.0             BSgenome_1.74.0         
+[82] GenomeInfoDbData_1.2.13  truncnorm_1.0-9          R6_2.6.1                
+[85] GreyListChIP_1.38.0      lattice_0.22-6           png_0.1-8               
+[88] Rsamtools_2.22.0         SQUAREM_2021.1           ashr_2.2-63             
+[91] Rcpp_1.1.0               coda_0.19-4.1            SparseArray_1.6.0       
+[94] pkgconfig_2.0.3         
+Mon Dec 28 22:11:46 UTC 2026

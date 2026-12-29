@@ -1,0 +1,78 @@
+Sun Dec 27 09:44:46 UTC 2026
+Rscript 29_coding/section_29c13_relative_abundance.R
+                  key condition    age    sex collection    map30   unique
+               <char>    <char> <char> <char>     <IDat>    <int>    <int>
+1: H3K27me3EarlyCtrl1      ctrl    P12 female 2023-08-15 12501322 11745181
+2: H3K27me3EarlyCtrl2      ctrl    P12 female 2023-08-15 15109839 14091300
+3: H3K27me3EarlyCtrl3      ctrl    P12   male 2024-12-06 12235540  9344309
+4: H3K27me3EarlyCtrl4      ctrl    P12 female 2024-12-06 10032172  7127034
+5:  H3K27me3EarlyMut1       mut    P12 female 2023-08-15 12206013 11348551
+6:  H3K27me3EarlyMut2       mut    P12 female 2023-08-15  6887051  6172461
+7:  H3K27me3EarlyMut3       mut    P12   male 2024-12-06 10084317  7735330
+8:  H3K27me3EarlyMut4       mut    P12 female 2024-12-06  7098107  5254041
+                   (Intercept) date2024-12-06 sexmale group
+H3K27me3EarlyCtrl1           1              0       0     0
+H3K27me3EarlyCtrl2           1              0       0     0
+H3K27me3EarlyCtrl3           1              1       1     0
+H3K27me3EarlyCtrl4           1              1       0     0
+H3K27me3EarlyMut1            1              0       0     1
+H3K27me3EarlyMut2            1              0       0     1
+H3K27me3EarlyMut3            1              1       1     1
+H3K27me3EarlyMut4            1              1       0     1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$sex
+[1] "contr.treatment"
+
+                   H3K27me3EarlyCtrl1 H3K27me3EarlyCtrl2 H3K27me3EarlyCtrl3
+ENSMUSG00000051951               1259               1050                458
+ENSMUSG00000025900                908                807                354
+ENSMUSG00000025902               1365               2093               3034
+                   H3K27me3EarlyCtrl4 H3K27me3EarlyMut1 H3K27me3EarlyMut2
+ENSMUSG00000051951                457              1001               318
+ENSMUSG00000025900                336               691               273
+ENSMUSG00000025902               2378              1254               869
+                   H3K27me3EarlyMut3 H3K27me3EarlyMut4
+ENSMUSG00000051951               357               234
+ENSMUSG00000025900               259               205
+ENSMUSG00000025902              1297              1022
+early coding_map30_depth_main 17802 fitted, 1319 up, 473 down
+early coding_map30_TMM_main 17802 fitted, 990 up, 231 down
+early coding_unique_depth_main 17792 fitted, 1223 up, 389 down
+early coding_mono_depth_main 17616 fitted, 2340 up, 1030 down
+early coding_all_depth_main 17923 fitted, 1348 up, 454 down
+early coding_map30_depth_pair 17802 fitted, 1890 up, 702 down
+early coding_map30_depth_group 17802 fitted, 401 up, 79 down
+Saved fits and inputs for early in 29_coding/tables 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2    tools_4.4.2       R.methodsS3_1.8.2 grid_4.4.2       
+[5] locfit_1.5-9.12   R.utils_2.13.0    R.oo_1.27.1       lattice_0.22-7   
+[9] statmod_1.5.0    
+Sun Dec 27 09:45:00 UTC 2026
+status=0

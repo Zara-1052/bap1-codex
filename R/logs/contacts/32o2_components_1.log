@@ -1,0 +1,96 @@
+Sat Dec 26 14:27:51 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 32_promoters/section_32o2_abc_components.R
+d2d0b8d35d18428bdde4c8a39f997dd8168993e4060f37aeb673d80ee9b8c767  32_promoters/section_32o2_abc_components.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    TargetGene    chr   start     end       dAC      dABC restored_genotype
+        <char> <char>   <num>   <num>     <num>     <num>            <char>
+ 1:    Atp6v1h   chr1 3671781 3672281  0.030490  0.021736           neither
+ 2:    Atp6v1h   chr1 4785476 4785989 -0.019168 -0.016579           neither
+ 3:    Atp6v1h   chr1 4807537 4808141  0.002732 -0.000980           neither
+ 4:    Atp6v1h   chr1 4857398 4858063 -0.031890 -0.036061           neither
+ 5:    Atp6v1h   chr1 5019184 5019684 -0.002512 -0.006382           neither
+ 6:    Atp6v1h   chr1 5022792 5023292  0.000250 -0.002869           neither
+ 7:    Atp6v1h   chr1 5072263 5072763  0.004483  0.000730           neither
+ 8:    Atp6v1h   chr1 5082974 5083474  0.016669 -0.003565           neither
+ 9:    Atp6v1h   chr1 6214488 6214988  0.012127  0.007348           neither
+10:    Atp6v1h   chr1 7088622 7089169 -0.023306 -0.018206           neither
+11:    Atp6v1h   chr1 7397619 7398279  0.079762  0.057563           neither
+12:    Atp6v1h   chr1 9630046 9630546 -0.037552 -0.029058           neither
+13:    Atp6v1h   chr1 9943826 9944368  0.039419  0.028473           neither
+                           model n_genes n_pairs        dA         dC       dAC
+                          <char>   <int>   <int>     <num>      <num>     <num>
+ 1:                       source   13749  113943 0.2515915 0.17483896 0.3433993
+ 2:                     restored   13749  113943 0.2686634 0.18468561 0.3595375
+ 3:                both_eligible   13410  110908 0.2684224 0.18710381 0.3615784
+ 4:              other_promoters   13137   56016 0.1422026 0.11915081 0.1685122
+ 5:                  nonpromoter   12987   57927 0.2730954 0.16148002 0.3639297
+ 6:                  inside_20kb    9029   19835 0.3630271 0.08671156 0.3666148
+ 7:                  beyond_20kb   13703   94108 0.2091974 0.18669926 0.2693076
+ 8:           distal_nonpromoter   12107   43446 0.2098432 0.16924545 0.2700504
+ 9:                distal_strict    7144   18919 0.2477974 0.19453167 0.3049461
+10: distal_positive_contact_both   11943   40465 0.2297449 0.17202524 0.2743899
+            dABC linear_dA
+           <num>     <num>
+ 1:  0.106436782 0.3313915
+ 2:  0.115243317 0.3495157
+ 3:  0.115412957 0.3502772
+ 4: -0.104820586 0.1469395
+ 5:  0.197019355 0.3613939
+ 6:  0.195777205 0.3730596
+ 7: -0.003455722 0.2396840
+ 8:  0.083978640 0.2526315
+ 9:  0.136301746 0.2893856
+10:  0.095801815 0.2568964
+   measure reversals
+    <char>     <int>
+1:    dABC        70
+2:     dAC        92
+3:      dA       146
+4:      dC       100
+Saved gene-level sums, sign decisions and RNA associations in 32_promoters/tables/abc 
+	Command being timed: "Rscript 32_promoters/section_32o2_abc_components.R"
+	User time (seconds): 3.86
+	System time (seconds): 0.29
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 502076
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 133417
+	Voluntary context switches: 26
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 28832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:27:55 UTC 2026

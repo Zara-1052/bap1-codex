@@ -1,0 +1,20 @@
+import re, os, sys
+def slug(h):
+    s = h.strip().lower()
+    s = re.sub(r"[^\w\- ]", "", s)
+    return s.replace(" ", "-")
+for doc in sys.argv[1:]:
+    base = os.path.dirname(doc)
+    txt = open(doc).read()
+    for m in re.finditer(r"\]\(([^)\s]+)\)", txt):
+        link = m.group(1)
+        if link.startswith(("http://", "https://", "mailto:")):
+            continue
+        path, _, anchor = link.partition("#")
+        target = os.path.normpath(os.path.join(base, path)) if path else doc
+        ok = os.path.exists(target)
+        aok = ""
+        if ok and anchor and os.path.isfile(target):
+            heads = [slug(l.lstrip("#")) for l in open(target, errors="ignore") if l.startswith("#")]
+            aok = "anchor_ok" if anchor in heads else "ANCHOR_MISSING"
+        print(("OK  " if ok else "BROKEN ") + os.path.basename(doc) + " -> " + link + (" " + aok if aok else ""))

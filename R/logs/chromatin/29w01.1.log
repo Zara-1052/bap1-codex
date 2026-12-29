@@ -1,0 +1,443 @@
+Sun Dec 27 09:58:06 UTC 2026
+Rscript 29_polycomb/section_29w01_window_rna.R
+   region   side windows    bp
+   <char> <char>   <int> <int>
+1:  local   both    5037  4001
+2:  inner   left    4437  2000
+3:  inner  right    4437  2000
+4:   near   left    4437  8000
+5:   near  right    4437  8000
+6:  outer   left    4437 40000
+7:  outer  right    4437 40000
+             sample age_days    sex effective
+             <char>    <int> <char>     <num>
+ 1: RNAseqLateCtrl1      122   male   8851578
+ 2: RNAseqLateCtrl2       82   male  11916992
+ 3: RNAseqLateCtrl3       82   male   9703334
+ 4: RNAseqLateCtrl4      126 female   7777841
+ 5: RNAseqLateCtrl5      113 female   8912956
+ 6: RNAseqLateCtrl6       50   male   9796127
+ 7: RNAseqLateCtrl7       50   male   9316244
+ 8:  RNAseqLateMut1      122   male   8674227
+ 9:  RNAseqLateMut2       82   male  14422605
+10:  RNAseqLateMut3       82   male  14929440
+11:  RNAseqLateMut4      126 female   8784324
+12:  RNAseqLateMut5      113 female   9558414
+13:  RNAseqLateMut6       50   male  11316936
+14:  RNAseqLateMut7       50   male   9902185
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 -O -F SAF -a '29_polycomb/tables/window_rna/regions.saf' -s 0 --tmpDir '/data2/bap1-r/work/chromatin/Rtmp68HFsT' -T 1 -o '29_polycomb/tables/window_rna/featureCounts/run1.counts.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl1_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut1_Aligned.sortedByCoord.out.bam' 
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 -O -F SAF -a '29_polycomb/tables/window_rna/regions.saf' -s 0 --tmpDir '/data2/bap1-r/work/chromatin/Rtmp68HFsT' -T 1 -o '29_polycomb/tables/window_rna/featureCounts/run2.counts.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl2_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut2_Aligned.sortedByCoord.out.bam' 
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 -O -F SAF -a '29_polycomb/tables/window_rna/regions.saf' -s 0 --tmpDir '/data2/bap1-r/work/chromatin/Rtmp68HFsT' -T 1 -o '29_polycomb/tables/window_rna/featureCounts/run3.counts.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl3_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut3_Aligned.sortedByCoord.out.bam' 
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           RNAseqLateCtrl1_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut1_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : run1.counts.txt                                  ||
+||                 Summary : run1.counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : regions.saf (SAF)                                ||
+||      Dir for temp files : /data2/bap1-r/work/chromatin/Rtmp68HFsT          ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file regions.saf ...                                       ||
+||    Features : 31659                                                        ||
+||    Meta-features : 31659                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl1_Aligned.sortedByCoord.out.bam...          ||
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           RNAseqLateCtrl3_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut3_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : run3.counts.txt                                  ||
+||                 Summary : run3.counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : regions.saf (SAF)                                ||
+||      Dir for temp files : /data2/bap1-r/work/chromatin/Rtmp68HFsT          ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file regions.saf ...                                       ||
+||    Features : 31659                                                        ||
+||    Meta-features : 31659                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl3_Aligned.sortedByCoord.out.bam...          ||
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           RNAseqLateCtrl2_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut2_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : run2.counts.txt                                  ||
+||                 Summary : run2.counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : regions.saf (SAF)                                ||
+||      Dir for temp files : /data2/bap1-r/work/chromatin/Rtmp68HFsT          ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file regions.saf ...                                       ||
+||    Features : 31659                                                        ||
+||    Meta-features : 31659                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl2_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10812923                                             ||
+||    Successfully assigned alignments : 2442411 (22.6%)                      ||
+||    Running time : 0.43 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut1_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11561967                                             ||
+||    Successfully assigned alignments : 2596914 (22.5%)                      ||
+||    Running time : 0.45 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut3_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 14442923                                             ||
+||    Successfully assigned alignments : 3257874 (22.6%)                      ||
+||    Running time : 0.57 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut2_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10604282                                             ||
+||    Successfully assigned alignments : 2103116 (19.8%)                      ||
+||    Running time : 0.41 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "29_polycomb/tables/wind  ||
+|| ow_rna/featureCounts/run1.counts.txt.summary"                              ||
+||                                                                            ||
+\\============================================================================//
+
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 -O -F SAF -a '29_polycomb/tables/window_rna/regions.saf' -s 0 --tmpDir '/data2/bap1-r/work/chromatin/Rtmp68HFsT' -T 1 -o '29_polycomb/tables/window_rna/featureCounts/run4.counts.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl4_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut4_Aligned.sortedByCoord.out.bam' 
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           RNAseqLateCtrl4_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut4_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : run4.counts.txt                                  ||
+||                 Summary : run4.counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : regions.saf (SAF)                                ||
+||      Dir for temp files : /data2/bap1-r/work/chromatin/Rtmp68HFsT          ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file regions.saf ...                                       ||
+||    Features : 31659                                                        ||
+||    Meta-features : 31659                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl4_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 18165445                                             ||
+||    Successfully assigned alignments : 3664469 (20.2%)                      ||
+||    Running time : 0.70 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "29_polycomb/tables/wind  ||
+|| ow_rna/featureCounts/run3.counts.txt.summary"                              ||
+||                                                                            ||
+\\============================================================================//
+
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 -O -F SAF -a '29_polycomb/tables/window_rna/regions.saf' -s 0 --tmpDir '/data2/bap1-r/work/chromatin/Rtmp68HFsT' -T 1 -o '29_polycomb/tables/window_rna/featureCounts/run5.counts.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl5_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut5_Aligned.sortedByCoord.out.bam' 
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 17053120                                             ||
+||    Successfully assigned alignments : 3371105 (19.8%)                      ||
+||    Running time : 0.67 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "29_polycomb/tables/wind  ||
+|| ow_rna/featureCounts/run2.counts.txt.summary"                              ||
+||                                                                            ||
+\\============================================================================//
+
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 -O -F SAF -a '29_polycomb/tables/window_rna/regions.saf' -s 0 --tmpDir '/data2/bap1-r/work/chromatin/Rtmp68HFsT' -T 1 -o '29_polycomb/tables/window_rna/featureCounts/run6.counts.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl6_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut6_Aligned.sortedByCoord.out.bam' 
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9317629                                              ||
+||    Successfully assigned alignments : 2074017 (22.3%)                      ||
+||    Running time : 0.36 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut4_Aligned.sortedByCoord.out.bam...           ||
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           RNAseqLateCtrl5_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut5_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : run5.counts.txt                                  ||
+||                 Summary : run5.counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : regions.saf (SAF)                                ||
+||      Dir for temp files : /data2/bap1-r/work/chromatin/Rtmp68HFsT          ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file regions.saf ...                                       ||
+||    Features : 31659                                                        ||
+||    Meta-features : 31659                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl5_Aligned.sortedByCoord.out.bam...          ||
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           RNAseqLateCtrl6_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut6_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : run6.counts.txt                                  ||
+||                 Summary : run6.counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : regions.saf (SAF)                                ||
+||      Dir for temp files : /data2/bap1-r/work/chromatin/Rtmp68HFsT          ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file regions.saf ...                                       ||
+||    Features : 31659                                                        ||
+||    Meta-features : 31659                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl6_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10399288                                             ||
+||    Successfully assigned alignments : 2075770 (20.0%)                      ||
+||    Running time : 0.42 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "29_polycomb/tables/wind  ||
+|| ow_rna/featureCounts/run4.counts.txt.summary"                              ||
+||                                                                            ||
+\\============================================================================//
+
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 -O -F SAF -a '29_polycomb/tables/window_rna/regions.saf' -s 0 --tmpDir '/data2/bap1-r/work/chromatin/Rtmp68HFsT' -T 1 -o '29_polycomb/tables/window_rna/featureCounts/run7.counts.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl7_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut7_Aligned.sortedByCoord.out.bam' 
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10568183                                             ||
+||    Successfully assigned alignments : 2349779 (22.2%)                      ||
+||    Running time : 0.42 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut5_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12267791                                             ||
+||    Successfully assigned alignments : 2716586 (22.1%)                      ||
+||    Running time : 0.49 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut6_Aligned.sortedByCoord.out.bam...           ||
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 2 BAM files                                      ||
+||                                                                            ||
+||                           RNAseqLateCtrl7_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut7_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : run7.counts.txt                                  ||
+||                 Summary : run7.counts.txt.summary                          ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : regions.saf (SAF)                                ||
+||      Dir for temp files : /data2/bap1-r/work/chromatin/Rtmp68HFsT          ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : counted                                          ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file regions.saf ...                                       ||
+||    Features : 31659                                                        ||
+||    Meta-features : 31659                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl7_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10972518                                             ||
+||    Successfully assigned alignments : 2218552 (20.2%)                      ||
+||    Running time : 0.44 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "29_polycomb/tables/wind  ||
+|| ow_rna/featureCounts/run5.counts.txt.summary"                              ||
+||                                                                            ||
+\\============================================================================//
+
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12031007                                             ||
+||    Successfully assigned alignments : 2704569 (22.5%)                      ||
+||    Running time : 0.48 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut7_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 14083394                                             ||
+||    Successfully assigned alignments : 2838668 (20.2%)                      ||
+||    Running time : 0.54 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "29_polycomb/tables/wind  ||
+|| ow_rna/featureCounts/run6.counts.txt.summary"                              ||
+||                                                                            ||
+\\============================================================================//
+
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12667411                                             ||
+||    Successfully assigned alignments : 2534612 (20.0%)                      ||
+||    Running time : 0.49 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "29_polycomb/tables/wind  ||
+|| ow_rna/featureCounts/run7.counts.txt.summary"                              ||
+||                                                                            ||
+\\============================================================================//
+
+Saved 31659 windows and 14 libraries in 29_polycomb/tables/window_rna 
+Sun Dec 27 10:01:28 UTC 2026
+status=0

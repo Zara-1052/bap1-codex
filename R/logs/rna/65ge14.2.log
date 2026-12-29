@@ -1,0 +1,27 @@
+Tue Dec 29 00:08:54 UTC 2026
+ Rscript 65_gst_exposure/section_65ge14_read_matched_windows.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 7
+   site chrom    start arm     weight total_adult lab_logFC
+  <int> <chr>    <int> <chr>    <dbl>       <dbl>     <dbl>
+1   199 chr1  23062000 Ac    0.00129        -4.27     0.959
+2   240 chr1  24185000 Ac    0.00111         6.59     0.701
+3   241 chr1  24186500 Ac    0.000239       -2.35     0.797
+4   242 chr1  24188500 Ac    0.00205        15.4      0.798
+5   244 chr1  24194500 Ac    0.000462        2.68     0.642
+6   248 chr1  24219000 Ac    0.000531       18.7      1.42 
+# A tibble: 2 × 5
+  arm       n  mass amount exposure
+  <chr> <int> <dbl>  <dbl>    <dbl>
+1 Ac     1559     1   7.57    0.750
+2 KR      579     1  -7.61    0.750
+  pairs omitted        KR       Ac KR_exposure Ac_exposure difference        lo
+1     6    none -7.459694 7.358018   0.7542152   0.7542152  -14.81771 -16.05611
+2     3    none -7.261125 7.700079   0.8150066   0.8150063  -14.96120 -16.33757
+         hi
+1 -13.57931
+2 -13.58484
+Saved both read-based comparisons and their 19 autosome deletions in 65_gst_exposure/tables 
+Tue Dec 29 00:08:56 UTC 2026

@@ -1,0 +1,158 @@
+Sun Dec 27 12:57:01 UTC 2026
+ Rscript 65_histones/02_crossmark/section_65l2_defaults.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+DiffBind   DESeq2    edgeR 
+"3.16.0" "1.46.0"  "4.4.0" 
+             name line
+1 pv.DESeq2design   12
+2 pv.DESeq2design   20
+3 pv.DESeq2design   21
+4 pv.DESeq2design   27
+5 pv.DESeq2design   28
+6 pv.DESeq2design   31
+7 pv.DESeq2design   34
+8 pv.DESeq2design   35
+9 pv.DESeq2design   38
+                                                             code
+1                     res$facs <- DESeq2::sizeFactors(res$DEdata)
+2                  else if (!is.null(pv$config$DESeq2$fitType)) {
+3             if (pv$config$DESeq2$fitType != existing$fitType) {
+4                       if (!is.null(pv$config$DESeq2$fitType)) {
+5                             fittype <- pv$config$DESeq2$fitType
+6                                              fittype <- "local"
+7                                              fitType = fittype)
+8                res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+9                                          res$fitType <- fittype
+                       name line
+10 pv.DESeq2ContrastResults    1
+11 pv.DESeq2ContrastResults    4
+12 pv.DESeq2ContrastResults    8
+13 pv.DESeq2ContrastResults    9
+14 pv.DESeq2ContrastResults   13
+15 pv.DESeq2ContrastResults   17
+16 pv.DESeq2ContrastResults   18
+17 pv.DESeq2ContrastResults   19
+18 pv.DESeq2ContrastResults   20
+19 pv.DESeq2ContrastResults   22
+20 pv.DESeq2ContrastResults   23
+21 pv.DESeq2ContrastResults   24
+22 pv.DESeq2ContrastResults   25
+23 pv.DESeq2ContrastResults   28
+24 pv.DESeq2ContrastResults   29
+25 pv.DESeq2ContrastResults   30
+                                                                                 code
+10                                   function (pv, contrast, shrink = TRUE, lfc = 0) 
+11                             stop("Can not test contrast: model has not been run", 
+12                                           if (contrast$contrastType != "byname") {
+13         res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+14             res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+15                                           if (contrast$contrastType == "byname") {
+16                    res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+17                                     coef = contrast$contrast, lfcThreshold = lfc, 
+18                                                    res = res$de, type = "apeglm"))
+19                                    else if (contrast$contrastType == "results1") {
+20                    res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+21                                coef = contrast$contrast[[1]], lfcThreshold = lfc, 
+22                                                    res = res$de, type = "apeglm"))
+23                    res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+24                                 contrast = contrast$contrast, lfcThreshold = lfc, 
+25                                                      res = res$de, type = "ashr"))
+                      name line
+1                pv.DESeq2   62
+2 pv.DESeq2ContrastResults    9
+3 pv.DESeq2ContrastResults   13
+4          pv.DESeq2design   43
+5    pv.DESeq2ResultsNames   15
+                                                                                code
+1                                              res$de <- DESeq2::results(res$DEdata)
+2         res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+3             res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+4                                      res$names <- DESeq2::resultsNames(res$DEdata)
+5                                                 names <- DESeq2::resultsNames(res)
+[1] TRUE
+                                                                file line
+5  /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R  112
+6  /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R  114
+11               /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R   84
+12               /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R   86
+17                        /data2/rs_256/workdir/DPA/ap_ml_diffbind.R  119
+18                        /data2/rs_256/workdir/DPA/ap_ml_diffbind.R  121
+22                         /data2/rs_256/workdir/DPA/diffbind_html.R   77
+26       /data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R   50
+27       /data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R   52
+29                    /data2/rs_256/workdir/DPA/diffbind_plotunsig.R  129
+35                /data2/rs_256/workdir/DPA/diffbind_summits_false.R   50
+36                /data2/rs_256/workdir/DPA/diffbind_summits_false.R   52
+40                              /data2/rs_256/workdir/DPA/diffbind.R   49
+41                              /data2/rs_256/workdir/DPA/diffbind.R   51
+                                                                                       call
+5                                                      dba.plotPCA(dbAnalyze, contrast = 1)
+6                                                      dba.plotPCA(dbAnalyze, contrast = 1)
+11                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+12                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+17                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+18                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+22 save_plot(dba.plotPCA, file.path(results_dir, paste0(experiment_name, "_PCA_plot.png")),
+26                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+27                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+29                                     dba.plotPCA( dbObj, DBA_CONDITION, label = DBA_ID ),
+35                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+36                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+40                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+41                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+              name line
+128 pv.getPlotData    1
+129 pv.getPlotData    2
+130 pv.getPlotData    3
+131 pv.getPlotData    6
+132 pv.getPlotData    7
+133 pv.getPlotData   11
+134 pv.getPlotData   14
+135 pv.getPlotData   16
+136 pv.getPlotData   21
+137 pv.getPlotData   22
+138 pv.getPlotData  114
+139 pv.getPlotData  136
+140 pv.getPlotData  137
+141 pv.getPlotData  138
+142 pv.getPlotData  140
+143 pv.getPlotData  143
+144 pv.getPlotData  146
+145      pv.pcmask    2
+146      pv.pcmask   32
+147      pv.pcmask   39
+                                                                              code
+128       function (pv, attributes = PV_GROUP, contrast = 1, method = DBA_DESEQ2, 
+129                      th = 0.05, bUsePval = FALSE, bNormalized = TRUE, report, 
+130                    bPCA = FALSE, bLog = TRUE, minval, maxval, mask, fold = 0, 
+131                                         if (contrast > length(pv$contrasts)) {
+132         stop("Specified contrast number is greater than number of contrasts", 
+133                                                con <- pv$contrasts[[contrast]]
+134                             attributes, contrast = contrast, method = method, 
+135               report = report, bLog = bLog, minval = minval, maxval = maxval, 
+136              report <- pv.DBAreport(pv, contrast = contrast, method = method, 
+137                      th = th, bUsePval = bUsePval, bNormalized = bNormalized, 
+138                                                                    if (bLog) {
+139                                 pv$contrasts <- list(pv$contrasts[[contrast]])
+140                         pv$contrasts[[1]]$group1 <- rep(FALSE, ncol(pv$class))
+141                         pv$contrasts[[1]]$group2 <- rep(FALSE, ncol(pv$class))
+142                            pv$contrasts[[1]]$group1[1:sum(con$group1)] <- TRUE
+143             pv$contrasts[[1]]$group2[(sum(con$group1) + 1):(sum(con$group1) + 
+144                                                                    if (bPCA) {
+145                                                                  bLog = TRUE) 
+146                                                                    if (bLog) {
+147                                                 res$pc <- prcomp(t(pv$values))
+                                                                                                           analysis
+/data2/rs_256/workdir/DPA/in_K27ac/K27me3_inK27ac_Bap1_adult/K27me3_inK27ac_Bap1_adult_PCA_plot.png  K27me3_inK27ac
+/data2/rs_256/workdir/DPA/in_K27me3/K27ac_inK27me3_Bap1_adult/K27ac_inK27me3_Bap1_adult_PCA_plot.png K27ac_inK27me3
+                                                                                                       title
+/data2/rs_256/workdir/DPA/in_K27ac/K27me3_inK27ac_Bap1_adult/K27me3_inK27ac_Bap1_adult_PCA_plot.png  PCA: ID
+/data2/rs_256/workdir/DPA/in_K27me3/K27ac_inK27me3_Bap1_adult/K27ac_inK27me3_Bap1_adult_PCA_plot.png PCA: ID
+                                                                                                     pc1_percent
+/data2/rs_256/workdir/DPA/in_K27ac/K27me3_inK27ac_Bap1_adult/K27me3_inK27ac_Bap1_adult_PCA_plot.png           81
+/data2/rs_256/workdir/DPA/in_K27me3/K27ac_inK27me3_Bap1_adult/K27ac_inK27me3_Bap1_adult_PCA_plot.png          73
+                                                                                                     pc2_percent
+/data2/rs_256/workdir/DPA/in_K27ac/K27me3_inK27ac_Bap1_adult/K27me3_inK27ac_Bap1_adult_PCA_plot.png            5
+/data2/rs_256/workdir/DPA/in_K27me3/K27ac_inK27me3_Bap1_adult/K27ac_inK27me3_Bap1_adult_PCA_plot.png           9
+Saved version, function and figure evidence in 65_histones/02_crossmark/tables 
+Sun Dec 27 12:57:13 UTC 2026

@@ -1,0 +1,43 @@
+Tue Dec 29 03:46:04 UTC 2026
+Rscript 29_protocol/section_29pr11_consensus_versions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 8
+  mark  file                rows autosomal  chrX  chrY  chrM other
+  <chr> <chr>              <int>     <int> <int> <int> <int> <int>
+1 ac    K27ac_ctrl.bed     19463     19105   358     0     0     0
+2 adult K27me3_ctrl.bed    15198     15091   107     0     0     0
+3 ub    K119ub_ctrl.bed    33265     32986   272     6     1     0
+4 ub4   K119ub_ctrl_v3.bed 27956     27635   320     1     0     0
+# A tibble: 3 × 3
+  ub    ub4       n
+  <lgl> <lgl> <int>
+1 FALSE TRUE  26081
+2 TRUE  FALSE 31432
+3 TRUE  TRUE   1554
+# A tibble: 6 × 5
+  chrom   start     end ub    ub4  
+  <chr>   <int>   <int> <lgl> <lgl>
+1 chr1  3368071 3371314 TRUE  FALSE
+2 chr1  3665314 3669425 TRUE  FALSE
+3 chr1  3669456 3671380 TRUE  FALSE
+4 chr1  3671650 3673074 TRUE  FALSE
+5 chr1  3673349 3674928 TRUE  FALSE
+6 chr1  4490262 4498099 TRUE  FALSE
+        date cond n
+1 2023-09-27 ctrl 1
+2 2023-09-27  mut 1
+3 2024-01-03 ctrl 1
+4 2024-01-03  mut 1
+5 2024-07-25 ctrl 2
+6 2024-07-25  mut 2
+7 2025-05-14 ctrl 2
+8 2025-05-14  mut 2
+                file replicates threshold minimum_bp exact missed
+1    K27me3_ctrl.bed    1,2,3,4         2        200 15091      0
+2     K27ac_ctrl.bed  2,3,4,5,6         2        200 19105      0
+3    K119ub_ctrl.bed        2,3         1          1 32986      0
+4 K119ub_ctrl_v3.bed    3,4,5,6         2        200 27635      0
+Saved control peak assembly and version checks in 29_protocol/tables 
+Tue Dec 29 03:46:06 UTC 2026
+status=0

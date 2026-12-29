@@ -1,0 +1,108 @@
+Mon Dec 28 23:24:35 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92o5_reports.R
+83847c4e7c6ca0f67847598ebf5c20e7bd176de10318de0db101055cf688ae20  92_provenance/section_92o5_reports.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+         date   gene_set                     exclusion distance  reported
+       <IDat>     <char>                        <char>   <char>     <num>
+1: 2024-01-03 intergenic excl_ctrl_me3_and_diffbind_ub  0-0.5kb 1.0244034
+2: 2025-05-14 intergenic excl_ctrl_me3_and_diffbind_ub    1-2kb 0.6320064
+3: 2024-07-25 intergenic excl_ctrl_me3_and_diffbind_ub  0-0.5kb 0.7408932
+   corrected    difference missing_changed reversed
+       <num>         <num>          <lgcl>   <lgcl>
+1: 1.0242855 -1.178528e-04           FALSE    FALSE
+2: 0.6319649 -4.149586e-05           FALSE    FALSE
+3: 0.7408525 -4.067274e-05           FALSE    FALSE
+    version          assay          unit  quantity         status  shown
+     <char>         <char>        <char>    <char>         <char> <lgcl>
+1: readable H3K27me3_adult 2025-04-01_p3 adj_ov_up low enrichment   TRUE
+2: readable H3K27me3_adult 2024-07-25_p2 adj_ov_up low enrichment   TRUE
+3: readable H3K27me3_adult 2024-01-03_p1 adj_ov_up low enrichment   TRUE
+   conditional reported corrected   difference missing_changed reversed
+        <lgcl>    <num>     <num>        <num>          <lgcl>   <lgcl>
+1:        TRUE 1.273947  1.274092 1.445840e-04           FALSE    FALSE
+2:        TRUE 1.178577  1.178659 8.150725e-05           FALSE    FALSE
+3:        TRUE 1.042923  1.043001 7.847780e-05           FALSE    FALSE
+Key: <assay, subset, quantity>
+Empty data.table (0 rows and 21 cols): assay,subset,quantity,estimate_old,lo_old,hi_old...
+Key: <class>
+     class   reported  corrected    difference missing_changed reversed
+    <char>      <num>      <num>         <num>          <lgcl>   <lgcl>
+1: ov_down -0.1432950 -0.1433634 -6.835638e-05           FALSE    FALSE
+2:   ov_up  0.2310199  0.2310147 -5.207736e-06           FALSE    FALSE
+Key: <row, measurement>
+Empty data.table (0 rows and 11 cols): row,measurement,old_old,new_old,changed_old,ring1b_260810_pairs_only_new_old...
+              display     n numeric_changes      largest sign_changes
+               <char> <int>           <int>        <num>        <int>
+ 1:     main_distance    88              73 1.178528e-04            0
+ 2:          distance   192              49 1.102422e-05            0
+ 3:       restriction   384             126 5.079018e-04            0
+ 4:      class_figure  1122             223 5.000000e-04            0
+ 5:   polycomb_figure   396             130 3.124942e-05            0
+ 6:    unit_intervals    24               0 0.000000e+00            0
+ 7: library_intervals    96              48 2.686254e-05            0
+ 8:  domain_intervals    18               4 5.690812e-06            0
+ 9:      raw_pairings   286             144 1.733480e-05            0
+10: adjusted_pairings   286             156 4.122267e-04            0
+11:   half_minus_full   240              80 5.379230e-05            0
+12:     spot_lab_only    12               2 6.835638e-05            0
+    interval_changes missing_changes
+               <int>           <int>
+ 1:               NA               0
+ 2:               NA               0
+ 3:               NA               0
+ 4:               NA               0
+ 5:               NA               0
+ 6:                0               0
+ 7:                0               0
+ 8:                0               0
+ 9:               NA               0
+10:               NA               0
+11:               NA               0
+12:               NA               0
+Saved comparison inputs under 92_provenance/tables/overlay/consequences 
+	Command being timed: "Rscript 92_provenance/section_92o5_reports.R"
+	User time (seconds): 0.38
+	System time (seconds): 0.06
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78396
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 6
+	Minor (reclaiming a frame) page faults: 24800
+	Voluntary context switches: 46
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 944
+	File system outputs: 912
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:24:36 UTC 2026

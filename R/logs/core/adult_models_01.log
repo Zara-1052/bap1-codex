@@ -1,0 +1,206 @@
+Sat Dec 26 10:20:03 UTC 2026
+Rscript 08_pool_models/section_08b_adult_amount_and_share.R
+04e267c3f48cbfe1775a7832102afda33820730ddc9e6f916515a940e6e6efc2  08_pool_models/section_08b_adult_amount_and_share.R
+                    (Intercept) male factor(batch)2 gt
+evoC-Bap1-ctrl-F              1    0              0  0
+evoC-Bap1-ctrl-F-B2           1    0              1  0
+evoC-Bap1-ctrl-M              1    1              0  0
+evoC-Bap1-ctrl-M-B2           1    1              1  0
+evoC-Bap1-mut-F               1    0              0  1
+evoC-Bap1-mut-F-B2            1    0              1  1
+evoC-Bap1-mut-M               1    1              0  1
+evoC-Bap1-mut-M-B2            1    1              1  1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$`factor(batch)`
+[1] "contr.treatment"
+
+   Sample1 Sample2 Sample3 Sample4 Sample5 Sample6 Sample7 Sample8 (Intercept)
+1        1       0       0       0       0       0       0       0           1
+2        1       0       0       0       0       0       0       0           0
+3        0       1       0       0       0       0       0       0           1
+4        0       1       0       0       0       0       0       0           0
+5        0       0       1       0       0       0       0       0           1
+6        0       0       1       0       0       0       0       0           0
+7        0       0       0       1       0       0       0       0           1
+8        0       0       0       1       0       0       0       0           0
+9        0       0       0       0       1       0       0       0           1
+10       0       0       0       0       1       0       0       0           0
+11       0       0       0       0       0       1       0       0           1
+12       0       0       0       0       0       1       0       0           0
+13       0       0       0       0       0       0       1       0           1
+14       0       0       0       0       0       0       1       0           0
+15       0       0       0       0       0       0       0       1           1
+16       0       0       0       0       0       0       0       1           0
+   male factor(batch)2 gt
+1     0              0  0
+2     0              0  0
+3     0              1  0
+4     0              0  0
+5     1              0  0
+6     0              0  0
+7     1              1  0
+8     0              0  0
+9     0              0  1
+10    0              0  0
+11    0              1  1
+12    0              0  0
+13    1              0  1
+14    0              0  0
+15    1              1  1
+16    0              0  0
+            sample_id     total     share
+1    evoC-Bap1-ctrl-F 0.8997314 0.1613546
+2 evoC-Bap1-ctrl-F-B2 0.8981043 0.1416007
+3    evoC-Bap1-ctrl-M 0.8933031 0.1473952
+4 evoC-Bap1-ctrl-M-B2 0.9022388 0.1492537
+5     evoC-Bap1-mut-F 0.8820598 0.1564562
+6  evoC-Bap1-mut-F-B2 0.8826291 0.1234043
+7     evoC-Bap1-mut-M 0.8869048 0.1306436
+8  evoC-Bap1-mut-M-B2 0.8775351 0.1450178
+   unit source_idx        sample_id typed total_c too_few low_fraction
+1 genes          9 evoC-Bap1-ctrl-F    71     642   FALSE         TRUE
+2 genes         28 evoC-Bap1-ctrl-F   304    5298   FALSE         TRUE
+3 genes        127 evoC-Bap1-ctrl-F    62     334   FALSE         TRUE
+4 genes        229 evoC-Bap1-ctrl-F    24     190   FALSE         TRUE
+5 genes        332 evoC-Bap1-ctrl-F     3      51    TRUE         TRUE
+6 genes        507 evoC-Bap1-ctrl-F    10     255   FALSE         TRUE
+          beta        se      df          p         q
+15768 -1.60622 0.7955529 10.3959 0.07002384 0.2053905
+Total modification tests without a residual variance 14 
+genes sex mc percent 20109 eligible, 6032 higher, 1893 lower
+genes sex_batch mc percent 20109 eligible, 6108 higher, 1973 lower
+genes sex mc asin 20109 eligible, 6149 higher, 2028 lower
+genes sex_batch mc asin 20109 eligible, 6233 higher, 2138 lower
+peaks sex mc percent 40497 eligible, 6693 higher, 3964 lower
+peaks sex mc asin 40497 eligible, 7161 higher, 4243 lower
+edgeR dispersion 0.0001433473 estimable 20087 of 20109 
+genes sex mc edgeR 20109 eligible, 6237 higher, 2032 lower
+genes sex hmc percent 20109 eligible, 1482 higher, 8114 lower
+genes sex hmc asin 20109 eligible, 1636 higher, 8676 lower
+edgeR dispersion 0.00010136 estimable 20087 of 20109 
+genes sex_batch mc edgeR 20109 eligible, 6270 higher, 2096 lower
+genes sex_batch hmc percent 20109 eligible, 1434 higher, 8099 lower
+edgeR dispersion 0.001395755 estimable 40437 of 40497 
+peaks sex mc edgeR 40497 eligible, 7420 higher, 4442 lower
+genes sex_batch hmc asin 20109 eligible, 1660 higher, 8715 lower
+peaks sex hmc percent 40497 eligible, 2938 higher, 2380 lower
+peaks sex hmc asin 40497 eligible, 3780 higher, 2802 lower
+edgeR dispersion 0.0001483257 estimable 20068 of 20109 
+genes sex hmc edgeR 20109 eligible, 1701 higher, 8725 lower
+genes sex modc percent 20109 eligible, 1804 higher, 2011 lower
+genes sex modc asin 20109 eligible, 1901 higher, 2253 lower
+edgeR dispersion 0.0001328511 estimable 20068 of 20109 
+genes sex_batch hmc edgeR 20109 eligible, 1706 higher, 8752 lower
+genes sex_batch modc percent 20109 eligible, 1845 higher, 2120 lower
+genes sex_batch modc asin 20109 eligible, 1967 higher, 2426 lower
+edgeR dispersion 0.0002356774 estimable 20095 of 20109 
+genes sex modc edgeR 20109 eligible, 1963 higher, 2231 lower
+genes sex typed percent 20109 eligible, 1794 higher, 2001 lower
+genes sex typed asin 20109 eligible, 1882 higher, 2243 lower
+genes sex share percent 19580 eligible, 1567 higher, 8237 lower
+genes sex share asin 19580 eligible, 1717 higher, 8682 lower
+edgeR dispersion 0.0007444811 estimable 40455 of 40497 
+peaks sex hmc edgeR 40497 eligible, 4373 higher, 3119 lower
+peaks sex modc percent 40497 eligible, 6325 higher, 3325 lower
+peaks sex modc asin 40497 eligible, 7245 higher, 3873 lower
+edgeR dispersion 0.0001799323 estimable 20095 of 20109 
+genes sex_batch modc edgeR 20109 eligible, 2039 higher, 2466 lower
+genes sex_batch typed percent 20109 eligible, 1833 higher, 2102 lower
+genes sex_batch typed asin 20109 eligible, 1953 higher, 2408 lower
+genes sex_batch share percent 19580 eligible, 1555 higher, 8185 lower
+genes sex_batch share asin 19580 eligible, 1731 higher, 8717 lower
+edgeR dispersion 0.0001669703 estimable 19576 of 19580 
+genes sex share edgeR 19580 eligible, 1790 higher, 8805 lower
+genes sex untyped percent 20109 eligible, 1 higher, 0 lower
+genes sex untyped asin 20109 eligible, 0 higher, 0 lower
+edgeR dispersion 0.0001426153 estimable 19576 of 19580 
+genes sex_batch share edgeR 19580 eligible, 1806 higher, 8839 lower
+genes sex_batch untyped percent 20109 eligible, 1 higher, 0 lower
+genes sex_batch untyped asin 20109 eligible, 0 higher, 0 lower
+edgeR dispersion 0.002298905 estimable 40468 of 40497 
+peaks sex modc edgeR 40497 eligible, 7800 higher, 3916 lower
+peaks sex typed percent 40497 eligible, 6305 higher, 3328 lower
+peaks sex typed asin 40497 eligible, 7213 higher, 3860 lower
+peaks sex share percent 37165 eligible, 2206 higher, 3763 lower
+peaks sex_batch mc percent 40497 eligible, 6685 higher, 3954 lower
+peaks sex share asin 37165 eligible, 2716 higher, 3891 lower
+peaks sex_batch mc asin 40497 eligible, 7181 higher, 4282 lower
+edgeR dispersion 0.0007722524 estimable 37165 of 37165 
+peaks sex share edgeR 37165 eligible, 3674 higher, 4537 lower
+peaks sex untyped percent 40497 eligible, 0 higher, 0 lower
+edgeR dispersion 0.00131557 estimable 40437 of 40497 
+peaks sex untyped asin 40497 eligible, 3 higher, 0 lower
+peaks sex_batch mc edgeR 40497 eligible, 7486 higher, 4495 lower
+peaks sex_batch hmc percent 40497 eligible, 2815 higher, 2322 lower
+peaks sex_batch hmc asin 40497 eligible, 3741 higher, 2796 lower
+edgeR dispersion 0.0007146108 estimable 40455 of 40497 
+peaks sex_batch hmc edgeR 40497 eligible, 4394 higher, 3149 lower
+peaks sex_batch modc percent 40497 eligible, 6093 higher, 3265 lower
+peaks sex_batch modc asin 40497 eligible, 7280 higher, 3924 lower
+edgeR dispersion 0.002185287 estimable 40468 of 40497 
+peaks sex_batch modc edgeR 40497 eligible, 7896 higher, 3995 lower
+peaks sex_batch typed percent 40497 eligible, 6101 higher, 3281 lower
+peaks sex_batch typed asin 40497 eligible, 7219 higher, 3924 lower
+peaks sex_batch share percent 37165 eligible, 2070 higher, 3688 lower
+peaks sex_batch share asin 37165 eligible, 2678 higher, 3882 lower
+edgeR dispersion 0.0007282665 estimable 37165 of 37165 
+peaks sex_batch share edgeR 37165 eligible, 3689 higher, 4600 lower
+peaks sex_batch untyped percent 40497 eligible, 0 higher, 0 lower
+peaks sex_batch untyped asin 40497 eligible, 3 higher, 0 lower
+[1] "08_pool_models/historical/genes_sex_models.tsv.gz"      
+[2] "08_pool_models/historical/peaks_sex_models.tsv.gz"      
+[3] "08_pool_models/historical/genes_sex_batch_models.tsv.gz"
+[4] "08_pool_models/historical/peaks_sex_batch_models.tsv.gz"
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+ [1] compiler_4.4.2    parallel_4.4.2    splines_4.4.2     R.methodsS3_1.8.2
+ [5] grid_4.4.2        locfit_1.5-9.12   data.table_1.17.8 R.utils_2.13.0   
+ [9] R.oo_1.27.1       lattice_0.22-7    statmod_1.5.0    
+	Command being timed: "Rscript 08_pool_models/section_08b_adult_amount_and_share.R"
+	User time (seconds): 202.54
+	System time (seconds): 1.16
+	Percent of CPU this job got: 202%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:40.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 575592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 505093
+	Voluntary context switches: 136
+	Involuntary context switches: 505
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 321120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 10:21:44 UTC 2026

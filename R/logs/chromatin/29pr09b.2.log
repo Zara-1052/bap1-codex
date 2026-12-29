@@ -1,0 +1,39 @@
+Tue Dec 29 01:04:11 UTC 2026
+Rscript 29_protocol/section_29pr09b_versioned_outputs.R
+                         label            program direct
+                        <char>             <char> <lgcl>
+1: side_nonCG_analyze_combined   side_adjusted.py  FALSE
+2: side_nonCG_analyze_combined side_noncg_test.py   TRUE
+3:    side_nonCG_analyze_pilot   side_adjusted.py  FALSE
+4:    side_nonCG_analyze_pilot side_noncg_test.py   TRUE
+           label              started                ended
+          <char>               <char>               <char>
+1:         ridge 2026-12-18T14:33:40Z 2026-12-18T14:34:19Z
+2: ridge_reduced 2026-12-18T14:36:57Z 2026-12-18T14:37:32Z
+                                 normalized
+                                     <char>
+1: $PY -u $PC/code/models.py training ridge
+2: $PY -u $PC/code/models.py training ridge
+                       command files early_source_available same_location
+                        <char> <int>                 <lgcl>         <int>
+1:                 gene_timing     8                   TRUE             8
+2:               side_response     5                   TRUE             5
+3:    side_nonCG_analyze_pilot     4                  FALSE            NA
+4: side_nonCG_analyze_combined     4                  FALSE            NA
+5:                branch_train     4                   TRUE             4
+6:              k36scale_train     6                   TRUE             6
+7:            forecast_overlap     7                   TRUE             7
+8:                   k36_split     6                   TRUE             6
+9:                       ridge     4                   TRUE             0
+Key: <model>
+                     model   absent unchanged full_features    nf   full_q2
+                    <char>   <char>    <lgcl>         <int> <int>     <num>
+1:     all_minus_K27me1mut k27me1_m      TRUE           120   120 0.6971031
+2: all_minus_overall_combo k27me1_m     FALSE           120   111 0.6971031
+          q2 apparent_increment
+       <num>              <num>
+1: 0.6971031         0.00000000
+2: 0.6440859         0.05301722
+84 ridge specifications before, 82 after revision. Saved release targets in 29_protocol/tables 
+Tue Dec 29 01:04:11 UTC 2026
+status=0

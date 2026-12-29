@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_84_refit.py", line 66, in <module>
+    try:scope['main']()
+        ^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_recount/logs/refit_initial.py.source", line 165, in main
+    q=dif.query("variant=='original'").groupby(['rot','split','contrast']).mean(numeric_only=True)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+           ^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+                               ^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/groupby/grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'split'

@@ -1,0 +1,234 @@
+object	source	edition	line	text
+491e9bdac74c1a5f5c29deb81a15df7b04178ca1	investigations/gene_contacts/code/scale_bound_check.py	earlier	3	import time
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	earlier	7	from strength import interval
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	earlier	124	def collect_profile(z,w,chrom,chem,terms,info,summaries,libraries,limits,bounded):
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	current	123	def collect_profile(z,w,gene_ids,chem,terms,info,summaries,libraries,limits,bounded):
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	earlier	127	    z=dict(z,bins=int(ix.sum()),genes=int(len(np.unique(z.pop('gene')[ix]))))
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	current	126	    z=dict(z,bins=int(ix.sum()),genes=len(np.unique(gene_ids[ix])))
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	earlier	195	                z=dict(**labels,scale=level,statistic=stat,gene=data.gene.to_numpy())
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	earlier	196	                collect_profile(z,w,ch,y,terms,info,summary,libraries,limits,stat=='contrast' and level!='within_minus_between')
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	current	194	                z=dict(**labels,scale=level,statistic=stat)
+f7c9bc30f59e26ccf60e5ddb0416da9e816e82ed	investigations/gene_contacts/code/scale_change.py	current	195	                collect_profile(z,w,data.gene.to_numpy(),y,terms,info,summary,libraries,limits,stat=='contrast' and level!='within_minus_between')
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	2	"""""""Run the full 5 kb joint-bound validation with the HiGHS interior point solver."""""""
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	3	from time import perf_counter
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	4	from scipy.optimize import linprog
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	5	import scale_joint as solver
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	6	from inputs import save
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	7	
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	8	
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	9	def check_ipm(*a,**kw):
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	10	    assert kw.pop('method')=='highs'
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	11	    t=perf_counter()
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	12	    fit=linprog(*a,**kw,method='highs-ipm',options={'time_limit':100.})
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	13	    print('interior point',fit.message,fit.nit,perf_counter()-t,flush=True)
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	14	    return fit
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	15	
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	16	def new_table(x,name):
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	17	    save(x,name.replace('scale_joint','scale_ipm'))
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	current	2	"""""""Check the full data with the HiGHS interior point algorithm."""""""
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	current	3	from scale_joint import main
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	20	    solver.linprog=check_ipm
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	21	    solver.save=new_table
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	earlier	22	    solver.main()
+215f2bb27aef4b5c2a47dfa8b76193e2bbeb8c06	investigations/gene_contacts/code/scale_ipm.py	current	6	    main(method='highs-ipm',prefix='scale_ipm')
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	6	from scale_change import materials,profile,bound,summary_samples
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	6	from scale_change import materials,profile,bound
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	8	from strength import interval,student
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	8	from strength import interval
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	46	def solve(x,y,w,verify=False):
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	46	"def solve(x,y,w,verify=False,method=""highs""):"
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	63	                            bounds=(0.,1.),method='highs')
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	63	                            bounds=(0.,1.),method=method,options={'presolve':False})
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	65	                print(method,sign,'objective',res.fun*sign/1e6,'iterations',res.nit,flush=True)
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	82	def main():
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	83	"def main(method=""highs"",prefix=""scale_joint""):"
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	112	                                solution=solve(x,y,w,verify=verify)
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	113	                                solution=solve(x,y,w,verify=verify,method=method)
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	117	    save(table,'scale_joint.tsv.gz')
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	118	    save(table,prefix+'.tsv.gz')
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	earlier	130	    save(z,'scale_joint_range.tsv')
+30451b2ee968ade1b3d5e2b0a35d79b249b4f2c3	investigations/gene_contacts/code/scale_joint.py	current	131	    save(z,prefix+'_range.tsv')
+a8b408f8f956d31589897105d261bba50d625191	investigations/gene_contacts/code/scale_support.py	earlier	7	from inputs import TARGET,read,save,TRACK
+a8b408f8f956d31589897105d261bba50d625191	investigations/gene_contacts/code/scale_support.py	earlier	8	from strength import interval,student
+a8b408f8f956d31589897105d261bba50d625191	investigations/gene_contacts/code/scale_support.py	current	7	from inputs import TARGET,read,save
+a8b408f8f956d31589897105d261bba50d625191	investigations/gene_contacts/code/scale_support.py	current	8	from scipy.stats import t as student
+023ee7f5bc51d97de44fa01edc388adbba798459	reviews/opus_audit/align_filters/verify/code/macs2_depth_check.sh	earlier	7	# Usage: macs2_depth_check.sh TAG [SEED]   (no SEED = full BAM)
+023ee7f5bc51d97de44fa01edc388adbba798459	reviews/opus_audit/align_filters/verify/code/macs2_depth_check.sh	current	7	# Usage: macs2_depth_check.sh TAG [SEED [FRACTION_DIGITS]]   (no SEED = full BAM; FRACTION_DIGITS default 90 = 0.90)
+023ee7f5bc51d97de44fa01edc388adbba798459	reviews/opus_audit/align_filters/verify/code/macs2_depth_check.sh	earlier	13	tag=$1; seed=${2:-}
+023ee7f5bc51d97de44fa01edc388adbba798459	reviews/opus_audit/align_filters/verify/code/macs2_depth_check.sh	current	13	tag=$1; seed=${2:-}; frac=${3:-90}
+023ee7f5bc51d97de44fa01edc388adbba798459	reviews/opus_audit/align_filters/verify/code/macs2_depth_check.sh	earlier	17	  $SAM view -b -s ${seed}.90 -o $in $BAM
+023ee7f5bc51d97de44fa01edc388adbba798459	reviews/opus_audit/align_filters/verify/code/macs2_depth_check.sh	current	17	  $SAM view -b -s ${seed}.${frac} -o $in $BAM
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	47	"         problem=""Shown for H2AK119ub, H3K27ac and H3K27me3 (O1, 11:32) and consistent for MeCP2-GST (gains dominate, offset negative). offset_marks did not examine the direction of change at the strongest peaks for H2A.Z, H2A.Zub, H3K36me3 or the P12 sets, so 'each' over the nine-row table is not supported."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	48	"         source=""memory/hypotheses.md (O1 11:32 entry); "" + A + ""offset_marks/README.md (no such check)"","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	47	"         problem=""Shown for H2AK119ub, H3K27ac and H3K27me3 (O1, 11:32), and for MeCP2-GST, where the lab UP windows account for 39% and 57% of the offset in the two larger batches. offset_marks did not examine the direction of change at the strongest peaks for H2A.Z, H2A.Zub, H3K36me3 or the P12 sets, so 'each' over the nine-row table is not supported."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	48	"         source=""memory/hypotheses.md (O1 11:32 entry); "" + A + ""gst_scale/verify/README.md (UP-window share of the offset); "" + A + ""offset_marks/README.md (no such check)"","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	125	"    dict(id=""R32"", severity=""note"", file=R,"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	126	"         quote=""The 3v3 RING1B gain:loss balance flips under RLE (789/1,061 → 1,923/1,112)."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	127	"         problem=""The ring1b verifier: 'lost > gained' appears only under library-size factors with duplicates kept. With duplicates collapsed it flips under library-size factors too (542 up / 435 down) and under RLE (1,426 / 659)."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	128	"         source=A + ""ring1b_propagation/verify/README.md §4 (refit table; proposed correction 3)"","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	129	"         replacement=""The 3v3 RING1B loss excess appears only under library-size factors with duplicates kept (789/1,061); it flips under RLE (1,923/1,112) and after deduplication (542/435).""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	130	"    dict(id=""S36"", severity=""note"", file=S,"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	131	"         quote=""The 3v3 loss/gain balance flips under RLE (789/1,061 → 1,923/1,112)"","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	132	"         problem=""As R32: the loss excess needs both library-size factors and kept duplicates; deduplicated library-size calls are 542 up / 435 down."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	133	"         source=A + ""ring1b_propagation/verify/README.md §4"","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	134	"         replacement=""The 3v3 loss excess appears only under library-size factors with duplicates kept (789/1,061); it flips under RLE (1,923/1,112) and after deduplication (542/435)""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	135	"    dict(id=""R33"", severity=""note"", file=R,"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	136	"         quote=""so they are not established."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	137	"         problem=""Section C calls scaled ub-down (−0.24) 'borderline', as the ring1b verifier does; this row folds it into 'not established' with Hox."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	138	"         source=A + ""ring1b_propagation/verify/README.md §3 ('ub-down, scaled … borderline')"","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	139	"         replacement=""so the Hox loss is not established and the DiffBind-down loss is borderline.""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	176	"         quote=""per mutant −0.27 and −0.35 (similar in size to the leave-one-out control scatter −0.25, +0.33, −0.12) and −0.65 for mut3."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	177	"         problem=""The mutant values are means of three per-control contrasts; the control values are against pooled shares of the other two controls. Against pooled control shares the mutants give −0.30, −0.37 and −0.68. The conclusion is unchanged."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	191	"         quote=""averaged over the three controls per mutant −0.27 and −0.35 (similar in size to the leave-one-out control scatter −0.25, +0.33, −0.12)"","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	192	"         problem=""Since 22:29 the text says the mutant values are averaged over the three controls. The control values are each against the pooled shares of the other two controls, so the two sides use different references; against pooled control shares the mutants give −0.30, −0.37 and −0.68. The conclusion is unchanged."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	179	"         replacement=""per mutant −0.27 and −0.35 (means of the three per-control contrasts; −0.30 and −0.37 against pooled controls), similar in size to the leave-one-out control scatter (−0.25, +0.33, −0.12), and −0.65 for mut3.""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	194	"         replacement=""averaged over the three controls per mutant −0.27 and −0.35 (−0.30 and −0.37 against pooled controls), similar in size to the leave-one-out control scatter (−0.25, +0.33, −0.12, each against the other two controls pooled)""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	206	"         replacement=""- **Pending verifiers:** at 22:16 UTC only the align_filters verifier (register row AF: DiffBind summit counting counts each mate as a read, P12 H2AK119ub 2,838 calls vs about 2,042 with fragments) was still running; update this line when it reports.""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	221	"         replacement=""- **Pending verifiers:** at 22:16 UTC only the align_filters verifier (register row AF: DiffBind summit counting counts each mate as a read, P12 H2AK119ub 2,838 calls vs about 2,042 with fragments) was still running.""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	326	"         replacement=""The factor is genotype-systematic, not \""small\"" (\""less than 10%\"") and \""not compensating for a global shift\""""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	341	"         replacement=""The factor is genotype-systematic (about −0.28 for H2AK119ub), whereas the Methods call the factors \""small\"" (\""less than 10%\"") and say the scaling \""is not compensating for a global shift\""""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	344	"         problem=""The genotype verifier asks for 'low Cre-transgene signal' (the Cre markers are accessibility-weighted). ATAC_mut1's Atoh1 marker is 5.08 against controls 2.77–4.23 and mutants 11.2–14.9; snp_blocks puts its Cre reads at about 32% of the other mutants and its DNA as a mixture of animals."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	359	"         problem=""The genotype verifier asks for 'low Cre-transgene signal' (the Cre markers are accessibility-weighted). ATAC_mut1's Atoh1 marker is 5.08 against controls 2.77–4.23 and mutants 11.2–14.9; the snp_blocks verifier puts its Cre reads at about 32% of the other mutants and calls its DNA a mixture. Admixture and a germline deleted allele cannot be told apart without lab records."","
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	earlier	346	"         replacement=""with low Cre-transgene signal (about a third of the other mutants'), a diluted mutant whose DNA is a mixture of animals""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	361	"         replacement=""with low Cre-transgene signal (about a third of the other mutants'), a diluted mutant whose DNA is a mixture""),"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	412	    import json
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	413	"    with (OUT.parent / ""issues.json"").open(""w"", encoding=""utf-8"") as fh:"
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	414	        json.dump([{k: it[k] for k in FIELDS} for it in ISSUES], fh,
+e2545b11eae5e39e0793f1b9e5f00335b5c53788	reviews/opus_audit/final_factcheck/code/build_issues.py	current	415	                  ensure_ascii=False, indent=1)
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	10	Usage: python compare_calls.py PREFIX LIBTABLE LAB_RESULTS LAB_NORMCOUNTS|- OUT_PREFIX
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	10	Usage: python compare_calls.py PREFIX LIBTABLE LAB_RESULTS LAB_NORMCOUNTS|- OUT_PREFIX [SETTINGS REF [DESEQ_PREFIX]]
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	11	  SETTINGS comma list (default Q0,...,Q30D), REF the reference setting (default Q15),
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	12	  DESEQ_PREFIX where the *_deseq_<setting>.tsv.gz files are (default PREFIX)
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	20	"SET = [""Q0"", ""Q10"", ""Q15"", ""Q30"", ""Q0D"", ""Q15D"", ""Q30D""]"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	22	"SET = sys.argv[6].split("","") if len(sys.argv) > 6 else [""Q0"", ""Q10"", ""Q15"", ""Q30"", ""Q0D"", ""Q15D"", ""Q30D""]"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	23	"REF = sys.argv[7] if len(sys.argv) > 7 else ""Q15"""
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	24	DPREF = sys.argv[8] if len(sys.argv) > 8 else prefix
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	74	"    d = pd.read_csv(f""{prefix}_deseq_{s}.tsv.gz"", sep=""\t"").set_index(""site"").reindex(sites.site)"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	78	"    d = pd.read_csv(f""{DPREF}_deseq_{s}.tsv.gz"", sep=""\t"").set_index(""site"").reindex(sites.site)"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	76	"ref = res[""Q15""]"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	80	ref = res[REF]
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	85	"                 ""calls_shared_with_Q15"": int(both_ref.sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	86	"                 ""jaccard_vs_Q15"": both_ref.sum() / ((call != 0) | (ref_call != 0)).sum(),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	87	"                 ""sign_disagree_vs_Q15"": int((both_ref & (call != ref_call)).sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	89	"                 ""calls_shared_with_ref"": int(both_ref.sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	90	"                 ""jaccard_vs_ref"": both_ref.sum() / ((call != 0) | (ref_call != 0)).sum(),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	91	"                 ""sign_disagree_vs_ref"": int((both_ref & (call != ref_call)).sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	91	"                 ""lost_vs_Q15"": int(((ref_call != 0) & (call == 0)).sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	92	"                 ""gained_vs_Q15"": int(((ref_call == 0) & (call != 0)).sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	93	"                 ""spearman_lfc_vs_Q15"": spearmanr(d.log2FC, ref.log2FC, nan_policy=""omit"")[0],"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	95	"                 ""lost_vs_ref"": int(((ref_call != 0) & (call == 0)).sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	96	"                 ""gained_vs_ref"": int(((ref_call == 0) & (call != 0)).sum()),"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	97	"                 ""spearman_lfc_vs_ref"": spearmanr(d.log2FC, ref.log2FC, nan_policy=""omit"")[0],"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	earlier	95	"                 ""median_abs_lfc_change_vs_Q15"": float(np.nanmedian(np.abs(d.log2FC - ref.log2FC)))})"
+312c91262fcb42693c59a5b69d65f56a2f886f22	reviews/opus_audit/align_filters/code/compare_calls.py	current	99	"                 ""median_abs_lfc_change_vs_ref"": float(np.nanmedian(np.abs(d.log2FC - ref.log2FC)))})"
+8992232ba2c3c2313b638d700c320ea39d67f9db	reviews/opus_audit/align_filters/code/compare_recall.py	earlier	35	"    m = R / f""{lib}_{setting}.{tag}_peaks.narrowPeak"""
+8992232ba2c3c2313b638d700c320ea39d67f9db	reviews/opus_audit/align_filters/code/compare_recall.py	current	35	"    m = R / f""{lib}_{setting}.{tag}_peaks.{'broadPeak' if tag == 'macs2broad' else 'narrowPeak'}"""
+8992232ba2c3c2313b638d700c320ea39d67f9db	reviews/opus_audit/align_filters/code/compare_recall.py	earlier	61	"    for lib, tag in [(l, ""macs2"") for l in LAB] + [(l, ""macs2q0.1"") for l in LAB if l.startswith(""MeCP2"")]:"
+8992232ba2c3c2313b638d700c320ea39d67f9db	reviews/opus_audit/align_filters/code/compare_recall.py	current	61	"    for lib, tag in [(l, ""macs2"") for l in LAB] + [(l, ""macs2q0.1"") for l in LAB if l.startswith(""MeCP2"")] + [(l, ""macs2broad"") for l in LAB if l.startswith(""MeCP2"")]:"
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	earlier	3	# (MACS2_Q default 0.01; 0.1 matches the lab MeCP2-GST files, whose minimum -log10 q is 1.01)
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	3	# (MACS2_Q default 0.01; 'broad' runs --broad --broad-cutoff 0.1 as in the lab's macs2.broad branch:
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	4	#  the lab MeCP2-GST peak files have 9 columns, i.e. broadPeak, with minimum -log10 q 1.01)
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	earlier	41	"  TAG=macs2; [ ""$MQ"" != ""0.01"" ] && TAG=macs2q$MQ"
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	earlier	42	  /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t $P.bedpe -f BEDPE -g mm -q $MQ --keep-dup all -n ${LIB}_${SET}.$TAG --outdir $OUT 2> $P.$TAG.log
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	earlier	43	"  echo ""peaks $(wc -l < $OUT/${LIB}_${SET}.${TAG}_peaks.narrowPeak)"""
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	42	"  if [ ""$MQ"" = ""broad"" ]; then"
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	43	    TAG=macs2broad
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	44	    /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t $P.bedpe -f BEDPE -g mm --broad --broad-cutoff 0.1 --keep-dup all -n ${LIB}_${SET}.$TAG --outdir $OUT 2> $P.$TAG.log
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	45	"    echo ""peaks $(wc -l < $OUT/${LIB}_${SET}.${TAG}_peaks.broadPeak)"""
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	46	  else
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	47	"    TAG=macs2; [ ""$MQ"" != ""0.01"" ] && TAG=macs2q$MQ"
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	48	    /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t $P.bedpe -f BEDPE -g mm -q $MQ --keep-dup all -n ${LIB}_${SET}.$TAG --outdir $OUT 2> $P.$TAG.log
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	49	"    echo ""peaks $(wc -l < $OUT/${LIB}_${SET}.${TAG}_peaks.narrowPeak)"""
+44b8e2eb04a6d2c2eca602e802d3580d1e4b6df8	reviews/opus_audit/align_filters/code/peak_recall.sh	current	50	  fi
+ea438c481ab49848c2e1f3d2bc9deee96929d752	reviews/opus_audit/align_filters/code/summarize_megabase.py	earlier	142	        v = []
+ea438c481ab49848c2e1f3d2bc9deee96929d752	reviews/opus_audit/align_filters/code/summarize_megabase.py	current	142	        v, per = [], {}
+ea438c481ab49848c2e1f3d2bc9deee96929d752	reviews/opus_audit/align_filters/code/summarize_megabase.py	earlier	148	"        blk.append({""setting"": s, ""chr8_30_43_readable_log2_mut_ctrl_mean"": np.mean(v), ""min"": np.min(v), ""max"": np.max(v), ""n_pairs"": len(v)})"
+ea438c481ab49848c2e1f3d2bc9deee96929d752	reviews/opus_audit/align_filters/code/summarize_megabase.py	current	148	"            per[f""pair_{pair}""] = v[-1]"
+ea438c481ab49848c2e1f3d2bc9deee96929d752	reviews/opus_audit/align_filters/code/summarize_megabase.py	current	149	"        blk.append({""setting"": s, ""chr8_30_43_readable_log2_mut_ctrl_mean"": np.mean(v), ""min"": np.min(v), ""max"": np.max(v), ""n_pairs"": len(v), **per})"
+d2e36858f78a8f966929850d35c03405f08f5e88	reviews/opus_audit/hic_outside_note/verify/code/run_v2_p13.sh	earlier	2	# verify/code/run_v2_p13.sh: P13 recomputes with the memory-lean v2 (first attempt killed at 13.7 GB)
+d2e36858f78a8f966929850d35c03405f08f5e88	reviews/opus_audit/hic_outside_note/verify/code/run_v2_p13.sh	current	2	# verify/code/run_v2_p13.sh: P13 recomputes, memory-lean v2, 'fast' = bounds [0.5,2] and K=0 only
+d2e36858f78a8f966929850d35c03405f08f5e88	reviews/opus_audit/hic_outside_note/verify/code/run_v2_p13.sh	current	3	# (attempt 1 killed at 13.7 GB; attempt 2 failed on a misplaced 'del' after the bounds loop, fixed)
+d2e36858f78a8f966929850d35c03405f08f5e88	reviews/opus_audit/hic_outside_note/verify/code/run_v2_p13.sh	earlier	8	"  echo ""$(date -u) exit $? P13 $c"" >> logs/v2_rest.cmd"
+d2e36858f78a8f966929850d35c03405f08f5e88	reviews/opus_audit/hic_outside_note/verify/code/run_v2_p13.sh	current	9	  rc=$?
+d2e36858f78a8f966929850d35c03405f08f5e88	reviews/opus_audit/hic_outside_note/verify/code/run_v2_p13.sh	current	10	"  echo ""$(date -u) exit $rc P13 $c"" >> logs/v2_rest.cmd"
+aada8952c50475bea024238b2b46dcfe170a94bb	reviews/opus_audit/hic_outside_note/verify/code/v2_fithic_from_cooler.py	earlier	113	for lo_, hi_ in [(0.5, 2.0), (0.1, 10.0)]:
+aada8952c50475bea024238b2b46dcfe170a94bb	reviews/opus_audit/hic_outside_note/verify/code/v2_fithic_from_cooler.py	current	113	for lo_, hi_ in ([(0.5, 2.0)] if (len(sys.argv) > 4 and sys.argv[4] == 'fast') else [(0.5, 2.0), (0.1, 10.0)]):  # 'fast': [0.5,2] only
+aada8952c50475bea024238b2b46dcfe170a94bb	reviews/opus_audit/hic_outside_note/verify/code/v2_fithic_from_cooler.py	earlier	137	del p, prod, ok
+2bafaee45fd1d04f17e2f7226a2bb02c70061231	paper/record.py	earlier	90	"                ""reference/loops/diffhic_3x3_loops_adult_annotated.tsv"","
+2bafaee45fd1d04f17e2f7226a2bb02c70061231	paper/record.py	earlier	91	"                ""reference/loops/diffhic_3x3_loops_P13_annotated.tsv""]"
+2bafaee45fd1d04f17e2f7226a2bb02c70061231	paper/record.py	current	90	"                ""reference/loops/edger_3x3_loops_adult_annotated.tsv"","
+2bafaee45fd1d04f17e2f7226a2bb02c70061231	paper/record.py	current	91	"                ""reference/loops/edger_3x3_loops_P13_annotated.tsv""]"
+5016d742ca2fd0873fae633e5ad4cdff50e2f71b	investigations/contacts/code/loops.R	earlier	11	"base <- file.path(lab, ""hic/cool/diffhic_troubleshoot/results"")"
+5016d742ca2fd0873fae633e5ad4cdff50e2f71b	investigations/contacts/code/loops.R	current	11	"base <- file.path(Sys.getenv(""DIFFHIC_DATA"", file.path(lab, ""hic/cool/diffhic/diffhic_troubleshoot"")), ""results"")"
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	earlier	76	    assert (check.direction.eq('up')==(check.Fold<0)).all()
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	76	    assert check.direction.isin(['up','down']).all() and check.Fold.ne(0).all()
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	77	    bins['source_direction']=bins.merge(
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	78	        orig[['chrom','start','end','timepoint','direction']],
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	79	        on=['chrom','start','end','timepoint'],how='left',validate='one_to_one')['direction'].to_numpy()
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	earlier	91	    d['source_direction']=np.where(d.Fold>0,'down','up')
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	94	    # The original export reversed every label. The revised export corrected every label.
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	95	    # Reject partial mismatches. Never derive the source label from the reconstructed sign.
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	96	    agrees=d.source_direction.eq('up').eq(d.Fold.gt(0))
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	97	    assert agrees.all() or (~agrees).all(), 'Inconsistent labeling of Figure 4G'
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	98	    revised=bool(agrees.all())
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	99	    print('4G source labels', 'corrected' if revised else 'historical, reversed')
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	earlier	108	    shutil.copy2(paths[4],src/'panel_G_original.pdf')
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	116	    shutil.copy2(paths[4],src/('panel_G_revised.pdf' if revised else 'panel_G_original.pdf'))
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	earlier	119	    (src/'panel_G_excerpts.txt').write_text('\n'.join(lines)+'\n')
+566ec2f24991b86157337e3d70a1ff36eaa254ba	investigations/contacts/code/panel_direction.py	current	127	    (src/('panel_G_revised_excerpts.txt' if revised else 'panel_G_excerpts.txt')).write_text('\n'.join(lines)+'\n')
+6faabf21bc4c23a8c46a534fab8785c00b256206	investigations/contacts/code/raw_maps.py	earlier	150	    d=COOL/'diffhic_troubleshoot'
+6faabf21bc4c23a8c46a534fab8785c00b256206	investigations/contacts/code/raw_maps.py	current	150	    d=Path(os.environ.get('DIFFHIC_DATA', COOL/'diffhic/diffhic_troubleshoot'))
+a8d8e7b5a1534324c815bf7192faf6bff6a857a0	investigations/nuclear/panels.py	earlier	7	LABDOMAIN=L/'hic/cool/megaenhancer_report/results'
+a8d8e7b5a1534324c815bf7192faf6bff6a857a0	investigations/nuclear/panels.py	current	7	# The lab reorganized the shared tree after the original analysis. Keep
+a8d8e7b5a1534324c815bf7192faf6bff6a857a0	investigations/nuclear/panels.py	current	8	# the original 171 regions pinned even when the project is relocated.
+a8d8e7b5a1534324c815bf7192faf6bff6a857a0	investigations/nuclear/panels.py	current	9	LABDOMAIN=Path(os.environ.get('MEGAENHANCER_RESULTS',L/'hic/cool/exploratory/megaenhancer_report/results'))
+a8d8e7b5a1534324c815bf7192faf6bff6a857a0	investigations/nuclear/panels.py	current	10	EXPECTED_MEGA='1873006e84619973b75b618b5e0b9706a977a1fc22cdbf1c05215c8a33272b31'
+a8d8e7b5a1534324c815bf7192faf6bff6a857a0	investigations/nuclear/panels.py	current	183	    assert INPUTS[str(bedfile)]==EXPECTED_MEGA
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	earlier	55	        for i in range(4):
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	earlier	56	            x=subprocess.run(['curl','--fail','--location','--silent','--show-error','--retry','4',
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	earlier	57	                   '--connect-timeout','20','--speed-limit','4000','--speed-time','100','--continue-at','-',
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	earlier	58	                   '--output',fq,url])
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	earlier	59	            note('transfer status',key,i,x.returncode)
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	earlier	60	            if x.returncode==0:break
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	earlier	61	            if x.returncode!=18 or i==3:x.check_returncode()
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	55	        # Automatic curl retries can report success on a partially resumed file.
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	56	        # Request explicit byte intervals and check progress and the server's range.
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	57	        size=int(q.fastq_bytes)
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	58	        failures=0
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	59	        with requests.Session() as client:
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	60	            while True:
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	61	                old=fq.stat().st_size if fq.exists() else 0
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	62	                assert old<=size
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	63	                if old==size:break
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	64	                end=min(size,old+64*1024*1024)-1
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	65	                try:
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	66	                    headers={'Range':f'bytes={old}-{end}', 'Accept-Encoding':'identity'}
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	67	                    with client.get(url,headers=headers,timeout=(30,90),stream=True) as response:
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	68	                        response.raise_for_status()
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	69	                        assert response.status_code==206
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	70	                        assert response.headers['Content-Range']==f'bytes {old}-{end}/{size}'
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	71	                        assert int(response.headers['Content-Length'])==end-old+1
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	72	                        with fq.open('ab') as stream:
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	73	                            for piece in response.iter_content(256*1024):
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	74	                                if piece:stream.write(piece)
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	75	                    assert fq.stat().st_size==end+1
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	76	                    failures=0
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	77	                    note('complete interval',key,old,end,size)
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	78	                except requests.RequestException as err:
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	79	                    failures+=1
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	80	                    note('transfer interrupted',key,failures,str(err)[:360])
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	81	                    if failures>=7:raise
+b21b67b21793939decd356ddb87836fa2855b28d	investigations/nuclear/single.py	current	82	                    time.sleep(min(30,2**failures))
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	earlier	50	    pending=dest.with_name(dest.stem+'.unverified.cool')
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	50	    pending=TEMP/(dest.stem+'.unverified.cool')
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	earlier	59	        assert 'divisive_weights' in w.attrs
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	59	        assert 'divisive_weights' in w.attrs and w.attrs['converged']
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	71	    p.add_argument('--samples',nargs='+',choices=SAMP)
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	73	    assert not (args.pilot and args.samples)
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	earlier	73	    rows=[get_one(age,s) for s in (['ctrl_M1'] if args.pilot else SAMP) for age in ['adult','P13']]
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	earlier	74	    write(pd.DataFrame(rows),TAB/('lab25_pilot.tsv' if args.pilot else 'lab25.tsv'))
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	75	    names=['ctrl_M1'] if args.pilot else (SAMP if not args.samples else args.samples)
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	76	    rows=[get_one(age,s) for s in names for age in ['adult','P13']]
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	77	    if args.samples:base='lab25_'+'-'.join(args.samples)
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	78	    else:base='lab25_pilot' if args.pilot else 'lab25'
+c58d1c286024b86b1a8a93aafd4b202059c06cfe	investigations/nuclear/lab25.py	current	79	    write(pd.DataFrame(rows),TAB/(base+'.tsv'))

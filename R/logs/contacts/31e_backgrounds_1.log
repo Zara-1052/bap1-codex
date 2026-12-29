@@ -1,0 +1,117 @@
+Sat Dec 26 10:11:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 31_panels/historical/section_31e_backgrounds.R
+9b5d42136490c9d0a49def6d54a90887893b3470dc25cee0b86c1c4c45693be4  31_panels/historical/section_31e_backgrounds.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Pooled autosomal intervals: 76172 total base pairs: 181479731 
+    chrom    start      end
+   <char>    <int>    <int>
+1:   chr1  4857009  4859101
+2:   chr1  6526119  6528107
+3:   chr1  6656743  6659341
+4:   chr1  6768168  6770829
+5:   chr1  9697816  9698485
+6:   chr1 14180950 14182509
+              query regions universe exact overlap distinct_parents pairs
+             <char>   <int>    <int> <int>   <int>            <int> <int>
+ 1:        K27ac_up    4994    25552  4954    4993             4997  5005
+ 2:      K27ac_down    6586    25552  6541    6586             6589  6595
+ 3:       K27me3_up    2270    18352  2256    2269             2270  2273
+ 4:     K27me3_down    4747    18352  4706    4746             4747  4755
+ 5:       K119ub_up   16412    39161  5453   14677            14690 14809
+ 6:     K119ub_down    5002    39161   537    4289             4245  4359
+ 7:         ATAC_up    9037    46987  2881    6475             6414  6477
+ 8:       ATAC_down    4070    46987   601    2622             2616  2626
+ 9:          DEG_up     729    14576   729     729              845   870
+10:        DEG_down    1169    14576  1169    1169             1306  1404
+11:        loops_up    5152    19327  2944    5149             4988  5149
+12:      loops_down    3762    19327  1702    3761             3609  3761
+13: loops_invariant   17853    19327 14935   17850            17280 17850
+    in_pool
+      <int>
+ 1:    4965
+ 2:    6554
+ 3:    2266
+ 4:    4719
+ 5:    9886
+ 6:    3419
+ 7:    7606
+ 8:    2946
+ 9:       8
+10:      33
+11:      38
+12:      32
+13:     100
+    panel  QuerySet     TargetSet n_query n_universe n_target_in_universe
+   <char>    <char>        <char>   <int>      <int>                <int>
+1:     1C K119ub_up        TAD_up   16412      39161                 8178
+2:     1C K119ub_up      TAD_down   16412      39161                 2058
+3:     1C K119ub_up TAD_invariant   16412      39161                22390
+4:     1C K119ub_up        A_cmpt   16412      39161                24669
+5:     1C K119ub_up        B_cmpt   16412      39161                 7525
+6:     1C K119ub_up        PC1_up   16412      39161                13112
+7:     1C K119ub_up      PC1_down   16412      39161                 8668
+   observed   expected      log2FE     log2OR          z       p_perm
+      <int>      <num>       <num>      <num>      <num>        <num>
+1:     3269  3427.3215 -0.06823214 -0.1456995  -3.990236 7.699992e-05
+2:     1448   862.4881  0.74748517  1.8115750  26.885821 9.999990e-07
+3:     9735  9383.4345  0.05306490  0.2177520   7.274189 9.999990e-07
+4:    10959 10338.5416  0.08408347  0.4059613  13.147098 9.999990e-07
+5:     3293  3153.6554  0.06237748  0.1352881   3.623952 2.949997e-04
+6:     5010  5495.1136 -0.13333870 -0.3321083 -10.523528 9.999990e-07
+7:     4847  3632.6758  0.41605948  1.0538343  29.931724 9.999990e-07
+    null_mean direction       exact_p         padj     exact_adj
+        <num>    <char>         <num>        <num>         <num>
+1:  3427.3519  depleted  6.811546e-05 1.077999e-04  9.536164e-05
+2:   862.4946  enriched 8.082558e-158 1.555554e-06 5.657791e-157
+3:  9383.4289  enriched  3.563105e-13 1.555554e-06  7.126210e-13
+4: 10338.5311  enriched  1.098528e-39 1.555554e-06  5.126462e-39
+5:  3153.6381  enriched  3.130034e-04 3.441663e-04  3.651706e-04
+6:  5495.1525  depleted  5.523196e-26 1.555554e-06  1.933119e-25
+7:  3632.6960  enriched 7.869969e-195 1.555554e-06 1.101796e-193
+Saved old units and partial correction in 31_panels/historical 
+	Command being timed: "Rscript 31_panels/historical/section_31e_backgrounds.R"
+	User time (seconds): 27.94
+	System time (seconds): 0.39
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 476844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4
+	Minor (reclaiming a frame) page faults: 160738
+	Voluntary context switches: 36
+	Involuntary context switches: 51
+	Swaps: 0
+	File system inputs: 256
+	File system outputs: 103448
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 10:12:16 UTC 2026

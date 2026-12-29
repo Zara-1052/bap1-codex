@@ -1,0 +1,97 @@
+Tue Dec 29 03:11:20 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_contact_discussion/section_97d05_distant_contacts.R
+685cf749897f8002ad210bd59f9148fff61bd8fdc37380e4450172c2361e7f11  97_contact_discussion/section_97d05_distant_contacts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom     start       end adult_me3_ctrl_all_1 adult_me3_ctrl_all_2
+   <char>     <int>     <int>                <num>                <num>
+1:   chr2 118700000 118725000             11.53734             13.43870
+2:  chr13  72700000  72725000             16.93382             13.45222
+3:  chr18   4750000   4775000             15.32660             15.66558
+   adult_me3_ctrl_all_3 adult_me3_ctrl_all_4 percentile eligible_bins
+                  <num>                <num>      <num>         <int>
+1:             16.01882             16.71872  0.4994541         86094
+2:             13.64262             12.73266  0.4982926         86094
+3:             13.51278             12.48962  0.4971310         86094
+430 selected among 86094 eligible windows
+        band     N
+      <char> <int>
+1:      long  4822
+2:     trans 86751
+3: too close   174
+4:    middle   210
+5:     short   278
+          sample   band  chr_a  chr_b   scheme  panel  observed  uniform
+          <char> <char> <char> <char>   <char> <char>     <num>    <num>
+1: adult_ctrl_M1  trans  chr10  chr11 balanced    hub  8.997287 5.916986
+2: adult_ctrl_M1  trans  chr10  chr12 balanced    hub 14.345520 8.735629
+3: adult_ctrl_M1  trans  chr10  chr13 balanced    hub 24.636287 9.205768
+   conditional n_pairs universe_observed universe_n_pairs
+         <num>   <int>             <num>            <int>
+1:    4.791251     522          231047.1         20383109
+2:    7.518654     754          217235.3         18750271
+3:    8.920161     812          225915.5         19927009
+    control   mutant       pct    pct_lo   pct_hi two_sided_fraction separated
+      <num>    <num>     <num>     <num>    <num>              <num>    <lgcl>
+1: 4.350568 3.362487 -22.71154 -39.00542 -2.06496                0.1      TRUE
+   controls mutants
+      <int>   <int>
+1:        3       3
+   comparison   band  control   mutant       pct    pct_lo     pct_hi
+       <char> <char>    <num>    <num>     <num>     <num>      <num>
+1:      adult   long 2.399439 1.829608 -23.74848 -30.47281 -16.373809
+2:      adult  trans 2.568002 1.924178 -25.07101 -33.07764 -16.106457
+3:        P13   long 5.233320 4.153035 -20.64244 -33.02465  -5.971025
+4:        P13  trans 4.350568 3.362487 -22.71154 -39.00542  -2.064960
+   two_sided_fraction separated controls mutants
+                <num>    <lgcl>    <int>   <int>
+1:                0.1      TRUE        3       3
+2:                0.1      TRUE        3       3
+3:                0.1      TRUE        3       3
+4:                0.1      TRUE        3       3
+Saved the window screen, all pair opportunities and library comparisons in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d05_distant_contacts.R"
+	User time (seconds): 1.31
+	System time (seconds): 0.13
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 164732
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 51384
+	Voluntary context switches: 53
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 14544
+	File system outputs: 20712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:11:22 UTC 2026

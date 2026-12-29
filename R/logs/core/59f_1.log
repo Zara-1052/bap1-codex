@@ -1,0 +1,105 @@
+Sun Dec 27 13:06:10 UTC 2026
+Rscript 59_masking/section_59f_landmark_contrasts.R
+4b2198af3ab8a626026701c8bed27c629a548db73233e7bd793b8233a1f01201  59_masking/section_59f_landmark_contrasts.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        Late        Early      Ub_gain      Ub_loss      Ub_both   Ub_both_Ac 
+        5524         4986        15567         4864          484          100 
+Ub_both_noAc 
+         384 
+                  11    12    21    22
+Late            5524  5524  5524  5524
+Early           4986  4986  4986  4986
+Ub_gain        15567 15567 15567 15567
+Ub_loss         4864  4864  4864  4864
+Ub_both          484   484   484   484
+Ub_both_Ac       100   100   100   100
+Ub_both_noAc     384   384   384   384
+R_gain           144   143   145   144
+R_gain_distal    100   100    97    97
+R_below          557   534   551   533
+R_below_distal   317   298   312   297
+          run            label collection reference condition screen group    n
+1 SRR37101561 H3K27acLateCtrl2 2024-08-12       lab   control     11  Late 5524
+2 SRR37101561 H3K27acLateCtrl2 2024-08-12       lab   control     11 Early 4986
+  method library center  flank     signal    local
+1 unique 7936570 207668 255998  2.2439062 1.281667
+2 unique 7936570  24094  41270 -0.7157965 0.807101
+  means    max_error
+1    96 5.684342e-14
+# A tibble: 10 × 6
+   reference group                           method     n signal    local
+   <chr>     <chr>                           <chr>  <int>  <dbl>    <dbl>
+ 1 full      Late_vs_Early                   unique     2 -0.470 -0.190  
+ 2 full      R_gain_distal_vs_R_below_distal unique     2  0.673  0.0262 
+ 3 full      R_gain_vs_R_below               unique     2  0.375  0.0741 
+ 4 full      Ub_both_Ac_vs_Ub_both_noAc      unique     2 -1.81  -0.0477 
+ 5 full      Ub_gain_vs_Ub_loss              unique     2 -0.937  0.0946 
+ 6 lab       Late_vs_Early                   unique     2 -0.446 -0.196  
+ 7 lab       R_gain_distal_vs_R_below_distal unique     2  0.684  0.00367
+ 8 lab       R_gain_vs_R_below               unique     2  0.391  0.0803 
+ 9 lab       Ub_both_Ac_vs_Ub_both_noAc      unique     2 -1.81  -0.0641 
+10 lab       Ub_gain_vs_Ub_loss              unique     2 -0.925  0.0697 
+ac_2 192 landmark effects in 59_masking/tables 
+# A tibble: 10 × 6
+   reference group                           method     n signal   local
+   <chr>     <chr>                           <chr>  <int>  <dbl>   <dbl>
+ 1 full      Late_vs_Early                   unique     3 0.0784 -0.0874
+ 2 full      R_gain_distal_vs_R_below_distal unique     3 0.238   0.122 
+ 3 full      R_gain_vs_R_below               unique     3 0.305   0.0883
+ 4 full      Ub_both_Ac_vs_Ub_both_noAc      unique     3 0.416  -0.192 
+ 5 full      Ub_gain_vs_Ub_loss              unique     3 1.26   -0.0377
+ 6 lab       Late_vs_Early                   unique     3 0.0559 -0.0787
+ 7 lab       R_gain_distal_vs_R_below_distal unique     3 0.238   0.106 
+ 8 lab       R_gain_vs_R_below               unique     3 0.301   0.0731
+ 9 lab       Ub_both_Ac_vs_Ub_both_noAc      unique     3 0.405  -0.158 
+10 lab       Ub_gain_vs_Ub_loss              unique     3 1.27   -0.0362
+ub_3 192 landmark effects in 59_masking/tables 
+# A tibble: 5 × 6
+  reference group                           method     n signal   local
+  <chr>     <chr>                           <chr>  <int>  <dbl>   <dbl>
+1 lab       Late_vs_Early                   unique     6 0.0626 -0.0780
+2 lab       R_gain_distal_vs_R_below_distal unique     6 0.233   0.116 
+3 lab       R_gain_vs_R_below               unique     6 0.280   0.0711
+4 lab       Ub_both_Ac_vs_Ub_both_noAc      unique     6 0.433  -0.118 
+5 lab       Ub_gain_vs_Ub_loss              unique     6 1.19   -0.0273
+ub_6 96 landmark effects in 59_masking/tables 
+# A tibble: 10 × 6
+   reference group                           method     n signal  local
+   <chr>     <chr>                           <chr>  <int>  <dbl>  <dbl>
+ 1 full      Late_vs_Early                   unique     2 2.11    0.170
+ 2 full      R_gain_distal_vs_R_below_distal unique     2 0.490   0.686
+ 3 full      R_gain_vs_R_below               unique     2 0.0275  0.126
+ 4 full      Ub_both_Ac_vs_Ub_both_noAc      unique     2 1.02   -0.141
+ 5 full      Ub_gain_vs_Ub_loss              unique     2 0.908  -0.200
+ 6 lab       Late_vs_Early                   unique     2 2.15    0.163
+ 7 lab       R_gain_distal_vs_R_below_distal unique     2 0.506   0.719
+ 8 lab       R_gain_vs_R_below               unique     2 0.0300  0.202
+ 9 lab       Ub_both_Ac_vs_Ub_both_noAc      unique     2 0.999  -0.115
+10 lab       Ub_gain_vs_Ub_loss              unique     2 0.928  -0.240
+normal 192 landmark effects in 59_masking/tables 
+	Command being timed: "Rscript 59_masking/section_59f_landmark_contrasts.R"
+	User time (seconds): 9.08
+	System time (seconds): 0.45
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 651728
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 180517
+	Voluntary context switches: 33
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 368
+	File system outputs: 4520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 13:06:19 UTC 2026

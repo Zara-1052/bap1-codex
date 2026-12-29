@@ -1,0 +1,62 @@
+Tue Dec 29 03:03:33 UTC 2026
+ Rscript 97_explanations/section_97ex01_tissue_and_strands.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   tag condition sex batch pair             evoC      EM
+1 3139      ctrl   M     1   M1 evoC-Bap1-ctrl-M ctrl_M1
+2 3147      ctrl   M     1   M1 evoC-Bap1-ctrl-M ctrl_M1
+3 3387      ctrl   M     1   M1 evoC-Bap1-ctrl-M ctrl_M1
+4 3386       mut   M     1   M1  evoC-Bap1-mut-M  mut_M1
+5 3391       mut   M     1   M1  evoC-Bap1-mut-M  mut_M1
+6 3392       mut   M     1   M1  evoC-Bap1-mut-M  mut_M1
+                                               library     pilot
+1 260629_Emseq_LV_index_E1_Bap1_Math1_adult_ctrl_M1_S1 ctrl_3139
+2 260629_Emseq_LV_index_E1_Bap1_Math1_adult_ctrl_M1_S1      <NA>
+3 260629_Emseq_LV_index_E1_Bap1_Math1_adult_ctrl_M1_S1      <NA>
+4  260629_Emseq_LV_index_F1_Bap1_Math1_adult_mut_M1_S2      <NA>
+5  260629_Emseq_LV_index_F1_Bap1_Math1_adult_mut_M1_S2  mut_3391
+6  260629_Emseq_LV_index_F1_Bap1_Math1_adult_mut_M1_S2      <NA>
+, , genotype = Bap1-ff
+
+       condition
+stage   control mutant
+  adult       4      0
+  P12         4      0
+
+, , genotype = Bap1-ff-cre
+
+       condition
+stage   control mutant
+  adult       0      4
+  P12         0      4
+
+                        has_marker_measurement
+assay                    FALSE TRUE
+  deep_EMseq_CH_features     4    0
+  evoC_CG                    0    8
+  HiC                        0    6
+  nuclear_RNA                5    7
+  pilot_EM_CH_sites          2    0
+  pilot_WGBS_CG              2    0
+        assay stage         library
+1 nuclear_RNA adult RNAseqLateCtrl6
+                                           cre_marker intact flag       call
+1 P1 cre reads (both mates) 40, distinct sequences 28   TRUE TRUE consistent
+  has_marker_measurement
+1                   TRUE
+24 distinct adult donors, 8 pools and 4 pilot tags
+  chrom    base
+1  chr1 3021077
+       num_mc num_hmc num_modc num_c num_total
+plus       10       0       10     0        10
+minus       8       0        8     1         9
+merged     18       0       18     1        19
+16913600 count cells. Summing cannot detect a strand swap.
+       field
+rule     H  M  T untyped
+  all1  32 32 32      32
+  all3  32 32 32      32
+  each1 32 32 32      32
+384 paired estimates, including repeated use of each pool. Saved tables in 97_explanations/tables 
+Tue Dec 29 03:03:37 UTC 2026

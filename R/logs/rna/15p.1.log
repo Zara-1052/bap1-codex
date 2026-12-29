@@ -1,0 +1,46 @@
+Tue Dec 29 04:46:40 UTC 2026
+Rscript 15_cell_identity/historical/section_15p_unassigned_reference.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+             stage     donor group sample n_nuclei n_counts unassigned earlier
+1               P0 061217 F3   nan    s18       73    76664       TRUE   FALSE
+2               P0 061217 M2   nan    s40       76    72813       TRUE   FALSE
+3              P14 200515 F5   nan    s59       72   103244       TRUE   FALSE
+4              P14 200515 M6   nan    s75       94   101046       TRUE   FALSE
+5               P4 080618 F4   nan    s91       68    58688       TRUE   FALSE
+6               P4 080618 M2   nan   s112      121   118570       TRUE   FALSE
+7               P4 080618 M3   nan   s128       79    63403       TRUE   FALSE
+8               P7 060218 F1   nan   s147       37    30634       TRUE   FALSE
+9               P7 060218 M2   nan   s168       53    51026       TRUE   FALSE
+10 adult (9 weeks) 150119 F1   nan   s180       67    68704       TRUE   FALSE
+11 adult (9 weeks) 260319 M2   nan   s192       90   434773       TRUE   FALSE
+   corrected
+1       TRUE
+2       TRUE
+3       TRUE
+4       TRUE
+5       TRUE
+6       TRUE
+7       TRUE
+8       TRUE
+9       TRUE
+10      TRUE
+11      TRUE
+830 unassigned nuclei and 1179565 UMIs in the corrected totals
+            stage                gid symbol earlier corrected unassigned
+1              P0 ENSMUSG00000032446  Eomes     401       409          8
+2             P14 ENSMUSG00000032446  Eomes     143       146          3
+3              P4 ENSMUSG00000032446  Eomes      47        48          1
+4              P7 ENSMUSG00000032446  Eomes      70        71          1
+5 adult (9 weeks) ENSMUSG00000032446  Eomes     110       114          4
+  granule ubc ubc_percent_earlier ubc_percent_corrected
+1     131 190           47.381546             46.454768
+2     128   4            2.797203              2.739726
+3      35   9           19.148936             18.750000
+4      48  11           15.714286             15.492958
+5      85  23           20.909091             20.175439
+Error in data.frame(counts[c("gid", "symbol")], gene = bulk$gene[j], expressed = !is.na(j) &  : 
+  arguments imply differing number of rows: 20287, 48208
+In addition: Warning message:
+In !is.na(j) & bulk$eligible :
+  longer object length is not a multiple of shorter object length
+Execution halted

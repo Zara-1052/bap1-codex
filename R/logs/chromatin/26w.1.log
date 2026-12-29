@@ -1,0 +1,49 @@
+Sat Dec 26 15:55:10 UTC 2026
+Rscript 26_igg/section_26w_stack_sensitivity.R
+         setting    rule    kc    kf    ratio        lo       hi            p
+          <char>  <char> <num> <num>    <num>     <num>    <num>        <num>
+1:          IgG1    runs     7    21 1.902490 0.6832154 4.645569 8.649579e-04
+2:          IgG1 sum_max    16    51 1.790579 0.9530367 3.191438 1.017740e-06
+3:          IgG1  int300     9    34 1.510801 0.6372733 3.216375 6.710438e-04
+4:          IgG2    runs     5    24 1.189056 0.3543503 3.179176 2.391144e-02
+5:          IgG2 sum_max    22    56 2.242221 1.3036299 3.731532 3.407737e-10
+6:          IgG2  int300    15    34 2.518002 1.2743109 4.748691 6.384121e-08
+7: IgG2_no_stack    runs     4    24 1.141156 0.2877835 3.321571 4.508116e-02
+8: IgG2_no_stack sum_max    13    56 1.589468 0.7973973 2.942853 2.522187e-05
+9: IgG2_no_stack  int300    10    34 2.013806 0.8873863 4.168846 3.988813e-05
+   boundary    rule    ratio        lo       hi
+     <char>  <char>    <num>     <num>    <num>
+1: verifier    runs 1.600000 0.4371363 6.393182
+2: original    runs 1.600000 0.4371363 6.393182
+3: verifier sum_max 0.798574 0.3920362 1.591820
+4: original sum_max 0.798574 0.3920362 1.591820
+5: verifier  int300 0.600000 0.2315164 1.463440
+6: original  int300 0.600000 0.2315164 1.463440
+Key: <assay, boundary>
+           assay boundary relative_both_signs relative_positive_tlen
+          <char>   <char>               <num>                  <num>
+1: P12_H2AK119ub original           0.1438277              0.2312500
+2: P12_H2AK119ub verifier           0.1438277              0.2312500
+3:   P12_H3K27ac original           0.1590676              0.2225914
+4:   P12_H3K27ac verifier           0.1590676              0.2225914
+5:  P12_H3K27me3 original           0.1562130              0.1693364
+6:  P12_H3K27me3 verifier           0.1562130              0.1693364
+   lower_both_signs lower_positive_tlen upper_both_signs upper_positive_tlen
+              <num>               <num>            <num>               <num>
+1:       0.05043712          0.06913850        0.3351591           0.6149980
+2:       0.05043712          0.06913850        0.3351591           0.6149980
+3:       0.05607919          0.05673147        0.3676682           0.6362638
+4:       0.05607919          0.05673147        0.3676682           0.6362638
+5:       0.04059449          0.01935172        0.4321293           0.6852986
+6:       0.04059449          0.01935172        0.4321293           0.6852986
+        change
+         <num>
+1: -0.08742233
+2: -0.08742233
+3: -0.06352379
+4: -0.06352379
+5: -0.01312337
+6: -0.01312337
+Saved deletion sensitivity tests in 26_igg/tables/deletion 
+Sat Dec 26 15:55:16 UTC 2026
+status=0

@@ -1,0 +1,168 @@
+Sat Dec 26 11:02:21 UTC 2026
+Rscript 06_reported_regions/historical/section_06e_gene_labels.R
+1f4a7a21795f715de30959ec7c6afdbb7a52d363b77e7e1060df46b39ab9719f  06_reported_regions/historical/section_06e_gene_labels.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     age        kind mark   raw retained called      percent higher lower
+1    P12       genes   mc 20994    20972   5080 24.222773221    531  4549
+2    P12       genes  hmc 20994    20972   2768 13.198550448   2516   252
+3    P12 cpg_islands   mc  7626     7626    155  2.032520325     33   122
+4    P12 cpg_islands  hmc  7626     7626     17  0.222921584     15     2
+5    P12  cpg_shores   mc 32416    31474   1993  6.332210714    544  1449
+6    P12  cpg_shores  hmc 32416    31474     96  0.305013662     79    17
+7    P12 cpg_shelves   mc 29064    28608    715  2.499300895    246   469
+8    P12 cpg_shelves  hmc 29064    28608     60  0.209731544     48    12
+9    P12   promoters   mc 20286    20273    240  1.183840576     69   171
+10   P12   promoters  hmc 20286    20273      6  0.029596014      5     1
+11   P12  tss_region   mc 12999    12987     36  0.277200277     14    22
+12   P12  tss_region  hmc 12999    12987      1  0.007700008      0     1
+13 adult       genes   mc 20991    20969  10775 51.385378416   7513  3262
+14 adult       genes  hmc 20991    20969  11484 54.766560160   1963  9521
+15 adult cpg_islands   mc  8910     8910    442  4.960718294    122   320
+16 adult cpg_islands  hmc  8910     8910    172  1.930415264     26   146
+17 adult  cpg_shores   mc 32581    32581   9842 30.207789816   6663  3179
+18 adult  cpg_shores  hmc 32581    32581   4298 13.191737516   1175  3123
+19 adult cpg_shelves   mc 29094    29094   6924 23.798721386   5735  1189
+20 adult cpg_shelves  hmc 29094    29094   5040 17.323159414   1125  3915
+21 adult   promoters   mc 20417    20417   1692  8.287211637    966   726
+22 adult   promoters  hmc 20417    20417    430  2.106088064    156   274
+23 adult  tss_region   mc 14165    14165    192  1.355453583     70   122
+24 adult  tss_region  hmc 14165    14165     31  0.218849276     14    17
+           group    n
+1 coord_dominant 1404
+2 coord_opposite   96
+3      hmc_hyper 2516
+4       hmc_hypo  252
+5       mc_hyper  531
+6        mc_hypo 4549
+ [1] "Tenm4"   "Sgcz"    "Galnt2l" "Ntn1"    "Fgfr2"   "Zfhx3"   "Agap1"  
+ [8] "Pard3"   "Wwox"    "Shb"    
+           group    n
+1 coord_dominant 6589
+2 coord_opposite 1255
+3      hmc_hyper 1963
+4       hmc_hypo 9521
+5       mc_hyper 7513
+6        mc_hypo 3262
+  66 genes were dropped because they have exons located on both strands
+  of the same reference sequence or on more than one reference sequence,
+  so cannot be represented by a single genomic range.
+  Use 'single.strand.genes.only=FALSE' to get all the genes in a
+  GRangesList object, or use suppressMessages() to suppress this message.
+   age mark                     field tested changed
+1  P12   mc              CTCF_overlap   5080       0
+2  P12   mc           H3K27ac_overlap   5080       0
+3  P12   mc          H3K27me3_overlap   5080       0
+4  P12   mc           H3K4me1_overlap   5080       0
+5  P12   mc           H3K4me3_overlap   5080       0
+6  P12   mc          Bivalent_overlap   5080       0
+7  P12   mc     promoter_CTCF_overlap   5080       0
+8  P12   mc  promoter_H3K27ac_overlap   5080       0
+9  P12   mc promoter_H3K27me3_overlap   5080       0
+10 P12   mc  promoter_H3K4me1_overlap   5080       0
+11 P12   mc  promoter_H3K4me3_overlap   5080       0
+12 P12   mc promoter_Bivalent_overlap   5080       0
+13 P12   mc         body_CTCF_overlap   5080       0
+14 P12   mc      body_H3K27ac_overlap   5080       0
+15 P12   mc     body_H3K27me3_overlap   5080       0
+16 P12   mc      body_H3K4me1_overlap   5080       0
+17 P12   mc      body_H3K4me3_overlap   5080       0
+18 P12   mc     body_Bivalent_overlap   5080       0
+19 P12   mc           chromatin_state   5080       0
+# A tibble: 7 × 7
+  chromatin_state    count_Hypermethylated count_Hypomethylated
+  <chr>                              <int>                <int>
+1 Active_Enhancer                       67                  232
+2 Active_Promoter                      267                 2540
+3 Bivalent_Promoter                     34                  141
+4 Poised_Enhancer                       44                  378
+5 Polycomb                              20                  166
+6 Repressed_Promoter                    56                  684
+7 Unmarked                              43                  408
+# ℹ 4 more variables: mean_mc_change_Hypermethylated <dbl>,
+#   mean_mc_change_Hypomethylated <dbl>,
+#   median_mc_change_Hypermethylated <dbl>,
+#   median_mc_change_Hypomethylated <dbl>
+   age mark                     field tested changed
+1  P12  hmc              CTCF_overlap   2768       0
+2  P12  hmc           H3K27ac_overlap   2768       0
+3  P12  hmc          H3K27me3_overlap   2768       0
+4  P12  hmc           H3K4me1_overlap   2768       0
+5  P12  hmc           H3K4me3_overlap   2768       0
+6  P12  hmc          Bivalent_overlap   2768       0
+7  P12  hmc     promoter_CTCF_overlap   2768       0
+8  P12  hmc  promoter_H3K27ac_overlap   2768       0
+9  P12  hmc promoter_H3K27me3_overlap   2768       0
+10 P12  hmc  promoter_H3K4me1_overlap   2768       1
+11 P12  hmc  promoter_H3K4me3_overlap   2768       0
+12 P12  hmc promoter_Bivalent_overlap   2768       0
+13 P12  hmc         body_CTCF_overlap   2768       0
+14 P12  hmc      body_H3K27ac_overlap   2768       0
+15 P12  hmc     body_H3K27me3_overlap   2768       0
+16 P12  hmc      body_H3K4me1_overlap   2768       0
+17 P12  hmc      body_H3K4me3_overlap   2768       0
+18 P12  hmc     body_Bivalent_overlap   2768       0
+19 P12  hmc           chromatin_state   2768       0
+# A tibble: 7 × 7
+  chromatin_state    count_Hypermethylated count_Hypomethylated
+  <chr>                              <int>                <int>
+1 Active_Enhancer                      178                   24
+2 Active_Promoter                      791                  186
+3 Bivalent_Promoter                    122                   15
+4 Poised_Enhancer                      326                    7
+5 Polycomb                             213                    4
+6 Repressed_Promoter                   731                    7
+7 Unmarked                             155                    9
+# ℹ 4 more variables: mean_hmc_change_Hypermethylated <dbl>,
+#   mean_hmc_change_Hypomethylated <dbl>,
+#   median_hmc_change_Hypermethylated <dbl>,
+#   median_hmc_change_Hypomethylated <dbl>
+    age mark            field tested changed
+1 adult   mc     CTCF_overlap  10775       2
+2 adult   mc  H3K27ac_overlap  10775       0
+3 adult   mc H3K27me3_overlap  10775       0
+4 adult   mc  H3K4me1_overlap  10775       0
+5 adult   mc  H3K4me3_overlap  10775       0
+6 adult   mc Bivalent_overlap  10775       0
+7 adult   mc  chromatin_state  10775       0
+# A tibble: 7 × 7
+  chromatin_state    count_Hypermethylated count_Hypomethylated
+  <chr>                              <int>                <int>
+1 Active_Enhancer                       32                    3
+2 Active_Promoter                     4562                  344
+3 Bivalent_Promoter                     54                   59
+4 Poised_Enhancer                       23                   13
+5 Polycomb                               1                   14
+6 Repressed_Promoter                    97                 1621
+7 Unmarked                            2744                 1208
+# ℹ 4 more variables: mean_mc_change_Hypermethylated <dbl>,
+#   mean_mc_change_Hypomethylated <dbl>,
+#   median_mc_change_Hypermethylated <dbl>,
+#   median_mc_change_Hypomethylated <dbl>
+There were 12 warnings (use warnings() to see them)
+Saved historical gene classifications and coordinate sensitivity in 06_reported_regions/historical/annotations 
+	Command being timed: "Rscript 06_reported_regions/historical/section_06e_gene_labels.R"
+	User time (seconds): 33.59
+	System time (seconds): 0.76
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:34.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1150332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 173
+	Minor (reclaiming a frame) page faults: 300436
+	Voluntary context switches: 546
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 204928
+	File system outputs: 26736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 11:02:56 UTC 2026

@@ -1,0 +1,48 @@
+Tue Dec 29 02:38:57 UTC 2026
+Rscript 97_chromatin_discussion/section_97c06_regional_calls.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        panel               region       scale n_zero  displayed coefficient
+1     me3late chr1:4488208-4494872  percentile      0 -1.0462860  -1.0288834
+15810 me3late chr1:4488208-4494872 equal_total      0 -0.7971897  -0.7834289
+                 p     adjusted decision
+1     6.647220e-07 3.877709e-05     down
+15810 7.802673e-06 4.800874e-04     down
+    panel       scale intervals tested  down   up median_log2FC
+1 me3late equal_total     15809  15809  4888 1238    -0.2292311
+2 me3late  percentile     15809  15809  9916  456    -0.4735291
+3 pcgenes equal_total     20993  20989  5758 1921    -0.2451618
+4 pcgenes  percentile     20993  20989 11421  707    -0.4907992
+  median_coefficient
+1         -0.2310465
+2         -0.4765010
+3         -0.2467146
+4         -0.4920478
+     panel decision_old decision_new regions
+1  me3late         down         down    4888
+2  me3late         down      no call    5028
+3  me3late      no call      no call    4655
+4  me3late      no call           up     782
+5  me3late           up           up     456
+6  pcgenes         down         down    5758
+7  pcgenes         down      no call    5663
+8  pcgenes      no call      no call    7647
+9  pcgenes      no call           up    1214
+10 pcgenes     untested     untested       4
+11 pcgenes           up           up     707
+# A tibble: 2 × 10
+  panel   down_equal_total down_percentile up_equal_total up_percentile
+  <chr>              <int>           <int>          <int>         <int>
+1 me3late             4888            9916           1238           456
+2 pcgenes             5758           11421           1921           707
+# ℹ 5 more variables: median_log2FC_equal_total <dbl>,
+#   median_log2FC_percentile <dbl>, fewer_down <int>, percent_fewer <dbl>,
+#   percent_smaller_median <dbl>
+# A tibble: 2 × 6
+  any_zero intervals offset max_centering_error min_shift max_shift
+  <lgl>        <int>  <dbl>               <dbl>     <dbl>     <dbl>
+1 FALSE        20422 -0.276                   0    0.245      0.245
+2 TRUE           567 -0.276                   0    0.0799     0.334
+Saved 36802 paired interval records and call transitions in 97_chromatin_discussion/tables 
+Tue Dec 29 02:39:02 UTC 2026
+status=0

@@ -1,0 +1,32 @@
+Tue Dec 29 03:25:09 UTC 2026
+Rscript 97_chromatin_discussion/section_97c02b_cross_mark.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 6
+  mark     class    n_ctrl n_mut lab_scale_pooled share_scale_pooled
+  <chr>    <chr>     <int> <int>            <dbl>              <dbl>
+1 H3K27ac  active        5     5          -0.0391            -0.228 
+2 H3K27ac  me3_only      5     5           0.505              0.350 
+3 H3K27ac  quiet         5     5           0.516              0.263 
+4 H3K27me3 active        4     4           0.836              0.622 
+5 H3K27me3 me3_only      4     4          -0.0387            -0.253 
+6 H3K27me3 quiet         4     4           0.269              0.0547
+            sample    mark genotype       date         run mapq   total ac_peak
+1 H3K27acLateCtrl1 H3K27ac     ctrl 2024-01-03 SRR37101562   q0 8795462 4076918
+2 H3K27acLateCtrl1 H3K27ac     ctrl 2024-01-03 SRR37101562  q15 8589158 4041772
+  me3_peak flank_ac flank_me3  remote     target      flank   distant   outside
+1   290030   922417    233815 1162095 0.03297496 0.02658360 0.1321244 0.5364748
+2   283730   912620    230614 1078385 0.03303351 0.02684943 0.1255519 0.5294333
+      mark mapq    target     flank    remote outside_own excess_vs_flank
+1  H3K27ac   q0 0.2688951 0.1923956 0.1643052   0.1268444      0.07649950
+2  H3K27ac  q15 0.2783184 0.1979379 0.1737442   0.1310258      0.08038047
+3 H3K27me3   q0 0.6823642 0.7003892 0.2074797   0.1332641     -0.01802495
+4 H3K27me3  q15 0.6920736 0.7069106 0.2239010   0.1389717     -0.01483701
+  excess_vs_remote excess_vs_closure
+1        0.1045899         0.1420508
+2        0.1045742         0.1472925
+3        0.4748845         0.5491001
+4        0.4681726         0.5531019
+Saved pooled and date-specific reference comparisons in 97_chromatin_discussion/tables 
+Tue Dec 29 03:25:10 UTC 2026
+status=0

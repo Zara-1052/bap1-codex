@@ -1,0 +1,65 @@
+Sun Dec 27 14:27:08 UTC 2026
+Rscript 29_raw/section_29r07_ring_omissions.R
+   landmark  chrom    center nearest_name map30_LFC
+     <char> <char>     <int>       <char>     <num>
+1:  ub_1912   chr9  91405758      Gm29478  3.429195
+2: ub_15167   chr9 118477065        Eomes  1.764597
+                     all             without_chr1             without_chr2 
+                      54                       50                       50 
+            without_chr3             without_chr4             without_chr5 
+                      49                       51                       52 
+            without_chr6             without_chr7             without_chr8 
+                      50                       52                       54 
+            without_chr9            without_chr10            without_chr11 
+                      51                       45                       53 
+           without_chr12            without_chr13            without_chr14 
+                      53                       53                       52 
+           without_chr15            without_chr16            without_chr17 
+                      51                       50                       53 
+           without_chr18            without_chr19        influence_minus_1 
+                      49                       54                       53 
+ weighted_signal_minus_1        influence_minus_2  weighted_signal_minus_2 
+                      53                       52                       52 
+       influence_minus_5  weighted_signal_minus_5       influence_minus_10 
+                      49                       49                       44 
+weighted_signal_minus_10              one_per_bin 
+                      44                       43 
+          adjustment             scope n_new   estimate          low      high
+              <char>            <char> <int>      <num>        <num>     <num>
+ 1:       unweighted               all    54 1.15005681  0.432515111 1.8675985
+ 2:       unweighted      without_chr9    51 0.81841624  0.150169199 1.4866633
+ 3:       unweighted influence_minus_2    52 0.85879311  0.174485530 1.5431007
+ 4:       unweighted       one_per_bin    43 1.18455530  0.481835207 1.8872754
+ 5:           simple               all    54 0.78269457  0.345727024 1.2196621
+ 6:          context               all    54 0.22017291 -0.065405447 0.5057513
+ 7:     plot_control               all    54 0.15608134 -0.053826501 0.3659892
+ 8:      raw_control               all    54 0.16149774 -0.047553012 0.3705485
+ 9:    other_control               all    54 0.16149360 -0.037092238 0.3600794
+10:    other_control      without_chr9    51 0.03698728 -0.131017710 0.2049923
+11:    other_control influence_minus_2    52 0.09117167 -0.102158921 0.2845023
+12:    other_control       one_per_bin    43 0.18281652 -0.007526223 0.3731593
+13: other_control_sq               all    54 0.16656573 -0.028303761 0.3614352
+14:       left_out_0               all    54 0.25002148           NA        NA
+15:       left_out_1               all    54 0.13211708           NA        NA
+16:       left_out_2               all    54 0.08488260           NA        NA
+        earlier
+          <num>
+ 1:  1.29896980
+ 2:  0.85693857
+ 3:  0.95674285
+ 4:  1.31832626
+ 5:  0.84528969
+ 6:  0.17927099
+ 7:  0.05043470
+ 8:  0.05920802
+ 9:  0.11845253
+10: -0.07618615
+11:  0.03930143
+12:  0.15989421
+13:  0.11887133
+14:          NA
+15:          NA
+16:          NA
+Saved 480 omission and aggregation estimates in 29_raw/tables 
+Sun Dec 27 14:27:10 UTC 2026
+status=0

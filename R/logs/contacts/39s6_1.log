@@ -1,0 +1,69 @@
+Sun Dec 27 13:22:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=2;  Rscript 39_trans/section_39s6_trans_only.R
+38b94ae9397d3a66d470e1de5c929b1f8eb1e4a90751ce1856558688df9dee65  39_trans/section_39s6_trans_only.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+adult_mut eligible trans cells 31306087 calls 1951559 
+adult_ctrl eligible trans cells 32769734 calls 2105268 
+P13_ctrl eligible trans cells 40439284 calls 2878397 
+P13_mut eligible trans cells 40176407 calls 2974555 
+              run timepoint   cond inter_pairs   bias_q50 loci_discarded
+           <char>    <char> <char>       <int>      <num>          <int>
+ 1:    fig7_100kb     adult   ctrl   122820041 285.761778          23512
+ 2: matched_100kb     adult   ctrl   115304436   1.011992              0
+ 3:    fig7_100kb     adult    mut   115987609 273.781342          23461
+ 4: matched_100kb     adult    mut   114248918   1.010418              0
+ 5:    fig7_100kb       P13   ctrl   173017819 326.285737          23521
+ 6: matched_100kb       P13   ctrl   170237424   1.028716              0
+ 7:    fig7_100kb       P13    mut   172306148 331.623993          23527
+ 8: matched_100kb       P13    mut   168753244   1.032180              0
+ 9:      S9_250kb     adult   ctrl    32769734   1.012100              0
+10:      S9_250kb     adult    mut    31306087   1.011350              0
+11:      S9_250kb       P13   ctrl    40439284   1.028350              0
+12:      S9_250kb       P13    mut    40176407   1.032250              0
+Saved the 12 FitHiC input summaries in 39_trans/tables 
+	Command being timed: "Rscript 39_trans/section_39s6_trans_only.R"
+	User time (seconds): 142.35
+	System time (seconds): 11.35
+	Percent of CPU this job got: 190%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:20.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3357000
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5752488
+	Voluntary context switches: 3666
+	Involuntary context switches: 390
+	Swaps: 0
+	File system inputs: 400512
+	File system outputs: 336672
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 13:24:04 UTC 2026

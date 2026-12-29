@@ -1,0 +1,113 @@
+Sun Dec 27 10:23:22 UTC 2026
+Rscript 28_redteam/section_28r08_marker_overlap.R
+             group                  ref_type markers
+            <char>                    <char>   <int>
+ 1: non_recombined           Oligodendrocyte    5681
+ 2: non_recombined                 Microglia    9772
+ 3: non_recombined          Interneuron_late    3343
+ 4:          other     Progenitor_anteriorVZ     297
+ 5: non_recombined                        PC    2270
+ 6:          other       Progenitor_bipotent     496
+ 7: non_recombined                       OPC    1609
+ 8:          other Parabrachial_isthmic_diff     191
+ 9:          other                  NTZ_diff     693
+10:          other                 Glut_DN_V     790
+11:        granule             GC_mature_P14     886
+12:        granule               GC_diff_P14    1576
+13:        granule              GC_diff_P4P7     662
+14:          other              GABA_DN_diff     718
+15:        granule            GC_mature_P4P7     858
+16:          other    Progenitor_uncommitted     524
+17:          other                   GABA_DN    1325
+18:          other      Progenitor_gliogenic    1633
+19:          other                       MBO     604
+20:          other             astroblast_WM     610
+21:          other                  UBC_diff     844
+22:        granule             GC_mature_P63    2795
+23:          other              GCP_prenatal     359
+24:          other          GC_diff_prenatal     390
+25: non_recombined            astroblast_GCL    3014
+26:          other             Progenitor_VZ     132
+27: non_recombined            astro_Bergmann     759
+28: non_recombined                  Vascular    1973
+29:          other                 Erythroid     725
+30:          other          Interneuron_diff     421
+31: non_recombined         astro_parenchymal     536
+32:        granule             GCP_postnatal     898
+33:          other                   PC_diff     843
+34:          other                 Glut_DN_P     443
+35:          other         Interneuron_early     433
+36:          other              Parabrachial     237
+37:          other        Progenitor_isthmic     230
+38:          other             Progenitor_RL     118
+39:          other            Isthmic_nuclei     116
+40:          other             Apoptotic_GCs       8
+41:          other               Low_quality       5
+             group                  ref_type markers
+                       id  chrom    start      end cre_row
+                   <char> <char>    <int>    <int>   <int>
+1:   chr1:6727978-6742941   chr1  6727978  6742941      27
+2:   chr1:6756532-6764095   chr1  6756532  6764095      28
+3:   chr1:6783774-6784630   chr1  6783774  6784630      29
+4:   chr1:6824362-6826480   chr1  6824362  6826480      30
+5:   chr1:9628200-9632129   chr1  9628200  9632129      48
+6: chr1:15651356-15652641   chr1 15651356 15652641     122
+                     peak cre_start  cre_end    bp  back within_cap
+                   <char>     <int>    <int> <int> <int>     <lgcl>
+1:   chr1_6738520_6739020   6738519  6739020   501     1       TRUE
+2:   chr1_6757586_6758086   6757585  6758086   501     1       TRUE
+3:   chr1_6783889_6784389   6783888  6784389   501     1       TRUE
+4:   chr1_6825677_6826177   6825676  6826177   501     1       TRUE
+5:   chr1_9631451_9631951   9631450  9631951   501     1       TRUE
+6: chr1_15651288_15651788  15651287 15651788   432     1       TRUE
+   within_cap  hits elements
+       <lgcl> <int>    <int>
+1:       TRUE  3845     3192
+         celltype     n
+           <char> <int>
+1:           none 15858
+2:        granule  1822
+3:          other   260
+4: non_recombined   963
+5:          mixed   147
+          celltype ac_density_quintile     n          ub            ac
+            <char>               <int> <int>       <num>         <num>
+ 1:           none                   3  3260  0.36797765 -0.1255237129
+ 2:           none                   2  3350  0.30624695 -0.0391428826
+ 3:           none                   1  3288  0.14705595  0.1289193479
+ 4:           none                   4  3141  0.44237489 -0.2371487634
+ 5:        granule                   5   790  0.68697105 -0.3915133744
+ 6:           none                   5  2819  0.63582577 -0.3809841010
+ 7:        granule                   3   291  0.27805397 -0.2199763613
+ 8: non_recombined                   2   196  0.12980868  0.0003861196
+ 9:        granule                   2   186  0.25865685 -0.0974335331
+10: non_recombined                   5   131  0.49546530 -0.3477961826
+11: non_recombined                   1   285 -0.04126996  0.1917068625
+12:        granule                   4   427  0.46339781 -0.3506447185
+13:        granule                   1   128  0.00265865  0.0609566516
+14: non_recombined                   4   172  0.36804520 -0.2415628037
+15: non_recombined                   3   179  0.26376593 -0.1263938994
+            me1
+          <num>
+ 1:  0.08966932
+ 2:  0.06477463
+ 3:  0.05982731
+ 4:  0.13286824
+ 5:  0.28092020
+ 6:  0.24606920
+ 7:  0.06719557
+ 8:  0.03881015
+ 9:  0.03211741
+10:  0.27783204
+11:  0.01942282
+12:  0.11615754
+13: -0.01013223
+14:  0.11790934
+15:  0.09864214
+         celltype quintiles        ub         ac       me1
+           <char>     <int>     <num>      <num>     <num>
+1:        granule         5 0.3379477 -0.1997223 0.0972517
+2: non_recombined         5 0.2431630 -0.1047320 0.1105233
+Saved marker assignments, support and effects in 28_redteam/tables 
+Sun Dec 27 10:23:27 UTC 2026
+status=0

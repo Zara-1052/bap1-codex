@@ -1,0 +1,77 @@
+Sat Dec 26 13:22:11 UTC 2026
+Rscript 18_local_rna/section_18m_tile_balance.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+   id chrom   start flag_both   screen  RNA_frag      weight
+3   2  chr1 4331500     FALSE 20.10088 0.0000000 0.001235762
+8   7  chr1 5024500     FALSE 26.94930 0.5660676 0.016751389
+16 15  chr1 6651500     FALSE 21.81960 0.1617615 0.004835258
+18 17  chr1 6825000     FALSE 24.60540 3.8256094 0.069962449
+25 24  chr1 8410500     FALSE 22.97250 0.0000000 0.003118655
+30 29  chr1 9620000     FALSE 21.07561 0.0000000 0.007355308
+                covariate       before         after
+1                      gc  0.131096430 -2.035223e-04
+2                 visible  0.421062489 -5.466972e-04
+3               masked_cg -0.325299810 -1.370487e-04
+4                   log_n  0.653361591 -4.508758e-04
+5             log_any_tss -0.031683499 -4.182438e-04
+6            log_all_body -0.034991190  8.322601e-04
+7         log_coding_body -0.061796102 -1.663389e-03
+8              log_island  0.078813735  9.697883e-04
+9             log_repeats  0.359174684  2.843253e-05
+10         log_repeats_bp -0.376204210  4.204230e-05
+11               log_exon -0.003377682  9.135421e-04
+12       log_cre_distance -0.532437377  2.176594e-04
+13                 screen  0.281768482 -1.788586e-04
+14            ring_tested  0.000000000  0.000000e+00
+15           context_exon  0.009727836 -6.775576e-04
+16     context_intergenic -0.029631295  6.170131e-04
+17 context_multiple_genes -0.032783886 -2.732985e-04
+18  context_unique_intron  0.036875553 -1.920931e-04
+19                   k4_c  0.795648585 -1.880529e-04
+20                 ring_c  0.530633655 -1.180563e-03
+21                 atac_c  0.680701281 -1.047265e-04
+22                   ac_c  0.628002718 -1.453545e-03
+23                  k27_c  0.177847662  6.449394e-04
+24                 ac12_c  0.836448903 -1.463262e-03
+25               k27_12_c  0.188617099 -9.608639e-04
+26               RNA_frag  0.248195126  2.269801e-04
+27           RNA_core1000  0.243595968 -1.900395e-04
+28              RNA_flank  0.190440746 -6.991996e-05
+29          RNA_plus_frag  0.182543408 -6.440916e-04
+30         RNA_minus_frag  0.133109980 -8.510854e-04
+31           RNA_junction  0.021492877 -7.382958e-04
+          covariate   before      after
+1 held_control_frag 1.190778 -0.6544648
+11 gain distal neither 44546 tiles
+22 gain distal neither 43392 tiles
+11 loss distal neither 7565 tiles
+22 loss distal neither 7273 tiles
+11 gain distal_outside_ring neither 43033 tiles
+22 gain distal_outside_ring neither 41898 tiles
+11 loss distal_outside_ring neither 6809 tiles
+22 loss distal_outside_ring neither 6535 tiles
+11 gain distal_intergenic_2kb neither 16541 tiles
+22 gain distal_intergenic_2kb neither 16150 tiles
+11 loss distal_intergenic_2kb neither 830 tiles
+22 loss distal_intergenic_2kb neither 758 tiles
+11 gain distal_unique_intron neither 23147 tiles
+22 gain distal_unique_intron neither 22534 tiles
+11 loss distal_unique_intron neither 5268 tiles
+22 loss distal_unique_intron neither 5100 tiles
+11 gain distal k4_alone 5925 tiles
+11 loss distal k4_alone 1811 tiles
+11 gain distal_outside_ring k4_alone 5000 tiles
+11 loss distal_outside_ring k4_alone 1658 tiles
+11 gain distal ring_alone 10250 tiles
+11 loss distal ring_alone 775 tiles
+11 gain distal_outside_ring ring_alone 9486 tiles
+11 loss distal_outside_ring ring_alone 727 tiles
+  direction          design n_test n_ref     effect          lo         hi
+1      gain   fixed_context   1517 41516 0.04084997 0.004890225 0.07680972
+2      gain   add_chromatin   1517 41516 0.06419056 0.029678594 0.09870253
+3      gain add_control_RNA   1517 41516 0.07029489 0.036412028 0.10417776
+4      loss   fixed_context    202  6607 0.13048022 0.082287993 0.17867245
+5      loss   add_chromatin    202  6607 0.12557654 0.075145018 0.17600806
+6      loss add_control_RNA    202  6607 0.13446582 0.083278385 0.18565326
+Saved 4320 paired summaries and 1046682 individual weights to 18_local_rna/tables 
+Sat Dec 26 13:23:12 UTC 2026

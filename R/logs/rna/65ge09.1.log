@@ -1,0 +1,54 @@
+Tue Dec 29 00:04:16 UTC 2026
+ Rscript 65_gst_exposure/section_65ge09_restore_gene_end.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         new_joint
+old_joint FALSE  TRUE
+    FALSE 10564     0
+    TRUE      1  4783
+               any_local_new
+any_local_clean FALSE  TRUE
+          FALSE   785     1
+          TRUE      0 14562
+                    gain_local_new
+GST_local_clean_gain FALSE  TRUE
+               FALSE 14774     0
+               TRUE      0   574
+       gene assigned peak_row same valid  gain overlap
+44606 Slx1b    Slx1b    84928 TRUE  TRUE FALSE       1
+      gene chrom     start       end old_sites corrected_sites old_peaks
+1    Rusc1  chr3  89083980  89093311        88              88         4
+2    Cd160  chr3  96798762  96829351       332             332         1
+3 Slc22a15  chr3 101855775 101924453       666             666        11
+4    Slx1b  chr7 126689467 126695784        92              92         0
+5   Lingo1  chr9  56618474  56796468      1553            1553        52
+6     Jpt1 chr11 115497352 115514387       150             151         1
+  new_peaks old_gain new_gain old_joint new_joint local_changed sites_changed
+1         5    FALSE    FALSE     FALSE     FALSE         FALSE         FALSE
+2         2    FALSE    FALSE     FALSE     FALSE         FALSE         FALSE
+3        12    FALSE    FALSE      TRUE      TRUE         FALSE         FALSE
+4         1    FALSE    FALSE     FALSE     FALSE          TRUE         FALSE
+5        53    FALSE    FALSE     FALSE     FALSE         FALSE         FALSE
+6         1    FALSE    FALSE      TRUE     FALSE         FALSE          TRUE
+  peak_count_changed call_changed
+1               TRUE        FALSE
+2               TRUE        FALSE
+3               TRUE        FALSE
+4               TRUE        FALSE
+5               TRUE        FALSE
+6              FALSE         TRUE
+# A tibble: 5 × 6
+  local_changed sites_changed peak_count_changed call_changed genes gains
+  <lgl>         <lgl>         <lgl>              <lgl>        <int> <int>
+1 FALSE         FALSE         FALSE              FALSE        15151   571
+2 FALSE         FALSE         TRUE               FALSE            4     0
+3 FALSE         TRUE          FALSE              FALSE          191     3
+4 FALSE         TRUE          FALSE              TRUE             1     0
+5 TRUE          FALSE         TRUE               FALSE            1     0
+    state n_gain joint_gain n_rest joint_rest mc_delta   hmc_delta modc_delta
+1     any   1304        603  14044       4180 1.650110 -0.16607062   1.486809
+2   local    574        298  13989       4397 1.892968 -0.09141530   1.801999
+3 nearest     74         31  15274       4752 3.143781 -0.06266546   3.072953
+Saved 14563 restored local genes and all assignment changes in 65_gst_exposure/tables 
+Tue Dec 29 00:04:23 UTC 2026

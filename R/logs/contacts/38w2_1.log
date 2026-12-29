@@ -1,0 +1,84 @@
+Sun Dec 27 16:32:14 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38w2_selected_interval.R
+a2ea5e7ac62d0ff2e3e7e29f5df88ce1b1fc8fbf2d9fa6510a5a66c1c3b175f5  38_gene_contacts/section_38w2_selected_interval.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                 gene_id symbol  chrom    start      end strand  bins fifth
+                  <char> <char> <char>    <int>    <int> <char> <int> <int>
+1: ENSMUSG00000069601.14   Ank3  chr10 69398772 70027438      +   124     5
+   n_per_tail
+        <int>
+1:         24
+                 gene_id symbol mm10_chr    start      end   nCG within_group
+                  <char> <char>   <char>    <num>    <num> <num>       <char>
+1: ENSMUSG00000069601.14   Ank3    chr10 69415000 69420000    55          Low
+   P20_signal P21_log2_ratio adult_ub_rank_change adult_ac_rank_change
+        <num>          <num>                <num>                <num>
+1: 0.04616349     -0.6303572               2.2967            0.3594101
+   adult_atac_rank_change adult_me3_rank_change
+                    <num>                 <num>
+1:               1.858708             -15.26773
+      sex             control_id             mutant_id  control   mutant
+   <char>                 <char>                <char>    <num>    <num>
+1: female evoC-Bap1-P12-ctrl-F-1 evoC-Bap1-P12-mut-F-1 6.557455 3.946778
+2: female evoC-Bap1-P12-ctrl-F-2 evoC-Bap1-P12-mut-F-2 6.050424 5.667737
+3:   male evoC-Bap1-P12-ctrl-M-1 evoC-Bap1-P12-mut-M-1 5.889992 4.706296
+4:   male evoC-Bap1-P12-ctrl-M-2 evoC-Bap1-P12-mut-M-2 5.690571 5.309356
+       change
+        <num>
+1: -2.6106777
+2: -0.3826874
+3: -1.1836959
+4: -0.3812148
+   region   control    mutant      change
+   <char>     <num>     <num>       <num>
+1:    all 11.345142 11.210521 -0.13462097
+2:   high 18.956696 18.864090 -0.09260675
+3:    low  6.654042  6.945118  0.29107609
+4:    gap 12.302654 11.918972 -0.38368283
+Saved all position values for Ank3 and the selected profile in 38_gene_contacts/examples/viewer/Ank3_P12_F 
+	Command being timed: "Rscript 38_gene_contacts/section_38w2_selected_interval.R"
+	User time (seconds): 2.53
+	System time (seconds): 0.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 248456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 68482
+	Voluntary context switches: 58
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:32:17 UTC 2026

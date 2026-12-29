@@ -1,0 +1,154 @@
+Tue Dec 29 01:27:07 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q31_calls_and_axes.R
+27018f5791f36edc6d7795eb3ad28d287650613be1641c13bc2057667f5cd468  94_claims/section_94q31_calls_and_axes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     version      contrast n_gain mean_gain n_other  mean_other
+1 historical p1 mut1-ctrl1   5190 0.3202070    4307 0.057172932
+2 historical p2 mut2-ctrl2   5190 0.3548407    4307 0.007163588
+3 historical p3 mut3-ctrl3   5190 0.2495831    4307 0.032372231
+4 historical p4 mut4-ctrl4   5190 0.2112108    4307 0.034415304
+5  corrected p1 mut1-ctrl1   5190 0.3202070    4307 0.057172932
+6  corrected p2 mut2-ctrl2   5190 0.3548407    4307 0.007163588
+7  corrected p3 mut3-ctrl3   5190 0.2495831    4307 0.032372231
+8  corrected p4 mut4-ctrl4   5190 0.2112108    4307 0.034415304
+  gain_minus_other
+1        0.2630341
+2        0.3476771
+3        0.2172109
+4        0.1767955
+5        0.2630341
+6        0.3476771
+7        0.2172109
+8        0.1767955
+        route     counts        design norm   up down loss_excess
+1         lab both mates 3rep_labelled  lib  789 1061         272
+2 earlier_fit       frag 3rep_labelled  lib  781 1007         226
+3 earlier_fit       frag 3rep_labelled  rle 1923 1112        -811
+4      direct   frag_all 3rep_labelled  lib  814 1070         256
+5      direct frag_dedup 3rep_labelled  lib  542  435        -107
+6      direct   frag_all 3rep_labelled  rle 1926 1112        -814
+7      direct frag_dedup 3rep_labelled  rle 1426  659        -767
+                table     n   up down downward_ratio
+1      adult_me3_full 18324 2293 4811       2.098125
+2 p12_me3_full_261031 25879 3193 7144       2.237394
+   rows     mean       sd min lower median upper  max ordinary merged selected
+1 80061 404.1344 33.65038 401   401    401   401 1336    79335    726       85
+  up down merged_percentage
+1 55   30         0.9068086
+   run  rows   up down down_percent
+1 full 75867 9263 4159     5.481962
+# A tibble: 8 × 5
+  libsize         regions   reads frags extra_percent
+  <chr>           <chr>     <int> <int>         <dbl>
+1 idxstats_mapped all       12024 11355          5.89
+2 idxstats_mapped autosomal 11796 11136          5.93
+3 q15_all         all       13251 12422          6.67
+4 q15_all         autosomal 13008 12191          6.70
+5 q15_proper      all       14098 13104          7.59
+6 q15_proper      autosomal 13836 12863          7.56
+7 as_run_guess    all       13727 12677          8.28
+8 as_run_guess    autosomal 13478 12443          8.32
+# A tibble: 2 × 5
+  area      frags twice reads extra_percent
+  <chr>     <int> <int> <int>         <dbl>
+1 autosomal 12443 13685 13478          9.98
+2 all       12677 13943 13727          9.99
+# A tibble: 4 × 11
+  analysis       coordinate method subset         n_sites    pc var_explained
+  <chr>          <chr>      <chr>  <chr>            <int> <int>         <dbl>
+1 K27me3_inK27ac lab        floor  all_tested       17817     1         0.346
+2 K27me3_inK27ac lab        floor  lab_FDR05_only    1669     1         0.805
+3 K27ac_inK27me3 lab        floor  all_tested       15125     2         0.113
+4 K27ac_inK27me3 lab        floor  lab_FDR05_only     803     1         0.731
+# ℹ 4 more variables: genotype_perfectly_separated <lgl>, abs_r_genotype <dbl>,
+#   r2_collection_date <dbl>, stronger_axis <lgl>
+       mark                 sites n_regions PC1_genotype_sep PC2_genotype_sep
+1 H2AK119ub all consensus regions     39338        0.3620129        3.9070159
+2 H2AK119ub FDR<0.05 regions only      2838        8.0680490        0.2405050
+3   H3K27ac all consensus regions     29282        2.2700681        1.2617531
+4   H3K27ac FDR<0.05 regions only      6716        6.9272789        0.3979655
+5  H3K27me3 all consensus regions     25879        4.5839029        0.5054088
+6  H3K27me3 FDR<0.05 regions only     10337        7.7051967        0.3440354
+  PC1_collection_sep PC2_collection_sep genotype_axis
+1          3.0441777          0.4570672             2
+2          0.1493582          2.7085587             1
+3          1.2495376          2.0923214             1
+4          0.3804416          6.3845899             1
+5          0.5570572          2.2786148             1
+6          0.3246705          3.0423621             1
+  panel      mark            region lab_pooled depth_pooled n_dates
+1    1L H2AK119ub deeptools_windows -0.2172202   0.02852159       4
+2    1L H2AK119ub          segments -0.2223354   0.02142333       4
+  depth_dates_negative sign_changed
+1                    0         TRUE
+2                    1         TRUE
+         tss_set       state n_tss share_state_bins_within_1kb segments
+1 protein_coding S3_bivalent 21674                   0.2293773    11901
+  segments_within_1kb share_segments_within_1kb genome_share_within_1kb
+1                2318                 0.1947735              0.01703499
+      fold percent_of_segments
+1 13.46507            19.47735
+  regions                     scale n_tested down_adjP05 up_adjP05
+1 me3late   percentile (lab tracks)    15809        9916       456
+2 me3late depth (equal track total)    15809        4888      1238
+3 pcgenes   percentile (lab tracks)    20989       11421       707
+4 pcgenes depth (equal track total)    20989        5758      1921
+  median_FC_ratio_of_means
+1               -0.4735291
+2               -0.2292311
+3               -0.4907992
+4               -0.2451618
+# A tibble: 2 × 5
+  regions last_more_down first_more_up low_ratio high_ratio
+  <chr>            <dbl>         <dbl>     <dbl>      <dbl>
+1 me3late           0.15          0.2       1.11       1.15
+2 pcgenes           0.1           0.15      1.07       1.11
+Saved model and principal-axis comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q31_calls_and_axes.R"
+	User time (seconds): 0.77
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 117340
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35312
+	Voluntary context switches: 29
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:27:08 UTC 2026

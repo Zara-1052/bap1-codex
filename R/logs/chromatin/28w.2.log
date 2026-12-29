@@ -1,0 +1,71 @@
+Sat Dec 26 15:30:29 UTC 2026
+Rscript 28_spike/section_28w_precision.R
+        mark                               quantity              detail
+      <char>                                 <char>              <char>
+1: H2AK119ub replicate SD from same-date duplicates k=4 duplicate pairs
+2:  H3K27me1 replicate SD from same-date duplicates k=4 duplicate pairs
+       value
+       <num>
+1: 0.3816139
+2: 0.1808654
+         mark                                             variant       mean
+       <char>                                              <char>      <num>
+ 1: H2AK119ub                   suffix pairs, raw pairs (primary)  0.2500782
+ 2: H2AK119ub                      suffix pairs, unique fragments  0.2151370
+ 3: H2AK119ub                                    leave out pair 1  0.3032879
+ 4: H2AK119ub                                    leave out pair 2  0.2367118
+ 5: H2AK119ub                                    leave out pair 3  0.2167838
+ 6: H2AK119ub                                    leave out pair 4  0.2143308
+ 7: H2AK119ub                                    leave out pair 5  0.2105466
+ 8: H2AK119ub                                    leave out pair 6  0.3188084
+ 9: H2AK119ub                 drop pair 3 (Ctrl3 carries Cre DNA)  0.2167838
+10: H2AK119ub                          date means, Ctrl3 excluded  0.1435630
+11: H2AK119ub suffix pairs, excluding low-E. coli date 2025-05-14  0.2865763
+12:  H3K27me1                   suffix pairs, raw pairs (primary) -0.2952226
+13:  H3K27me1                      suffix pairs, unique fragments -0.2711522
+14:  H3K27me1                                    leave out pair 1 -0.2931846
+15:  H3K27me1                                    leave out pair 2 -0.2993640
+16:  H3K27me1                                    leave out pair 3 -0.2787799
+17:  H3K27me1                                    leave out pair 4 -0.3095618
+               p
+           <num>
+ 1: 0.0522431677
+ 2: 0.0391240914
+ 3: 0.0407312499
+ 4: 0.1192073773
+ 5: 0.1293917200
+ 6: 0.1298091357
+ 7: 0.1300037537
+ 8: 0.0212618103
+ 9: 0.1293917200
+10: 0.1327919502
+11: 0.0702817487
+12: 0.0006079447
+13: 0.0030638564
+14: 0.0084722542
+15: 0.0078471229
+16: 0.0026298465
+17: 0.0034744370
+        mark                unit    df          se approx_log2 exact_log2
+      <char>              <char> <int>       <num>       <num>      <num>
+1: H2AK119ub                date     3 0.094819438  0.39453596 0.40354192
+2: H2AK119ub         suffix_pair     5 0.098669960  0.34437055 0.34671664
+3:  H3K27me1                date     1 0.003155199  0.04443336 0.05153705
+4:  H3K27me1         suffix_pair     3 0.019312154  0.08035630 0.08219057
+5: H2AK119ub date_adjusted_model     7 0.176643525  0.57597340 0.57758190
+6:  H3K27me1 date_adjusted_model     5 0.114398031  0.39926350 0.40198355
+   approx_ratio exact_ratio
+          <num>       <num>
+1:     1.314520    1.322751
+2:     1.269597    1.271663
+3:     1.031278    1.036368
+4:     1.057279    1.058624
+5:     1.490683    1.492346
+6:     1.318834    1.321323
+       n ratio approximate_sd   exact_sd
+   <int> <num>          <num>      <num>
+1:     6  1.10     0.09650468 0.09585168
+2:     6  1.15     0.14151355 0.14055599
+Saved influence and power calculations in 28_spike/tables/precision 
+Sat Dec 26 15:30:30 UTC 2026
+status=0

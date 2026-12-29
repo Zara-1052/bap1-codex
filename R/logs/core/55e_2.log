@@ -1,0 +1,123 @@
+Sat Dec 26 16:27:53 UTC 2026
+Rscript 55_regulatory/section_55e_same_ub.R
+e79b7a3589ecb62f61ac2646febaf53706375c537a1a61fb84d2c46e64e09835  55_regulatory/section_55e_same_ub.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 5
+  case      n not_higher median_change  rise
+  <lgl> <int>      <int>         <dbl> <int>
+1 FALSE  2200         75         0.438  2020
+2 TRUE    971         49         0.275   822
+         arm retained n_T_lower5 n_T_higher5         ub_c         ub_d
+1      other     1181        103         715 2.292353e+00 3.985855e-01
+2       case      682        431          62 2.292354e+00 3.985856e-01
+3 difference       NA         NA          NA 5.323006e-07 1.238387e-07
+  total_adult
+1    6.247874
+2   -8.166828
+3  -14.414703
+  early adult test_sex direction scope model   arm site       weight chrom
+1     1     1        F      gain  rise    Ub other  199 0.0007998487  chr1
+2     1     1        F      gain  rise    Ub other  209 0.0001050464  chr1
+3     1     1        F      gain  rise    Ub other  240 0.0019522699  chr1
+4     1     1        F      gain  rise    Ub other  244 0.0010737250  chr1
+5     1     1        F      gain  rise    Ub other  245 0.0011538005  chr1
+6     1     1        F      gain  rise    Ub other  246 0.0018096897  chr1
+     start      ub_d     ub_c         T         H         M
+1 23062000 0.6781386 1.737762 -4.274761  2.097060 -6.371820
+2 23490000 0.5858176 2.282925  5.446728  4.190880  1.255848
+3 24185000 0.4869340 1.923406  6.589363 -7.065491 13.654858
+4 24194500 0.4060398 2.413000  2.684402 -2.562889  5.247292
+5 24195000 0.1615330 2.598520 11.931824 -6.429680 18.361500
+6 24195500 0.2206334 2.340948  4.328461 -9.227839 14.181301
+3 26 comparisons and 10 single-copy checks
+2 26 comparisons and 10 single-copy checks
+1 26 comparisons and 10 single-copy checks
+4 26 comparisons and 10 single-copy checks
+5 26 comparisons and 10 single-copy checks
+6 26 comparisons and 10 single-copy checks
+7 26 comparisons and 10 single-copy checks
+8 26 comparisons and 10 single-copy checks
+       scope    status  n
+1       high supported 24
+2       high      weak 16
+3    imaging supported 40
+4      peaks supported 32
+5      peaks      weak  8
+6       rise supported 31
+7       rise      weak  9
+8 same_200kb supported 24
+9  same_gene supported 24
+        scope    model      value         lo          hi
+1       peaks      DNA -16.856646 -18.240402 -15.4728906
+2       peaks       Ub -14.818392 -15.944210 -13.6925748
+3       peaks       WT -12.217969 -13.905232 -10.5307049
+4       peaks     ATAC -10.059985 -12.226606  -7.8933627
+5       peaks    local  -6.010584  -9.422753  -2.5984143
+6        rise      DNA -16.875471 -18.612630 -15.1383113
+7        rise       Ub -14.896929 -16.209317 -13.5845398
+8        rise       WT -12.408916 -14.451292 -10.3665409
+9        rise     ATAC -10.365459 -12.854847  -7.8760721
+10       rise    local  -6.525115 -10.006861  -3.0433690
+11       high      DNA -17.378927 -18.968384 -15.7894696
+12       high       Ub -15.767844 -17.122301 -14.4133882
+13       high       WT -12.866002 -15.074768 -10.6572346
+14       high     ATAC -10.811359 -14.528777  -7.0939407
+15       high    local  -4.011909  -8.754002   0.7301852
+16  same_gene      raw -16.137738 -17.234173 -15.0413034
+17  same_gene      DNA -12.530954 -13.598008 -11.4638992
+18  same_gene       Ub -11.985964 -12.995786 -10.9761423
+19 same_200kb      raw -15.955366 -16.798852 -15.1118785
+20 same_200kb      DNA -11.935649 -13.021863 -10.8494345
+21 same_200kb       Ub -11.167371 -12.230884 -10.1038578
+22    imaging      DNA -13.268404 -13.905869 -12.6309382
+23    imaging       Ub -11.902674 -12.496167 -11.3091807
+24    imaging normal3D -11.757783 -12.360756 -11.1548106
+25    imaging regional -12.175769 -12.865858 -11.4856803
+26    imaging    local  -4.559261  -5.723090  -3.3954314
+55_regulatory/tables/geography 2355 estimates
+    scope    status  n
+1    high supported  8
+2    high      weak 16
+3 imaging supported  8
+4   peaks supported 16
+5   peaks      weak  8
+6    rise supported 15
+7    rise      weak  9
+     scope model      value         lo          hi
+1    peaks    WT -12.217966 -13.905229 -10.5307024
+2    peaks  ATAC -10.059976 -12.226594  -7.8933591
+3    peaks local  -6.010549  -9.422634  -2.5984629
+4     rise    WT -12.408912 -14.451287 -10.3665379
+5     rise  ATAC -10.365448 -12.854827  -7.8760691
+6     rise local  -6.524888 -10.006392  -3.0433841
+7     high    WT -12.865982 -15.074738 -10.6572256
+8     high  ATAC -10.811274 -14.528660  -7.0938891
+9     high local  -4.029437  -8.748513   0.6896391
+10 imaging local  -4.559261  -5.723090  -3.3954315
+55_regulatory/tables/geography_single 831 estimates
+	Command being timed: "Rscript 55_regulatory/section_55e_same_ub.R"
+	User time (seconds): 27.75
+	System time (seconds): 4.07
+	Percent of CPU this job got: 217%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 988124
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1599881
+	Voluntary context switches: 293
+	Involuntary context switches: 57
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10408
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 16:28:08 UTC 2026

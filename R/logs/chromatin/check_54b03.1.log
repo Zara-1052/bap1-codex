@@ -1,0 +1,24 @@
+Tue Dec 29 01:47:49 UTC 2026
+Rscript verification/chromatin/check_54b03.R
+54b03_used 2302 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+54b03_slopes 255 rows, 4 fields, maximum error 8.673617e-19 beyond 0 threshold changes 0 
+   trial fitted   all
+   <int>  <int> <int>
+1:     1   1144  1530
+2:     2   1158  1530
+54b03_retained 49 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+   column  octamer partner      review_label                 reason
+    <int>   <char>  <char>            <char>                 <char>
+1:    258 CGGCC...       C incomplete non-CG incomplete outer flank
+2:    259 GGCC....    <NA> incomplete non-CG   missing base after C
+54b03_activity 9 rows, 4 fields, maximum error 6.661338e-16 beyond 0 threshold changes 0 
+54b03_decitabine 1 rows, 3 fields, maximum error 1.179612e-16 beyond 0 threshold changes 0 
+54b03_cell 2 rows, 2 fields, maximum error 4.137801e-13 beyond 0 threshold changes 0 
+                comparison             scope     n           r          r2
+                    <char>            <char> <int>       <num>       <num>
+1: induction vs decitabine deposited non-CGI   256 -0.05313214 0.002823025
+2:             WGBS vs ACE               all   256  0.75748701 0.573786567
+3:             WGBS vs ACE   expanded_nonCGI   256  0.66934980 0.448029159
+Corrected one description, with no change to 49 substrates or 18 estimates.
+Tue Dec 29 01:47:49 UTC 2026
+status=0

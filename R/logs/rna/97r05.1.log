@@ -1,0 +1,66 @@
+Tue Dec 29 02:40:34 UTC 2026
+ Rscript 97_rna_discussion/section_97r05_neighbor_preference.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+      chr   row tile_start emseq_CAother wgbs_CAother emseq_CA wgbs_CA subset
+   <char> <int>      <int>         <int>        <int>    <int>   <int> <char>
+1:   chr1  -314    3130000            -1            0        0       0   main
+2:   chr1  -326    3250000             1            1        0       1   main
+3:   chr1  -331    3300000            -1            0        0       0   main
+   n_candidate_pairs CAC_start CTC_start CAC_CAC CTC_CAC CAC_CTC CTC_CTC CAC_CG
+               <int>     <int>     <int>   <int>   <int>   <int>   <int>  <int>
+1:                 1   3138000   3138600       3       0       2       5      1
+2:                 1   3252000   3253600      10       6       4       8      0
+3:                 2   3306000   3303600       6       3       6       9      0
+   CTC_CG CAC_GC CTC_GC CAC_id CTC_id CAC_index CTC_index  group region_change
+    <int>  <int>  <int>  <int>  <int>     <int>     <int> <char>         <num>
+1:      1     76     75      0      1         1         2    low     -1.388889
+2:      0     87     87      2      3         3         4   high      1.485264
+3:      0     76     76      9      8        10         9    low     -1.350950
+   distance
+      <int>
+1:      600
+2:     1600
+3:     2400
+    group tiles median_separation   minimum   maximum
+   <char> <int>             <num>     <num>     <num>
+1:    low 15802              2800 -9.674087 -1.221113
+2:   high 16119              2800  1.465732 14.820634
+                      track condition  batch replicate       high        low
+                     <char>    <char> <char>     <int>      <num>      <num>
+ 1: adult_gst_ctrl_250724_1      ctrl 250724         1 0.13218765 0.30181903
+ 2: adult_gst_ctrl_250724_2      ctrl 250724         2 0.23627081 0.35767452
+ 3: adult_gst_ctrl_250917_1      ctrl 250917         1 0.08309350 0.17533700
+ 4: adult_gst_ctrl_250917_2      ctrl 250917         2 0.03873266 0.09289044
+ 5: adult_gst_ctrl_250917_3      ctrl 250917         3 0.13072641 0.20010489
+ 6: adult_gst_ctrl_250917_4      ctrl 250917         4 0.11236125 0.16287031
+ 7: adult_gst_ctrl_250917_5      ctrl 250917         5 0.14415066 0.22433852
+ 8:  adult_gst_mut_250724_1       mut 250724         1 0.27568781 0.26157027
+ 9:  adult_gst_mut_250724_2       mut 250724         2 0.31682022 0.27150710
+10:  adult_gst_mut_250917_1       mut 250917         1 0.23708138 0.16670594
+11:  adult_gst_mut_250917_2       mut 250917         2 0.18569549 0.16103239
+12:  adult_gst_mut_250917_3       mut 250917         3 0.23650464 0.17995868
+13:  adult_gst_mut_250917_4       mut 250917         4 0.21465234 0.13506823
+14:  adult_gst_mut_250917_5       mut 250917         5 0.22473525 0.18442102
+     difference
+          <num>
+ 1: -0.16963138
+ 2: -0.12140371
+ 3: -0.09224350
+ 4: -0.05415778
+ 5: -0.06937847
+ 6: -0.05050906
+ 7: -0.08018786
+ 8:  0.01411754
+ 9:  0.04531312
+10:  0.07037544
+11:  0.02466310
+12:  0.05654596
+13:  0.07958411
+14:  0.04031423
+        level diff_log2ratio change_percent low_percent high_percent
+       <char>          <num>          <num>       <num>        <num>
+1:       high     0.11623631       8.390349    5.159396    11.720571
+2:        low    -0.02211015      -1.520875   -4.477136     1.526876
+3: difference     0.13834646      10.064290    7.861873    12.311678
+Saved the matched sequence comparison for 31921 tiles in 97_rna_discussion/tables 
+Tue Dec 29 02:40:37 UTC 2026

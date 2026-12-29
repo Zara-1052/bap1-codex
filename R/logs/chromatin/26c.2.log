@@ -1,0 +1,80 @@
+Sat Dec 26 12:47:56 UTC 2026
+Rscript 26_background/section_26c_quiet_maps.R
+      mark       date n_ctrl_libs n_mut_libs complete
+    <char>     <char>       <int>      <int>   <lgcl>
+ 1:     k4 2025-05-14           2          2     TRUE
+ 2:     k4 2024-07-25           1          1     TRUE
+ 3:     k4 2024-01-03           1          0    FALSE
+ 4:    me1 2024-10-25           2          2     TRUE
+ 5:    me1 2024-08-12           2          2     TRUE
+ 6:     ac 2025-04-01           2          2     TRUE
+ 7:     ac 2024-08-12           2          2     TRUE
+ 8:     ac 2024-01-03           1          1     TRUE
+ 9:     ub 2025-05-14           2          2     TRUE
+10:     ub 2024-07-25           2          2     TRUE
+11:     ub 2024-01-03           1          1     TRUE
+12:     ub 2023-09-27           1          1     TRUE
+    chrom    mb     m     c       dm       dc         lr global_shift
+   <char> <int> <int> <int>    <int>    <int>      <num>        <num>
+1:   chr1     0     0     0 17646694 27275201  0.7689922   -0.1408003
+2:   chr1     1     0     0 17646694 27275201  0.7689922   -0.1408003
+3:   chr1     2     0     0 17646694 27275201  0.7689922   -0.1408003
+4:   chr1     3  3999  5356 17646694 27275201  0.3475212   -0.1408003
+5:   chr1     4  1849  4439 17646694 27275201 -0.4942697   -0.1408003
+6:   chr1     5  1012  2407 17646694 27275201 -0.4806217   -0.1408003
+                         kind                        a                        b
+                       <char>                   <char>                   <char>
+ 1: within_mark_between_dates H2AK119ubLate 2023-09-27 H2AK119ubLate 2024-01-03
+ 2: within_mark_between_dates H2AK119ubLate 2023-09-27 H2AK119ubLate 2024-07-25
+ 3: within_mark_between_dates H2AK119ubLate 2023-09-27 H2AK119ubLate 2025-05-14
+ 4: within_mark_between_dates H2AK119ubLate 2024-01-03 H2AK119ubLate 2024-07-25
+ 5: within_mark_between_dates H2AK119ubLate 2024-01-03 H2AK119ubLate 2025-05-14
+ 6: within_mark_between_dates H2AK119ubLate 2024-07-25 H2AK119ubLate 2025-05-14
+ 7: within_mark_between_dates   H3K27acLate 2024-01-03   H3K27acLate 2024-08-12
+ 8: within_mark_between_dates   H3K27acLate 2024-01-03   H3K27acLate 2025-04-01
+ 9: within_mark_between_dates   H3K27acLate 2024-08-12   H3K27acLate 2025-04-01
+10:           date_mean_vs_ub            H2AK119ubLate              H3K27acLate
+11:           same_date_vs_ub H2AK119ubLate 2024-01-03   H3K27acLate 2024-01-03
+12: within_mark_between_dates  H3K27me1Late 2024-08-12  H3K27me1Late 2024-10-25
+13:           date_mean_vs_ub            H2AK119ubLate             H3K27me1Late
+14: within_mark_between_dates       H3K4me3 2024-07-25       H3K4me3 2025-05-14
+15:           date_mean_vs_ub            H2AK119ubLate                  H3K4me3
+16:           same_date_vs_ub H2AK119ubLate 2024-07-25       H3K4me3 2024-07-25
+17:           same_date_vs_ub H2AK119ubLate 2025-05-14       H3K4me3 2025-05-14
+    n_bins     pearson    spearman
+     <int>       <num>       <num>
+ 1:   2343  0.90956601  0.90569280
+ 2:   2343  0.91162576  0.90402812
+ 3:   2343  0.96387608  0.96724342
+ 4:   2343  0.95932590  0.95558579
+ 5:   2343  0.94120080  0.92974007
+ 6:   2343  0.94613401  0.93326682
+ 7:   2343  0.50716634  0.45820242
+ 8:   2343  0.34608926  0.20008112
+ 9:   2343  0.80886909  0.73014637
+10:   2343 -0.14696969 -0.05522403
+11:   2343  0.09962329  0.13993011
+12:   2343  0.82760961  0.78715564
+13:   2343 -0.50280840 -0.44369759
+14:   2343  0.12386029  0.08617971
+15:   2343  0.07965641  0.10001625
+16:   2343  0.09532619  0.12575081
+17:   2343  0.07450857  0.07151719
+     mark    cls  n_mb between_date_r_min between_date_r_max
+   <char> <char> <int>              <num>              <num>
+1:     ac  inter  1187          0.3264908          0.7485059
+2:    me1  inter  1187          0.8665914          0.8665914
+3:     ub  inter  1187          0.9171790          0.9638877
+4:     ac  genic   935          0.6431692          0.8692890
+5:    me1  genic   935          0.8552580          0.8552580
+6:     ub  genic   935          0.9178349          0.9598769
+      cls     n     ub_me1       ub_ac
+   <char> <int>      <num>       <num>
+1:  inter  1187 -0.6020427 -0.09357269
+2:  genic   935 -0.4690100 -0.28509521
+       n ub_genic_intergenic
+   <int>               <num>
+1:   157           0.5810474
+Saved retained windows and mark comparisons in 26_background/tables/maps 
+Sat Dec 26 12:47:59 UTC 2026
+status=0

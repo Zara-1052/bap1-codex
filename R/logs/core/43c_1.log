@@ -1,0 +1,99 @@
+Sat Dec 26 11:36:22 UTC 2026
+Rscript 43_specificity/section_43c_collection_split.R
+1c974d24ca4cb4f770ac764eb2630afee1b5c2960d4033428e973222fdadd9e9  43_specificity/section_43c_collection_split.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   chrom  center train_atac holdout_atac decile
+6   chr1 3361059  1.0087812    0.8130515     10
+8   chr1 3369802  1.4243340    0.7906652     10
+15  chr1 3508689  0.5371998    0.8738552      8
+16  chr1 3514801  1.6695805    1.7293008     10
+17  chr1 3518093  1.2664524    1.8217895     10
+36  chr1 4332589  0.4713682    0.2405626      8
+   decile train_atac holdout_atac
+1       1 -0.6407471  -0.73126391
+2       2 -0.1904065  -0.27940947
+3       3 -0.0117746  -0.14202973
+4       4  0.1078659  -0.03685543
+5       5  0.2068209   0.01760717
+6       6  0.2950126   0.07436473
+7       7  0.3824824   0.11939073
+8       8  0.4820109   0.18841066
+9       9  0.6177534   0.29177040
+10     10  1.0190047   0.72263525
+frank core 2025-03-10 2 68263 eligible
+frank core 2025-03-10 10 35495 eligible
+frank core 2025-07-31 2 66243 eligible
+frank core 2025-07-31 10 34096 eligible
+frank near 2025-03-10 2 76031 eligible
+frank near 2025-03-10 10 45019 eligible
+frank near 2025-07-31 2 74767 eligible
+frank near 2025-07-31 10 42402 eligible
+lineage core 2025-03-10 2 119385 eligible
+lineage core 2025-03-10 10 37983 eligible
+lineage core 2025-07-31 2 110050 eligible
+lineage core 2025-07-31 10 35694 eligible
+lineage near 2025-03-10 2 156255 eligible
+lineage near 2025-03-10 10 64219 eligible
+lineage near 2025-07-31 2 149846 eligible
+lineage near 2025-07-31 10 58218 eligible
+   reference width      train       test min_signal n_low n_high   outcome
+1      frank   401 2025-03-10 2025-07-31          2  6827   6827 spatial_h
+2      frank   401 2025-03-10 2025-07-31         10  3550   3550 spatial_h
+3      frank   401 2025-07-31 2025-03-10          2  6625   6625 spatial_h
+4      frank   401 2025-07-31 2025-03-10         10  3410   3410 spatial_h
+5      frank  1001 2025-03-10 2025-07-31          2  7604   7603 spatial_h
+6      frank  1001 2025-03-10 2025-07-31         10  4502   4502 spatial_h
+7      frank  1001 2025-07-31 2025-03-10          2  7477   7477 spatial_h
+8      frank  1001 2025-07-31 2025-03-10         10  4241   4241 spatial_h
+9    lineage   401 2025-03-10 2025-07-31          2 11939  11939 spatial_h
+10   lineage   401 2025-03-10 2025-07-31         10  3799   3799 spatial_h
+11   lineage   401 2025-07-31 2025-03-10          2 11005  11005 spatial_h
+12   lineage   401 2025-07-31 2025-03-10         10  3570   3570 spatial_h
+13   lineage  1001 2025-03-10 2025-07-31          2 15626  15626 spatial_h
+14   lineage  1001 2025-03-10 2025-07-31         10  6422   6422 spatial_h
+15   lineage  1001 2025-07-31 2025-03-10          2 14985  14984 spatial_h
+16   lineage  1001 2025-07-31 2025-03-10         10  5822   5822 spatial_h
+   difference       lo       hi  test_atac largest_pair
+1    5.502770 5.397393 5.608147 -1.5785012   -1.4297682
+2    9.545884 9.225267 9.866501 -1.6429228   -1.5077842
+3    6.735367 6.498025 6.972710 -1.3269573   -1.0221461
+4    9.383128 9.185614 9.580642 -1.3924191   -1.1023902
+5    4.383748 4.328228 4.439269 -1.3457624   -1.2052222
+6    8.335799 8.120933 8.550665 -1.4683794   -1.3327851
+7    6.171297 6.010128 6.332466 -1.1363408   -0.8230841
+8    9.102778 8.898594 9.306962 -1.2231501   -0.9253779
+9    3.317648 3.174935 3.460360 -1.3225048   -1.1818611
+10   9.408858 9.120710 9.697006 -1.5583377   -1.4307630
+11   4.546381 4.359572 4.733191 -1.1416296   -0.8449676
+12   9.446259 9.418458 9.474059 -1.3368648   -1.0523568
+13   2.262143 2.081833 2.442454 -1.0302297   -0.9041117
+14   6.581807 6.395281 6.768332 -1.3188088   -1.1871506
+15   3.597158 3.402968 3.791349 -0.9287202   -0.6429177
+16   7.870046 7.691723 8.048370 -1.1089133   -0.8276126
+Collection-split analyses saved in 43_specificity/tables 
+	Command being timed: "Rscript 43_specificity/section_43c_collection_split.R"
+	User time (seconds): 28.23
+	System time (seconds): 1.83
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1924044
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 808660
+	Voluntary context switches: 1822
+	Involuntary context switches: 105
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 47112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 11:36:52 UTC 2026

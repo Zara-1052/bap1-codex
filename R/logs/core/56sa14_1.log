@@ -1,0 +1,55 @@
+Tue Dec 29 01:32:20 UTC 2026
+Rscript 56_strand_audit/section_56sa14_read_the_review.R
+fd30b0262b7cd7cd4ae9fcb772081ac6744f3f57afd5dbaa3c5e3e1cea75d9c1  56_strand_audit/section_56sa14_read_the_review.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 4
+  sample    summed_maxima largest_depth chrom
+  <chr>             <int>         <int> <chr>
+1 ctrl_3139           166            34 chr1 
+2 ctrl_3200           160            27 chr1 
+3 mut_3201             94            16 chr1 
+4 mut_3391            171            45 chr1 
+  pair group sample support    both       pct one_each  mean_mod   discord
+1    1  gain      c  634123 26416.5 4.1658322  20048.5 0.7188806 0.2948422
+2    1  gain      m  634123 31554.0 4.9760062  23646.5 0.6847811 0.2961634
+3    2  gain      c  661819 15357.5 2.3204985  12528.0 0.7266781 0.2916924
+4    2  gain      m  661819  1895.0 0.2863321   1786.5 0.7202067 0.2705805
+  shared_plus shared_minus
+1     24725.5      24489.5
+2     24725.5      24489.5
+3      6615.0       6918.5
+4      6615.0       6918.5
+  pair measure     first     second  estimate        se        lo         hi
+1    1    both 6.6574202  3.5364964 -3.120924 0.5400277 -4.255480 -1.9863677
+2    1  single 1.6491134 -1.5024829 -3.151596 0.5997659 -4.411658 -1.8915349
+3    2    both 6.8045084  3.9885519 -2.815957 1.6360132 -6.253093  0.6211795
+4    2  single 0.9883947 -0.4390365 -1.427431 1.1970149 -3.942266  1.0874038
+5 mean    both        NA         NA -2.968440 0.8865239 -4.830958 -1.1059226
+6 mean  single        NA         NA -2.289514 0.7008467 -3.761938 -0.8170894
+Saved the twelve plotted comparisons to 56_strand_audit/figures 
+	Command being timed: "Rscript 56_strand_audit/section_56sa14_read_the_review.R"
+	User time (seconds): 1.60
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.72
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 203176
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 56489
+	Voluntary context switches: 64
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 01:32:22 UTC 2026

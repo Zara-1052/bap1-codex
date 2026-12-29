@@ -1,0 +1,1710 @@
++ cp 67_snp_blocks/section_67h3_donor_options.R /data2/bap1-r/work/rna/67_connected/R/67_snp_blocks/
++ cd /data2/bap1-r/work/rna/67_connected/R
++ sha256sum 67_snp_blocks/section_67h3_donor_options.R
++ Rscript 67_snp_blocks/section_67h3_donor_options.R
+  state measured observations pair_best pair_selected
+1    B6    FALSE        46146       111             0
+2   het    FALSE         1276        67           133
+3   hom    FALSE          217        26             0
+4    B6     TRUE       100755        65             0
+5   het     TRUE         4400       185           216
+6   hom     TRUE          680       309             0
+Saved the candidate definitions and limits of the historical comparison in 67_snp_blocks/earlier 
++ Rscript 67_snp_blocks/section_67o4_gap_coverage.R
+   mb union union_notlabN n_classical_ge6 shared11 shared11_notlabN ge6_notlabN
+1  40  8859          4963            8358     7277             4352        4818
+2  41  9912          5674            9368     3229             2124        5526
+3  42  9833          5161            9162        0                0        4958
+4  43  4328          2281            3807      365              209        2057
+5  44    36            16               8        4                1           3
+6  45   661           384               4        1                1           4
+7  46  2652          1515               5        4                3           3
+8  47  2979          1726               8        5                1           3
+9  48  2333          1647               2        1                1           1
+10 49  2925          1771             355        2                0         182
+11 50  3608          1979             499        5                1         360
+12 51  6976          3073             932        3                1         380
+   masked shared_lost_to_mask k6_observed k6_measured primary_measured
+1    3896                3540          62          62               62
+2    4238                3842          62          62               62
+3    4672                4204          62          47               49
+4    2047                1750          49          47               48
+5      20                   5          10           0                0
+6     277                   0          34           1                4
+7    1137                   2           0           0                0
+8    1253                   5           6           0                0
+9     686                   1           0           0                0
+10   1154                 173          17           1               37
+11   1629                 139          58          36               53
+12   3903                 552          44          19               37
+  chrom    start      end                     name
+1  chr6 64725000 64735000              Atoh1_locus
+2  chr8 49660000 49835000  Math1cre_insertion_site
+3  chr8 30000000 43000000 Math1cre_haplotype_block
+      group chrom start_mb end_mb n_windows   start     end excluded_bp
+1    fwer05  chr8       32     44        12 3.2e+07 4.4e+07    11000000
+2    fwer05  chr8       49     52         3 4.9e+07 5.2e+07      175000
+3    fwer05  chr8       54     72        18 5.4e+07 7.2e+07           0
+4      core  chr8       49     51         2 4.9e+07 5.1e+07      175000
+5      core  chr8       54     55         1 5.4e+07 5.5e+07           0
+6      core  chr8       56     62         6 5.6e+07 6.2e+07           0
+7      core  chr8       64     65         1 6.4e+07 6.5e+07           0
+8      core  chr8       68     69         1 6.8e+07 6.9e+07           0
+9 core_span  chr8       49     69        20 4.9e+07 6.9e+07      175000
+  retained_bp
+1     1000000
+2     2825000
+3    18000000
+4     1825000
+5     1000000
+6     6000000
+7     1000000
+8     1000000
+9    19825000
+Saved gap availability and overlap with lab exclusions to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:39:04 UTC 2026
++ Rscript 67_snp_blocks/section_67q4_measured_regions.R
+              review
+audit          insufficient not_selected selected
+  insufficient           35            0        0
+  not_selected           97         1793        0
+  selected                3            2       28
+         method chrom start_mb end_mb windows excluded_bp outside_list_bp
+audit.1   audit  chr8       32     44      12    11000000         1000000
+audit.2   audit  chr8       49     52       3      175000         2825000
+audit.3   audit  chr8       54     72      18           0        18000000
+review.1 review  chr8       33     44      11    10000000         1000000
+review.2 review  chr8       50     51       1           0         1000000
+review.3 review  chr8       56     72      16           0        16000000
+       method tested selected elsewhere closest_chrom closest_mb          p
+audit   audit   1923       33         0          chr7         87 0.02778267
+review review   1823       28         0          chr4         58 0.05067104
+            fwer
+audit  0.6213786
+review 0.9203980
+
+FALSE 
+   13 
+    chrom mb n_mut_original n_ctrl_original mut_carriers_original
+468 chr13 22              5               7                     0
+    ctrl_carriers_original p_original fwer_perm_original n_mut_simplified
+468                      0         NA                 NA                5
+    n_ctrl_simplified mut_carriers_simplified ctrl_carriers_simplified
+468                 7                       1                        0
+    p_simplified fwer_perm_simplified
+468           NA                   NA
+Saved the two support masks and boundary results in 67_snp_blocks/genome 
++ date -u
+Sun Dec 27 10:39:04 UTC 2026
++ Rscript 67_snp_blocks/section_67q5_identity_likelihood.R
+    chrom  mb              query             ref state ref_fraction         p
+336 chr14  65 H2AK119ubLateCtrl3 RNAseqLateCtrl6   het    0.8093023 0.4046512
+337 chr14  66 H2AK119ubLateCtrl3 RNAseqLateCtrl6   het    0.7595944 0.3797972
+338 chr14  67 H2AK119ubLateCtrl3 RNAseqLateCtrl6   het    0.9813131 0.4906566
+494 chr18  13 H2AK119ubLateCtrl3 RNAseqLateCtrl6   het    0.8135593 0.4067797
+495 chr18  15 H2AK119ubLateCtrl3 RNAseqLateCtrl6   het    0.8150838 0.4075419
+767  chr4 129 H2AK119ubLateCtrl3 RNAseqLateCtrl6   het    0.9738832 0.4869416
+    alt reads log_probability contradiction measured
+336  27    78       -2.922185         FALSE     TRUE
+337  34    83       -2.577174         FALSE     TRUE
+338  50   106       -2.634554         FALSE     TRUE
+494  21    66       -3.359509         FALSE     TRUE
+495   3    17       -3.499394         FALSE    FALSE
+767  48   108       -2.954416         FALSE     TRUE
+                query                ref windows ref_nonB6_windows_q_measured
+10 H2AK119ubLateCtrl3  H2AK119ubLateMut4     227                            8
+38 H2AK119ubLateCtrl4    RNAseqLateCtrl7    1082                           30
+2   H2AK119ubLateMut3 H2AK119ubLateCtrl3     206                           10
+3   H2AK119ubLateMut4 H2AK119ubLateCtrl3     206                           10
+   contradictions    loglik delta_ll_vs_best
+10              0 -229.7543                0
+38              2 -693.0953                0
+2               0 -218.2071                0
+3               0 -229.8168                0
+64230 query-reference-window measurements saved to 67_snp_blocks/genome/identity/published 
+                query                ref windows ref_nonB6_windows_q_measured
+10 H2AK119ubLateCtrl3  H2AK119ubLateMut4     227                            8
+38 H2AK119ubLateCtrl4    RNAseqLateCtrl7    1082                           30
+2   H2AK119ubLateMut3 H2AK119ubLateCtrl3     206                           10
+3   H2AK119ubLateMut4 H2AK119ubLateCtrl3     206                           10
+   contradictions    loglik delta_ll_vs_best
+10              0 -229.7543                0
+38              2 -693.0953                0
+2               0 -218.2071                0
+3               0 -229.8168                0
+64234 query-reference-window measurements saved to 67_snp_blocks/genome/identity/recalculated 
++ date -u
+Sun Dec 27 10:39:07 UTC 2026
++ Rscript 67_snp_blocks/section_67q6_comparable_references.R
+                                   query                ref panel     scope
+H2AK119ubLateCtrl3.3  H2AK119ubLateCtrl3  H2AK119ubLateMut4   all available
+H2AK119ubLateCtrl3.9  H2AK119ubLateCtrl3    RNAseqLateCtrl6   all available
+H2AK119ubLateCtrl3.23 H2AK119ubLateCtrl3    RNAseqLateCtrl6   RNA available
+H2AK119ubLateCtrl3.34 H2AK119ubLateCtrl3  H2AK119ubLateMut4   all    common
+H2AK119ubLateCtrl3.54 H2AK119ubLateCtrl3    RNAseqLateCtrl6   RNA    common
+H2AK119ubLateCtrl4.10 H2AK119ubLateCtrl4    RNAseqLateCtrl7   all available
+H2AK119ubLateCtrl4.24 H2AK119ubLateCtrl4    RNAseqLateCtrl7   RNA available
+H2AK119ubLateCtrl4.41 H2AK119ubLateCtrl4    RNAseqLateCtrl7   all    common
+H2AK119ubLateCtrl4.55 H2AK119ubLateCtrl4    RNAseqLateCtrl7   RNA    common
+H2AK119ubLateMut3.1    H2AK119ubLateMut3 H2AK119ubLateCtrl3   all available
+H2AK119ubLateMut3.16   H2AK119ubLateMut3     RNAseqLateMut6   all available
+H2AK119ubLateMut3.30   H2AK119ubLateMut3     RNAseqLateMut6   RNA available
+H2AK119ubLateMut3.32   H2AK119ubLateMut3 H2AK119ubLateCtrl3   all    common
+H2AK119ubLateMut3.61   H2AK119ubLateMut3     RNAseqLateMut6   RNA    common
+H2AK119ubLateMut4.1    H2AK119ubLateMut4 H2AK119ubLateCtrl3   all available
+H2AK119ubLateMut4.17   H2AK119ubLateMut4     RNAseqLateMut7   all available
+H2AK119ubLateMut4.31   H2AK119ubLateMut4     RNAseqLateMut7   RNA available
+H2AK119ubLateMut4.32   H2AK119ubLateMut4 H2AK119ubLateCtrl3   all    common
+H2AK119ubLateMut4.62   H2AK119ubLateMut4     RNAseqLateMut7   RNA    common
+                      windows sum_rank mean_rank linked
+H2AK119ubLateCtrl3.3      227        1         3  FALSE
+H2AK119ubLateCtrl3.9     1111        3         1   TRUE
+H2AK119ubLateCtrl3.23    1111        1         1   TRUE
+H2AK119ubLateCtrl3.34     149        1         1  FALSE
+H2AK119ubLateCtrl3.54     916        1         1   TRUE
+H2AK119ubLateCtrl4.10    1082        1         1   TRUE
+H2AK119ubLateCtrl4.24    1082        1         1   TRUE
+H2AK119ubLateCtrl4.41     154        1         1   TRUE
+H2AK119ubLateCtrl4.55     914        1         1   TRUE
+H2AK119ubLateMut3.1       206        1         5  FALSE
+H2AK119ubLateMut3.16     1127        3         1   TRUE
+H2AK119ubLateMut3.30     1127        1         1   TRUE
+H2AK119ubLateMut3.32      150        1         1  FALSE
+H2AK119ubLateMut3.61      913        1         1   TRUE
+H2AK119ubLateMut4.1       206        1         4  FALSE
+H2AK119ubLateMut4.17     1102        3         1   TRUE
+H2AK119ubLateMut4.31     1102        1         1   TRUE
+H2AK119ubLateMut4.32      151        1         1  FALSE
+H2AK119ubLateMut4.62      916        1         1   TRUE
+                                query          winner       runner_up
+H2AK119ubLateCtrl3 H2AK119ubLateCtrl3 RNAseqLateCtrl6  RNAseqLateMut6
+H2AK119ubLateCtrl4 H2AK119ubLateCtrl4 RNAseqLateCtrl7 RNAseqLateCtrl4
+H2AK119ubLateMut3   H2AK119ubLateMut3  RNAseqLateMut6  RNAseqLateMut7
+H2AK119ubLateMut4   H2AK119ubLateMut4  RNAseqLateMut7  RNAseqLateMut6
+                   log_margin released_margin linked
+H2AK119ubLateCtrl3   369.8598          369.86   TRUE
+H2AK119ubLateCtrl4  1052.1106         1052.11   TRUE
+H2AK119ubLateMut3    381.6439          381.65   TRUE
+H2AK119ubLateMut4    116.9128          116.91   TRUE
+Saved total and per-window scores to 67_snp_blocks/genome/identity/published 
+                                   query                ref panel     scope
+H2AK119ubLateCtrl3.3  H2AK119ubLateCtrl3  H2AK119ubLateMut4   all available
+H2AK119ubLateCtrl3.9  H2AK119ubLateCtrl3    RNAseqLateCtrl6   all available
+H2AK119ubLateCtrl3.23 H2AK119ubLateCtrl3    RNAseqLateCtrl6   RNA available
+H2AK119ubLateCtrl3.34 H2AK119ubLateCtrl3  H2AK119ubLateMut4   all    common
+H2AK119ubLateCtrl3.54 H2AK119ubLateCtrl3    RNAseqLateCtrl6   RNA    common
+H2AK119ubLateCtrl4.10 H2AK119ubLateCtrl4    RNAseqLateCtrl7   all available
+H2AK119ubLateCtrl4.24 H2AK119ubLateCtrl4    RNAseqLateCtrl7   RNA available
+H2AK119ubLateCtrl4.41 H2AK119ubLateCtrl4    RNAseqLateCtrl7   all    common
+H2AK119ubLateCtrl4.55 H2AK119ubLateCtrl4    RNAseqLateCtrl7   RNA    common
+H2AK119ubLateMut3.1    H2AK119ubLateMut3 H2AK119ubLateCtrl3   all available
+H2AK119ubLateMut3.16   H2AK119ubLateMut3     RNAseqLateMut6   all available
+H2AK119ubLateMut3.30   H2AK119ubLateMut3     RNAseqLateMut6   RNA available
+H2AK119ubLateMut3.32   H2AK119ubLateMut3 H2AK119ubLateCtrl3   all    common
+H2AK119ubLateMut3.61   H2AK119ubLateMut3     RNAseqLateMut6   RNA    common
+H2AK119ubLateMut4.1    H2AK119ubLateMut4 H2AK119ubLateCtrl3   all available
+H2AK119ubLateMut4.17   H2AK119ubLateMut4     RNAseqLateMut7   all available
+H2AK119ubLateMut4.31   H2AK119ubLateMut4     RNAseqLateMut7   RNA available
+H2AK119ubLateMut4.32   H2AK119ubLateMut4 H2AK119ubLateCtrl3   all    common
+H2AK119ubLateMut4.62   H2AK119ubLateMut4     RNAseqLateMut7   RNA    common
+                      windows sum_rank mean_rank linked
+H2AK119ubLateCtrl3.3      227        1         3  FALSE
+H2AK119ubLateCtrl3.9     1111        3         1   TRUE
+H2AK119ubLateCtrl3.23    1111        1         1   TRUE
+H2AK119ubLateCtrl3.34     149        1         1  FALSE
+H2AK119ubLateCtrl3.54     916        1         1   TRUE
+H2AK119ubLateCtrl4.10    1082        1         1   TRUE
+H2AK119ubLateCtrl4.24    1082        1         1   TRUE
+H2AK119ubLateCtrl4.41     154        1         1   TRUE
+H2AK119ubLateCtrl4.55     914        1         1   TRUE
+H2AK119ubLateMut3.1       206        1         5  FALSE
+H2AK119ubLateMut3.16     1127        3         1   TRUE
+H2AK119ubLateMut3.30     1127        1         1   TRUE
+H2AK119ubLateMut3.32      150        1         1  FALSE
+H2AK119ubLateMut3.61      913        1         1   TRUE
+H2AK119ubLateMut4.1       206        1         4  FALSE
+H2AK119ubLateMut4.17     1102        3         1   TRUE
+H2AK119ubLateMut4.31     1102        1         1   TRUE
+H2AK119ubLateMut4.32      151        1         1  FALSE
+H2AK119ubLateMut4.62      916        1         1   TRUE
+                                query          winner       runner_up
+H2AK119ubLateCtrl3 H2AK119ubLateCtrl3 RNAseqLateCtrl6  RNAseqLateMut6
+H2AK119ubLateCtrl4 H2AK119ubLateCtrl4 RNAseqLateCtrl7 RNAseqLateCtrl4
+H2AK119ubLateMut3   H2AK119ubLateMut3  RNAseqLateMut6  RNAseqLateMut7
+H2AK119ubLateMut4   H2AK119ubLateMut4  RNAseqLateMut7  RNAseqLateMut6
+                   log_margin released_margin linked
+H2AK119ubLateCtrl3   369.8598          369.86   TRUE
+H2AK119ubLateCtrl4  1052.1106         1052.11   TRUE
+H2AK119ubLateMut3    381.6439          381.65   TRUE
+H2AK119ubLateMut4    116.9128          116.91   TRUE
+Saved total and per-window scores to 67_snp_blocks/genome/identity/recalculated 
++ date -u
+Sun Dec 27 10:39:09 UTC 2026
++ Rscript 67_snp_blocks/section_67q7_close_pairs.R
+            first         second            method joint carrier_either
+1        ATACmut2       ATACmut3          identity  1275             31
+2  RNAseqLateMut6 RNAseqLateMut7          identity  1083             27
+3        ATACmut2       ATACmut3         k6_binary  1776             68
+4  RNAseqLateMut6 RNAseqLateMut7         k6_binary  1432             57
+5        ATACmut2       ATACmut3           mixture  1141             36
+6  RNAseqLateMut6 RNAseqLateMut7           mixture  1018             33
+7        ATACmut2       ATACmut3 primary_confident  1666             59
+8  RNAseqLateMut6 RNAseqLateMut7 primary_confident  1318             44
+9        ATACmut2       ATACmut3  primary_measured  1904             80
+10 RNAseqLateMut6 RNAseqLateMut7  primary_measured  1549             68
+   different_carrier het_hom hom_het discordance
+1                  1      11       8  0.03225806
+2                  1       4       2  0.03703704
+3                  3       0       0  0.04411765
+4                  1       0       0  0.01754386
+5                  3      13       8  0.08333333
+6                  1       8       2  0.03030303
+7                  3      17      14  0.05084746
+8                  1      10       3  0.02272727
+9                  7      22      16  0.08750000
+10                 6      16       3  0.08823529
+Saved observed and missing calls under each rule to 67_snp_blocks/genome 
++ date -u
+Sun Dec 27 10:39:10 UTC 2026
++ Rscript 67_snp_blocks/section_67n_atac_indicators.R
+   start end         group           a shared_site_reads     fraction
+1     49  52      controls    1.000126              2096 0.0004771594
+2     49  52          mut1   67.630220              1574 0.0429671029
+3     49  52 other_mutants  351.992600               817 0.4308354957
+4     54  58      controls    1.500078              8439 0.0001777555
+5     54  58          mut1  276.740240              4523 0.0611851072
+6     54  58 other_mutants 1414.989800              4241 0.3336453195
+7     58  62      controls    8.000133             12010 0.0006661226
+8     58  62          mut1  390.566000              7773 0.0502464943
+9     58  62 other_mutants 1944.836900              5140 0.3783729377
+10    64  69      controls  192.531038             15562 0.0123718698
+11    64  69          mut1  499.845750              8210 0.0608825518
+12    64  69 other_mutants 2548.992700              7027 0.3627426640
+                    measure        mut1       others     ratio   other_low
+1 cre_per_million_autosomal 1.603000000  5.303000000 0.3022817 3.696000000
+2  cre_per_million_unmapped 2.621000000 13.890000000 0.1886969 7.712000000
+3                Y_per_auto 0.009932423  0.003622498 2.7418715 0.001928859
+4                X_per_auto 0.026151354  0.019310265 1.3542721 0.017897442
+5                     ratio 0.066108007  0.025751073 2.5671943 0.012605042
+    other_high control_low control_high    direct
+1  6.040000000 0.000000000   0.07724000 0.3022973
+2 14.570000000 0.000000000   0.16430000 0.1887473
+3  0.004130403 0.001973127   0.01044815 2.7418715
+4  0.020091146 0.017498881   0.02542495 1.3542721
+5  0.041666667 0.051502146   0.26635514 2.5671943
+               lib windows intermediate       frac
+7         ATACmut1    1630           74 0.04539877
+3        ATACctrl3    1161           21 0.01808786
+29 RNAseqLateCtrl5     810           13 0.01604938
+22      Ring1Bmut2    1062           16 0.01506591
+34  RNAseqLateMut3     946           13 0.01374207
+19     Ring1Bctrl3    1192           16 0.01342282
+Saved support in 39912 full-depth library windows to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:39:11 UTC 2026
++ Rscript 67_snp_blocks/section_67n2_atac_contrasts.R
+valid
+TRUE 
+ 792 
+ATACctrl1 ATACctrl2 ATACctrl3 ATACctrl4 ATACctrl5 ATACctrl6  ATACmut1  ATACmut2 
+ 1.673259  2.087137  1.519321  1.782458  1.875589  1.872032  1.505572  1.647936 
+ ATACmut3  ATACmut4  ATACmut5  ATACmut6 
+ 1.692240  1.454336  1.459653  1.447877 
+  numerator denominator method     metric  delta_6v6  delta_5v6 change_pct
+1 FrankLate  FrankEarly proper core_ratio -0.2670303 -0.2612243   -2.17429
+  mut1_position_ctrl0_mut1   sd_ctrl sd_mut_wo ctrl1_position_ctrl0_mut1
+1                 1.133357 0.1941574 0.1194853                 0.5369445
+, , direction_changed = FALSE
+
+       all_six
+without FALSE TRUE
+  FALSE   321   30
+  TRUE     10  374
+
+, , direction_changed = TRUE
+
+       all_six
+without FALSE TRUE
+  FALSE    57    0
+  TRUE      0    0
+
+384 of 792 chromatin contrasts selected. Saved in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:39:12 UTC 2026
++ Rscript 67_snp_blocks/section_67n3_atac_leave_out.R
+   selection             field   n           low         q25     median
+1    without          pos_mut1 384     -2.125034   0.4992925  0.7832304
+2    without         pos_ctrl1 384     -2.630070  -0.3017743  0.1009270
+3    without chg_drop_ATACmut1 384    -22.117577  -3.1136459  3.7482475
+4    without chg_drop_ATACmut2 384    -35.162731  -9.8368043 -4.5967506
+5    without chg_drop_ATACmut3 384    -60.686149  -7.9108021 -2.4819272
+6    without chg_drop_ATACmut4 384    -43.062601  -2.1882792  1.1986697
+7    without chg_drop_ATACmut5 384    -20.407785  -1.2668776  0.6148661
+8    without chg_drop_ATACmut6 384    -24.254668   0.1298646  2.7438359
+11       all chg_drop_ATACmut1 792 -12260.384988 -27.9139464 -2.5169101
+19       six chg_drop_ATACmut1 404    -33.278991  -5.7213289  2.7381431
+         q75        high absolute_median
+1  1.1928227    2.703921       0.7856675
+2  0.6363190    1.599537       0.4525281
+3  9.1049480  108.698142       6.8897793
+4  0.4048598   27.603296       5.3378096
+5  0.9765724   20.102558       4.7757173
+6  3.4707831   19.979223       2.9806507
+7  4.2589478   83.340944       2.7867874
+8  6.4518168   40.292159       3.9977219
+11 8.8190111 1146.775964      15.8295536
+19 7.9355209   40.005506       7.0817751
+   n      low      q25   median     q75   high absolute_median
+1 40 -0.15755 0.578345 0.796845 1.08505 1.5562        0.796845
+   n      low       q25   median     q75   high absolute_median
+1 40 -8.46245 -1.397675 3.504925 7.55875 23.904          4.8515
+40 selected of 44 possible pairs across 6 methods and 3 metrics
+    n       low         q25    median       q75     high absolute_median
+1 427 -1.672095 -0.09407745 0.2959961 0.9637047 3.119749       0.6030883
+         lib n_selected median_position          q25         q75
+1  ATACctrl1        427     0.295996066 -0.094077446  0.96370466
+2  ATACctrl2        351     0.180249734 -0.252837004  0.62675466
+3  ATACctrl3        480     0.599940412 -0.002180481  1.26339583
+4  ATACctrl4        353     0.009557875 -0.273902405  0.24860820
+5  ATACctrl5        344    -0.269737348 -0.633540467 -0.03439613
+6  ATACctrl6        338    -0.154646307 -0.498516185  0.10142835
+7   ATACmut1        384     0.783230361  0.499292472  1.19282265
+8   ATACmut2        401     1.190692768  0.879827752  1.54542973
+9   ATACmut3        401     1.073269415  0.782578031  1.40190870
+10  ATACmut4        403     0.919477933  0.773794463  1.10549591
+11  ATACmut5        400     0.960677773  0.747187482  1.06895077
+12  ATACmut6        407     0.827298681  0.615457326  0.97461500
+       
+        FALSE TRUE
+  FALSE     6    0
+  TRUE      0    6
+Saved symmetric and original leave-one-out comparisons in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:39:12 UTC 2026
++ Rscript 67_snp_blocks/section_67n4_atac_components.R
+eligible
+FALSE  TRUE 
+ 1083  1329 
+     target             candidate     weight      gradient
+2  ATACmut1             ATACctrl2 0.22434417  2.707337e-15
+4  ATACmut1             ATACctrl4 0.05958938  2.254167e-15
+5  ATACmut1             ATACctrl5 0.43200230 -1.110223e-16
+20 ATACmut1 DevWT_H2AK119ub_late1 0.07986044  2.220446e-15
+23 ATACmut1 DevWT_H2AK119ub_late4 0.05965254  4.302114e-16
+    target windows        r2 sum_weights
+1 ATACmut1    1329 0.8503832   0.9455743
+                                                                          top_weights
+1 ATACctrl5:0.43;ATACctrl2:0.22;DevWT_H2AK119ub_late1:0.08;DevWT_H2AK119ub_late4:0.06
+  n_weights_ge_0p1
+1                2
+             target windows        r2 sum_weights
+ATACctrl1 ATACctrl1    1329 0.5121595   1.2289032
+ATACctrl2 ATACctrl2    1329 0.6289625   0.8424367
+ATACctrl3 ATACctrl3    1329 0.6041939   1.1880160
+ATACctrl4 ATACctrl4    1329 0.7045446   1.0209868
+ATACctrl5 ATACctrl5    1329 0.7615918   1.4688840
+ATACctrl6 ATACctrl6    1329 0.6751551   0.6774102
+ATACmut1   ATACmut1    1329 0.8503832   0.9455743
+ATACmut2   ATACmut2    1329 0.6536954   0.8760554
+ATACmut3   ATACmut3    1329 0.7464114   1.7384312
+ATACmut4   ATACmut4    1329 0.7150184   0.9275847
+ATACmut5   ATACmut5    1329 0.8487887   1.2641034
+ATACmut6   ATACmut6    1329 0.7190022   1.4568590
+                                                                                  top_weights
+ATACctrl1                   Ring1Bctrl2:0.36;Ring1Bctrl1:0.31;Ring1Bctrl3:0.22;ATACctrl3:0.18
+ATACctrl2              ATACmut1:0.29;ATACmut3:0.25;DevWT_H2AK119ub_late1:0.12;Ring1Bmut2:0.10
+ATACctrl3                          ATACctrl1:0.24;ATACmut6:0.19;ATACctrl4:0.19;ATACctrl6:0.13
+ATACctrl4                        ATACctrl5:0.28;Ring1Bctrl4:0.22;ATACmut4:0.22;ATACctrl6:0.17
+ATACctrl5                           ATACctrl6:0.52;ATACmut1:0.50;ATACmut5:0.22;ATACctrl4:0.22
+ATACctrl6                          ATACctrl5:0.28;ATACmut6:0.27;ATACctrl4:0.07;ATACctrl1:0.02
+ATACmut1  ATACctrl5:0.43;ATACctrl2:0.22;DevWT_H2AK119ub_late1:0.08;DevWT_H2AK119ub_late4:0.06
+ATACmut2              ATACmut3:0.52;DevWT_H2AK119ub_late4:0.15;ATACmut4:0.10;Ring1Bctrl4:0.05
+ATACmut3                           ATACmut2:0.57;ATACctrl2:0.35;Ring1Bmut4:0.32;ATACmut4:0.28
+ATACmut4                           Ring1Bmut4:0.49;ATACctrl4:0.23;ATACmut3:0.11;ATACmut2:0.06
+ATACmut5                           ATACctrl5:0.40;Ring1Bmut4:0.39;ATACmut4:0.26;ATACmut6:0.11
+ATACmut6                           ATACctrl6:0.71;ATACmut4:0.25;ATACmut5:0.22;Ring1Bmut4:0.19
+          n_weights_ge_0p1
+ATACctrl1                4
+ATACctrl2                4
+ATACctrl3                5
+ATACctrl4                4
+ATACctrl5                4
+ATACctrl6                2
+ATACmut1                 2
+ATACmut2                 3
+ATACmut3                 5
+ATACmut4                 3
+ATACmut5                 4
+ATACmut6                 4
+The fitted sums are unconstrained. Saved design, weights and predictions to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:39:13 UTC 2026
++ Rscript 67_snp_blocks/section_67n5_atac_distributions.R
+           category
+lib           b6 intermediate  het  hom
+  ATACctrl1 1552           19   42   15
+  ATACctrl2 1391           17   67    2
+  ATACctrl3 1295           25   47    3
+  ATACctrl4 1260           15   25    2
+  ATACctrl5 1172            9   15   14
+  ATACctrl6 1195           12   24    0
+  ATACmut1  1590           77   36   10
+  ATACmut2  1240           13   28   11
+  ATACmut3  1106           10   22   19
+  ATACmut4  1237            6   18    5
+  ATACmut5  1228           17   41    3
+  ATACmut6  1233           17   49    3
+         lib windows intermediate_all intermediate_share_of_nonB6
+1  ATACctrl1    1628      0.011670762                   0.2500000
+2  ATACctrl2    1477      0.011509817                   0.1976744
+3  ATACctrl3    1370      0.018248175                   0.3333333
+4  ATACctrl4    1302      0.011520737                   0.3571429
+5  ATACctrl5    1210      0.007438017                   0.2368421
+6  ATACctrl6    1231      0.009748172                   0.3333333
+7   ATACmut1    1713      0.044950379                   0.6260163
+8   ATACmut2    1292      0.010061920                   0.2500000
+9   ATACmut3    1157      0.008643042                   0.1960784
+10  ATACmut4    1266      0.004739336                   0.2068966
+11  ATACmut5    1289      0.013188518                   0.2786885
+12  ATACmut6    1302      0.013056836                   0.2463768
+ATACmut1 non-B6 ratios in 67_snp_blocks/tables 
+  [1] 0.10 0.10 0.10 0.11 0.12 0.12 0.12 0.13 0.13 0.13 0.14 0.15 0.15 0.16 0.17
+ [16] 0.17 0.17 0.17 0.17 0.18 0.18 0.19 0.20 0.20 0.21 0.21 0.21 0.22 0.23 0.24
+ [31] 0.25 0.26 0.26 0.26 0.27 0.28 0.30 0.32 0.35 0.36 0.36 0.37 0.39 0.39 0.40
+ [46] 0.41 0.43 0.44 0.44 0.45 0.45 0.45 0.47 0.48 0.48 0.48 0.49 0.50 0.50 0.51
+ [61] 0.52 0.52 0.54 0.55 0.56 0.58 0.58 0.59 0.62 0.62 0.62 0.63 0.67 0.67 0.68
+ [76] 0.68 0.69 0.74 0.78 0.79 0.79 0.80 0.83 0.84 0.85 0.88 0.89 0.89 0.90 0.90
+ [91] 0.91 0.92 0.94 0.94 0.95 0.97 0.97 0.99 1.02 1.02 1.05 1.05 1.14 1.15 1.20
+[106] 1.22 1.22 1.23 1.23 1.26 1.29 1.31 1.36 1.40 1.41 1.45 1.61 1.63 1.65 1.72
+[121] 1.85 1.87 2.49
++ date -u
+Sun Dec 27 10:39:14 UTC 2026
++ Rscript 67_snp_blocks/section_67n6_peak_support.R
+       segment      lib genotype alt reads alt_frac_capped
+3 49.835-50.00 ATACmut1      mut   0     2               0
+4 49.835-50.00 ATACmut2      mut   0     1               0
+5 49.835-50.00 ATACmut4      mut   1     1               1
+6 49.835-50.00 ATACmut5      mut   0     3               0
+       lib nalt     n
+1 ATACmut1 2535 25199
+2 ATACmut2 1597  6618
+3 ATACmut3 1619  4341
+4 ATACmut4 2021  5227
+5 ATACmut5 2209  5368
+6 ATACmut6 2232  5769
+       lib  stratum sites reads alt_frac level_vs_het level_vs_het_capped20
+1 ATACmut1 bottom25  2990  5560  0.06187       0.1753                0.1753
+2 ATACmut1    25-75  3700  8876  0.05363       0.1477                0.1477
+3 ATACmut1    75-95  1454  4092  0.05572       0.1499                0.1499
+4 ATACmut1     top5   516  6671  0.22290       0.5660                0.4411
+   alt solutions min_k_depth max_k_depth
+1  344        25       43160       43184
+2  476        48       70877       70924
+3  228        22       33452       33473
+4 1487        10       57794       57803
+   stratum min_raw max_raw min_capped max_capped
+1      all  0.4811   1.140     0.7223      1.140
+2 bottom25  0.8117   1.028     0.8117      1.028
+3    25-75  0.8358   1.140     0.8358      1.140
+4    75-95  0.8656   1.045     0.8656      1.045
+5     top5  0.4811   1.058     0.7223      1.080
+Saved the pooled check and conditional assignments in 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:39:14 UTC 2026
++ /home/ubuntu/miniconda3/envs/cleave/bin/Rscript 67_snp_blocks/section_67n7_atac_figure.R
+       lib windows  percent n_selected median_position
+7 ATACmut1    1713 4.495038        384       0.7832304
+Saved 67_snp_blocks/figures/atac_mut1.pdf 
++ date -u
+Sun Dec 27 10:39:16 UTC 2026
++ Rscript 67_snp_blocks/section_67o_verifier_sites.R
+
+FALSE  TRUE 
+  348    19 
+                                  panel positions chromosomes
+all_candidates           all_candidates       367           1
+unmasked_candidates unmasked_candidates       348           1
+Saved SNP intervals and allele labels to 67_snp_blocks/pileup/candidates 
++ date -u
+Sun Dec 27 10:39:17 UTC 2026
++ Rscript 67_snp_blocks/section_67o2_pileups.R
+ [1] "mpileup"                                 
+ [2] "-B"                                      
+ [3] "-q"                                      
+ [4] "30"                                      
+ [5] "-Q"                                      
+ [6] "20"                                      
+ [7] "--ff"                                    
+ [8] "UNMAP,SECONDARY,QCFAIL,DUP,SUPPLEMENTARY"
+ [9] "-d"                                      
+[10] "1000000"                                 
+[11] "--no-output-ins"                         
+[12] "--no-output-ins"                         
+[13] "--no-output-del"                         
+[14] "--no-output-del"                         
+[15] "--no-output-ends"                        
+$regional_first
+[1] "chr8:28000001-75000000"  "chr14:28000001-35000000"
+
+$regional_positions
+[1] "chr8:28000001-75000000"  "chr14:28000001-35000000"
+
+$all_candidates
+[1] "chr8:44000001-69000000"
+
+[mpileup] 1 samples in 1 input files
+[mpileup] 1 samples in 1 input files
+ATACctrl2 all_candidates 270 parsed positions and 6424 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+ATACctrl1 all_candidates 315 parsed positions and 3633 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+ATACctrl3 all_candidates 250 parsed positions and 1947 REF or ALT observations
+ATACctrl4 all_candidates 243 parsed positions and 3102 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+[mpileup] 1 samples in 1 input files
+ATACctrl5 all_candidates 208 parsed positions and 2593 REF or ALT observations
+ATACctrl6 all_candidates 234 parsed positions and 3438 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+[mpileup] 1 samples in 1 input files
+ATACmut2 all_candidates 289 parsed positions and 4119 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+ATACmut1 all_candidates 335 parsed positions and 6221 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+ATACmut3 all_candidates 257 parsed positions and 2723 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+ATACmut4 all_candidates 267 parsed positions and 3293 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+ATACmut5 all_candidates 263 parsed positions and 2850 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+ATACmut6 all_candidates 290 parsed positions and 3235 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl1 all_candidates 302 parsed positions and 3988 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bmut1 all_candidates 303 parsed positions and 4934 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl2 all_candidates 247 parsed positions and 3733 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bmut2 all_candidates 278 parsed positions and 3202 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl3 all_candidates 210 parsed positions and 3978 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bmut3 all_candidates 263 parsed positions and 1788 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bctrl4 all_candidates 113 parsed positions and 429 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+Ring1Bmut4 all_candidates 180 parsed positions and 765 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl1 all_candidates 247 parsed positions and 306 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl2 all_candidates 239 parsed positions and 456 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl3 all_candidates 220 parsed positions and 292 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl4 all_candidates 235 parsed positions and 234 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl5 all_candidates 187 parsed positions and 397 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl6 all_candidates 161 parsed positions and 310 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateCtrl7 all_candidates 183 parsed positions and 366 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut1 all_candidates 170 parsed positions and 276 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut2 all_candidates 252 parsed positions and 450 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut3 all_candidates 248 parsed positions and 534 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut4 all_candidates 185 parsed positions and 393 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut5 all_candidates 175 parsed positions and 371 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut6 all_candidates 222 parsed positions and 402 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+RNAseqLateMut7 all_candidates 207 parsed positions and 370 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+DevWT_H2AK119ub_late1 all_candidates 311 parsed positions and 1234 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+DevWT_H2AK119ub_late2 all_candidates 307 parsed positions and 1338 REF or ALT observations
+[mpileup] 1 samples in 1 input files
+DevWT_H2AK119ub_late3 all_candidates 289 parsed positions and 1351 REF or ALT observations
+DevWT_H2AK119ub_late4 all_candidates 256 parsed positions and 826 REF or ALT observations
+
+all_candidates 
+            38 
+Saved per-library site observations in 67_snp_blocks/pileup/candidates/counts 
++ date -u
+Sun Dec 27 10:40:04 UTC 2026
++ Rscript 67_snp_blocks/section_67o3_depth_strata.R
+ATACctrl1 ATACctrl2 ATACctrl3 ATACctrl4 ATACctrl5 ATACctrl6  ATACmut1  ATACmut2 
+     3134      5637      1680      2758      2217      3006      5345      3565 
+ ATACmut3  ATACmut4  ATACmut5  ATACmut6 
+     2386      2818      2476      2741 
+          
+stratum    FALSE TRUE
+  bottom25    13   69
+  25-75        4  125
+  75-95        0   56
+  top5         0   14
+                       lib  stratum sites reads  alt_frac level_vs_het
+bottom25.ATACmut1 ATACmut1 bottom25    69   187 0.1122995           NA
+25-75.ATACmut1    ATACmut1    25-75   125   751 0.2010652           NA
+75-95.ATACmut1    ATACmut1    75-95    56  1328 0.3192771           NA
+top5.ATACmut1     ATACmut1     top5    14  3079 0.2997727           NA
+bottom25.ATACmut2 ATACmut2 bottom25    38    68 0.5441176           NA
+25-75.ATACmut2    ATACmut2    25-75   121   360 0.4333333           NA
+75-95.ATACmut2    ATACmut2    75-95    56   826 0.4782082           NA
+top5.ATACmut2     ATACmut2     top5    14  2311 0.2717438           NA
+bottom25.ATACmut3 ATACmut3 bottom25    41    60 0.4166667           NA
+25-75.ATACmut3    ATACmut3    25-75   107   294 0.5510204           NA
+75-95.ATACmut3    ATACmut3    75-95    55   599 0.5041736           NA
+top5.ATACmut3     ATACmut3     top5    14  1433 0.4019539           NA
+bottom25.ATACmut4 ATACmut4 bottom25    30    58 0.5344828           NA
+25-75.ATACmut4    ATACmut4    25-75   105   270 0.5666667           NA
+75-95.ATACmut4    ATACmut4    75-95    56   784 0.4630102           NA
+top5.ATACmut4     ATACmut4     top5    14  1706 0.4683470           NA
+bottom25.ATACmut5 ATACmut5 bottom25    34    50 0.4200000           NA
+25-75.ATACmut5    ATACmut5    25-75    99   276 0.5144928           NA
+75-95.ATACmut5    ATACmut5    75-95    56   753 0.5325365           NA
+top5.ATACmut5     ATACmut5     top5    14  1397 0.4609878           NA
+bottom25.ATACmut6 ATACmut6 bottom25    42    75 0.4133333           NA
+25-75.ATACmut6    ATACmut6    25-75   115   338 0.4733728           NA
+75-95.ATACmut6    ATACmut6    75-95    55   734 0.4945504           NA
+top5.ATACmut6     ATACmut6     top5    14  1594 0.4485571           NA
+                  level_vs_het_capped20 alt reads_capped alt_capped
+bottom25.ATACmut1                    NA  21          187   21.00000
+25-75.ATACmut1                       NA 151          751  151.00000
+75-95.ATACmut1                       NA 424          951  284.01885
+top5.ATACmut1                        NA 923          280   84.25803
+bottom25.ATACmut2                    NA  37           68   37.00000
+25-75.ATACmut2                       NA 156          360  156.00000
+75-95.ATACmut2                       NA 395          724  347.34372
+top5.ATACmut2                        NA 628          280   94.21554
+bottom25.ATACmut3                    NA  25           60   25.00000
+25-75.ATACmut3                       NA 162          294  162.00000
+75-95.ATACmut3                       NA 302          554  272.34705
+top5.ATACmut3                        NA 576          280  109.19771
+bottom25.ATACmut4                    NA  31           58   31.00000
+25-75.ATACmut4                       NA 153          270  153.00000
+75-95.ATACmut4                       NA 363          673  308.83256
+top5.ATACmut4                        NA 799          280  133.40505
+bottom25.ATACmut5                    NA  21           50   21.00000
+25-75.ATACmut5                       NA 142          276  142.00000
+75-95.ATACmut5                       NA 401          676  363.16721
+top5.ATACmut5                        NA 644          280  118.37469
+bottom25.ATACmut6                    NA  31           75   31.00000
+25-75.ATACmut6                       NA 160          338  160.00000
+75-95.ATACmut6                       NA 363          671  330.32153
+top5.ATACmut6                        NA 715          280  129.82414
+                  alt_frac_capped
+bottom25.ATACmut1       0.1122995
+25-75.ATACmut1          0.2010652
+75-95.ATACmut1          0.2986528
+top5.ATACmut1           0.3009215
+bottom25.ATACmut2       0.5441176
+25-75.ATACmut2          0.4333333
+75-95.ATACmut2          0.4797565
+top5.ATACmut2           0.3364841
+bottom25.ATACmut3       0.4166667
+25-75.ATACmut3          0.5510204
+75-95.ATACmut3          0.4916012
+top5.ATACmut3           0.3899918
+bottom25.ATACmut4       0.5344828
+25-75.ATACmut4          0.5666667
+75-95.ATACmut4          0.4588894
+top5.ATACmut4           0.4764466
+bottom25.ATACmut5       0.4200000
+25-75.ATACmut5          0.5144928
+75-95.ATACmut5          0.5372296
+top5.ATACmut5           0.4227668
+bottom25.ATACmut6       0.4133333
+25-75.ATACmut6          0.4733728
+75-95.ATACmut6          0.4922825
+top5.ATACmut6           0.4636577
+Saved observed strata for candidates in 67_snp_blocks/pileup/candidates 
++ date -u
+Sun Dec 27 10:40:05 UTC 2026
++ Rscript 67_snp_blocks/section_67p7_gap_carriers.R
+              cls       genotype nalt     n sites     alt_frac
+1  0 (B6sub only)           ctrl   77  4053   278 0.0189982729
+2  0 (B6sub only)            mut   39  4348   277 0.0089696412
+3  0 (B6sub only) wt_development    1  1607   265 0.0006222775
+4             1-2           ctrl  287  6995   613 0.0410293066
+5             1-2            mut 1304  6387   580 0.2041647096
+6             1-2 wt_development  456  3192   550 0.1428571429
+7             3-5           ctrl  460 60575  4125 0.0075938919
+8             3-5            mut 8616 59456  4079 0.1449138859
+9             3-5 wt_development 1691 24477  3837 0.0690852637
+10           6-11           ctrl  212   321    13 0.6604361371
+11           6-11            mut  225   287    11 0.7839721254
+12           6-11 wt_development   37    77    13 0.4805194805
+         strain genotype sites alt reads   fraction
+2   129S1_SvImJ      mut    16   8   161 0.04968944
+5  129P2_OlaHsd      mut    25   7   276 0.02536232
+8  129S5SvEvBrd      mut    10   2    98 0.02040816
+11       FVB_NJ      mut    10   0   200 0.00000000
+14      BALB_cJ      mut     6   0    93 0.00000000
+17       DBA_2J      mut     6   0    66 0.00000000
+20        CBA_J      mut    10  16    95 0.16842105
+23      C3H_HeJ      mut     4   0    52 0.00000000
+26          A_J      mut     2   0    11 0.00000000
+29        AKR_J      mut     4   0    67 0.00000000
+32   NOD_ShiLtJ      mut     7   0   134 0.00000000
+         lib  segment alt reads alt_frac_capped reads_capped genotype animal
+151 ATACmut1    43-44   2   291        0.006873          291      mut    A07
+152 ATACmut1    44-46   0  1821        0.000000          681      mut    A07
+153 ATACmut1    46-48 338  7053        0.030970         6502      mut    A07
+154 ATACmut1 48-49.66 171  3432        0.049830         3432      mut    A07
+155 ATACmut1 44-49.66 509 12306        0.035080        10620      mut    A07
+         call
+151        B6
+152        B6
+153 ambiguous
+154 ambiguous
+155 ambiguous
+          segment mut_carrier mut_ambig ctrl_carrier ctrl_ambig
+43-44       43-44           1         0            0          0
+44-46       44-46           0         0            0          0
+46-48       46-48          24         1            1          7
+48-49.66 48-49.66          14         1            1          0
+44-49.66 44-49.66          24         1            1          6
+         fisher_p_ambig_as_noncarrier p_ambig_as_carrier
+43-44                    4.444444e-01       4.444444e-01
+44-46                    1.000000e+00       1.000000e+00
+46-48                    9.904232e-12       2.196676e-07
+48-49.66                 6.929190e-07       5.656481e-08
+44-49.66                 9.904232e-12       5.325275e-08
+Saved the five exploratory comparisons to 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:40:08 UTC 2026
++ Rscript 67_snp_blocks/section_67p8_gap_bins.R
+                  lib genotype     assay animal         grp
+3  H2AK119ubLateCtrl3     ctrl H2AK119ub    A19 crepos_ctrl
+16  H3K27me1LateCtrl2     ctrl  H3K27me1    A30  flank_ctrl
+18  H3K27me1LateCtrl4     ctrl  H3K27me1    A32  flank_ctrl
+23  H3K27me3LateCtrl1     ctrl  H3K27me3    A18  flank_ctrl
+26          ATACctrl2     ctrl      ATAC    A02  flank_ctrl
+27          ATACctrl3     ctrl      ATAC    A03  flank_ctrl
+45    RNAseqLateCtrl1     ctrl       RNA    A37  flank_ctrl
+50    RNAseqLateCtrl6     ctrl       RNA    A19 crepos_ctrl
+51    RNAseqLateCtrl7     ctrl       RNA    A20  flank_ctrl
+
+   ATACmut1 crepos_ctrl  flank_ctrl     mutants  other_ctrl 
+          1           2           7          28          20 
+    cls  bin        grp   nn   alt
+76 k1_5 46.0 flank_ctrl  876 0.008
+77 k1_5 46.5 flank_ctrl 3101 0.066
+78 k1_5 47.0 flank_ctrl 2409 0.049
+79 k1_5 47.5 flank_ctrl 1843 0.000
+80 k1_5 48.0 flank_ctrl 1392 0.002
+81 k1_5 48.5 flank_ctrl  834 0.002
+82 k1_5 49.0 flank_ctrl  251 0.000
+83 k1_5 49.5 flank_ctrl   43 0.000
+Saved 102 supported cells and both coarser aggregates in 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:40:08 UTC 2026
++ Rscript 67_snp_blocks/section_67p9_region_choice.R
+           rule       lo      hi       bp already_flagged outside_list
+1  initial_core 49000000 6.9e+07 20000000          175000     19825000
+2 minority_core 47500000 6.9e+07 21500000          175000     21325000
+3 extended_test 44000000 6.9e+07 25000000          175000     24825000
+4   review_flag 30000000 7.2e+07 42000000        13175000     28825000
+                                        assay          rule inside hits outside
+initial_core.adult                      adult  initial_core     84   11   17995
+initial_core.adult_H2AK119ub  adult_H2AK119ub  initial_core    134  102   40718
+initial_core.p12                          p12  initial_core     43    6   14454
+minority_core.adult                     adult minority_core     92   14   17987
+minority_core.adult_H2AK119ub adult_H2AK119ub minority_core    161  118   40691
+minority_core.p12                         p12 minority_core     52   10   14445
+extended_test.adult                     adult extended_test    118   15   17961
+extended_test.adult_H2AK119ub adult_H2AK119ub extended_test    220  158   40632
+extended_test.p12                         p12 extended_test     73   12   14424
+review_flag.adult                       adult   review_flag    277   25   17802
+review_flag.adult_H2AK119ub   adult_H2AK119ub   review_flag    509  312   40343
+review_flag.p12                           p12   review_flag    198   26   14299
+                              other_hits flagged extra_hits sample_or
+initial_core.adult                  1532       0         11  1.619273
+initial_core.adult_H2AK119ub       16458       2        101  4.698551
+initial_core.p12                    1512       0          6  1.388031
+minority_core.adult                 1529       0         14  1.931982
+minority_core.adult_H2AK119ub      16442       2        117  4.047182
+minority_core.p12                   1508       0         10  2.042598
+extended_test.adult                 1528       0         15  1.566201
+extended_test.adult_H2AK119ub      16402       2        157  3.764627
+extended_test.p12                   1506       0         12  1.687414
+review_flag.adult                   1518      58         19  1.064214
+review_flag.adult_H2AK119ub        16248     204        165  2.348634
+review_flag.p12                     1492      41         18  1.297548
+                              conditional_or        lo       hi            p
+initial_core.adult                  1.619220 0.7727297 3.078990 1.652557e-01
+initial_core.adult_H2AK119ub        4.698380 3.1293883 7.229141 8.867352e-17
+initial_core.p12                    1.387995 0.4780147 3.324851 4.499740e-01
+minority_core.adult                 1.931890 1.0072751 3.448887 3.617427e-02
+minority_core.adult_H2AK119ub       4.047047 2.8302457 5.883468 5.968518e-17
+minority_core.p12                   2.042466 0.9118605 4.147442 6.342445e-02
+extended_test.adult                 1.566154 0.8437806 2.713594 1.331513e-01
+extended_test.adult_H2AK119ub       3.764507 2.7874623 5.138597 5.463685e-21
+extended_test.p12                   1.687340 0.8249753 3.174169 1.206473e-01
+review_flag.adult                   1.064210 0.6734495 1.614281 7.449309e-01
+review_flag.adult_H2AK119ub         2.348584 1.9563584 2.824855 3.320358e-21
+review_flag.p12                     1.297522 0.8212464 1.975377 2.409435e-01
+     assay       id chrom    start      end positive      mid listed
+9153 adult Trappc11  chr8 47490114 47533470     TRUE 47511792  FALSE
+9156 adult AA386476  chr8 47675390 47685239     TRUE 47680314  FALSE
+9160 adult    Tenm3  chr8 48227681 48844026     TRUE 48535854  FALSE
+     initial_core minority_core extended_test review_flag
+9153        FALSE          TRUE          TRUE        TRUE
+9156        FALSE          TRUE          TRUE        TRUE
+9160        FALSE          TRUE          TRUE        TRUE
+Saved the four interval definitions and all support rows to 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:40:09 UTC 2026
++ Rscript 67_snp_blocks/section_67p10_rna_boundaries.R
+                    gene_id gene_symbol    start      end      mid
+24963 ENSMUSG00000038102.15    Trappc11 47490114 47533470 47511792
+24964 ENSMUSG00000031568.16      Rwdd4a 47533663 47552955 47543309
+24969  ENSMUSG00000063049.4        Ing2 47667177 47675556 47671366
+24970  ENSMUSG00000074357.3    AA386476 47675390 47685239 47680314
+24971  ENSMUSG00000038069.5    Cdkn2aip 47709343 47713931 47711637
+24976  ENSMUSG00000031563.7        Wwc2 47826082 47990543 47908312
+24978 ENSMUSG00000031562.15        Dctd 48099091 48153233 48126162
+24979 ENSMUSG00000031561.15       Tenm3 48227681 48844026 48535854
+      log2FoldChange       padj
+24963     0.34014277 0.02192088
+24964    -0.09422013 0.90255591
+24969    -0.04884672 0.95771265
+24970    -1.05905320 0.02562182
+24971     0.06185099 0.91606721
+24976     0.37721250 0.19739811
+24978    -0.45221493 0.77570713
+24979     0.72544010 0.01856672
+          model assignment background          rule inside hits outside
+2      retained   midpoint     genome minority_core     92   14   17987
+6  requantified   midpoint     genome minority_core     90   14   17574
+10     retained    overlap     genome minority_core     92   14   17987
+14 requantified    overlap     genome minority_core     90   14   17574
+18     retained  contained     genome minority_core     91   13   17988
+22 requantified  contained     genome minority_core     89   13   17575
+26     retained   midpoint  autosomes minority_core     92   14   17388
+30 requantified   midpoint  autosomes minority_core     90   14   16988
+34     retained    overlap  autosomes minority_core     92   14   17388
+38 requantified    overlap  autosomes minority_core     90   14   16988
+42     retained  contained  autosomes minority_core     91   13   17389
+46 requantified  contained  autosomes minority_core     89   13   16989
+   other_hits     odds        lo       hi          p holm_four
+2        1529 1.931890 1.0072751 3.448887 0.03617427 0.1446971
+6        1536 1.923324 1.0016850 3.438738 0.03657654 0.1463062
+10       1529 1.931890 1.0072751 3.448887 0.03617427 0.1446971
+14       1536 1.923324 1.0016850 3.438738 0.03657654 0.1463062
+18       1530 1.792737 0.9118118 3.256875 0.05821309 0.2328523
+22       1537 1.784794 0.9067857 3.247192 0.05917738 0.2367095
+26       1465 1.950738 1.0169956 3.482979 0.03536704 0.1414681
+30       1472 1.941620 1.0111086 3.471888 0.03571256 0.1428503
+34       1465 1.950738 1.0169956 3.482979 0.03536704 0.1414681
+38       1472 1.941620 1.0111086 3.471888 0.03571256 0.1428503
+42       1466 1.810176 0.9205883 3.288967 0.05642535 0.2257014
+46       1473 1.801722 0.9152941 3.278394 0.05733861 0.2293544
+              model               gene_id gene_symbol       padj
+24963      retained ENSMUSG00000038102.15    Trappc11 0.02192088
+24970      retained  ENSMUSG00000074357.3    AA386476 0.02562182
+24979      retained ENSMUSG00000031561.15       Tenm3 0.01856672
+249631 requantified ENSMUSG00000038102.15    Trappc11 0.02225808
+249701 requantified  ENSMUSG00000074357.3    AA386476 0.02549934
+249791 requantified ENSMUSG00000031561.15       Tenm3 0.01779265
+       minority_core_contained
+24963                    FALSE
+24970                     TRUE
+24979                     TRUE
+249631                   FALSE
+249701                    TRUE
+249791                    TRUE
+Saved the boundary-sensitivity estimates and assignments in 67_snp_blocks/regional 
++ date -u
+Sun Dec 27 10:40:11 UTC 2026
++ /home/ubuntu/miniconda3/envs/cleave/bin/Rscript 67_snp_blocks/section_67p11_rna_figure.R
+   gene_symbol    start      end      mid               call
+88    Trappc11 47490114 47533470 47511792   Higher in mutant
+89      Rwdd4a 47533663 47552955 47543309 Other tested genes
+90        Ing2 47667177 47675556 47671366 Other tested genes
+91    AA386476 47675390 47685239 47680314    Lower in mutant
+92    Cdkn2aip 47709343 47713931 47711637 Other tested genes
+93        Wwc2 47826082 47990543 47908312 Other tested genes
+94        Dctd 48099091 48153233 48126162 Other tested genes
+95       Tenm3 48227681 48844026 48535854   Higher in mutant
+      gene_symbol    start      end strand region
+126        Galnt7 57523827 57653032      -      7
+128 RP23-383A10.3 57626082 57627487      -      7
+130 RP23-383A10.1 57641517 57643822      -      7
+131 RP23-383A10.7 57650888 57652359      -      7
+132 RP23-383A10.9 57651756 57663430      +      7
+14 DE records in 10 nonoverlapping groups
+                        label   counts        lo       hi          p holm_four
+1           49–69 Mb midpoint  11 / 84 0.7727297 3.078990 0.16525575 0.3994538
+2         47.5–69 Mb midpoint  14 / 92 1.0072751 3.448887 0.03617427 0.1446971
+18 47.5–69 Mb fully contained  13 / 91 0.9118118 3.256875 0.05821309 0.2328523
+3           44–69 Mb midpoint 15 / 118 0.8437806 2.713594 0.13315126 0.3994538
+4           30–72 Mb midpoint 25 / 277 0.6734495 1.614281 0.74493093 0.7449309
+Saved 67_snp_blocks/figures/rna_boundary.pdf 
++ date -u
+Sun Dec 27 10:40:13 UTC 2026
++ Rscript 67_snp_blocks/section_67s2_background_counts.R
+[1] 0.01034014 0.03763775
+[1] 0.0001828622 0.0013632749
+                  lib one two three maximum top_sites top      share matches
+51  H3K27me1LateCtrl1 598  28     4       3         7  18 0.02702703    TRUE
+110 H3K27me1LateCtrl2 394  18     0       2         5  10 0.02325581    TRUE
+112 H3K27me1LateCtrl3 240  12     0       2         3   6 0.02272727    TRUE
+113 H3K27me1LateCtrl4 214   7     0       2         3   6 0.02631579    TRUE
+114  H3K27me1LateMut1 551  18     0       2         6  12 0.02044293    TRUE
+115  H3K27me1LateMut2 531   8     0       2         6  12 0.02193784    TRUE
+116  H3K27me1LateMut3 217  11     0       2         3   6 0.02510460    TRUE
+117  H3K27me1LateMut4 238   6     0       2         3   6 0.02400000    TRUE
+                  lib     assay genotype collection_date
+3  H2AK119ubLateCtrl3 H2AK119ub     ctrl      2024-07-25
+4  H2AK119ubLateCtrl4 H2AK119ub     ctrl      2024-07-25
+10  H2AK119ubLateMut4 H2AK119ub      mut      2024-07-25
+15  H3K27me1LateCtrl1  H3K27me1     ctrl      2024-08-12
+16  H3K27me1LateCtrl2  H3K27me1     ctrl      2024-08-12
+19   H3K27me1LateMut1  H3K27me1      mut      2024-08-12
+20   H3K27me1LateMut2  H3K27me1      mut      2024-08-12
+   instrument_run_flowcell_lane b6_alt_pct   other_pct
+3       LH00444:190:22N537LT3:7 0.01828622 0.016224811
+4       LH00444:190:22N537LT3:7 0.08010778 0.016207455
+10      LH00444:190:22N537LT3:7 0.03041363 0.018058147
+15      LH00444:190:22N537LT3:7 3.76377508 0.004559964
+16      LH00444:190:22N537LT3:7 2.55102041 0.014783423
+19      LH00444:190:22N537LT3:7 3.17864298 0.013591881
+20      LH00444:190:22N537LT3:7 3.23152360 0.050668829
+      assay   alt_frac.1   alt_frac.2
+1 H2AK119ub 0.0003229166 0.0012253920
+2   H3K27ac 0.0002903319 0.0004975950
+3  H3K27me1 0.0079728077 0.0262910798
+4  H3K27me3 0.0006830771 0.0007024198
+Saved 24 library assessments in 67_snp_blocks/strain 
++ date -u
+Sun Dec 27 10:40:14 UTC 2026
++ Rscript 67_snp_blocks/section_67s3_source_profile.R
+
+H2AK119ubLateCtrl1 H2AK119ubLateCtrl2 H2AK119ubLateCtrl3 H2AK119ubLateCtrl4 
+              1158               1290               1274               1262 
+H2AK119ubLateCtrl5 H2AK119ubLateCtrl6  H2AK119ubLateMut1  H2AK119ubLateMut2 
+              1312               1311               1177               1214 
+ H2AK119ubLateMut3  H2AK119ubLateMut4  H2AK119ubLateMut5  H2AK119ubLateMut6 
+              1252               1264               1224               1289 
+  H3K27acLateCtrl1    H3K27acLateMut1  H3K27me1LateCtrl1  H3K27me1LateCtrl2 
+              1049               1056                900                963 
+ H3K27me1LateCtrl3  H3K27me1LateCtrl4   H3K27me1LateMut1   H3K27me1LateMut2 
+              1033                991                856                897 
+  H3K27me1LateMut3   H3K27me1LateMut4  H3K27me3LateCtrl1   H3K27me3LateMut1 
+               959                978               1178               1198 
+                   lib    BALB_cJ 129S5SvEvBrd   shared11
+1   H2AK119ubLateCtrl1 0.18507094    0.7246377 0.07603021
+13  H2AK119ubLateCtrl2 0.03474635    0.0000000 0.01772107
+25  H2AK119ubLateCtrl3 0.00000000    0.4149378 0.01072386
+37  H2AK119ubLateCtrl4 0.00000000    0.0000000 0.03213253
+49  H2AK119ubLateCtrl5 0.00000000    0.0000000 0.02102860
+61  H2AK119ubLateCtrl6 0.00000000    0.0000000 0.02123424
+73   H2AK119ubLateMut1 0.00000000    0.6024096 0.02159547
+85   H2AK119ubLateMut2 0.07299270    0.0000000 0.03821753
+97   H2AK119ubLateMut3 0.06930007    0.0000000 0.01696238
+109  H2AK119ubLateMut4 0.06389776    0.0000000 0.02984976
+121  H2AK119ubLateMut5 0.00000000    0.0000000 0.03426578
+133  H2AK119ubLateMut6 0.09219422    1.4285714 0.05529042
+145   H3K27acLateCtrl1 0.04149378    0.0000000 0.08176007
+157    H3K27acLateMut1 0.04076641    0.7722008 0.02920466
+169  H3K27me1LateCtrl1 2.94936004    0.0000000 2.76875000
+181  H3K27me1LateCtrl2 0.97146327    1.2422360 2.24441904
+193  H3K27me1LateCtrl3 0.80160321    0.4807692 0.89920289
+205  H3K27me1LateCtrl4 0.60737527    0.0000000 0.95255212
+217   H3K27me1LateMut1 2.19101124    0.5405405 2.31096210
+229   H3K27me1LateMut2 1.33928571    0.0000000 2.60662019
+241   H3K27me1LateMut3 0.93501636    0.0000000 1.01027926
+253   H3K27me1LateMut4 1.05726872    1.3333333 1.01322950
+265  H3K27me3LateCtrl1 0.02534212    0.0000000 0.01421026
+277   H3K27me3LateMut1 0.00000000    0.0000000 0.01543925
+                genotype
+group            ctrl mut
+  me1_2024-08-12    2   2
+  me1_2024-10-25    2   2
+  ub_ac_me3         8   8
+            group        sites  alt  reads        pct
+7  me1_2024-08-12 129S5SvEvBrd    3    617 0.48622366
+8  me1_2024-10-25 129S5SvEvBrd    4    828 0.48309179
+9       ub_ac_me3 129S5SvEvBrd    9   3751 0.23993602
+16 me1_2024-08-12      BALB_cJ  129   6792 1.89929329
+17 me1_2024-10-25      BALB_cJ   78   9209 0.84699750
+18      ub_ac_me3      BALB_cJ   16  45807 0.03492916
+34 me1_2024-08-12     shared11 1617  65243 2.47842680
+35 me1_2024-10-25     shared11  899  92991 0.96676022
+36      ub_ac_me3     shared11  149 489114 0.03046325
+            group genotype    sites alt  reads        pct
+31 me1_2024-08-12     ctrl  BALB_cJ  69   3444 2.00348432
+32 me1_2024-10-25     ctrl  BALB_cJ  34   4800 0.70833333
+33      ub_ac_me3     ctrl  BALB_cJ   6  22715 0.02641426
+34 me1_2024-08-12      mut  BALB_cJ  60   3348 1.79211470
+35 me1_2024-10-25      mut  BALB_cJ  44   4409 0.99795872
+36      ub_ac_me3      mut  BALB_cJ  10  23092 0.04330504
+67 me1_2024-08-12     ctrl shared11 816  32619 2.50160949
+68 me1_2024-10-25     ctrl shared11 441  47723 0.92408273
+69      ub_ac_me3     ctrl shared11  75 244022 0.03073493
+70 me1_2024-08-12      mut shared11 801  32624 2.45524767
+71 me1_2024-10-25      mut shared11 458  45268 1.01175223
+72      ub_ac_me3      mut shared11  74 245092 0.03019274
+Saved shared and strain-private profiles to 67_snp_blocks/strain 
++ date -u
+Sun Dec 27 10:40:15 UTC 2026
++ Rscript 67_snp_blocks/section_67r1_fragment_maps.R
+
+H2AK119ub   H3K27ac  H3K27me1   H3K4me3 
+       12        10         8         7 
+                     id  chrom   start     end
+                 <char> <char>   <int>   <int>
+1: chr1:3671650-3672669   chr1 3671650 3672669
+2: chr1:4784918-4786491   chr1 4784918 4786491
+3: chr1:4807113-4809086   chr1 4807113 4809086
+4: chr1:4856646-4859274   chr1 4856646 4859274
+5: chr1:5017791-5021209   chr1 5017791 5021209
+6: chr1:6213528-6215957   chr1 6213528 6215957
+SRR37101563 H2AK119ubLateMut6 11083674 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101564 H2AK119ubLateMut5 13591905 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101565 H2AK119ubLateMut4 20069505 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101566 H2AK119ubLateMut3 23812144 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101567 H2AK119ubLateMut2 14883991 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101568 H2AK119ubLateMut1 17646694 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101569 H2AK119ubLateCtrl6 12894033 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101570 H2AK119ubLateCtrl5 14516566 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101572 H2AK119ubLateCtrl4 16866492 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101573 H2AK119ubLateCtrl3 17295366 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101574 H2AK119ubLateCtrl2 17054556 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101575 H2AK119ubLateCtrl1 27275201 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101526 H3K4me3Mut3 19768403 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101529 H3K4me3Mut1 5166456 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101528 H3K4me3Mut2 15584820 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101530 H3K4me3Ctrl4 15562844 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101531 H3K4me3Ctrl3 13882761 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101532 H3K4me3Ctrl2 4002682 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101533 H3K4me3Ctrl1 3272495 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101534 H3K27me1LateMut4 9202231 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101535 H3K27me1LateMut3 9889124 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101536 H3K27me1LateMut2 12173976 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101537 H3K27me1LateMut1 9320135 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101539 H3K27me1LateCtrl4 8549750 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101540 H3K27me1LateCtrl3 8811933 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101542 H3K27me1LateCtrl1 8509402 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101541 H3K27me1LateCtrl2 11780484 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101553 H3K27acLateMut4 11600334 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101552 H3K27acLateMut5 13449414 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101554 H3K27acLateMut3 10642571 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101555 H3K27acLateMut2 10837934 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101556 H3K27acLateMut1 8062921 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101557 H3K27acLateCtrl5 10695161 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101558 H3K27acLateCtrl4 12121657 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101559 H3K27acLateCtrl3 12012906 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101561 H3K27acLateCtrl2 7876395 readable templates in 67_snp_blocks/redteam/counts 
+SRR37101562 H3K27acLateCtrl1 7598583 readable templates in 67_snp_blocks/redteam/counts 
+37 libraries saved in 67_snp_blocks/redteam/counts 
++ date -u
+Sun Dec 27 10:44:23 UTC 2026
++ Rscript 67_snp_blocks/section_67r1b_quality.R
+SRR37101563 7186 endpoint pairs removed from the low-quality proxy
+SRR37101564 8093 endpoint pairs removed from the low-quality proxy
+SRR37101565 26654 endpoint pairs removed from the low-quality proxy
+SRR37101566 34799 endpoint pairs removed from the low-quality proxy
+SRR37101567 12569 endpoint pairs removed from the low-quality proxy
+SRR37101568 25752 endpoint pairs removed from the low-quality proxy
+SRR37101569 10543 endpoint pairs removed from the low-quality proxy
+SRR37101570 10937 endpoint pairs removed from the low-quality proxy
+SRR37101572 23119 endpoint pairs removed from the low-quality proxy
+SRR37101573 25773 endpoint pairs removed from the low-quality proxy
+SRR37101574 25770 endpoint pairs removed from the low-quality proxy
+SRR37101575 43558 endpoint pairs removed from the low-quality proxy
+SRR37101526 22883 endpoint pairs removed from the low-quality proxy
+SRR37101528 17541 endpoint pairs removed from the low-quality proxy
+SRR37101529 9695 endpoint pairs removed from the low-quality proxy
+SRR37101530 15961 endpoint pairs removed from the low-quality proxy
+SRR37101531 16983 endpoint pairs removed from the low-quality proxy
+SRR37101532 11796 endpoint pairs removed from the low-quality proxy
+SRR37101533 3466 endpoint pairs removed from the low-quality proxy
+SRR37101534 13733 endpoint pairs removed from the low-quality proxy
+SRR37101535 15092 endpoint pairs removed from the low-quality proxy
+SRR37101536 27107 endpoint pairs removed from the low-quality proxy
+SRR37101537 21656 endpoint pairs removed from the low-quality proxy
+SRR37101539 13372 endpoint pairs removed from the low-quality proxy
+SRR37101540 12520 endpoint pairs removed from the low-quality proxy
+SRR37101542 23432 endpoint pairs removed from the low-quality proxy
+SRR37101541 31860 endpoint pairs removed from the low-quality proxy
+SRR37101553 5855 endpoint pairs removed from the low-quality proxy
+SRR37101552 6171 endpoint pairs removed from the low-quality proxy
+SRR37101554 15003 endpoint pairs removed from the low-quality proxy
+SRR37101555 13908 endpoint pairs removed from the low-quality proxy
+SRR37101556 4909 endpoint pairs removed from the low-quality proxy
+SRR37101557 4527 endpoint pairs removed from the low-quality proxy
+SRR37101558 5401 endpoint pairs removed from the low-quality proxy
+SRR37101559 14060 endpoint pairs removed from the low-quality proxy
+SRR37101561 14291 endpoint pairs removed from the low-quality proxy
+SRR37101562 4792 endpoint pairs removed from the low-quality proxy
+ all_anyq first_low  any_high   all_low ambiguous 
+491599883  23410217 468790433  22809450    600767 
+Saved the alternate MAPQ denominators to 67_snp_blocks/redteam/best_quality 
++ date -u
+Sun Dec 27 10:46:46 UTC 2026
++ Rscript 67_snp_blocks/section_67r2_mismatch_maps.R
+20 initial BAMs. Later files /data2/codex/work/scratch/opus/spike/bam/H3K27me1LateMut3.mouse_sub.bam 
+                  lib collection_date
+1  H2AK119ubLateCtrl1      2023-09-27
+9   H2AK119ubLateMut3      2024-07-25
+22   H3K27me1LateMut4      2024-10-25
+H2AK119ubLateCtrl3 1736014 eligible reads, 16780 mismatches
+H2AK119ubLateCtrl2 1791674 eligible reads, 27943 mismatches
+H2AK119ubLateCtrl4 1767460 eligible reads, 16081 mismatches
+H2AK119ubLateCtrl5 1797874 eligible reads, 23968 mismatches
+H2AK119ubLateCtrl6 1827558 eligible reads, 29914 mismatches
+H2AK119ubLateMut1 1790060 eligible reads, 14121 mismatches
+H2AK119ubLateMut2 1821828 eligible reads, 25446 mismatches
+H2AK119ubLateMut4 1819920 eligible reads, 18611 mismatches
+H2AK119ubLateMut5 1845622 eligible reads, 33527 mismatches
+H2AK119ubLateMut6 1857396 eligible reads, 32925 mismatches
+H3K27acLateCtrl1 1796228 eligible reads, 23980 mismatches
+H3K27acLateMut1 1860502 eligible reads, 24093 mismatches
+H3K27me1LateCtrl1 1383084 eligible reads, 27241 mismatches
+H3K27me1LateCtrl2 1456838 eligible reads, 26030 mismatches
+H3K27me1LateCtrl3 1503288 eligible reads, 17882 mismatches
+H3K27me1LateCtrl4 1458110 eligible reads, 20085 mismatches
+H3K27me1LateMut1 1335176 eligible reads, 25910 mismatches
+H3K27me1LateMut2 1407346 eligible reads, 22626 mismatches
+H3K27me1LateMut3 1465410 eligible reads, 22717 mismatches
+H3K27me3LateCtrl1 1864084 eligible reads, 29261 mismatches
+H3K27me3LateMut1 1867980 eligible reads, 26305 mismatches
+                  lib   reads not_proper     bases  mism
+1  H2AK119ubLateCtrl2 1791674          0 153599977 27943
+2  H2AK119ubLateCtrl3 1736014          0 147643411 16780
+3  H2AK119ubLateCtrl4 1767460          0 147760069 16081
+4  H2AK119ubLateCtrl5 1797874          0 208211667 23968
+5  H2AK119ubLateCtrl6 1827558          0 230903047 29914
+6   H2AK119ubLateMut1 1790060          0 136769378 14121
+7   H2AK119ubLateMut2 1821828          0 149897510 25446
+8   H2AK119ubLateMut4 1819920          0 157295708 18611
+9   H2AK119ubLateMut5 1845622          0 221869868 33527
+10  H2AK119ubLateMut6 1857396          0 235610797 32925
+11   H3K27acLateCtrl1 1796228          0 148692974 23980
+12    H3K27acLateMut1 1860502          0 162458140 24093
+13  H3K27me1LateCtrl1 1383084          0 123913466 27241
+14  H3K27me1LateCtrl2 1456838          0 124372654 26030
+15  H3K27me1LateCtrl3 1503288          0 137815735 17882
+16  H3K27me1LateCtrl4 1458110          0 132983664 20085
+17   H3K27me1LateMut1 1335176          0 121380137 25910
+18   H3K27me1LateMut2 1407346          0 120215766 22626
+19   H3K27me1LateMut3 1465410          0 133456974 22717
+20  H3K27me3LateCtrl1 1864084          0 168956394 29261
+21   H3K27me3LateMut1 1867980          0 166957362 26305
+Saved 21 base-level comparisons to 67_snp_blocks/redteam/mism 
++ date -u
+Sun Dec 27 10:48:48 UTC 2026
++ Rscript 67_snp_blocks/section_67r3_haplotype_runs.R
+  chrom mb H2AK119ubLateCtrl2 H2AK119ubLateCtrl3
+4  chr1  3          0.6688052          0.4747205
+5  chr1  4          0.8603112          0.7933049
+6  chr1  5          0.8718937          0.1605247
+7  chr1  6          0.4846408          0.3890775
+8  chr1  7          0.4438799          0.4638148
+9  chr1  8                 NA                 NA
+349 historical vs 352 physically consecutive runs
+      chrom libs min_start max_end total_mb_max
+chr1   chr1    4        51     158           29
+chr10 chr10    8        66     125            6
+chr12 chr12    5        11     105           10
+chr13 chr13    1       118     120            2
+chr14 chr14    7        65     100           30
+chr18 chr18    7        13      16            3
+chr4   chr4   20        57     148            9
+chr5   chr5    8        66     152           50
+chr6   chr6    9        73     149            9
+chr7   chr7   12        82     116           24
+chr8   chr8   19        15      72           35
+chr9   chr9    9        77      97           19
+SD of mismatch difference per kb 0.2327356 
+  chrom first last  n   difference         mut         ctrl   log2_ratio
+1  chr8    30   42 13  1.944748190  4.10832517  2.163576981  0.741124400
+2  chr8    43   49  7  0.349758558  0.45122360  0.101465039  1.061869760
+3  chr8    50   60 11  0.585670059  0.57750726 -0.008162803  2.143787863
+4  chr8    20   29 10 -0.180605752  0.19894120  0.379546949 -0.626983669
+5 chr14    26   36 11 -0.005280763 -0.06709863 -0.061817868 -0.052736153
+6  chr7     0   30 23 -0.005452167 -0.07975243 -0.074300263  0.004077292
+7  chr2    85   92  8 -0.002876062 -0.06054673 -0.057670664  0.001660316
+8  chr4    59   62  3  0.064096668  0.10131001  0.037213344 -0.446037674
+Saved mismatch runs and genomic contrasts to 67_snp_blocks/redteam 
++ date -u
+Sun Dec 27 10:48:49 UTC 2026
++ Rscript 67_snp_blocks/section_67r3b_shared_support.R
+         policy                lib chrom start_mb end_mb rt_median_oe
+66     recorded H2AK119ubLateCtrl6  chr5       89     91     7.740621
+67     recorded H2AK119ubLateCtrl6  chr5       92    104     7.350544
+132    recorded  H2AK119ubLateMut5  chr5       89     91     9.517847
+133    recorded  H2AK119ubLateMut5  chr5       92    104     5.920823
+156    recorded  H2AK119ubLateMut6  chr5       89    104     7.224179
+206    recorded  H3K27me1LateCtrl1  chr5       89     91     5.390383
+207    recorded  H3K27me1LateCtrl1  chr5      101    104     4.018077
+232    recorded  H3K27me1LateCtrl2  chr5      102    104     4.713547
+278    recorded   H3K27me1LateMut1  chr5      101    104     5.186441
+415 consecutive H2AK119ubLateCtrl6  chr5       89     91     7.740621
+416 consecutive H2AK119ubLateCtrl6  chr5       92     94     9.499940
+417 consecutive H2AK119ubLateCtrl6  chr5       96    104     7.350544
+482 consecutive  H2AK119ubLateMut5  chr5       89     91     9.517847
+483 consecutive  H2AK119ubLateMut5  chr5       92     94     5.867114
+484 consecutive  H2AK119ubLateMut5  chr5       96    104     6.094252
+507 consecutive  H2AK119ubLateMut6  chr5       89     94     7.224179
+508 consecutive  H2AK119ubLateMut6  chr5       96    104     6.377894
+558 consecutive  H3K27me1LateCtrl1  chr5       89     91     5.390383
+559 consecutive  H3K27me1LateCtrl1  chr5      101    104     4.018077
+584 consecutive  H3K27me1LateCtrl2  chr5      102    104     4.713547
+630 consecutive   H3K27me1LateMut1  chr5      101    104     5.186441
+    windows_scored windows_present nonB6 frac_nonB6 frac_scored mean_dose
+66               2               2     2  1.0000000           1         1
+67              10              11    10  0.9090909           1         1
+132              2               2     2  1.0000000           1         1
+133             10              11    10  0.9090909           1         1
+156             13              14    13  0.9285714           1         1
+206              2               2     2  1.0000000           1         1
+207              2               3     2  0.6666667           1         1
+232              2               2     2  1.0000000           1         1
+278              2               3     2  0.6666667           1         1
+415              2               2     2  1.0000000           1         1
+416              2               2     2  1.0000000           1         1
+417              8               8     8  1.0000000           1         1
+482              2               2     2  1.0000000           1         1
+483              2               2     2  1.0000000           1         1
+484              8               8     8  1.0000000           1         1
+507              5               5     5  1.0000000           1         1
+508              8               8     8  1.0000000           1         1
+558              2               2     2  1.0000000           1         1
+559              2               3     2  0.6666667           1         1
+584              2               2     2  1.0000000           1         1
+630              2               3     2  0.6666667           1         1
+                             policy denominator runs scored majority
+recorded frac_nonB6        recorded  frac_nonB6  349    342      318
+recorded frac_scored       recorded frac_scored  349    342      334
+consecutive frac_nonB6  consecutive  frac_nonB6  352    345      321
+consecutive frac_scored consecutive frac_scored  352    345      337
+                        mean_fraction
+recorded frac_nonB6         0.8686419
+recorded frac_scored        0.9650097
+consecutive frac_nonB6      0.8705182
+consecutive frac_scored     0.9653140
+Saved all run and denominator comparisons in 67_snp_blocks/redteam 
++ date -u
+Sun Dec 27 10:48:52 UTC 2026
++ Rscript 67_snp_blocks/section_67r4_quiet_maps.R
+       all_quiet
+keep    FALSE TRUE
+  FALSE   117   13
+  TRUE      0 2343
+  chrom mb quiet_bp readable_bp quiet_excl_bp mutant control         lr
+4  chr1  3   384150      416150        381000   5165    4720  0.4254033
+5  chr1  4   397200      453000        397200   2376    3727 -0.3539350
+6  chr1  5   277000      307050        277000   1187    2116 -0.5383180
+7  chr1  6   311750      434400        311750   4313    4275  0.3082008
+8  chr1  7   324600      339700        324600   1709    2554 -0.2840316
+9  chr1  8   286500      286500        286500    742    1347 -0.5643874
+       ub_pct        ac_pct       me1_pct        k4_pct lowq_frac_pct 
+  0.004481434   0.268907384   0.536128895   0.599487836   0.935531370 
+cnv_proxy_pct 
+  0.603990610 
+       ub_pct        ac_pct       me1_pct        k4_pct lowq_frac_pct 
+    0.9959454     0.5084507     0.1331840     0.6405250     0.3769313 
+cnv_proxy_pct 
+    0.3058685 
+2343 masked and 2356 unexcluded quiet bins saved in 67_snp_blocks/redteam 
++ date -u
+Sun Dec 27 10:49:01 UTC 2026
++ Rscript 67_snp_blocks/section_67r5_date_consistency.R
+  chrom start end  n         mean      scaled   2023-09-27   2024-01-03
+1  chr8    30  43 13  0.141966010  0.45121616  0.161026012  0.060811787
+2  chr8    43  50  7 -0.034873948 -0.11084124 -0.015099692 -0.068767803
+3  chr8    49  50  1 -0.109263784 -0.34727739 -0.081584276 -0.219289535
+4  chr8    50  61 11  0.071863441  0.22840641  0.125552988 -0.007678910
+5  chr8    20  30  9 -0.087825621 -0.27913963 -0.191298155 -0.047406979
+6 chr14    26  37 11  0.006982831  0.02219381 -0.006300733  0.004221452
+   2024-07-25   2025-05-14
+1  0.18363418  0.162392055
+2 -0.02765096 -0.027977336
+3 -0.07816089 -0.058020430
+4  0.06635896  0.103220726
+5 -0.03861257 -0.073984775
+6  0.02662635  0.003384256
+                 date    n r max_error
+2023-09-27 2023-09-27 2343 1         0
+2024-01-03 2024-01-03 2343 1         0
+2024-07-25 2024-07-25 2343 1         0
+2025-05-14 2025-05-14 2343 1         0
+           a          b     r_all r_drop_chr8_chr14 same_sex
+1 2023-09-27 2024-01-03 0.9095660         0.9116300    FALSE
+2 2023-09-27 2024-07-25 0.9116258         0.9122316    FALSE
+3 2023-09-27 2025-05-14 0.9638761         0.9642919     TRUE
+4 2024-01-03 2024-07-25 0.9593259         0.9607410     TRUE
+5 2024-01-03 2025-05-14 0.9412008         0.9424505    FALSE
+6 2024-07-25 2025-05-14 0.9461340         0.9458718    FALSE
+Variance share of chromosome means 0.07683378 
+   chrom             x
+1   chr1  0.0092804311
+2  chr10  0.0049476458
+3  chr11 -0.2482430675
+4  chr12 -0.1455411697
+5  chr13 -0.1193764713
+6  chr14 -0.0129218888
+7  chr15 -0.0652284340
+8  chr16 -0.0212736239
+9  chr17 -0.2512512495
+10 chr18 -0.0001422863
+11 chr19 -0.1206287719
+12  chr2 -0.0790209927
+13  chr3 -0.0363736667
+14  chr4 -0.1058268226
+15  chr5 -0.0818916243
+16  chr6 -0.0484598258
+17  chr7 -0.2914263911
+18  chr8 -0.0703005865
+19  chr9 -0.1596600148
+2023-09-27 amplitude 1.236296 on 26 input 1.236296 
+2024-01-03 amplitude 0.9803837 on 26 input 0.9803837 
+2024-07-25 amplitude 0.7885741 on 26 input 0.7885741 
+2025-05-14 amplitude 0.9300873 on 26 input 0.9300873 
+                                                                                                      partition
+raw 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14               2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14
+amplitude-removed 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14
+raw 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14               2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14
+amplitude-removed 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14
+raw 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25               2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25
+amplitude-removed 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25
+                                                                 is_sex
+raw 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14                FALSE
+amplitude-removed 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14  FALSE
+raw 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14                FALSE
+amplitude-removed 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14  FALSE
+raw 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25                 TRUE
+amplitude-removed 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25   TRUE
+                                                                              maps
+raw 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14                             raw
+amplitude-removed 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14 amplitude-removed
+raw 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14                             raw
+amplitude-removed 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14 amplitude-removed
+raw 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25                             raw
+amplitude-removed 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25 amplitude-removed
+                                                                 r_pairing1
+raw 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14               -0.2934134
+amplitude-removed 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14 -0.4947115
+raw 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14               -0.5686508
+amplitude-removed 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14 -0.5040774
+raw 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25                0.5686508
+amplitude-removed 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25  0.5040774
+                                                                  r_pairing2
+raw 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14                0.28838247
+amplitude-removed 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14 -0.05177123
+raw 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14               -0.28838247
+amplitude-removed 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14  0.05177123
+raw 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25                0.29341337
+amplitude-removed 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25  0.49471148
+                                                                       mean_r
+raw 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14               -0.002515449
+amplitude-removed 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14 -0.273241354
+raw 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14               -0.428516631
+amplitude-removed 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14 -0.226153080
+raw 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25                0.431032080
+amplitude-removed 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25  0.499394434
+ genotype       sex  residual 
+0.3144967 0.1172532 0.1439176 
+Sex vs genotype correlation 0.4052335 
+      chrom  mb        sex
+8082  chr14  42 -0.6870754
+5200  chr12  22 -0.6825546
+20512  chr5  94 -0.5941124
+22910  chr7  10 -0.5342759
+5211  chr12  23 -0.4661005
+5167  chr12  19 -0.4416046
+5156  chr12  18 -0.4179263
+19368  chr4 147 -0.4060075
+21832  chr6  62  0.2684300
+24472  chr8   6  0.2719463
+547    chr1  49  0.2725849
+21854  chr6  64  0.2843751
+756    chr1  68  0.2989099
+2879  chr10  65  0.3000741
+21843  chr6  63  0.3230299
+9182  chr15  17  0.3557005
+      chrom  mb   residual
+8082  chr14  42 -0.8396721
+5200  chr12  22 -0.8016718
+20512  chr5  94 -0.6614351
+22910  chr7  10 -0.6037169
+5211  chr12  23 -0.5365125
+5167  chr12  19 -0.4693679
+19368  chr4 147 -0.4614043
+23009  chr7  19 -0.4264017
+5156  chr12  18 -0.4190597
+21073  chr5 145 -0.4163685
+21843  chr6  63  0.3686907
+21854  chr6  64  0.3697162
+17630  chr3 150  0.3713052
+525    chr1  47  0.3742809
+8852  chr14 112  0.3780924
+9149  chr15  14  0.3845152
+24472  chr8   6  0.3911409
+13065 chr18  71  0.3929591
+9182  chr15  17  0.4152527
+12482 chr18  18  0.4218454
+Saved all date comparisons and sex diagnostics in 67_snp_blocks/redteam 
++ date -u
+Sun Dec 27 10:49:02 UTC 2026
++ Rscript 67_snp_blocks/section_67r6_background.R
+        comparison          r
+1  rank_lowq_vs_ub -0.2881666
+2 mean_proxy_vs_ub -0.2364127
+    ctrl_ub     k4_bg       me1        ac      lowq  readable difference
+1 -30.93638 -33.78664 -30.12336 -30.83180 -6.912643 -1.261362   2.850259
+2 -31.36408 -33.80871 -30.31492 -32.14473 -5.309039 -1.139236   2.444636
+3 -31.71757 -33.84255 -30.69760 -32.10693 -5.392720 -1.698764   2.124977
+4 -30.82571 -33.50014 -30.57656 -31.02958 -6.240583 -1.199587   2.674436
+5 -31.65188 -33.57526 -30.70330 -31.58026 -4.723192 -1.553426   1.923377
+6 -32.33538 -34.45758 -31.19740 -32.94326 -5.542389 -1.798366   2.122205
+                  pair_a                   features      R2_a      R2_b
+1  2023-09-27+2024-01-03               ctrl_ub only 0.3099370 0.2818050
+2  2023-09-27+2024-01-03             +k4 background 0.4605999 0.4098769
+3  2023-09-27+2024-01-03        +k4 +lowq +readable 0.5036621 0.4514922
+4  2023-09-27+2024-01-03 +all marks +lowq +readable 0.5634087 0.5099085
+5  2023-09-27+2024-07-25               ctrl_ub only 0.3093792 0.2849166
+6  2023-09-27+2024-07-25             +k4 background 0.4671331 0.4083485
+7  2023-09-27+2024-07-25        +k4 +lowq +readable 0.5081060 0.4522149
+8  2023-09-27+2024-07-25 +all marks +lowq +readable 0.5667904 0.5116576
+9  2023-09-27+2025-05-14               ctrl_ub only 0.2973600 0.2882781
+10 2023-09-27+2025-05-14             +k4 background 0.4961744 0.3776473
+11 2023-09-27+2025-05-14        +k4 +lowq +readable 0.5381387 0.4190516
+12 2023-09-27+2025-05-14 +all marks +lowq +readable 0.5864323 0.4904104
+     r_resid  resid_sd
+1  0.9714785 0.2649416
+2  0.9675862 0.2369364
+3  0.9653922 0.2278117
+4  0.9629705 0.2144378
+5  0.9709684 0.2649908
+6  0.9691441 0.2368541
+7  0.9668842 0.2277362
+8  0.9642658 0.2143769
+9  0.9239202 0.2681854
+10 0.9484387 0.2381079
+11 0.9453547 0.2289922
+12 0.9420784 0.2155967
+ [1]  7 18 30 42  7 18 30 42  7 18 30 42
+Saved 12 independent map comparisons in 67_snp_blocks/redteam 
++ date -u
+Sun Dec 27 10:49:03 UTC 2026
++ Rscript 67_snp_blocks/section_67r7_fragment_length.R
+Short vs middle mean r 0.9802402 
+                    sub                  mono         r
+1 2023-09-27,2024-01-03 2024-07-25,2025-05-14 0.9550523
+2 2023-09-27,2024-07-25 2024-01-03,2025-05-14 0.9395095
+3 2023-09-27,2025-05-14 2024-01-03,2024-07-25 0.8820780
+       class between_dates.1 between_dates.2
+1      quiet       0.9069076       0.9630362
+2   quiet_di       0.5210869       0.7822319
+3 quiet_mono       0.8488737       0.9457479
+4  quiet_sub       0.8380080       0.9378267
+Pearson correlation of whole-bin maps 0.99348 , readable versus quiet 0.9445476 
+  decile   n          ub        r_ac      r_me1
+1      1 235  0.06901222 -0.33258056 -0.5390507
+2      5 235 -0.07829619 -0.17686173 -0.4775929
+3      9 234 -0.21810181  0.13941950 -0.2902801
+4     10 235 -0.24786121  0.09541371 -0.3985298
+  side   n    mean_ub whole_readable  whole_any
+1 gain  20  1.0295909      0.9272345  0.9182736
+2 loss  20 -0.7472522     -0.8610117 -0.7861546
+3 gain 100  0.7272772      0.6687974  0.6658250
+4 loss 100 -0.6423393     -0.7343340 -0.7122822
+Lowest hundred, mean of the other three marks
+       ac       me1        k4 
+-0.193715  0.043509 -0.001383 
+SD of ac 0.2429965 matched ac outside this tail -0.05519173 
+Saved length, mappability and tail comparisons to 67_snp_blocks/redteam 
++ date -u
+Sun Dec 27 10:49:04 UTC 2026
++ REDTEAM_QUALITY=best_quality
++ Rscript 67_snp_blocks/section_67r4_quiet_maps.R
+       all_quiet
+keep    FALSE TRUE
+  FALSE   117   13
+  TRUE      0 2343
+  chrom mb quiet_bp readable_bp quiet_excl_bp mutant control         lr
+4  chr1  3   384150      416150        381000   5165    4720  0.4254033
+5  chr1  4   397200      453000        397200   2376    3727 -0.3539350
+6  chr1  5   277000      307050        277000   1187    2116 -0.5383180
+7  chr1  6   311750      434400        311750   4313    4275  0.3082008
+8  chr1  7   324600      339700        324600   1709    2554 -0.2840316
+9  chr1  8   286500      286500        286500    742    1347 -0.5643874
+       ub_pct        ac_pct       me1_pct        k4_pct lowq_frac_pct 
+  0.004481434   0.268907384   0.536128895   0.599487836   0.934933845 
+cnv_proxy_pct 
+  0.585275288 
+       ub_pct        ac_pct       me1_pct        k4_pct lowq_frac_pct 
+    0.9959454     0.5084507     0.1331840     0.6405250     0.3839522 
+cnv_proxy_pct 
+    0.3217243 
+2343 masked and 2356 unexcluded quiet bins saved in 67_snp_blocks/redteam/best_quality 
++ date -u
+Sun Dec 27 10:49:13 UTC 2026
++ REDTEAM_MAP_FOLDER=67_snp_blocks/redteam/best_quality
++ Rscript 67_snp_blocks/section_67r6_background.R
+        comparison          r
+1  rank_lowq_vs_ub -0.2845528
+2 mean_proxy_vs_ub -0.2326347
+    ctrl_ub     k4_bg       me1        ac      lowq  readable difference
+1 -30.93638 -33.78664 -30.12336 -30.83180 -7.030779 -1.261362   2.850259
+2 -31.36408 -33.80871 -30.31492 -32.14473 -5.383657 -1.139236   2.444636
+3 -31.71757 -33.84255 -30.69760 -32.10693 -5.517700 -1.698764   2.124977
+4 -30.82571 -33.50014 -30.57656 -31.02958 -6.387703 -1.199587   2.674436
+5 -31.65188 -33.57526 -30.70330 -31.58026 -4.823078 -1.553426   1.923377
+6 -32.33538 -34.45758 -31.19740 -32.94326 -5.599173 -1.798366   2.122205
+                  pair_a                   features      R2_a      R2_b
+1  2023-09-27+2024-01-03               ctrl_ub only 0.3099370 0.2818050
+2  2023-09-27+2024-01-03             +k4 background 0.4605999 0.4098769
+3  2023-09-27+2024-01-03        +k4 +lowq +readable 0.5030812 0.4510142
+4  2023-09-27+2024-01-03 +all marks +lowq +readable 0.5631184 0.5096656
+5  2023-09-27+2024-07-25               ctrl_ub only 0.3093792 0.2849166
+6  2023-09-27+2024-07-25             +k4 background 0.4671331 0.4083485
+7  2023-09-27+2024-07-25        +k4 +lowq +readable 0.5074770 0.4517731
+8  2023-09-27+2024-07-25 +all marks +lowq +readable 0.5664729 0.5114355
+9  2023-09-27+2025-05-14               ctrl_ub only 0.2973600 0.2882781
+10 2023-09-27+2025-05-14             +k4 background 0.4961744 0.3776473
+11 2023-09-27+2025-05-14        +k4 +lowq +readable 0.5375466 0.4186153
+12 2023-09-27+2025-05-14 +all marks +lowq +readable 0.5861311 0.4901880
+     r_resid  resid_sd
+1  0.9714785 0.2649416
+2  0.9675862 0.2369364
+3  0.9654225 0.2279292
+4  0.9629944 0.2145007
+5  0.9709684 0.2649908
+6  0.9691441 0.2368541
+7  0.9668970 0.2278547
+8  0.9642772 0.2144404
+9  0.9239202 0.2681854
+10 0.9484387 0.2381079
+11 0.9454067 0.2291090
+12 0.9421033 0.2156598
+ [1]  7 18 30 42  7 18 30 42  7 18 30 42
+Saved 12 independent map comparisons in 67_snp_blocks/redteam/best_quality 
++ date -u
+Sun Dec 27 10:49:14 UTC 2026
++ REDTEAM_MAP_FOLDER=67_snp_blocks/redteam/best_quality
++ Rscript 67_snp_blocks/section_67r7_fragment_length.R
+Short vs middle mean r 0.9802402 
+                    sub                  mono         r
+1 2023-09-27,2024-01-03 2024-07-25,2025-05-14 0.9550523
+2 2023-09-27,2024-07-25 2024-01-03,2025-05-14 0.9395095
+3 2023-09-27,2025-05-14 2024-01-03,2024-07-25 0.8820780
+       class between_dates.1 between_dates.2
+1      quiet       0.9069076       0.9630362
+2   quiet_di       0.5210869       0.7822319
+3 quiet_mono       0.8488737       0.9457479
+4  quiet_sub       0.8380080       0.9378267
+Pearson correlation of whole-bin maps 0.99348 , readable versus quiet 0.9445476 
+  decile   n          ub       r_ac      r_me1
+1      1 235  0.06656190 -0.3539748 -0.5617597
+2      5 235 -0.07511025 -0.2006707 -0.4667707
+3      9 234 -0.22015618  0.1497706 -0.2967736
+4     10 235 -0.24583117  0.1055133 -0.4017284
+  side   n    mean_ub whole_readable  whole_any
+1 gain  20  1.0295909      0.9272345  0.9182736
+2 loss  20 -0.7472522     -0.8610117 -0.7861546
+3 gain 100  0.7272772      0.6687974  0.6658250
+4 loss 100 -0.6423393     -0.7343340 -0.7122822
+Lowest hundred, mean of the other three marks
+       ac       me1        k4 
+-0.193715  0.043509 -0.001383 
+SD of ac 0.2429965 matched ac outside this tail -0.05356115 
+Saved length, mappability and tail comparisons to 67_snp_blocks/redteam/best_quality 
++ date -u
+Sun Dec 27 10:49:15 UTC 2026
++ Rscript 67_snp_blocks/section_67r8_strain_map.R
+  chrom start end   n  2023-09-27  2024-01-03  2024-07-25  2025-05-14
+1  chr8    30  43   0         NaN         NaN         NaN         NaN
+2  chr8    50  64  14  0.02120653 -0.09971652 -0.01529841  0.02524778
+3  chr8    64  72   8 -0.30519945 -0.22933586 -0.11841152 -0.20457840
+4 chr14    85 100  15 -0.06711270 -0.08472083 -0.19673869 -0.09435500
+5  chr5    66 152  85 -0.26577829 -0.16542366 -0.09888088 -0.14035861
+6  chr1    51 158 106  0.02339163 -0.00694101  0.02449587  0.06002627
+7  chr7    82 116  34 -0.26259905 -0.16322346 -0.13045819 -0.18959179
+         mean
+1         NaN
+2 -0.01714015
+3 -0.21438131
+4 -0.11073181
+5 -0.16761036
+6  0.02524319
+7 -0.18646812
+          public_name genotype       date
+29  H2AK119ubLateMut3      mut 2024-07-25
+37 H2AK119ubLateCtrl1     ctrl 2023-09-27
+                 date n_bins spearman_all n_bins_|dosage_diff|>=5
+2024-01-03 2024-01-03   2110 -0.008964098                      40
+2024-07-25 2024-07-25   2099  0.014393380                      19
+2025-05-14 2025-05-14   2240 -0.064998305                      36
+           mean_dev_mut_more_nonB6 n_mut_more mean_dev_ctrl_more_nonB6
+2024-01-03             -0.03788812         11              0.015822995
+2024-07-25              0.05044205         13              0.006792827
+2025-05-14              0.01694611         20              0.063337058
+           n_ctrl_more sd_dev_all
+2024-01-03          29 0.08810998
+2024-07-25           6 0.09913013
+2025-05-14          16 0.06602909
+  drop8    n            r
+1 FALSE 2331 -0.023471984
+2  TRUE 2224 -0.008775932
+                          file        measure    n changed    mean_shift
+1            other_maps.tsv.gz             ub 2343       0  0.000000e+00
+2            other_maps.tsv.gz             ac 2343       0  0.000000e+00
+3            other_maps.tsv.gz            me1 2343       0  0.000000e+00
+4            other_maps.tsv.gz             k4 2343       0  0.000000e+00
+5            other_maps.tsv.gz      lowq_frac 2343    2343 -1.293033e-03
+6            other_maps.tsv.gz      cnv_proxy 2343    2343  1.024821e-03
+7                 whole.tsv.gz whole_readable 2343       0  0.000000e+00
+8                 whole.tsv.gz      whole_any 2343       0  0.000000e+00
+9                 whole.tsv.gz         decile 2343     164  0.000000e+00
+10 claim3_background_model.tsv           R2_a   12       6 -2.259193e-04
+11 claim3_background_model.tsv           R2_b   12       6 -1.702925e-04
+12 claim3_background_model.tsv        r_resid   12       6  1.292996e-05
+13 claim3_background_model.tsv       resid_sd   12       6  4.519419e-05
+14 claim3_tail_other_marks.tsv      tail_mean   28       0  0.000000e+00
+15 claim3_tail_other_marks.tsv    matched_ref   28      28  5.137246e-05
+16 claim3_tail_other_marks.tsv         excess   28      28 -5.137246e-05
+   largest_shift sign_switch
+1   0.000000e+00           0
+2   0.000000e+00           0
+3   0.000000e+00           0
+4   0.000000e+00           0
+5   5.302054e-02           0
+6   1.528139e-01         114
+7   0.000000e+00           0
+8   0.000000e+00           0
+9   1.000000e+00          14
+10  6.290112e-04           0
+11  4.779790e-04           0
+12  5.197699e-05           0
+13  1.185153e-04           0
+14  0.000000e+00           0
+15  3.780843e-03           0
+16  3.780843e-03           0
+Saved comparisons across 3 dates with mismatch controls in 67_snp_blocks/redteam 
++ date -u
+Sun Dec 27 10:49:15 UTC 2026
++ Rscript 67_snp_blocks/section_67l5_ub_linkage.R
+       large
+both    FALSE TRUE
+  FALSE   694    0
+  TRUE   1615   34
+                precision n_mb spearman_rho         p n_mb_absdiff_ge_half
+1 four significant digits 1649  -0.02598010 0.2917113                   34
+2               unrounded 1649  -0.02598933 0.2915399                   34
+  mean_map_where_mut_more mean_map_where_ctrl_more sd_map_all
+1              -0.1677875               -0.1545900  0.2994319
+2              -0.1677798               -0.1545901  0.2994317
+Saved the contributing bins and map summaries to 67_snp_blocks/tables 
++ date -u
+Sun Dec 27 10:49:16 UTC 2026
++ echo 'Connected chromosome and RNA checks complete'
+Connected chromosome and RNA checks complete

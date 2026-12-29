@@ -1,0 +1,66 @@
+Sun Dec 27 10:58:18 UTC 2026
+Rscript 80_discordance/section_80b_interval_centers.R
+f432899e0ab72404e378d0cf46168b1e7cf960ec317ba135eb1ce7b2e1676de0  80_discordance/section_80b_interval_centers.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom   start     end                   id midpoint n_atac  center   panel
+1  chr1 3671650 3672669 chr1:3671650-3672669  3672159      1 3672113 element
+2  chr1 4784918 4786491 chr1:4784918-4786491  4785704      1 4785742 element
+3  chr1 4807113 4809086 chr1:4807113-4809086  4808099      1 4807809 element
+4  chr1 4856646 4859274 chr1:4856646-4859274  4857960      1 4857650 element
+5  chr1 5017791 5021209 chr1:5017791-5021209  5019500      1 5019429 element
+6  chr1 6213528 6215957 chr1:6213528-6215957  6214742      1 6214742 element
+  ref
+1   0
+2   1
+3   2
+4   3
+5   4
+6   5
+         recentered
+available FALSE  TRUE
+    FALSE  4973     0
+    TRUE     10 14122
+# A tibble: 3 × 8
+  panel    sites full_clean  clean far_clean  prom island distal
+  <chr>    <int>      <int>  <int>     <int> <int>  <int>  <int>
+1 element  19105      18570  18213     17752  5617   4767  12791
+2 ring       879        871    849       831    94     13    778
+3 window  131550     130921 128459    125432  7427    327 123871
+       zone       a       b       c       d
+1      core 3671863 3672113 3672113 3672363
+2      edge 3671613 3671863 3672363 3672613
+3      near 3671113 3671613 3672613 3673113
+4       mid 3670113 3671113 3673113 3674113
+5      next 3669113 3670113 3674113 3675113
+6     outer 3659613 3669113 3675113 3684613
+7       far 3647113 3659613 3684613 3697113
+8    region 3659613 3672113 3672113 3684613
+9  center1k 3671613 3672113 3672113 3672613
+10     full 3671650 3672669 3672669 3672669
+151534 region identifiers in 80_discordance/tables 
+	Command being timed: "Rscript 80_discordance/section_80b_interval_centers.R"
+	User time (seconds): 10.53
+	System time (seconds): 0.27
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 460684
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 126853
+	Voluntary context switches: 32
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 1760
+	File system outputs: 29616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 10:58:29 UTC 2026

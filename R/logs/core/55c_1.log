@@ -1,0 +1,90 @@
+Sat Dec 26 16:19:51 UTC 2026
+Rscript 55_regulatory/section_55c_pool_uncertainty.R
+c72fd6ebd953586e9fa15d3c4c1b9a11d300736f1f0246365619f5a6274d44cf  55_regulatory/section_55c_pool_uncertainty.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 3
+  pair  delta  uses
+  <chr> <dbl> <int>
+1 F1    -13.9     2
+2 F2    -13.3     2
+3 M1    -12.7     2
+4 M2    -13.0     2
+[1] -14.03213 -12.41003
+      measure     value        lo        hi
+1 total_adult -13.22108 -13.83336 -12.60881
+  contrast   mode      model      value         lo         hi    pool_lo
+1 KR_vs_Ac   core calibrated -13.221082 -13.833357 -12.608806 -14.032132
+2 KR_vs_Ac common calibrated -13.217568 -13.847196 -12.587941 -14.010522
+3 KR_vs_Ac common       full  -4.733246  -6.101302  -3.365191  -5.531889
+     pool_hi
+1 -12.410032
+2 -12.424615
+3  -3.934604
+6195 estimates in 55_regulatory/tables/gain_quadratic_main_effects.tsv.gz 
+  contrast   mode      model     value        lo         hi   pool_lo   pool_hi
+1   K_in_R   core calibrated -6.320850 -7.016436 -5.6252633 -6.731084 -5.910615
+2   K_in_R common calibrated -6.335410 -7.013470 -5.6573495 -6.717700 -5.953120
+3   K_in_R common       full -1.761821 -2.348949 -1.1746929 -2.046359 -1.477284
+4   R_in_K   core calibrated -2.597271 -3.173065 -2.0214763 -2.925367 -2.269175
+5   R_in_K common calibrated -2.644902 -3.210083 -2.0797206 -2.967467 -2.322337
+6   R_in_K common       full -1.230737 -1.953620 -0.5078539 -1.406701 -1.054774
+7260 estimates in 55_regulatory/tables/gain_quadratic_pairs_effects.tsv.gz 
+   contrast   mode      model      value         lo         hi    pool_lo
+1    K_no_R   core calibrated -5.6790920 -6.0803270 -5.2778569 -5.8459833
+2    K_no_R common calibrated -5.6515558 -6.0616668 -5.2414447 -5.8395612
+3    K_no_R common       full -1.9998736 -2.4296205 -1.5701266 -2.1202124
+4    R_no_K   core calibrated -0.6447233 -0.8205623 -0.4688842 -0.7982482
+5    R_no_K common calibrated -0.6492213 -0.8301367 -0.4683059 -0.7755526
+6    R_no_K common       full -0.9297961 -1.0549851 -0.8046071 -1.0578325
+7    Ac_all   core calibrated  7.9027909  7.4427862  8.3627956  7.3004005
+8    Ac_all common calibrated  7.9258378  7.4552665  8.3964091  7.3315606
+9    Ac_all common       full  1.6660914  1.2004331  2.1317498  1.2093983
+10 Ac_alone   core calibrated  7.0660817  6.5409709  7.5911925  6.5228989
+11 Ac_alone common calibrated  7.0858514  6.5526543  7.6190485  6.5570826
+12 Ac_alone common       full  1.7920486  1.3156641  2.2684331  1.3596603
+13 ATAC_all   core calibrated -5.1888843 -5.7687419 -4.6090268 -5.4981026
+14 ATAC_all common calibrated -5.1547188 -5.7991418 -4.5102958 -5.4934566
+15 ATAC_all common       full -1.3056259 -1.9027581 -0.7084938 -1.5441737
+      pool_hi
+1  -5.5122006
+2  -5.4635503
+3  -1.8795347
+4  -0.4911983
+5  -0.5228900
+6  -0.8017597
+7   8.5051814
+8   8.5201150
+9   2.1227846
+10  7.6092646
+11  7.6146202
+12  2.2244368
+13 -4.8796660
+14 -4.8159809
+15 -1.0670781
+18150 estimates in 55_regulatory/tables/gain_quadratic_others_effects.tsv.gz 
+	Command being timed: "Rscript 55_regulatory/section_55c_pool_uncertainty.R"
+	User time (seconds): 2.88
+	System time (seconds): 0.12
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 185832
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 53488
+	Voluntary context switches: 30
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 16:19:54 UTC 2026

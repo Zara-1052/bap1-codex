@@ -1,0 +1,83 @@
+Mon Dec 28 23:28:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92p3_reference_doses.R
+7517856b4d3a55a9d8049056ae895e4bf9c7da29480270fef0614b2cfc1c5847  92_provenance/section_92p3_reference_doses.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       assay                                    sample     unit     role     d
+      <char>                                    <char>   <char>   <char> <int>
+1: H2AK119ub                        H2AK119ubLateCtrl3 fragment   target    11
+2:      H2AZ sorted_H2AZ_ctrl_1_late_aligned_reads.bam     read   target    14
+3:      H2AZ sorted_H2AZ_ctrl_5_late_aligned_reads.bam     read excluded     0
+       f
+   <int>
+1:    44
+2:   104
+3:   104
+       reference     assay  model      ratio          p  hits total
+          <char>    <char> <char>      <num>      <num> <int> <int>
+1:   as_recorded H2AK119ub   ctrl 0.99197823 0.36400000    11    55
+2:   as_recorded H2AK119ub    mut 0.19258185 0.10000000    11    55
+3:   as_recorded H2AK119ub middle 0.59228004 0.25468750    11    55
+4:   as_recorded      H2AZ   ctrl 0.21066965 0.10837438    14   118
+5:   as_recorded      H2AZ    mut 0.02829774 0.01606426    14   118
+6:   as_recorded      H2AZ middle 0.11948370 0.06449095    14   118
+7: include_fifth      H2AZ   ctrl 0.16365325 0.08627451    14   118
+8: include_fifth      H2AZ    mut 0.02829774 0.01606426    14   118
+9: include_fifth      H2AZ middle 0.09597550 0.05246821    14   118
+   observed_ratio       lower        upper
+            <num>       <num>        <num>
+1:      0.4333092 0.006658875 9.973420e-01
+2:      0.4333092 0.992715089 1.888860e-02
+3:      0.4333092 0.221977311 8.625310e-01
+4:      0.2333203 0.703841129 4.021863e-01
+5:      0.2333203 0.999999999 8.312562e-09
+6:      0.2333203 0.990909090 2.004145e-02
+7:      0.2333203 0.916403844 1.391423e-01
+8:      0.2333203 0.999999999 8.312562e-09
+9:      0.2333203 0.998652075 3.648113e-03
+Saved the inclusion decision and both one-sided tails under 92_provenance/tables/markers 
+	Command being timed: "Rscript 92_provenance/section_92p3_reference_doses.R"
+	User time (seconds): 0.33
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24545
+	Voluntary context switches: 29
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:28:21 UTC 2026

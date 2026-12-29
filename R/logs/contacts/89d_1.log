@@ -1,0 +1,69 @@
+Tue Dec 29 02:45:16 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89d_overshoot.R
+24e7962e539f396afbea841f13c9b250054ea1f83e1de528e80bb50cc08d9dbd  89_kinetics/section_89d_overshoot.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       stage        M        H        T        U         q
+1   P12_ctrl 53.70196 13.51554 67.21750 32.78250 0.2010717
+2    P12_mut 53.96835 13.15123 67.11958 32.88042 0.1959373
+3 adult_ctrl 17.30661 19.53549 36.84210 63.15790 0.5302490
+4  adult_mut 22.58651 22.32540 44.91191 55.08809 0.4970930
+  control_T mutant_T control_q mutant_q   amount composition_change  adult_H
+1   36.8421 44.91191  0.530249 0.497093 4.145227          -1.355318 2.789909
+Linear change predicts 17.5525% H. Interpolating the share gives 19.6086%.
+    selection    first   second    method      time typed_total observed_H
+1 at_least_20 1.132361 1.488743  straight 0.7311073    44.91191    22.3254
+2 at_least_20 1.132361 1.488743     share 0.7311073    44.91191    22.3254
+3 at_least_20 1.132361 1.488743 two steps 0.7400368    44.91191    22.3254
+  predicted_H error_points
+1    17.55246    4.7729355
+2    19.60860    2.7168010
+3    21.56630    0.7591001
+Saved example and decomposition in 89_kinetics/tables 
+	Command being timed: "Rscript 89_kinetics/section_89d_overshoot.R"
+	User time (seconds): 0.61
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 105916
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32472
+	Voluntary context switches: 32
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:45:17 UTC 2026

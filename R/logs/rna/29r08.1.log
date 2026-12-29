@@ -1,0 +1,82 @@
+Sun Dec 27 15:08:34 UTC 2026
+ Rscript 29_within_rna/section_29r08_restricted_detection.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                   id split  high   low opposite_high opposite_low
+               <char> <num> <num> <num>        <lgcl>       <lgcl>
+1: ENSMUSG00000109336     0  9315  9314         FALSE         TRUE
+2: ENSMUSG00000040111     0 11712 11717          TRUE        FALSE
+3: ENSMUSG00000053289     0 11822 11820          TRUE        FALSE
+4: ENSMUSG00000032340     0 11872 11873          TRUE         TRUE
+5: ENSMUSG00000039585     0 11882 11879          TRUE        FALSE
+6: ENSMUSG00000042757     0 12299 12301         FALSE         TRUE
+    split     n effective  retained  assigned       held signed_midpoint
+   <char> <int>     <num>     <num>     <num>      <num>           <num>
+1:      0  1344  1179.664 0.9216081 0.2346742 0.10486482    -0.003032300
+2:      1  1344  1179.040 0.9214147 0.2346069 0.09914051    -0.003176238
+3:      2  1346  1209.688 0.9274373 0.2289045 0.10604817    -0.001968849
+4:      3  1346  1208.006 0.9277309 0.2289886 0.11016865    -0.001814489
+5:      4  1349  1172.346 0.9268170 0.2338853 0.10281699    -0.002190630
+6:      5  1349  1174.567 0.9271137 0.2338410 0.11160169    -0.002258806
+   signed_intron_length
+                  <num>
+1:            -18.71025
+2:            -14.98076
+3:             97.55958
+4:             97.84562
+5:             14.14757
+6:             21.45422
+k36 all 1439 genes with minimum retained mass 0.9718419 
+k36 opposite_annotation 1401 genes with minimum retained mass 0.9198493 
+k36 exon 1283 genes with minimum retained mass 0.7913871 
+k36 near_start 768 genes with minimum retained mass 0.3090793 
+k36 noncoding_check 726 genes with minimum retained mass 0.2913399 
+k36 ac_peak 946 genes with minimum retained mass 0.5164426 
+k36 me3_peak 1347 genes with minimum retained mass 0.8449672 
+k36 ub_peak 932 genes with minimum retained mass 0.4611069 
+me1 all 1421 genes with minimum retained mass 0.9728968 
+me1 opposite_annotation 1372 genes with minimum retained mass 0.9233607 
+me1 exon 1204 genes with minimum retained mass 0.7934629 
+me1 near_start 586 genes with minimum retained mass 0.315592 
+me1 noncoding_check 546 genes with minimum retained mass 0.2893446 
+me1 ac_peak 830 genes with minimum retained mass 0.5101051 
+me1 me3_peak 1315 genes with minimum retained mass 0.8673971 
+me1 ub_peak 794 genes with minimum retained mass 0.4827588 
+Empty data.table (0 rows and 4 cols): driver,exclude,minimum,reason
+                exclude                 measure n_genes   estimate          low
+                 <char>                  <char>   <int>      <num>        <num>
+ 1:                 all                 logHalf    1439 0.02316234  0.010341529
+ 2:                 all old_assigned_at_least_1    1439 0.86790206  0.321039796
+ 3: opposite_annotation                 logHalf    1401 0.02282367  0.011771851
+ 4: opposite_annotation old_assigned_at_least_1    1401 0.87078240  0.408491104
+ 5:                exon                 logHalf    1283 0.02920518  0.015175507
+ 6:                exon old_assigned_at_least_1    1283 1.07407802  0.453214922
+ 7:          near_start                 logHalf     768 0.02334211 -0.003411159
+ 8:          near_start old_assigned_at_least_1     768 0.74586542 -0.431142739
+ 9:     noncoding_check                 logHalf     726 0.02481007 -0.003427223
+10:     noncoding_check old_assigned_at_least_1     726 0.81441203 -0.486551547
+11:             ac_peak                 logHalf     946 0.01276471 -0.004021840
+12:             ac_peak old_assigned_at_least_1     946 0.51761450 -0.270345935
+13:            me3_peak                 logHalf    1347 0.02510281  0.010642062
+14:            me3_peak old_assigned_at_least_1    1347 1.06290051  0.468129369
+15:             ub_peak                 logHalf     932 0.01042018 -0.008988408
+16:             ub_peak old_assigned_at_least_1     932 0.78905080 -0.081300173
+          high      chr_low   chr_high
+         <num>        <num>      <num>
+ 1: 0.03598315  0.004985553 0.03853254
+ 2: 1.41476433  0.185689025 1.42020768
+ 3: 0.03387549  0.003725583 0.03867602
+ 4: 1.33307370  0.144318721 1.45455908
+ 5: 0.04323485  0.008752225 0.04659929
+ 6: 1.69494111  0.358745717 1.66780775
+ 7: 0.05009538 -0.012418277 0.05365699
+ 8: 1.92287358 -0.626373758 1.83468832
+ 9: 0.05304736 -0.013832693 0.05747630
+10: 2.11537562 -0.626328395 1.92381414
+11: 0.02955127 -0.005395923 0.02920972
+12: 1.30557493 -0.319376760 1.24725411
+13: 0.03956355  0.006522826 0.04008280
+14: 1.65767164  0.372504457 1.63202984
+15: 0.02982876 -0.009309111 0.02756756
+16: 1.65940177 -0.016794086 1.48363334
+Saved 320 tests and individual sample values in 29_within_rna/tables 
+Sun Dec 27 15:08:48 UTC 2026

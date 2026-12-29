@@ -1,0 +1,63 @@
+Sun Dec 27 14:27:10 UTC 2026
+Rscript 29_raw/section_29r08_repeated_ring_calls.R
+   relative_new     n tested called ordered repeated called_and_repeated
+         <lgcl> <int>  <int>  <int>   <int>    <int>               <int>
+1:         TRUE    54     46     19      17       17                  17
+2:        FALSE  4698   2958     75     119       74                  36
+                   subset        exposure events_case n_case events_other
+                   <char>          <char>       <num>  <num>        <num>
+ 1:                   all             new          17     54           36
+ 2:                   all reference_cross          24    122           29
+ 3:                   all        high_me3          39    612           14
+ 4:                   all           joint          18    694           35
+ 5:               no_chr9             new          14     51           32
+ 6: isolated_from_control             new          17     51           35
+ 7:           retained_ac             new           7     29           27
+ 8:               lost_ac             new          10     25            9
+ 9:                no_CGI             new          16     44           33
+10:                distal             new           9     30           24
+11:           one_per_25k             new          14     43           27
+    n_other        rr     rr_lo      rr_hi
+      <num>     <num>     <num>      <num>
+ 1:    4698 41.083333 23.231884  67.079365
+ 2:    4630 31.407575 19.502926  51.615267
+ 3:    4140 18.844538 10.576383  31.626506
+ 4:    4058  3.007163  1.513156   5.085453
+ 5:    4572 39.220588 19.777444  69.399351
+ 6:    4650 44.285714 25.470130  70.900376
+ 7:    3560 31.826309 13.170259  66.651429
+ 8:    1138 50.577778 21.354667 115.347826
+ 9:    3918 43.173554 27.062069  65.861514
+10:    3122 39.025000 24.331579  60.219780
+11:    3900 47.028424 29.541344  76.700000
+Empty data.table (0 rows and 8 cols): landmark,ref_mut,relative_new,ring_gain,bin,display_bin...
+    group     n n_chrom n_gain n_loss n_untested concurrent complete_order
+   <char> <int>   <int>  <int>  <int>      <int>      <int>          <int>
+1:    all   450      19      2      5        293          1             10
+2:    all  1243      19     10     16        560          3             34
+3:    all  1438      19     12     26        482          3             23
+4:    all  1130      19     23     15        317         11             30
+5:    all   365      19     18      9         80         11             15
+6:    all   100      18     15      1         14         11             11
+7:    all    26      14     14      0          2         13             13
+   positive    median_d  median_plot    med_me3     med_ac ac_mutant_peak   low
+      <int>       <num>        <num>      <num>      <num>          <int> <num>
+1:      177 -0.08182059 -0.037451040 0.06475884 -0.4480381            378 0.000
+2:      503 -0.09249073 -0.031597998 0.18666406 -0.4225693           1048 0.025
+3:      536 -0.11411270 -0.056360912 0.38458523 -0.3951306           1107 0.050
+4:      502 -0.05249705 -0.009165457 0.75216550 -0.4682911            763 0.100
+5:      173 -0.01943288  0.010633228 1.33898664 -0.5670123            227 0.250
+6:       59  0.13014838  0.118554875 1.77000344 -0.7624650             54 0.514
+7:       25  1.19667292  1.111431956 2.44942951 -1.0763571             12 1.000
+    high
+   <num>
+1: 0.025
+2: 0.050
+3: 0.100
+4: 0.250
+5: 0.514
+6: 1.000
+7:   Inf
+Saved 129 acquisition or RING1B event sites under 29_raw/tables 
+Sun Dec 27 14:27:17 UTC 2026
+status=0

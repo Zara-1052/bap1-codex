@@ -1,0 +1,43 @@
+Sat Dec 26 17:13:34 UTC 2026
+Rscript 19_long_genes/section_19q_early_antibodies.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                 track condition replicate recorded exchange exclude
+7  early_zac_mut_all_3       mut         3      zac      zub    <NA>
+14 early_zub_mut_all_2       mut         2      zub      zac    <NA>
+recorded early_zac 2568 eligible genes and 70 label assignments
+recorded early_zub 2568 eligible genes and 70 label assignments
+exchange early_zac 2568 eligible genes and 70 label assignments
+exchange early_zub 2568 eligible genes and 70 label assignments
+exclude early_zac 2568 eligible genes and 35 label assignments
+exclude early_zub 2568 eligible genes and 35 label assignments
+   version metric     estimate          lo         hi n_mut n_perm     p_perm
+1 recorded    zac -0.067720743 -0.14606268 0.01062119     4     70 0.08571429
+2 recorded    zub  0.006003903 -0.01715796 0.02916577     4     70 0.65714286
+3 exchange    zac -0.066859897 -0.14480027 0.01108048     4     70 0.08571429
+4 exchange    zub  0.005143057 -0.01789045 0.02817657     4     70 0.65714286
+5  exclude    zac -0.057243205 -0.14225944 0.02777303     3     35 0.14285714
+6  exclude    zub  0.006426639 -0.01658715 0.02944043     3     35 0.65714286
+# A tibble: 16 × 9
+   version  tag    metric comparison      n common sign_changes interval_changes
+   <chr>    <chr>  <chr>  <chr>       <int>  <int>        <int>            <int>
+ 1 exchange lab100 zac    gene         1745   1745         1680               10
+ 2 exchange lab100 zub    gene         1745   1745         1728                1
+ 3 exclude  lab100 zac    gene         1745   1745         1508               21
+ 4 exclude  lab100 zub    gene         1745   1745          370                7
+ 5 exchange lab100 zac    panel_diff…    22     22            3                2
+ 6 exchange lab100 zub    panel_diff…    22     22            1                0
+ 7 exclude  lab100 zac    panel_diff…    22     22            3                2
+ 8 exclude  lab100 zub    panel_diff…    22     22            0                0
+ 9 exchange lab100 zac    within_pan…    10     10           10                0
+10 exchange lab100 zub    within_pan…    10     10           10                0
+11 exclude  lab100 zac    within_pan…    10     10           10                0
+12 exclude  lab100 zub    within_pan…    10     10            1                0
+13 exchange lab100 zac    adult_minu…    22     22           11                3
+14 exchange lab100 zub    adult_minu…    22     22            5                0
+15 exclude  lab100 zac    adult_minu…    22     22           11                3
+16 exclude  lab100 zub    adult_minu…    22     22            2                0
+# ℹ 1 more variable: largest_shift <dbl>
+Saved early antibody assignment sensitivities in 19_long_genes/identity 
+Sat Dec 26 17:13:37 UTC 2026

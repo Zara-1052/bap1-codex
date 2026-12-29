@@ -1,0 +1,54 @@
+Tue Dec 29 02:52:08 UTC 2026
+ Rscript 97_rna_discussion/section_97r12_meeting_tables.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+       readout   difference  sample_interval
+1    H2AK119ub  +0.002 log₂ −0.034 to +0.037
+2      H3K27ac  −0.238 log₂ −0.292 to −0.183
+3  Nuclear RNA  −0.264 log₂ −0.373 to −0.154
+4         5mCG +1.69 points   +1.47 to +1.90
+5        5hmCG −1.60 points   −1.77 to −1.42
+6 5mCG + 5hmCG +0.09 points   −0.11 to +0.29
+     subset     group n_with_sites n_increase n_decrease n_within
+1    noncre      down         1194         95       1099        0
+2    noncre invariant       189986      82599     107357       30
+3    noncre        up         7518       7395        123        0
+4      noCG      down           25          0         25        0
+5      noCG invariant         5723       2953       2768        2
+6      noCG        up          634        623         11        0
+41 exact401      down         1192         95       1097        0
+51 exact401 invariant       189660      82461     107169       30
+61 exact401        up         7515       7392        123        0
+   increase_percent decrease_percent
+1              8.0%            92.0%
+2             43.5%            56.5%
+3             98.4%             1.6%
+4              0.0%           100.0%
+5             51.6%            48.4%
+6             98.3%             1.7%
+41             8.0%            92.0%
+51            43.5%            56.5%
+61            98.4%             1.6%
+  gene_definition      gain          other odds lower upper
+1      historical   51 / 79 6,018 / 23,071 5.16  3.19  8.51
+2         nearest   48 / 96 6,014 / 16,790 1.79  1.17  2.73
+3           local 298 / 574 4,397 / 13,989 2.36  1.93  2.88
+  Gene workbook    BH  refit         interval
+1 Tet1   +0.146 0.150 +0.129 −0.070 to +0.327
+2 Tet2   +0.053 0.793 +0.030 −0.136 to +0.197
+3 Tet3   +0.005 0.986 +0.001 −0.135 to +0.137
+      route    scope      criterion early adult minimum median maximum higher
+11 retained standard         q_only  1099  1543     884    984    1091      0
+10 retained standard q_and_1.5_fold   567   776     565    614     650     20
+12 retained standard  test_1.5_fold    79   204     104    117     142     21
+8  retained   common         q_only   766  1275     751    831     942     19
+7  retained   common q_and_1.5_fold   288   450     407    448     470     21
+9  retained   common  test_1.5_fold    47   148      85     99     115     21
+   same lower
+11    0    21
+10    0     1
+12    0     0
+8     1     1
+7     0     0
+9     0     0
+Saved five display tables and 27 supporting values in 97_rna_discussion/tables 
+Tue Dec 29 02:52:08 UTC 2026

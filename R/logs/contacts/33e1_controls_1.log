@@ -1,0 +1,119 @@
+Sat Dec 26 14:57:51 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33e1_select_controls.R
+c343938d419b8e45195f3d83f6bf663d2fffc9e9eb8355478122ddbda3b50a88  33_compartments/section_33e1_select_controls.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      AB_both      AB_exact      AB_never    AB_matched AB_comparator 
+         1335          1310          4235          1325          1325 
+AB_difference       BA_both      BA_never       AA_both      AA_never 
+         1325           199          5802          3393         29520 
+      BB_both      BB_never 
+         1940         36659 
+    chrom     start P13_me3_bp adult_me3_bp P13_ctrl_M1 P13_ctrl_M2 P13_ctrl_M3
+   <char>     <int>      <int>        <int>       <num>       <num>       <num>
+1:   chr1  42675000       1597        17483       0.202       0.321       0.244
+2:   chr1 136800000          0            0       0.171       0.309       0.225
+   adult_ctrl_M1 adult_ctrl_M2 adult_ctrl_M3
+           <num>         <num>         <num>
+1:        -0.342        -0.262        -0.259
+2:        -0.309        -0.325        -0.337
+Completed 1 of 15 early library pairs
+Completed 2 of 15 early library pairs
+Completed 3 of 15 early library pairs
+Completed 4 of 15 early library pairs
+Completed 5 of 15 early library pairs
+Completed 6 of 15 early library pairs
+Completed 7 of 15 early library pairs
+Completed 8 of 15 early library pairs
+Completed 9 of 15 early library pairs
+Completed 10 of 15 early library pairs
+Completed 11 of 15 early library pairs
+Completed 12 of 15 early library pairs
+Completed 13 of 15 early library pairs
+Completed 14 of 15 early library pairs
+Completed 15 of 15 early library pairs
+   held_P13 held_adult n_target matched unique_comparisons  early_bias
+      <int>      <int>    <int>   <int>              <int>       <num>
+1:        3          3     1335    1325                954 0.002645283
+2:        3          2     1349    1340                959 0.003744030
+3:        3          1     1386    1372                972 0.002033163
+4:        2          3     1348    1338                968 0.003014948
+5:        2          2     1362    1355                960 0.005214022
+6:        2          1     1400    1391                992 0.003365924
+7:        1          3     1354    1342                977 0.004676975
+8:        1          2     1369    1358                976 0.004446981
+9:        1          1     1405    1393                990 0.003196339
+      adult_bias  early_mae  adult_mae max_error
+           <num>      <num>      <num>     <num>
+1: -8.981132e-05 0.02240528 0.02174038    0.1415
+2: -2.227612e-04 0.02240522 0.02161455    0.1420
+3: -4.916181e-04 0.02194789 0.02177806    0.1380
+4: -4.880419e-04 0.02214200 0.02144544    0.1485
+5: -7.841328e-04 0.02208856 0.02161365    0.1485
+6: -5.032351e-06 0.02199641 0.02187132    0.1485
+7: -2.470194e-04 0.02217697 0.02155179    0.1365
+8: -1.287923e-03 0.02195508 0.02164875    0.1490
+9: -1.444724e-03 0.02204343 0.02198600    0.1450
+    ties nonfirst
+   <int>    <int>
+1:     0        0
+            class     n  interaction      ci_low      ci_high
+           <char> <int>        <num>       <num>        <num>
+ 1:       AB_both  1281 -0.082950820 -0.15680822 -0.009093422
+ 2:      AB_exact  1251 -0.080573674 -0.15374535 -0.007401999
+ 3:      AB_never  4715 -0.167319265 -0.22876609 -0.105872437
+ 4:    AB_matched  1271 -0.082464201 -0.15662923 -0.008299168
+ 5: AB_comparator  1271 -0.129453973 -0.19148306 -0.067424884
+ 6: AB_difference  1271  0.046989772  0.02784083  0.066138713
+ 7:       BA_both   214  0.090347352  0.03351247  0.147182235
+ 8:      BA_never  5801  0.011501350 -0.04317374  0.066176438
+ 9:       AA_both  3598  0.107151288  0.07823849  0.136064083
+10:      AA_never 29509  0.036784529  0.02185031  0.051718747
+11:       BB_both  1779 -0.004061458 -0.04586836  0.037745449
+12:      BB_never 36200 -0.019632956 -0.02893232 -0.010333588
+Saved all 225 pair selections, observed matches and pooled-age comparisons in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33e1_select_controls.R"
+	User time (seconds): 30.45
+	System time (seconds): 0.66
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:31.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 569188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 329770
+	Voluntary context switches: 1931
+	Involuntary context switches: 78
+	Swaps: 0
+	File system inputs: 752
+	File system outputs: 117128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:58:22 UTC 2026

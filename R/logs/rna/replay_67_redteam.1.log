@@ -1,0 +1,166 @@
+Sat Dec 26 18:19:41 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/replay_67_redteam.py
+claim3_maps 9e8305fe26bcc541bea89137ae1c7f81cf678337e47afd63cbc98c4d9ad01546
+../reviews/opus_redteam/code/claim3_maps.py:277: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  P = X.groupby(["chrom", "mb", "genotype"])[["mism", "exp", "bases"]].sum().unstack("genotype")
+libraries {('H2AK119ubLate', 'ctrl'): 6, ('H2AK119ubLate', 'mut'): 6, ('H3K27acLate', 'ctrl'): 5, ('H3K27acLate', 'mut'): 5, ('H3K27me1Late', 'ctrl'): 4, ('H3K27me1Late', 'mut'): 4, ('H3K4me3', 'ctrl'): 4, ('H3K4me3', 'mut'): 3}
+reproduction 2023-09-27: r=1.0000 max|diff|=0.0000 n=2343
+reproduction 2024-01-03: r=1.0000 max|diff|=0.0000 n=2343
+reproduction 2024-07-25: r=1.0000 max|diff|=0.0000 n=2343
+reproduction 2025-05-14: r=1.0000 max|diff|=0.0000 n=2343
+ub date sexes {'2023-09-27': ['female'], '2024-01-03': ['male'], '2024-07-25': ['male'], '2025-05-14': ['female']}
+genome-wide sd of mean ub map 0.315
+Cre haplotype block 30-43: n=13 mean=+0.142 (z=+0.45 per-bin sd units), per-date means 2023-09-27:+0.161, 2024-01-03:+0.061, 2024-07-25:+0.184, 2025-05-14:+0.162
+chr8 43-49: n=7 mean=-0.035 (z=-0.11 per-bin sd units), per-date means 2023-09-27:-0.015, 2024-01-03:-0.069, 2024-07-25:-0.028, 2025-05-14:-0.028
+Cre insertion 49 Mb bin: n=1 mean=-0.109 (z=-0.35 per-bin sd units), per-date means 2023-09-27:-0.082, 2024-01-03:-0.219, 2024-07-25:-0.078, 2025-05-14:-0.058
+chr8 50-60: n=11 mean=+0.072 (z=+0.23 per-bin sd units), per-date means 2023-09-27:+0.126, 2024-01-03:-0.008, 2024-07-25:+0.066, 2025-05-14:+0.103
+chr8 20-29: n=9 mean=-0.088 (z=-0.28 per-bin sd units), per-date means 2023-09-27:-0.191, 2024-01-03:-0.047, 2024-07-25:-0.039, 2025-05-14:-0.074
+chr14 26-36 (Bap1 ~31): n=11 mean=+0.007 (z=+0.02 per-bin sd units), per-date means 2023-09-27:-0.006, 2024-01-03:+0.004, 2024-07-25:+0.027, 2025-05-14:+0.003
+         a          b  r_all  r_drop_chr8_chr14  same_sex
+2023-09-27 2024-01-03  0.910              0.912     False
+2023-09-27 2024-07-25  0.912              0.912     False
+2023-09-27 2025-05-14  0.964              0.964      True
+2024-01-03 2024-07-25  0.959              0.961      True
+2024-01-03 2025-05-14  0.941              0.942     False
+2024-07-25 2025-05-14  0.946              0.946     False
+variance share of chromosome means in the mean ub map: 0.077
+chromosome means: chr1:+0.009, chr2:-0.079, chr3:-0.036, chr4:-0.106, chr5:-0.082, chr6:-0.048, chr7:-0.291, chr8:-0.070, chr9:-0.160, chr10:+0.005, chr11:-0.248, chr12:-0.146, chr13:-0.119, chr14:-0.013, chr15:-0.065, chr16:-0.021, chr17:-0.251, chr18:-0.000, chr19:-0.121
+within-chromosome map r, 2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25: 0.948
+within-chromosome map r, 2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14: 0.978
+within-chromosome map r, 2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14: 0.977
+female dates ['2023-09-27', '2025-05-14'] male dates ['2024-01-03', '2024-07-25']
+sex-difference maps, disjoint pairings: r(F1-M1, F2-M2)=0.569; r(F1-M2, F2-M1)=0.293
+  non-sex partition ('2023-09-27', '2024-01-03') vs ('2024-07-25', '2025-05-14'): r=-0.293
+  non-sex partition ('2023-09-27', '2024-07-25') vs ('2024-01-03', '2025-05-14'): r=-0.569
+sd of female-minus-male map 0.117 vs sd of genotype map 0.314
+most female-low bins: chr14:42(-0.69), chr12:22(-0.68), chr5:94(-0.59), chr7:10(-0.53), chr12:23(-0.47), chr12:19(-0.44), chr12:18(-0.42), chr4:147(-0.41)
+most female-high bins: chr6:62(+0.27), chr8:6(+0.27), chr1:49(+0.27), chr6:64(+0.28), chr1:68(+0.30), chr10:65(+0.30), chr6:63(+0.32), chr15:17(+0.36)
+r(sex-difference map, genotype mean map) = 0.405
+Spearman(ub map, pooled MAPQ<30 fraction) = -0.288
+between-date r of genotype log2 ratio of MAPQ<30 fraction (CNV/mappability proxy): 2023-09~2024-01:0.22, 2023-09~2024-07:0.05, 2023-09~2025-05:0.23, 2024-01~2024-07:0.21, 2024-01~2025-05:0.24, 2024-07~2025-05:0.31
+r(mean CNV proxy, ub map) = -0.236
+extreme 20 loss / 20 gain bins, mean percentile of other marks (0.5 = typical):
+  ac: loss bins 0.27, gain bins 0.51
+  me1: loss bins 0.54, gain bins 0.13
+  k4: loss bins 0.60, gain bins 0.64
+  lowq_frac: loss bins 0.94, gain bins 0.38
+  cnv_proxy: loss bins 0.60, gain bins 0.31
+      date  slope_on_loo_mean  active_effect  quiet_effect  me3_only
+2023-09-27              1.236          0.153        -0.138    -0.102
+2024-01-03              0.980          0.515        -0.204    -0.245
+2024-07-25              0.789          0.368        -0.174    -0.161
+2025-05-14              0.930          0.282        -0.140    -0.150
+               pair_a                   features  R2_a  R2_b  r_resid  resid_sd
+2023-09-27+2024-01-03               ctrl_ub only 0.310 0.282    0.971     0.265
+2023-09-27+2024-01-03             +k4 background 0.461 0.410    0.968     0.237
+2023-09-27+2024-01-03        +k4 +lowq +readable 0.504 0.451    0.965     0.228
+2023-09-27+2024-01-03 +all marks +lowq +readable 0.563 0.510    0.963     0.214
+2023-09-27+2024-07-25               ctrl_ub only 0.309 0.285    0.971     0.265
+2023-09-27+2024-07-25             +k4 background 0.467 0.408    0.969     0.237
+2023-09-27+2024-07-25        +k4 +lowq +readable 0.508 0.452    0.967     0.228
+2023-09-27+2024-07-25 +all marks +lowq +readable 0.567 0.512    0.964     0.214
+2023-09-27+2025-05-14               ctrl_ub only 0.297 0.288    0.924     0.268
+2023-09-27+2025-05-14             +k4 background 0.496 0.378    0.948     0.238
+2023-09-27+2025-05-14        +k4 +lowq +readable 0.538 0.419    0.945     0.229
+2023-09-27+2025-05-14 +all marks +lowq +readable 0.586 0.490    0.942     0.216
+library genome-wide mismatch rates (q>=30, trimmed): H2AK119ubLateCtrl2:0.18/kb, H2AK119ubLateCtrl3:0.11/kb, H2AK119ubLateCtrl4:0.11/kb, H2AK119ubLateCtrl5:0.12/kb, H2AK119ubLateCtrl6:0.13/kb, H2AK119ubLateMut1:0.10/kb, H2AK119ubLateMut2:0.17/kb, H2AK119ubLateMut4:0.12/kb, H2AK119ubLateMut5:0.15/kb, H2AK119ubLateMut6:0.14/kb, H3K27acLateCtrl1:0.16/kb, H3K27acLateMut1:0.15/kb, H3K27me1LateCtrl1:0.22/kb, H3K27me1LateCtrl2:0.22/kb, H3K27me1LateCtrl3:0.13/kb, H3K27me1LateCtrl4:0.15/kb, H3K27me1LateMut1:0.22/kb, H3K27me1LateMut2:0.20/kb, H3K27me1LateMut3:0.17/kb, H3K27me3LateCtrl1:0.17/kb, H3K27me3LateMut1:0.16/kb
+mismatch genotype difference per Mb: sd 0.233 per kb (autosomes)
+  Cre haplotype block 30-43: diff excess +1.945/kb (mut +4.108, ctrl +2.164), log2 O/E mut/ctrl +0.741, n=13
+  chr8 43-49: diff excess +0.350/kb (mut +0.451, ctrl +0.101), log2 O/E mut/ctrl +1.062, n=7
+  chr8 50-60: diff excess +0.586/kb (mut +0.578, ctrl -0.008), log2 O/E mut/ctrl +2.144, n=11
+  chr8 20-29: diff excess -0.181/kb (mut +0.199, ctrl +0.380), log2 O/E mut/ctrl -0.627, n=10
+  chr14 26-36 (Bap1): diff excess -0.005/kb (mut -0.067, ctrl -0.062), log2 O/E mut/ctrl -0.053, n=11
+  chr7 0-30 (Vmn/Olfr): diff excess -0.005/kb (mut -0.080, ctrl -0.074), log2 O/E mut/ctrl +0.004, n=23
+  chr2 85-92 (Olfr): diff excess -0.003/kb (mut -0.061, ctrl -0.058), log2 O/E mut/ctrl +0.002, n=8
+  chr4 59-62 (Mup): diff excess +0.064/kb (mut +0.101, ctrl +0.037), log2 O/E mut/ctrl -0.446, n=3
+largest mutant-excess Mb bins: chr8:65(+1.20), chr8:70(+1.29), chr8:71(+1.33), chr8:69(+1.33), chr8:37(+1.41), chr8:68(+1.46), chr8:38(+2.21), chr8:33(+2.43), chr8:42(+2.57), chr8:40(+2.77), chr8:41(+2.82), chr8:35(+2.83), chr8:34(+2.84), chr8:36(+2.85), chr8:39(+3.13)
+largest control-excess Mb bins: chr14:98(-2.41), chr14:86(-2.26), chr14:95(-2.08), chr14:93(-1.70), chr14:91(-1.32), chr14:94(-1.26), chr14:87(-0.99), chr8:30(-0.89), chr14:92(-0.84), chr14:68(-0.84)
+chr8:30-43 Mb observed/expected mismatches per library: H2AK119ubLateCtrl2:19.09, H2AK119ubLateCtrl3:25.52, H2AK119ubLateCtrl4:34.14, H2AK119ubLateCtrl5:0.38, H2AK119ubLateCtrl6:0.53, H2AK119ubLateMut1:27.87, H2AK119ubLateMut2:42.78, H2AK119ubLateMut4:25.58, H2AK119ubLateMut5:20.33, H2AK119ubLateMut6:21.90, H3K27acLateCtrl1:22.36, H3K27acLateMut1:45.55, H3K27me1LateCtrl1:16.50, H3K27me1LateCtrl2:16.33, H3K27me1LateCtrl3:1.27, H3K27me1LateCtrl4:23.09, H3K27me1LateMut1:13.79, H3K27me1LateMut2:15.33, H3K27me1LateMut3:42.30, H3K27me3LateCtrl1:20.02, H3K27me3LateMut1:42.58
+r(mismatch genotype difference, ub map) over 2331 Mb bins = -0.023; excluding chr8 -0.009
+claim3_followup ac7df97064d96b86fd9581e2dbffaaebd1ac5f7b8d16e576e6b3cab2af42bfae
+amplitude slopes: {'2023-09-27': np.float64(1.236), '2024-01-03': np.float64(0.98), '2024-07-25': np.float64(0.789), '2025-05-14': np.float64(0.93)}
+                                     partition  is_sex              maps  r_pairing1  r_pairing2  mean_r
+2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14   False               raw      -0.293       0.288  -0.003
+2023-09-27+2024-01-03 vs 2024-07-25+2025-05-14   False amplitude-removed      -0.495      -0.052  -0.273
+2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14   False               raw      -0.569      -0.288  -0.429
+2023-09-27+2024-07-25 vs 2024-01-03+2025-05-14   False amplitude-removed      -0.504       0.052  -0.226
+2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25    True               raw       0.569       0.293   0.431
+2023-09-27+2025-05-14 vs 2024-01-03+2024-07-25    True amplitude-removed       0.504       0.495   0.499
+amplitude-removed female-minus-male map sd 0.144; mean ub map sd 0.314
+female-low: chr14:42(-0.84), chr12:22(-0.80), chr5:94(-0.66), chr7:10(-0.60), chr12:23(-0.54), chr12:19(-0.47), chr4:147(-0.46), chr7:19(-0.43), chr12:18(-0.42), chr5:145(-0.42)
+female-high: chr6:63(+0.37), chr6:64(+0.37), chr3:150(+0.37), chr1:47(+0.37), chr14:112(+0.38), chr15:14(+0.38), chr8:6(+0.39), chr18:71(+0.39), chr15:17(+0.42), chr18:18(+0.42)
+whole-bin maps: r(MAPQ>=30 readable, any MAPQ) = 0.993; r(whole-bin MAPQ>=30, quiet map) = 0.945
+20 most negative quiet-map bins: quiet -0.747, whole-bin q30 -0.861, any-MAPQ -0.786; 20 most positive: quiet +1.030, q30 +0.927, anyq +0.918
+100 most negative quiet-map bins: quiet -0.642, whole-bin q30 -0.734, any-MAPQ -0.712; 100 most positive: quiet +0.727, q30 +0.669, anyq +0.666
+MAPQ<30 decile 1: n=235, mean ub +0.069, r(ub,ac)=-0.333, r(ub,me1)=-0.539
+MAPQ<30 decile 5: n=235, mean ub -0.078, r(ub,ac)=-0.177, r(ub,me1)=-0.478
+MAPQ<30 decile 9: n=234, mean ub -0.218, r(ub,ac)=+0.139, r(ub,me1)=-0.290
+MAPQ<30 decile 10: n=235, mean ub -0.248, r(ub,ac)=+0.095, r(ub,me1)=-0.399
+100 most negative ub bins: ac map -0.194 (genome sd 0.243), me1 +0.044, k4 -0.001; ac map mean at matched-MAPQ<30 bins (deciles 9-10, not in tail) -0.055
+claim3_length_maps de2d7917d4388d008fe25abaa46137aff062e67e9110ccc22858653e8f97b5c2
+quiet: r with investigator mean map 1.000; between-date r range 0.91-0.96
+quiet_sub: r with investigator mean map 0.988; between-date r range 0.84-0.94
+quiet_mono: r with investigator mean map 0.997; between-date r range 0.85-0.95
+quiet_di: r with investigator mean map 0.964; between-date r range 0.52-0.78
+cross-class, mean maps: r(sub, mono) = 0.98 ; r(sub on dates A, mono on dates B): ('2023-09-27', '2024-01-03')|('2024-07-25', '2025-05-14'):0.96, ('2023-09-27', '2024-07-25')|('2024-01-03', '2025-05-14'):0.94, ('2023-09-27', '2025-05-14')|('2024-01-03', '2024-07-25'):0.88
+claim3_ac_tail 33058e183c7a5545dec976e0979a42de598168f6ff6422878464c69c4956d060
+tail   n         mark       date  tail_mean  matched_ref  excess  frac_negative
+loss  20  H3K27acLate 2024-01-03     -0.865       -0.326  -0.539           0.90
+loss  20  H3K27acLate 2024-08-12      0.027        0.011   0.016           0.45
+loss  20  H3K27acLate 2025-04-01      0.206        0.078   0.128           0.05
+loss  20 H3K27me1Late 2024-08-12      0.042        0.009   0.033           0.40
+loss  20 H3K27me1Late 2024-10-25     -0.013        0.056  -0.069           0.65
+loss  20      H3K4me3 2024-07-25      0.302        0.032   0.270           0.35
+loss  20      H3K4me3 2025-05-14     -0.064       -0.011  -0.053           0.60
+gain  20  H3K27acLate 2024-01-03     -0.326       -0.194  -0.132           0.70
+gain  20  H3K27acLate 2024-08-12     -0.061       -0.016  -0.045           0.45
+gain  20  H3K27acLate 2025-04-01      0.085       -0.002   0.087           0.35
+gain  20 H3K27me1Late 2024-08-12     -0.621       -0.069  -0.552           0.95
+gain  20 H3K27me1Late 2024-10-25     -0.716       -0.064  -0.652           0.90
+gain  20      H3K4me3 2024-07-25      0.103        0.007   0.096           0.40
+gain  20      H3K4me3 2025-05-14      0.075       -0.000   0.075           0.35
+loss 100  H3K27acLate 2024-01-03     -0.768       -0.227  -0.541           0.91
+loss 100  H3K27acLate 2024-08-12      0.021        0.002   0.019           0.49
+loss 100  H3K27acLate 2025-04-01      0.165        0.048   0.118           0.14
+loss 100 H3K27me1Late 2024-08-12      0.022       -0.009   0.031           0.49
+loss 100 H3K27me1Late 2024-10-25      0.065        0.033   0.032           0.46
+loss 100      H3K4me3 2024-07-25      0.023        0.024  -0.001           0.56
+loss 100      H3K4me3 2025-05-14     -0.025       -0.008  -0.017           0.59
+gain 100  H3K27acLate 2024-01-03     -0.488       -0.163  -0.325           0.87
+gain 100  H3K27acLate 2024-08-12     -0.139       -0.010  -0.129           0.68
+gain 100  H3K27acLate 2025-04-01     -0.170        0.005  -0.175           0.62
+gain 100 H3K27me1Late 2024-08-12     -0.518       -0.050  -0.468           0.97
+gain 100 H3K27me1Late 2024-10-25     -0.630       -0.040  -0.589           0.92
+gain 100      H3K4me3 2024-07-25      0.081       -0.001   0.082           0.44
+gain 100      H3K4me3 2025-05-14      0.026       -0.003   0.028           0.51
+haplotype_scan b43cdbd0fde9d860d4b081412a20b22b391c81982932dff744d360ac433d68f7
+       libs  min_start  max_end  total_mb_max
+chrom                                        
+chr1      4         51      158            29
+chr10     8         66      125             6
+chr12     5         11      105            10
+chr13     1        118      120             2
+chr14     7         65      100            30
+chr18     7         13       16             3
+chr4     20         57      148             9
+chr5      8         66      152            50
+chr6      9         73      149             9
+chr7     12         82      116            24
+chr8     19         15       72            35
+chr9      9         77       97            19
+chr8 30 43 median O/E per library: H2AK119ubCtrl2:18.2, H2AK119ubCtrl3:26.6, H2AK119ubCtrl4:31.2, H2AK119ubCtrl5:0.4, H2AK119ubCtrl6:0.5, H2AK119ubMut1:29.4, H2AK119ubMut2:42.8, H2AK119ubMut4:24.2, H2AK119ubMut5:21.3, H2AK119ubMut6:22.2, H3K27acCtrl1:20.9, H3K27acMut1:44.1, H3K27me1Ctrl1:15.0, H3K27me1Ctrl2:14.4, H3K27me1Ctrl3:1.5, H3K27me1Ctrl4:20.1, H3K27me1Mut1:15.2, H3K27me1Mut2:15.0, H3K27me1Mut3:40.2, H3K27me3Ctrl1:18.9, H3K27me3Mut1:42.5
+chr8 64 72 median O/E per library: H2AK119ubCtrl2:0.5, H2AK119ubCtrl3:13.2, H2AK119ubCtrl4:2.5, H2AK119ubCtrl5:0.7, H2AK119ubCtrl6:0.4, H2AK119ubMut1:14.7, H2AK119ubMut2:7.4, H2AK119ubMut4:13.9, H2AK119ubMut5:9.3, H2AK119ubMut6:10.2, H3K27acCtrl1:0.6, H3K27acMut1:9.7, H3K27me1Ctrl1:1.7, H3K27me1Ctrl2:2.2, H3K27me1Ctrl3:1.5, H3K27me1Ctrl4:2.1, H3K27me1Mut1:7.1, H3K27me1Mut2:8.5, H3K27me1Mut3:10.1, H3K27me3Ctrl1:0.6, H3K27me3Mut1:9.3
+chr14 85 100 median O/E per library: H2AK119ubCtrl2:38.5, H2AK119ubCtrl3:0.6, H2AK119ubCtrl4:0.4, H2AK119ubCtrl5:0.9, H2AK119ubCtrl6:0.6, H2AK119ubMut1:1.0, H2AK119ubMut2:0.6, H2AK119ubMut4:0.5, H2AK119ubMut5:0.4, H2AK119ubMut6:0.4, H3K27acCtrl1:34.8, H3K27acMut1:0.7, H3K27me1Ctrl1:1.0, H3K27me1Ctrl2:14.0, H3K27me1Ctrl3:0.6, H3K27me1Ctrl4:0.7, H3K27me1Mut1:16.9, H3K27me1Mut2:15.4, H3K27me1Mut3:0.8, H3K27me3Ctrl1:32.2, H3K27me3Mut1:0.6
+haplotype_vs_map 21f6062f3feeda6369c45a3df37ed2c4d763bd96ad6f018bbd5e0c43b691c0d9
+chr8:30-43 Mb ub map per date (n=0): {'2023-09-27': nan, '2024-01-03': nan, '2024-07-25': nan, '2025-05-14': nan} mean nan
+chr8:50-64 Mb ub map per date (n=14): {'2023-09-27': 0.021, '2024-01-03': -0.1, '2024-07-25': -0.015, '2025-05-14': 0.025} mean -0.017
+chr8:64-72 Mb ub map per date (n=8): {'2023-09-27': -0.305, '2024-01-03': -0.229, '2024-07-25': -0.118, '2025-05-14': -0.205} mean -0.214
+chr14:85-100 Mb ub map per date (n=15): {'2023-09-27': -0.067, '2024-01-03': -0.085, '2024-07-25': -0.197, '2025-05-14': -0.094} mean -0.111
+chr5:66-152 Mb ub map per date (n=85): {'2023-09-27': -0.266, '2024-01-03': -0.165, '2024-07-25': -0.099, '2025-05-14': -0.14} mean -0.168
+chr1:51-158 Mb ub map per date (n=106): {'2023-09-27': 0.023, '2024-01-03': -0.007, '2024-07-25': 0.024, '2025-05-14': 0.06} mean 0.025
+chr7:82-116 Mb ub map per date (n=34): {'2023-09-27': -0.263, '2024-01-03': -0.163, '2024-07-25': -0.13, '2025-05-14': -0.19} mean -0.186
+      date  n_bins  spearman_all  n_bins_|dosage_diff|>=5  mean_dev_mut_more_nonB6  n_mut_more  mean_dev_ctrl_more_nonB6  n_ctrl_more  sd_dev_all
+2024-01-03    2110        -0.009                       40                   -0.038          11                     0.016           29       0.088
+2024-07-25    2099         0.014                       19                    0.050          13                     0.007            6       0.099
+2025-05-14    2240        -0.065                       36                    0.017          20                     0.063           16       0.066
+Sat Dec 26 18:19:47 UTC 2026

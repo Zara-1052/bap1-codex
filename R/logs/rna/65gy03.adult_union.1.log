@@ -1,0 +1,543 @@
+Mon Dec 28 21:25:16 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst GST_AGE_SETS=adult,union Rscript 65_gst_young/section_65gy03_fixed_tests.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+     adult14 adult14_run adult16_run a250917_5v5 a250724_2v2 P13_5v5 P12_2v2
+ctrl       7           7           8           5           2       5       2
+mut        7           7           8           5           2       5       2
+     young7v7_run
+ctrl            7
+mut             7
+DESeq2 1.46.0 edgeR 4.4.0 
+     adult_gst_ctrl_250724_1 adult_gst_ctrl_250724_2 adult_gst_ctrl_250917_1
+[1,]                      18                      16                      31
+[2,]                      22                      14                      10
+[3,]                       7                      13                       5
+[4,]                      30                       7                      20
+     adult_gst_ctrl_250917_2 adult_gst_ctrl_250917_3 adult_gst_ctrl_250917_4
+[1,]                      15                      26                      26
+[2,]                      11                      20                      10
+[3,]                      14                      16                      23
+[4,]                      21                      38                      60
+     adult_gst_ctrl_250917_5 adult_gst_mut_250724_1 adult_gst_mut_250724_2
+[1,]                      11                     26                     15
+[2,]                      17                     36                     30
+[3,]                      33                      6                     17
+[4,]                      43                      8                     14
+     adult_gst_mut_250917_1 adult_gst_mut_250917_2 adult_gst_mut_250917_3
+[1,]                     20                     20                     34
+[2,]                     22                     13                     22
+[3,]                     12                     24                     16
+[4,]                     14                     38                     49
+     adult_gst_mut_250917_4 adult_gst_mut_250917_5
+[1,]                     19                     26
+[2,]                     22                     21
+[3,]                     26                     23
+[4,]                     69                     36
+                     track genotype  batch diffbind_libsize
+15 adult_gst_ctrl_250724_1     ctrl 250724          6619185
+16 adult_gst_ctrl_250724_2     ctrl 250724          7492611
+17 adult_gst_ctrl_250917_1     ctrl 250917          7473691
+18 adult_gst_ctrl_250917_2     ctrl 250917          7489972
+19 adult_gst_ctrl_250917_3     ctrl 250917         10437903
+20 adult_gst_ctrl_250917_4     ctrl 250917         10615420
+21 adult_gst_ctrl_250917_5     ctrl 250917          9569449
+23  adult_gst_mut_250724_1      mut 250724          7146834
+24  adult_gst_mut_250724_2      mut 250724          7078655
+25  adult_gst_mut_250917_1      mut 250917          8052869
+26  adult_gst_mut_250917_2      mut 250917          9183832
+27  adult_gst_mut_250917_3      mut 250917         10296443
+28  adult_gst_mut_250917_4      mut 250917         11243262
+29  adult_gst_mut_250917_5      mut 250917          8572453
+adult adult14 DESeq2 2026-12-28 21:25:23 
+                        (Intercept) genomut
+adult_gst_ctrl_250724_1           1       0
+adult_gst_ctrl_250724_2           1       0
+adult_gst_ctrl_250917_1           1       0
+adult_gst_ctrl_250917_2           1       0
+adult_gst_ctrl_250917_3           1       0
+adult_gst_ctrl_250917_4           1       0
+adult_gst_ctrl_250917_5           1       0
+adult_gst_mut_250724_1            1       1
+adult_gst_mut_250724_2            1       1
+adult_gst_mut_250917_1            1       1
+adult_gst_mut_250917_2            1       1
+adult_gst_mut_250917_3            1       1
+adult_gst_mut_250917_4            1       1
+adult_gst_mut_250917_5            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set  design               method n_ctrl n_mut n_regions n_calls   up down
+1 adult adult14 DESeq2_lib(DiffBind)      7     7     36413    8195 6349 1846
+2 adult adult14         edgeR_QL_lib      7     7     36390    7404 5923 1481
+3 adult adult14         edgeR_QL_TMM      7     7     36404    8635 6599 2036
+       min_fdr common_disp
+1 4.911164e-41          NA
+2 4.939561e-10  0.11048613
+3 1.593383e-11  0.08817995
+adult adult14_run DESeq2 2026-12-28 21:25:59 
+                        (Intercept) run250917 genomut
+adult_gst_ctrl_250724_1           1         0       0
+adult_gst_ctrl_250724_2           1         0       0
+adult_gst_ctrl_250917_1           1         1       0
+adult_gst_ctrl_250917_2           1         1       0
+adult_gst_ctrl_250917_3           1         1       0
+adult_gst_ctrl_250917_4           1         1       0
+adult_gst_ctrl_250917_5           1         1       0
+adult_gst_mut_250724_1            1         0       1
+adult_gst_mut_250724_2            1         0       1
+adult_gst_mut_250917_1            1         1       1
+adult_gst_mut_250917_2            1         1       1
+adult_gst_mut_250917_3            1         1       1
+adult_gst_mut_250917_4            1         1       1
+adult_gst_mut_250917_5            1         1       1
+attr(,"assign")
+[1] 0 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 adult adult14_run DESeq2_lib(DiffBind)      7     7     36413   10041 7569
+2 adult adult14_run         edgeR_QL_lib      7     7     36413    9616 7380
+3 adult adult14_run         edgeR_QL_TMM      7     7     36413   10519 7649
+  down      min_fdr common_disp
+1 2472 1.553718e-62          NA
+2 2236 3.374211e-22  0.06577301
+3 2870 1.051159e-21  0.05237682
+adult adult16_run DESeq2 2026-12-28 21:26:44 
+                        (Intercept) run250917 run260404 genomut
+adult_gst_ctrl_250724_1           1         0         0       0
+adult_gst_ctrl_250724_2           1         0         0       0
+adult_gst_ctrl_250917_1           1         1         0       0
+adult_gst_ctrl_250917_2           1         1         0       0
+adult_gst_ctrl_250917_3           1         1         0       0
+adult_gst_ctrl_250917_4           1         1         0       0
+adult_gst_ctrl_250917_5           1         1         0       0
+adult_gst_ctrl_260404_1           1         0         1       0
+adult_gst_mut_250724_1            1         0         0       1
+adult_gst_mut_250724_2            1         0         0       1
+adult_gst_mut_250917_1            1         1         0       1
+adult_gst_mut_250917_2            1         1         0       1
+adult_gst_mut_250917_3            1         1         0       1
+adult_gst_mut_250917_4            1         1         0       1
+adult_gst_mut_250917_5            1         1         0       1
+adult_gst_mut_260404_1            1         0         1       1
+attr(,"assign")
+[1] 0 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 adult adult16_run DESeq2_lib(DiffBind)      8     8     36413   10886 8725
+2 adult adult16_run         edgeR_QL_lib      8     8     36413   10449 8474
+3 adult adult16_run         edgeR_QL_TMM      8     8     36413   14246 7137
+  down      min_fdr common_disp
+1 2161 1.893208e-75          NA
+2 1975 2.289022e-28  0.06688689
+3 7109 5.063059e-22  0.05095425
+adult a250917_5v5 DESeq2 2026-12-28 21:27:38 
+                        (Intercept) genomut
+adult_gst_ctrl_250917_1           1       0
+adult_gst_ctrl_250917_2           1       0
+adult_gst_ctrl_250917_3           1       0
+adult_gst_ctrl_250917_4           1       0
+adult_gst_ctrl_250917_5           1       0
+adult_gst_mut_250917_1            1       1
+adult_gst_mut_250917_2            1       1
+adult_gst_mut_250917_3            1       1
+adult_gst_mut_250917_4            1       1
+adult_gst_mut_250917_5            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 adult a250917_5v5 DESeq2_lib(DiffBind)      5     5     36413    8314 7401
+2 adult a250917_5v5         edgeR_QL_lib      5     5     36382    7941 7178
+3 adult a250917_5v5         edgeR_QL_TMM      5     5     36382    8378 6047
+  down      min_fdr common_disp
+1  913 5.741119e-44          NA
+2  763 2.378820e-15  0.05819461
+3 2331 7.685322e-14  0.04842264
+adult a250724_2v2 DESeq2 2026-12-28 21:28:09 
+                        (Intercept) genomut
+adult_gst_ctrl_250724_1           1       0
+adult_gst_ctrl_250724_2           1       0
+adult_gst_mut_250724_1            1       1
+adult_gst_mut_250724_2            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 adult a250724_2v2 DESeq2_lib(DiffBind)      2     2     36413    4321 2902
+2 adult a250724_2v2         edgeR_QL_lib      2     2     35202    4274 2990
+3 adult a250724_2v2         edgeR_QL_TMM      2     2     34801    5991 4467
+  down      min_fdr common_disp
+1 1419 3.354300e-21          NA
+2 1284 4.557979e-13  0.07816485
+3 1524 2.339395e-20  0.05936933
+adult P13_5v5 DESeq2 2026-12-28 21:28:30 
+                      (Intercept) genomut
+P13_gst_ctrl_260226_1           1       0
+P13_gst_ctrl_260226_2           1       0
+P13_gst_ctrl_260226_3           1       0
+P13_gst_ctrl_260226_4           1       0
+P13_gst_ctrl_260226_5           1       0
+P13_gst_mut_260226_1            1       1
+P13_gst_mut_260226_2            1       1
+P13_gst_mut_260226_3            1       1
+P13_gst_mut_260226_4            1       1
+P13_gst_mut_260226_5            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set  design               method n_ctrl n_mut n_regions n_calls up down
+1 adult P13_5v5 DESeq2_lib(DiffBind)      5     5     36413       0  0    0
+2 adult P13_5v5         edgeR_QL_lib      5     5     32329       0  0    0
+3 adult P13_5v5         edgeR_QL_TMM      5     5     32464       0  0    0
+    min_fdr common_disp
+1 0.2392648          NA
+2 0.1843783  0.05846376
+3 0.1041292  0.05337728
+adult P12_2v2 DESeq2 2026-12-28 21:28:59 
+                      (Intercept) genomut
+P12_gst_ctrl_260404_1           1       0
+P12_gst_ctrl_260404_2           1       0
+P12_gst_mut_260404_1            1       1
+P12_gst_mut_260404_2            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set  design               method n_ctrl n_mut n_regions n_calls up down
+1 adult P12_2v2 DESeq2_lib(DiffBind)      2     2     36413      45  0   45
+2 adult P12_2v2         edgeR_QL_lib      2     2     35738     210  5  205
+3 adult P12_2v2         edgeR_QL_TMM      2     2     35677     109 11   98
+      min_fdr common_disp
+1 0.019041784          NA
+2 0.002255898  0.01462382
+3 0.004963606  0.01061164
+adult young7v7_run DESeq2 2026-12-28 21:29:20 
+                      (Intercept) run260404 genomut
+P12_gst_ctrl_260404_1           1         1       0
+P12_gst_ctrl_260404_2           1         1       0
+P12_gst_mut_260404_1            1         1       1
+P12_gst_mut_260404_2            1         1       1
+P13_gst_ctrl_260226_1           1         0       0
+P13_gst_ctrl_260226_2           1         0       0
+P13_gst_ctrl_260226_3           1         0       0
+P13_gst_ctrl_260226_4           1         0       0
+P13_gst_ctrl_260226_5           1         0       0
+P13_gst_mut_260226_1            1         0       1
+P13_gst_mut_260226_2            1         0       1
+P13_gst_mut_260226_3            1         0       1
+P13_gst_mut_260226_4            1         0       1
+P13_gst_mut_260226_5            1         0       1
+attr(,"assign")
+[1] 0 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set       design               method n_ctrl n_mut n_regions n_calls up
+1 adult young7v7_run DESeq2_lib(DiffBind)      7     7     36413      57  0
+2 adult young7v7_run         edgeR_QL_lib      7     7     34377      16  0
+3 adult young7v7_run         edgeR_QL_TMM      7     7     34574      24  1
+  down      min_fdr common_disp
+1   57 9.887147e-06          NA
+2   16 1.197612e-02  0.04498968
+3   23 5.451660e-03  0.03980068
+Saved adult estimates and filters in 65_gst_young/tables/fits/adult 
+union adult14 DESeq2 2026-12-28 21:30:05 
+                        (Intercept) genomut
+adult_gst_ctrl_250724_1           1       0
+adult_gst_ctrl_250724_2           1       0
+adult_gst_ctrl_250917_1           1       0
+adult_gst_ctrl_250917_2           1       0
+adult_gst_ctrl_250917_3           1       0
+adult_gst_ctrl_250917_4           1       0
+adult_gst_ctrl_250917_5           1       0
+adult_gst_mut_250724_1            1       1
+adult_gst_mut_250724_2            1       1
+adult_gst_mut_250917_1            1       1
+adult_gst_mut_250917_2            1       1
+adult_gst_mut_250917_3            1       1
+adult_gst_mut_250917_4            1       1
+adult_gst_mut_250917_5            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set  design               method n_ctrl n_mut n_regions n_calls   up down
+1 union adult14 DESeq2_lib(DiffBind)      7     7    237711    8413 6512 1901
+2 union adult14         edgeR_QL_lib      7     7     38703    7497 5979 1518
+3 union adult14         edgeR_QL_TMM      7     7     38377    6990 6036  954
+       min_fdr common_disp
+1 9.366547e-42          NA
+2 4.342985e-10   0.1088002
+3 5.788193e-08   0.1223272
+union adult14_run DESeq2 2026-12-28 21:32:19 
+                        (Intercept) run250917 genomut
+adult_gst_ctrl_250724_1           1         0       0
+adult_gst_ctrl_250724_2           1         0       0
+adult_gst_ctrl_250917_1           1         1       0
+adult_gst_ctrl_250917_2           1         1       0
+adult_gst_ctrl_250917_3           1         1       0
+adult_gst_ctrl_250917_4           1         1       0
+adult_gst_ctrl_250917_5           1         1       0
+adult_gst_mut_250724_1            1         0       1
+adult_gst_mut_250724_2            1         0       1
+adult_gst_mut_250917_1            1         1       1
+adult_gst_mut_250917_2            1         1       1
+adult_gst_mut_250917_3            1         1       1
+adult_gst_mut_250917_4            1         1       1
+adult_gst_mut_250917_5            1         1       1
+attr(,"assign")
+[1] 0 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 union adult14_run DESeq2_lib(DiffBind)      7     7    237711   10228 7725
+2 union adult14_run         edgeR_QL_lib      7     7     46386    9966 7594
+3 union adult14_run         edgeR_QL_TMM      7     7     44880    9893 8219
+  down      min_fdr common_disp
+1 2503 7.778880e-64          NA
+2 2372 2.354784e-24  0.06647077
+3 1674 1.042392e-15  0.06876735
+union adult16_run DESeq2 2026-12-28 21:34:55 
+                        (Intercept) run250917 run260404 genomut
+adult_gst_ctrl_250724_1           1         0         0       0
+adult_gst_ctrl_250724_2           1         0         0       0
+adult_gst_ctrl_250917_1           1         1         0       0
+adult_gst_ctrl_250917_2           1         1         0       0
+adult_gst_ctrl_250917_3           1         1         0       0
+adult_gst_ctrl_250917_4           1         1         0       0
+adult_gst_ctrl_250917_5           1         1         0       0
+adult_gst_ctrl_260404_1           1         0         1       0
+adult_gst_mut_250724_1            1         0         0       1
+adult_gst_mut_250724_2            1         0         0       1
+adult_gst_mut_250917_1            1         1         0       1
+adult_gst_mut_250917_2            1         1         0       1
+adult_gst_mut_250917_3            1         1         0       1
+adult_gst_mut_250917_4            1         1         0       1
+adult_gst_mut_250917_5            1         1         0       1
+adult_gst_mut_260404_1            1         0         1       1
+attr(,"assign")
+[1] 0 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 union adult16_run DESeq2_lib(DiffBind)      8     8    237712   11063 8978
+2 union adult16_run         edgeR_QL_lib      8     8     80176   11033 8929
+3 union adult16_run         edgeR_QL_TMM      8     8     84950   11335 9804
+  down      min_fdr common_disp
+1 2085 8.070937e-77          NA
+2 2104 1.331687e-56  0.07232610
+3 1531 1.023656e-31  0.07112677
+union a250917_5v5 DESeq2 2026-12-28 21:38:41 
+                        (Intercept) genomut
+adult_gst_ctrl_250917_1           1       0
+adult_gst_ctrl_250917_2           1       0
+adult_gst_ctrl_250917_3           1       0
+adult_gst_ctrl_250917_4           1       0
+adult_gst_ctrl_250917_5           1       0
+adult_gst_mut_250917_1            1       1
+adult_gst_mut_250917_2            1       1
+adult_gst_mut_250917_3            1       1
+adult_gst_mut_250917_4            1       1
+adult_gst_mut_250917_5            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 union a250917_5v5 DESeq2_lib(DiffBind)      5     5    237703    7606 6885
+2 union a250917_5v5         edgeR_QL_lib      5     5     44000    7876 7136
+3 union a250917_5v5         edgeR_QL_TMM      5     5     44846    7958 7344
+  down      min_fdr common_disp
+1  721 1.050875e-44          NA
+2  740 7.600939e-16  0.05788132
+3  614 3.100762e-10  0.05924861
+union a250724_2v2 DESeq2 2026-12-28 21:40:34 
+                        (Intercept) genomut
+adult_gst_ctrl_250724_1           1       0
+adult_gst_ctrl_250724_2           1       0
+adult_gst_mut_250724_1            1       1
+adult_gst_mut_250724_2            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set      design               method n_ctrl n_mut n_regions n_calls   up
+1 union a250724_2v2 DESeq2_lib(DiffBind)      2     2    237065    4264 2899
+2 union a250724_2v2         edgeR_QL_lib      2     2     38810    4411 3043
+3 union a250724_2v2         edgeR_QL_TMM      2     2     39232    3488 2908
+  down      min_fdr common_disp
+1 1365 1.315994e-21          NA
+2 1368 4.479660e-13  0.07907225
+3  580 1.432352e-09  0.09293572
+union P13_5v5 DESeq2 2026-12-28 21:41:38 
+                      (Intercept) genomut
+P13_gst_ctrl_260226_1           1       0
+P13_gst_ctrl_260226_2           1       0
+P13_gst_ctrl_260226_3           1       0
+P13_gst_ctrl_260226_4           1       0
+P13_gst_ctrl_260226_5           1       0
+P13_gst_mut_260226_1            1       1
+P13_gst_mut_260226_2            1       1
+P13_gst_mut_260226_3            1       1
+P13_gst_mut_260226_4            1       1
+P13_gst_mut_260226_5            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set  design               method n_ctrl n_mut n_regions n_calls up down
+1 union P13_5v5 DESeq2_lib(DiffBind)      5     5    237715       0  0    0
+2 union P13_5v5         edgeR_QL_lib      5     5     49349       0  0    0
+3 union P13_5v5         edgeR_QL_TMM      5     5     49318       0  0    0
+    min_fdr common_disp
+1 0.7073182          NA
+2 0.2864921  0.07116880
+3 0.3478761  0.06790395
+union P12_2v2 DESeq2 2026-12-28 21:43:34 
+                      (Intercept) genomut
+P12_gst_ctrl_260404_1           1       0
+P12_gst_ctrl_260404_2           1       0
+P12_gst_mut_260404_1            1       1
+P12_gst_mut_260404_2            1       1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set  design               method n_ctrl n_mut n_regions n_calls up down
+1 union P12_2v2 DESeq2_lib(DiffBind)      2     2    237705       0  0    0
+2 union P12_2v2         edgeR_QL_lib      2     2    174147     118  4  114
+3 union P12_2v2         edgeR_QL_TMM      2     2    177657     123  8  115
+       min_fdr common_disp
+1 0.9999946275          NA
+2 0.0017150545  0.02772485
+3 0.0001587812  0.02498669
+union young7v7_run DESeq2 2026-12-28 21:45:18 
+                      (Intercept) run260404 genomut
+P12_gst_ctrl_260404_1           1         1       0
+P12_gst_ctrl_260404_2           1         1       0
+P12_gst_mut_260404_1            1         1       1
+P12_gst_mut_260404_2            1         1       1
+P13_gst_ctrl_260226_1           1         0       0
+P13_gst_ctrl_260226_2           1         0       0
+P13_gst_ctrl_260226_3           1         0       0
+P13_gst_ctrl_260226_4           1         0       0
+P13_gst_ctrl_260226_5           1         0       0
+P13_gst_mut_260226_1            1         0       1
+P13_gst_mut_260226_2            1         0       1
+P13_gst_mut_260226_3            1         0       1
+P13_gst_mut_260226_4            1         0       1
+P13_gst_mut_260226_5            1         0       1
+attr(,"assign")
+[1] 0 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$geno
+[1] "contr.treatment"
+
+    set       design               method n_ctrl n_mut n_regions n_calls up
+1 union young7v7_run DESeq2_lib(DiffBind)      7     7    237715      48  1
+2 union young7v7_run         edgeR_QL_lib      7     7     85594      66  0
+3 union young7v7_run         edgeR_QL_TMM      7     7     88590      38  1
+  down      min_fdr common_disp
+1   47 0.0002270257          NA
+2   66 0.0018816909  0.06900829
+3   37 0.0031195949  0.06657824
+Saved union estimates and filters in 65_gst_young/tables/fits/union 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/R_env/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] edgeR_4.4.0                 limma_3.62.1               
+ [3] DESeq2_1.46.0               SummarizedExperiment_1.36.0
+ [5] Biobase_2.66.0              MatrixGenerics_1.18.0      
+ [7] matrixStats_1.5.0           GenomicRanges_1.58.0       
+ [9] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+[11] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] generics_0.1.4          SparseArray_1.6.0       lattice_0.22-6         
+ [4] magrittr_2.0.3          grid_4.4.2              RColorBrewer_1.1-3     
+ [7] jsonlite_2.0.0          Matrix_1.7-3            httr_1.4.7             
+[10] UCSC.utils_1.2.0        scales_1.4.0            codetools_0.2-20       
+[13] abind_1.4-8             cli_3.6.5               rlang_1.1.6            
+[16] crayon_1.5.3            XVector_0.46.0          splines_4.4.2          
+[19] DelayedArray_0.32.0     S4Arrays_1.6.0          tools_4.4.2            
+[22] parallel_4.4.2          BiocParallel_1.40.0     dplyr_1.1.4            
+[25] colorspace_2.1-1        ggplot2_3.5.2           locfit_1.5-9.12        
+[28] GenomeInfoDbData_1.2.13 vctrs_0.6.5             R6_2.6.1               
+[31] lifecycle_1.0.4         zlibbioc_1.52.0         pkgconfig_2.0.3        
+[34] pillar_1.11.0           gtable_0.3.6            data.table_1.17.0      
+[37] glue_1.8.0              Rcpp_1.1.0              statmod_1.5.0          
+[40] tibble_3.3.0            tidyselect_1.2.1        dichromat_2.0-0.1      
+[43] farver_2.1.2            compiler_4.4.2         
+Mon Dec 28 21:48:26 UTC 2026

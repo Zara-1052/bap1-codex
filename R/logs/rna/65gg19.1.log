@@ -1,0 +1,68 @@
+Mon Dec 28 23:38:57 UTC 2026
+ Rscript 65_gst_genes/section_65gg19_locus_alignment.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      input_row   chr     start       end geneId distanceToTSS symbol bed_id
+25972     25972 chr17  15499751  15499972  19170             0  Psmb1  21374
+35486     35486  chr2 127587094 127587482  72180             0 Zfp661  77721
+      bed_symbol bed_distance
+25972        Tbp            0
+35486      Mrps5            0
+                   comparison          gene before  after previous current
+1            23 matched 5hmCG       Septin2 0.1550 0.1580     TRUE    TRUE
+2            23 matched 5hmCG          Gcat 0.1760 0.1815     TRUE    TRUE
+3            23 matched 5hmCG       Pcdha11 0.1015 0.1080     TRUE    TRUE
+4            23 matched 5hmCG      Arhgap26 0.2125 0.2595     TRUE    TRUE
+5            23 matched 5hmCG         Ndor1 0.3190 0.1605     TRUE    TRUE
+6            23 matched 5hmCG 4933434E20Rik 0.1415 0.1490     TRUE    TRUE
+7            23 matched 5hmCG         Aldoa 0.0575 0.1060     TRUE    TRUE
+8            23 matched 5hmCG         Dpep2 0.1445 0.1180     TRUE    TRUE
+9            24 matched 5hmCG         Aldoa 0.0575 0.1060     TRUE    TRUE
+10           24 matched 5hmCG         Ddit3 0.2155 0.1955     TRUE    TRUE
+11           24 matched 5hmCG         Pakap 0.1050 0.0770     TRUE    TRUE
+12           24 matched 5hmCG         Zfp91 0.2500 0.2680     TRUE    TRUE
+13                24 ATAC BED         Mrps5 2.0000 3.0000     TRUE    TRUE
+14                24 ATAC BED         Psmb1 4.0000 3.0000     TRUE    TRUE
+15                24 ATAC BED        Zfp661 2.0000 1.0000     TRUE    TRUE
+16                24 ATAC BED           Tbp     NA 1.0000    FALSE    TRUE
+17 24 ATAC BED after matching         Mrps5 2.0000 3.0000     TRUE    TRUE
+18 24 ATAC BED after matching         Psmb1 4.0000 3.0000     TRUE    TRUE
+19 24 ATAC BED after matching        Zfp661 2.0000 1.0000     TRUE    TRUE
+20 24 ATAC BED after matching           Tbp     NA 1.0000    FALSE    TRUE
+Warning message:
+In as.numeric(sprintf("%.15g", d[[field]])) : NAs introduced by coercion
+   section          label                                model     n called
+4       23       paired_h                         baseline_hmc 18402  10909
+5       23       paired_h                      baseline_K119ub 18402  10909
+6       23       paired_h                                 both 18402  10909
+23      24 half_open_v321 baseline_K119ub_and_ATAC_and_density 11938   6193
+24      24 half_open_v321                baseline_hmc_and_ATAC 11938   6193
+25      24 half_open_v321                 baseline_K119ub_only 11938   6193
+26      24 half_open_v321                                 full 11938   6193
+31      24   paired_first baseline_K119ub_and_ATAC_and_density 11937   6192
+32      24   paired_first                baseline_hmc_and_ATAC 11937   6192
+33      24   paired_first                 baseline_K119ub_only 11937   6192
+34      24   paired_first                                 full 11937   6192
+35      24     paired_bed baseline_K119ub_and_ATAC_and_density 11938   6193
+36      24     paired_bed                baseline_hmc_and_ATAC 11938   6193
+37      24     paired_bed                 baseline_K119ub_only 11938   6193
+38      24     paired_bed                                 full 11938   6193
+         auc first_slope ties_shared    auc_change
+4  0.7617512   1.0699670       17667  1.228268e-05
+5  0.5728339  -0.3354125         105  0.000000e+00
+6  0.7900507   1.1679612           0  2.239998e-05
+23 0.6964855  -0.9319245           0  3.892529e-05
+24 0.7930357   1.3185424        7528 -2.441428e-05
+25 0.6581514  -0.7542509          56  3.957829e-05
+26 0.8607988  -1.0492092           0  1.481772e-06
+31 0.6964466  -0.9316872           0  0.000000e+00
+32 0.7931371   1.3191956        7527  7.698246e-05
+33 0.6581118  -0.7540926          56  0.000000e+00
+34 0.8608351  -1.0496047           0  3.783764e-05
+35 0.6964855  -0.9319245           0  3.892529e-05
+36 0.7931126   1.3190366        7528  5.244331e-05
+37 0.6581514  -0.7542509          56  3.957829e-05
+38 0.8608365  -1.0497984           0  3.920088e-05
+Saved 38 fits and all affected gene and peak records in 65_gst_genes/tables 
+Mon Dec 28 23:39:06 UTC 2026

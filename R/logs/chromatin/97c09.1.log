@@ -1,0 +1,65 @@
+Tue Dec 29 02:49:22 UTC 2026
+Rscript 97_chromatin_discussion/section_97c09_strong_polycomb.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            P12
+adult        comparison elsewhere strong
+  comparison       4971      3199      9
+  elsewhere        3190     74150    145
+  strong             18       136    276
+  chrom     start       end  adult    P12
+1  chr6   6850000   6875000 strong strong
+2  chr2   9875000   9900000 strong strong
+3  chr3 129200000 129225000 strong strong
+4  chr2 148025000 148050000 strong strong
+5  chr1 138825000 138850000 strong strong
+6  chr2  74725000  74750000 strong strong
+P12_ub_ctrl_230815_1 log2 strong/comparison 1.416682 
+                  track    value   scaled
+1  P12_ub_ctrl_230815_1 1.416682 1.416682
+2  P12_ub_ctrl_230815_2 1.409434 1.409434
+3  P12_ub_ctrl_241206_1 1.131412 1.131412
+4  P12_ub_ctrl_241206_2 1.164202 1.164202
+5   P12_ub_mut_230815_1 1.097246 1.097246
+6   P12_ub_mut_230815_2 1.122053 1.122053
+7   P12_ub_mut_241206_1 1.053564 1.053564
+8   P12_ub_mut_241206_2 1.009418 1.009418
+17  adult_ub_ctrl_all_1 1.451187 1.451187
+18  adult_ub_ctrl_all_2 1.658823 1.658823
+19  adult_ub_ctrl_all_3 1.563325 1.563325
+20  adult_ub_ctrl_all_4 1.711278 1.711278
+21  adult_ub_ctrl_all_5 1.512161 1.512161
+22  adult_ub_ctrl_all_6 1.632572 1.632572
+23   adult_ub_mut_all_1 1.225509 1.225509
+24   adult_ub_mut_all_2 1.418141 1.418141
+25   adult_ub_mut_all_3 1.459412 1.459412
+26   adult_ub_mut_all_4 1.379209 1.379209
+27   adult_ub_mut_all_5 1.294881 1.294881
+28   adult_ub_mut_all_6 1.325698 1.325698
+0 unmatched windows and 0 without complete PC1
+# A tibble: 6 × 5
+  stage batch       ctrl   mut contrast
+  <chr> <chr>      <dbl> <dbl>    <dbl>
+1 P12   230815      1.41  1.11   -0.303
+2 P12   241206      1.15  1.03   -0.116
+3 adult 2023-09-27  1.45  1.23   -0.226
+4 adult 2024-01-03  1.66  1.42   -0.241
+5 adult 2024-07-25  1.64  1.42   -0.218
+6 adult 2025-05-14  1.57  1.31   -0.262
+  assay stage reference quantity n_top n_other n_ctrl n_mut n_dates
+1    ub   P12     adult    value   430    8179      4     4       2
+2    ub adult     adult    value   430    8179      6     6       4
+3   me3 adult       P12    value   430    8179      4     4       3
+4   pc1 adult     adult      top   430    8179      3     3       1
+5   pc1 adult     adult    other   430    8179      3     3       1
+6   pc1 adult     adult    value   430    8179      3     3       1
+         delta          lo          hi         pct
+1 -0.209862459 -0.32293221 -0.09679270 -13.5380343
+2 -0.237749319 -0.31591148 -0.15958716 -15.1932689
+3  0.005665775 -0.24392905  0.25526060   0.3934938
+4  0.118657364  0.08724132  0.15007341          NA
+5  0.122863879  0.10135232  0.14437544          NA
+6 -0.004206515 -0.02243519  0.01402216          NA
+Saved within-library mark ratios, PC1 differences and date contrasts in 97_chromatin_discussion/tables 
+Tue Dec 29 02:49:24 UTC 2026
+status=0

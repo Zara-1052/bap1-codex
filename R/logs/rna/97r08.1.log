@@ -1,0 +1,54 @@
+Tue Dec 29 02:46:26 UTC 2026
+ Rscript 97_rna_discussion/section_97r08_tet_estimates.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                                           
+                                            ctrl mut
+  50.male.2024-06-05T00:00:00.2024-07-25       2   2
+  126.female.2024-09-03T00:00:00.2025-01-07    1   1
+  122.male.2024-09-07T00:00:00.2025-01-07      1   1
+  113.female.2024-09-16T00:00:00.2025-01-07    1   1
+  82.male.2024-10-17T00:00:00.2025-01-07       2   2
+[1]  50 126
+       
+        TRUE
+  Dnmt1    3
+  Tet1     6
+  Tet2    10
+  Tet3     5
+                    gene_id gene_symbol
+67393 ENSMUSG00000004099.15       Dnmt1
+                gene_id gene_symbol transcripts workbook_lfc workbook_p
+1 ENSMUSG00000047146.15        Tet1           6  0.146072704 0.02721791
+2 ENSMUSG00000040943.12        Tet2          10  0.052794050 0.49998745
+3 ENSMUSG00000034832.15        Tet3           5  0.005156195 0.94007663
+4 ENSMUSG00000004099.15       Dnmt1           3           NA         NA
+  workbook_q workbook_family    refit_lfc    refit_lo  refit_hi     refit_q
+1  0.1502219           16572 0.1286966450 -0.07007615 0.3274694 0.608720563
+2  0.7927567           16572 0.0302081592 -0.13646379 0.1968801 0.933886780
+3  0.9857399           16572 0.0009824475 -0.13531415 0.1372790 0.998392252
+4         NA           16572 0.3158618281  0.14950829 0.4822154 0.003879745
+  includes_zero fresh_minus_retained
+1          TRUE         0.0007093531
+2          TRUE        -0.0011407003
+3          TRUE         0.0024890449
+4         FALSE         0.0018848958
+                 gene_id gene_symbol stage    route family       lfc         se
+4  ENSMUSG00000004099.15       Dnmt1   p12 retained  17462 0.3606670 0.09354633
+8  ENSMUSG00000004099.15       Dnmt1 adult retained  18079 0.3158618 0.08487581
+12 ENSMUSG00000004099.15       Dnmt1 adult    fresh  17664 0.3177467 0.08455823
+          lo        hi           q called
+4  0.1773195 0.5440144 0.003798167   TRUE
+8  0.1495083 0.4822154 0.003879745   TRUE
+12 0.1520156 0.4834778 0.003350376   TRUE
+                    gene_id gene_symbol workbook_mean_early workbook_mean_adult
+74078 ENSMUSG00000047146.15        Tet1            3096.719            842.7977
+24724 ENSMUSG00000040943.12        Tet2            1456.027           1235.5081
+45741 ENSMUSG00000034832.15        Tet3            4993.118           2328.1264
+67393 ENSMUSG00000004099.15       Dnmt1                  NA                  NA
+      young_vs_adult_ctrl        age_q adult_mut_vs_ctrl
+74078           0.9425744 3.607743e-32      0.1286966450
+24724          -0.4455002 1.552822e-08      0.0302081592
+45741           0.2410167 1.522397e-03      0.0009824475
+67393                  NA           NA      0.3158618281
+Saved annotated candidate intervals and two age questions in 97_rna_discussion/tables 
+Tue Dec 29 02:46:30 UTC 2026

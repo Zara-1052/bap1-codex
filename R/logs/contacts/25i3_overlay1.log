@@ -1,0 +1,68 @@
+Mon Dec 28 23:18:33 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25i3_route_parity.R
+be356e02771b1ff836ace8801a23d3c1a87a6ac5d3bfa437840c3d01e1ca2a67  25_assays/section_25i3_route_parity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   templates  positive disagree quality_changes
+       <int>     <int>    <int>           <int>
+1: 426809532 213516694 56218291               0
+       mark   version      active    me3_only       quiet me3_only_minus_quiet
+     <char>    <char>       <num>       <num>       <num>                <num>
+ 1:  ub_P12      opus  0.19303417 -0.08339772 -0.06467640          -0.01872131
+ 2:  ac_P12      opus -0.08901884  0.07460978  0.06431284           0.01029693
+ 3: me3_P12      opus  0.23463727 -0.34234154  0.20026874          -0.54261028
+ 4:  ring1b      opus -0.23014734 -0.31781837  0.19057096          -0.50838933
+ 5:  ub_P12      full  0.19181297 -0.08274758 -0.06402611          -0.01872147
+ 6:  ac_P12      full -0.08716119  0.07443599  0.06329470           0.01114129
+ 7: me3_P12      full  0.22984141 -0.33925718  0.19649546          -0.53575264
+ 8:  ring1b      full -0.23708983 -0.31063127  0.18618169          -0.49681296
+ 9:  ub_P12 full_fwd1  0.19281266 -0.08339573 -0.06465470          -0.01874103
+10:  ac_P12 full_fwd1 -0.08910740  0.07547360  0.06447960           0.01099400
+11: me3_P12 full_fwd1  0.23264394 -0.34281671  0.20090049          -0.54371720
+12:  ring1b full_fwd1 -0.22916474 -0.31844357  0.19065559          -0.50909916
+Saved three input definitions and the direct quality comparison in 92_provenance/tables/overlay/assays/direction 
+	Command being timed: "Rscript 25_assays/section_25i3_route_parity.R"
+	User time (seconds): 0.35
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78520
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24722
+	Voluntary context switches: 29
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:18:34 UTC 2026

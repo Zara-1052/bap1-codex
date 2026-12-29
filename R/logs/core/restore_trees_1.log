@@ -1,0 +1,49 @@
++ date -u
+Tue Dec 29 04:33:15 UTC 2026
++ export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_DISCORD_REF=/data2/bap1-r/work/core/dna_rebuilt1 BAP1_DISCORD_MARKS=/data2/bap1-r/work/core/marks_R1 UV_OFFLINE=1 RETICULATE_USE_MANAGED_VENV=no BAP1_WORKERS=3 BAP1_LINEAGE_REF=/data2/bap1-r/work/core/lineage_rebuilt1
++ BAP1_BINS=/data2/bap1-r/work/core/signal_full
++ BAP1_DISCORD_REF=/data2/bap1-r/work/core/dna_rebuilt1
++ BAP1_DISCORD_MARKS=/data2/bap1-r/work/core/marks_R1
++ UV_OFFLINE=1
++ RETICULATE_USE_MANAGED_VENV=no
++ BAP1_WORKERS=3
++ BAP1_LINEAGE_REF=/data2/bap1-r/work/core/lineage_rebuilt1
++ /data2/codex/work/environments/astra/bin/python -B -u verification/external/recover_80i.py
+Regional input 7541d3ab75e4f2215da49e4c294cbe6a0baa11462f387f17fba64f2b472523af 184678272
+complete all adult_T 0 20890 13
+complete all adult_T 1 18999 13
+complete all adult_T 2 16434 13
+complete all adult_T 3 16451 13
+complete all adult_T 4 13779 13
+complete all adult_share 0 20890 13
+complete all adult_share 1 18999 13
+complete all adult_share 2 16434 13
+complete all adult_share 3 16451 13
+complete all adult_share 4 13779 13
+complete all all_CAC_diff 0 20890 11
+complete all all_CAC_diff 1 18999 11
+complete all all_CAC_diff 2 16434 11
+complete all all_CAC_diff 3 16451 11
+complete all all_CAC_diff 4 13779 11
+complete local adult_T 0 20821 13
+complete local adult_T 1 18826 13
+complete local adult_T 2 16367 13
+complete local adult_T 3 16279 13
+complete local adult_T 4 13707 13
+complete local adult_share 0 20821 13
+complete local adult_share 1 18826 13
+complete local adult_share 2 16367 13
+complete local adult_share 3 16279 13
+complete local all_CAC_diff 0 20821 11
+complete local adult_share 4 13707 13
+complete local all_CAC_diff 1 18826 11
+complete local all_CAC_diff 2 16367 11
+complete local all_CAC_diff 3 16279 11
+complete local all_CAC_diff 4 13707 11
+Completed 30 independent fold fits
++ bash /data2/bap1-r/work/core/run.sh verify_80ij_3 verification/external/check_80ij.R
++ cmp verification/external/80i.tsv verification/external/80i_rebuilt.tsv
++ cmp verification/external/80j.tsv verification/external/iterations/80_retired/80j.tsv
++ cmp verification/external/80ij_interrupted.tsv verification/external/iterations/80_retired/80ij_interrupted.tsv
++ date -u
+Tue Dec 29 04:39:47 UTC 2026

@@ -1,0 +1,104 @@
+Tue Dec 29 02:48:17 UTC 2026
+Rscript 97_conference/section_97cf06_probe_and_age.R
+c8d5e13ed28842278c29b04fe690601ba606fec2cf6bc90ef61cdca82f4923ab  97_conference/section_97cf06_probe_and_age.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  direction      n
+1     below 193764
+2      gain   7686
+3      loss   1200
+          SYMBOL     Fold          FDR
+1           Etv1 4.920692 2.073498e-31
+2          Nrxn3 4.889555 2.649542e-23
+3        Gm46545 4.877260 1.277601e-11
+4        Gm29686 4.827697 1.454182e-20
+5        Stxbp5l 4.748678 1.337109e-20
+6        Slc13a1 4.669923 2.068053e-26
+7          Lsamp 4.648397 1.479243e-24
+8         Fam81b 4.629658 1.172994e-23
+9  A130030D18Rik 4.607194 1.417863e-16
+10    Epb41l4aos 4.526842 6.566723e-18
+11       Gm20125 4.525937 2.204451e-20
+12          Dlg2 4.459346 1.652353e-15
+13      Arhgap26 3.935859 2.011000e-22
+14         Trpm3 3.156258 2.747718e-16
+15        Zbtb20 3.624762 5.316766e-16
+16       Cntnap2 3.324206 1.464365e-12
+17           Lpp 3.047144 4.114288e-10
+18         Epha3 2.628898 5.178432e-10
+19          Syt1 2.395995 9.013146e-08
+20          Cdh8 2.239214 3.266427e-07
+21        Dlgap1 1.509759 1.896402e-04
+  direction    up  down    n
+1     hyper FALSE FALSE 6880
+2     hyper FALSE  TRUE   95
+3     hyper  TRUE FALSE  491
+4     hyper  TRUE  TRUE   47
+5      hypo FALSE FALSE 2900
+6      hypo FALSE  TRUE  196
+7      hypo  TRUE FALSE  137
+8      hypo  TRUE  TRUE   29
+        name events both neither      odds        lo        hi            p
+1 historical   1071   76    9780 5.1262907 3.8726729 6.8091874 1.269630e-33
+2   any gain  10775    0       0 1.4385243 1.2000670 1.7314464 5.389315e-05
+3   any loss  10775    0       0 0.2600681 0.2083633 0.3237316 9.793154e-36
+  genotype direction      n
+1  Control     below 383418
+2  Control      gain  10930
+3  Control      loss   2822
+4   Mutant     below 361952
+5   Mutant      gain  23117
+6   Mutant      loss  10646
+Mutant to control ratio of age gains 2.115005 
+Error in `mutate()`:
+ℹ In argument: `ctrl_age = gene %in% ctrl_links[[version]]`.
+Caused by error in `.subset2()`:
+! recursive indexing failed at level 2
+Backtrace:
+     ▆
+  1. ├─dplyr::bind_rows(lapply(c("v321", "v320", "v322"), assemble))
+  2. │ └─rlang::list2(...)
+  3. ├─base::lapply(c("v321", "v320", "v322"), assemble)
+  4. │ └─global FUN(X[[i]], ...)
+  5. │   └─population %>% ...
+  6. ├─dplyr::mutate(...)
+  7. ├─dplyr:::mutate.data.frame(...)
+  8. │ └─dplyr:::mutate_cols(.data, dplyr_quosures(...), by)
+  9. │   ├─base::withCallingHandlers(...)
+ 10. │   └─dplyr:::mutate_col(dots[[i]], data, mask, new_columns)
+ 11. │     └─mask$eval_all_mutate(quo)
+ 12. │       └─dplyr (local) eval()
+ 13. ├─gene %in% ctrl_links[[version]]
+ 14. ├─ctrl_links[[version]]
+ 15. ├─base::`[[.data.frame`(ctrl_links, version)
+ 16. │ └─(function(x, i, exact) if (is.matrix(i)) as.matrix(x)[[i]] else .subset2(x, ...
+ 17. └─base::.handleSimpleError(...)
+ 18.   └─dplyr (local) h(simpleError(msg, call))
+ 19.     └─rlang::abort(message, class = error_class, parent = parent, call = error_call)
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 97_conference/section_97cf06_probe_and_age.R"
+	User time (seconds): 5.22
+	System time (seconds): 0.35
+	Percent of CPU this job got: 112%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 328704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 44
+	Minor (reclaiming a frame) page faults: 113612
+	Voluntary context switches: 82
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 2192
+	File system outputs: 291800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Tue Dec 29 02:48:22 UTC 2026

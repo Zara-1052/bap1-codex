@@ -1,0 +1,83 @@
+Mon Dec 28 23:23:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep PWD=/data2/bap1-r/work/contacts/sweep/as_read/project
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs; cd /data2/bap1-r/work/contacts/sweep/as_read/project;  Rscript 25_assays/section_25e1_early_spots.R
+7e1a22916d0bc8597a654b1a65f3ee48b14597fc93af197a5d25ec5c2a1f4300  25_assays/section_25e1_early_spots.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+2026-12-28 23:23:20 Selecting 2000000 spots in H3K27me3EarlyCtrl1 
+              library lab_read1_q30 all_pairs  proper autosomes mapq30 sex_x
+               <char>         <int>     <int>   <int>     <int>  <int> <int>
+1: H3K27me3EarlyCtrl1        895882   1944382 1017919    959389 895882 54995
+   sex_y disagree_tlen
+   <int>         <int>
+1:  2000             0
+              library                   route quiet_inter quiet_genic     flank
+               <char>                  <char>       <num>       <num>     <num>
+1: H3K27me3EarlyCtrl1 lab_trimmomatic_bt2.4.2   0.2631224   0.1952768 0.2035669
+     ub_other     active   bivalent  me3_only     quiet      ov_up    ov_down
+        <num>      <num>      <num>     <num>     <num>      <num>      <num>
+1: 0.05382362 0.05166924 0.01189884 0.2206422 0.4583992 0.04477916 0.09205055
+           hox n_unique readable
+         <num>    <int>    <int>
+1: 0.006065122   865449   864286
+2026-12-28 23:25:35 Selecting 2000000 spots in H3K27me3EarlyMut1 
+             library lab_read1_q30 all_pairs proper autosomes mapq30 sex_x
+              <char>         <int>     <int>  <int>     <int>  <int> <int>
+1: H3K27me3EarlyMut1        895731   1939323 996301    955670 895731 37203
+   sex_y disagree_tlen
+   <int>         <int>
+1:  1954             0
+             library                   route quiet_inter quiet_genic     flank
+              <char>                  <char>       <num>       <num>     <num>
+1: H3K27me3EarlyMut1 lab_trimmomatic_bt2.4.2   0.2702202   0.1953838 0.2088303
+     ub_other     active   bivalent  me3_only    quiet     ov_up    ov_down
+        <num>      <num>      <num>     <num>    <num>     <num>      <num>
+1: 0.05913057 0.05584781 0.01200369 0.1985836 0.465604 0.0525557 0.08334706
+           hox n_unique readable
+         <num>    <int>    <int>
+1: 0.005556159   857338   855987
+Saved laboratory read-1 positions and pair summaries in 25_assays/tables/routes 
+	Command being timed: "Rscript 25_assays/section_25e1_early_spots.R"
+	User time (seconds): 248.42
+	System time (seconds): 3.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:12.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2089528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1259637
+	Voluntary context switches: 29
+	Involuntary context switches: 600
+	Swaps: 0
+	File system inputs: 48
+	File system outputs: 25144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:27:32 UTC 2026

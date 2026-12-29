@@ -1,0 +1,65 @@
+Sun Dec 27 17:03:20 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH4_HISTORY=verification/rna/iterations/65_context/connected/historical METH4_FIGURES=verification/rna/iterations/65_context/connected/figures Rscript 65_methylation_context/section_65m02_recount.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  Chromosome   Start     End   name num_contexts   mc_delta
+1          1 4807787 4848409 Lypla1          349 0.03098743
+     pos0 depth m
+1 4808168    11 0
+2 4808178    14 0
+3 4808196    19 0
+4 4808224    23 0
+5 4808250    32 0
+6 4808257    35 0
+1 1477561 CpGs, 1229363 passing, 7055 tested features
+2 1521437 CpGs, 1236053 passing, 10502 tested features
+3 1191216 CpGs, 999225 passing, 5701 tested features
+4 1332974 CpGs, 1031225 passing, 7992 tested features
+5 1352625 CpGs, 1078497 passing, 7802 tested features
+6 1165998 CpGs, 969733 passing, 6295 tested features
+7 1224939 CpGs, 934154 passing, 10490 tested features
+8 1133971 CpGs, 924968 passing, 6572 tested features
+9 1070707 CpGs, 886889 passing, 7060 tested features
+10 1106705 CpGs, 917609 passing, 6066 tested features
+11 1163543 CpGs, 919129 passing, 10160 tested features
+12 956515 CpGs, 777870 passing, 4393 tested features
+13 983784 CpGs, 826972 passing, 4954 tested features
+14 941369 CpGs, 757293 passing, 4491 tested features
+15 870934 CpGs, 704334 passing, 5073 tested features
+16 755291 CpGs, 631690 passing, 3798 tested features
+17 854457 CpGs, 669748 passing, 6079 tested features
+18 721541 CpGs, 605416 passing, 3444 tested features
+19 558056 CpGs, 449878 passing, 4025 tested features
+X 824398 CpGs, 644009 passing, 4174 tested features
+Y 105453 CpGs, 1752 passing, 32 tested features
+# A tibble: 6 × 4
+  context       n site_mismatch cov_mismatch
+  <chr>     <int>         <int>        <int>
+1 cgi        8910             2           61
+2 genes     20991            62         5510
+3 promoters 20417             4          256
+4 shelves   29094             4          678
+5 shores    32581             7          727
+6 tss       14165             2           78
+       passing
+tested   FALSE   TRUE
+  FALSE  17340      0
+  TRUE       0 121952
+# A tibble: 12 × 6
+   context   tested      ref    used     n used_pct
+   <chr>     <lgl>     <int>   <dbl> <int>    <dbl>
+ 1 cgi       FALSE    446585       0  6815      0  
+ 2 cgi       TRUE     602208   98834  8724     16.4
+ 3 genes     FALSE     95189       0   484      0  
+ 4 genes     TRUE   10256913 8267872 20109     80.6
+ 5 promoters FALSE     30009       0   979      0  
+ 6 promoters TRUE     493078  222465 19614     45.1
+ 7 shelves   FALSE     12148       0   768      0  
+ 8 shelves   TRUE     580073  499589 28246     86.1
+ 9 shores    FALSE     32633       0  1292      0  
+10 shores    TRUE     956888  698721 31668     73.0
+11 tss       FALSE    230658       0  7002      0  
+12 tss       TRUE     224194   74199 13591     33.1
+Saved 126158 regional profiles and 139292 annotation rows in verification/rna/iterations/65_context/connected/tables 
+Sun Dec 27 17:04:20 UTC 2026

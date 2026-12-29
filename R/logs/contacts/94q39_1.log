@@ -1,0 +1,114 @@
+Tue Dec 29 01:54:56 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 94_claims/section_94q39_scale_and_territory.R
+7284f667b9ec6ca8c2a076a4f0519995a5d2603b999470ac3b4cf89ef3822361  94_claims/section_94q39_scale_and_territory.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 8 × 4
+  cls             bins autosomal_percent readable_percent
+  <chr>          <int>             <dbl>            <dbl>
+1 active       1217753            2.47              4.52 
+2 bivalent       38361            0.0779            0.142
+3 flank        5044834           10.2              18.7  
+4 me3_only      827469            1.68              3.07 
+5 quiet_genic  8180241           16.6              30.4  
+6 quiet_inter 10629087           21.6              39.5  
+7 ub_other      987715            2.01              3.67 
+8 unreadable  22329456           45.3              NA    
+       bases      N_lab N_initial    N_added N_percent extra_percent
+1 2462745373 1114308569  66836635 1047471934   45.2466      42.53269
+  rounded_bins unreadable unreadable_percent
+1     49254916   22329456           45.33447
+           operation line
+1 drop all-zero bins   66
+2           read BED   72
+3  column percentile  122
+4    divide by first  126
+5              round  160
+  line                   keyword present
+1  499             less than 10%    TRUE
+2  499                Immunoblot    TRUE
+3  499 single genome-wide factor    TRUE
+4  499         Differential peak    TRUE
+5  499       Ring1B (Figure S2C)    TRUE
+  mentioned_peaks mask_rows summed_width distinct_rows
+1             271       158      1001500           158
+     lib frac_kept_zero change_percent within_ten
+1  Ctrl1      0.1682966       0.000000       TRUE
+2  Ctrl2      0.2103983       4.044117       TRUE
+3  Ctrl3      0.2339455       0.000000       TRUE
+4  Ctrl4      0.2660548       0.000000       TRUE
+5  Ctrl5      0.2827013     -35.497598      FALSE
+6  Ctrl6      0.3005658     -42.866757      FALSE
+7   Mut1      0.2834076       0.000000       TRUE
+8   Mut2      0.3293749       0.000000       TRUE
+9   Mut3      0.2282950       2.043270       TRUE
+10  Mut4      0.2655951       0.000000       TRUE
+11  Mut5      0.3530465     -46.060992      FALSE
+12  Mut6      0.3828070     -50.678245      FALSE
+# A tibble: 5 × 5
+  date       mean_log_offset final_offset percent_lower final_percent
+  <chr>                <dbl>        <dbl>         <dbl>         <dbl>
+1 2023-09-27          -0.299       0               18.7          0   
+2 2024-01-03          -0.435      -0.0572          26.0          3.89
+3 2024-07-25          -0.170       0.0146          11.1         -1.02
+4 2025-05-14          -0.200      -0.235           13.0         15.0 
+5 mean                -0.276      -0.0694          17.4          4.70
+# A tibble: 8 × 7
+  coordinates selection   genotype libraries gain_share domain_share pooled_gain
+  <chr>       <chr>       <chr>        <int>      <dbl>        <dbl>       <dbl>
+1 earlier     band985_995 ctrl             6      0.218        0.264       0.218
+2 earlier     band985_995 mut              6      0.404        0.172       0.405
+3 earlier     top1pct     ctrl             6      0.201        0.328       0.201
+4 earlier     top1pct     mut              6      0.460        0.183       0.459
+5 workbook    band985_995 ctrl             6      0.218        0.264       0.218
+6 workbook    band985_995 mut              6      0.404        0.172       0.405
+7 workbook    top1pct     ctrl             6      0.201        0.328       0.201
+8 workbook    top1pct     mut              6      0.460        0.183       0.459
+Saved the tissue and plotting denominators in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q39_scale_and_territory.R"
+	User time (seconds): 0.91
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 119180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35790
+	Voluntary context switches: 27
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:54:57 UTC 2026

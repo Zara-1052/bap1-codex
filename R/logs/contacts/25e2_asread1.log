@@ -1,0 +1,105 @@
+Mon Dec 28 23:27:32 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep PWD=/data2/bap1-r/work/contacts/sweep/as_read/project
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs; cd /data2/bap1-r/work/contacts/sweep/as_read/project;  Rscript 25_assays/section_25e2_route_effects.R
+b5e7b28e65e4deaa0899bbfe4da9e0c3012f30a2d43fa4eafd1ad682651d4627  25_assays/section_25e2_route_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+              library              lab                    public
+               <char>           <char>                    <char>
+1: H3K27me3EarlyCtrl1 fresh_BAM_subset supplied_realigner_shares
+2:  H3K27me3EarlyMut1 fresh_BAM_subset supplied_realigner_shares
+   paired_spot_check
+              <lgcl>
+1:             FALSE
+2:             FALSE
+Warning messages:
+1: In `[.data.table`(x, 2, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+2: In `[.data.table`(x, 1, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+3: In `[.data.table`(x, 2, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+4: In `[.data.table`(x, 1, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+Warning messages:
+1: In `[.data.table`(.SD, route == scales[2], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+2: In `[.data.table`(.SD, route == scales[1], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+3: In `[.data.table`(.SD, route == scales[2], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+4: In `[.data.table`(.SD, route == scales[1], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+                   class lab_trimmomatic_bt2.4.2 realigned_fastp_bt2.5.4
+                  <char>                   <num>                   <num>
+ 1:          quiet_inter            0.0384016302            0.0379928253
+ 2:          quiet_genic            0.0007903934            0.0009168187
+ 3:                flank            0.0368280558            0.0371750742
+ 4:             ub_other            0.1356648196            0.1369768242
+ 5:               active            0.1121950896            0.1107559450
+ 6:             bivalent            0.0126567844            0.0072949058
+ 7:             me3_only           -0.1519623632           -0.1520141526
+ 8:                quiet            0.0224990706            0.0223153842
+ 9:                ov_up            0.2310199461            0.2336555960
+10:              ov_down           -0.1432949983           -0.1450930446
+11:                  hox           -0.1264487328           -0.1338395473
+12: me3_only_minus_quiet           -0.1744614337           -0.1743295368
+    realigned_minus_lab
+                  <num>
+ 1:       -4.088049e-04
+ 2:        1.264254e-04
+ 3:        3.470183e-04
+ 4:        1.312005e-03
+ 5:       -1.439145e-03
+ 6:       -5.361879e-03
+ 7:       -5.178942e-05
+ 8:       -1.836864e-04
+ 9:        2.635650e-03
+10:       -1.798046e-03
+11:       -7.390814e-03
+12:        1.318970e-04
+Saved processing comparison in 25_assays/tables/routes 
+	Command being timed: "Rscript 25_assays/section_25e2_route_effects.R"
+	User time (seconds): 0.57
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 126224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37619
+	Voluntary context switches: 27
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:27:33 UTC 2026

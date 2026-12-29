@@ -1,0 +1,105 @@
+Sun Dec 27 10:19:20 UTC 2026
+Rscript 28_redteam/section_28r03_date_offsets.R
+       lib       date genotype log_scale
+    <char>     <char>   <char>     <num>
+ 1:  Ctrl1 2023-09-27     ctrl  22.42267
+ 2:  Ctrl2 2024-01-03     ctrl  22.38691
+ 3:  Ctrl3 2024-07-25     ctrl  22.28142
+ 4:  Ctrl4 2024-07-25     ctrl  22.10533
+ 5:  Ctrl5 2025-05-14     ctrl  22.23681
+ 6:  Ctrl6 2025-05-14     ctrl  22.15868
+ 7:   Mut1 2023-09-27      mut  22.12399
+ 8:   Mut2 2024-01-03      mut  21.95214
+ 9:   Mut3 2024-07-25      mut  22.02539
+10:   Mut4 2024-07-25      mut  22.02234
+11:   Mut5 2025-05-14      mut  22.03257
+12:   Mut6 2025-05-14      mut  21.96267
+         date      delta   statistic
+       <char>      <num>      <char>
+1: 2023-09-27 -0.2986830 lab_set_p99
+2: 2024-01-03 -0.4347730 lab_set_p99
+3: 2024-07-25 -0.1695104 lab_set_p99
+4: 2025-05-14 -0.2001252 lab_set_p99
+                                              statistic offset_mean  2023-09-27
+                                                 <char>       <num>       <num>
+1:                              log2 total (lab offset)  -0.2757729 -0.29868300
+2:                                          lab_set_p99  -0.2757729 -0.29868300
+3:         lab_set_autosomes_excl_ctrl_active_flank_p99  -0.1776560 -0.27402093
+4: lab_set_autosomes_excl_ctrl_active_flank_ubother_p99  -0.1163759 -0.23584960
+5:                            lab_set_ctrl_me3_only_p99   0.1261363  0.06261227
+6:                            lab_set_ctrl_ub_other_p99  -0.2943278 -0.36976616
+7:                              lab_set_ctrl_active_p99  -0.2576981  0.02515462
+    2024-01-03    2024-07-25  2025-05-14
+         <num>         <num>       <num>
+1: -0.43477296 -1.695104e-01 -0.20012517
+2: -0.43477296 -1.695104e-01 -0.20012517
+3: -0.25782139 -6.680976e-02 -0.11197178
+4: -0.16825803  3.537867e-05 -0.06143129
+5:  0.02699049  1.924302e-01  0.22251208
+6: -0.51239380 -1.405402e-01 -0.15461111
+7: -0.68470043 -1.864405e-01 -0.18480615
+                     statistic  offset_mean          d0          d1
+                        <char>        <num>       <num>       <num>
+1:                   all_q0.99 -0.248239111 -0.26150232 -0.37862982
+2:            outside_up_q0.99 -0.063808101 -0.11354021 -0.12511241
+3:                 quiet_q0.99 -0.231244965 -0.33701122 -0.28394807
+4:              me3_only_q0.99  0.126136254  0.06261227  0.02699049
+5:                active_q0.99 -0.257698107  0.02515462 -0.68470043
+6:              ub_other_q0.99 -0.294327823 -0.36976616 -0.51239380
+7:                 flank_q0.99 -0.404094276 -0.55029980 -0.54875157
+8: outside_up_and_active_q0.99 -0.001538504 -0.08192241 -0.04256624
+             d2          d3
+          <num>       <num>
+1: -0.154279346 -0.19854496
+2:  0.006573311 -0.02315309
+3: -0.085007071 -0.21901351
+4:  0.192430177  0.22251208
+5: -0.186440459 -0.18480615
+6: -0.140540215 -0.15461111
+7: -0.229006422 -0.28831931
+8:  0.067867058  0.05046758
+    population                                            statistic
+        <char>                                               <char>
+ 1:        lab                                          lab_set_p99
+ 2:        lab         lab_set_autosomes_excl_ctrl_active_flank_p99
+ 3:        lab lab_set_autosomes_excl_ctrl_active_flank_ubother_p99
+ 4:        lab                            lab_set_ctrl_me3_only_p99
+ 5:        lab                            lab_set_ctrl_ub_other_p99
+ 6:        lab                              lab_set_ctrl_active_p99
+ 7:   readable                                            all_q0.99
+ 8:   readable                                     outside_up_q0.99
+ 9:   readable                                          quiet_q0.99
+10:   readable                                       me3_only_q0.99
+11:   readable                                         active_q0.99
+12:   readable                                       ub_other_q0.99
+13:   readable                                          flank_q0.99
+14:   readable                          outside_up_and_active_q0.99
+     offset_mean fraction_removed_from_lab fraction_removed_from_same_support
+           <num>                     <num>                              <num>
+ 1: -0.275772885             -3.330669e-15                                 NA
+ 2: -0.177655963              3.557889e-01                                 NA
+ 3: -0.116375886              5.780010e-01                                 NA
+ 4:  0.126136254              1.457392e+00                                 NA
+ 5: -0.294327823             -6.728340e-02                                 NA
+ 6: -0.257698107              6.554226e-02                                 NA
+ 7: -0.248239111              9.984221e-02                         0.00000000
+ 8: -0.063808101              7.686208e-01                         0.74295710
+ 9: -0.231244965              1.614659e-01                         0.06845878
+10:  0.126136254              1.457392e+00                         1.50812401
+11: -0.257698107              6.554226e-02                        -0.03810437
+12: -0.294327823             -6.728340e-02                        -0.18566257
+13: -0.404094276             -4.653155e-01                        -0.62784290
+14: -0.001538504              9.944211e-01                         0.99380233
+Key: <date>
+         date        lab mouse_over_bacteria difference
+       <char>      <num>               <num>      <num>
+1: 2023-09-27 -0.2986830         -0.01597043  0.2827126
+2: 2024-01-03 -0.4347730          0.31691038  0.7516833
+3: 2024-07-25 -0.1695104          0.42268265  0.5921931
+4: 2025-05-14 -0.2001252          0.17708200  0.3772072
+   mean_gap        t    df
+      <num>    <num> <int>
+1: 0.500949 4.738243     3
+Saved date-level scale comparisons in 28_redteam/tables 
+Sun Dec 27 10:19:20 UTC 2026
+status=0

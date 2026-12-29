@@ -1,0 +1,86 @@
+Sun Dec 27 11:45:53 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36m1_contact_expectations.R
+76a6adc473efa9708362b73d234f71a974a01dca1c825f2bc2de04e5c54c8de3  36_architecture/section_36m1_contact_expectations.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      case  bins pairs steps relative_margin_error max_count_error   newton_gap
+    <char> <int> <int> <int>                 <num>           <num>        <num>
+1:   exact    19   171    35          5.943956e-11    8.043017e-09 8.043386e-09
+2: poisson    19   171    35          8.337508e-11    1.121204e-08 1.121427e-08
+3:   exact    40   780    49          6.978063e-11    9.184070e-09 9.184049e-09
+4: poisson    40   780    48          7.052481e-11    9.724303e-09 9.724303e-09
+    chrom   start partner_chrom partner_start observed expected      excess
+   <char>   <int>        <char>         <int>    <int>    <num>       <num>
+1:   chr1 3500000          chr1       5500000     7516 9757.428 -0.22971507
+2:   chr1 3500000          chr1       6500000     3785 4578.046 -0.17322814
+3:   chr1 3500000          chr1       7500000     3611 1958.440  0.84381474
+4:   chr1 3500000          chr1       8500000     3552 1914.064  0.85573772
+5:   chr1 3500000          chr1       9500000     1809 1954.048 -0.07422931
+6:   chr1 3500000          chr1      10500000     1286 1404.756 -0.08453880
+    chrom   start partner_chrom partner_start observed expected      excess
+   <char>   <int>        <char>         <int>    <int>    <num>       <num>
+1:   chr1 3500000          chr1      13500000      907 1553.318 -0.41608882
+2:   chr1 3500000          chr1      14500000      803 1319.297 -0.39134272
+3:   chr1 3500000          chr1      15500000      708 1426.201 -0.50357636
+4:   chr1 3500000          chr1      16500000      875 1274.567 -0.31349230
+5:   chr1 3500000          chr1      17500000     1262 1190.401  0.06014684
+6:   chr1 3500000          chr1      19500000     1464 1142.216  0.28171920
+    chrom   start partner_chrom partner_start observed expected     excess
+   <char>   <int>        <char>         <int>    <int>    <num>      <num>
+1:   chr1 3500000          chr2       3500000       46 36.76940  0.2510403
+2:   chr1 3500000          chr2       5500000       28 35.57441 -0.2129174
+3:   chr1 3500000          chr2       9500000       31 26.62474  0.1643305
+4:   chr1 3500000          chr2      10500000       51 25.17081  1.0261561
+5:   chr1 3500000          chr2      11500000       54 22.61307  1.3879998
+6:   chr1 3500000          chr2      12500000       52 21.61461  1.4057807
+   channel possible omitted retained strata
+    <char>    <int>   <int>    <int>  <int>
+1:    near     9866       0     9866    152
+2:   ultra    75392    3040    72352   1629
+3:   trans  1342316       0  1342316    171
+Saved per-pair addresses, support and the first library check in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36m1_contact_expectations.R"
+	User time (seconds): 7.69
+	System time (seconds): 0.82
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 625444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 5
+	Minor (reclaiming a frame) page faults: 414771
+	Voluntary context switches: 1913
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 832
+	File system outputs: 8760
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:46:02 UTC 2026

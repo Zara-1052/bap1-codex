@@ -1,0 +1,59 @@
+Sun Dec 27 11:38:38 UTC 2026
+Rscript 73_prefix_comparisons/section_73c1_reference_strata.R
+820d6bc15ab00f6294a12b195a7d76d41f31c40ea68b1bc2413eb16d730c91c2  73_prefix_comparisons/section_73c1_reference_strata.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  channel   group window strict      exclusion    n
+1    tkOx pc_late   core  FALSE       eligible 1309
+2    tkOx pc_late   core  FALSE          no P7   37
+3    tkOx pc_late   core  FALSE    no adult WT   42
+4    tkOx pc_late   core  FALSE repeated start  234
+5    tkOx pc_late   core   TRUE       eligible 8712
+6    tkOx pc_late   core   TRUE          no P7  262
+7    tkOx pc_late   core   TRUE    no adult WT  284
+8    tkOx pc_late   core   TRUE repeated start 1635
+  channel event   group window chr       pos y strict   wtopps   wtoppm
+1    tkOx   161 pc_late   core   1 187510751 1   TRUE 0.000000 0.000000
+2    tkOx   430 pc_late   core   1 167108113 0  FALSE 0.214286 0.214286
+3    tkOx   581 pc_late   core   1  72173751 0   TRUE 0.400000 0.400000
+    p7opps   p7oppm cpd p7_bin wt_bin ch       wt       p7
+1 0.000000 0.000000   0      0      0  1 0.000000 0.000000
+2 0.111111 0.111111   1     16     21  1 0.214286 0.111111
+3 0.666667 0.666667   1     26     21  1 0.400000 0.666667
+# A tibble: 8 × 8
+  group   window channel     n n_strict  p7_s  wt_s wt_s_strict
+  <chr>   <chr>  <chr>   <int>    <int> <dbl> <dbl>       <dbl>
+1 pc_late core   tkBs     7508     6629  46.6  37.2        37.5
+2 pc_late core   tkOx    10021     8712  44.1  35.4        35.5
+3 pc_late core   wtBs    11372    10542  51.7  42.4        42.4
+4 pc_late core   wtOx    10423     9295  50.4  41.2        41.1
+5 pc_late flank  tkBs    33664    29694  65.5  64.3        64.1
+6 pc_late flank  tkOx    47121    41191  52.7  51.8        51.4
+7 pc_late flank  wtBs    57961    53285  68.6  68.0        68.0
+8 pc_late flank  wtOx    53834    47867  65.3  64.6        64.5
+1275921 eligible event assignments saved in 73_prefix_comparisons/tables 
+	Command being timed: "Rscript 73_prefix_comparisons/section_73c1_reference_strata.R"
+	User time (seconds): 16.59
+	System time (seconds): 0.50
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.09
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 533748
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 225947
+	Voluntary context switches: 36
+	Involuntary context switches: 41
+	Swaps: 0
+	File system inputs: 16
+	File system outputs: 32720
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:38:55 UTC 2026

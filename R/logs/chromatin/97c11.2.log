@@ -1,0 +1,59 @@
+Tue Dec 29 02:55:12 UTC 2026
+Rscript 97_chromatin_discussion/section_97c11_matching.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  pair_id       date genotype           library readable_total
+1       1 2024-01-03     ctrl H3K27me3LateCtrl1        5312075
+2       2 2024-07-25     ctrl H3K27me3LateCtrl2        8265489
+3       3 2025-04-01     ctrl H3K27me3LateCtrl3       14579110
+4       4 2025-04-01     ctrl H3K27me3LateCtrl4        7935442
+5       1 2024-01-03      mut  H3K27me3LateMut1        5564148
+6       2 2024-07-25      mut  H3K27me3LateMut2        5951011
+7       3 2025-04-01      mut  H3K27me3LateMut3       12365965
+8       4 2025-04-01      mut  H3K27me3LateMut4        7973432
+First excess before matching 0.7692884 
+   version pair       date n_treated n_comp gain_bins retained_segments
+1 reported    1 2024-01-03     11545  40620    298491             10502
+2 reported    2 2024-07-25     11545  40620    298491             10438
+3 reported    3 2025-04-01     11545  40620    298491             10384
+4 reported    4 2025-04-01     11545  40620    298491             10384
+  retained_bins excluded_bins treated_territory_kept E_treated E_comp_raw
+1        240729         57762              0.8064866 1.0815074  0.3122190
+2        241025         57466              0.8074783 1.3317113  0.9438854
+3        236926         61565              0.7937459 1.1375321  0.2531953
+4        236926         61565              0.7937459 0.9912304  0.3967872
+  excess_raw E_treated_kept E_comp_adj excess_adj
+1  0.7692884      0.9871825  0.7110543  0.2761282
+2  0.3878259      1.2892978  0.9837995  0.3054982
+3  0.8843368      1.0436217  0.5516701  0.4919516
+4  0.5944432      0.9317418  0.5714150  0.3603268
+     version pairs dates     gain   outside    before raw_area_percent
+1 full_pairs     4     3 1.135495 0.4765217 0.6589736              100
+2   reported     4     3 1.135495 0.4765217 0.6589736              100
+3   workbook     4     3 1.135500 0.4765486 0.6589517              100
+  before_positive     after matched_area_percent after_positive
+1               4 0.3584762             80.03642              4
+2               4 0.3584762             80.03642              4
+3               4 0.3584867             80.03725              4
+  retained_segments_percent
+1                  90.31615
+2                  90.31615
+3                  90.31699
+# A tibble: 3 × 4
+  version    effect positive   ub_gap
+  <chr>       <dbl>    <int>    <dbl>
+1 full_pairs  0.698        4 5.01e-14
+2 reported    0.692        4 3.13e-14
+3 workbook    0.698        4 2.11e-14
+# A tibble: 6 × 4
+  version    term      per_log2 per_sd
+  <chr>      <chr>        <dbl>  <dbl>
+1 full_pairs ac_change   -0.580 -0.422
+2 full_pairs ub_change    0.431  0.245
+3 reported   ac_change   -0.579 -0.421
+4 reported   ub_change    0.434  0.247
+5 workbook   ac_change   -0.580 -0.422
+6 workbook   ub_change    0.431  0.245
+Saved pair comparisons, matching and joint slopes in 97_chromatin_discussion/tables 
+Tue Dec 29 02:55:14 UTC 2026
+status=0

@@ -1,0 +1,89 @@
+Sat Dec 26 17:48:50 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_66l6.R
+85f96410a3a43773f5e4e88e6d4952869c0fc9c798c25d6521093b5a2bd561ca  verification/contacts/check_66l6.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                outcome        subgroup  model fraction_of_DiffBind_Fold_SS
+                 <char>          <char> <char>                        <num>
+1: adult_gst_260404_log below_threshold     CH                    0.1639351
+                outcome        subgroup  model fraction_of_DiffBind_Fold_SS
+                 <char>          <char> <char>                        <num>
+1: adult_gst_260404_log below_threshold     CH                    0.1639351
+                outcome        subgroup smaller larger
+                 <char>          <char>  <char> <char>
+1: adult_gst_260404_log below_threshold      CH new_CH
+   fraction_of_DiffBind_Fold_SS
+                          <num>
+1:                    0.1639351
+                outcome        subgroup smaller larger
+                 <char>          <char>  <char> <char>
+1: adult_gst_260404_log below_threshold      CH new_CH
+   fraction_of_DiffBind_Fold_SS
+                          <num>
+1:                    0.1639351
+                     stage fields      largest failures
+                    <char>  <int>        <num>    <int>
+1:      GST401_sensitivity      9          Inf       72
+2: GST401_sensitivity_gain     14          Inf       40
+3:       GST_age_contrasts      9 1.110223e-16        0
+                     stage                        field     n missing abs_tol
+                    <char>                       <char> <int>   <int>   <num>
+1:      GST401_sensitivity fraction_of_DiffBind_Fold_SS    99       0       0
+2: GST401_sensitivity_gain fraction_of_DiffBind_Fold_SS    55       0       0
+   rel_tol max_abs different failures   row
+     <num>   <num>     <int>    <int> <int>
+1:       0     Inf        72       72     1
+2:       0     Inf        40       40     1
+                                           record
+                                           <char>
+1:        adult_gst_260404_log|below_threshold|CH
+2: adult_gst_260404_log|below_threshold|CH|new_CH
+Error in write_comparisons(checks, "66l6.tsv") : 
+  Unresolved comparison in 66l6.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_66l6.R"
+	User time (seconds): 3.30
+	System time (seconds): 0.34
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 598672
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 179777
+	Voluntary context switches: 25
+	Involuntary context switches: 12
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 17:48:53 UTC 2026

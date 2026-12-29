@@ -1,0 +1,106 @@
+Mon Dec 28 22:51:23 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92l2_peak_sources.R
+f8c85ed9a66e2823395cf099d90aeb264ed6318bf4e427889b34bc54ed656ca6  92_provenance/section_92l2_peak_sources.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      mark genotype     N
+    <char>   <char> <int>
+ 1: K119ub     ctrl     6
+ 2: K119ub      mut     6
+ 3: K27me3     ctrl     5
+ 4: K27me3      mut     5
+ 5:  K27ac     ctrl     6
+ 6:  K27ac      mut     6
+ 7:  K4me3     ctrl     4
+ 8:  K4me3      mut     4
+ 9:  K4me3    other     2
+10:   ATAC     ctrl     5
+11:   ATAC      mut     6
+Empty data.table (0 rows and 2 cols): file,genotype
+                          file total Math1cre_haplotype_block
+                        <char> <int>                    <int>
+ 1: adult_consensus_Ring1B.bed 17261                       82
+ 2:      adult_ctrl_Ring1B.bed 14526                       66
+ 3:       adult_mut_Ring1B.bed 14329                       71
+ 4:         ATAC_consensus.bed 48048                        0
+ 5:              ATAC_ctrl.bed 37179                        0
+ 6:               ATAC_mut.bed 46077                        0
+ 7:    K119ub_consensus_v3.bed 34088                        0
+ 8:       K119ub_consensus.bed 39528                        0
+ 9:         K119ub_ctrl_v3.bed 27956                        0
+10:            K119ub_ctrl.bed 33265                        0
+11:          K119ub_mut_v3.bed 25980                        0
+12:             K119ub_mut.bed 28355                        0
+13:        K27ac_consensus.bed 26055                        0
+14:             K27ac_ctrl.bed 19463                        0
+15:              K27ac_mut.bed 23466                        0
+16:       K27me3_consensus.bed 18474                        0
+17:            K27me3_ctrl.bed 15198                        0
+18:             K27me3_mut.bed 15080                        0
+19:        K4me3_consensus.bed 11946                        0
+20:             K4me3_ctrl.bed  9605                        0
+21:              K4me3_mut.bed 11839                        0
+                          file total Math1cre_haplotype_block
+[1] 33258
+                       file identical original_rows alternate_rows
+                     <char>    <lgcl>         <int>          <int>
+1:          K27me3_ctrl.bed      TRUE         15198          15198
+2:           K27ac_ctrl.bed      TRUE         19463          19463
+3:          K119ub_ctrl.bed      TRUE         33265          33265
+4:          K119ub_ctrl.bed     FALSE         33265          20592
+5:   K119ub_fullpeak_up.bed      TRUE         16710          16710
+6: K119ub_fullpeak_down.bed     FALSE          5086           5095
+   disagreements
+           <int>
+1:             0
+2:             0
+3:             0
+4:         50163
+5:             0
+6:             9
+Saved 79 file summaries and 6555 Cre-region overlaps in 92_provenance/tables/consensus 
+	Command being timed: "Rscript 92_provenance/section_92l2_peak_sources.R"
+	User time (seconds): 1.65
+	System time (seconds): 0.23
+	Percent of CPU this job got: 58%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 140980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1411
+	Minor (reclaiming a frame) page faults: 42761
+	Voluntary context switches: 1741
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 284360
+	File system outputs: 1272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:51:26 UTC 2026

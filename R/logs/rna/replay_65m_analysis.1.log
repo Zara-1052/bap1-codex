@@ -1,0 +1,414 @@
+Sun Dec 27 16:38:58 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/replay_65m_analysis.py
+First count attempt reproduced read_csv() got an unexpected keyword argument 'quote'
+code/analysis.py 25be0cd6c8ec512c869bd130ca2f4489a5a7b2e66a84a36e92de5d4c79e10cb9
+Print comparison context_summary.tsv 6 True
+2026-12-27T16:39:16Z wrote context_summary.tsv 6
+Print comparison orthogonal_contrasts.tsv 252 True
+2026-12-27T16:39:16Z wrote orthogonal_contrasts.tsv 252
+Print comparison per_feature.tsv.gz 243904 True
+mc_lab_call_info 121952 9
+mc_lab_call_info_baseline 121952 9
+mc_pool_call_info 121952 8
+mc_pool_call_info_baseline 121952 8
+hmc_lab_call_info 121952 11
+hmc_lab_call_info_baseline 121952 11
+hmc_pool_call_info 121952 8
+hmc_pool_call_info_baseline 121952 9
+Print comparison observed_expected.tsv 48 True
+2026-12-27T16:39:24Z wrote observed_expected.tsv 48
+Print comparison stratified_by_information.tsv 120 True
+2026-12-27T16:39:24Z wrote stratified_by_information.tsv 120
+Print comparison context_overlap.tsv 12 True
+2026-12-27T16:39:26Z wrote context_overlap.tsv 12
+Print comparison relabeling_35.tsv 1680 True
+2026-12-27T16:39:28Z wrote relabeling_35.tsv 1680
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:314: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:314: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated code/analysis.py>:282: RuntimeWarning: Degrees of freedom <= 0 for slice.
+Print comparison pca_checks.tsv 42 True
+2026-12-27T16:39:29Z wrote pca_checks.tsv 42
+Print comparison pca_exact_by_context.tsv 72 True
+2026-12-27T16:39:31Z wrote pca_exact_by_context.tsv 72
+2026-12-27T16:39:31Z done
+code/sex_details.py 28c211565be3e8a8715deaddaeff9808c2dd59d916d8b9e891802bfd3c2aa5d4
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+<isolated code/sex_details.py>:36: RuntimeWarning: invalid value encountered in divide
+Print comparison sex_autosomal_ols.tsv 12 True
+      context mark      n  p_lt_001  p_lt_01  expected_p_lt_001  expected_p_lt_01
+0         cgi  hmc   8724         4       31              8.724             87.24
+1         cgi   mc   8724         1       35              8.724             87.24
+2       genes  hmc  20109        13      198             20.109            201.09
+3       genes   mc  20109        14      208             20.109            201.09
+4   promoters  hmc  19614        11      155             19.614            196.14
+5   promoters   mc  19614        17      198             19.614            196.14
+6     shelves  hmc  28246        27      252             28.246            282.46
+7     shelves   mc  28246        26      284             28.246            282.46
+8      shores  hmc  31668        31      293             31.668            316.68
+9      shores   mc  31668        30      337             31.668            316.68
+10        tss  hmc  13591         6       65             13.591            135.91
+11        tss   mc  13591         7       77             13.591            135.91
+Print comparison sex_autosomal_top.tsv 96 True
+       Chromosome      Start        End      name context mark  male_minus_female_pp  genotype_pp  t_sex_ols4  p_sex_ols4
+15328          13   27773494   27780803    Prl7c1   genes   mc             -3.188671    -2.368549  -20.574405    0.000033
+5464            5   90931116   91021367   Mthfd2l   genes   mc              0.659612    -0.261895   15.273359    0.000107
+215297         15   84446017   84446399       NaN     cgi  hmc              9.473582    -1.081974   15.099071    0.000112
+27095           6    3372256    3399571    Samd9l   genes  hmc             -0.453598     0.266658  -14.101791    0.000147
+215249         15   80001637   80001856       NaN     cgi  hmc             -3.792157    -2.215092  -14.003782    0.000151
+1354            2   32151081   32234536    Prrc2b   genes   mc              1.200154    -2.844239   13.890707    0.000156
+28011           7   44572379   44586861     Napsa   genes  hmc              1.212750    -1.921193   13.146746    0.000193
+27855           7   27195780   27210185  BC024978   genes  hmc              0.527014    -4.136390   12.399173    0.000243
+39693          19   13697267   13706126  Olfr1491   genes  hmc             -1.067085    -0.293556  -12.220915    0.000257
+6856            6  122626409  122630271     Dppa3   genes   mc              4.678854    -0.098615   11.871006    0.000288
+803             1   75479309   75506451     Obsl1   genes   mc             -1.154301     0.150915  -11.301471    0.000349
+4846            4  108814294  108833613    Btf3l4   genes   mc             -2.043433     3.105664  -11.203871    0.000361
+139             1   61638823   62642283    Pard3b   genes   mc              0.102681    -0.208342   11.015982    0.000386
+33126          11   76406951   76416291    Timm22   genes  hmc             -1.865708     0.159296  -10.847645    0.000410
+29023           7   47077794   47133683     Ptpn5   genes  hmc              0.960703     1.020755   10.223908    0.000516
+38115          17   21707740   21725635    Zfp760   genes  hmc              0.902861    -1.472581   10.158810    0.000529
+9875            8  105701147  105703495    Pard6a   genes   mc             -1.900318     9.707768   -9.919533    0.000580
+26093           5   63908896   63968896     Rell1   genes  hmc              0.681382    -3.833745    9.263734    0.000755
+210828          6   48596933   48597805       NaN     cgi  hmc             -1.628767    -5.163182   -9.076252    0.000817
+210759          6   23253713   23254096       NaN     cgi  hmc              4.247886     0.910845    8.786352    0.000925
+204682         11   33162421   33163415       NaN     cgi   mc            -16.141532    -1.332358   -8.770947    0.000932
+213970         11  116541782  116541997       NaN     cgi  hmc             -4.269173     0.250824   -8.432542    0.001083
+211486          7   45713359   45713615       NaN     cgi  hmc             -2.500496    -2.465555   -8.167653    0.001223
+204123          9  123924689  123925609       NaN     cgi   mc             11.161443     2.421966    7.970459    0.001343
+205345         12   18135572   18136430       NaN     cgi   mc             -2.588256     0.798595   -7.941953    0.001361
+212317          8  122269156  122269528       NaN     cgi  hmc              5.722684     3.873590    7.790283    0.001464
+215099         15   37279449   37279724       NaN     cgi  hmc              0.786665     0.838717    7.754547    0.001490
+204985         11   85844092   85844605       NaN     cgi   mc             -2.234918    -0.946900   -7.743564    0.001498
+207562         18   37767918   37768507       NaN     cgi   mc              5.328350     0.506999    7.576899    0.001627
+201645          5   92941538   92942972       NaN     cgi   mc             -2.269693     0.813021   -7.445088    0.001738
+206676         15  101039574  101039815       NaN     cgi   mc             -9.767729    -5.556320   -7.247328    0.001924
+202921          7  107209177  107210585       NaN     cgi   mc            -14.529258     0.436561   -6.582111    0.002758
+Print comparison chrY_rows.tsv 32 True
+      context chrom     start       end     name  female_calls  male_calls  lab_mc_q     lab_hmc_q  mc_delta  hmc_delta
+0       genes     Y    897787    956785    Kdm5d            11         175  0.814724  7.770207e-01 -0.234466  -0.011098
+1       genes     Y   1010542   1028846  Eif2s3y             0          83  0.949513  8.241581e-01  0.007897  -0.021785
+2       genes     Y   3771672   3783266   Gm3376             0         877  0.157994  9.932090e-01  0.025783   0.000050
+3       genes     Y  78212992  78239188  Gm29564             0          82  0.908165  9.185106e-01  0.013497   0.000000
+4       genes     Y  79319564  79345706  Gm20916             0          82  0.659393  8.255814e-01  0.034259   0.011364
+5       genes     Y    725127    797408     Zfy1             0         168  0.421499  9.364715e-01 -0.045543   0.000000
+6       genes     Y   1096860   1245758      Uty           175         539  0.395606  2.724181e-01  0.028555  -0.026299
+7       genes     Y   1260770   1286628    Ddx3y             0         187  0.808844  5.171879e-01  0.013393   0.015520
+8       genes     Y   1298960   1459781    Usp9y             0         754  0.972521  4.458700e-01 -0.002360  -0.004851
+9       genes     Y   2106014   2170408     Zfy2             0         326  0.106029  7.085093e-01  0.047008  -0.003846
+10      genes     Y   3326749   3345328  Gm21693             0         820  0.327263  3.837451e-01  0.012037  -0.004684
+11      genes     Y   3367146   3410166  Gm21704             0         316  0.906679  8.638563e-01 -0.007574   0.000000
+12      genes     Y  70271305  70303342  Gm29644             0         104  0.226596  9.631125e-01 -0.053617   0.000000
+13     shores     Y  90739077  90741077      NaN         18781       17593  0.692046  1.655957e-01 -0.003189  -0.004181
+14     shores     Y  90744975  90746975      NaN          1370         793  0.665757  9.887221e-01 -0.001928   0.002401
+15     shores     Y  90759349  90761349      NaN          2565        2386  0.959006  1.055403e-01 -0.005404  -0.012790
+16     shores     Y  90762300  90763086      NaN            75          35  0.198370  5.335332e-01  0.167328  -0.079101
+17     shores     Y  90761086  90761349      NaN           167         239  0.276446  4.292720e-01 -0.052611  -0.055701
+18     shores     Y  90762300  90763086      NaN            75          35  0.198370  5.335332e-01  0.167328  -0.079101
+19     shores     Y  90786243  90787083      NaN           478         376  0.227427  4.617745e-01  0.045876  -0.031895
+20     shores     Y  90786243  90788243      NaN          1025         809  0.182395  2.686624e-01  0.032737  -0.024583
+21     shores     Y  90818565  90820565      NaN             0         144  0.439095  9.575446e-01  0.042451   0.000000
+22    shelves     Y  90737077  90739077      NaN          4309        3112  0.220842  8.608128e-01 -0.014667  -0.002176
+23    shelves     Y  90746975  90748975      NaN           717         382  0.150616  7.591762e-01  0.035068  -0.004685
+24    shelves     Y  90788243  90789083      NaN           559         590  0.019987  4.105576e-01  0.071874  -0.016269
+25    shelves     Y  90788243  90790243      NaN           559         590  0.019987  4.105576e-01  0.071874  -0.016269
+26    shelves     Y  90795819  90797819      NaN          1721        1140  0.878162  8.642949e-01 -0.001430   0.000751
+27  promoters     Y   2170408   2171408     Zfy2             0          87  0.958709  9.988049e-01 -0.022460   0.000000
+28  promoters     Y  70273641  70274641  Gm21118             0         104  0.458614  9.946847e-01 -0.053617   0.000000
+29        cgi     Y  90741077  90744975      NaN         20748       15383  0.026113  3.659557e-03  0.009920  -0.007841
+30        cgi     Y  90761349  90762300      NaN          2546        3263  0.999999  2.072995e-09 -0.009270  -0.047802
+31        cgi     Y  90825140  90829322      NaN          2794        6554  0.999999  9.999305e-01 -0.006882   0.003094
+verify/code/v1_bed_checks.py 7639aeb8ef2e14e0fd28c94e061b1eb1c00b3de31a21334ada1e39623e71e8cb
+start 2026-12-27T16:39:33.138861 UTC verification/rna/replay_65m_analysis.py
+Print comparison v1_context_counts.tsv 12 True
+      context mark  rows_all  rows_auto  rows_X  rows_Y  sig_all_q  sig_auto_reBH  frac_auto  sig_X  sig_Y  annotated_auto  annotated_auto_unique  untested_auto  dup_coord_rows_annotation  dup_coord_rows_dmr  sig_auto_in_dup_extra  sum_num_contexts_auto  genes_dedup_rows  genes_dedup_sig
+0       genes   mc     20991      20109     869      13      10789          10568      52.55    252      0           20593                  20593            484                          0                   0                      0                8267872           20969.0          10775.0
+1       genes  hmc     20991      20109     869      13      11499          11166      55.53    339      0           20593                  20593            484                          0                   0                      0                8267872           20969.0          11484.0
+2      shores   mc     32581      31668     904       9       9842           9753      30.80    124      0           32960                  31693           1292                       1307                 993                    144                 698722               NaN              NaN
+3      shores  hmc     32581      31668     904       9       4298           4275      13.50     59      0           32960                  31693           1292                       1307                 993                     77                 698722               NaN              NaN
+4     shelves   mc     29094      28246     843       5       6924           6875      24.34     84      2           29014                  28484            768                        537                 464                     74                 499589               NaN              NaN
+5     shelves  hmc     29094      28246     843       5       5040           4993      17.68     76      0           29014                  28484            768                        537                 464                     41                 499589               NaN              NaN
+6   promoters   mc     20417      19614     801       2       1692           1681       8.57     21      0           20593                  20582            979                         15                  13                      0                 222465               NaN              NaN
+7   promoters  hmc     20417      19614     801       2        430            437       2.23      3      0           20593                  20582            979                         15                  13                      0                 222465               NaN              NaN
+8     islands   mc      8910       8724     183       3        442            423       4.85     18      1           15539                  15539           6815                          0                   0                      0                  98834               NaN              NaN
+9     islands  hmc      8910       8724     183       3        172            168       1.93      2      2           15539                  15539           6815                          0                   0                      0                  98834               NaN              NaN
+10        tss   mc     14165      13591     574       0        192            187       1.38      6      0           20593                  20581           7002                         16                  12                      0                  74201               NaN              NaN
+11        tss  hmc     14165      13591     574       0         31             31       0.23      0      0           20593                  20581           7002                         16                  12                      0                  74201               NaN              NaN
+three-context share mc: all-chrom archived q 27555/29881 = 92.2%; autosomal reBH 27196/29487 = 92.2%
+three-context share hmc: all-chrom archived q 20837/21470 = 97.1%; autosomal reBH 20434/21070 = 97.0%
+Print comparison v1_overlap.tsv 4 True
+  mark  context  tested  called  tested_overlap_gene_pct  called_overlap_gene_pct  called_contained_gene_pct  called_in_samedir_called_gene_pct  callrate_in_called_gene  n_in_called_gene  callrate_in_uncalled_gene_only  n_in_uncalled_gene_only  callrate_outside_genes  n_outside_genes
+0   mc   shores   31668    9753                     70.1                     77.0                       65.7                               62.7                     40.9             15736                            16.6                     6469                    23.7             9463
+1   mc  shelves   28246    6875                     62.3                     80.3                       75.3                               71.1                     39.3             12744                            10.7                     4856                    12.7            10646
+2  hmc   shores   31668    4275                     70.1                     80.3                       68.4                               61.9                     19.1             15979                             6.2                     6226                     8.9             9463
+3  hmc  shelves   28246    4993                     62.3                     82.8                       76.5                               72.5                     29.0             13274                             6.6                     4326                     8.1            10646
+Print comparison v1_info_deciles_lab_mc.tsv 60 True
+            size                  mean               
+context    genes shelves  shores genes shelves shores
+dec                                                  
+1          199.0   572.0   662.0   2.0     4.5    3.5
+2          240.0  1143.0  1053.0   6.7    10.1   12.4
+3          293.0  2597.0  1719.0  11.9    16.6   19.8
+4          279.0  4005.0  2762.0  15.8    22.2   24.6
+5          297.0  4702.0  3670.0  19.2    23.7   26.9
+6          345.0  4847.0  4723.0  21.4    25.3   30.0
+7          444.0  4492.0  5707.0  18.9    27.7   32.1
+8          728.0  3912.0  6697.0  21.7    30.4   36.6
+9         5112.0  1974.0  4667.0  38.6    32.3   40.5
+10       12172.0     2.0     8.0  66.8    50.0   50.0
+decile 10 composition: {'genes': 12172, 'islands': 11, 'shores': 8, 'shelves': 2, 'promoters': 2, 'tss': 1}  genes total 20109
+Print comparison v1_obs_exp_lab_mc.tsv 6 True
+             obs           exp  ratio
+context                              
+genes      10568  10706.424314   0.99
+islands      423    411.110064   1.03
+promoters   1681   3076.856498   0.55
+shelves     6875   5058.786590   1.36
+shores      9753   9795.226838   1.00
+tss          187    438.595695   0.43
+info-only expectation:
+              obs           exp  ratio
+context                              
+genes      10568  10904.966103   0.97
+islands      423    836.939439   0.51
+promoters   1681   2799.629994   0.60
+shelves     6875   6334.919289   1.09
+shores      9753   7926.487399   1.23
+tss          187    684.057776   0.27
+Print comparison v1_obs_exp_lab_mc_infoonly.tsv 6 True
+Print comparison v1_chrY_rows.tsv 64 True
+      context mark     start       end     name             q        cov    n  in_PAR
+0       genes   mc    897787    956785    Kdm5d  8.147242e-01  11.625000    2   False
+1       genes   mc   1010542   1028846  Eif2s3y  9.495134e-01  10.375000    1   False
+2       genes   mc   3771672   3783266   Gm3376  1.579937e-01  12.180556    9   False
+3       genes   mc  78212992  78239188  Gm29564  9.081651e-01  10.250000    1   False
+4       genes   mc  79319564  79345706  Gm20916  6.593928e-01  10.250000    1   False
+5       genes   mc    725127    797408     Zfy1  4.214986e-01  10.500000    2   False
+6       genes   mc   1096860   1245758      Uty  3.956059e-01  14.833333    6   False
+7       genes   mc   1260770   1286628    Ddx3y  8.088436e-01  11.687500    2   False
+8       genes   mc   1298960   1459781    Usp9y  9.725211e-01  10.472222    9   False
+9       genes   mc   2106014   2170408     Zfy2  1.060294e-01  10.187500    4   False
+10      genes   mc   3326749   3345328  Gm21693  3.272626e-01  11.388889    9   False
+11      genes   mc   3367146   3410166  Gm21704  9.066793e-01  13.166667    3   False
+12      genes   mc  70271305  70303342  Gm29644  2.265959e-01  13.000000    1   False
+13      genes  hmc    897787    956785    Kdm5d  7.770207e-01  11.625000    2   False
+14      genes  hmc   1010542   1028846  Eif2s3y  8.241581e-01  10.375000    1   False
+15      genes  hmc   3771672   3783266   Gm3376  9.932090e-01  12.180556    9   False
+16      genes  hmc  78212992  78239188  Gm29564  9.185106e-01  10.250000    1   False
+17      genes  hmc  79319564  79345706  Gm20916  8.255814e-01  10.250000    1   False
+18      genes  hmc    725127    797408     Zfy1  9.364715e-01  10.500000    2   False
+19      genes  hmc   1096860   1245758      Uty  2.724181e-01  14.833333    6   False
+20      genes  hmc   1260770   1286628    Ddx3y  5.171879e-01  11.687500    2   False
+21      genes  hmc   1298960   1459781    Usp9y  4.458700e-01  10.472222    9   False
+22      genes  hmc   2106014   2170408     Zfy2  7.085093e-01  10.187500    4   False
+23      genes  hmc   3326749   3345328  Gm21693  3.837451e-01  11.388889    9   False
+24      genes  hmc   3367146   3410166  Gm21704  8.638563e-01  13.166667    3   False
+25      genes  hmc  70271305  70303342  Gm29644  9.631125e-01  13.000000    1   False
+26     shores   mc  90739077  90741077           6.920459e-01  84.247685   54   False
+27     shores   mc  90744975  90746975           6.657571e-01  24.579545   11   False
+28     shores   mc  90759349  90761349           9.590059e-01  25.791667   24    True
+29     shores   mc  90762300  90763086           1.983703e-01  13.750000    1    True
+30     shores   mc  90761086  90761349           2.764455e-01  16.916667    3    True
+31     shores   mc  90762300  90763086           1.983703e-01  13.750000    1    True
+32     shores   mc  90786243  90787083           2.274274e-01  17.833333    6    True
+33     shores   mc  90786243  90788243           1.823954e-01  17.653846   13    True
+34     shores   mc  90818565  90820565           4.390948e-01  18.000000    1    True
+35     shores  hmc  90739077  90741077           1.655957e-01  84.247685   54   False
+36     shores  hmc  90744975  90746975           9.887221e-01  24.579545   11   False
+37     shores  hmc  90759349  90761349           1.055403e-01  25.791667   24    True
+38     shores  hmc  90762300  90763086           5.335332e-01  13.750000    1    True
+39     shores  hmc  90761086  90761349           4.292720e-01  16.916667    3    True
+40     shores  hmc  90762300  90763086           5.335332e-01  13.750000    1    True
+41     shores  hmc  90786243  90787083           4.617745e-01  17.833333    6    True
+42     shores  hmc  90786243  90788243           2.686624e-01  17.653846   13    True
+43     shores  hmc  90818565  90820565           9.575446e-01  18.000000    1    True
+44    shelves   mc  90737077  90739077           2.208421e-01  66.276786   14   False
+45    shelves   mc  90746975  90748975           1.506157e-01  22.895833    6    True
+46    shelves   mc  90788243  90789083           1.998693e-02  28.750000    5    True
+47    shelves   mc  90788243  90790243           1.998693e-02  28.750000    5    True
+48    shelves   mc  90795819  90797819           8.781618e-01  51.089286    7    True
+49    shelves  hmc  90737077  90739077           8.608128e-01  66.276786   14   False
+50    shelves  hmc  90746975  90748975           7.591762e-01  22.895833    6    True
+51    shelves  hmc  90788243  90789083           4.105576e-01  28.750000    5    True
+52    shelves  hmc  90788243  90790243           4.105576e-01  28.750000    5    True
+53    shelves  hmc  90795819  90797819           8.642949e-01  51.089286    7    True
+54  promoters   mc   2170408   2171408     Zfy2  9.587093e-01  10.875000    1   False
+55  promoters   mc  70273641  70274641  Gm21118  4.586145e-01  13.000000    1   False
+56  promoters  hmc   2170408   2171408     Zfy2  9.988049e-01  10.875000    1   False
+57  promoters  hmc  70273641  70274641  Gm21118  9.946847e-01  13.000000    1   False
+58    islands   mc  90741077  90744975           2.611290e-02  21.119743  214   False
+59    islands   mc  90761349  90762300           9.999995e-01  20.778571   35    True
+60    islands   mc  90825140  90829322           9.999995e-01  20.140086   58    True
+61    islands  hmc  90741077  90744975           3.659557e-03  21.119743  214   False
+62    islands  hmc  90761349  90762300           2.072995e-09  20.778571   35    True
+63    islands  hmc  90825140  90829322           9.999305e-01  20.140086   58    True
+end 2026-12-27T16:39:48.168524 UTC
+v1_info 121952 9
+v1_baseline 121952 9
+verify/code/v2_pca_relabel.py ff36160f3f1bf8575eb499049230406c613575cb2f02e568767cc401bf64b9eb
+<isolated verify/code/v2_pca_relabel.py>:48: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:80: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:85: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:88: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:48: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:48: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:48: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:80: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:85: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:88: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:48: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+<isolated verify/code/v2_pca_relabel.py>:48: RuntimeWarning: Mean of empty slice
+<isolated verify/code/v2_pca_relabel.py>:51: RuntimeWarning: Degrees of freedom <= 0 for slice.
+start 2026-12-27T16:39:48.246514 UTC verification/rna/replay_65m_analysis.py
+Print comparison v2_pca.tsv 6 True
+  mark     subset  n_features    PC1    PC2    PC3  PC1_r_geno  PC1_r_sex  PC1_r_batch  PC2_r_geno  PC2_r_sex  PC2_r_batch  PC3_r_geno  PC3_r_sex  PC3_r_batch  chrX_share_PC2_sqload  chrX_feature_share
+0   mc        all       20969  42.64  11.82  11.20        0.99      -0.02         0.10       -0.04      -0.92         0.34        0.12      -0.15        -0.68                   18.6                 4.1
+1   mc  autosomes       20087  44.06  11.38  10.45        0.99      -0.01         0.09        0.13       0.01        -0.76       -0.00      -0.63         0.44                    NaN                 NaN
+2   mc       chrX         869  61.83  11.64   7.26        0.10      -0.99         0.05       -0.83      -0.07        -0.09        0.36       0.06         0.13                    NaN                 NaN
+3  hmc        all       20930  48.80  11.10   9.02        0.99      -0.00         0.06       -0.00      -0.95         0.12       -0.11      -0.04         0.74                   23.6                 4.1
+4  hmc  autosomes       20068  50.57   9.35   9.18        0.99       0.00         0.06        0.06      -0.51        -0.21       -0.09      -0.37         0.76                    NaN                 NaN
+5  hmc       chrX         853  70.82   8.26   6.38        0.13      -0.99         0.01       -0.82      -0.12        -0.06        0.11      -0.02        -0.49                    NaN                 NaN
+Print comparison v2_relabel35.tsv 216 True
+                    min  max
+region    factor            
+autosomes batch      18   34
+          genotype    1    1
+          sex        18   34
+chrX      batch      18   35
+          genotype    2   31
+          sex         1    1
+region         autosomes                 chrX              
+factor             batch genotype   sex batch genotype  sex
+context   mark                                             
+genes     hmc       24.0      1.0  30.0  33.0     18.0  1.0
+          mc        18.0      1.0  22.0  25.0     18.0  1.0
+islands   hmc       34.0      1.0  24.0  33.0     10.0  1.0
+          mc        23.0      1.0  18.0  28.0     18.0  1.0
+promoters hmc       30.0      1.0  33.0  34.0     21.0  1.0
+          mc        18.0      1.0  31.0  35.0     18.0  1.0
+shelves   hmc       18.0      1.0  34.0  33.0     18.0  1.0
+          mc        18.0      1.0  21.0  31.0     18.0  1.0
+shores    hmc       26.0      1.0  28.0  30.0     18.0  1.0
+          mc        18.0      1.0  20.0  25.0     18.0  1.0
+tss       hmc       20.0      1.0  22.0  33.0     31.0  1.0
+          mc        33.0      1.0  25.0  26.0     20.0  1.0
+genes mc rms contrast (pp): {'autosomes:genotype': np.float64(3.0), 'autosomes:sex': np.float64(1.26), 'autosomes:batch': np.float64(1.3), 'chrX:genotype': np.float64(2.49), 'chrX:sex': np.float64(9.91), 'chrX:batch': np.float64(2.15)} median null rms {'autosomes': np.float64(1.52), 'chrX': np.float64(3.9)}
+end 2026-12-27T16:39:50.647058 UTC
+verify/code/v3_orthogonal.py 3daca35288ec0cada063946f6bfc11f527f2a0418104462f4fe1fb3ad499f7bc
+start 2026-12-27T16:39:50.648349 UTC verification/rna/replay_65m_analysis.py
+Print comparison v3_orthogonal.tsv 72 True
+      context mark     region      n stat       G       S       B  null_min  null_max  S_rank_among_S_and_4_interactions  B_rank_among_B_and_4_interactions  S_rank_among_18_genotype_orthogonal_splits
+0       genes   mc  autosomes  20109  rms   3.003   1.262   1.305     1.211     1.252                                  1                                  1                                         5.0
+1       genes   mc  autosomes  20109  ge2  38.102   7.623   8.131     7.032     7.633                                  2                                  1                                         NaN
+2       genes   mc  autosomes  20109  ge5   8.374   0.830   0.835     0.701     0.796                                  1                                  1                                         NaN
+3       genes   mc       chrX    869  rms   2.489   9.906   2.155     1.905     2.339                                  1                                  2                                         1.0
+4       genes   mc       chrX    869  ge2  28.884  78.021  17.722    15.420    20.598                                  1                                  3                                         NaN
+5       genes   mc       chrX    869  ge5   5.063  45.109   3.682     2.877     3.913                                  1                                  2                                         NaN
+6       genes  hmc  autosomes  20109  rms   1.972   0.679   0.710     0.663     0.739                                  4                                  2                                        13.0
+7       genes  hmc  autosomes  20109  ge2  28.803   1.741   1.676     1.596     1.850                                  2                                  2                                         NaN
+8       genes  hmc  autosomes  20109  ge5   1.726   0.149   0.194     0.149     0.204                                  3                                  2                                         NaN
+9       genes  hmc       chrX    869  rms   1.629   6.236   0.975     0.922     1.066                                  1                                  4                                         1.0
+10      genes  hmc       chrX    869  ge2  17.606  63.636   4.373     4.028     5.754                                  1                                  2                                         NaN
+11      genes  hmc       chrX    869  ge5   0.806  37.054   0.460     0.460     0.690                                  1                                  4                                         NaN
+12     shores   mc  autosomes  30696  rms   4.672   2.171   2.196     2.120     2.149                                  1                                  1                                         3.0
+13     shores   mc  autosomes  30696  ge2  57.418  31.200  31.336    29.945    30.535                                  1                                  1                                         NaN
+14     shores   mc  autosomes  30696  ge5  21.918   2.938   3.105     2.704     2.818                                  1                                  1                                         NaN
+15     shores   mc       chrX    884  rms   4.232  20.196   3.165     2.842     3.232                                  1                                  2                                         1.0
+16     shores   mc       chrX    884  ge2  54.638  91.063  48.416    43.552    47.059                                  1                                  1                                         NaN
+17     shores   mc       chrX    884  ge5  17.760  77.941   9.615     7.127     9.389                                  1                                  1                                         NaN
+18     shores  hmc  autosomes  30696  rms   2.606   1.458   1.469     1.444     1.484                                  3                                  3                                        11.0
+19     shores  hmc  autosomes  30696  ge2  33.747  14.282  14.533    13.872    14.461                                  2                                  1                                         NaN
+20     shores  hmc  autosomes  30696  ge5   6.213   0.700   0.687     0.616     0.726                                  2                                  3                                         NaN
+21     shores  hmc       chrX    884  rms   2.607   8.053   1.962     1.870     2.151                                  1                                  3                                         1.0
+22     shores  hmc       chrX    884  ge2  30.769  78.620  22.059    18.778    24.774                                  1                                  3                                         NaN
+23     shores  hmc       chrX    884  ge5   6.222  54.864   2.489     1.810     2.941                                  1                                  4                                         NaN
+24    shelves   mc  autosomes  27787  rms   4.813   2.173   2.190     2.145     2.176                                  2                                  1                                         4.0
+25    shelves   mc  autosomes  27787  ge2  54.551  29.946  29.928    28.978    29.859                                  1                                  1                                         NaN
+26    shelves   mc  autosomes  27787  ge5  21.139   2.947   3.023     2.721     2.904                                  1                                  1                                         NaN
+27    shelves   mc       chrX    838  rms   4.003  10.998   2.873     2.756     3.033                                  1                                  3                                         1.0
+28    shelves   mc       chrX    838  ge2  55.370  83.532  42.363    41.408    44.511                                  1                                  3                                         NaN
+29    shelves   mc       chrX    838  ge5  16.468  58.831   8.353     6.563     8.950                                  1                                  3                                         NaN
+30    shelves  hmc  autosomes  27787  rms   3.192   1.591   1.641     1.588     1.637                                  4                                  1                                        17.0
+31    shelves  hmc  autosomes  27787  ge2  39.907  16.371  16.886    16.184    16.756                                  4                                  1                                         NaN
+32    shelves  hmc  autosomes  27787  ge5  11.066   1.065   1.137     1.022     1.216                                  4                                  3                                         NaN
+33    shelves  hmc       chrX    838  rms   2.722   8.650   1.935     1.948     2.036                                  1                                  5                                         1.0
+34    shelves  hmc       chrX    838  ge2  38.425  76.134  24.582    23.031    24.582                                  1                                  1                                         NaN
+35    shelves  hmc       chrX    838  ge5   7.876  47.017   2.267     1.671     2.864                                  1                                  4                                         NaN
+36  promoters   mc  autosomes  19603  rms   4.082   2.834   2.904     2.828     2.844                                  4                                  1                                        14.0
+37  promoters   mc  autosomes  19603  ge2  48.523  37.244  38.050    36.719    37.214                                  1                                  1                                         NaN
+38  promoters   mc  autosomes  19603  ge5  17.222   7.820   8.483     7.688     7.846                                  2                                  1                                         NaN
+39  promoters   mc       chrX    799  rms   4.393  20.561   3.885     3.923     4.089                                  1                                  5                                         1.0
+40  promoters   mc       chrX    799  ge2  57.322  87.109  56.320    52.441    54.944                                  1                                  1                                         NaN
+41  promoters   mc       chrX    799  ge5  22.153  71.089  15.519    15.770    18.773                                  1                                  5                                         NaN
+42  promoters  hmc  autosomes  19603  rms   2.550   1.813   1.830     1.827     1.864                                  5                                  4                                        16.0
+43  promoters  hmc  autosomes  19603  ge2  28.394  20.191  20.079    19.574    20.206                                  2                                  2                                         NaN
+44  promoters  hmc  autosomes  19603  ge5   5.933   2.102   2.163     2.132     2.321                                  5                                  4                                         NaN
+45  promoters  hmc       chrX    799  rms   2.491   6.575   2.264     2.251     2.559                                  1                                  4                                         1.0
+46  promoters  hmc       chrX    799  ge2  29.787  55.194  23.655    24.781    25.907                                  1                                  5                                         NaN
+47  promoters  hmc       chrX    799  ge5   7.009  31.039   5.257     4.756     5.507                                  1                                  2                                         NaN
+48    islands   mc  autosomes   8724  rms   3.386   2.002   1.910     1.837     1.908                                  1                                  1                                         1.0
+49    islands   mc  autosomes   8724  ge2  15.463  12.804  12.483    11.600    11.852                                  1                                  1                                         NaN
+50    islands   mc  autosomes   8724  ge5   6.889   3.553   3.244     2.889     3.129                                  1                                  1                                         NaN
+51    islands   mc       chrX    183  rms   4.842  37.797   4.014     3.496     4.417                                  1                                  2                                         1.0
+52    islands   mc       chrX    183  ge2  49.180  91.257  57.923    42.623    56.284                                  1                                  1                                         NaN
+53    islands   mc       chrX    183  ge5  20.219  80.874  18.033    14.754    19.126                                  1                                  2                                         NaN
+54    islands  hmc  autosomes   8724  rms   1.760   1.232   1.174     1.181     1.265                                  3                                  5                                         7.0
+55    islands  hmc  autosomes   8724  ge2  10.282   6.419   6.304     6.442     6.866                                  5                                  5                                         NaN
+56    islands  hmc  autosomes   8724  ge5   2.866   1.192   1.032     0.951     1.215                                  2                                  4                                         NaN
+57    islands  hmc       chrX    183  rms   2.387   5.093   0.849     0.845     2.104                                  1                                  4                                         1.0
+58    islands  hmc       chrX    183  ge2  11.475  13.115   2.732     3.825     8.197                                  1                                  5                                         NaN
+59    islands  hmc       chrX    183  ge5   2.186   4.372   1.093     0.546     1.639                                  1                                  2                                         NaN
+60        tss   mc  autosomes  13581  rms   4.487   3.632   3.596     3.594     3.703                                  3                                  4                                         8.0
+61        tss   mc  autosomes  13581  ge2  37.420  33.827  34.040    33.260    33.863                                  2                                  1                                         NaN
+62        tss   mc  autosomes  13581  ge5  17.105  13.232  13.217    12.709    13.379                                  2                                  2                                         NaN
+63        tss   mc       chrX    572  rms   5.187  24.794   5.023     4.734     5.137                                  1                                  3                                         1.0
+64        tss   mc       chrX    572  ge2  60.140  84.441  63.462    56.993    60.839                                  1                                  1                                         NaN
+65        tss   mc       chrX    572  ge5  24.301  69.056  28.497    23.077    26.573                                  1                                  1                                         NaN
+66        tss  hmc  autosomes  13581  rms   2.727   2.309   2.333     2.254     2.293                                  1                                  1                                         5.0
+67        tss  hmc  autosomes  13581  ge2  23.356  20.462  20.580    20.116    20.588                                  3                                  2                                         NaN
+68        tss  hmc  autosomes  13581  ge5   6.848   4.808   4.963     4.528     4.749                                  1                                  1                                         NaN
+69        tss  hmc       chrX    572  rms   2.619   4.365   2.587     2.635     2.818                                  1                                  5                                         1.0
+70        tss  hmc       chrX    572  ge2  20.455  32.517  21.503    19.056    22.727                                  1                                  2                                         NaN
+71        tss  hmc       chrX    572  ge5   6.119  13.811   6.294     4.895     6.993                                  1                                  3                                         NaN
+autosomal S rank among S+4 interactions (rms): {1: 4, 2: 1, 3: 3, 4: 3, 5: 1}
+autosomal S rank among 18 genotype-orthogonal splits (rms): [5.0, 13.0, 3.0, 11.0, 4.0, 17.0, 14.0, 16.0, 1.0, 7.0, 8.0, 5.0]
+end 2026-12-27T16:39:52.048536 UTC
+verify/code/v9_cre_block.py 9c5c326f3975cf73857372b9ed51fce3928b213d9e693c9d702da11274c10f77
+start 2026-12-27T16:39:52.049177 UTC
+     context  n_block  pct_block  pct_elsewhere
+0      genes       53       79.2           52.5
+1     shores       86       54.7           30.7
+2    shelves       86       46.5           24.3
+3  promoters       51       23.5            8.5
+Print comparison v9_cre_block_lab.tsv 4 True
+end 2026-12-27T16:39:52.295505 UTC
+code/figure.py d58c50650d7a3541ada870a5f56fd8d3236547bdad5dfae19676361b35464239
+saved
+Stored unrounded intermediates for all ten GLMs and both PCA orders /data2/codex/research/R/verification/rna/iterations/65_context/analysis
+Sun Dec 27 16:39:58 UTC 2026

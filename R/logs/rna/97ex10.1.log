@@ -1,0 +1,81 @@
+Tue Dec 29 03:16:42 UTC 2026
+ Rscript 97_explanations/section_97ex10_acquisition_fraction.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+, , tier = high
+
+         paired
+long_body FALSE  TRUE
+    FALSE    67    22
+    TRUE    258   237
+
+, , tier = low
+
+         paired
+long_body FALSE  TRUE
+    FALSE   105    14
+    TRUE    334   131
+
+, , tier = middle
+
+         paired
+long_body FALSE  TRUE
+    FALSE   273    74
+    TRUE    845   562
+
+, , tier = NA
+
+         paired
+long_body FALSE  TRUE
+    FALSE 15889   978
+    TRUE    471   333
+
+# A tibble: 6 × 8
+  chrom    start     n    ac20 tier  local    H8   H12
+  <chr>    <int> <int>   <dbl> <chr> <chr> <dbl> <dbl>
+1 chr9  34900000    40  0.631  high  high   40.7  38.6
+2 chr9  34905000    44  0.115  high  high   31.5  28.8
+3 chr9  34490000    33 -0.0807 high  high   19.7  23.9
+4 chr9  34960000    71 -0.133  high  high   40.3  37.0
+5 chr9  34885000    48 -0.282  high  high   39.4  33.2
+6 chr9  34955000    41 -0.486  high  high   31.7  30.1
+between_high  between_low   local_high    local_low 
+       13409        12845         2441         2441 
+                 sample_id stage condition         H
+H0  evoC-Bap1-P12-ctrl-F-1   P12   control  8.235389
+H1  evoC-Bap1-P12-ctrl-F-2   P12   control  8.256151
+H2  evoC-Bap1-P12-ctrl-M-1   P12   control  8.180754
+H3  evoC-Bap1-P12-ctrl-M-2   P12   control  8.170555
+H4   evoC-Bap1-P12-mut-F-1   P12    mutant  7.774061
+H5   evoC-Bap1-P12-mut-F-2   P12    mutant  8.274118
+H6   evoC-Bap1-P12-mut-M-1   P12    mutant  8.455915
+H7   evoC-Bap1-P12-mut-M-2   P12    mutant  8.371328
+H8        evoC-Bap1-ctrl-F adult   control 25.272184
+H9     evoC-Bap1-ctrl-F-B2 adult   control 24.800306
+H10       evoC-Bap1-ctrl-M adult   control 25.004809
+H11    evoC-Bap1-ctrl-M-B2 adult   control 24.570293
+H12        evoC-Bap1-mut-F adult    mutant 22.514808
+H13     evoC-Bap1-mut-F-B2 adult    mutant 22.556022
+H14        evoC-Bap1-mut-M adult    mutant 22.732935
+H15     evoC-Bap1-mut-M-B2 adult    mutant 22.718743
+# A tibble: 2 × 4
+  condition   P12 adult increase
+  <chr>     <dbl> <dbl>    <dbl>
+1 control    8.21  24.9     16.7
+2 mutant     8.22  22.6     14.4
+   control   mutant pct_of_control adult_level_ratio
+1 16.70119 14.41177       86.29191          90.84264
+         label stage          M          H          T          S          F
+1 between_high adult  3.6515089 -2.2812710  1.3725228  1.3702380 -3.8157064
+2  between_low adult -0.9296741  0.4034172 -0.5290003 -0.5262569  0.5947934
+3   local_high adult  5.4044197 -0.8658167  4.5467586  4.5386031 -4.4654794
+4    local_low adult  2.0750539 -2.6580198 -0.5856850 -0.5829659 -3.0147541
+5  between_gap adult  4.5811830 -2.6846882  1.9015231  1.8964948 -4.4104997
+6    local_gap adult  3.3293658  1.7922032  5.1324436  5.1215690 -1.4507253
+       label      amount composition          H
+1 local_high  2.04340417  -2.9092208 -0.8658167
+2  local_low -0.07183338  -2.5861865 -2.6580198
+3  local_gap  2.11523755  -0.3230344  1.7922032
+Saved age and activity comparisons in 97_explanations/tables 
+Tue Dec 29 03:16:45 UTC 2026

@@ -1,0 +1,76 @@
+Sun Dec 27 09:17:45 UTC 2026
+BAP1_WORKERS=3 Rscript 67_snp_blocks/section_67k5_rna_bounds.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+RNAseqLateMut1 used 282438 alignments at 55 positions
+RNAseqLateMut2 used 472061 alignments at 95 positions
+RNAseqLateMut3 used 437836 alignments at 111 positions
+RNAseqLateMut4 used 264101 alignments at 74 positions
+RNAseqLateMut5 used 290322 alignments at 68 positions
+RNAseqLateMut7 used 309572 alignments at 74 positions
+RNAseqLateMut6 used 344396 alignments at 94 positions
+             lib rna_ref rna_alt
+1 RNAseqLateMut1     121     104
+2 RNAseqLateMut2     204     160
+3 RNAseqLateMut3     245     138
+4 RNAseqLateMut4     166     103
+5 RNAseqLateMut5     140     130
+6 RNAseqLateMut6     153     155
+7 RNAseqLateMut7     133     125
+  start_mb end_mb     pos0 ref alt dna_ref dna_alt dna_alt_frac rna_ref rna_alt
+1       49     69 49015364   C   T       8       4    0.3333333       1       0
+2       49     69 49015626   C   T       7       3    0.3000000       0       0
+3       49     69 49060755   T   C       3       7    0.7000000       0       0
+4       49     69 49383298   G   A       5       8    0.6153846       1       0
+5       49     69 49673777   G   C       0      11    1.0000000       1       0
+6       49     69 49675005   A   G       3      12    0.8000000       0       0
+  rna_reads
+1         1
+2         0
+3         0
+4         1
+5         1
+6         0
+, , can_reach_20 = FALSE
+
+        repaired
+start_mb FALSE TRUE
+      44   121  121
+      49    85   85
+
+, , can_reach_20 = TRUE
+
+        repaired
+start_mb FALSE TRUE
+      44    21   21
+      49    13   13
+
+       start_mb end_mb repaired               gene_id   gene_symbol    start
+250182       49     69     TRUE  ENSMUSG00000054408.9         Spcs3 54520432
+250192       49     69     TRUE  ENSMUSG00000031519.3          Asb5 54529579
+250222       49     69     TRUE ENSMUSG00000039375.16         Wdr17 54629054
+250252       49     69     TRUE  ENSMUSG00000031517.8         Gpm6a 54954842
+250602       49     69     TRUE  ENSMUSG00000031610.3         Scrg1 57455922
+250652       49     69     TRUE ENSMUSG00000031608.13        Galnt7 57523827
+250732       49     69     TRUE  ENSMUSG00000110419.1 RP23-383A10.9 57651756
+250772       49     69     TRUE  ENSMUSG00000096914.3       Galntl6 57774051
+251112       49     69     TRUE  ENSMUSG00000031642.9        Sh3rf1 61223871
+251432       49     69     TRUE  ENSMUSG00000053626.5          Tll1 64014930
+251472       49     69     TRUE  ENSMUSG00000037852.8           Cpe 64592541
+251952       49     69     TRUE ENSMUSG00000030465.18          Psd3 67689081
+252062       49     69     TRUE ENSMUSG00000031864.15        Ints10 68793928
+            end alleles positions with_rna upper_reads can_reach_20
+250182 54529998       4         4        4          79         TRUE
+250192 54587842       3         3        2          23         TRUE
+250222 54887184       8         8        8          41         TRUE
+250252 55060871       1         1        1          39         TRUE
+250602 57477585       4         4        4          30         TRUE
+250652 57653032       2         2        2          42         TRUE
+250732 57663430       2         2        2          42         TRUE
+250772 58912640      20        20       17          22         TRUE
+251112 61396071      13        13        8          29         TRUE
+251432 64206271      14        14       14         245         TRUE
+251472 64693054      12        12       12         666         TRUE
+251952 68062286      10        10        9         265         TRUE
+252062 68829410       6         6        6         189         TRUE
+A sufficient upper bound does not establish membership. Saved bounds in 67_snp_blocks/tables 
+Sun Dec 27 09:17:56 UTC 2026

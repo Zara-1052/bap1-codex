@@ -1,0 +1,123 @@
+Sat Dec 26 11:18:50 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38g2_ranking.R
+70946eb8830fd2117acf46ce79facfa8416e64484f60f111c1d54aeb88beb784  38_gene_contacts/section_38g2_ranking.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   gene_high gene_low genes  bins tail_bins
+      <lgcl>   <lgcl> <int> <int>     <int>
+1:     FALSE    FALSE  1754 36313      6575
+2:      TRUE    FALSE   584 13409      2441
+3:     FALSE     TRUE   584 12845      2326
+     high    low  bins genes
+   <lgcl> <lgcl> <int> <int>
+1:  FALSE  FALSE 39883  2922
+2:   TRUE  FALSE 11342  2922
+3:  FALSE   TRUE 11342  2922
+    chrom    start  gene     score gene_index     n gene_score gene_rank
+   <char>    <int> <int>     <num>      <int> <int>      <num>     <int>
+1:   chr9 34725000 10588 -3.072544       1576   109  -2.404339      2756
+2:   chr9 34775000 10588 -3.086275       1576   109  -2.404339      2756
+3:   chr9 34860000 10588 -1.785190       1576   109  -2.404339      2756
+4:   chr9 34965000 10588 -1.778983       1576   109  -2.404339      2756
+   gene_high gene_low from_top from_bottom   high    low boundary
+      <lgcl>   <lgcl>    <int>       <int> <lgcl> <lgcl>   <lgcl>
+1:      TRUE    FALSE       88          22  FALSE  FALSE     TRUE
+2:      TRUE    FALSE       89          21  FALSE   TRUE     TRUE
+3:      TRUE    FALSE       22          88  FALSE  FALSE     TRUE
+4:      TRUE    FALSE       21          89   TRUE  FALSE     TRUE
+     high    low positions      between        within
+   <lgcl> <lgcl>     <int>        <num>         <num>
+1:   TRUE  FALSE        21 0.0003298982  0.0003422313
+2:  FALSE  FALSE        67 0.0010525324  0.0000000000
+3:  FALSE   TRUE        21 0.0003298982 -0.0003422313
+$within
+         high           low      contrast         slope 
+ 1.000000e+00  1.000000e+00  0.000000e+00 -4.322669e-17 
+
+$between
+        high          low     contrast        slope 
+1.000000e+00 1.000000e+00 4.258882e-18 1.230749e-15 
+
+$within_minus_between
+     contrast         slope 
+-4.270740e-18 -1.273516e-15 
+
+ac20 0 positions across a boundary tie in 0 genes
+ac14 0 positions across a boundary tie in 0 genes
+ac10 2 positions across a boundary tie in 1 genes
+P21ratio 0 positions across a boundary tie in 0 genes
+P21_IP 4 positions across a boundary tie in 2 genes
+P21_input 0 positions across a boundary tie in 0 genes
+P7ratio 0 positions across a boundary tie in 0 genes
+P7_input 0 positions across a boundary tie in 0 genes
+c_adult_ac 71 positions across a boundary tie in 17 genes
+   reference  chrom     start  gene     score gene_index     n gene_score
+      <char> <char>     <int> <int>     <num>      <int> <int>      <num>
+1:      ac10  chr10 127395000 12082 -3.411538       1819    20  -3.180581
+2:      ac10  chr10 127435000 12082 -3.411538       1819    20  -3.180581
+3:    P21_IP   chr4 142805000  5102 -3.942527        865    72  -3.604229
+4:    P21_IP   chr4 143000000  5102 -3.942527        865    72  -3.604229
+5:    P21_IP   chr5   4815000  5830 -3.765959       1014   116  -3.520068
+6:    P21_IP   chr5   4980000  5830 -3.765959       1014   116  -3.520068
+   gene_rank gene_high gene_low from_top from_bottom   high    low input_order
+       <int>    <lgcl>   <lgcl>    <int>       <int> <lgcl> <lgcl>       <int>
+1:      2064     FALSE    FALSE       16           4  FALSE   TRUE       40386
+2:      2064     FALSE    FALSE       17           5  FALSE  FALSE       40394
+3:       617     FALSE    FALSE       58          14  FALSE   TRUE       18257
+4:       617     FALSE    FALSE       59          15  FALSE  FALSE       18293
+5:      1119     FALSE    FALSE       93          23  FALSE   TRUE       18799
+6:      1119     FALSE    FALSE       94          24  FALSE  FALSE       18829
+   tied_high tied_low
+      <lgcl>   <lgcl>
+1:     FALSE     TRUE
+2:     FALSE     TRUE
+3:     FALSE     TRUE
+4:     FALSE     TRUE
+5:     FALSE     TRUE
+6:     FALSE     TRUE
+Saved all weights and individual ranking decisions in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38g2_ranking.R"
+	User time (seconds): 5.02
+	System time (seconds): 0.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 308764
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 86414
+	Voluntary context switches: 55
+	Involuntary context switches: 20
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 22128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:18:55 UTC 2026

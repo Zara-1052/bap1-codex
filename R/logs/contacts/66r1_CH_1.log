@@ -1,0 +1,141 @@
+Sat Dec 26 16:44:14 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66r1_reference_CH.R
+c45afb99c56c0354671f24c3dc5db50736d0fe0da9e9cbda5956e992c4209320  66_noncg/section_66r1_reference_CH.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+         peak_group      N
+             <char>  <int>
+1: Non-CG Candidate   2726
+2:    CG-Concordant   4960
+3:       MeCP2 Down   1200
+4:  Not Significant 193764
+ecker_ch /data2/codex/repos/sdsc/bigwigs/noncg/250314_ecker_CH.bw 
+      label                                                     path      bytes
+     <char>                                                   <char>      <num>
+1: ecker_ch /data2/codex/repos/sdsc/bigwigs/noncg/250314_ecker_CH.bw 6522829484
+                                                             sha256 missing
+                                                             <char>   <int>
+1: f876080c0c57a30f7a678571156d5ebd81c51cd4f90eafd0518cbf008e5759f0      76
+   positive
+      <int>
+1:   202559
+ecker_cg /data2/codex/repos/sdsc/bigwigs/noncg/250314_ecker_CG.bw 
+      label                                                     path     bytes
+     <char>                                                   <char>     <num>
+1: ecker_cg /data2/codex/repos/sdsc/bigwigs/noncg/250314_ecker_CG.bw 883252054
+                                                             sha256 missing
+                                                             <char>   <int>
+1: 884f2a3104cb16a18797c2c1f4498093254516d3f2b77ee90d8975fa8417061a      76
+   positive
+      <int>
+1:   195885
+evoc_chg_ctrl /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHG_mc_ctrl.bw 
+           label
+          <char>
+1: evoc_chg_ctrl
+                                                                path  bytes
+                                                              <char>  <num>
+1: /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHG_mc_ctrl.bw 378297
+                                                             sha256 missing
+                                                             <char>   <int>
+1: 835c007c2da9b5faa3e9667754bd6ac739b13a1d227fcafa9cf7154e61c4a55a      76
+   positive
+      <int>
+1:      494
+evoc_chg_mut /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHG_mc_mut.bw 
+          label
+         <char>
+1: evoc_chg_mut
+                                                               path  bytes
+                                                             <char>  <num>
+1: /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHG_mc_mut.bw 402173
+                                                             sha256 missing
+                                                             <char>   <int>
+1: 62d5a8b1f05316cf73ec2f1f5e442c6abc04050c30241a4084614ec9530d9c98      76
+   positive
+      <int>
+1:      526
+evoc_chh_ctrl /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHH_mc_ctrl.bw 
+           label
+          <char>
+1: evoc_chh_ctrl
+                                                                path   bytes
+                                                              <char>   <num>
+1: /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHH_mc_ctrl.bw 1119154
+                                                             sha256 missing
+                                                             <char>   <int>
+1: fba1c54473493b54d37f94792a9befd78ca1c77bca162b0fdf0a6d614304ccda      76
+   positive
+      <int>
+1:     1164
+evoc_chh_mut /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHH_mc_mut.bw 
+          label
+         <char>
+1: evoc_chh_mut
+                                                               path   bytes
+                                                             <char>   <num>
+1: /data2/codex/repos/sdsc/bigwigs/methylation/merged/CHH_mc_mut.bw 1198519
+                                                             sha256 missing
+                                                             <char>   <int>
+1: aff9cc6f7b98d9dcc6f7d1a31ceac3e1f7c97f9b65e7174a90c5668e6332f650      76
+   positive
+      <int>
+1:     1187
+      chr    start      end     Fold residual    ecker_ch    ecker_cg
+   <char>    <int>    <int>    <num>    <num>       <num>       <num>
+1:  chr12 39319033 39319433 4.920692 4.875610 0.013222083 0.000000000
+2:  chr16 49982211 49982611 3.766153 3.627571 0.008736836 0.016141287
+3:  chr12 39336007 39336407 4.759196 4.715576 0.011305374 0.009817984
+   evoc_chg_mean evoc_chh_mean
+           <num>         <num>
+1:             0             0
+2:             0             0
+3:             0             0
+Saved 202650 independent assay profiles in 66_noncg/tables/legacy58 
+	Command being timed: "Rscript 66_noncg/section_66r1_reference_CH.R"
+	User time (seconds): 445.32
+	System time (seconds): 11.15
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:53.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1246680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 431177
+	Voluntary context switches: 28912
+	Involuntary context switches: 697
+	Swaps: 0
+	File system inputs: 14471080
+	File system outputs: 39000
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:52:08 UTC 2026

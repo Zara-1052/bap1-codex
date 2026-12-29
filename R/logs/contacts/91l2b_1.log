@@ -1,0 +1,98 @@
+Tue Dec 29 04:39:51 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs;  Rscript 91_alignment/section_91l2b_short_fragments.R
+8f15821883f6c3951b0db6369c42fa14d7078f37db8e8c952e029adb46cf470b  91_alignment/section_91l2b_short_fragments.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    span     n   used
+   <int> <int> <lgcl>
+1:   118 49611   TRUE
+2:   119 49946   TRUE
+3:   120 50330  FALSE
+4:   121 50617  FALSE
+5:   122 50637  FALSE
+2030853 of 8022909 fragments below 120 bp
+      ch    left  span quality
+   <int>   <int> <int>   <int>
+1:     1 3006831    80      40
+2:     1 3028836   115      42
+3:     1 3029974   109      42
+4:     1 3051253    94      42
+5:     1 3060305   111      42
+6:     1 3061446    70      42
+macs2 2.2.9.1
+                                                                                         file
+                                                                                       <char>
+1: 250917_index_1_Bap1_Math1_adult_ctrl1_GST-MeCP2_S1_L005_aligned_reads_peaks_subtracted.bed
+2:  250917_index_2_Bap1_Math1_adult_mut1_GST-MeCP2_S2_L005_aligned_reads_peaks_subtracted.bed
+   columns peaks primary minimum      weak
+     <int> <int>   <int>   <num>     <num>
+1:       9 56636   56493 1.01093 0.6685854
+2:       9 62422   62281 1.00728 0.5701035
+2026-12-29 04:39:59 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/Rtmpw5L35P/short.bedpe -f BEDPE -g mm -q 0.01 --keep-dup all -n MeCP2adult_S1ctrl1_short_macs2 --outdir /data2/bap1-r/work/contacts/sweep/Rtmpw5L35P 
+                              tag   mode format fragments     d lambda_bg
+                           <char> <char> <char>     <num> <int>     <num>
+1: MeCP2adult_S1ctrl1_short_macs2  macs2  BEDPE   2030853    93 0.1009996
+   all_lines peaks     bp min_p below3 from3 from3_5 weak_q
+       <int> <int>  <int> <int>  <int> <int>   <int>  <int>
+1:      1763  1763 313780     4      0     0       0      0
+2026-12-29 04:40:12 /home/ubuntu/miniconda3/envs/cleave/bin/macs2 callpeak -t /data2/bap1-r/work/contacts/sweep/Rtmpw5L35P/short.bedpe -f BEDPE -g mm -q 0.1 --keep-dup all -n MeCP2adult_S1ctrl1_short_macs2q0.1 --outdir /data2/bap1-r/work/contacts/sweep/Rtmpw5L35P 
+                                  tag      mode format fragments     d
+                               <char>    <char> <char>     <num> <int>
+1: MeCP2adult_S1ctrl1_short_macs2q0.1 macs2q0.1  BEDPE   2030853    93
+   lambda_bg all_lines peaks      bp min_p below3 from3 from3_5 weak_q
+       <num>     <int> <int>   <int> <int>  <int> <int>   <int>  <int>
+1: 0.1009996     10911 10911 1353548     3      0  6400       0      0
+              library      mode     q limit_excluded_bp available retained
+               <char>    <char> <num>             <int>     <int>    <int>
+1: MeCP2adult_S1ctrl1     macs2  0.01               120   8022909  2030853
+2: MeCP2adult_S1ctrl1 macs2q0.1  0.10               120   8022909  2030853
+   short_peaks short_primary full_peaks lab_broad lab_primary
+         <int>         <int>      <int>     <int>       <int>
+1:        1763          1763      15438     56636       56493
+2:       10911         10911      48108     56636       56493
+Saved full and restricted counts under 91_alignment/tables/short 
+	Command being timed: "Rscript 91_alignment/section_91l2b_short_fragments.R"
+	User time (seconds): 30.32
+	System time (seconds): 2.72
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:33.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1027888
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 105
+	Minor (reclaiming a frame) page faults: 1098202
+	Voluntary context switches: 2600
+	Involuntary context switches: 97
+	Swaps: 0
+	File system inputs: 129096
+	File system outputs: 738936
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 04:40:25 UTC 2026

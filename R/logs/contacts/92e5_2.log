@@ -1,0 +1,85 @@
+Mon Dec 28 22:58:49 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92e5_library_complexity.R
+07366feec7234cbf1b23cc45a14bd2e0759cece20a61b77c2ca0a5241848551e  92_provenance/section_92e5_library_complexity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <mark>
+      mark opus_vs_forward forward_vs_full
+    <char>           <num>           <num>
+1:  ac_P12    0.0016138643     0.002914216
+2: me3_P12    0.0019933299     0.007964560
+3:  ring1b    0.0009826029     0.012286202
+4:  ub_P12    0.0005380916     0.002400506
+                                       measure   bases      Mb
+                                        <char>   <int>   <num>
+1:              cre_Atoh1_locus_bp_quiet_inter    6300 0.00630
+2:  cre_Math1cre_insertion_site_bp_quiet_inter  125200 0.12520
+3: cre_Math1cre_haplotype_block_bp_quiet_inter 4213200 4.21320
+4:              cre_Atoh1_locus_bp_quiet_genic    2150 0.00215
+5: cre_Math1cre_haplotype_block_bp_quiet_genic 3106200 3.10620
+6:               cre_Atoh1_locus_bp_unreadable    1550 0.00155
+7:   cre_Math1cre_insertion_site_bp_unreadable   49800 0.04980
+8:  cre_Math1cre_haplotype_block_bp_unreadable 5680600 5.68060
+Key: <unit>
+           unit      ctrl       mut        gap me3_only_minus_quiet
+         <char>     <num>     <num>      <num>                <num>
+1: 260430_pair5 0.4527465 0.3889810 -0.2190038           -0.4772688
+2: 260810_pair1 0.5724169 0.2210532 -1.3726728            0.1926821
+3: 260810_pair2 0.3330662 0.2748027 -0.2774125           -0.4346298
+4: 260810_pair3 0.1791661 0.4074384  1.1852846           -1.2680354
+   active_minus_quiet
+                <num>
+1:         -0.4925949
+2:         -0.0233498
+3:         -0.2262825
+4:         -0.9508589
+   contrast     n  intercept      slope          r    df
+     <char> <int>      <num>      <num>      <num> <int>
+1: me3_only     4 -0.5943962 -0.5708256 -0.9999603     2
+2:   active     4 -0.4862031 -0.3681260 -0.9629181     2
+Saved library complexity checks in 92_provenance/tables/compartment 
+	Command being timed: "Rscript 92_provenance/section_92e5_library_complexity.R"
+	User time (seconds): 0.26
+	System time (seconds): 0.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24900
+	Voluntary context switches: 28
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:58:50 UTC 2026

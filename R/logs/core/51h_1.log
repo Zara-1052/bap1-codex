@@ -1,0 +1,71 @@
+Sat Dec 26 15:39:55 UTC 2026
+Rscript 51_dyads/section_51h_rank_effects.R
+5ca8d04615fd99ade68d65210c876da9cd94f6c4d90799500b98623d4df198b1  51_dyads/section_51h_rank_effects.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       panel window train_batch     n    train        M            H
+1  atac_loss   core           1  2538 19.06925 3.697203  2.504107135
+2  atac_loss   core           2  2538 17.76852 3.774142  2.752865561
+3  atac_loss  flank           1  3780 30.15186 5.856384  0.098281946
+4  atac_loss  flank           2  3780 28.10804 6.188724  0.254243443
+5      genes   body           1 17635 24.45542 2.131927 -0.387426502
+6      genes   body           2 17635 23.09127 2.229466 -0.363139505
+7       grid   body           1 87779 23.87676 1.842693 -0.348930574
+8       grid   body           2 87779 22.48250 1.951901 -0.341730891
+9    ub_gain   core           1  9545 17.10481 1.924868  0.535145067
+10   ub_gain   core           2  9545 15.93766 2.059689  0.765427704
+11   ub_gain  flank           1 15557 25.24255 4.532681  0.009009625
+12   ub_gain  flank           2 15557 23.64583 4.791935  0.058306115
+          H_lo       H_hi   within_H tied
+1   2.04304427  2.9651700  -1.567985   81
+2   2.22391564  3.2818155  -1.512613   68
+3  -0.12178902  0.3183529 -17.232606    0
+4  -0.05884700  0.5673339 -15.211037    0
+5  -0.42886274 -0.3459903 -10.463569   13
+6  -0.41572570 -0.3105533  -9.648303   19
+7  -0.36818627 -0.3296749  -9.880618    0
+8  -0.35929002 -0.3241718  -9.060773    0
+9   0.30687650  0.7634136  -6.670245  902
+10  0.53296408  0.9978913  -5.866847  899
+11 -0.11199183  0.1300111 -13.762842    0
+12 -0.04795403  0.1645663 -12.416668    0
+  low   high occurrences    weight         M          H        MH     MH_lo
+1   0  10.00     5360733 1340183.2 0.1330258  0.1858368  2.558004  2.266908
+2  10  25.00     1789451  447362.8 0.6546119  0.8762221 18.412018 16.849069
+3  25  50.00     3331557  832889.2 0.2922273  0.1599854 17.078987 16.015480
+4  50  75.00     7490549 1872637.2 0.1875891 -0.5353151  2.106564  1.647693
+5  75  90.00    14685238 3671309.5 0.3405105 -0.6539776 -6.067040 -6.537222
+6  90 100.11    37689740 9422435.0 0.4251922 -0.5256681 -7.178216 -7.628839
+      MH_hi
+1  2.849099
+2 19.974967
+3 18.142494
+4  2.565436
+5 -5.596858
+6 -6.727594
+Saved 112 rank effects and 336 baseline groups in 51_dyads/tables 
+	Command being timed: "Rscript 51_dyads/section_51h_rank_effects.R"
+	User time (seconds): 7.32
+	System time (seconds): 0.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 163648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 48201
+	Voluntary context switches: 31
+	Involuntary context switches: 14
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 15:40:03 UTC 2026

@@ -1,0 +1,22 @@
+Tue Dec 29 01:04:06 UTC 2026
+Rscript 29_protocol/section_29pr09b_versioned_outputs.R
+                         label            program direct
+                        <char>             <char> <lgcl>
+1: side_nonCG_analyze_combined   side_adjusted.py  FALSE
+2: side_nonCG_analyze_combined side_noncg_test.py   TRUE
+3:    side_nonCG_analyze_pilot   side_adjusted.py  FALSE
+4:    side_nonCG_analyze_pilot side_noncg_test.py   TRUE
+           label              started                ended
+          <char>               <char>               <char>
+1:         ridge 2026-12-18T14:33:40Z 2026-12-18T14:34:19Z
+2: ridge_reduced 2026-12-18T14:36:57Z 2026-12-18T14:37:32Z
+                                 normalized
+                                     <char>
+1: $PY -u $PC/code/models.py training ridge
+2: $PY -u $PC/code/models.py training ridge
+Error in `[.data.table`(tables, !complete, `:=`(original_path, NA_character_)) : 
+  'complete' is not found in calling scope, but it is a column of type logical. If you wish to select rows where that column contains TRUE, or perhaps that column contains row numbers of itself to select, try DT[(col)], DT[DT$col], or DT[col==TRUE] is particularly clear and is optimized. When the first argument inside DT[...] is a single symbol (e.g. DT[var]), data.table looks for var in calling scope.
+Calls: [ -> [.data.table -> stopf -> raise_condition -> signal
+Execution halted
+Tue Dec 29 01:04:06 UTC 2026
+status=1

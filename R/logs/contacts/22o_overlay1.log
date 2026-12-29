@@ -1,0 +1,89 @@
+Mon Dec 28 23:21:08 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 22_ubiquitin/section_22o_boundaries_compared.R
+9370ee1a8305e98f21f03b3ef8c4b34e350e91a6712153f226b386ca5f3ad744  22_ubiquitin/section_22o_boundaries_compared.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                 contrast date_2023-09-27 date_2024-01-03 date_2024-07-25
+                   <char>           <num>           <num>           <num>
+1: me3_only - quiet_genic     0.086763484     -0.01518097      0.06023640
+2: me3_only - quiet_inter    -0.004163868     -0.06280268     -0.02455879
+3:      me3_only - active    -0.255884561     -0.76250643     -0.53151824
+4:      bivalent - active    -0.388366119     -0.61878625     -0.47359670
+5:      ub_other - active     0.096458088     -0.27645162     -0.21956169
+   date_2025-05-14 mean_over_dates
+             <num>           <num>
+1:      0.04969302      0.04537798
+2:     -0.06061870     -0.03803601
+3:     -0.43458778     -0.49612425
+4:     -0.46934406     -0.48752328
+5:     -0.13536155     -0.13372919
+      variant libraries_with_identical_class_counts
+       <char>                                 <int>
+1:      exact                                     0
+2:       snap                                     0
+3: readable50                                     0
+4:       both                                    12
+   max_abs_count_diff_any_class
+                          <int>
+1:                        49662
+2:                        10533
+3:                        52098
+4:                            0
+      variant                group variant_mean_over_dates
+       <char>               <char>                   <num>
+1:      exact me3_only_minus_quiet           -0.0006865790
+2:       snap me3_only_minus_quiet           -0.0004962103
+3: readable50 me3_only_minus_quiet           -0.0007877964
+4:       both me3_only_minus_quiet           -0.0006051482
+   original_mean_over_dates     diff_mean max_abs_diff_any_date
+                      <num>         <num>                 <num>
+1:            -0.0006051482 -8.143081e-05          0.0004193108
+2:            -0.0006051482  1.089380e-04          0.0004288601
+3:            -0.0006051482 -1.826481e-04          0.0004057787
+4:            -0.0006051482  0.000000e+00          0.0000000000
+Saved the exact and rounded comparisons in 92_provenance/tables/overlay/geometry 
+	Command being timed: "Rscript 22_ubiquitin/section_22o_boundaries_compared.R"
+	User time (seconds): 0.34
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79328
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24900
+	Voluntary context switches: 29
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:21:08 UTC 2026

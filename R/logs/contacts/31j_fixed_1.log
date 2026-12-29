@@ -1,0 +1,102 @@
+Sat Dec 26 10:33:30 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 31_panels/section_31j_fixed_queries.R
+f552b62e5515908ccaf80b18e2c3937c745a2cbe01619a2673f6228f6a1aeb96  31_panels/section_31j_fixed_queries.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       
+        FALSE TRUE
+  FALSE    29    0
+  TRUE      2 4963
+    chrom    start      end width inside_pooled inside_K27ac hits_other_assay
+   <char>    <int>    <int> <int>        <lgcl>       <lgcl>           <lgcl>
+1:   chr4 56090174 56090348   174          TRUE        FALSE             TRUE
+   hits_loops_up
+          <lgcl>
+1:          TRUE
+      query   target   pool supported_n supported_hits legal_mean
+     <char>   <char> <char>       <int>          <int>      <num>
+1: K27ac_up loops_up pooled        4963            569   798.3335
+2: K27ac_up loops_up  K27ac        4963            569   409.1525
+   legal_chrom_mean legal_log2_OE legal_chrom_log2_OE
+              <num>         <num>               <num>
+1:         783.8269    -0.4885629          -0.4621064
+2:         413.2791     0.4757901           0.4613123
+         model same_chromosome     n  hits expected lower upper
+        <char>          <lgcl> <int> <int>    <num> <int> <int>
+1:    four_all           FALSE  4965   570 798.7986   749   850
+2:    four_all            TRUE  4965   570 784.4230   735   835
+3: four_common           FALSE  4963   569 798.3335   748   849
+4: four_common            TRUE  4963   569 783.8269   734   834
+5:   ac_common           FALSE  4963   569 409.1525   372   448
+6:   ac_common            TRUE  4963   569 413.2791   376   452
+Saved fixed-query spatial and parent comparisons to 31_panels/tables 
+      query          target bp_in_query_target bp_query_only bp_target_only
+     <char>          <char>              <num>         <num>          <num>
+1: K27ac_up        loops_up            1371504      11307303       19619545
+2: K27ac_up      loops_down             627239      12051568       16253244
+3: K27ac_up loops_invariant            5182093       7496714       66278426
+   bp_neither color_log2_OR      z archived_n archived_hits archived_mean
+        <num>         <num>  <num>      <int>         <int>         <num>
+1:  149181379   -0.11671972 21.465       4994           570       242.412
+2:  152547680   -1.03360010  5.661       4994           259       183.716
+3:  102522498    0.09660587 46.216       4994          2151       902.961
+   all_prefix_mean supported_n supported_hits supported_prefix_mean
+             <num>       <int>          <int>                 <num>
+1:        242.3714        4965            570              240.5449
+2:        183.7653        4965            257              182.3877
+3:        902.5663        4965           2128              895.9313
+   legal_pooled_mean legal_chrom_mean legal_pooled_log2_OE legal_chrom_log2_OE
+               <num>            <num>                <num>               <num>
+1:          798.7986          784.423          -0.48686992         -0.46066994
+2:          643.9810          641.032          -1.32524983         -1.31862804
+3:         2256.9682         2274.321          -0.08488797         -0.09593798
+   assay_log2_OR
+           <num>
+1:     0.9579642
+2:    -1.8745544
+3:    -1.2933476
+	Command being timed: "Rscript 31_panels/section_31j_fixed_queries.R"
+	User time (seconds): 24.28
+	System time (seconds): 0.29
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 437580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 45
+	Minor (reclaiming a frame) page faults: 125320
+	Voluntary context switches: 92
+	Involuntary context switches: 56
+	Swaps: 0
+	File system inputs: 5280
+	File system outputs: 616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 10:33:55 UTC 2026

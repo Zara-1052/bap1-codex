@@ -1,0 +1,141 @@
+Sat Dec 26 16:58:27 UTC 2026
+Rscript 55_regulatory/section_55i_weighted_dyads.R
+9f7cb1fca3100d1ccfb9f555f5f98f7bf3db68637552ade62ecdde3d65c75cf6  55_regulatory/section_55i_weighted_dyads.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+$screen
+[1] "11"
+
+$sex
+[1] "F"
+
+$held
+[1]  2  6 10 14
+
+$early
+[1] 1 3 4
+
+$late
+[1]  9 11 12
+
+        mode      model
+1       core calibrated
+9109    core       fine
+16855 common calibrated
+25763 common     normal
+34671 common       full
+                 evoC      EM
+1    evoC-Bap1-ctrl-F ctrl_F1
+2 evoC-Bap1-ctrl-F-B2 ctrl_F2
+3    evoC-Bap1-ctrl-M ctrl_M1
+4 evoC-Bap1-ctrl-M-B2 ctrl_M2
+5     evoC-Bap1-mut-F  mut_F1
+6  evoC-Bap1-mut-F-B2  mut_F2
+7     evoC-Bap1-mut-M  mut_M1
+8  evoC-Bap1-mut-M-B2  mut_M2
+       paired
+hit     FALSE  TRUE
+  FALSE 88561     0
+  TRUE   1231 14691
+   site      pos  ref_P12 ref_adult ref_hmc_P12 ref_hmc_adult low high
+1    17  6825149 46.21341  93.51852    9.903382     50.925926   0    3
+2    17  6825298 36.70186  44.32553   11.010558     22.374582   2    0
+3    17  6825300 22.83208  44.91841    6.608187     28.298368   0    0
+4    17  6825338 12.22222  19.13043    3.888889      7.898551   3    0
+5    17  6825361 64.52098  86.66667   20.252838     43.703704   0    2
+6    44 12713506 40.25253  49.65368    3.131313     10.093795   3    0
+7    44 12713539 21.40387  27.41542    4.482109      6.469590   3    0
+8    44 12713566 18.33179  30.25627    2.279369      3.741935   0    0
+9    44 12713607 17.29167  33.02469    2.375000      3.703704   0    0
+10   44 12713660 25.41586  48.08081    4.910640      8.989899   0    3
+11 F 21 designs
+12 F 21 designs
+11 M 21 designs
+12 M 21 designs
+21 F 21 designs
+21 M 21 designs
+22 F 21 designs
+22 M 21 designs
+                   test      arm     measure   estimate         lo         hi
+1       core_calibrated contrast total_adult -13.221082 -13.833357 -12.608806
+2   core_calibrated_EM1 contrast total_adult -13.477442 -14.426175 -12.528710
+3   core_calibrated_EM1 contrast    EM_adult -13.120590 -13.916361 -12.324818
+4   core_calibrated_EM3 contrast total_adult -13.450437 -14.397293 -12.503580
+5   core_calibrated_EM3 contrast    EM_adult -13.330622 -14.114398 -12.546846
+6   core_calibrated_EM5 contrast total_adult -13.192980 -14.165827 -12.220132
+7   core_calibrated_EM5 contrast    EM_adult -13.198943 -14.083180 -12.314706
+8                depth5 contrast total_adult -13.070510 -13.659589 -12.481432
+9              rank_low contrast total_adult -11.019730 -11.586408 -10.453052
+10            rank_high contrast total_adult -14.641083 -15.330008 -13.952158
+11 weighted_word4_bin10 contrast total_adult -14.231772 -14.916454 -13.547091
+12 weighted_word8_bin20 contrast total_adult -15.876689 -16.589975 -15.163403
+13 weighted_word8_bin10 contrast total_adult -15.912561 -17.021006 -14.804116
+14    plain_word4_bin10 contrast total_adult -16.644968 -17.374093 -15.915843
+15    plain_word8_bin20 contrast total_adult -18.554085 -19.309006 -17.799163
+16    plain_word8_bin10 contrast total_adult -19.197851 -20.201751 -18.193950
+17            core_fine contrast total_adult -13.385236 -14.029155 -12.741317
+18    common_calibrated contrast total_adult -13.217568 -13.847196 -12.587941
+19        common_normal contrast total_adult -11.259820 -11.938273 -10.581367
+20          common_full contrast total_adult  -4.733246  -6.101302  -3.365191
+21      common_full_EM1 contrast total_adult  -5.600853  -7.775148  -3.426557
+22      common_full_EM1 contrast    EM_adult  -5.045100  -7.306576  -2.783623
+23      common_full_EM3 contrast total_adult  -5.306780  -7.543517  -3.070043
+24      common_full_EM3 contrast    EM_adult  -5.321027  -7.504393  -3.137661
+25      common_full_EM5 contrast total_adult  -4.760125  -6.910866  -2.609383
+26      common_full_EM5 contrast    EM_adult  -4.864616  -7.090648  -2.638583
+27  rank_high_minus_low contrast total_adult  -3.621353  -4.101050  -3.141655
+     smallest    largest
+1  -13.986748 -12.710450
+2  -14.571930 -12.451443
+3  -13.540242 -12.433808
+4  -14.774869 -12.204730
+5  -13.743244 -12.710921
+6  -14.329718 -12.023464
+7  -13.609735 -12.927652
+8  -13.940643 -12.557239
+9  -11.629260 -10.518699
+10 -15.654872 -13.738417
+11 -15.138466 -13.609061
+12 -16.437626 -15.422171
+13 -16.233149 -15.074518
+14 -17.554377 -16.144361
+15 -19.407032 -17.876242
+16 -19.759248 -18.767159
+17 -14.376562 -12.736035
+18 -13.987330 -12.716655
+19 -11.953891 -10.846187
+20  -5.615120  -4.002057
+21  -7.132820  -3.566027
+22  -6.089353  -4.431983
+23  -7.296690  -3.458163
+24  -6.297842  -4.363165
+25  -6.403385  -2.289834
+26  -5.745783  -4.055728
+27  -4.050885  -2.937708
+2520 measurements, largest difference 4.768701e-07 points
+Saved measured and reweighted CpG comparisons in 55_regulatory/audit 
+	Command being timed: "Rscript 55_regulatory/section_55i_weighted_dyads.R"
+	User time (seconds): 33.21
+	System time (seconds): 4.76
+	Percent of CPU this job got: 294%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 879612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2141093
+	Voluntary context switches: 151
+	Involuntary context switches: 312
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 16:58:40 UTC 2026

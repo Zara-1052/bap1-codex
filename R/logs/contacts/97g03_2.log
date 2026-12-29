@@ -1,0 +1,75 @@
+Tue Dec 29 03:25:28 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_gene_discussion/section_97g03_local_amounts.R
+f39e833a20f673fb5e262da1d5bd7e9c87cfe0f44c4efcd4bd93be45116ddc2a  97_gene_discussion/section_97g03_local_amounts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+          M         H        T        S          f
+      <num>     <num>    <num>    <num>      <num>
+1: 83.39481  5.143986 88.82289 88.53880 0.05809866
+2: 93.31503  3.601302 97.00617 96.91633 0.03715887
+3: 75.95065 16.044460 91.99511 91.99511 0.17440559
+4: 90.95351  3.443602 94.39711 94.39711 0.03647995
+5: 82.36843  7.196351 89.56477 89.56478 0.08034800
+6: 88.36223  3.947511 92.30974 92.30974 0.04276375
+    chrom  gene   start   side          control          mutant          M
+   <char> <int>   <int> <char>           <char>          <char>      <num>
+1:   chr1     7 6495000    low evoC-Bap1-ctrl-F evoC-Bap1-mut-F -0.2541351
+           H         T         F     typed    amount composition
+       <num>     <num>     <num>     <num>     <num>       <num>
+1: 0.7084041 0.4932556 0.7663649 0.4542689 0.0281331    0.680271
+   measurement genes         low       high        gap
+        <char> <int>       <num>      <num>      <num>
+1:           F   584 -3.01475409 -4.4654794 -1.4507253
+2:           H   584 -2.65801984 -0.8658167  1.7922032
+3:           M   584  2.07505393  5.4044197  3.3293658
+4:           T   584 -0.58568498  4.5467586  5.1324436
+5:      amount   584 -0.07183338  2.0434042  2.1152375
+6: composition   584 -2.58618646 -2.9092208 -0.3230344
+7:       typed   584 -0.58296591  4.5386031  5.1215690
+Amount plus composition 1.792203 
+Saved one row per position and matched pair in 97_gene_discussion/tables 
+	Command being timed: "Rscript 97_gene_discussion/section_97g03_local_amounts.R"
+	User time (seconds): 1.05
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 138016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 48322
+	Voluntary context switches: 29
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 22224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:25:30 UTC 2026

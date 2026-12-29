@@ -1,0 +1,55 @@
+Sat Dec 26 10:55:29 UTC 2026
+Rscript verification/rna/check_15i.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+promoter_context.tsv.gz 
+locus_effects.tsv 
+locus_libraries.tsv.gz 
+locus_dna.tsv.gz 
+dna_interactions.tsv 
+locus_diffbind.tsv 
+sorted_promoters.tsv 
+
+FALSE  TRUE 
+   33   110 
+                     table      field rows checked missing_disagreement outside
+70  locus_libraries.tsv.gz      track 5610    5610                    0    3910
+71  locus_libraries.tsv.gz      stage 5610    5610                    0    2720
+72  locus_libraries.tsv.gz  condition 5610    5610                    0    1870
+73  locus_libraries.tsv.gz      batch 5610    5610                    0    2720
+74  locus_libraries.tsv.gz       mark 5610    5610                    0    3910
+81  locus_libraries.tsv.gz     signal 5610    5610                    0    3709
+82  locus_libraries.tsv.gz      value 5610    5610                    0    3709
+105     locus_diffbind.tsv      start   15      15                    0      14
+106     locus_diffbind.tsv        end   15      15                    0      14
+107     locus_diffbind.tsv     center   15      15                    0      14
+108     locus_diffbind.tsv source_row   15      15                    0      14
+109     locus_diffbind.tsv      width   15      15                    0      14
+    decision      max_abs largest_key example_key               current
+70         0           NA        <NA>           9 P12_me3_ctrl_230815_1
+71         0           NA        <NA>           9                   P12
+72         0           NA        <NA>          13                   mut
+73         0           NA        <NA>           9                230815
+74         0           NA        <NA>           9                   me3
+81         0    70.121005        2985           9    11.606184959411621
+82         0     8.546779        2258           9     3.536821920266391
+105        0 24485.000000           9           2             118474307
+106        0 27928.000000          15           2             118482342
+107        0 24554.000000           9           2             118477909
+108        0 58602.000000           9           2                   135
+109        0  7809.000000          10           2                  8035
+              reference  pass
+70  adult_ac_ctrl_all_1 FALSE
+71                adult FALSE
+72                 ctrl FALSE
+73                  all FALSE
+74                   ac FALSE
+81             13.08181 FALSE
+82          3.709490261 FALSE
+105           118478973 FALSE
+106           118479433 FALSE
+107           118479227 FALSE
+108                4838 FALSE
+109                 460 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/15i.tsv") : 
+  Inspect differences in verification/rna/15i.tsv
+Execution halted

@@ -1,0 +1,146 @@
+Tue Dec 29 02:46:18 UTC 2026
+Rscript 97_chromatin_discussion/section_97c07_gst.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                        (Intercept) Conditionmut
+adult_gst_ctrl_250724_1           1            0
+adult_gst_ctrl_250724_2           1            0
+adult_gst_ctrl_250917_1           1            0
+adult_gst_ctrl_250917_2           1            0
+adult_gst_ctrl_250917_3           1            0
+adult_gst_ctrl_250917_4           1            0
+adult_gst_ctrl_250917_5           1            0
+adult_gst_mut_250724_1            1            1
+adult_gst_mut_250724_2            1            1
+adult_gst_mut_250917_1            1            1
+adult_gst_mut_250917_2            1            1
+adult_gst_mut_250917_3            1            1
+adult_gst_mut_250917_4            1            1
+adult_gst_mut_250917_5            1            1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$Condition
+[1] "contr.treatment"
+
+  peak_id   log2FC     lfcSE     stat       pvalue         padj  baseMean
+1       0 5.226762 0.4068073 12.84825 8.797610e-38 1.380917e-32 108.02279
+2       1 3.915827 0.3262000 12.00438 3.369941e-33 1.763209e-28  50.03732
+3       2 5.075227 0.4165317 12.18449 3.760007e-34 2.950948e-29  78.80098
+4       3 3.977971 0.3385184 11.75112 6.968720e-32 2.293763e-27  59.06052
+5       4 3.576593 0.3051818 11.71955 1.012083e-31 2.293763e-27  50.67857
+6       5 4.091128 0.3496575 11.70039 1.268763e-31 2.489393e-27  52.92140
+  missing_p missing_q
+1     FALSE     FALSE
+2     FALSE     FALSE
+3     FALSE     FALSE
+4     FALSE     FALSE
+5     FALSE     FALSE
+6     FALSE     FALSE
+Full library sizes, 7375 higher and 1318 lower of 199515 windows
+            scale original n_windows ctrl mut missing_q   up down median_log2FC
+1   diffbind_full     TRUE    199515    7   7     42550 7375 1318   -0.09767603
+2      share_q30u     TRUE    199515    7   7     58022 7413 1034   -0.06048629
+3         aut_q15     TRUE    199515    7   7         0 7400 1021   -0.06969530
+4      background     TRUE    199515    7   7     54154 7458 1010   -0.05433380
+5      percentile     TRUE    199515    7   7     30946 6725 2032   -0.20403130
+6       rle_peaks     TRUE    199515    7   7         0 7478 1029   -0.06728143
+7         outside    FALSE    199515    7   7     54154 7458 1010   -0.05432723
+8 percentile_full    FALSE    199515    7   7     30946 6725 2032   -0.20403136
+  gains_per_loss more_gains
+1       5.595599       TRUE
+2       7.169246       TRUE
+3       7.247796       TRUE
+4       7.384158       TRUE
+5       3.309547       TRUE
+6       7.267250       TRUE
+7       7.384158       TRUE
+8       3.309547       TRUE
+   endpoint          kind             pool Tmeff2_log2
+1  original         rnorm    8v8_all_adult  0.01706344
+2  restored         rnorm    8v8_all_adult  0.01706344
+3  original          norm    8v8_all_adult  0.26452662
+4  restored          norm    8v8_all_adult  0.26452662
+5  original         share    8v8_all_adult  0.25175233
+6  restored         share    8v8_all_adult  0.25175233
+9  original         rnorm   7v7_diffbind14  0.10242038
+10 restored         rnorm   7v7_diffbind14  0.10242038
+11 original          norm   7v7_diffbind14  0.26253519
+12 restored          norm   7v7_diffbind14  0.26253519
+13 original         share   7v7_diffbind14  0.23487047
+14 restored         share   7v7_diffbind14  0.23487047
+17 original         rnorm           260404 -0.41144530
+18 restored         rnorm           260404 -0.41144530
+19 original          norm           260404  0.27626865
+20 restored          norm           260404  0.27626865
+21 original         share           260404  0.34400647
+22 restored         share           260404  0.34400647
+25 original         rnorm           250724  0.33489169
+26 restored         rnorm           250724  0.33489169
+27 original          norm           250724  0.43020280
+28 restored          norm           250724  0.43020280
+29 original         share           250724  0.35355374
+30 restored         share           250724  0.35355374
+33 original         rnorm           250917  0.02136972
+34 restored         rnorm           250917  0.02136972
+35 original          norm           250917  0.16725614
+36 restored          norm           250917  0.16725614
+37 original         share           250917  0.17952723
+38 restored         share           250917  0.17952723
+47 original pooled_bigwig MeCP2Ctrl/Mut.bw  0.01706346
+48 restored pooled_bigwig MeCP2Ctrl/Mut.bw  0.01706346
+   endpoint          kind             pool n_genes excluded      median
+1  original         rnorm    8v8_all_adult   20083        4 -0.31878849
+3  original          norm    8v8_all_adult   20083        4 -0.12270590
+5  original         share    8v8_all_adult   20061       26 -0.11101785
+7  original         rnorm   7v7_diffbind14   20083        4 -0.22779794
+9  original          norm   7v7_diffbind14   20083        4 -0.10061806
+11 original         share   7v7_diffbind14   20054       33 -0.09415797
+13 original         rnorm           260404   20083        4 -0.96702328
+15 original          norm           260404   20083        4 -0.27803589
+17 original         share           260404   19982      105 -0.21187373
+19 original         rnorm           250724   20077       10 -0.15758936
+21 original          norm           250724   20077       10 -0.04344437
+23 original         share           250724   19958      129 -0.07686103
+25 original         rnorm           250917   20083        4 -0.24165937
+27 original          norm           250917   20083        4 -0.11903589
+29 original         share           250917   20047       40 -0.09722358
+31 original pooled_bigwig MeCP2Ctrl/Mut.bw   20083        4 -0.31878849
+   frac_negative
+1      0.9611612
+3      0.8346861
+5      0.8213449
+7      0.9278494
+9      0.7847931
+11     0.7777501
+13     0.9804810
+15     0.7853906
+17     0.7399660
+19     0.7248095
+21     0.5704538
+23     0.6262151
+25     0.9311856
+27     0.8220883
+29     0.7835088
+31     0.9611612
+  endpoint  kind           pool n_genes excluded      median frac_negative
+1 original  norm  8v8_all_adult   20083        4 -0.12270590     0.8346861
+2 original share  8v8_all_adult   20061       26 -0.11101785     0.8213449
+3 original  norm 7v7_diffbind14   20083        4 -0.10061806     0.7847931
+4 original share 7v7_diffbind14   20054       33 -0.09415797     0.7777501
+5 restored  norm  8v8_all_adult   20083        4 -0.12270592     0.8346363
+6 restored share  8v8_all_adult   20061       26 -0.11098637     0.8214446
+7 restored  norm 7v7_diffbind14   20083        4 -0.10061806     0.7847931
+8 restored share 7v7_diffbind14   20054       33 -0.09409636     0.7781490
+  pooled_bigwig  rnorm_all pool_change scale_change total_change
+1    -0.3187885 -0.3187885  0.00000000    0.1960826    0.1960826
+2    -0.3187885 -0.3187885  0.00000000    0.2077706    0.2077706
+3    -0.3187885 -0.3187885  0.09099055    0.1271799    0.2181704
+4    -0.3187885 -0.3187885  0.09099055    0.1336400    0.2246305
+5    -0.3187855 -0.3187855  0.00000000    0.1960796    0.1960796
+6    -0.3187855 -0.3187855  0.00000000    0.2077992    0.2077992
+7    -0.3187855 -0.3187855  0.09098761    0.1271799    0.2181675
+8    -0.3187855 -0.3187855  0.09098761    0.1337016    0.2246892
+Saved GST counts and gene medians in 97_chromatin_discussion/tables 
+Tue Dec 29 02:46:21 UTC 2026
+status=0

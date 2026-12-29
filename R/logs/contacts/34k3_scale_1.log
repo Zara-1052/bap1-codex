@@ -1,0 +1,125 @@
+Sun Dec 27 09:12:28 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34k3_spatial_scale.R
+ee98017ea1479478b3217e03c936de753957a08a85fef270d5495ce2da5b1673  34_regional/section_34k3_spatial_scale.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+87797 eligible 25 kb bins
+25000 bp, 87797 of 87797 blocks retained
+50000 bp, 42276 of 45521 blocks retained
+100000 bp, 21849 of 23331 blocks retained
+250000 bp, 8623 of 9429 blocks retained
+500000 bp, 4466 of 4745 blocks retained
+1000000 bp, 2253 of 2389 blocks retained
+2000000 bp, 1125 of 1211 blocks retained
+5000000 bp, 459 of 499 blocks retained
+     reference block_bp  bins       total  fraction
+        <char>    <int> <int>       <num>     <num>
+ 1: block_mean    25000 87797 0.084599585 0.4365613
+ 2: block_mean    50000 42276 0.093955180 0.4709702
+ 3:   demeaned    50000 84552 0.004376949 0.1712000
+ 4: block_mean   100000 21849 0.105512840 0.4870448
+ 5:   demeaned   100000 85208 0.012438516 0.2151295
+ 6: block_mean   250000  8623 0.110772831 0.4965394
+ 7:   demeaned   250000 83144 0.042327117 0.2920079
+ 8: block_mean   500000  4466 0.121747818 0.4875364
+ 9:   demeaned   500000 84799 0.051160655 0.3473755
+10: block_mean  1000000  2253 0.121274050 0.4799272
+11:   demeaned  1000000 84970 0.070634020 0.3923556
+12: block_mean  2000000  1125 0.130081907 0.4824810
+13:   demeaned  2000000 84383 0.084473619 0.4253594
+14: block_mean  5000000   459 0.096797547 0.4793833
+15:   demeaned  5000000 85116 0.099172586 0.4402568
+          bp     n       total     fraction
+       <int> <int>       <num>        <num>
+ 1:        0 87797 0.419778362 -0.053969902
+ 2:    25000 84507 0.297238862 -0.074896120
+ 3:    50000 83089 0.226664712 -0.075675401
+ 4:    75000 82699 0.192128135 -0.065882936
+ 5:   100000 82487 0.164891770 -0.058668558
+ 6:   125000 82336 0.147927588 -0.052058926
+ 7:   150000 82252 0.134438406 -0.043166530
+ 8:   200000 82049 0.110903267 -0.028244438
+ 9:   250000 81894 0.094602872 -0.018067118
+10:   300000 81773 0.080671812 -0.013371180
+11:   400000 81548 0.065724643 -0.006606170
+12:   500000 81394 0.061373398 -0.001827425
+13:   750000 81017 0.045297376  0.012715016
+14:  1000000 80791 0.023525213  0.014478585
+15:  1500000 80225 0.026492927  0.015020926
+16:  2000000 79797 0.022629117  0.021849727
+17:  3000000 78966 0.019537469  0.017226555
+18:  5000000 77712 0.007419676  0.014122384
+19: 10000000 74480 0.003507813  0.003806155
+20: 20000000 68153 0.003430200 -0.001651978
+          bp     n       total     fraction
+19470 matched, 2379 without a Hi-C profile and 136 without local support
+       age                      method n_bins             U         P
+    <char>                      <char>  <int>         <num>     <num>
+ 1:    P13                  balanced_A  19470 -0.1269036694 0.3912229
+ 2:  adult                  balanced_A  19470  0.0250986612 0.7499978
+ 3:    P13             balanced_AoverB  19470 -0.1166538044 0.3742536
+ 4:  adult             balanced_AoverB  19470  0.0910473011 0.7615196
+ 5:    P13                  raw_AoverB  19470 -0.1169322219 0.3739339
+ 6:  adult                  raw_AoverB  19470  0.0883495927 0.7637525
+ 7:    P13 balanced_activeoverdepleted  19470 -0.1149583221 0.3332388
+ 8:  adult balanced_activeoverdepleted  19470  0.0003562095 0.7101383
+ 9:    P13      raw_activeoverdepleted  19470 -0.1126294451 0.3136424
+10:  adult      raw_activeoverdepleted  19470 -0.0057429261 0.6996976
+             K         mc       hmc       total  fraction
+         <num>      <num>     <num>       <num>     <num>
+ 1: 0.05110333 -0.3557175 0.5397679 0.115614358 0.5394413
+ 2: 0.22802193 -0.2620837 0.3662899 0.025957743 0.3814344
+ 3: 0.03001989 -0.2982266 0.4929651 0.140393740 0.4873393
+ 4: 0.29392096 -0.2417246 0.3940452 0.084404264 0.4030019
+ 5: 0.04132530 -0.3136545 0.5083812 0.134695836 0.5031448
+ 6: 0.29739370 -0.2511895 0.4034979 0.081168609 0.4131053
+ 7: 0.19815584 -0.4656938 0.6712007 0.082446192 0.6767845
+ 8: 0.40284106 -0.4740287 0.6232078 0.007000323 0.6503315
+ 9: 0.22204477 -0.4791651 0.6772010 0.068656761 0.6839954
+10: 0.40667098 -0.4875929 0.6355829 0.001745294 0.6635881
+Saved block, separation and trans comparisons in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34k3_spatial_scale.R"
+	User time (seconds): 11.61
+	System time (seconds): 0.35
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 467004
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 155310
+	Voluntary context switches: 130
+	Involuntary context switches: 19
+	Swaps: 0
+	File system inputs: 48240
+	File system outputs: 16344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:12:40 UTC 2026

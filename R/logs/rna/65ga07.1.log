@@ -1,0 +1,63 @@
+Mon Dec 28 21:21:11 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_runs/section_65ga07_column_matches.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  table  column                       bam    n   sd_log2   factor rank
+1   aug S48mut1  250724_index_42_P90_mut1 1638 0.1360965 1.212051    1
+2   aug S48mut1 250917_index_2_adult_mut1 1782 0.6787630 1.104528    2
+3   aug S48mut1  250724_index_44_P90_mut2 1838 0.6802163 1.105105    3
+              table      column                    best_bam sd_log2_best
+sd_log2...1     aug     S48mut1    250724_index_42_P90_mut1   0.13609652
+sd_log2...2 agectrl adult_ctrl6 260404_index_21_adult_ctrl1   0.02485402
+sd_log2...3  agemut    P90_mut1    250724_index_42_P90_mut1   0.15593189
+sd_log2...4  agemut  adult_mut6  260404_index_22_adult_mut1   0.01933005
+                           second_bam sd_log2_second factor_norm_over_raw
+sd_log2...1 250917_index_2_adult_mut1      0.6787630            1.2120509
+sd_log2...2 250724_index_43_P90_ctrl2      0.6943744            0.6489268
+sd_log2...3 250917_index_2_adult_mut1      0.9671421            1.5195370
+sd_log2...4  250724_index_44_P90_mut2      0.7939493            0.5933644
+            bam_mapped_reads factor_x_libsize
+sd_log2...1         15788575         19136556
+sd_log2...2         38185648         24779690
+sd_log2...3         15788575         23991323
+sd_log2...4         41068944         24368850
+# A tibble: 3 × 10
+  table   observed_mean observed_cv mapped_mean_depth full_mean  full_cv
+  <chr>           <dbl>       <dbl>             <dbl>     <dbl>    <dbl>
+1 agectrl     24432699.     0.00810         24414960. 10912489. 2.24e-15
+2 agemut      24271863.     0.00584         24278747  10859879. 1.63e-15
+3 aug         19390328.     0.00808         19391763.  8662327. 2.16e-15
+  others_mean others_cv others_min others_max
+        <dbl>     <dbl>      <dbl>      <dbl>
+1   24432699.   0.00783  24143987.  24779690.
+2   24291901.   0.00488  24053747.  24458823.
+3   19409848.   0.00715  19186349.  19668367.
+                 table   candidate        n  product percent_difference
+mapped...1         aug      mapped 15788575 19136556          -1.408008
+proper...2         aug      proper 13876378 16818876         -13.348750
+all_records...3    aug all_records 37005780 44852889         131.083146
+mapped...4      agemut      mapped 15788575 23991323          -1.237360
+proper...5      agemut      proper 13876378 21085669         -13.198770
+all_records...6 agemut all_records 37005780 56231650         131.483116
+  genotype          method      max_abs
+1     ctrl      log2(mean) 2.664535e-14
+2     ctrl    log2(mean+1) 6.702231e-01
+3     ctrl mean(log2(x+1)) 2.728126e+00
+4      mut      log2(mean) 2.309264e-14
+5      mut    log2(mean+1) 2.231626e-01
+6      mut mean(log2(x+1)) 2.475802e+00
+                                   candidate n_ctrl n_mut n_regions    r_diff
+1        all14 (250724 P90 2v2 + 250917 5v5)      7     7      1999 0.9994771
+2                            250917 5v5 only      5     5      1992 0.8786156
+3                        250724 P90 2v2 only      2     2       777 0.8408154
+4                250917 + 260404 adult (6v6)      6     6      1999 0.8622960
+5 all adult 8v8 (250724+250917+260404 adult)      8     8      1999 0.9839612
+    mae_diff median_err_diff    r_conc median_err_conc    r_fold
+1 0.02392794    -0.020799460 0.9991021   -0.0001687609 0.8375818
+2 0.24732214     0.025908621 0.9439368    0.1282287043 0.7692958
+3 0.52526652    -0.221764107 0.9070587   -0.0080998690 0.7145922
+4 0.26109836     0.033457954 0.9627459    0.2922999985 0.7746282
+5 0.08856344    -0.005640155 0.9951951    0.1415030084 0.8436001
+Saved 1320 individual comparisons and five February predictions in 65_gst_runs/tables 
+Mon Dec 28 21:21:19 UTC 2026

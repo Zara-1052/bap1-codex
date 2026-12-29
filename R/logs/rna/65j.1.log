@@ -1,0 +1,84 @@
+Sun Dec 27 12:43:30 UTC 2026
+ Rscript 65_histones/02_crossmark/section_65j_model_inputs.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+                          H3K27me3LateCtrl1 H3K27me3LateCtrl2 H3K27me3LateCtrl3
+chr10:109002635-109012724                51                86                73
+chr18:82910941-82914305                  14                20                35
+chr15:42674952-42677207                  13                11                21
+chr10:108760550-108765489                13                29                28
+chr18:82916381-82919150                   2                 2                13
+chr13:84749010-84763885                  19                34                25
+                          H3K27me3LateCtrl4 H3K27me3LateMut1 H3K27me3LateMut2
+chr10:109002635-109012724                48              840              980
+chr18:82910941-82914305                  11              165              311
+chr15:42674952-42677207                   8              198              256
+chr10:108760550-108765489                10              200              267
+chr18:82916381-82919150                   1              141              198
+chr13:84749010-84763885                  14              424              376
+                          H3K27me3LateMut3 H3K27me3LateMut4
+chr10:109002635-109012724             1177              519
+chr18:82910941-82914305                594              251
+chr15:42674952-42677207                407              183
+chr10:108760550-108765489              326              185
+chr18:82916381-82919150                365              151
+chr13:84749010-84763885                493              200
+                  (Intercept) date2024-07-25 date2025-04-01 genotypemut
+H3K27me3LateCtrl1           1              0              0           0
+H3K27me3LateCtrl2           1              1              0           0
+H3K27me3LateCtrl3           1              0              1           0
+H3K27me3LateCtrl4           1              0              1           0
+H3K27me3LateMut1            1              0              0           1
+H3K27me3LateMut2            1              1              0           1
+H3K27me3LateMut3            1              0              1           1
+H3K27me3LateMut4            1              0              1           1
+attr(,"assign")
+[1] 0 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+   reference    size   factor  effective norm_offset_vs_full
+1       full 6101588 1.000000 6101588.00          0.00000000
+9        tmm   76764 1.077003   82675.04          0.54292508
+17        bg 6093937 1.011707 6165278.39          0.06249793
+25     quiet 1937401 1.000000 1937401.00          0.19876583
+33 quiet_bed 1937443 1.000000 1937443.00          0.19875609
+41    anchor 2245187 1.000000 2245187.00         -0.24251764
+49   closure 3858954 1.000000 3858954.00          0.12810921
+57     flank  197496 1.000000  197496.00          0.68724297
+65    remote 1287375 1.000000 1287375.00          0.20290315
+  coordinate variant       analysis            libsize n_peaks_ge20
+1        lab     q15 K27me3_inK27ac frag_autosomal_q15        13051
+  median_my_minus_lab_dConc pearson_dConc pearson_Conc_ctrl
+1               -0.08084217     0.9905657          0.996094
+  median_ConcCtrl_offset lab_median_dConc my_median_dConc
+1              0.3098973        0.6422186       0.5446847
+17817 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/lab_q15/K27me3_inK27ac 
+15125 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/lab_q15/K27ac_inK27me3 
+17956 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/lab_q15/ATAC_inK27ac 
+15125 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/lab_q15/ATAC_inK27me3 
+17956 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/lab_q15/K27ac_inK27ac 
+15126 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/lab_q15/K27me3_inK27me3 
+17817 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/lab_q0/K27me3_inK27ac 
+15125 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/lab_q0/K27ac_inK27me3 
+17956 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/lab_q0/ATAC_inK27ac 
+15125 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/lab_q0/ATAC_inK27me3 
+17956 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/lab_q0/K27ac_inK27ac 
+15126 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/lab_q0/K27me3_inK27me3 
+17817 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/bed_q15/K27me3_inK27ac 
+15125 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/bed_q15/K27ac_inK27me3 
+17956 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/bed_q15/ATAC_inK27ac 
+15125 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/bed_q15/ATAC_inK27me3 
+17956 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/bed_q15/K27ac_inK27ac 
+15126 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/bed_q15/K27me3_inK27me3 
+17817 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/bed_q0/K27me3_inK27ac 
+15125 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/bed_q0/K27ac_inK27me3 
+17956 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/bed_q0/ATAC_inK27ac 
+15125 peaks by 12 libraries in 65_histones/02_crossmark/tables/models/bed_q0/ATAC_inK27me3 
+17956 peaks by 10 libraries in 65_histones/02_crossmark/tables/models/bed_q0/K27ac_inK27ac 
+15126 peaks by 8 libraries in 65_histones/02_crossmark/tables/models/bed_q0/K27me3_inK27me3 
+Saved scale choices and comparisons in 65_histones/02_crossmark/tables 
+Sun Dec 27 12:44:41 UTC 2026

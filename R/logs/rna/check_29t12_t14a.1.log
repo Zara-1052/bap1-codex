@@ -1,0 +1,23 @@
+Sun Dec 27 15:41:59 UTC 2026
+ Rscript verification/rna/check_29t12_t14a.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                field     n maximum_initial maximum_final initial final
+               <char> <int>           <num>         <num>   <int> <int>
+1: H3K27ac_P21_IP_top  8477    3.552714e-15             0      60     0
+2:  H3K27ac_P7_IP_top  8477    3.552714e-15             0      32     0
+3:               pc_c  8477    3.330669e-15             0     721     0
+
+FALSE  TRUE 
+    2   335 
+       table           field rows checked missing_disagreement outside decision
+132   median age_interaction 4541    4541                    0    1325        0
+257 fraction age_interaction 4541    4541                    0    1325        0
+         max_abs largest_key example_key          current        reference
+132 1.192093e-07          70           1 1.28755038976669 1.28755044937134
+257 1.192093e-07          70           1 1.28755038976669 1.28755044937134
+     pass
+132 FALSE
+257 FALSE
+Error in write_checks(do.call(rbind, unname(checks)), "verification/rna/29t12_t14a.tsv") : 
+  Inspect differences in verification/rna/29t12_t14a.tsv
+Execution halted

@@ -1,0 +1,33 @@
+# Rscript verification/external/check_87u0105.R
+source("verification/external/limit_compare.R")
+tests <- list()
+metadata <- limits_table("reference_input")
+stopifnot(any(grepl(metadata$sha256,readLines(file.path(review,"logs/sources.log")),fixed=TRUE)))
+tests$ages <- check_profile("zhao_reference","sample")
+sim <- readRDS(file.path(limit_tables,"bound_examples.rds"))
+expected <- read_npy(file.path(capture,"examples.npy"))
+tests$sim <- compare_tables(data.frame(value=c(sim[,1:26])),data.frame(value=c(expected)),
+                    "simulated inputs and limits",numeric_fields="value",atol=2e-13)
+stopifnot(max(sim[,27:28])<1e-12)
+key <- c("target","model","c","h","age","subset")
+tests$history <- check_profile("history",key)
+tests$individual <- check_profile("history_libraries",c(key,"sample"))
+tests$pooled <- check_profile("history_pooled",c(key,"date","denominator"))
+tests$fit <- check_profile("history_intervals",c(key,"parameter"))
+tests$lp <- check_profile("history_check_lp",c(key,"sample"),atol=1e-11)
+tests$chrom <- check_profile("history_omit",c(key,"dropped"))
+tests$genome <- check_profile("history_genomic",c("target","age","parameter"))
+tests$context <- check_profile("context",c("target","model","age","mark","zone"))
+amount <- c("target","age","mark","zone","group")
+tests$amount <- check_profile("amounts",amount)
+tests$values <- check_profile("amounts_library",c(amount,"sample"))
+# Directly compare the 90 old ratios with 87t07 before six-digit output.
+v <- limits_table("history_libraries")
+v <- v[v$c== -1 & v$subset=="original",]
+v$analysis <- ifelse(v$target=="FrankPeaks","frank_late_early",paste0("history_",v$model,"_",v$target))
+previous <- read_tsv(file.path(history_tables,"library_values.tsv"))
+q <- subset(previous,filter=="unique" & estimator=="RoM" & !grepl("minus",analysis),select=c(analysis,sample,value))
+tests$earlier <- compare_tables(data.frame(analysis=v$analysis,sample=v$sample,value=v$observed),
+                      q,"within-library log ratios",c("analysis","sample"),"value",2e-12)
+cat(nrow(sim),"small supports and",nrow(v),"old ratios. Largest LP difference",max(limits_table("history_check_lp")$max_diff),"\n")
+save_comparison(do.call(rbind,tests),"verification/external/87u0105.tsv")

@@ -1,0 +1,18 @@
+Sat Dec 26 16:28:58 UTC 2026
+Rscript verification/rna/check_62g.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    2    39 
+                table         field rows checked missing_disagreement outside
+15 nucleus_scores.tsv       control 1173    1173                    0       1
+17 nucleus_scores.tsv relative_ctrl 1173    1173                    0       3
+   decision      max_abs largest_key example_key         current     reference
+15        0 4.999912e-11         492         858 -4.410160478675 -4.4101604787
+17        0 4.999912e-11         409         427 -4.737784908275 -4.7377849083
+    pass
+15 FALSE
+17 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/62g.tsv") : 
+  Inspect differences in verification/rna/62g.tsv
+Execution halted

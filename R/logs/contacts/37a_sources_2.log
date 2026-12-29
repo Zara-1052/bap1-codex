@@ -1,0 +1,82 @@
+Sat Dec 26 12:46:06 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 37_nuclear/section_37a_sources.R
+357f414f896443108decc6383aaa17bc94b0e47fd801d8eef399cdbafaa7e68a  37_nuclear/section_37a_sources.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+         key     N
+      <char> <int>
+1: GSE339045     1
+2: GSE339012     8
+3: GSE339015     1
+4: GSE339018    21
+5: GSE339044    14
+6: GSE246785    37
+      series     n initially_missing supplied_file
+      <char> <int>             <int>         <int>
+1: GSE339012    22                22             0
+2: GSE339015     6                 6             0
+3: GSE339018    94                94             1
+4: GSE339044    71                71             0
+5: GSE246785    42                42             8
+Key: <experiment_accession, sample_accession>
+       sample experiment_accession sample_accession run_accession
+       <char>               <char>           <char>        <char>
+1: GSM9886427          SRX34366358     SAMN61731368   SRR39681767
+             fastq_bytes fastq_size
+                  <char>      <num>
+1: 2263523448;2278185532 4541708980
+      series library_layout  runs        bases        bytes
+      <char>         <char> <int>        <num>        <num>
+1: GSE339012         PAIRED    22 9.127647e+10 6.841531e+10
+2: GSE339044         PAIRED    71 1.233063e+11 9.087018e+10
+3: GSE339018         PAIRED    94 3.162981e+12 1.835853e+12
+Error in track_record(file.path(root, marks$name[i]), marks$source[i],  : 
+  header$nBasesCovered > 0 is not TRUE
+Calls: rbindlist -> lapply -> FUN -> track_record -> stopifnot
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 37_nuclear/section_37a_sources.R"
+	User time (seconds): 3.26
+	System time (seconds): 0.42
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 248948
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 203742
+	Voluntary context switches: 1876
+	Involuntary context switches: 40
+	Swaps: 0
+	File system inputs: 296
+	File system outputs: 160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 12:46:09 UTC 2026

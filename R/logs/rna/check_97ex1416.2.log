@@ -1,0 +1,23 @@
+Tue Dec 29 03:31:02 UTC 2026
+RETICULATE_USE_MANAGED_VENV=no UV_OFFLINE=1 RETICULATE_PYTHON=/data2/codex/work/environments/astra/bin/python Rscript verification/rna/check_97ex1416.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Error in `transmute()`:
+ℹ In argument: `arm = label`.
+Caused by error:
+! object 'label' not found
+Backtrace:
+     ▆
+  1. ├─... %>% transmute(arm = label, observed = n, points = mean)
+  2. ├─dplyr::transmute(., arm = label, observed = n, points = mean)
+  3. ├─dplyr:::transmute.data.frame(., arm = label, observed = n, points = mean)
+  4. │ └─dplyr:::mutate_cols(.data, dots, by)
+  5. │   ├─base::withCallingHandlers(...)
+  6. │   └─dplyr:::mutate_col(dots[[i]], data, mask, new_columns)
+  7. │     └─mask$eval_all_mutate(quo)
+  8. │       └─dplyr (local) eval()
+  9. └─base::.handleSimpleError(...)
+ 10.   └─dplyr (local) h(simpleError(msg, call))
+ 11.     └─rlang::abort(message, class = error_class, parent = parent, call = error_call)
+Execution halted

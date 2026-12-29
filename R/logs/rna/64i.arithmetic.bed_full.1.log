@@ -1,0 +1,79 @@
+Sun Dec 27 11:28:43 UTC 2026
+ATAC_DIVISOR=arithmetic ATAC_UNIVERSE=bed_full Rscript 64_atac/section_64i_dates.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+Dividing the supplied size vectors by their arithmetic mean
+    date          size_factors     N  sig   up down median_lfc up_share
+1 250310 diffbind_full_library 74435 3082 2247  835  0.2425222 0.729072
+    date size_factors     N   sig   up down  median_lfc  up_share
+1 250310    RLE_peaks 74435 10073 4066 6007 0.009570421 0.4036533
+    date          size_factors     N  sig   up down median_lfc  up_share
+1 250731 diffbind_full_library 74435 7629 3777 3852 0.05828928 0.4950845
+    date size_factors     N  sig   up down median_lfc  up_share
+1 250731    RLE_peaks 74435 9172 3707 5465 0.01460029 0.4041648
+                                                  scale called_in scored_in
+diffbind_full_library 250310 up   diffbind_full_library    250310    250731
+diffbind_full_library 250310 down diffbind_full_library    250310    250731
+diffbind_full_library 250731 up   diffbind_full_library    250731    250310
+diffbind_full_library 250731 down diffbind_full_library    250731    250310
+RLE_peaks 250310 up                           RLE_peaks    250310    250731
+RLE_peaks 250310 down                         RLE_peaks    250310    250731
+RLE_peaks 250731 up                           RLE_peaks    250731    250310
+RLE_peaks 250731 down                         RLE_peaks    250731    250310
+                                  direction n_called same_sign_in_other_date
+diffbind_full_library 250310 up          up     2247                    2234
+diffbind_full_library 250310 down      down      835                     828
+diffbind_full_library 250731 up          up     3777                    3759
+diffbind_full_library 250731 down      down     3852                    3280
+RLE_peaks 250310 up                      up     4066                    3963
+RLE_peaks 250310 down                  down     6007                    5835
+RLE_peaks 250731 up                      up     3707                    3638
+RLE_peaks 250731 down                  down     5465                    5140
+                                  also_sig_same_sign_in_other_date
+diffbind_full_library 250310 up                               1512
+diffbind_full_library 250310 down                              586
+diffbind_full_library 250731 up                               1512
+diffbind_full_library 250731 down                              586
+RLE_peaks 250310 up                                           2257
+RLE_peaks 250310 down                                         3253
+RLE_peaks 250731 up                                           2257
+RLE_peaks 250731 down                                         3253
+                                  median_lfc_other_date pct_same_sign
+diffbind_full_library 250310 up               1.3067684      99.42145
+diffbind_full_library 250310 down            -1.3827545      99.16168
+diffbind_full_library 250731 up               0.9582104      99.52343
+diffbind_full_library 250731 down            -0.4461392      85.15057
+RLE_peaks 250310 up                           0.8960738      97.46680
+RLE_peaks 250310 down                        -0.7093251      97.13667
+RLE_peaks 250731 up                           0.7174655      98.13866
+RLE_peaks 250731 down                        -0.5237640      94.05306
+                                  missing_score
+diffbind_full_library 250310 up               0
+diffbind_full_library 250310 down             0
+diffbind_full_library 250731 up               0
+diffbind_full_library 250731 down             0
+RLE_peaks 250310 up                           0
+RLE_peaks 250310 down                         0
+RLE_peaks 250731 up                           0
+RLE_peaks 250731 down                         0
+                                                         subset
+250731_without_ctrl6_diffbind_full_library 250731_without_ctrl6
+250731_without_ctrl6_RLE_peaks             250731_without_ctrl6
+all_without_ctrl6_diffbind_full_library       all_without_ctrl6
+all_without_ctrl6_RLE_peaks                   all_without_ctrl6
+                                                    size_factors n_libraries
+250731_without_ctrl6_diffbind_full_library diffbind_full_library           5
+250731_without_ctrl6_RLE_peaks                         RLE_peaks           5
+all_without_ctrl6_diffbind_full_library    diffbind_full_library          11
+all_without_ctrl6_RLE_peaks                            RLE_peaks          11
+                                               N   sig   up  down  median_lfc
+250731_without_ctrl6_diffbind_full_library 74435  5385 3260  2125 0.134908107
+250731_without_ctrl6_RLE_peaks             74435  6141 2324  3817 0.013831916
+all_without_ctrl6_diffbind_full_library    74435 11478 8213  3265 0.191882945
+all_without_ctrl6_RLE_peaks                74435 18273 8132 10141 0.003441014
+                                            up_share
+250731_without_ctrl6_diffbind_full_library 0.6053853
+250731_without_ctrl6_RLE_peaks             0.3784400
+all_without_ctrl6_diffbind_full_library    0.7155428
+all_without_ctrl6_RLE_peaks                0.4450282
+Saved per-date, holdout and control-omission results in 64_atac/arithmetic/replication_bed 
+Sun Dec 27 11:31:55 UTC 2026

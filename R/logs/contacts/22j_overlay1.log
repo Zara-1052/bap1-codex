@@ -1,0 +1,94 @@
+Mon Dec 28 23:16:40 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 22_ubiquitin/section_22j_sensitivity.R
+9a6fa37258192765bc0663bbff9f9628138a86ed19eb2ef2537b95c69c0d7526  22_ubiquitin/section_22j_sensitivity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Primary control-active shares
+SRR37101563 SRR37101564 SRR37101565 SRR37101566 SRR37101567 SRR37101568 
+  0.1266141   0.1293543   0.1402933   0.1388871   0.1157593   0.1147318 
+SRR37101569 SRR37101570 SRR37101572 SRR37101573 SRR37101574 SRR37101575 
+  0.1052307   0.1052396   0.1130972   0.1034242   0.0810316   0.1031598 
+              setting                group mean_over_dates sd_over_dates
+               <char>               <char>           <num>         <num>
+1:           q1_dedup me3_only_minus_quiet    0.0048347860    0.03212531
+2:            q30_all me3_only_minus_quiet   -0.0021020778    0.03644108
+3:          q30_dedup me3_only_minus_quiet   -0.0006051482    0.03322349
+4: q30_dedup_150to300 me3_only_minus_quiet   -0.0398925582    0.02800677
+5:    q30_dedup_gt300 me3_only_minus_quiet    0.0249061766    0.11205227
+6:    q30_dedup_lt150 me3_only_minus_quiet    0.0143708448    0.02898939
+7:          q42_dedup me3_only_minus_quiet   -0.0039057908    0.03232178
+      min_date     max_date n_dates n_dates_negative
+         <num>        <num>   <int>            <int>
+1: -0.03593432  0.038581638       4                2
+2: -0.04881169  0.032704303       4                2
+3: -0.04166832  0.036023437       4                2
+4: -0.07032619 -0.004775298       4                4
+5: -0.05658222  0.189785119       4                3
+6: -0.01582410  0.041501872       4                2
+7: -0.04400815  0.031342889       4                2
+                     setting                group mean_over_dates sd_over_dates
+                      <char>               <char>           <num>         <num>
+1:       lab_map__lab_labels me3_only_minus_quiet     -0.03327591    0.06550759
+2:      lab_map__full_labels me3_only_minus_quiet     -0.03309343    0.06518606
+3:      full_map__lab_labels me3_only_minus_quiet     -0.03703326    0.04822894
+4:     full_map__full_labels me3_only_minus_quiet     -0.03018274    0.05442038
+5:   q1__lab_map__lab_labels me3_only_minus_quiet     -0.02947304    0.06506509
+6:  q1__lab_map__full_labels me3_only_minus_quiet     -0.02929263    0.06479614
+7:  q1__full_map__lab_labels me3_only_minus_quiet     -0.03334112    0.05090104
+8: q1__full_map__full_labels me3_only_minus_quiet     -0.01812094    0.06234171
+      min_date     max_date n_dates n_dates_negative
+         <num>        <num>   <int>            <int>
+1: -0.09418286  0.036023437       3                2
+2: -0.09405992  0.035619882       3                2
+3: -0.09201474 -0.001873878       3                3
+4: -0.09146949  0.012482660       3                2
+5: -0.09106643  0.038581638       3                2
+6: -0.09094660  0.038244445       3                2
+7: -0.09078412  0.006157327       3                2
+8: -0.08436882  0.039393630       3                2
+Saved filter, flank and index comparisons in 92_provenance/tables/overlay/sensitivity 
+	Command being timed: "Rscript 22_ubiquitin/section_22j_sensitivity.R"
+	User time (seconds): 2.97
+	System time (seconds): 0.14
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 172272
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 59809
+	Voluntary context switches: 28
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3872
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:16:43 UTC 2026

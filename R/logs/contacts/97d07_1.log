@@ -1,0 +1,66 @@
+Tue Dec 29 03:11:22 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_contact_discussion/section_97d07_DNA_coverage.R
+293759ae93851951b9d844ed84fb2c1aa8b027d3ffcf97e24babffe7cc1c74dd  97_contact_discussion/section_97d07_DNA_coverage.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom     start       end exact_n         reason
+1 chr19  37425000  37450000       0 no common CpGs
+2  chr1 167675000 167700000     418  regional mask
+3  chr4  99650000  99675000       0 no common CpGs
+  chrom     start       end start_excluded end_excluded
+1  chr1 167675000 167700000      167685492    167685502
+       panel   field   n        mean  genome_lo  genome_hi     median positive
+1 multimodal adult_T 427  0.09211261 -0.3530968  0.5373220 -0.1553199      194
+2 multimodal adult_H 427  0.91438968  0.5818372  1.2469422  0.3985709      329
+3 multimodal adult_M 427 -0.82671819 -1.0305785 -0.6228578 -0.7483248       88
+4   coverage adult_T 428  0.09015378 -0.3562120  0.5365196 -0.1558317      194
+5   coverage adult_H 428  0.91309824  0.5805909  1.2456056  0.3933830      330
+6   coverage adult_M 428 -0.82745419 -1.0319775 -0.6229309 -0.7490286       88
+Saved the support audit and both group averages in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d07_DNA_coverage.R"
+	User time (seconds): 2.38
+	System time (seconds): 0.24
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 347168
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 92697
+	Voluntary context switches: 30
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:11:25 UTC 2026

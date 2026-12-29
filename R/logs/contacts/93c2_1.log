@@ -1,0 +1,119 @@
+Tue Dec 29 00:15:02 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93c2_gene_directions.R
+9f5aded7a29d76fcbe9a720e0c3f465c2d393e531545540726e237823add980d  93_rechecks/section_93c2_gene_directions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Warning message:
+Unknown or uninitialised column: `from_48g`. 
+# A tibble: 16 × 6
+   form  method     genes positive negative  tied
+   <chr> <chr>      <int>    <int>    <int> <int>
+ 1 H     equal       1352      732      620     0
+ 2 M     equal       1352      640      712     0
+ 3 S     equal       1352      769      583     0
+ 4 T     equal       1352      697      655     0
+ 5 H     reweighted  1352      746      606     0
+ 6 M     reweighted  1352      604      748     0
+ 7 S     reweighted  1352      794      558     0
+ 8 T     reweighted  1352      658      694     0
+ 9 H     pooled      1352      746      606     0
+10 M     pooled      1352      604      748     0
+11 S     pooled      1352      794      558     0
+12 T     pooled      1352      658      694     0
+13 H     from_48g    1352      746      606     0
+14 M     from_48g    1352      604      748     0
+15 S     from_48g    1352      794      558     0
+16 T     from_48g    1352      658      694     0
+# A tibble: 4 × 4
+  form  changed_by_weights changed_by_normalization     n
+  <chr> <lgl>              <lgl>                    <int>
+1 H     TRUE               FALSE                       90
+2 M     TRUE               FALSE                       92
+3 S     TRUE               FALSE                       87
+4 T     TRUE               FALSE                       95
+# A tibble: 1 × 11
+  id    name  chrom form  assignments equal reweighted pooled changed_by_weights
+  <chr> <chr> <chr> <chr>       <int> <dbl>      <dbl>  <dbl> <lgl>             
+1 ENSM… Usp7  chr16 S              36  1.32      -1.91  -1.91 TRUE              
+# ℹ 2 more variables: changed_by_normalization <lgl>, from_48g <dbl>
+                  id name split  high   low share_change      equal reweighted
+1 ENSMUSG00000022710 Usp7     0 19064 19063    -3.952569 0.02777778 0.06456477
+2 ENSMUSG00000022710 Usp7    30 19064 19063    -3.952569 0.02777778 0.06415688
+3 ENSMUSG00000022710 Usp7     1 19064 19063    -3.952569 0.02777778 0.06411613
+4 ENSMUSG00000022710 Usp7     6 19064 19063    -3.952569 0.02777778 0.06357652
+5 ENSMUSG00000022710 Usp7    31 19064 19063    -3.952569 0.02777778 0.06348704
+6 ENSMUSG00000022710 Usp7     7 19064 19063    -3.952569 0.02777778 0.06308722
+      pooled
+1 0.06453806
+2 0.06410644
+3 0.06407580
+4 0.06359959
+5 0.06341814
+6 0.06309643
+# A tibble: 4 × 9
+  drop  form  assignments adult_high adult_low   adult adult_b1 adult_b2     P12
+  <chr> <chr>       <int>      <dbl>     <dbl>   <dbl>    <dbl>    <dbl>   <dbl>
+1 full  H              36     -1.54     -1.62   0.0822   0.0789   0.0854  0.0137
+2 full  M              36      1.68      1.80  -0.125   -0.139   -0.111  -0.0999
+3 full  S              36     -1.99     -2.17   0.180    0.185    0.175   0.0368
+4 full  T              36      0.141     0.183 -0.0421  -0.0570  -0.0271 -0.0839
+# A tibble: 4 × 8
+  form  genes n_pos n_neg estimate     se       lo     hi
+  <chr> <int> <int> <int>    <dbl>  <dbl>    <dbl>  <dbl>
+1 H      1352   746   606   0.0821 0.0356  0.00721 0.157 
+2 M      1352   604   748  -0.125  0.0675 -0.267   0.0169
+3 T      1352   658   694  -0.0422 0.0530 -0.154   0.0692
+4 share  1352   794   558   0.180  0.0433  0.0889  0.271 
+   form estimate_review estimate_gene    difference exclusion_changed
+1     T     -0.04207491   -0.04216187  8.696308e-05             FALSE
+2     M     -0.12490835   -0.12494349  3.513625e-05             FALSE
+3     H      0.08215520    0.08210355  5.165624e-05             FALSE
+4 share      0.17986000    0.17986094 -9.431510e-07             FALSE
+Saved assignment and gene reductions in 93_rechecks/tables/inside 
+	Command being timed: "Rscript 93_rechecks/section_93c2_gene_directions.R"
+	User time (seconds): 6.82
+	System time (seconds): 0.22
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 292540
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 111390
+	Voluntary context switches: 29
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 1152
+	File system outputs: 1024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:15:09 UTC 2026

@@ -1,0 +1,92 @@
+Mon Dec 28 22:50:00 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_scale/section_65gs16_weighted_peaks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   gene mecp2_mean_fold
+1 Sf3b4     -0.12675442
+2  Kng1      0.07051151
+9822 master rows with values, 9820 recovered, largest difference 4.884981e-15 
+
+Has DOWN peak(s) only        Has UP peak(s)  No significant peaks 
+                  518                  2052                 18616 
+
+Has DOWN peak(s) only        Has UP peak(s)  No significant peaks 
+                  307                  1204                  8309 
+     gene mecp2_mean_fold                  cls  n    weight         fold  both
+1 Ldlrap1     0.056624418 No significant peaks 10 27.763480  0.056624418 FALSE
+2    Mdn1    -0.038810511 No significant peaks 12 26.007924 -0.038810511 FALSE
+3  Cstdc5     0.093880010 No significant peaks  1  1.611230  0.093880010 FALSE
+4   Umad1     0.007595911 No significant peaks 12 26.171010  0.007595911 FALSE
+5  Dnajc3    -0.065829403 No significant peaks  3  7.828889 -0.065829403 FALSE
+6   Apela    -0.095744909 No significant peaks  1  2.101223 -0.095744909 FALSE
+     weighted  unweighted       linear unweighted_all
+1  0.05765015  0.03605090  0.069456595     0.04528923
+2 -0.26239059 -0.25518010 -0.037935467    -0.03963495
+3  0.79152120  0.79152120  0.093880010     0.09388001
+4  0.05737055  0.03353275  0.008953231     0.00446775
+5 -0.34210915 -0.29362027 -0.059911662    -0.06457897
+6 -0.68001535 -0.68001535 -0.095744909    -0.09574491
+# A tibble: 3 × 9
+  cls            n median_lab_fold median_recomputed_sh…¹ median_unshrunk_conc…²
+  <chr>      <int>           <dbl>                  <dbl>                  <dbl>
+1 Has DOWN …   307         -0.128                 -0.128                  -0.321
+2 Has UP pe…  1204          0.224                  0.224                   0.318
+3 No signif…  8309         -0.0211                -0.0211                 -0.135
+# ℹ abbreviated names: ¹​median_recomputed_shrunk, ²​median_unshrunk_concweighted
+# ℹ 4 more variables: median_unshrunk_unweighted <dbl>, frac_neg_shrunk <dbl>,
+#   frac_neg_unshrunk <dbl>, gene_class <chr>
+                                           analysis                  cls
+3                       lab_Fold_all_chrom_qm_genes No significant peaks
+7                                lab_Fold_autosomal No significant peaks
+11                  lab_ConcDiff_unshrunk_autosomal No significant peaks
+15       fall2025__diffbind_full__cond__lab_classes No significant peaks
+19       fall2025__diffbind_full__cond__own_classes No significant peaks
+23          fall2025__share_q30u__cond__lab_classes No significant peaks
+27          fall2025__share_q30u__cond__own_classes No significant peaks
+31             fall2025__aut_q15__cond__lab_classes No significant peaks
+35             fall2025__aut_q15__cond__own_classes No significant peaks
+39          fall2025__background__cond__lab_classes No significant peaks
+43          fall2025__background__cond__own_classes No significant peaks
+47          fall2025__percentile__cond__lab_classes No significant peaks
+51          fall2025__percentile__cond__own_classes No significant peaks
+55           fall2025__rle_peaks__cond__lab_classes No significant peaks
+59           fall2025__rle_peaks__cond__own_classes No significant peaks
+63 fall2025__diffbind_full__batch_cond__lab_classes No significant peaks
+67 fall2025__diffbind_full__batch_cond__own_classes No significant peaks
+71    fall2025__share_q30u__batch_cond__lab_classes No significant peaks
+75    fall2025__share_q30u__batch_cond__own_classes No significant peaks
+79    fall2025__percentile__batch_cond__lab_classes No significant peaks
+83    fall2025__percentile__batch_cond__own_classes No significant peaks
+87             fall2025__outside__cond__lab_classes No significant peaks
+91             fall2025__outside__cond__own_classes No significant peaks
+95     fall2025__percentile_full__cond__lab_classes No significant peaks
+99     fall2025__percentile_full__cond__own_classes No significant peaks
+   n_genes      median frac_negative
+3     8309 -0.02114328     0.7515947
+7     8128 -0.02104598     0.7522146
+11    8128 -0.13468973     0.7635335
+15    8128 -0.15293632     0.7929380
+19    8121 -0.15223624     0.7916513
+23    8128 -0.11676539     0.7422490
+27    8170 -0.11720015     0.7428397
+31    8128 -0.12528998     0.7557825
+35    8169 -0.12598111     0.7567634
+39    8128 -0.10995732     0.7309301
+43    8175 -0.11036516     0.7317431
+47    8128 -0.26082892     0.9004675
+51    8089 -0.25768760     0.8943009
+55    8128 -0.12456630     0.7519685
+59    8163 -0.12519749     0.7530320
+63    8128 -0.15340226     0.7937992
+67    7973 -0.15348760     0.7944312
+71    8128 -0.11632095     0.7390502
+75    8008 -0.11789421     0.7432567
+79    8128 -0.26588639     0.9039124
+83    7880 -0.26167978     0.8994924
+87    8128 -0.10995020     0.7309301
+91    8175 -0.11035643     0.7317431
+95    8128 -0.26082876     0.9004675
+99    8089 -0.25768916     0.8943009
+Saved gene classes, weight totals and effects in 65_gst_scale/tables 
+Mon Dec 28 22:50:11 UTC 2026

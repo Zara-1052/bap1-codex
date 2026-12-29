@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/chromatin/replay_29sp20.py", line 69, in replay
+    getattr(module,entry)()
+  File "/data2/bap1-r/work/chromatin/panel29_r5xklqb0/k36_uniform/k36_uniform.py", line 28, in run
+    np.testing.assert_allclose(scale,read(TAB/'specificity_empirical.tsv').query("mark=='k36me3' and half==@code and gt==@label").upper,rtol=1e-7)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=0
+
+Mismatched elements: 6 / 6 (100%)
+Max absolute difference among violations: 0.00059124
+Max relative difference among violations: 0.00172528
+ ACTUAL: array([0.248805, 0.247844, 0.342102, 0.241028, 0.273457, 0.2906  ])
+ DESIRED: array([0.249235, 0.248273, 0.342693, 0.241444, 0.273929, 0.291102])

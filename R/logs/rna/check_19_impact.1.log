@@ -1,0 +1,48 @@
+Sat Dec 26 14:40:18 UTC 2026
+Rscript verification/rna/check_19_impact.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+        
+         FALSE TRUE
+  lab100     6    4
+  lab25      8    3
+    chapter                            file byte_equal          field changed
+301      19     resolution_rotations.tsv.gz      FALSE           ess1    2136
+302      19     resolution_rotations.tsv.gz      FALSE           ess0    2160
+171      19  lab100_rotation_results.tsv.gz      FALSE  baseline_test      12
+170      19  lab100_rotation_results.tsv.gz      FALSE baseline_train     219
+214      19 lab25_joint_measurements.tsv.gz      FALSE           ess0      34
+299      19     resolution_rotations.tsv.gz      FALSE       min_drop    2226
+298      19     resolution_rotations.tsv.gz      FALSE         effect    2248
+305      19          resolution_summary.tsv      FALSE            low      91
+300      19     resolution_rotations.tsv.gz      FALSE       max_drop    2238
+206      19 lab25_joint_measurements.tsv.gz      FALSE             df      20
+         max_abs worst_row sign_changed threshold_changed
+301 2.420795e-07      1633            0                 0
+302 1.019011e-07      1945            0                 0
+171 8.250000e-08       144            0                 0
+170 8.240000e-08       144            0                 0
+214 7.000000e-08       103            0                 0
+299 6.670790e-08      1954            0                 0
+298 6.156343e-08      1954            0                 0
+305 6.156343e-08        32            0                 0
+300 5.848288e-08      1954            0                 0
+206 5.800000e-08       108            0                 0
+    chapter                           file byte_equal                   field
+230      19  lab25_rotation_balance.tsv.gz      FALSE standardized_difference
+234      19  lab25_rotation_results.tsv.gz      FALSE          baseline_train
+388      16 plot_16x3_counts_libraries.tsv      FALSE              group_mean
+410      16 plot_16x3_pooled_libraries.tsv      FALSE              group_mean
+    changed      max_abs worst_row sign_changed threshold_changed
+230     526 8.219414e-09       178            2                 0
+234     219 3.380000e-08       216            1                 0
+388       9 3.729655e-17        28            3                 0
+410      12 3.469447e-17        22            6                 0
+     section fields outside_archived_input outside_after_connection
+19e      19e   1190                      0                        7
+19g      19g    208                      0                      282
+19hi    19hi    160                      0                      503
+     decision_changes outside_source_replay missing_disagreement
+19e                 0                     0                    0
+19g                 0                     0                    0
+19hi                0                     0                    0
+Sat Dec 26 14:40:31 UTC 2026

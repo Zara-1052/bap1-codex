@@ -1,0 +1,57 @@
+Mon Dec 28 23:49:05 UTC 2026
+ Rscript 65_gst_genes/section_65gg18c_auc_sensitivity.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+             model printed_group first_gene cases controls count raw_scores
+12904 baseline_hmc         12904       Ly96    38       21   798          2
+12748 baseline_hmc         12748      Marco    26       25   650          2
+8841  baseline_hmc          8841      Myo1b    37       13   481          2
+9969  baseline_hmc          9969      Ttll4    39       12   468          2
+8929  baseline_hmc          8929    Zc3h12d    36        8   288          2
+12854 baseline_hmc         12854     Adhfe1    22       28   616          2
+        raw_low  raw_high common_score within_wins excess_wins
+12904 0.4506702 0.4506702   -0.1979631       288.5      -110.5
+12748 0.4558435 0.4558435   -0.1770873       233.0       -92.0
+8841  0.5937770 0.5937770    0.3796015       316.0        75.5
+9969  0.5529494 0.5529494    0.2125949       163.5       -70.5
+8929  0.5904157 0.5904157    0.3656843       214.0        70.0
+12854 0.4523935 0.4523935   -0.1910045       246.0       -62.0
+                     model printed_group    first_gene cases controls count
+5905 baseline_hmc_and_ATAC          5905         Cdkl2     6       12    72
+4475 baseline_hmc_and_ATAC          4475 4833420G17Rik     7        9    63
+6294 baseline_hmc_and_ATAC          6294         Blvra     9       13   117
+4258 baseline_hmc_and_ATAC          4258         Cenpx     5        4    20
+5921 baseline_hmc_and_ATAC          5921         Acad9     3        9    27
+4117 baseline_hmc_and_ATAC          4117         Aipl1     7        9    63
+     raw_scores   raw_low  raw_high common_score within_wins excess_wins
+5905          2 0.2772601 0.2772601   -0.9580931        51.0        15.0
+4475          2 0.3674073 0.3674073   -0.5433558        20.5       -11.0
+6294          2 0.2717539 0.2717539   -0.9857423        50.0        -8.5
+4258          2 0.5460537 0.5460537    0.1847386         2.0        -8.0
+5921          2 0.2504265 0.2504265   -1.0963389         6.0        -7.5
+4117          2 0.3890774 0.3890774   -0.4511920        24.5        -7.0
+                                      model total_pairs tied_pairs split_groups
+baseline_hmc                   baseline_hmc    81741137     133381          140
+baseline_hmc_and_ATAC baseline_hmc_and_ATAC    35573040      11871          337
+                      split_pairs extra_wins   raw_AUC  tied_AUC raw_minus_tied
+baseline_hmc                36018     -353.0 0.7617346 0.7617389  -4.318511e-06
+baseline_hmc_and_ATAC        3422      -63.5 0.7930584 0.7930602  -1.785060e-06
+                                                 model   ordering
+baseline_hmc original                     baseline_hmc   original
+baseline_hmc printed                      baseline_hmc    printed
+baseline_hmc alphabetic                   baseline_hmc alphabetic
+baseline_hmc reversed                     baseline_hmc   reversed
+baseline_hmc_and_ATAC original   baseline_hmc_and_ATAC   original
+baseline_hmc_and_ATAC printed    baseline_hmc_and_ATAC    printed
+baseline_hmc_and_ATAC alphabetic baseline_hmc_and_ATAC alphabetic
+baseline_hmc_and_ATAC reversed   baseline_hmc_and_ATAC   reversed
+                                 distinct_scores       auc common_AUC
+baseline_hmc original                        876 0.7617346  0.7617389
+baseline_hmc printed                         866 0.7617281  0.7617389
+baseline_hmc alphabetic                      869 0.7617345  0.7617389
+baseline_hmc reversed                        858 0.7617340  0.7617389
+baseline_hmc_and_ATAC original              4749 0.7930584  0.7930602
+baseline_hmc_and_ATAC printed               4739 0.7930584  0.7930602
+baseline_hmc_and_ATAC alphabetic            4749 0.7930584  0.7930602
+baseline_hmc_and_ATAC reversed              4744 0.7930596  0.7930602
+Saved the case-control tie accounting and all eight refits in 65_gst_genes/tables 
+Mon Dec 28 23:49:11 UTC 2026

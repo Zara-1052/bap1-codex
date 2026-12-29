@@ -1,0 +1,106 @@
+Sun Dec 27 12:46:46 UTC 2026
+Rscript 78_cortical_tet/section_78h_filter_consequences.R
+e3c7e008be8372f955967dc666b344cabba2c3b22d1e783db618fc1fe1d2bcf8  78_cortical_tet/section_78h_filter_consequences.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+          Probe_ID chrom     start type
+1  cg37123557_BC21  chr1  78433669   II
+2  cg37363923_TC11  chr1 118012645    I
+3  cg38143154_TC21  chr2  24182298   II
+4  cg38650651_TC11  chr2  87635472    I
+5  cg41384539_TC21  chr4 123712918   II
+6  cg42014035_BO21  chr5  33683035   II
+7  cg44344726_TC11  chr7  26939334    I
+8  cg44353957_TC21  chr7  27608749   II
+9  cg44736739_TC21  chr7  75757073   II
+10 cg47183917_TC11  chr9 103265965    I
+11 cg28992761_BC21 chr10 112160381   II
+12 cg29883356_TC11 chr11  86649052    I
+13 cg31064713_BC21 chr12 105175356   II
+14 cg31346120_TC21 chr13  23535451   II
+15 cg32978156_TC21 chr14 120456590   II
+16 cg34854542_BC21 chr17  33749796   II
+17 cg35616438_BC21 chr18  37753253   II
+  changed_identity changed_use  n
+1            FALSE       FALSE 48
+            group    old    new added
+1       all_sites 178687 178704    17
+2             all  95350  95355     5
+3            long  30211  30212     1
+4         shorter  43342  43346     4
+5    shorter_both  14552  14554     2
+6      shorter_gc  11479  11480     1
+7           other  22697  22698     1
+8    pc_expressed  34783  34786     3
+9    gc_expressed  62559  62563     4
+10  shared_active  31876  31879     3
+11 atac_gain_core   2721   2722     1
+12  gc_late_flank   2433   2434     1
+13  pc_late_flank  13101  13103     2
+14   pc_both_core  12640  12642     2
+15  pc_both_flank  23093  23094     1
+16  pc_early_core   3134   3135     1
+17 pc_early_flank   9708   9709     1
+                      key n_old n_new changed_bin new_probe_selected
+1      chip.0.KO.all.mean 35453 35455          16                 10
+2     chip.1.Hxd.all.mean 35462 35466          21                 10
+3     chip.0.Hxd.all.mean 35453 35455          16                  8
+4      chip.0.AK.all.mean 35453 35455          16                  7
+5 original.1.Hxd.all.full 35430 35433          12                  7
+6  chip.1.AK.all.controls 35444 35448          16                  9
+  old_probe_switched different_tail
+1                 40             50
+2                 36             46
+3                 36             44
+4                 35             42
+5                 33             40
+6                 31             40
+  analysis comparisons   max_point   max_lower  max_upper direction_changes
+1     chip         162 0.004090021 0.042873045 0.04219268                 0
+2 original         432 0.005312622 0.052645252 0.05294970                 0
+3  regions         468 0.005658041 0.008974712 0.01348966                 0
+  interval_changes
+1                0
+2                1
+3                0
+  test_fold assay n_old n_new  effect_old  effect_new         delta decision
+1         0    KO 35454 35459 -0.16089177 -0.16096897 -7.720225e-05    FALSE
+2         0   Hxd 35454 35459  0.05580858  0.05574550 -6.307984e-05    FALSE
+3         0    AK 35454 35459 -1.86582614 -1.86614400 -3.178564e-04    FALSE
+4         1    KO 35444 35448 -0.24986312 -0.24971179  1.513239e-04    FALSE
+5         1   Hxd 35444 35448 -0.02227813 -0.02355579 -1.277658e-03    FALSE
+6         1    AK 35444 35448 -1.69521922 -1.69534671 -1.274859e-04    FALSE
+  group assay mark n_old effect_old    lo_old       hi_old n_new effect_new
+1  <NA>    AK    h 35719  -1.862677 -3.718841 -0.006512234 35721  -1.863324
+     lo_new      hi_new analysis         delta    delta_lo    delta_hi
+1 -3.730038 0.003389891 original -0.0006473684 -0.01119686 0.009902126
+  direction excludes_old excludes_new decision test_fold train_score subset
+1     FALSE         TRUE        FALSE     TRUE         0          AK    all
+  match
+1     h
+Probe membership and response changes saved in 78_cortical_tet/tables 
+	Command being timed: "Rscript 78_cortical_tet/section_78h_filter_consequences.R"
+	User time (seconds): 5.81
+	System time (seconds): 0.41
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 649248
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 174683
+	Voluntary context switches: 28
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 12:46:52 UTC 2026

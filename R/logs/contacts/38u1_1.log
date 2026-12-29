@@ -1,0 +1,109 @@
+Sun Dec 27 16:16:27 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38u1_level_and_gap.R
+8b528dffc68556c2e47c672e989d9bd144281de6760782e4e4e7762eadcca8f2  38_gene_contacts/section_38u1_level_and_gap.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        group      C_F1      C_F2      C_M1      C_M2      M_F1      M_F2
+       <char>     <num>     <num>     <num>     <num>     <num>     <num>
+1:    between 17.444087 17.063115 17.173501 16.923252 14.410360 14.406756
+2: within_top  6.135748  6.362304  6.167007  6.334183  8.103012  8.224936
+        M_M1      M_M2      ctrl       mut     delta
+       <num>     <num>     <num>     <num>     <num>
+1: 14.532052 14.516035 17.150989 14.466301 -2.684688
+2:  7.862713  7.977393  6.249811  8.042014  1.792203
+      top genes  bins tail_bins positive both_pos          gap
+   <lgcl> <int> <int>     <int>    <int>    <int>        <num>
+1:  FALSE  2338 49158      8901     1166      735 -0.007322106
+2:   TRUE   584 13409      2441      447      360  1.792203178
+   fifth genes         mean     pool_lo    pool_hi positive both_pos
+   <int> <int>        <num>       <num>      <num>    <int>    <int>
+1:     1   584  0.003053109 -0.12363853 0.12974475      288      175
+2:     2   585  0.041702221 -0.10021537 0.18361982      295      180
+3:     3   584 -0.133188604 -0.28955725 0.02318004      277      166
+4:     4   585  0.058947428 -0.03658466 0.15447952      306      214
+5:     5   584  1.792203178  1.55419773 2.03020863      447      360
+     mark   side     ctrl      mut    effect         lo         hi         F1
+   <char> <char>    <num>    <num>     <num>      <num>      <num>      <num>
+1:      T    low 86.47442 85.88873 -0.585685 -0.7443125 -0.4270575 -0.5771007
+          F2         M1         M2
+       <num>      <num>      <num>
+1: -0.550972 -0.7248021 -0.4898651
+     mark   side     ctrl      mut   effect       lo       hi       F1       F2
+   <char> <char>    <num>    <num>    <num>    <num>    <num>    <num>    <num>
+1:      T   high 61.22987 65.77663 4.546759 3.910582 5.182935 4.746988 4.880467
+         M1       M2
+      <num>    <num>
+1: 3.975216 4.584364
+Index: <mark>
+     mark       high       low       gap genes positive both_pos      mean
+   <char>      <num>     <num>     <num> <int>    <int>    <int>     <num>
+1:      T  4.5467586 -0.585685  5.132444   584      545      522  5.132444
+2:      H -0.8658167 -2.658020  1.792203   584      447      360  1.792203
+3:      F -4.4654794 -3.014754 -1.450725   584      159      100 -1.450725
+     amount composition     H_high    H_low
+      <num>       <num>      <num>    <num>
+1: 2.115238  -0.3230344 -0.8658167 -2.65802
+   width    match top_n other_n  mass  top_neff other_neff       adult
+   <num>   <char> <int>   <int> <int>     <num>      <num>       <num>
+1:  0.05   common    86     118    86  86.00000  118.00000 -0.07841266
+2:  0.05 weighted    86     118    55  65.38016   71.25631 -0.25771800
+3:  0.10     full   584    2338   584 584.00000 2338.00000  1.79952528
+4:  0.10   common   134     219   134 134.00000  219.00000  0.18883981
+5:  0.10 weighted   134     219    68  88.59248  101.41745 -0.05622238
+6:  0.20   common   254     353   254 254.00000  353.00000  0.72898686
+7:  0.20 weighted   254     353    92 120.99213  124.14138 -0.13696478
+      adult_lo  adult_hi
+         <num>     <num>
+1: -0.46817197 0.3113466
+2: -0.91109462 0.3956586
+3:  1.55432534 2.0447252
+4:  0.07614291 0.3015367
+5: -0.56226337 0.4498186
+6:  0.59518091 0.8627928
+7: -0.42637402 0.1524445
+Saved two-scale comparisons and support diagnostics in 38_gene_contacts/tables/synthesis 
+	Command being timed: "Rscript 38_gene_contacts/section_38u1_level_and_gap.R"
+	User time (seconds): 0.45
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 87832
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 27544
+	Voluntary context switches: 28
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:16:27 UTC 2026

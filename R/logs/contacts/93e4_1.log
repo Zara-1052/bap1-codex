@@ -1,0 +1,64 @@
+Tue Dec 29 00:22:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 93_rechecks/historical/section_93e4_double_difference.R
+7260569a7675e46e7ec66153ddf03a9d2da50fcf5b6d38c69897a97a2c286973  93_rechecks/historical/section_93e4_double_difference.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Expected historical to corrected slope ratio 0.8274625 
+# A tibble: 4 × 4
+  lib   initial corrected change
+  <chr>   <dbl>     <dbl>  <dbl>
+1 del1    0.561     0.678  0.117
+2 del2   -0.995    -1.20  -0.207
+3 flox1   2.87      3.47   0.598
+4 flox2   5.81      7.02   1.21 
+              version  estimate       se        lo        hi
+1   double_difference -4.555475 1.618338 -7.955476 -1.155473
+2 single_strand_units -5.505355 1.955784 -9.614304 -1.396405
+Saved historical error and correction together in 93_rechecks/historical 
+	Command being timed: "Rscript 93_rechecks/historical/section_93e4_double_difference.R"
+	User time (seconds): 1.44
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 122768
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36460
+	Voluntary context switches: 27
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:22:45 UTC 2026

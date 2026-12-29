@@ -1,0 +1,21 @@
+Sat Dec 26 11:51:48 UTC 2026
+Rscript verification/rna/check_16t.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+
+FALSE  TRUE 
+    2   124 
+                                                   table                 field
+bap1_direct_comparison.tsv.10 bap1_direct_comparison.tsv  control_diff_pearson
+bap1_direct_comparison.tsv.13 bap1_direct_comparison.tsv control_diff_spearman
+                              rows checked missing_disagreement outside
+bap1_direct_comparison.tsv.10   81      81                    0       3
+bap1_direct_comparison.tsv.13   81      81                    0       3
+                              decision     max_abs largest_key example_key
+bap1_direct_comparison.tsv.10        0 0.003619921          56           2
+bap1_direct_comparison.tsv.13        0 0.007512855          56           2
+                                          current            reference  pass
+bap1_direct_comparison.tsv.10 -0.0029123591819853 -0.00272274555616718 FALSE
+bap1_direct_comparison.tsv.13 -0.0165850401010584  -0.0161378496322284 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/16t.tsv") : 
+  Inspect differences in verification/rna/16t.tsv
+Execution halted

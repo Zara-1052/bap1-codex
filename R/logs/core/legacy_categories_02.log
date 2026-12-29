@@ -1,0 +1,124 @@
+Sat Dec 26 11:00:48 UTC 2026
+Rscript 06_reported_regions/historical/section_06c_peak_categories.R
+cc90197c7ad87905204b0166fe849b5b08dacfb7590e2148db34983e2c4df517  06_reported_regions/historical/section_06c_peak_categories.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 7
+  modification k119ub_category total n_sig n_hyper n_hypo pct_sig
+  <chr>        <chr>           <int> <int>   <int>  <int>   <dbl>
+1 5hmC         Invariant       19352  3831    2032   1799    19.8
+2 5hmC         K119ub Gained   16619  4494    2786   1708    27  
+3 5hmC         K119ub Lost      5016   848     395    453    16.9
+4 5mC          Invariant       19352  6548    2929   3619    33.8
+5 5mC          K119ub Gained   16619  7797    5936   1861    46.9
+6 5mC          K119ub Lost      5016  1590     390   1200    31.7
+# A tibble: 6 × 5
+  k119ub_category modification control mutant pvalue
+  <chr>           <chr>          <dbl>  <dbl>  <dbl>
+1 Invariant       5hmC           0.173  0.174 0.343 
+2 Invariant       5mC            0.494  0.493 0.2   
+3 K119ub Gained   5hmC           0.194  0.200 0.0286
+4 K119ub Gained   5mC            0.482  0.507 0.0286
+5 K119ub Lost     5hmC           0.141  0.139 0.2   
+6 K119ub Lost     5mC            0.517  0.506 0.0286
+# A tibble: 3 × 5
+  k119ub_category     n     rho    slope       r2
+  <chr>           <int>   <dbl>    <dbl>    <dbl>
+1 Invariant       19352  0.131   0.0338  0.0169  
+2 K119ub Gained   16619  0.278   0.0476  0.0830  
+3 K119ub Lost      5016 -0.0323 -0.00604 0.000682
+Spearman across all peaks 0.3219786 
+        restored
+archived FALSE  TRUE
+   FALSE 15358     4
+   TRUE      2 25623
+all 40987 tested peaks
+# A tibble: 2 × 5
+  k119ub_category mC_down_hmC_down mC_down_hmC_up mC_up_hmC_down mC_up_hmC_up
+  <chr>                      <int>          <int>          <int>        <int>
+1 K119ub Gained                186            728           1164          945
+2 K119ub Lost                  115            176            129           37
+genebody 25625 tested peaks
+# A tibble: 2 × 5
+  k119ub_category mC_down_hmC_down mC_down_hmC_up mC_up_hmC_down mC_up_hmC_up
+  <chr>                      <int>          <int>          <int>        <int>
+1 K119ub Gained                101            367            828          575
+2 K119ub Lost                   99            133            121           29
+outside_genebody 15362 tested peaks
+# A tibble: 2 × 5
+  k119ub_category mC_down_hmC_down mC_down_hmC_up mC_up_hmC_down mC_up_hmC_up
+  <chr>                      <int>          <int>          <int>        <int>
+1 K119ub Gained                 85            361            336          370
+2 K119ub Lost                   16             43              8            8
+restored_genebody 25627 tested peaks
+# A tibble: 2 × 5
+  k119ub_category mC_down_hmC_down mC_down_hmC_up mC_up_hmC_down mC_up_hmC_up
+  <chr>                      <int>          <int>          <int>        <int>
+1 K119ub Gained                101            367            828          575
+2 K119ub Lost                   99            133            121           29
+restored_outside 15360 tested peaks
+# A tibble: 2 × 5
+  k119ub_category mC_down_hmC_down mC_down_hmC_up mC_up_hmC_down mC_up_hmC_up
+  <chr>                      <int>          <int>          <int>        <int>
+1 K119ub Gained                 85            361            336          370
+2 K119ub Lost                   16             43              8            8
+Saved historical full-peak and alternative membership calculations in 06_reported_regions/historical/section102 
+              scope modification       direction target_category      delta_OR
+1          genebody          5mC Hypermethylated   K119ub Gained -3.016889e-04
+2          genebody          5mC  Hypomethylated   K119ub Gained -1.631484e-05
+3          genebody         5hmC Hypermethylated   K119ub Gained -1.474802e-03
+4          genebody         5hmC  Hypomethylated   K119ub Gained -5.207897e-05
+5          genebody          5mC Hypermethylated     K119ub Lost  4.202966e-05
+6          genebody          5mC  Hypomethylated     K119ub Lost  1.377245e-04
+7          genebody         5hmC Hypermethylated     K119ub Lost  5.981221e-05
+8          genebody         5hmC  Hypomethylated     K119ub Lost  8.479418e-05
+9  outside_genebody          5mC Hypermethylated   K119ub Gained  5.109075e-05
+10 outside_genebody          5mC  Hypomethylated   K119ub Gained -2.720833e-05
+11 outside_genebody         5hmC Hypermethylated   K119ub Gained  1.532186e-03
+12 outside_genebody         5hmC  Hypomethylated   K119ub Gained -3.479527e-05
+13 outside_genebody          5mC Hypermethylated     K119ub Lost -7.141810e-05
+14 outside_genebody          5mC  Hypomethylated     K119ub Lost -2.161524e-04
+15 outside_genebody         5hmC Hypermethylated     K119ub Lost -1.461776e-04
+16 outside_genebody         5hmC  Hypomethylated     K119ub Lost -1.026634e-04
+   changed
+1    FALSE
+2    FALSE
+3    FALSE
+4    FALSE
+5    FALSE
+6    FALSE
+7    FALSE
+8    FALSE
+9    FALSE
+10   FALSE
+11   FALSE
+12   FALSE
+13   FALSE
+14   FALSE
+15   FALSE
+16   FALSE
+	Command being timed: "Rscript 06_reported_regions/historical/section_06c_peak_categories.R"
+	User time (seconds): 13.21
+	System time (seconds): 0.33
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 535308
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 144372
+	Voluntary context switches: 65
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 52024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 11:01:01 UTC 2026

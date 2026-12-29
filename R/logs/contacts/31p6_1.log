@@ -1,0 +1,105 @@
+Sun Dec 27 14:15:10 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 31_panels/historical/section_31p6_partitions.R
+ee3a12f028286aac19bfe7cfb98cf1948ca16d5e75271c2dc455ae142cc5c933  31_panels/historical/section_31p6_partitions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    comparison compartment         target observed  expected      log2OE
+        <char>      <char>         <char>    <int>     <num>       <num>
+ 1:   A/B x PC adult_Acpmt          PC_up     9031  9274.177 -0.03833349
+ 2:   A/B x PC adult_Bcpmt          PC_up    10772 10528.823  0.03294194
+ 3:   A/B x PC adult_Acpmt        PC_down    14163 12854.497  0.13985373
+ 4:   A/B x PC adult_Bcpmt        PC_down    13285 14593.503 -0.13552799
+ 5:   A/B x PC adult_Acpmt   PC_invariant    21512 22577.326 -0.06973298
+ 6:   A/B x PC adult_Bcpmt   PC_invariant    26697 25631.674  0.05874994
+ 7:  A/B x TAD adult_Acpmt        TADs_up     6563 10725.641 -0.70863652
+ 8:  A/B x TAD adult_Bcpmt        TADs_up    14777 10614.359  0.47733614
+ 9:  A/B x TAD adult_Acpmt      TADs_down     2714  1875.228  0.53335468
+10:  A/B x TAD adult_Bcpmt      TADs_down     1017  1855.772 -0.86769977
+11:  A/B x TAD adult_Acpmt TADs_invariant    21951 18627.131  0.23688118
+12:  A/B x TAD adult_Bcpmt TADs_invariant    15110 18433.869 -0.28685524
+      residual
+         <num>
+ 1:  -2.525134
+ 2:   2.369912
+ 3:  11.541099
+ 4: -10.831658
+ 5:  -7.090002
+ 6:   6.654173
+ 7: -40.193638
+ 8:  40.403786
+ 9:  19.369431
+10: -19.470702
+11:  24.354034
+12: -24.481366
+   comparison      chi2    df  cramers_v            p
+       <char>     <num> <int>      <num>        <num>
+1:   A/B x PC  357.0607     2 0.06115899 2.919127e-78
+2:  A/B x TAD 5194.7338     2 0.28915052 0.000000e+00
+                    feature A_hits B_hits A_total B_total     log2_OR
+                     <char>  <int>  <int>   <int>   <int>       <num>
+1:             CTCF.analyze  26447   5673   44706   50754  3.52483207
+2:      adult_down_boundary   1357   1301   44706   50754  0.25085909
+3:         adult_down_loops   5003   1072   44706   50754  2.54596378
+4: adult_invariant_boundary  13581   8997   44706   50754  1.01801801
+5:    adult_invariant_loops  38324   6231   44706   50754  5.42318282
+6:        adult_up_boundary   1366   1658   44706   50754 -0.09958019
+7:           adult_up_loops   4910   2556   44706   50754  1.21818504
+     log2_OE_A unique_A unique_B unique_log2_OR
+         <num>    <num>    <num>          <num>
+1:  0.81406006    17564     4835      2.6195978
+2:  0.12450748     1279     1258      0.2126040
+3:  0.81433691     3851      854      2.4614523
+4:  0.36109988    10068     7694      0.7019641
+5:  0.87708867    21042     4147      3.3209846
+6: -0.05207279     1304     1606     -0.1211568
+7:  0.48981538     3864     1908      1.2762208
+   archive flagged corrected
+    <char>   <int>     <int>
+1:   March       0         0
+2:    June       8         8
+3:   July6       3         3
+	Command being timed: "Rscript 31_panels/historical/section_31p6_partitions.R"
+	User time (seconds): 3.49
+	System time (seconds): 0.21
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 349192
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 93296
+	Voluntary context switches: 27
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:15:14 UTC 2026

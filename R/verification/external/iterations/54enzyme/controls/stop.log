@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_54_controls.py", line 33, in <module>
+    try: run("tet_counts_initial",data/"geo",src/"endpoints.tsv",genome,out/"initial")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/R/verification/external/replay_54_controls.py", line 32, in run
+    exec(compile(body,str(file),"exec"),{"__name__":"__main__","__file__":str(file)})
+  File "/data2/codex/research/reviews/strand_biology/tet_counts_initial.py", line 172, in <module>
+    print(datetime.now(timezone.utc), "completed")
+    ^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/strand_biology/tet_counts_initial.py", line 153, in run
+    qc.append(dict(gsm=gsm,chrom=chrom,rows=n,ambiguous=excluded,reverse=rev))
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/reviews/strand_biology/tet_counts_initial.py", line 81, in count_chrom
+    code = np.zeros(256, np.int16) + 4
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Non-CG at reported CG coordinate on 1

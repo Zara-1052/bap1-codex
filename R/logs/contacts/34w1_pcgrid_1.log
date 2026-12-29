@@ -1,0 +1,89 @@
+Sun Dec 27 10:01:46 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34w1_pc1_in_context.R
+726a7cf2c942c634ac4c0d7c08d2bede59d1eff77e8f8fa80012858505b932ba  34_regional/section_34w1_pc1_in_context.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                      adult_ub_meanrank adult_k36me2_meanrank adult_ub_response
+adult_ub_meanrank            1.00000000            0.83157178       -0.00501896
+adult_k36me2_meanrank        0.83157178            1.00000000        0.04890623
+adult_ub_response           -0.00501896            0.04890623        1.00000000
+adult_k36me2_response       -0.11289542           -0.03796333        0.29189375
+                      adult_k36me2_response
+adult_ub_meanrank               -0.11289542
+adult_k36me2_meanrank           -0.03796333
+adult_ub_response                0.29189375
+adult_k36me2_response            1.00000000
+       p  bins adult_mc_response adult_hmc_response adult_total_response
+   <int> <int>             <num>              <num>                <num>
+1:     1  1385         4.9538413         -2.1789901             2.774851
+2:     2   792         3.8866136         -1.1065464             2.780067
+3:     3   624         3.5960338         -0.6350510             2.960983
+4:     4   773         2.3555951         -0.2315783             2.124017
+5:     5  1354         0.3516395          1.1284431             1.480083
+   all_CAC_diff adult_gst_response  cov_change
+          <num>              <num>       <num>
+1:     3.346407           13.33809 -0.56889364
+2:     3.355173           12.38620 -0.27365760
+3:     3.654259           12.97723 -0.25665569
+4:     3.422347           12.61384 -0.16165344
+5:     2.869122           11.47927  0.06554377
+              outcome     k     u     p     n       mean     median        q25
+               <char> <int> <int> <int> <int>      <num>      <num>      <num>
+1: adult_hmc_response     5     5     1  1385 -2.1789901 -1.4991849 -3.3118508
+2: adult_hmc_response     5     5     2   792 -1.1065464 -0.7318090 -1.8826926
+3: adult_hmc_response     5     5     3   624 -0.6350510 -0.5199589 -1.3834199
+4: adult_hmc_response     5     5     4   773 -0.2315783 -0.1821639 -1.0115809
+5: adult_hmc_response     5     5     5  1354  1.1284431  1.0295387  0.1953531
+          q75 n_pos n_gain_1 n_loss_1
+        <num> <int>    <int>    <int>
+1: -0.4438524   209       57      840
+2:  0.1113221   223       65      333
+3:  0.2472382   197       60      223
+4:  0.5647152   324      112      197
+5:  1.8901792  1085      693       55
+Saved the joint PC1 grid and distributions in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34w1_pc1_in_context.R"
+	User time (seconds): 23.52
+	System time (seconds): 0.44
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 491536
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 190852
+	Voluntary context switches: 27
+	Involuntary context switches: 34
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 10:02:10 UTC 2026

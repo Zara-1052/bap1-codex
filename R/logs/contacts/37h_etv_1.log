@@ -1,0 +1,97 @@
+Sat Dec 26 13:13:07 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 37_nuclear/section_37h_validate_etv1.R
+5116bae7ccfe1d68446c3020d380fdeb3625b282b4b6df895fd8947498e90b96  37_nuclear/section_37h_validate_etv1.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘Matrix’ was built under R version 4.4.3 
+                   sample  chrom bin_id   raw  balanced
+                   <char> <char>  <int> <num>     <num>
+1:             d8_ctrl_m6   chr1   6123  44.0  51.37692
+2:              d8_etv1KD   chr1   6190  64.2  71.19568
+3:   d14_ctrl_NovaXP_setA   chr1   7046 117.8 141.97066
+4: d14_etv1KD_NovaXP_setA   chr1   7693 196.0 260.30179
+    locus                 sample support balanced_oe_enh
+   <char>                 <char>   <num>           <num>
+1: enh001             d8_ctrl_m6       1        2.310907
+2: enh001              d8_etv1KD       1        2.281902
+3: enh001   d14_ctrl_NovaXP_setA       1        4.078238
+4: enh001 d14_etv1KD_NovaXP_setA       1        3.715421
+   comparison           score     n         r       rho       mean_a
+       <char>          <char> <int>     <num>     <num>        <num>
+1:  d8_ctrl5j balanced_oe_enh   195 0.9941162 0.9937626  3.918223793
+2:      d8_KD balanced_oe_enh   195 0.9912949 0.9901811  3.881809923
+3: d14_ctrl5j balanced_oe_enh   195 0.9962491 0.9954312  5.226119381
+4:     d14_KD balanced_oe_enh   195 0.9960760 0.9946301  4.794217787
+5:  d8_log2KD balanced_oe_enh   195 0.8631854 0.8719125 -0.009112716
+6: d14_log2KD balanced_oe_enh   195 0.8702474 0.8412306 -0.121137126
+        mean_b
+         <num>
+1:  3.58074334
+2:  3.53628126
+3:  4.83904519
+4:  4.44037480
+5: -0.01373744
+6: -0.11932852
+   comparison           score  group     n    published    measured
+       <char>          <char> <char> <int>        <num>       <num>
+1:         d8 balanced_oe_enh strong    41 -0.038878089 -0.03056543
+2:         d8 balanced_oe_enh   weak   104 -0.013012800 -0.02123825
+3:         d8 balanced_oe_enh     NC    50  0.023407065  0.01566321
+4:        d14 balanced_oe_enh strong    41 -0.268783116 -0.23058402
+5:        d14 balanced_oe_enh   weak   104 -0.125734135 -0.12279213
+6:        d14 balanced_oe_enh     NC    50  0.009494364 -0.02089468
+   measured_med measured_neg
+          <num>        <int>
+1: -0.010041674           22
+2: -0.025092993           60
+3: -0.007705129           26
+4: -0.221581000           41
+5: -0.126356607          103
+6: -0.027382612           34
+Saved raw, uniform and conditional score comparisons in 37_nuclear/tables 
+	Command being timed: "Rscript 37_nuclear/section_37h_validate_etv1.R"
+	User time (seconds): 11.09
+	System time (seconds): 0.76
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 685240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 398426
+	Voluntary context switches: 1907
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 13:13:19 UTC 2026

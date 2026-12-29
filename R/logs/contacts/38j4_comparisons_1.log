@@ -1,0 +1,194 @@
+Sat Dec 26 11:37:53 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38j4_assay_contrasts.R
+b2dc7ea5164361984be525fa16510eb6a8097f312357150e904c5713846234dd  38_gene_contacts/section_38j4_assay_contrasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom     pos  gene ac20_q ac20_tail       T8      T12
+   <char>   <int> <int>  <int>     <int>    <num>    <num>
+1:   chr1 6498831     7      5        -1 85.71429 71.42857
+   library forward reverse pct_forward pct_reverse
+    <char>   <num>   <num>       <num>       <num>
+1: ctrl_F1      25      10    72.00000    70.00000
+2: ctrl_F2      29      15    58.62069    93.33333
+3: ctrl_M1      10      18    70.00000    77.77778
+4: ctrl_M2      17      17    88.23529    70.58824
+5:  mut_F1      54      19    72.22222    78.94737
+6:  mut_F2      20      27    75.00000    70.37037
+7:  mut_M1      16      18    50.00000    88.88889
+8:  mut_M2      40      45    77.50000    68.88889
+EM random 1 5836 sites reaching this depth on both strands of every pool
+EM random 3 5502 sites reaching this depth on both strands of every pool
+EM developmental 1 22679 sites reaching this depth on both strands of every pool
+EM developmental 3 21272 sites reaching this depth on both strands of every pool
+WGBS dyad matched_1 303372 sites measured in every required animal
+WGBS same_strand matched_1 209479 sites measured in every required animal
+WGBS dyad matched_2 71690 sites measured in every required animal
+WGBS same_strand matched_2 48808 sites measured in every required animal
+WGBS dyad cross_1 87870 sites measured in every required animal
+WGBS same_strand cross_1 60121 sites measured in every required animal
+WGBS dyad cross_2 244271 sites measured in every required animal
+WGBS same_strand cross_2 167403 sites measured in every required animal
+WGBS dyad all_four 14598 sites measured in every required animal
+WGBS same_strand all_four 5874 sites measured in every required animal
+     assay         panel minimum   samples ranking       weight  group genes
+    <char>        <char>   <int>    <char>  <char>       <char> <char> <int>
+ 1:     EM        random       1       all    ac20 paired_genes    top   147
+ 2:     EM        random       1       all    ac20 paired_genes    top   147
+ 3:     EM        random       1       all    ac20 paired_genes    top   147
+ 4:     EM developmental       1       all    ac20 paired_genes    top   240
+ 5:     EM developmental       1       all    ac20 paired_genes    top   240
+ 6:     EM developmental       1       all    ac20 paired_genes    top   240
+ 7:   WGBS          dyad       1 matched_1    ac20 paired_genes    top   580
+ 8:   WGBS          dyad       1 matched_1    ac20 paired_genes    top   580
+ 9:   WGBS   same_strand       1 matched_1    ac20 paired_genes    top   568
+10:   WGBS   same_strand       1 matched_1    ac20 paired_genes    top   568
+11:   WGBS          dyad       1 matched_2    ac20 paired_genes    top   463
+12:   WGBS          dyad       1 matched_2    ac20 paired_genes    top   463
+13:   WGBS   same_strand       1 matched_2    ac20 paired_genes    top   406
+14:   WGBS   same_strand       1 matched_2    ac20 paired_genes    top   406
+15:   WGBS          dyad       1   cross_1    ac20 paired_genes    top   495
+16:   WGBS          dyad       1   cross_1    ac20 paired_genes    top   495
+17:   WGBS   same_strand       1   cross_1    ac20 paired_genes    top   425
+18:   WGBS   same_strand       1   cross_1    ac20 paired_genes    top   425
+19:   WGBS          dyad       1   cross_2    ac20 paired_genes    top   578
+20:   WGBS          dyad       1   cross_2    ac20 paired_genes    top   578
+21:   WGBS   same_strand       1   cross_2    ac20 paired_genes    top   565
+22:   WGBS   same_strand       1   cross_2    ac20 paired_genes    top   565
+23:   WGBS          dyad       1  all_four    ac20 paired_genes    top   204
+24:   WGBS          dyad       1  all_four    ac20 paired_genes    top   204
+25:   WGBS   same_strand       1  all_four    ac20 paired_genes    top    84
+26:   WGBS   same_strand       1  all_four    ac20 paired_genes    top    84
+     assay         panel minimum   samples ranking       weight  group genes
+    high_sites low_sites chromosomes       measure       high        low
+         <int>     <int>       <int>        <char>      <num>      <num>
+ 1:        317       304          19            EM  4.3444330 -1.2888562
+ 2:        317       304          19          evoC  4.7544854 -1.8942221
+ 3:        317       304          19 EM_minus_evoC -0.4100524  0.6053660
+ 4:       2876      1336          19            EM  6.5036573 -2.7994613
+ 5:       2876      1336          19          evoC  6.7778748 -2.5066461
+ 6:       2876      1336          19 EM_minus_evoC -0.2742174 -0.2928152
+ 7:      21581     21057          19          WGBS  2.4468454 -0.4127807
+ 8:      21581     21057          19          evoC  4.5081871 -0.5861699
+ 9:      14777     14477          19          WGBS  2.3028091 -0.2169632
+10:      14777     14477          19          evoC  4.5521205 -0.5098942
+11:       4750      4899          19          WGBS  4.2175572  0.6291340
+12:       4750      4899          19          evoC  4.7794513 -0.7296372
+13:       3146      3253          19          WGBS  3.7897420  0.7284201
+14:       3146      3253          19          evoC  4.5782740 -0.7301914
+15:       5948      5921          19          WGBS  2.6962665 -0.2664259
+16:       5948      5921          19          evoC  4.7258873 -0.4677590
+17:       4020      3917          19          WGBS  2.9009650  0.2494019
+18:       4020      3917          19          evoC  5.0172004 -0.5962174
+19:      17265     17195          19          WGBS  3.8338564  0.1802641
+20:      17265     17195          19          evoC  4.3045593 -0.3341538
+21:      11702     11767          19          WGBS  4.5560177 -0.5514601
+22:      11702     11767          19          evoC  4.3851470 -0.3388783
+23:        698       720          19          WGBS  7.8814388 -0.5678175
+24:        698       720          19          evoC  5.5776233 -0.8139374
+25:        177       194          18          WGBS  3.4369095  1.8665753
+26:        177       194          18          evoC  3.7494572 -0.9345533
+    high_sites low_sites chromosomes       measure       high        low
+            gap         lo         hi
+          <num>      <num>      <num>
+ 1:  5.63328914  3.8100177  7.4565606
+ 2:  6.64870751  4.7975275  8.4998875
+ 3: -1.01541837 -2.4876162  0.4567794
+ 4:  9.30311866  8.0609180 10.5453194
+ 5:  9.28452088  7.8789050 10.6901367
+ 6:  0.01859778 -0.9808189  1.0180145
+ 7:  2.85962611  1.5023347  4.2169175
+ 8:  5.09435703  4.6635379  5.5251762
+ 9:  2.51977231  0.4133353  4.6262093
+10:  5.06201468  4.5848982  5.5391312
+11:  3.58842320  0.8208944  6.3559520
+12:  5.50908857  4.5044176  6.5137595
+13:  3.06132195 -0.8202337  6.9428776
+14:  5.30846538  4.4206808  6.1962499
+15:  2.96269241  0.7699396  5.1554452
+16:  5.19364623  4.3767498  6.0105427
+17:  2.65156314 -0.7890938  6.0922201
+18:  5.61341782  4.3707256  6.8561100
+19:  3.65359233  2.3798873  4.9272974
+20:  4.63871316  4.1179529  5.1594734
+21:  5.10747773  3.5902640  6.6246914
+22:  4.72402537  4.2278653  5.2201855
+23:  8.44925635  3.8818908 13.0166219
+24:  6.39156064  4.9757542  7.8073671
+25:  1.57033415 -6.2091986  9.3498669
+26:  4.68401056  2.5483985  6.8196226
+            gap         lo         hi
+0 groups failed the prespecified support requirements
+     panel minimum ranking       weight          group         assay       mean
+    <char>   <int>  <char>       <char>         <char>        <char>      <num>
+ 1: random       1    ac20 paired_genes           rest            EM  1.2026990
+ 2: random       1    ac20 paired_genes            top            EM  5.6332891
+ 3: random       1    ac20 paired_genes top_minus_rest            EM  4.4305902
+ 4: random       1    ac20 paired_genes           rest          evoC  1.3896141
+ 5: random       1    ac20 paired_genes            top          evoC  6.6487075
+ 6: random       1    ac20 paired_genes top_minus_rest          evoC  5.2590934
+ 7: random       1    ac20 paired_genes           rest EM_minus_evoC -0.1869151
+ 8: random       1    ac20 paired_genes            top EM_minus_evoC -1.0154184
+ 9: random       1    ac20 paired_genes top_minus_rest EM_minus_evoC -0.8285032
+10: random       1    ac20 paired_genes           rest   EM_by_depth  1.3389016
+11: random       1    ac20 paired_genes            top   EM_by_depth  5.5676573
+12: random       1    ac20 paired_genes top_minus_rest   EM_by_depth  4.2287557
+            lo        hi         F1         F2         M1         M2
+         <num>     <num>      <num>      <num>      <num>      <num>
+ 1:  0.5901144 1.8152836  1.2327110  0.9212318  0.9204542  1.7363989
+ 2:  4.8841152 6.3824631  5.4777393  5.3439468  5.3771305  6.3343400
+ 3:  4.1996671 4.6615132  4.2450283  4.4227149  4.4566763  4.5979410
+ 4:  0.7224104 2.0568179  0.9856365  1.7140846  1.7870015  1.0717338
+ 5:  5.0959538 8.2014612  7.8287716  5.7213611  5.9874462  7.0572512
+ 6:  3.0610037 7.4571831  6.8431350  4.0072765  4.2004446  5.9855174
+ 7: -1.3996583 1.0258281  0.2470745 -0.7928527 -0.8665474  0.6646651
+ 8: -2.4506341 0.4197974 -2.3510323 -0.3774143 -0.6103157 -0.7229113
+ 9: -3.1101382 1.4531317 -2.5981067  0.4154384  0.2562317 -1.3875764
+10:  0.9280182 1.7497850  1.1531710  1.2992849  1.1883507  1.7148000
+11:  4.4341976 6.7011170  5.9563883  5.2280310  4.7511028  6.3351071
+12:  3.3023388 5.1551725  4.8032174  3.9287461  3.5627521  4.6203071
+Saved site memberships, genomic intervals and matched-pool estimates in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38j4_assay_contrasts.R"
+	User time (seconds): 6.90
+	System time (seconds): 0.73
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1135152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 343240
+	Voluntary context switches: 25
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:38:01 UTC 2026

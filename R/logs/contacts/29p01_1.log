@@ -1,0 +1,132 @@
+Sun Dec 27 14:23:06 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p01_p7_capture.R
+52aae2b1aa29a71f272c4a9b0873774ddc49836de76123c09c3df17d260fc5ff  29_contacts/section_29p01_p7_capture.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                                                             url
+                                                                          <char>
+1:   https://cdn.elifesciences.org/preprints/111003/elife-preprint-111003-v1.xml
+2:        https://www.ebi.ac.uk/europepmc/webservices/rest/PPR898286/fullTextXML
+3: https://www.ebi.ac.uk/europepmc/webservices/rest/PPR898286/supplementaryFiles
+    retained_file    bytes
+           <char>    <num>
+1:   reviewed.xml   255859
+2:  europepmc.xml   183280
+3: supplement.zip 39558349
+                                                             sha256
+                                                             <char>
+1: dd3ca0182d16a54d5fe34599866939bd93a5f3e738029923fc482a4aa7158f8a
+2: 35cdf6fb731806f979e8283a8388f6e545db10ae223db66c7ddf769ee42109b1
+3: 97e869f204ffe860614d19d31b1b280927cc39f9f2c27931d1497da1eabe7490
+   retained_file author biorxiv reviewed
+          <char> <lgcl>  <lgcl>   <lgcl>
+1:  reviewed.xml   TRUE   FALSE     TRUE
+2: europepmc.xml   TRUE    TRUE    FALSE
+                                      Name  Length
+18 EMS198253-supplement-Suppl_Table_2.xlsx 7854201
+17 EMS198253-supplement-Suppl_Table_3.xlsx  719454
+                                                    bait_name
+                                                       <char>
+1:                                   overlaps tss: Yeats4-201
+2:                                     overlaps tss: Frs2-201
+3:                                   overlaps tss: Rab3ip-201
+4:                        overlaps tss: Thap2-201, Zfc3h1-001
+5:                                     overlaps tss: Tph2-001
+6: overlaps tss: Trhde-001, Trhde-003, Trhde-002, Gm15723-001
+               bait_position              PIF_position interaction_ID
+                      <char>                    <char>         <char>
+1: chr10:117220834-117224721 chr10:117091331-117103631    99877-99918
+2: chr10:117145605-117149628 chr10:117091331-117103631    99877-99898
+3: chr10:116948098-116952476 chr10:116355188-116366773    99630-99830
+4: chr10:115384337-115386518 chr10:116018888-116020374    99323-99525
+5: chr10:115184298-115185135 chr10:115009261-115026552    99187-99251
+6: chr10:114799772-114810871 chr10:115093698-115097976    99126-99213
+   interaction_type
+             <char>
+1:       cis > 10kb
+2:       cis > 10kb
+3:       cis > 10kb
+4:       cis > 10kb
+5:       cis > 10kb
+6:       cis > 10kb
+       bait_name    bait_position     PIF_position interaction_type 
+           13650                0                0                0 
+   interaction_type active     N
+             <char> <lgcl> <int>
+1:       cis > 10kb  FALSE 91201
+2:       cis > 10kb   TRUE 13499
+3:      cis <= 10kb  FALSE  1738
+4:      cis <= 10kb   TRUE   151
+distance_error_bp
+ -0.5     0   0.5 
+26545 53038 27006 
+    bait_chrom     N
+        <char> <int>
+ 1:      chr10  4652
+ 2:       chr1  6125
+ 3:       chrY     2
+ 4:       chrX  1180
+ 5:       chr9  5352
+ 6:       chr8  5470
+ 7:       chr7 10333
+ 8:       chr6  5388
+ 9:       chr5  5018
+10:       chr4  7000
+11:       chr3  5346
+12:       chr2  7667
+13:      chr19  3643
+14:      chr18  2795
+15:      chr17  4767
+16:      chr16  3153
+17:      chr15  5372
+18:      chr14  4494
+19:      chr13  5034
+20:      chr12  4902
+21:      chr11  8896
+    bait_chrom     N
+Saved 106589 interactions, including 13650 marked, in 29_contacts/tables/p7_contacts.rds
+	Command being timed: "Rscript 29_contacts/section_29p01_p7_capture.R"
+	User time (seconds): 4.40
+	System time (seconds): 0.46
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 744664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 205701
+	Voluntary context switches: 85
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 78120
+	File system outputs: 24008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:23:11 UTC 2026

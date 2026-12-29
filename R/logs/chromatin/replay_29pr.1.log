@@ -1,0 +1,35 @@
+Tue Dec 29 00:57:38 UTC 2026
+Rscript verification/chromatin/replay_29pr.R
+Independent private input copies protocol_477a3aca6 tables and logs verification/chromatin/early_protocol/pass1 
+1748 top-level files staged once, 609726295 bytes
+Running gene_timing gene_timing.py  
+Running side_response side_response.py  
+Running side_nonCG_analyze_pilot side_noncg_test.py pilot 
+side_nonCG_analyze_pilot 4 of 4 outputs identical
+Running side_nonCG_analyze_combined side_noncg_test.py combined 
+gene_timing 8 of 8 outputs identical
+Running branch_train branches.py training 
+side_nonCG_analyze_combined 4 of 4 outputs identical
+Running k36scale_train count_validation.py training 
+branch_train 4 of 4 outputs identical
+Running forecast_overlap forecast.py training 
+side_response 5 of 5 outputs identical
+Running k36_split k36split.py training 
+k36scale_train 6 of 6 outputs identical
+Running ridge models.py training ridge 
+forecast_overlap 7 of 7 outputs identical
+k36_split 6 of 6 outputs identical
+ridge 4 of 4 outputs identical
+                       command outputs identical largest_difference
+                        <char>   <int>     <int>              <num>
+1:                 gene_timing       8         8                  0
+2:               side_response       5         5                  0
+3:    side_nonCG_analyze_pilot       4         4                  0
+4: side_nonCG_analyze_combined       4         4                  0
+5:                branch_train       4         4                  0
+6:              k36scale_train       6         6                  0
+7:            forecast_overlap       7         7                  0
+8:                   k36_split       6         6                  0
+9:                       ridge       4         4                  0
+Tue Dec 29 00:58:28 UTC 2026
+status=0

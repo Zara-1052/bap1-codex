@@ -1,0 +1,61 @@
+Sun Dec 27 17:50:33 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p17_gene_scatter.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+16909 joint measurements and 4006 excluded genes
+                           sig_category
+mark_category               5hmC only 5mC only Both 5mC + 5hmC Neither
+  K27ac only (Active)             717      527            4110     575
+  K27me3 + K27ac (Bivalent)        91       63             261      62
+  K27me3 only (Fac. Het)          470      682             981     940
+  Neither                        1379      788            2412    2851
+    gene               category modality            x           y    color
+1   H1f0    K27ac only (Active)      5mC  0.008029506 -0.04918819 5mC only
+2   Tlx2 K27me3 only (Fac. Het)      5mC -0.108391202 -0.01948892 5mC only
+3 Cited4    K27ac only (Active)      5mC  0.323698670  0.03591149 5mC only
+4  Frat1    K27ac only (Active)      5mC  0.103326641 -0.04957660 5mC only
+5  Gpr22    K27ac only (Active)      5mC  0.164985186  0.82430210 5mC only
+6 Zcchc3    K27ac only (Active)      5mC  0.191499133 -0.00553985 5mC only
+        mark_category   mark n_genes_all n_genes_sec70 n_dots rho_pooled
+1 K27ac only (Active) Active        5929          5354   9464 0.04423761
+  rho_mc_in_selection rho_hmc_in_selection rho_mc_dots_only rho_hmc_dots_only
+1           0.1727016           -0.0627471           0.1697       -0.07236937
+  rho_mc_all rho_hmc_all
+1  0.1603671 -0.06029524
+  universe             mark_category     mark n_genes_all n_genes_sec70 n_dots
+1      all       K27ac only (Active)   Active        5929          5354   9464
+2      all K27me3 + K27ac (Bivalent) Bivalent         477           415    676
+3      all    K27me3 only (Fac. Het)   FacHet        3073          2133   3114
+4      all                   Neither  Neither        7430          4579   6991
+5   unique       K27ac only (Active)   Active        5921          5347   9451
+6   unique K27me3 + K27ac (Bivalent) Bivalent         477           415    676
+7   unique    K27me3 only (Fac. Het)   FacHet        3071          2131   3111
+8   unique                   Neither  Neither        7423          4575   6984
+  rho_pooled rho_mc_in_selection rho_hmc_in_selection rho_mc_dots_only
+1 0.04423761          0.17270163          -0.06274710       0.16970003
+2 0.19067136          0.31955498           0.01605737       0.35554850
+3 0.13869285          0.18856838           0.08004300       0.18080104
+4 0.04126014         -0.01736867           0.09218511      -0.01301666
+5 0.04429597          0.17336140          -0.06331867       0.17016883
+6 0.19067136          0.31955498           0.01605737       0.35554850
+7 0.13868099          0.18911554           0.07958549       0.18110167
+8 0.04122012         -0.01738811           0.09208763      -0.01311509
+  rho_hmc_dots_only   rho_mc_all rho_hmc_all
+1       -0.07236937  0.160367143 -0.06029524
+2        0.01687858  0.304615270  0.03248754
+3        0.07370409  0.143623264  0.05681095
+4        0.09308966 -0.009114356  0.08154507
+5       -0.07303105  0.160883021 -0.06056524
+6        0.01687858  0.304615270  0.03248754
+7        0.07267447  0.143707709  0.05655813
+8        0.09283244 -0.009252637  0.08158904
+# A tibble: 4 × 4
+  mark_category             n_genes_all n_genes_sec70 n_dots
+  <chr>                           <int>         <int>  <int>
+1 K27ac only (Active)              5929             0      0
+2 K27me3 + K27ac (Bivalent)         477             0      0
+3 K27me3 only (Fac. Het)           3073             0      0
+4 Neither                          7430             0      0
+Saved pooled and separate gene correlations in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:36 UTC 2026

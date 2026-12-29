@@ -1,0 +1,34 @@
+Tue Dec 29 03:20:09 UTC 2026
+Rscript 97_chromatin_discussion/section_97c21b_risk_ratio.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  code   n down      rate   chr_low  chr_high K27me1 K36me3 K36me2
+1    7  44   35 0.7954545 0.6585366 0.9111111   TRUE   TRUE   TRUE
+2    6  49   27 0.5510204 0.4285053 0.6727273   TRUE   TRUE  FALSE
+3    5  45   27 0.6000000 0.4375000 0.7567568   TRUE  FALSE   TRUE
+4    3  46   24 0.5217391 0.3589744 0.6818182  FALSE   TRUE   TRUE
+5    4  89   37 0.4157303 0.3247835 0.5189873   TRUE  FALSE  FALSE
+6    2 113   22 0.1946903 0.1458333 0.2475248  FALSE   TRUE  FALSE
+7    1 100   34 0.3400000 0.2527473 0.4313725  FALSE  FALSE   TRUE
+8    0 274   42 0.1532847 0.1097985 0.1976307  FALSE  FALSE  FALSE
+Observed ratio 2.673922 
+        feature unweighted_smd  weighted_smd
+1  gene_control    -0.25355825  2.775558e-17
+2     ln_length     0.23328657 -1.665335e-16
+3           pos    -0.32487445  6.938894e-17
+4        hidden     0.37954791 -1.387779e-17
+5            gc    -0.36667389  2.706169e-16
+6        atac_c    -0.42203423  2.359224e-16
+7          ac_c    -0.14430136  1.387779e-16
+8          ac_d    -1.25031602  1.110223e-16
+9          ub_c    -0.06424821  1.110223e-16
+10         ub_d     0.98883261  0.000000e+00
+   method high_all low_all high_events low_events high_fraction low_fraction
+1  direct       44     716          35        213     0.7954545    0.2974860
+2 matched       44     716          35        213     0.7830203    0.5214321
+  high_ess  low_ess    ratio ratio_low ratio_high positive_draws draws
+1  44.0000 716.0000 2.673922  2.187219   3.174790           3000  3000
+2  41.3595 176.2296 1.501672  1.203076   1.837318           3000  3000
+Saved the eight plotted rows and the adjusted RNA comparison in 97_chromatin_discussion/tables 
+Tue Dec 29 03:20:13 UTC 2026
+status=0

@@ -1,0 +1,83 @@
+Tue Dec 29 00:16:14 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript verification/contacts/check_93c.R
+2c3b4a71396600425e9022eeaecbbb8a5b15859885516d4ded9a546542d22137  verification/contacts/check_93c.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     form changed normalization_flips max_abs_pooled_minus_48g
+   <char>   <int>               <int>                    <num>
+1:      H      90                   0             3.535838e-12
+2:      M      92                   0             4.803713e-12
+3:      S      87                   0             4.176215e-12
+4:      T      95                   0             2.500111e-12
+                          stage fields      largest failures
+                         <char>  <int>        <num>    <int>
+ 1:            block or ordinal      6 0.000000e+00        0
+ 2:      high and low decisions     16 0.000000e+00        0
+ 3:             T contributions     17 1.669671e-16        0
+ 4:        T assignment weights      5 1.669671e-16        0
+ 5:           T gene directions      4 3.750333e-13        0
+ 6:             M contributions     17 1.776357e-15        0
+ 7:        M assignment weights      5 1.669671e-16        0
+ 8:           M gene directions      4 3.730349e-13        0
+ 9:             H contributions     17 3.552714e-15        0
+10:        H assignment weights      5 1.669671e-16        0
+11:           H gene directions      4 2.020606e-13        0
+12:             S contributions     17 1.776357e-15        0
+13:        S assignment weights      5 1.669671e-16        0
+14:           S gene directions      4 2.153833e-13        0
+15: equal assignment directions      4 0.000000e+00        0
+16:         weighted directions      3 0.000000e+00        0
+17:    per assignment unrounded      5 4.911811e-06        0
+18:      per assignment printed      5 0.000000e+00        0
+19:                     arms L1      3 0.000000e+00        0
+20:                    arms L1b      3 0.000000e+00        0
+21:      ten-digit gene handoff      7 1.110223e-16        0
+22:   R and archived gene table      9 4.818784e-09        0
+23:              R gene handoff      7 1.854754e-11        0
+                          stage fields      largest failures
+All checked fields met the specified criteria. See verification/contacts/93c.tsv
+	Command being timed: "Rscript verification/contacts/check_93c.R"
+	User time (seconds): 12.59
+	System time (seconds): 0.78
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 604188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 352362
+	Voluntary context switches: 1915
+	Involuntary context switches: 49
+	Swaps: 0
+	File system inputs: 4472
+	File system outputs: 169040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:16:27 UTC 2026

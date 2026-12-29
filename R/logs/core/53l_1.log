@@ -1,0 +1,78 @@
+Sat Dec 26 17:09:00 UTC 2026
+Rscript 53_sequence/section_53l_lambda.R
+99a840ebd831e2316d89d04239e2430ef790b4e643462a304e460ebf40d5647b  53_sequence/section_53l_lambda.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            sample_id raw_calls at4_and_7 mod_at4_and_7     raw_M       raw_H
+1    evoC-Bap1-ctrl-F    395977        90             0 0.9851254 0.002732482
+2 evoC-Bap1-ctrl-F-B2    397978        96             0 0.9810618 0.004728905
+3    evoC-Bap1-ctrl-M    398490        61             0 0.9856659 0.002665061
+4 evoC-Bap1-ctrl-M-B2    396224        72             0 0.9813843 0.003808452
+5     evoC-Bap1-mut-F    397552        75             0 0.9858333 0.002726687
+6  evoC-Bap1-mut-F-B2    398127        76             1 0.9814130 0.004614106
+7     evoC-Bap1-mut-M    398402        70             0 0.9849599 0.002956812
+8  evoC-Bap1-mut-M-B2    395912        80             0 0.9811802 0.004602033
+  raw_total   m_check h_specificity total_check m_report h_report total_report
+1 0.9889438 0.9864208     0.9972645   0.9891686 0.986421 0.997265     0.989169
+2 0.9869440 0.9824318     0.9952656   0.9871821 0.982432 0.995266     0.987182
+3 0.9893774 0.9868496     0.9973321   0.9895289 0.986850 0.997332     0.989529
+4 0.9863865 0.9827360     0.9961870   0.9865658 0.982736 0.996187     0.986566
+5 0.9898076 0.9872513     0.9972699   0.9899944 0.987251 0.997270     0.989994
+6 0.9871674 0.9827212     0.9953806   0.9873534 0.982721 0.995381     0.987353
+7 0.9890462 0.9862472     0.9970398   0.9892200 0.986247 0.997040     0.989220
+8 0.9868077 0.9823861     0.9953932   0.9870071 0.982386 0.995393     0.987007
+        model equal_windows rows windows    max_error
+1      common          TRUE  225       7 1.096345e-14
+2       joint          TRUE  225       7 4.574119e-14
+3   formation          TRUE  225       7 1.953993e-14
+4   titration          TRUE  225       7 2.451372e-13
+5  substrates          TRUE  225       7 3.486100e-14
+6      common         FALSE  225       7 1.332268e-14
+7       joint         FALSE  225       7 5.939693e-14
+8   formation         FALSE  225       7 1.154632e-14
+9   titration         FALSE  225       7 1.731948e-13
+10 substrates         FALSE  225       7 6.616929e-14
+# A tibble: 14 × 13
+   strand model  feature  response   control    mutant     all8    delta      lo
+   <chr>  <chr>  <chr>    <chr>        <dbl>     <dbl>    <dbl>    <dbl>   <dbl>
+ 1 dyad   common A        H        -0.00701  -0.00508  -6.05e-3  1.93e-3 -0.0276
+ 2 dyad   common A        total    -0.000183 -0.000133 -1.58e-4  4.96e-5 -0.0597
+ 3 dyad   common B        H         0.0182    0.0303    2.42e-2  1.21e-2 -0.0315
+ 4 dyad   common B        total    -0.0160    0.00756  -4.23e-3  2.36e-2 -0.0465
+ 5 dyad   common D1       H        -0.00255   0.00733   2.39e-3  9.87e-3 -0.0346
+ 6 dyad   common D1       total    -0.0286   -0.00746  -1.80e-2  2.12e-2 -0.0570
+ 7 dyad   common TM       H        -0.0355   -0.0452   -4.04e-2 -9.68e-3 -0.0373
+ 8 dyad   common TM       total     0.0174    0.00163   9.51e-3 -1.57e-2 -0.0862
+ 9 dyad   common extra_cg H        -0.0336   -0.0393   -3.64e-2 -5.72e-3 -0.0562
+10 dyad   common extra_cg total     0.0188    0.0206    1.97e-2  1.79e-3 -0.0507
+11 dyad   common gc       H         0.0184    0.0211    1.98e-2  2.62e-3 -0.0187
+12 dyad   common gc       total     0.00994  -0.00520   2.37e-3 -1.51e-2 -0.0657
+13 dyad   level  mean     H         0.352     0.375     3.64e-1  2.32e-2 -0.0323
+14 dyad   level  mean     total    98.8      98.8       9.88e+1  2.54e-2 -0.0656
+# ℹ 4 more variables: hi <dbl>, min_pair <dbl>, max_pair <dbl>, n_dyad <int>
+Saved 645 lambda estimates in 53_sequence/tables 
+	Command being timed: "Rscript 53_sequence/section_53l_lambda.R"
+	User time (seconds): 5.03
+	System time (seconds): 0.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 340900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 96472
+	Voluntary context switches: 71
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 2632
+	File system outputs: 23400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 17:09:05 UTC 2026

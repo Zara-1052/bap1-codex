@@ -1,0 +1,53 @@
+Sun Dec 27 13:52:35 UTC 2026
+ Rscript 65_histones/04_overlap/section_65t5_context.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+          label
+context      dn other   up
+  ac_only   269  2600 3213
+  both        3    22   46
+  me3_only 5763  3931 1919
+  neither  6934  8538 7045
+, , paired = FALSE
+
+       measured
+label   FALSE  TRUE
+  dn     8076   310
+  other  2271  1441
+  up     1140   893
+
+, , paired = TRUE
+
+       measured
+label   FALSE  TRUE
+  dn        0  4583
+  other     0 11379
+  up        0 10190
+
+                                      group hits    n ref_hits ref_n     log2OR
+GenoLate_reciprocal_ac_only.hits1   ac_only   11  192      273  5109  0.1640869
+GenoLate_reciprocal_me3_only.hits1 me3_only  721 2703     1466  4901 -0.2301066
+GenoLate_reciprocal_neither.hits1   neither  151 1685      895 11494  0.2247800
+                                          low      high
+GenoLate_reciprocal_ac_only.hits1  -1.8665411 1.4905662
+GenoLate_reciprocal_me3_only.hits1 -0.5868103 0.1048724
+GenoLate_reciprocal_neither.hits1  -0.1311066 0.5886247
+                                      target                    field     n
+GenoEarly bp                       GenoEarly                       bp 26362
+GenoEarly fraction_smaller         GenoEarly         fraction_smaller 26362
+GenoEarly fraction_larger          GenoEarly          fraction_larger 26362
+GenoEarly abs_summit_separation_bp GenoEarly abs_summit_separation_bp 26344
+GenoLate bp                         GenoLate                       bp 26152
+GenoLate fraction_smaller           GenoLate         fraction_smaller 26152
+GenoLate fraction_larger            GenoLate          fraction_larger 26152
+GenoLate abs_summit_separation_bp   GenoLate abs_summit_separation_bp 26141
+                                            q25       median          q75
+GenoEarly bp                       1450.0000000 1962.5000000 2764.0000000
+GenoEarly fraction_smaller            0.9983493    1.0000000    1.0000000
+GenoEarly fraction_larger             0.6189233    0.8224961    0.9644587
+GenoEarly abs_summit_separation_bp   94.0000000  232.0000000  494.0000000
+GenoLate bp                        1401.0000000 1918.0000000 2734.0000000
+GenoLate fraction_smaller             1.0000000    1.0000000    1.0000000
+GenoLate fraction_larger              0.5961662    0.8172246    0.9642695
+GenoLate abs_summit_separation_bp    72.0000000  182.0000000  409.0000000
+Saved 52514 paired rows and all context comparisons in 65_histones/04_overlap/tables 
+Sun Dec 27 13:52:46 UTC 2026

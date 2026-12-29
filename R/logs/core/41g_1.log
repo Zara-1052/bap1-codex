@@ -1,0 +1,103 @@
+Sat Dec 26 11:22:57 UTC 2026
+Rscript 41_development/section_41g_signal.R
+fc459a91a972768818032d76ac981f1b0143b008de94955c9b208eac6d471df8  41_development/section_41g_signal.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                                    track early_mean late_mean preference
+P12_ac_ctrl_230815_1 P12_ac_ctrl_230815_1   9.697586  4.425850 -1.1316711
+P12_ac_ctrl_230815_2 P12_ac_ctrl_230815_2   9.156517  4.298919 -1.0908252
+P12_ac_ctrl_241206_1 P12_ac_ctrl_241206_1   8.780906  4.259531 -1.0436753
+P12_ac_ctrl_241206_2 P12_ac_ctrl_241206_2   9.286499  3.859471 -1.2667317
+P12_ac_mut_230815_1   P12_ac_mut_230815_1   7.726790  4.712101 -0.7134988
+P12_ac_mut_230815_2   P12_ac_mut_230815_2   8.735130  5.133682 -0.7668353
+P12_ac_mut_241206_1   P12_ac_mut_241206_1   7.728561  4.683086 -0.7227403
+P12_ac_mut_241206_2   P12_ac_mut_241206_2   8.192946  4.328631 -0.9204714
+adult_ac_ctrl_all_1   adult_ac_ctrl_all_1   1.843544 14.715840  2.9968159
+adult_ac_ctrl_all_2   adult_ac_ctrl_all_2   1.816700 13.937005  2.9395286
+adult_ac_ctrl_all_3   adult_ac_ctrl_all_3   1.952187 13.703751  2.8114079
+adult_ac_ctrl_all_4   adult_ac_ctrl_all_4   2.275028 16.123806  2.8252361
+adult_ac_ctrl_all_5   adult_ac_ctrl_all_5   2.156635 16.464760  2.9325273
+adult_ac_mut_all_1     adult_ac_mut_all_1   2.229272 14.347834  2.6861884
+adult_ac_mut_all_2     adult_ac_mut_all_2   2.593023 13.810916  2.4131021
+adult_ac_mut_all_3     adult_ac_mut_all_3   3.204139 14.364735  2.1645228
+adult_ac_mut_all_4     adult_ac_mut_all_4   3.101486 16.069908  2.3733303
+adult_ac_mut_all_5     adult_ac_mut_all_5   3.207683 16.090391  2.3265957
+     mark             age      delta         se       df         lo         hi
+   <char>          <char>      <num>      <num>    <num>      <num>      <num>
+1:     ac           adult -0.5083553 0.09186605 5.375576 -0.7396272 -0.2770834
+2:     ac             P12  0.3523394 0.06883674 5.000000  0.1753889  0.5292899
+3:     ac adult_minus_P12 -0.8606947 0.11479490 9.788942 -1.1172231 -0.6041662
+              p n_ctrl n_mut        wt        mut   min_pair   max_pair n_perm
+          <num>  <int> <int>     <num>      <num>      <num>      <num>  <int>
+1: 2.099754e-03      5     5  2.901103  2.3927479 -0.8322931 -0.1252196    252
+2: 3.711885e-03      4     4 -1.133226 -0.7808865  0.1232039  0.5532329     36
+3: 2.330352e-05     NA    NA        NA         NA         NA         NA     NA
+        p_perm
+         <num>
+1: 0.007936508
+2: 0.055555556
+3:          NA
+frank core 21 comparisons
+frank near 21 comparisons
+frank local 21 comparisons
+frank regional 21 comparisons
+                subset n_early n_late      delta          lo          hi
+22.2                AC    4986   5524 -0.8606947 -1.11722313 -0.60416620
+25.2       AC_proximal    1141    718 -0.7564178 -0.96397770 -0.54885797
+28.2         AC_noCTCF    4689   4604 -0.8830517 -1.14774706 -0.61835625
+31.2          AC_noZic    1066    894 -0.7223009 -1.00207659 -0.44252518
+34.2        AC_bothZic     428    905 -0.7093627 -0.91985254 -0.49887292
+37.2        AC_bothDHS    1996   1842 -0.7997040 -1.00588731 -0.59352069
+40.2   AC_bothDHSnoZic     268    142 -0.5178736 -0.72281005 -0.31293718
+43.2    AC_bothCulture    3539   2082 -0.7843171 -1.01165660 -0.55697754
+46.2 AC_bothDHS_noCTCF    1761   1174 -0.8368774 -1.04938105 -0.62437369
+49.2        AC_sameDHS    1972   2764 -0.9014863 -1.24847205 -0.55450046
+52.2       AC_isolated    1797   2611 -0.9456993 -1.19297086 -0.69842778
+55.2               DHS   15459  13310 -0.3891062 -0.66053223 -0.11768007
+58.2     DHS_neitherAC    8954   6328 -0.1207524 -0.57481691  0.33331213
+61.2        DHS_bothAC     415    323  0.1108872 -0.04740494  0.26917934
+64.2       DHS_culture    5642   6121 -0.3934121 -0.68643997 -0.10038419
+67.2   DHS_sameCulture    3699   3069 -0.4767637 -0.85164430 -0.10188314
+70.2       DHS_summits   20241  14681 -0.2431675 -0.40358678 -0.08274815
+73.2               Zic    7900   5133 -0.6607593 -0.93193034 -0.38958825
+76.2       Zic_bothDHS    3604   1613 -0.5945488 -0.84993277 -0.33916484
+79.2        Zic_sameAC    2142   1978 -0.9683921 -1.26546338 -0.67132084
+82.2     Zic_neitherAC    2815    706 -0.1560202 -0.53346438  0.22142403
+zic core 7 comparisons
+zic near 7 comparisons
+zic local 7 comparisons
+zic regional 7 comparisons
+              subset n_early n_late       delta         lo          hi
+8.2              Zic    9506   5133 -0.44591699 -0.7302885 -0.16154549
+11.2    Zic_proximal    1642   4860 -0.24892238 -0.5831388  0.08529401
+14.2      Zic_noCTCF    8348   4443 -0.45167418 -0.7313549 -0.17199342
+17.2 Zic_noDHSchange    2032   2954 -0.34992978 -0.6568204 -0.04303918
+20.2  Zic_noACchange    1254   1928 -0.08654279 -0.2862896  0.11320405
+23.2      Zic_sameAC    2726   2314 -0.68180642 -1.0325853 -0.33102753
+26.2  AC_noZicChange     855   1344 -0.55093616 -0.7955500 -0.30632236
+Signal summaries and genotype contrasts in 41_development/tables 
+	Command being timed: "Rscript 41_development/section_41g_signal.R"
+	User time (seconds): 34.32
+	System time (seconds): 2.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2105592
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 987468
+	Voluntary context switches: 38
+	Involuntary context switches: 88
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 11:23:34 UTC 2026

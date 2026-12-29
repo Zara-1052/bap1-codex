@@ -1,0 +1,413 @@
+Mon Dec 28 22:19:49 UTC 2026
+Rscript verification/chromatin/check_29pm09_12.R
+29pm09_factors 12 rows, 6 fields, maximum error 4.470348e-08 beyond 0 threshold changes 0 
+Per-date, pooled, withdrawn and direct RPKM checks passed
+verify/code/fragment_limma.R 
+2026-12-28 22:19:50 UTC 
+Per-date log2 mut/ctrl of percentile-track totals (equal-track-total offset):
+2023-09-27 2024-01-03 2024-07-25 2025-05-14 
+   -0.2987    -0.4348    -0.1695    -0.2001 
+me3late: per-date log2 mut/ctrl of percentile signal per CPM: -0.3141 -0.4056 -0.1657 -0.2002 ; unpaired -0.2419
+pcgenes: per-date log2 mut/ctrl of percentile signal per CPM: -0.294 -0.4259 -0.167 -0.1947 ; unpaired -0.2406
+               set                                 scale n_tested down   up
+ me3late_autosomes fragment_count_per_million_unique_q30    15346 5102 1169
+ pcgenes_autosomes fragment_count_per_million_unique_q30    19787 5879 1812
+ down_1.5x up_1.5x  median_FC frac_FC_neg median_counts_ctrl rows_with_any_zero
+      2611     387 -0.2394037   0.7272194           76.16667                 40
+      2797     658 -0.2519043   0.7226145          126.16667                899
+Warning messages:
+1: Partial NA coefficients for 7 probe(s) 
+2: Partial NA coefficients for 41 probe(s) 
+29pm12_midpoints 2 rows, 11 fields, maximum error 3.268497e-13 beyond 0 threshold changes 0 
+code/parmar_limma_scales.R 
+per-date log2 offset of total rnorm signal (mut - ctrl): -0.299 -0.435 -0.17 -0.2 mean -0.276 
+unpaired 6 v 6 shift (mean log2 T_mut - mean log2 T_ctrl): -0.2455 
+me3late : regions after skipZeros: 15809 ; unique coordinates: 15809 
+  regions                                scale n_tested n_rows_with_zero
+1 me3late              percentile (lab tracks)    15809                1
+2 me3late            depth (equal track total)    15809                1
+3 me3late                  percentile, chr1-19    15378                1
+4 me3late                       depth, chr1-19    15378                1
+5 me3late depth (fragment q30u, 50bp bin sums)    15337               39
+  down_adjP05 up_adjP05 down_adjP05_FC1.5 up_adjP05_FC1.5
+1        9916       456              6096              96
+2        4888      1238              2591             419
+3        9702       456              5937              96
+4        4870      1225              2532             418
+5        4991      1136              2587             388
+  median_FC_ratio_of_means frac_FC_negative median_limma_logFC
+1                  -0.4735           0.8830            -0.4765
+2                  -0.2292           0.7181            -0.2310
+3                  -0.4716           0.8820            -0.4754
+4                  -0.2268           0.7170            -0.2299
+5                  -0.2397           0.7249            -0.2397
+  aggregate_log2_ratio_of_sums prior_df s2_prior
+1                      -0.3777    6.493  0.06381
+2                      -0.1327    7.074  0.06641
+3                      -0.3734    7.128  0.06339
+4                      -0.1289    7.796  0.06617
+5                      -0.1760    7.349  0.06592
+limma logFC (depth - percentile): mean 0.2455 sd 6.77e-05 ; expected -unpaired_shift = 0.2455 
+ratio-of-means FC (depth - percentile): median 0.2463 range 0.1933 0.3113 
+   c_log2_mut_total_vs_depth down_adjP05 up_adjP05 down_adjP05_FC1.5
+1                      -0.40       12239       222              8569
+2                      -0.35       11530       296              7791
+3                      -0.30       10795       379              6994
+4                      -0.25        9894       472              6200
+5                      -0.20        8923       581              5419
+6                      -0.15        7945       712              4669
+7                      -0.10        6894       872              3953
+8                      -0.05        5859      1046              3209
+9                       0.00        4888      1238              2591
+10                      0.05        3945      1446              2021
+11                      0.10        3101      1743              1560
+12                      0.15        2361      2079              1221
+13                      0.20        1780      2448               919
+14                      0.25        1418      2940               689
+15                      0.30        1097      3464               506
+16                      0.35         854      4071               365
+17                      0.40         630      4714               250
+18                      0.45         470      5444               182
+19                      0.50         352      6216               131
+20                      0.55         254      6974                86
+21                      0.60         180      7734                59
+   up_adjP05_FC1.5 median_FC_ratio_of_means frac_FC_negative
+1               40                  -0.6292            0.937
+2               55                  -0.5792            0.922
+3               70                  -0.5292            0.903
+4               96                  -0.4792            0.883
+5              141                  -0.4292            0.856
+6              197                  -0.3792            0.828
+7              257                  -0.3292            0.793
+8              335                  -0.2792            0.758
+9              419                  -0.2292            0.718
+10             525                  -0.1792            0.675
+11             674                  -0.1292            0.627
+12             852                  -0.0792            0.577
+13            1070                  -0.0292            0.528
+14            1314                   0.0208            0.479
+15            1619                   0.0708            0.430
+16            1965                   0.1208            0.379
+17            2402                   0.1708            0.332
+18            2858                   0.2208            0.285
+19            3418                   0.2708            0.240
+20            3990                   0.3208            0.195
+21            4631                   0.3708            0.159
+verify/code/limma_verify.R 
+2026-12-28 22:20:23 UTC 
+rows in BED: 15809 ; rows with track data: 15809 
+rows kept (non-zero in >=1 library): 15809 
+unpaired log2 offset (mean log2 T_mut - mean log2 T_ctrl): readable -0.2455, all chr1-19 -0.2454
+     set                       scale n_tested down   up down_1.5x up_1.5x
+ me3late                  percentile    15809 9914  456      6096      96
+ me3late        percentile_autosomes    15378 9700  456      5936      96
+ me3late              depth_readable    15809 4889 1237      2590     420
+ me3late    depth_readable_autosomes    15378 4869 1224      2531     419
+ me3late           depth_all_chr1_19    15809 4882 1237      2589     420
+ me3late depth_all_chr1_19_autosomes    15378 4867 1222      2530     419
+ me3late       depth_readable_c-0.25    15809 9895  472      6201      96
+ me3late       depth_readable_c+0.05    15809 3946 1446      2022     524
+ me3late       depth_readable_c+0.10    15809 3102 1742      1558     675
+ me3late       depth_readable_c+0.15    15809 2360 2079      1221     853
+ me3late       depth_readable_c+0.20    15809 1781 2448       920    1070
+ me3late       depth_readable_c+0.25    15809 1418 2937       690    1314
+   median_FC frac_FC_neg median_limma_logFC log2_ratio_summed
+ -0.47351381   0.8830413        -0.47663220       -0.37769853
+ -0.47161327   0.8820393        -0.47539269       -0.37340102
+ -0.22932195   0.7181352        -0.23117768       -0.13269577
+ -0.22683917   0.7169983        -0.22993817       -0.12887568
+ -0.22924443   0.7181352        -0.23120356       -0.13269682
+ -0.22682268   0.7169983        -0.22996406       -0.12887584
+ -0.47932195   0.8835473        -0.48117768       -0.38269577
+ -0.17932195   0.6747422        -0.18117768       -0.08269577
+ -0.12932195   0.6276172        -0.13117768       -0.03269577
+ -0.07932195   0.5774559        -0.08117768        0.01730423
+ -0.02932195   0.5281169        -0.03117768        0.06730423
+  0.02067805   0.4790309         0.01882232        0.11730423
+limma 3.62.1 R version 4.4.2 (2024-10-31) 
+29pm10_calls_me3late 5 rows, 14 fields, maximum error 9.097612e-12 beyond 0 threshold changes 0 
+29pm11_counts_me3late 21 rows, 15 fields, maximum error 1.397016e-11 beyond 0 threshold changes 0 
+29pm12_calls_me3late 12 rows, 11 fields, maximum error 4.718448e-16 beyond 0 threshold changes 0 
+29pm10_effects_me3late 77720 rows, 9 fields, maximum error 4.218847e-12 beyond 0 threshold changes 0 
+29pm10_me3late_1 15809 rows, 12 fields, maximum error 9.102052e-12 beyond 0 threshold changes 0 
+29pm10_me3late_1 log-value inputs 189708 maximum 1.776357e-15 
+29pm10_me3late_2 15809 rows, 12 fields, maximum error 8.65974e-14 beyond 0 threshold changes 0 
+29pm10_me3late_2 log-value inputs 189708 maximum 1.776357e-15 
+29pm10_me3late_3 15378 rows, 12 fields, maximum error 8.526513e-14 beyond 0 threshold changes 0 
+29pm10_me3late_3 log-value inputs 184536 maximum 1.776357e-15 
+29pm10_me3late_4 15378 rows, 12 fields, maximum error 8.65974e-14 beyond 0 threshold changes 0 
+29pm10_me3late_4 log-value inputs 184536 maximum 1.776357e-15 
+29pm10_me3late_5 15346 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm10_me3late_5 log-value inputs 184152 maximum 0 
+29pm11_me3late_6 15809 rows, 12 fields, maximum error 9.592327e-14 beyond 0 threshold changes 0 
+29pm11_me3late_6 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_7 15809 rows, 12 fields, maximum error 8.304468e-14 beyond 0 threshold changes 0 
+29pm11_me3late_7 log-value inputs 189708 maximum 3.552714e-15 
+29pm11_me3late_8 15809 rows, 12 fields, maximum error 8.615331e-14 beyond 0 threshold changes 0 
+29pm11_me3late_8 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_9 15809 rows, 12 fields, maximum error 7.993606e-14 beyond 0 threshold changes 0 
+29pm11_me3late_9 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_10 15809 rows, 12 fields, maximum error 9.092727e-14 beyond 0 threshold changes 0 
+29pm11_me3late_10 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_11 15809 rows, 12 fields, maximum error 7.721601e-14 beyond 0 threshold changes 0 
+29pm11_me3late_11 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_12 15809 rows, 12 fields, maximum error 7.611967e-14 beyond 0 threshold changes 0 
+29pm11_me3late_12 log-value inputs 189708 maximum 3.552714e-15 
+29pm11_me3late_13 15809 rows, 12 fields, maximum error 8.770762e-14 beyond 0 threshold changes 0 
+29pm11_me3late_13 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_14 15809 rows, 12 fields, maximum error 8.65974e-14 beyond 0 threshold changes 0 
+29pm11_me3late_14 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_15 15809 rows, 12 fields, maximum error 7.460699e-14 beyond 0 threshold changes 0 
+29pm11_me3late_15 log-value inputs 189708 maximum 3.552714e-15 
+29pm11_me3late_16 15809 rows, 12 fields, maximum error 8.459899e-14 beyond 0 threshold changes 0 
+29pm11_me3late_16 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_17 15809 rows, 12 fields, maximum error 9.894308e-12 beyond 0 threshold changes 0 
+29pm11_me3late_17 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_18 15809 rows, 12 fields, maximum error 7.21645e-14 beyond 0 threshold changes 0 
+29pm11_me3late_18 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_19 15809 rows, 12 fields, maximum error 6.57252e-14 beyond 0 threshold changes 0 
+29pm11_me3late_19 log-value inputs 189708 maximum 3.552714e-15 
+29pm11_me3late_20 15809 rows, 12 fields, maximum error 1.359268e-11 beyond 0 threshold changes 0 
+29pm11_me3late_20 log-value inputs 189708 maximum 3.552714e-15 
+29pm11_me3late_21 15809 rows, 12 fields, maximum error 7.81597e-14 beyond 0 threshold changes 0 
+29pm11_me3late_21 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_22 15809 rows, 12 fields, maximum error 6.661338e-14 beyond 0 threshold changes 0 
+29pm11_me3late_22 log-value inputs 189708 maximum 3.552714e-15 
+29pm11_me3late_23 15809 rows, 12 fields, maximum error 7.549517e-14 beyond 0 threshold changes 0 
+29pm11_me3late_23 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_24 15809 rows, 12 fields, maximum error 1.012523e-13 beyond 0 threshold changes 0 
+29pm11_me3late_24 log-value inputs 189708 maximum 3.552714e-15 
+29pm11_me3late_25 15809 rows, 12 fields, maximum error 7.638334e-14 beyond 0 threshold changes 0 
+29pm11_me3late_25 log-value inputs 189708 maximum 1.776357e-15 
+29pm11_me3late_26 15809 rows, 12 fields, maximum error 1.397282e-11 beyond 0 threshold changes 0 
+29pm11_me3late_26 log-value inputs 189708 maximum 3.552714e-15 
+29pm12means_me3late_1 15809 rows, 12 fields, maximum error 4.440892e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_1 log-value inputs 189708 maximum 4.440892e-16 
+29pm12means_me3late_2 15378 rows, 12 fields, maximum error 3.996803e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_2 log-value inputs 184536 maximum 4.440892e-16 
+29pm12means_me3late_3 15809 rows, 12 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+29pm12means_me3late_3 log-value inputs 189708 maximum 8.881784e-16 
+29pm12means_me3late_4 15378 rows, 12 fields, maximum error 4.440892e-16 beyond 0 threshold changes 0 
+29pm12means_me3late_4 log-value inputs 184536 maximum 8.881784e-16 
+29pm12means_me3late_5 15809 rows, 12 fields, maximum error 2.664535e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_5 log-value inputs 189708 maximum 4.440892e-16 
+29pm12means_me3late_6 15378 rows, 12 fields, maximum error 3.108624e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_6 log-value inputs 184536 maximum 4.440892e-16 
+29pm12means_me3late_7 15809 rows, 12 fields, maximum error 1.776357e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_7 log-value inputs 189708 maximum 8.881784e-16 
+29pm12means_me3late_8 15809 rows, 12 fields, maximum error 1.998401e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_8 log-value inputs 189708 maximum 8.881784e-16 
+29pm12means_me3late_9 15809 rows, 12 fields, maximum error 2.220446e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_9 log-value inputs 189708 maximum 8.881784e-16 
+29pm12means_me3late_10 15809 rows, 12 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+29pm12means_me3late_10 log-value inputs 189708 maximum 8.881784e-16 
+29pm12means_me3late_11 15809 rows, 12 fields, maximum error 3.552714e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_11 log-value inputs 189708 maximum 8.881784e-16 
+29pm12means_me3late_12 15809 rows, 12 fields, maximum error 1.332268e-15 beyond 0 threshold changes 0 
+29pm12means_me3late_12 log-value inputs 189708 maximum 8.881784e-16 
+29pm12mid_me3late_1 15353 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm12mid_me3late_1 log-value inputs 184236 maximum 0 
+code/parmar_limma_scales.R 
+per-date log2 offset of total rnorm signal (mut - ctrl): -0.299 -0.435 -0.17 -0.2 mean -0.276 
+unpaired 6 v 6 shift (mean log2 T_mut - mean log2 T_ctrl): -0.2455 
+pcgenes : regions after skipZeros: 20993 ; unique coordinates: 20990 
+  regions                                scale n_tested n_rows_with_zero
+1 pcgenes              percentile (lab tracks)    20989              571
+2 pcgenes            depth (equal track total)    20989              571
+3 pcgenes            percentile, unique coords    20986              571
+4 pcgenes                 depth, unique coords    20986              571
+5 pcgenes                  percentile, chr1-19    19994              452
+6 pcgenes                       depth, chr1-19    19994              452
+7 pcgenes depth (fragment q30u, 50bp bin sums)    19793              760
+  down_adjP05 up_adjP05 down_adjP05_FC1.5 up_adjP05_FC1.5
+1       11421       707              7604             268
+2        5758      1921              2873             731
+3       11420       707              7603             268
+4        5759      1921              2874             731
+5       11131       706              7310             260
+6        5742      1922              2788             708
+7        5705      1849              2703             680
+  median_FC_ratio_of_means frac_FC_negative median_limma_logFC
+1                  -0.4908           0.8717            -0.4920
+2                  -0.2452           0.7173            -0.2467
+3                  -0.4908           0.8717            -0.4921
+4                  -0.2452           0.7173            -0.2468
+5                  -0.4833           0.8698            -0.4867
+6                  -0.2379           0.7129            -0.2412
+7                  -0.2429           0.7135            -0.2407
+  aggregate_log2_ratio_of_sums prior_df s2_prior
+1                     -0.36131    2.723  0.06569
+2                     -0.11764    2.000  0.04631
+3                     -0.36131    2.723  0.06569
+4                     -0.11765    2.000  0.04630
+5                     -0.35860    2.873  0.06351
+6                     -0.11517    2.034  0.04407
+7                     -0.04465    2.046  0.04490
+limma logFC (depth - percentile): mean 0.2455 sd 0.00381 ; expected -unpaired_shift = 0.2455 
+ratio-of-means FC (depth - percentile): median 0.2475 range 0.0799 0.3845 
+   c_log2_mut_total_vs_depth down_adjP05 up_adjP05 down_adjP05_FC1.5
+1                      -0.40       14990       498             10843
+2                      -0.35       14063       584              9792
+3                      -0.30       13031       693              8744
+4                      -0.25       11955       838              7667
+5                      -0.20       10775       994              6609
+6                      -0.15        9610      1199              5567
+7                      -0.10        8314      1389              4609
+8                      -0.05        7066      1641              3670
+9                       0.00        5758      1921              2873
+10                      0.05        4698      2260              2205
+11                      0.10        3698      2636              1622
+12                      0.15        2851      3081              1162
+13                      0.20        2164      3533               834
+14                      0.25        1650      4088               585
+15                      0.30        1207      4697               435
+16                      0.35         879      5422               307
+17                      0.40         605      6117               223
+18                      0.45         419      6833               170
+19                      0.50         286      7624               123
+20                      0.55         182      8446                92
+21                      0.60         129      9330                70
+   up_adjP05_FC1.5 median_FC_ratio_of_means frac_FC_negative
+1              129                 -0.64516            0.927
+2              163                 -0.59516            0.913
+3              212                 -0.54516            0.894
+4              271                 -0.49516            0.873
+5              334                 -0.44516            0.849
+6              405                 -0.39516            0.822
+7              488                 -0.34516            0.789
+8              596                 -0.29516            0.754
+9              731                 -0.24516            0.717
+10             855                 -0.19516            0.676
+11            1013                 -0.14516            0.635
+12            1249                 -0.09516            0.589
+13            1491                 -0.04516            0.544
+14            1774                  0.00484            0.495
+15            2134                  0.05484            0.450
+16            2555                  0.10484            0.403
+17            3062                  0.15484            0.353
+18            3628                  0.20484            0.309
+19            4276                  0.25484            0.266
+20            4988                  0.30484            0.224
+21            5777                  0.35484            0.189
+verify/code/limma_verify.R 
+2026-12-28 22:21:25 UTC 
+rows in BED: 22597 ; rows with track data: 20994 
+rows kept (non-zero in >=1 library): 20993 
+unpaired log2 offset (mean log2 T_mut - mean log2 T_ctrl): readable -0.2455, all chr1-19 -0.2454
+     set                       scale n_tested  down   up down_1.5x up_1.5x
+ pcgenes                  percentile    20989 11421  708      7605     268
+ pcgenes        percentile_autosomes    19994 11133  707      7312     260
+ pcgenes              depth_readable    20989  5758 1923      2874     731
+ pcgenes    depth_readable_autosomes    19994  5743 1922      2789     708
+ pcgenes           depth_all_chr1_19    20989  5752 1921      2872     731
+ pcgenes depth_all_chr1_19_autosomes    19994  5741 1921      2789     708
+ pcgenes       depth_readable_c-0.25    20989 11961  838      7671     271
+ pcgenes       depth_readable_c+0.05    20989  4697 2260      2203     856
+ pcgenes       depth_readable_c+0.10    20989  3697 2636      1620    1013
+ pcgenes       depth_readable_c+0.15    20989  2852 3083      1163    1249
+ pcgenes       depth_readable_c+0.20    20989  2162 3533       833    1491
+ pcgenes       depth_readable_c+0.25    20989  1650 4088       584    1773
+    median_FC frac_FC_neg median_limma_logFC log2_ratio_summed
+ -0.490748147   0.8717191       -0.491968795       -0.36130457
+ -0.483290640   0.8698109       -0.486693657       -0.35859630
+ -0.245191082   0.7173343       -0.246629472       -0.11764356
+ -0.237847029   0.7129139       -0.241199893       -0.11517211
+ -0.245111179   0.7173343       -0.246655358       -0.11763334
+ -0.237808684   0.7129139       -0.241225779       -0.11516105
+ -0.495191082   0.8727671       -0.496629472       -0.36764356
+ -0.195191082   0.6760349       -0.196629472       -0.06764356
+ -0.145191082   0.6346401       -0.146629472       -0.01764356
+ -0.095191082   0.5891011       -0.096629472        0.03235644
+ -0.045191082   0.5441814       -0.046629472        0.08235644
+  0.004808918   0.4954509        0.003370528        0.13235644
+limma 3.62.1 R version 4.4.2 (2024-10-31) 
+29pm10_calls_pcgenes 7 rows, 14 fields, maximum error 4.435119e-12 beyond 0 threshold changes 0 
+29pm11_counts_pcgenes 21 rows, 15 fields, maximum error 1.790235e-15 beyond 0 threshold changes 0 
+29pm12_calls_pcgenes 12 rows, 11 fields, maximum error 4.996004e-16 beyond 0 threshold changes 0 
+29pm10_effects_pcgenes 143786 rows, 9 fields, maximum error 1.004885e-11 beyond 0 threshold changes 0 
+29pm10_pcgenes_1 20993 rows, 12 fields, maximum error 8.615331e-14 beyond 0 threshold changes 0 
+29pm10_pcgenes_1 log-value inputs 251916 maximum 1.776357e-15 
+29pm10_pcgenes_2 20993 rows, 12 fields, maximum error 1.136868e-13 beyond 0 threshold changes 0 
+29pm10_pcgenes_2 log-value inputs 251916 maximum 1.776357e-15 
+29pm10_pcgenes_3 20990 rows, 12 fields, maximum error 8.615331e-14 beyond 0 threshold changes 0 
+29pm10_pcgenes_3 log-value inputs 251880 maximum 1.776357e-15 
+29pm10_pcgenes_4 20990 rows, 12 fields, maximum error 1.172396e-13 beyond 0 threshold changes 0 
+29pm10_pcgenes_4 log-value inputs 251880 maximum 1.776357e-15 
+29pm10_pcgenes_5 19994 rows, 12 fields, maximum error 1.007727e-11 beyond 0 threshold changes 0 
+29pm10_pcgenes_5 log-value inputs 239928 maximum 1.776357e-15 
+29pm10_pcgenes_6 19994 rows, 12 fields, maximum error 1.154632e-13 beyond 0 threshold changes 0 
+29pm10_pcgenes_6 log-value inputs 239928 maximum 1.776357e-15 
+29pm10_pcgenes_7 19832 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm10_pcgenes_7 log-value inputs 237984 maximum 0 
+29pm11_pcgenes_8 20993 rows, 12 fields, maximum error 1.332268e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_8 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_9 20993 rows, 12 fields, maximum error 1.278977e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_9 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_10 20993 rows, 12 fields, maximum error 1.207923e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_10 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_11 20993 rows, 12 fields, maximum error 1.24345e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_11 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_12 20993 rows, 12 fields, maximum error 1.159073e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_12 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_13 20993 rows, 12 fields, maximum error 1.101341e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_13 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_14 20993 rows, 12 fields, maximum error 1.083578e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_14 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_15 20993 rows, 12 fields, maximum error 1.136868e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_15 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_16 20993 rows, 12 fields, maximum error 1.136868e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_16 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_17 20993 rows, 12 fields, maximum error 1.172396e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_17 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_18 20993 rows, 12 fields, maximum error 1.372236e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_18 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_19 20993 rows, 12 fields, maximum error 1.412204e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_19 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_20 20993 rows, 12 fields, maximum error 1.438849e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_20 log-value inputs 251916 maximum 3.552714e-15 
+29pm11_pcgenes_21 20993 rows, 12 fields, maximum error 1.314504e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_21 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_22 20993 rows, 12 fields, maximum error 1.501022e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_22 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_23 20993 rows, 12 fields, maximum error 1.367795e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_23 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_24 20993 rows, 12 fields, maximum error 1.403322e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_24 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_25 20993 rows, 12 fields, maximum error 1.456613e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_25 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_26 20993 rows, 12 fields, maximum error 1.652012e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_26 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_27 20993 rows, 12 fields, maximum error 1.758593e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_27 log-value inputs 251916 maximum 1.776357e-15 
+29pm11_pcgenes_28 20993 rows, 12 fields, maximum error 1.74083e-13 beyond 0 threshold changes 0 
+29pm11_pcgenes_28 log-value inputs 251916 maximum 1.776357e-15 
+29pm12means_pcgenes_1 20993 rows, 12 fields, maximum error 2.664535e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_1 log-value inputs 251916 maximum 4.440892e-16 
+29pm12means_pcgenes_2 19994 rows, 12 fields, maximum error 2.664535e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_2 log-value inputs 239928 maximum 4.440892e-16 
+29pm12means_pcgenes_3 20993 rows, 12 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+29pm12means_pcgenes_3 log-value inputs 251916 maximum 4.440892e-16 
+29pm12means_pcgenes_4 19994 rows, 12 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+29pm12means_pcgenes_4 log-value inputs 239928 maximum 4.440892e-16 
+29pm12means_pcgenes_5 20993 rows, 12 fields, maximum error 1.998401e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_5 log-value inputs 251916 maximum 4.440892e-16 
+29pm12means_pcgenes_6 19994 rows, 12 fields, maximum error 1.776357e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_6 log-value inputs 239928 maximum 4.440892e-16 
+29pm12means_pcgenes_7 20993 rows, 12 fields, maximum error 1.332268e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_7 log-value inputs 251916 maximum 4.440892e-16 
+29pm12means_pcgenes_8 20993 rows, 12 fields, maximum error 1.332268e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_8 log-value inputs 251916 maximum 4.440892e-16 
+29pm12means_pcgenes_9 20993 rows, 12 fields, maximum error 2.220446e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_9 log-value inputs 251916 maximum 4.440892e-16 
+29pm12means_pcgenes_10 20993 rows, 12 fields, maximum error 1.776357e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_10 log-value inputs 251916 maximum 4.440892e-16 
+29pm12means_pcgenes_11 20993 rows, 12 fields, maximum error 3.552714e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_11 log-value inputs 251916 maximum 8.881784e-16 
+29pm12means_pcgenes_12 20993 rows, 12 fields, maximum error 3.135513e-15 beyond 0 threshold changes 0 
+29pm12means_pcgenes_12 log-value inputs 251916 maximum 8.881784e-16 
+29pm12mid_pcgenes_2 19828 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29pm12mid_pcgenes_2 log-value inputs 237936 maximum 0 
+There were 36 warnings (use warnings() to see them)
+All 80 model inputs, tests, calls and printed summaries matched
+Mon Dec 28 22:21:51 UTC 2026
+status=0

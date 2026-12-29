@@ -1,0 +1,100 @@
+Sun Dec 27 13:07:33 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_39q34.R
+0ee2a78127c36afa127f530331fd9de8ac88744e0cc39ebe668a32b00f67f09b  verification/contacts/check_39q34.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   contactCount
+          <int>
+1:          226
+   contactCount
+          <int>
+1:          229
+      bias1
+      <num>
+1: 1.177752
+      bias1
+      <num>
+1: 1.179332
+      bias2
+      <num>
+1: 1.058754
+      bias2
+      <num>
+1: 1.061306
+      ExpCC
+      <num>
+1: 2.903296
+      ExpCC
+      <num>
+1: 2.886589
+                      stage fields largest failures
+                     <char>  <int>   <num>    <int>
+1:          released totals      4       0        0
+2: adult_ctrl initial order     12       0        0
+3:  adult_mut initial order     12       0        0
+4:   P13_ctrl initial order     12       0        0
+5:    P13_mut initial order     12       0        0
+6:       new version review     12       0        0
+7:        adult union order     12       0        0
+8:          P13 union order     12       3        4
+             stage        field     n missing abs_tol rel_tol  max_abs
+            <char>       <char> <int>   <int>   <num>   <num>    <num>
+1: P13 union order contactCount  5088       0       0       0 3.000000
+2: P13 union order        bias1  5088       0       0       0 0.001580
+3: P13 union order        bias2  5088       0       0       0 0.002552
+4: P13 union order        ExpCC  5088       0       0       0 0.016707
+   different failures   row record
+       <int>    <int> <int> <char>
+1:         1        1     1       
+2:         1        1     1       
+3:         1        1     1       
+4:         1        1     1       
+Error in write_comparisons(tests, "39q34.tsv") : 
+  Unresolved comparison in 39q34.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_39q34.R"
+	User time (seconds): 4.59
+	System time (seconds): 0.59
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 359952
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 282443
+	Voluntary context switches: 1875
+	Involuntary context switches: 27
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 157072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 13:07:38 UTC 2026

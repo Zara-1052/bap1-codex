@@ -1,0 +1,79 @@
+Sat Dec 26 14:18:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_32i.R
+0e19f77bbb1fe42feca41a3fa0db5e3447e8d0563f92c3eb1b80da9baf444d1a  verification/contacts/check_32i.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Checked adult_raw 19 chromosomes
+Checked adult_vc 19 chromosomes
+Checked adult_ice 19 chromosomes
+Checked P13_raw 19 chromosomes
+Checked P13_vc 19 chromosomes
+Checked P13_ice 19 chromosomes
+       age method width  entries  missing masks unequal largest
+    <char> <char> <int>    <int>    <int> <int>   <int>   <num>
+ 1:  adult    raw     1 63578550 10264002     0       0       0
+ 2:  adult    raw     3 63578550 10264002     0       0       0
+ 3:  adult     vc     1 63578550 10264002     0       0       0
+ 4:  adult     vc     3 63578550 10264002     0       0       0
+ 5:  adult    ice     1 63578550 12361296     0       0       0
+ 6:  adult    ice     3 63578550 12361296     0       0       0
+ 7:    P13    raw     1 63578550 10497840     0       0       0
+ 8:    P13    raw     3 63578550 10497840     0       0       0
+ 9:    P13     vc     1 63578550 10497840     0       0       0
+10:    P13     vc     3 63578550 10497840     0       0       0
+11:    P13    ice     1 63578550 13041714     0       0       0
+12:    P13    ice     3 63578550 13041714     0       0       0
+       stage fields      largest failures
+      <char>  <int>        <num>    <int>
+1: adult_raw      6 3.433271e-08        0
+2:  adult_vc      6 4.185431e-08        0
+3: adult_ice      6 4.997586e-12        0
+4:   P13_raw      6 4.992794e-09        0
+5:    P13_vc      6 4.994597e-09        0
+6:   P13_ice      6 4.998699e-12        0
+All checked fields met the specified criteria. See verification/contacts/32i_expectation.tsv
+	Command being timed: "Rscript verification/contacts/check_32i.R"
+	User time (seconds): 61.77
+	System time (seconds): 4.89
+	Percent of CPU this job got: 86%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:16.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1259112
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1415264
+	Voluntary context switches: 20479
+	Involuntary context switches: 172
+	Swaps: 0
+	File system inputs: 5757408
+	File system outputs: 25376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:20:02 UTC 2026

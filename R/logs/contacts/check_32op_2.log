@@ -1,0 +1,70 @@
+Sat Dec 26 14:32:53 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_32op.R
+6bb04eab4545388d1767d2d6eb6422fae08989df2f2ab675828612aac88056a4  verification/contacts/check_32op.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                              stage fields      largest failures
+                             <char>  <int>        <num>    <int>
+ 1:            abc_denominators.tsv      6 0.000000e+00        0
+ 2:                abc_recovery.tsv      8 0.000000e+00        0
+ 3:       abc_restored_pairs.tsv.gz     23 1.776357e-15        0
+ 4:              abc_components.tsv     12 4.949940e-11        0
+ 5:          abc_gene_scores.tsv.gz     12 4.934066e-09        0
+ 6:      abc_threshold_rounding.tsv      6 0.000000e+00        0
+ 7: abc_possible_imputations.tsv.gz      7 0.000000e+00        0
+ 8:    abc_threshold_transition.tsv      7 0.000000e+00        0
+ 9:              Step 15 components      1 3.177053e-07        0
+10:       roundtrip repaired fields     22 0.000000e+00        0
+11:   coordinate-restricted utility     22 0.000000e+00        0
+12:                         rna.tsv      7 2.220446e-16        0
+13:                    activity.tsv      6 5.551115e-17        0
+14:                    genes.tsv.gz     12 1.110223e-16        0
+15:                 elements.tsv.gz     13 3.552714e-15        0
+16:                 original Step 7      6 2.775558e-17        0
+17:                original Step 10      8 7.105427e-15        0
+All checked fields met the specified criteria. See verification/contacts/32op.tsv
+	Command being timed: "Rscript verification/contacts/check_32op.R"
+	User time (seconds): 10.87
+	System time (seconds): 0.75
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 592416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 326463
+	Voluntary context switches: 1916
+	Involuntary context switches: 53
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 81712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:33:05 UTC 2026

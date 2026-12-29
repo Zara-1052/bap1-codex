@@ -1,0 +1,104 @@
+Tue Dec 29 05:04:11 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+export BAP1_WORKERS=3;  Rscript 31_panels/historical/section_31o6_july_target_replacement.R
+c9973883d16778b04294eedd9cbe8060c7ee80d532d38b3846ba5f7f624fc377  31_panels/historical/section_31o6_july_target_replacement.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       TAD_up      TAD_down TAD_invariant 
+          955           182          3572 
+    chrom   start     end
+   <char>   <int>   <int>
+1:   chr1 3368191 3368591
+2:   chr1 3447232 3447632
+3:   chr1 3497172 3497572
+4:   chr1 3508514 3508914
+5:   chr1 3670734 3671134
+6:   chr1 3916948 3917348
+                   group       QuerySet     TargetSet n_query n_universe
+                  <char>         <char>        <char>   <int>      <int>
+1: Fig1_ATAC_in_cmpt_tad ATAC_invariant        TAD_up   67153      78253
+2: Fig1_ATAC_in_cmpt_tad ATAC_invariant      TAD_down   67153      78253
+3: Fig1_ATAC_in_cmpt_tad ATAC_invariant TAD_invariant   67153      78253
+   observed n_target_in_universe domain
+      <int>                <int> <lgcl>
+1:     9390                11991   TRUE
+2:     2787                 3559   TRUE
+3:    39558                45483   TRUE
+                      group domain tests hit_changes background_changes
+                     <char> <lgcl> <int>       <int>              <int>
+ 1:   Fig1_ATAC_in_cmpt_tad  FALSE    12           0                  0
+ 2:   Fig1_ATAC_in_cmpt_tad   TRUE     9           9                  9
+ 3:   Fig1_DEG_in_structure  FALSE    14           0                  0
+ 4:   Fig1_DEG_in_structure   TRUE     6           6                  6
+ 5: Fig1_K119ub_in_cmpt_tad  FALSE    12           0                  0
+ 6: Fig1_K119ub_in_cmpt_tad   TRUE     9           9                  9
+ 7:  Fig1_K27ac_in_cmpt_tad  FALSE    12           0                  0
+ 8:  Fig1_K27ac_in_cmpt_tad   TRUE     9           9                  9
+ 9: Fig1_K27me3_in_cmpt_tad  FALSE    12           0                  0
+10: Fig1_K27me3_in_cmpt_tad   TRUE     9           8                  9
+11:        Fig1_loop_in_tad   TRUE     9           9                  9
+    direction_changes decision_changes
+                <int>            <int>
+ 1:                 0                0
+ 2:                 0                0
+ 3:                 0                0
+ 4:                 1                0
+ 5:                 0                0
+ 6:                 3                2
+ 7:                 0                0
+ 8:                 0                1
+ 9:                 0                0
+10:                 0                0
+11:                 0                0
+           QuerySet     TargetSet original_q         padj
+             <char>        <char>      <num>        <num>
+1:           DEG_up TAD_invariant  0.8680521 1.000000e+00
+2:      K119ub_down TAD_invariant  0.7713182 2.309998e-05
+3: K119ub_invariant TAD_invariant  0.4780635 3.521406e-01
+4:        K119ub_up TAD_invariant  0.3733210 1.646645e-03
+5:  K27ac_invariant TAD_invariant  0.2505667 4.406496e-03
+Saved 51 domain and 62 other comparisons in 31_panels/historical/reconstructed 
+	Command being timed: "Rscript 31_panels/historical/section_31o6_july_target_replacement.R"
+	User time (seconds): 25.46
+	System time (seconds): 1.08
+	Percent of CPU this job got: 202%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 431904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 470998
+	Voluntary context switches: 45
+	Involuntary context switches: 58
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 05:04:24 UTC 2026

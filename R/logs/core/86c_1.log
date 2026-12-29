@@ -1,0 +1,70 @@
+Sun Dec 27 16:12:37 UTC 2026
+Rscript 86_chemical_balance/section_86c_component_means.R
+0dd708d20747a9a56a0b06cc02708cf532bc47319c6df8b7e18320217bfc34a4  86_chemical_balance/section_86c_component_means.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                gene_id     amount1     amount2 composition1 composition2
+1 ENSMUSG00000025907.14  0.35410139  0.85643274   3.79209886   3.20083567
+2 ENSMUSG00000033740.17  1.80502755  1.55179230   2.33600051   1.90427377
+3 ENSMUSG00000051285.17  1.08133812  0.84380908   5.57834688   4.92608234
+4 ENSMUSG00000025915.14 -0.21448190 -0.62780698   0.57165039   0.02377767
+5 ENSMUSG00000048960.13  0.19604750  0.04986498  -0.37260221  -0.16513997
+6 ENSMUSG00000057715.13 -0.07466733  0.08784232  -0.01489395  -0.11098541
+  squared_amount squared_composition        cross    squared_M
+1    0.303264024        12.137885317  4.381097980 16.822247322
+2    2.801027854         4.448384490  7.062254216 14.311666560
+3    0.912442921        27.479396051 10.033820350 38.425659322
+4    0.134653237         0.013592515 -0.363985988 -0.215740236
+5    0.009775904         0.061531519 -0.050955080  0.020352343
+6   -0.006558952         0.001653011  0.006978666  0.002072724
+# A tibble: 19 × 7
+   unit  group            amount composition sq_amount sq_composition cross
+   <chr> <chr>             <dbl>       <dbl>     <dbl>          <dbl> <dbl>
+ 1 genes all             -0.171       1.05        2.06           3.85  1.67
+ 2 genes legacy_opposing  0.585       3.01        1.48          10.8   5.20
+ 3 genes all_clean       -0.165       1.06        2.11           3.90  1.73
+ 4 genes opposing         0.598       3.03        1.47          10.8   5.27
+ 5 genes depth           -0.144       1.10        1.84           4.04  1.74
+ 6 genes short           -0.310       0.743       3.87           3.05  2.06
+ 7 genes long            -0.0464      1.26        1.01           5.06  1.58
+ 8 genes long_clear      -0.0470      1.21        1.03           5.05  1.63
+ 9 peaks all              0.512       0.303      10.9            7.30  6.35
+10 peaks legacy_opposing  2.22        7.34        9.38          61.9  39.6 
+11 peaks all_clean        0.513       0.295      10.8            7.25  6.25
+12 peaks opposing         2.20        7.30        9.23          61.2  39.0 
+13 peaks depth            0.484       0.282      10.3            7.49  6.36
+14 peaks Up               1.82        0.702      15.6           10.6  11.2 
+15 peaks Up_depth         1.75        0.696      14.5           10.8  11.3 
+16 peaks Down            -0.996      -0.172       6.42           3.64  1.35
+17 peaks Down_depth      -0.993      -0.185       6.23           3.81  1.55
+18 peaks Invariant       -0.220       0.0659      7.91           5.27  3.24
+19 peaks Invariant_depth -0.254       0.0375      7.70           5.53  3.26
+   unit     group before     n
+1 genes all_clean  18365 18306
+2 peaks all_clean  39990 39737
+494 estimates saved in 86_chemical_balance/tables 
+	Command being timed: "Rscript 86_chemical_balance/section_86c_component_means.R"
+	User time (seconds): 1.60
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 196504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 55125
+	Voluntary context switches: 29
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 16:12:39 UTC 2026

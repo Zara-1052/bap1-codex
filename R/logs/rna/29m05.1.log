@@ -1,0 +1,88 @@
+Sun Dec 27 14:36:50 UTC 2026
+ Rscript 29_marker/section_29m05_response_classes.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+    class     n n_unresolved median_bp
+   <char> <int>        <int>     <int>
+1:   gain   441            1     35380
+2:  other 18853           45     15258
+3:   loss   339            0     68677
+         ln_bp        gc          cg     hidden ln_transcripts coding
+[1,] 13.032476 0.3855852 0.004921042 0.47433903      0.0000000      1
+[2,] 12.575482 0.3841887 0.004554628 0.63115117      1.0986123      1
+[3,]  8.768263 0.4975883 0.039831959 0.03578653      1.6094379      1
+[4,]  9.435801 0.4258919 0.013568521 0.34104877      1.0986123      1
+[5,] 10.569084 0.4098887 0.010022358 0.45434688      0.6931472      1
+[6,] 10.602020 0.3887507 0.008553809 0.41938532      1.0986123      1
+     two_strands both_multi  ln_bp_sq     gc_sq        cg_sq   hidden_sq
+[1,]           0          0 169.84543 0.1486760 2.421666e-05 0.224997514
+[2,]           0          0 158.14275 0.1476010 2.074464e-05 0.398351795
+[3,]           0          0  76.88244 0.2475941 1.586585e-03 0.001280675
+[4,]           0          0  89.03434 0.1813839 1.841048e-04 0.116314261
+[5,]           0          1 111.70553 0.1680088 1.004477e-04 0.206431084
+[6,]           0          1 112.40283 0.1511271 7.316766e-05 0.175884046
+    first  other population  method n_first n_other ess_first ess_other
+   <char> <char>     <char>  <char>   <int>   <int>     <num>     <num>
+1:   gain  other        all context     440   18808   439.829  11008.54
+       maximum      max_smd weight_start weight_hidden weight_length
+         <num>        <num>        <num>         <num>         <num>
+1: 0.002360117 3.434752e-16    0.3204968  5.604722e-17  8.310732e-16
+    first  other population  method n_first n_other  feature unweighted_smd
+   <char> <char>     <char>  <char>   <int>   <int>   <char>          <num>
+1:   gain  other        all context     440   18808    ln_bp      0.5811250
+2:   gain  other        all context     440   18808       gc      0.1271579
+3:   gain  other        all context     440   18808   hidden      0.1856781
+4:   gain  other        all context     440   18808 ln_bp_sq      0.5846976
+   weighted_smd
+          <num>
+1: 3.426079e-16
+2: 4.163336e-17
+3: 2.779894e-16
+4: 3.295975e-16
+          id        case control  first  other population  method n_first
+      <char>       <num>   <num> <char> <char>     <char>  <char>   <int>
+1:  Ref_5026 0.002255051       0   gain  other        all context     440
+2: Ref_13347 0.002267977       0   gain  other        all context     440
+3: Ref_21154 0.002269368       0   gain  other        all context     440
+   n_other
+     <int>
+1:   18808
+2:   18808
+3:   18808
+Warning messages:
+1: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+2: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+3: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+4: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+5: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+6: glm.fit: fitted probabilities numerically 0 or 1 occurred 
+     first  other    population  method n_first n_other ess_first  ess_other
+    <char> <char>        <char>  <char>   <int>   <int>     <num>      <num>
+ 1:   gain  other           all     raw     441   18853  441.0000 18853.0000
+ 2:   gain  other           all context     440   18808  439.8290 11008.5420
+ 3:   gain  other           all   start     440   18808  439.7829  9710.5732
+ 4:   gain  other unique_coding     raw     334   11527  334.0000 11527.0000
+ 5:   gain  other unique_coding context     333   11498  332.8414  7711.1126
+ 6:   gain  other unique_coding   start     333   11498  332.7786  6564.0426
+ 7:   loss  other           all     raw     339   18853  339.0000 18853.0000
+ 8:   loss  other           all context     339   18808  338.0917  6076.7006
+ 9:   loss  other           all   start     339   18808  338.1103  5113.6011
+10:   loss  other unique_coding     raw     240   11527  240.0000 11527.0000
+11:   loss  other unique_coding context     240   11498  238.7436  3811.8036
+12:   loss  other unique_coding   start     240   11498  238.8766  3411.7429
+13:   gain   loss           all     raw     441     339  441.0000   339.0000
+14:   gain   loss           all context     440     339  273.8272   230.3686
+15:   gain   loss           all   start     440     339  272.4486   230.8544
+16:   gain   loss unique_coding     raw     334     240  334.0000   240.0000
+17:   gain   loss unique_coding context     333     240  212.0673   170.1463
+18:   gain   loss unique_coding   start     333     240  211.6759   170.3099
+Empty data.table (0 rows and 7 cols): first,other,population,method,n_first,n_other...
+     chr1 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 chr2 chr3
+[1,]    2     2     1     1     1     1     1     1     0     1     0    1    2
+[2,]    0     1     1     0     0     0     2     0     2     2     0    1    1
+[3,]    0     1     1     4     3     0     0     0     3     0     0    0    2
+     chr4 chr5 chr6 chr7 chr8 chr9
+[1,]    0    0    1    2    1    1
+[2,]    0    2    2    2    1    2
+[3,]    1    1    1    2    0    0
+Saved 190100 arm weights and observed balance in 29_marker/tables 
+Sun Dec 27 14:36:58 UTC 2026

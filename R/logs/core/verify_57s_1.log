@@ -1,0 +1,62 @@
+Mon Dec 28 21:29:24 UTC 2026
+Rscript verification/external/check_57s.R
+8a55420147919d7e0fbcb5ff93f61692b5374918748735fb72e990dfe11303e8  verification/external/check_57s.R
+          
+           largest smallest value
+  strength       2        2     5
+            table changed failed
+1         balance   23851   1020
+2 balance_screens   19575    816
+             table       field rows missing changed failed    max_abs abs_limit
+18 balance_screens unfavored_D  408       0     408    408 0.07456847     1e-08
+19 balance_screens   favored_D  408       0     408    408 0.07456847     1e-08
+63         balance       value 5202       0    4692    204 0.03252505     1e-08
+64         balance          lo 5202       0    4675    204 0.03755117     1e-08
+65         balance          hi 5202       0    4704    204 0.04587272     1e-08
+66         balance    smallest 5202       0    4885    204 0.07456847     1e-08
+67         balance     largest 5202       0    4895    204 0.04422276     1e-08
+   rel_limit                                                     at
+18         0        11|2|gain_KR|gain_Aclow|level_change|difference
+19         0        11|2|gain_KR|gain_Aclow|level_change|difference
+63         0 gain_KR|gain_Aclow|level_change|difference|unfavored_D
+64         0        gain_KR|gain_Aclow|level_change|other|favored_D
+65         0 gain_KR|gain_Aclow|level_change|difference|unfavored_D
+66         0   gain_KR|gain_Aclow|level_change|difference|favored_D
+67         0      gain_KR|gain_Aclow|level_change|other|unfavored_D
+              actual          expected
+18 -3.99159207530377 -3.91702360548174
+19 -4.71971352665034 -4.79428199647237
+63 -3.47456584680345 -3.44204079218769
+64 -2.14428588730049 -2.10673471281363
+65 -2.63272081002687 -2.58684808944172
+66 -4.71971352665034 -4.79428199647237
+67 0.477652050723802 0.433429286305015
+Error in save_comparison(do.call(rbind, tests), "verification/external/57s.tsv") : 
+  See verification/external/57s.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_57s.R"
+	User time (seconds): 3.91
+	System time (seconds): 0.51
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 351772
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 245236
+	Voluntary context switches: 1763
+	Involuntary context switches: 39
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4464
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Mon Dec 28 21:29:29 UTC 2026

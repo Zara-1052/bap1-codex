@@ -1,0 +1,20 @@
+Mon Dec 28 22:19:55 UTC 2026
+ Rscript verification/rna/check_65gc07.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+aug rows out of position 0 including nonidentical FDR 0 
+agectrl rows out of position 0 including nonidentical FDR 0 
+agemut rows out of position 0 including nonidentical FDR 0 
+9 field comparisons, 4148445 entries, max discrepancy 2.4869e-14 
+
+FALSE  TRUE 
+    1    32 
+  table field  rows checked missing_disagreement outside decision      max_abs
+9   aug  Fold 36804   36804                    0     838        0 3.676293e-07
+               largest_key             example_key          current
+9 chr5|112601764|112601969 chr12|39335082|39336601 4.73157611828723
+         reference  pass
+9 4.73157582965941 FALSE
+Error in write_checks(x, file.path(gst_checks, paste0("65g", id, ".tsv"))) : 
+  Inspect differences in verification/rna/65gc07.tsv
+Calls: finish_gst -> write_checks
+Execution halted

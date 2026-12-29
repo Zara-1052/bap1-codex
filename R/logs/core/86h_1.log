@@ -1,0 +1,50 @@
+Sun Dec 27 16:16:33 UTC 2026
+Rscript 86_chemical_balance/section_86h_reading_checks.R
+508650667140c449431889a24ea8dbfaed3f6d1ebc11cccedd07a9e39e3461c3  86_chemical_balance/section_86h_reading_checks.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      outcome         KR        Ac Ac_minus_KR   genome_lo genome_hi    pool_lo
+1     adult_T -7.5238420  7.290707  14.8145487 13.46823439 16.160863 13.6859057
+2     adult_M -5.2566683  8.753335  14.0100035 12.73244952 15.287558 13.0778428
+3     adult_H -2.2386752 -1.462784   0.7758908 -0.02339367  1.575175  0.4558625
+4 adult_share  0.8030125 -5.828425  -6.6314380 -7.74332124 -5.519555 -7.0708101
+    pool_hi
+1 15.943192
+2 14.942164
+3  1.095919
+4 -6.192066
+# A tibble: 6 × 8
+  scope    criterion      subsets   low middle  high early higher
+  <chr>    <chr>            <int> <int>  <int> <int> <int>  <int>
+1 common   q_and_1.5_fold      21   407    448   470   288     21
+2 common   q_only              21   751    831   942   766     19
+3 common   test_1.5_fold       21    85     99   115    47     21
+4 standard q_and_1.5_fold      21   565    614   650   567     20
+5 standard q_only              21   884    984  1091  1099      0
+6 standard test_1.5_fold       21   104    117   142    79     21
+4 chemical outcomes and 6 RNA comparisons in 86_chemical_balance/tables 
+	Command being timed: "Rscript 86_chemical_balance/section_86h_reading_checks.R"
+	User time (seconds): 0.74
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 106256
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32550
+	Voluntary context switches: 28
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 16:16:34 UTC 2026

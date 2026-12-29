@@ -1,0 +1,83 @@
+Mon Dec 28 22:54:53 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92f2_change_bounds.R
+b566ccf3ea130ee7786a3916c3a60a0bf4157e106072936908cdf277a9764b2e  92_provenance/section_92f2_change_bounds.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                       quantity    max_abs  saved
+                         <char>      <num> <lgcl>
+ 1:                 ctrl_dev_ac 0.04986790   TRUE
+ 2:   ctrl_dev_ac_heldout_ctrls 0.04986790   TRUE
+ 3: ctrl_dev_ac_selection_ctrls 0.04986790  FALSE
+ 4:                 ctrl_dev_ub 0.10463462   TRUE
+ 5:   ctrl_dev_ub_heldout_ctrls 0.10463462   TRUE
+ 6: ctrl_dev_ub_selection_ctrls 0.10463462  FALSE
+ 7:                      p12_ac 0.06569325   TRUE
+ 8:                p12_ac_pc0.1 0.07160327  FALSE
+ 9:                  p12_ac_pc2 0.04742632  FALSE
+10:                  p12_ac_ros 0.04807516   TRUE
+11:                      p12_ub 0.08043710   TRUE
+12:                p12_ub_pc0.1 0.07779749  FALSE
+13:                  p12_ub_pc2 0.07728611  FALSE
+14:                  p12_ub_ros 0.08313907   TRUE
+         group                  quantity     earlier    current difference
+        <char>                    <char>       <num>      <num>      <num>
+1:   ubUp_acUp ctrl_dev_ub_heldout_ctrls 0.046553604 0.08376476 0.03721115
+2:   ubUp_acUp               ctrl_dev_ub 0.002931813 0.04014297 0.03721115
+3: ubUp_acFlat               ctrl_dev_ub 0.111899651 0.14437089 0.03247124
+Key: <mark, age, date, group>
+     mark    age       date         group      fixed         half difference
+   <char> <char>     <IDat>        <char>      <num>        <num>      <num>
+1:     ub    P12 2024-12-06 acDown_ubFlat 0.01967295 -0.008766734 0.02843968
+   reversed
+     <lgcl>
+1:     TRUE
+   changed cells   maximum n_sign_count
+    <lgcl> <int>     <num>        <int>
+1:    TRUE    64 0.0148902            0
+2:   FALSE    32 0.0000000            0
+Saved change bounds across all groups and dates in 92_provenance/tables/checks 
+	Command being timed: "Rscript 92_provenance/section_92f2_change_bounds.R"
+	User time (seconds): 0.28
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25111
+	Voluntary context switches: 27
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:54:54 UTC 2026

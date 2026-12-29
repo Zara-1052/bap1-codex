@@ -1,0 +1,77 @@
+Mon Dec 28 21:54:14 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 90_genotype/section_90m_rna_retention.R
+ed494fb69c900892a19bc555d457f63f92e6b4d361b05b99851eed04e1340792  90_genotype/section_90m_rna_retention.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Exon retention 0.728254 control log SD 0.2221661 
+     stage mutant_odds control_sd observed  het_odds
+    <char>       <num>      <num>    <int>     <num>
+1: P11_P12         2.2  0.0402774      165 0.4731554
+2:   adult         2.0  0.2221706       56 0.3579639
+       inputs         r            p max_log_gap
+       <char>     <num>        <num>       <num>
+1:    release 0.9937698 8.331077e-13   0.1188062
+2: continuous 0.9937685 8.341546e-13   0.1185554
+   condition reads fragments
+      <char> <int>     <int>
+1:      ctrl     0         0
+2:       mut    56        33
+Key: <library>
+           library control_log_sd retention junc_5_6_reads  het_odds
+            <char>          <num>     <num>          <int>     <num>
+1: RNAseqLateCtrl6      0.2221706 0.7282552              8 0.3579639
+   mutant_expected p_zero_kmer sj5_6_unique p_zero_if_het p_zero_if_mut
+             <num>       <num>        <int>         <num>         <num>
+1:              16  0.05705663            7     0.2014642  0.0001385034
+   pooled_depth p_zero_mixed distance_sd  depth_lr intact_over_het_kmer
+          <num>        <num>       <num>     <num>                <num>
+1:    0.6730217   0.08045961   -1.721642 0.2274858             3.987018
+   intact_over_het_star
+                  <num>
+1:             1.129163
+Saved final and provisional RNA estimates in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90m_rna_retention.R"
+	User time (seconds): 0.40
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79140
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24784
+	Voluntary context switches: 30
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:54:15 UTC 2026

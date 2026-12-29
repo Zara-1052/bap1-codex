@@ -1,0 +1,89 @@
+Tue Dec 29 04:59:15 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 31_panels/historical/section_31o5_label_repairs.R
+04916fbd9fde17188367a87524b744724fa64d4a2046e262ba476ef4ff31f2da  31_panels/historical/section_31o5_label_repairs.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+         QuerySet     TargetSet observed    product correct_expected
+           <char>        <char>    <int>      <num>            <num>
+1: ATAC_invariant        A_cmpt    44774 3443605840         44006.06
+2: ATAC_invariant TAD_invariant    31813 2448331227         31287.38
+   correct_log2FE correct_direction        padj
+            <num>            <char>       <num>
+1:     0.02495916          enriched 9.99999e-07
+2:     0.02403564          enriched 9.99999e-07
+   TargetSet other_hits other_misses     z         padj
+      <char>      <int>        <int> <num>        <num>
+1:    A_cmpt        -34           34     0 1.199999e-06
+2:    B_cmpt        111         -111     0 1.199999e-06
+3:    PC1_up        248         -248     0 1.199999e-06
+4:  PC1_down        -62           62     0 1.199999e-06
+           label in_merged in_whole     N
+          <char>    <lgcl>   <lgcl> <int>
+1: TAD_invariant      TRUE     TRUE  1961
+2:      TAD_down      TRUE     TRUE   104
+3: TAD_invariant     FALSE     TRUE   899
+4:        TAD_up      TRUE     TRUE   470
+5:        TAD_up     FALSE     TRUE   238
+6:      TAD_down     FALSE     TRUE    40
+7: TAD_invariant      TRUE    FALSE     1
+   TargetSet  padj_merged padj_unmerged   padj_whole log2OR_merged
+      <char>        <num>         <num>        <num>         <num>
+1:    A_cmpt 1.199999e-06  1.115999e-04 6.666660e-06            NA
+2:    B_cmpt 1.199999e-06  1.714284e-06 1.499999e-06            NA
+3:  PC1_down 1.199999e-06  1.049999e-05 3.239997e-05            NA
+4:    PC1_up 1.199999e-06  1.714284e-06 1.499999e-06            NA
+   log2OR_unmerged log2OR_whole
+             <num>        <num>
+1:       0.4923387    0.4869046
+2:      -1.0804766   -1.0057645
+3:       0.5059639    0.4221113
+4:      -1.9698716   -1.8078979
+   decision_repairs decision_population direction_repairs direction_population
+              <int>               <int>             <int>                <int>
+1:                0                   0                 0                    0
+Saved the two repairs and distinct population change in 31_panels/historical/reconstructed 
+	Command being timed: "Rscript 31_panels/historical/section_31o5_label_repairs.R"
+	User time (seconds): 7.91
+	System time (seconds): 0.26
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 430616
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 113897
+	Voluntary context switches: 26
+	Involuntary context switches: 20
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 04:59:23 UTC 2026

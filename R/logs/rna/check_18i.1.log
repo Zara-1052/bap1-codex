@@ -1,0 +1,49 @@
+Sat Dec 26 13:16:20 UTC 2026
+Rscript verification/rna/check_18i.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+
+FALSE  TRUE 
+    9    35 
+                     table      field rows checked missing_disagreement outside
+9  balanced_effects.tsv.gz    control 1536    1488                    0      96
+10 balanced_effects.tsv.gz     mutant 1536    1488                    0      96
+11 balanced_effects.tsv.gz     effect 1536    1488                    0      96
+12 balanced_effects.tsv.gz         lo 1536    1488                    0      96
+13 balanced_effects.tsv.gz         hi 1536    1488                    0      96
+15 balanced_effects.tsv.gz n_positive 1536    1536                    0      19
+23   balanced_pairs.tsv.gz       ctrl 7168    6944                    0     384
+24   balanced_pairs.tsv.gz        mut 7168    6944                    0     400
+25   balanced_pairs.tsv.gz     effect 7168    6944                    0     408
+   decision    max_abs                                         largest_key
+9         0 0.16399335          2|2|distal|fixed_context|antisense|R_below
+10        0 0.11926066             1|1|all|fixed_context|antisense|R_below
+11        2 0.08788861 2|2|distal|fixed_context|antisense|gain_minus_below
+12        7 0.15369772          2|2|distal|fixed_context|antisense|R_below
+13        2 0.14971550 2|2|distal|fixed_context|antisense|gain_minus_below
+15        0 3.00000000    2|2|all|fixed_context|antisense|gain_minus_below
+23        0 0.25074620        2|2|distal|fixed_context|2|antisense|R_below
+24        0 0.16172465           1|1|all|fixed_context|5|antisense|R_below
+25        0 0.19627767        2|2|distal|fixed_context|2|antisense|R_below
+                                        example_key                current
+9            1|1|all|fixed_context|antisense|R_gain    0.05582584055549243
+10           1|1|all|fixed_context|antisense|R_gain    0.08520996703180633
+11           1|1|all|fixed_context|antisense|R_gain     0.0293841264763139
+12           1|1|all|fixed_context|antisense|R_gain -0.0039258898803387066
+13           1|1|all|fixed_context|antisense|R_gain    0.06269414283296651
+15 1|1|all|fixed_context|antisense|gain_minus_below                      5
+23         1|1|all|fixed_context|1|antisense|R_gain    0.03684455493669839
+24         1|1|all|fixed_context|1|antisense|R_gain   0.026360333749744433
+25         1|1|all|fixed_context|1|antisense|R_gain  -0.010484221186953954
+               reference  pass
+9    0.08308929556070802 FALSE
+10   0.12682363695690688 FALSE
+11   0.04373434139619887 FALSE
+12 -0.005843161900661663 FALSE
+13   0.09331184469305939 FALSE
+15                     7 FALSE
+23    0.0548381911400863 FALSE
+24   0.03923383043080634 FALSE
+25 -0.015604360709279959 FALSE
+Error in write_checks(checks, file.path(v, "18i.tsv")) : 
+  Inspect differences in verification/rna/18i.tsv
+Execution halted

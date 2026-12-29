@@ -1,0 +1,89 @@
+Sun Dec 27 17:28:07 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 31_panels/section_31b2_compartment_tests.R
+2364ccc3e0f75dcf18dc76ea948e2960238f4249456d0f486414389e376edef5  31_panels/section_31b2_compartment_tests.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           reason display     N
+           <char>  <lgcl> <int>
+1:     centromere   FALSE  2280
+2:         tested    TRUE 93366
+3:         tested   FALSE   167
+4: control weight   FALSE  2167
+5:    PC1 missing   FALSE    14
+6:    nonautosome   FALSE 10512
+7:  line artifact   FALSE   526
+   bin_id  chrom   start     end      weight autosome artifact   gene ctrl_M1
+    <int> <char>   <int>   <int>       <num>   <lgcl>   <lgcl> <char>   <num>
+1:    120   chr1 3000000 3025000 0.007188714     TRUE    FALSE   Xkr4  -1.014
+   ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3         p      padj  pc1_ctrl   pc1_mut
+     <num>   <num>  <num>  <num>  <num>     <num>     <num>     <num>     <num>
+1:  -1.002  -1.019 -0.997 -1.047 -1.054 0.3996954 0.5119865 -1.011667 -1.032667
+     dPC1 reason  valid display
+    <num> <char> <lgcl>  <lgcl>
+1: -0.021 tested   TRUE    TRUE
+   display direction  bins switches earlier moderated  both earlier_only
+    <lgcl>    <char> <int>    <int>   <int>     <int> <int>        <int>
+1:    TRUE  toward B 52661     1240   13150     17449 12511          639
+2:    TRUE  toward A 40600     2310   12502     15732 12151          351
+3:    TRUE       tie   105        0       0         0     0            0
+   moderated_only
+            <int>
+1:           4938
+2:           3581
+3:              0
+   display direction  bins switches earlier moderated  both earlier_only
+    <lgcl>    <char> <int>    <int>   <int>     <int> <int>        <int>
+1:    TRUE  toward A 39117     2227   17331     19622 16646          685
+2:    TRUE  toward B 54104     1616   23468     26753 22130         1338
+3:    TRUE       tie   105        0       0         0     0            0
+   moderated_only
+            <int>
+1:           2976
+2:           4623
+3:              0
+Saved the complete control-map supports and both tests in 31_panels/tables/homer 
+	Command being timed: "Rscript 31_panels/section_31b2_compartment_tests.R"
+	User time (seconds): 6.16
+	System time (seconds): 0.27
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 439296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 117085
+	Voluntary context switches: 28
+	Involuntary context switches: 32
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 26088
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:28:13 UTC 2026

@@ -1,0 +1,29 @@
+Tue Dec 29 05:24:52 UTC 2026
+Rscript 65_gst_young/historical/section_65gy04b_minimum_count.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+   seqnames   start     end possible_count restored_count
+2      chr1 3398526 3400610            6.5             13
+6      chr1 4688094 4689474            9.5             19
+7      chr1 4857501 4858771            7.5             15
+9      chr1 5915883 5917902           16.5             33
+12     chr1 6437554 6439097           11.5             23
+13     chr1 6439530 6441869           13.5             27
+Historical integrality test FALSE 
+       lib         f max_dev_from_integer n_zero total_raw f_over_mean k
+8   S4mut2 0.5301019                  0.5      1    597189   0.5994321 2
+10  S6mut3 0.5943231                  0.5      1    772460   0.6720526 2
+14 S10mut5 0.4948124                  0.5      0    611811   0.5595272 2
+   noninteger changed corrected difference
+8       18565   36803   1182737     585548
+10      18418   36803   1556828     784368
+14      18396   36804   1239108     627297
+   library seqnames   start     end normalized under_old_rule
+2   S4mut2     chr1 3398526 3400610   12.26179            6.5
+4   S6mut3     chr1 4491666 4493632   41.22337           24.5
+21 S10mut5     chr1 3398526 3400610   21.22017           10.5
+   printed_as_integer restored
+2                   7       13
+4                  24       49
+21                 10       21
+110410 entries differ from the rejected trial. Saved tables in 65_gst_young/historical 
+Tue Dec 29 05:24:56 UTC 2026

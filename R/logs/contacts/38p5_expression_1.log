@@ -1,0 +1,107 @@
+Sat Dec 26 12:10:58 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38p5_expression.R
+5bba8be1f7a0c9bdf4b0d79ae6f548b01fca4ef125b357b756e9b115c9b72bb2  38_gene_contacts/section_38p5_expression.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Compared adult_gc on 296451 triplets with complete reference expression
+Compared adult_other on 296451 triplets with complete reference expression
+         source        group direction outcome    which   rows genes       mean
+         <char>       <char>    <char>  <char>   <char>  <int> <int>      <num>
+ 1:    adult_gc          all       all       T high_low 174429  2132  0.5525237
+ 2:    adult_gc          all       all       F high_low 174429  2132 -2.1210017
+ 3:    adult_gc        other       all       T high_low  40123  1079  0.2567853
+ 4:    adult_gc        other       all       F high_low  40123  1079 -1.8238804
+ 5:    adult_gc         same       all       T high_low 134306  1946  0.5667701
+ 6:    adult_gc         same       all       F high_low 134306  1946 -2.1215154
+ 7:    adult_gc  P13_other15       all       T high_low  16295   424  0.2085862
+ 8:    adult_gc  P13_other15       all       F high_low  16295   424 -1.7916188
+ 9:    adult_gc   P13_same15       all       T high_low  92557  1332  0.6174965
+10:    adult_gc   P13_same15       all       F high_low  92557  1332 -2.1929865
+11:    adult_gc both_other15       all       T high_low   9888   325  0.3502009
+12:    adult_gc both_other15       all       F high_low   9888   325 -1.9082151
+13: adult_other          all       all       T high_low 177822  1971  0.3354543
+14: adult_other          all       all       F high_low 177822  1971 -1.6874739
+15: adult_other        other       all       T high_low  43372  1014  0.1032467
+16: adult_other        other       all       F high_low  43372  1014 -1.3704414
+17: adult_other         same       all       T high_low 134450  1804  0.3752668
+18: adult_other         same       all       F high_low 134450  1804 -1.6996428
+19: adult_other  P13_other15       all       T high_low  18407   405  0.1999993
+20: adult_other  P13_other15       all       F high_low  18407   405 -1.2887642
+21: adult_other   P13_same15       all       T high_low  93660  1229  0.3819495
+22: adult_other   P13_same15       all       F high_low  93660  1229 -1.7145466
+23: adult_other both_other15       all       T high_low   9823   301  0.3184580
+24: adult_other both_other15       all       F high_low   9823   301 -1.3443837
+         source        group direction outcome    which   rows genes       mean
+             lo         hi         F1          F2          M1          M2
+          <num>      <num>      <num>       <num>       <num>       <num>
+ 1:  0.38890764  0.7161397  0.6777458  0.64079912  0.43873052  0.45281912
+ 2: -2.29292869 -1.9490748 -2.4441176 -2.15450390 -1.98708997 -1.89829547
+ 3:  0.06516350  0.4484071  0.3807930  0.28435861  0.15841028  0.20357929
+ 4: -2.01872145 -1.6290393 -2.1083889 -1.81128408 -1.74053242 -1.63531607
+ 5:  0.39079485  0.7427454  0.7000445  0.66665162  0.42375909  0.47662528
+ 6: -2.31632383 -1.9267070 -2.4514777 -2.15837285 -1.97234738 -1.90386370
+ 7: -0.02746002  0.4446324  0.3252494  0.26971245  0.12548983  0.11389296
+ 8: -2.19035500 -1.3928825 -2.0016423 -1.70313011 -1.90365914 -1.55804349
+ 9:  0.39467862  0.8403144  0.7754410  0.73312361  0.45642926  0.50499214
+10: -2.41720294 -1.9687701 -2.5300836 -2.25937854 -1.98942957 -1.99305432
+11: -0.01342698  0.7138288  0.5830622  0.35159882  0.20650287  0.25963972
+12: -2.57973657 -1.2366936 -2.0014135 -1.89268159 -1.99133756 -1.74742779
+13:  0.16363720  0.5072714  0.4754708  0.41026923  0.20155386  0.25452325
+14: -1.89831392 -1.4766338 -1.9529596 -1.70951209 -1.58379533 -1.50362844
+15: -0.05634063  0.2628340  0.2644183  0.09929566 -0.01465949  0.06393226
+16: -1.60316438 -1.1377183 -1.6324463 -1.29696602 -1.29799446 -1.25435865
+17:  0.18381054  0.5667231  0.5127555  0.46995643  0.22145291  0.29690243
+18: -1.94667304 -1.4526125 -1.9797855 -1.74085274 -1.56186213 -1.51607067
+19: -0.02978751  0.4297861  0.3140559  0.28073825  0.05752717  0.14767577
+20: -1.66156029 -0.9159682 -1.4165763 -1.11362368 -1.39989796 -1.22495892
+21:  0.15121615  0.6126829  0.5198713  0.50305694  0.20476047  0.30010946
+22: -1.96723692 -1.4618562 -1.9990072 -1.77846429 -1.53256205 -1.54815268
+23: -0.01844080  0.6553567  0.6037396  0.26473140  0.12592509  0.27943577
+24: -1.79421426 -0.8945530 -1.4660254 -1.22281985 -1.36449455 -1.32419481
+             lo         hi         F1          F2          M1          M2
+Saved all comparisons oriented by external expression in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38p5_expression.R"
+	User time (seconds): 15.85
+	System time (seconds): 0.72
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:16.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 689484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 302274
+	Voluntary context switches: 30
+	Involuntary context switches: 43
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 7048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:11:15 UTC 2026

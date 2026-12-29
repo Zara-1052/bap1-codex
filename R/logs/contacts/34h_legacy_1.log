@@ -1,0 +1,108 @@
+Sat Dec 26 14:52:06 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34h_prior_marks.R
+99d60eda5ef8a67126123a06021c4618234a0ca13adb52fd1a500a19f18a319b  34_regional/section_34h_prior_marks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Empty data.table (0 rows and 2 cols): only_in,N
+    hyper complete     N
+   <lgcl>   <lgcl> <int>
+1:  FALSE    FALSE 13146
+2:   TRUE    FALSE  7286
+3:   TRUE     TRUE   227
+4:  FALSE     TRUE   256
+     gene   mc_diff mc_sig  hyper  atac_fold k27ac_fold k27me3_fold k119ub_fold
+   <char>     <num> <lgcl> <lgcl>      <num>      <num>       <num>       <num>
+1:  Spry2 0.1696197   TRUE   TRUE 0.04128904 -0.6933471    1.987444   0.4781522
+    me2_fold   me3_fold
+       <num>      <num>
+1: -0.593979 -0.2774714
+          term       legacy  reproduced        SE         OR        lo
+        <char>        <num>       <num>     <num>      <num>     <num>
+1:   atac_fold -0.696418090 -0.69641810 0.4544158  0.4983672 0.2045267
+2:  k27ac_fold -0.818293736 -0.81829374 0.2219749  0.4411838 0.2855448
+3: k27me3_fold  0.744905630  0.74490563 0.1895063  2.1062427 1.4527815
+4: k119ub_fold  2.330818565  2.33081857 0.3607714 10.2863582 5.0719209
+5:    me2_fold -0.477452726 -0.47745273 0.2085723  0.6203616 0.4121999
+6:    me3_fold -0.001932811 -0.00193281 0.4001425  0.9980691 0.4555737
+           hi genes n_hyper
+        <num> <int>   <int>
+1:  1.2143640   483     227
+2:  0.6816554   483     227
+3:  3.0536306   483     227
+4: 20.8617537   483     227
+5:  0.9336454   483     227
+6:  2.1865657   483     227
+   missing_three     N
+           <num> <int>
+1:             3  1465
+2:             2  2718
+3:             1  1138
+4:             0   177
+      group genes hyper complete atac_fold k27ac_fold k27me3_fold k119ub_fold
+     <char> <int> <int>    <int>     <num>      <num>       <num>       <num>
+1:      all 20915  7513      483     14496       8492        4180        8714
+2: complete   483   227      483       483        483         483         483
+3:    hyper  7513  7513      227      6569       5282         806        3412
+4:       K2   152   152       29       152        131          41         118
+5:       K3    84    84        4        78         65          11          38
+6:        U  1478  1478       69      1458       1299         302        1478
+7:     U+K2   268   268       59       268        252          83         268
+8:     U+K3    33    33        9        33         32          15          33
+9:  unknown  5498  5498       57      4580       3503         354        1477
+   me2_fold me3_fold all_three_missing any_three_missing me2_sig
+      <num>    <num>             <int>             <int>   <int>
+1:     2178    10301              7872             19528    2178
+2:      483      483                 0                 0     483
+3:      991     5286              1465              6807     991
+4:      152      130                 0                45     152
+5:       14       84                 0                71      14
+6:      256     1071                 0              1290     256
+7:      268      208                 0                60     268
+8:       13       33                 0                20      13
+9:      288     3760              1465              5321     288
+Saved the six-mark model, complete-case IDs and label support to 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34h_prior_marks.R"
+	User time (seconds): 0.60
+	System time (seconds): 0.08
+	Percent of CPU this job got: 87%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 101916
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 89
+	Minor (reclaiming a frame) page faults: 30530
+	Voluntary context switches: 158
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 23888
+	File system outputs: 3152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:52:07 UTC 2026

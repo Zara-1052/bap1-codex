@@ -1,0 +1,32 @@
+Tue Dec 29 03:09:22 UTC 2026
+Rscript 97_chromatin_discussion/section_97c18_methylation.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+87797 bins with CG, of which 87793 also have CAC
+  chrom     start       end all_CAC_n
+1 chr10 118325000 118350000        41
+2  chr5  95175000  95200000        40
+3  chr5  95200000  95225000        21
+4  chr5  95525000  95550000        27
+        u
+k_pooled    1    2    3    4    5
+       1 1623 2701 7126 4362 1748
+       2 3183 4418 3157 3280 3521
+       3 5214 4142 2020 2576 3607
+       4 5465 3454 2143 2741 3756
+       5 2075 2844 3113 4600 4928
+# A tibble: 2 × 7
+  k_pooled  bins mean_CG mean_CAC over_one known   pct
+     <int> <int>   <dbl>    <dbl>    <int> <int> <dbl>
+1        1  1748  0.0691  -0.0207      133  1748  7.61
+2        5  4928  2.34     3.27       3612  4928 73.3 
+     spec              outcome  difference  chrom_low chrom_high
+1  pooled adult_total_response  2.56132622  2.3685183   2.782441
+2 control adult_total_response  2.58993536  2.4186911   2.788037
+3   shift adult_total_response -0.03829708 -0.2050654   0.156763
+4  pooled         all_CAC_diff  4.01589171  3.7293333   4.304707
+5 control         all_CAC_diff  3.89477003  3.6180743   4.183769
+6   shift         all_CAC_diff  0.92585197  0.7592666   1.098717
+Saved H3K36me2 definitions, quintiles and chromosome intervals in 97_chromatin_discussion/tables 
+Tue Dec 29 03:09:28 UTC 2026
+status=0

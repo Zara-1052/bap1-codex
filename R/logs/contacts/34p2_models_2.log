@@ -1,0 +1,74 @@
+Sun Dec 27 09:28:04 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34p2_masked_comparisons.R
+63cc1c151b47aa29d94b359f476ae3aba5fdb423275b6791b84bd3d7fc29c0d4  34_regional/section_34p2_masked_comparisons.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+summit 87790 eligible, 14333871 CpGs
+full 87788 eligible, 14059220 CpGs
+consensus 87787 eligible, 14198003 CpGs
+combined 87356 eligible, 13429426 CpGs
+intergenic_far 58026 eligible, 7385281 CpGs
+full_cleanub 83730 eligible, 13598490 CpGs
+             mask  chrom   start     end sites
+           <char> <char>   <int>   <int> <int>
+1: intergenic_far  chr19 4425000 4450000    11
+              mask         predictor  bins    sites     total    fraction
+            <char>            <char> <int>    <int>     <num>       <num>
+ 1:         summit adult_ub_response 87790 14333871 0.3992421 -0.05478321
+ 2:         summit      adult_change 87790 14333871 0.1228207  0.42629521
+ 3:           full adult_ub_response 87788 14059220 0.3938290 -0.05422012
+ 4:           full      adult_change 87788 14059220 0.1275651  0.42477303
+ 5:      consensus adult_ub_response 87787 14198003 0.3944714 -0.05406739
+ 6:      consensus      adult_change 87787 14198003 0.1265679  0.42568617
+ 7:       combined adult_ub_response 87356 13429426 0.3849707 -0.05308634
+ 8:       combined      adult_change 87356 13429426 0.1393424  0.42365262
+ 9: intergenic_far adult_ub_response 58026  7385281 0.3237995 -0.04265211
+10: intergenic_far      adult_change 58026  7385281 0.1897314  0.34745421
+11:   full_cleanub adult_ub_response 83730 13598490 0.4054551 -0.00616762
+12:   full_cleanub      adult_change 83730 13598490 0.1430942  0.42936900
+Saved masked estimates, excluded bins and all chromosome tests in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34p2_masked_comparisons.R"
+	User time (seconds): 12.19
+	System time (seconds): 1.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1121492
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 556320
+	Voluntary context switches: 1909
+	Involuntary context switches: 53
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2992
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:28:18 UTC 2026

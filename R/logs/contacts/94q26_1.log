@@ -1,0 +1,92 @@
+Tue Dec 29 01:12:27 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q26_reference_limits.R
+56f09ba8bc2b406867a204d5d423b8a446bd1104cfa7fe097feddb7389c3e84b  94_claims/section_94q26_reference_limits.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                  group    quantity  mean_old  mean_new  mean_change
+1 canonical_ubUp_acDown ctrl_dev_ac 1.4382037 1.4543436  0.016139915
+2 canonical_ubUp_acDown ctrl_dev_ub 0.4206975 0.4502330  0.029535525
+3               neither ctrl_dev_ac 0.8245840 0.8155014 -0.009082573
+4               neither ctrl_dev_ub 0.1321855 0.1247874 -0.007398095
+            class all_libraries without_Ctrl3  difference
+1          active  0.3295832086    0.31345959 -0.01612361
+2 me3_minus_quiet -0.0006051482   -0.02806145 -0.02745630
+  max_Ctrl3     max_cre quiet_cre_Mb distal_with distal_without
+1 0.0274563 0.003336531      7.45305  -0.2431778     -0.2643901
+    mark  version       pairs       mean n_units n_neg
+1    me3 halfpair   all dates -0.5369012       2     2
+2    me3 fullpair   all dates -0.5305859       2     2
+3 ring1b halfpair        all4 -0.4241405       4     3
+4 ring1b halfpair 260810_only -0.4370000       3     2
+5 ring1b fullpair        all4 -0.4151952       4     3
+6 ring1b fullpair 260810_only -0.4216080       3     2
+# A tibble: 4 × 5
+  check    side   variants   low  high
+  <chr>    <chr>     <int> <dbl> <dbl>
+1 followup B             4 0.180 0.212
+2 followup B_sign        1 0.130 0.130
+3 initial  B            24 0.178 0.214
+4 initial  B_sign       24 0.109 0.134
+                                                   quantity        model
+1 H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet) date-level t
+2 H2AK119ub adult domains - quiet (log2 n_me3_only/n_quiet)  library OLS
+3                               H3K27me3 adult domain share date-level t
+4                               H3K27me3 adult domain share  library OLS
+            est          lo          hi df printed_ESC   full_ESC
+1 -0.0006051482 -0.05347114  0.05226084  3     -0.4395 -0.4390653
+2  0.0001339499 -0.11951548  0.11978338  7     -0.4395 -0.4390653
+3 -0.2494264994 -0.36530657 -0.13354643  2          NA         NA
+4 -0.2373606737 -0.50680798  0.03208663  4          NA         NA
+  fraction_printed fraction_full
+1        0.1216636     0.1217840
+2        0.2719351     0.2722043
+3               NA            NA
+4               NA            NA
+Saved the control, reference and uncertainty comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q26_reference_limits.R"
+	User time (seconds): 0.72
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 119268
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35711
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:12:28 UTC 2026

@@ -1,0 +1,90 @@
+Sat Dec 26 10:24:16 UTC 2026
+Rscript verification/dna/wald.R
+08ebcf27fe32a1aaf90464c3978dabda2c3d279ac53d3f062d603da13379b0f2  verification/dna/wald.R
+                                                             file       mode
+P12_genes_published_wald.tsv.gz.1 P12_genes_published_wald.tsv.gz    q_fixed
+P12_genes_published_wald.tsv.gz.2 P12_genes_published_wald.tsv.gz   q_scaled
+P12_genes_published_wald.tsv.gz.3 P12_genes_published_wald.tsv.gz q_scaled_t
+P12_genes_wald.tsv.gz.1                     P12_genes_wald.tsv.gz    q_fixed
+P12_genes_wald.tsv.gz.2                     P12_genes_wald.tsv.gz   q_scaled
+P12_genes_wald.tsv.gz.3                     P12_genes_wald.tsv.gz q_scaled_t
+P12_peaks_published_wald.tsv.gz.1 P12_peaks_published_wald.tsv.gz    q_fixed
+P12_peaks_published_wald.tsv.gz.2 P12_peaks_published_wald.tsv.gz   q_scaled
+P12_peaks_published_wald.tsv.gz.3 P12_peaks_published_wald.tsv.gz q_scaled_t
+P12_peaks_wald.tsv.gz.1                     P12_peaks_wald.tsv.gz    q_fixed
+P12_peaks_wald.tsv.gz.2                     P12_peaks_wald.tsv.gz   q_scaled
+P12_peaks_wald.tsv.gz.3                     P12_peaks_wald.tsv.gz q_scaled_t
+wald_coefficients.tsv.gz.1               wald_coefficients.tsv.gz    q_fixed
+wald_coefficients.tsv.gz.2               wald_coefficients.tsv.gz   q_scaled
+wald_coefficients.tsv.gz.3               wald_coefficients.tsv.gz q_scaled_t
+                                       n changed sign sign_called
+P12_genes_published_wald.tsv.gz.1  40196       0    0           0
+P12_genes_published_wald.tsv.gz.2  40196       0    0           0
+P12_genes_published_wald.tsv.gz.3  40196       0    0           0
+P12_genes_wald.tsv.gz.1            40196       0    0           0
+P12_genes_wald.tsv.gz.2            40196       0    0           0
+P12_genes_wald.tsv.gz.3            40196       0    0           0
+P12_peaks_published_wald.tsv.gz.1  63122       0    3           0
+P12_peaks_published_wald.tsv.gz.2  63122       0    3           0
+P12_peaks_published_wald.tsv.gz.3  63122       0    3           0
+P12_peaks_wald.tsv.gz.1            63122       0    4           0
+P12_peaks_wald.tsv.gz.2            63122       0    4           0
+P12_peaks_wald.tsv.gz.3            63122       0    4           0
+wald_coefficients.tsv.gz.1        242424       0    0           0
+wald_coefficients.tsv.gz.2        242424       0    0           0
+wald_coefficients.tsv.gz.3        242424       0    0           0
+                                table changed failed
+1                          adult_wald      28      0
+2            P12_genes_dispersion.tsv     194      0
+3  P12_genes_published_dispersion.tsv     189      0
+4     P12_genes_published_wald.tsv.gz  561491      0
+5               P12_genes_wald.tsv.gz  557307      0
+6            P12_peaks_dispersion.tsv     239      6
+7  P12_peaks_published_dispersion.tsv     245      6
+8     P12_peaks_published_wald.tsv.gz  816739      0
+9               P12_peaks_wald.tsv.gz  707464      0
+10           wald_coefficients.tsv.gz 2905946      0
+                                                                   table
+P12_peaks_dispersion.tsv.26                     P12_peaks_dispersion.tsv
+P12_peaks_published_dispersion.tsv.26 P12_peaks_published_dispersion.tsv
+                                                   field rows missing changed
+P12_peaks_dispersion.tsv.26           disagree_direction  108      96       6
+P12_peaks_published_dispersion.tsv.26 disagree_direction  108      96       6
+                                      failed max_abs abs_limit rel_limit
+P12_peaks_dispersion.tsv.26                6       3         0         0
+P12_peaks_published_dispersion.tsv.26      6       2         0         0
+                                                                 at actual
+P12_peaks_dispersion.tsv.26            mc|genotype|K119ub_Invariant   1643
+P12_peaks_published_dispersion.tsv.26 hmc|genotype|K119ub_Invariant   3361
+                                      expected
+P12_peaks_dispersion.tsv.26               1646
+P12_peaks_published_dispersion.tsv.26     3359
+Error in save_comparison(do.call(rbind, checks), "verification/dna/wald.tsv") : 
+  See verification/dna/wald.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/dna/wald.R"
+	User time (seconds): 4.26
+	System time (seconds): 0.54
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 238328
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 140636
+	Voluntary context switches: 35
+	Involuntary context switches: 116
+	Swaps: 0
+	File system inputs: 75824
+	File system outputs: 469536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 10:24:21 UTC 2026

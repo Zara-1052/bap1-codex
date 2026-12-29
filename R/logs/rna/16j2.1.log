@@ -1,0 +1,86 @@
+Tue Dec 29 05:13:57 UTC 2026
+Rscript 16_external_rna/section_16j2_control_disagreement.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 12 × 6
+   panel   measure selection           n_genes replaced chosen        
+   <chr>   <chr>   <chr>                 <int>    <int> <chr>         
+ 1 etv1    body    all_genes               694        0 1,2,3,4,5,6   
+ 2 etv1    body    single_annotated_tx     127        0 1,2,3,4,5,6   
+ 3 etv1    body    single_reported_tx      317        0 1,2,3,4,5,6   
+ 4 etv1    exon    all_genes               707        0 1,2,3,4,5,6   
+ 5 etv1    exon    single_annotated_tx     148        0 1,2,3,4,5,6   
+ 6 etv1    exon    single_reported_tx      333        1 1,2,3,4,6,11  
+ 7 top1_2b body    all_genes               123        0 1,2,7,8,9,10  
+ 8 top1_2b body    single_annotated_tx      14        2 4,7,8,9,10,12 
+ 9 top1_2b body    single_reported_tx       68        1 1,4,7,8,9,10  
+10 top1_2b exon    all_genes               118        0 1,2,7,8,9,10  
+11 top1_2b exon    single_annotated_tx      13        3 2,3,7,10,11,12
+12 top1_2b exon    single_reported_tx       64        2 2,3,4,7,9,10  
+Historical stop for top1_2b 
+    panel measure           selection n_genes rep run_accession in_list
+1 top1_2b    body  single_reported_tx      68   2   SRR39685816   FALSE
+2 top1_2b    body  single_reported_tx      68   4   SRR39685814    TRUE
+3 top1_2b    body single_annotated_tx      14   1   SRR39685817   FALSE
+4 top1_2b    body single_annotated_tx      14   2   SRR39685816   FALSE
+5 top1_2b    body single_annotated_tx      14   4   SRR39685814    TRUE
+6 top1_2b    body single_annotated_tx      14  12   SRR39685794    TRUE
+  in_all_gene_body affected
+1             TRUE     TRUE
+2            FALSE     TRUE
+3             TRUE     TRUE
+4             TRUE     TRUE
+5            FALSE     TRUE
+6            FALSE     TRUE
+80 first-place sets agree with the primary fit.
+                gene_id logFC_main  FDR_main QL_FDR_main logFC_alt FDR_alt
+1  ENSMUSG00000026475.7 -1.5897238 0.2488428   0.2247255        NA      NA
+2  ENSMUSG00000039246.8  0.3234660 0.8944386   0.8496511        NA      NA
+3  ENSMUSG00000082357.1  0.1703095 0.9538877   0.9355833        NA      NA
+4 ENSMUSG00000026837.15  0.4316238 0.8454240   0.8323186        NA      NA
+5  ENSMUSG00000039164.2 -0.2471256 0.9359480   0.9485871        NA      NA
+6 ENSMUSG00000040282.13 -0.1133079 0.9813045   0.9307737        NA      NA
+  QL_FDR_alt
+1         NA
+2         NA
+3         NA
+4         NA
+5         NA
+6         NA
+                gene_id logFC_main    FDR_main QL_FDR_main  logFC_alt
+1  ENSMUSG00000039372.5  1.1165392 0.005139038 0.010760106  0.9512323
+2  ENSMUSG00000036504.6 -0.5988830 0.011095156 0.017060216 -0.6705732
+3 ENSMUSG00000048058.17  0.6936709 0.058531492 0.057469675  0.8905896
+4 ENSMUSG00000028369.15 -0.4416796 0.008574849 0.008696117 -0.4135876
+5 ENSMUSG00000039683.16 -0.5138804 0.017250898 0.017060216 -0.5749215
+6 ENSMUSG00000039419.17 -0.4215137 0.011095156 0.010760106 -0.4614872
+      FDR_alt  QL_FDR_alt
+1 0.015574672 0.020841140
+2 0.003487085 0.007925149
+3 0.004918620 0.009265350
+4 0.014431004 0.009588674
+5 0.004918620 0.007729129
+6 0.001412116 0.001925544
+  measure             alternative main_only alternative_only  both  log2FC_r
+1    exon top1_2b_alt_fingerprint        71               63 12397 0.9444195
+2    body top1_2b_alt_fingerprint        49               69 12414 0.9512247
+3 introns top1_2b_alt_fingerprint        10               15  4849 0.9552384
+4    exon  top1_2b_metadata_last6        73              169 12395 0.8140904
+5    body  top1_2b_metadata_last6        65              130 12398 0.8388950
+6 introns  top1_2b_metadata_last6        18               38  4841 0.8693698
+7    exon           top1_2b_all12         0              868 12468 0.8678136
+8    body           top1_2b_all12         0              656 12463 0.8825557
+9 introns           top1_2b_all12         0              164  4859 0.8987094
+  changed_sign lrt_lost lrt_gained ql_lost ql_gained
+1         1227        4          6       1        16
+2         1146       15         10       2        10
+3          486       10          7       1         6
+4         2715       27          3      24         1
+5         2408       49         13      15         1
+6          793       19         11       0         4
+7         1807        9         64      16        27
+8         1595       15        208       1       147
+9          617        5        148       0        79
+Saved control memberships and matched-fit summaries under 16_external_rna/tables 
+Tue Dec 29 05:14:02 UTC 2026

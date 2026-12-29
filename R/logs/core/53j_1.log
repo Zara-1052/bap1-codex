@@ -1,0 +1,152 @@
+Sat Dec 26 17:06:48 UTC 2026
+Rscript 53_sequence/section_53j_local_effects.R
+9a55953689bc78fe923fb17d6e49dda3de6be09e780c80673a20d8640f36c702  53_sequence/section_53j_local_effects.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+              A      B     TM     TH     E1     E2     D1     gc extra_cg
+A         1.000 -0.047 -0.262 -0.287 -0.119 -0.181  0.052  0.067   -0.061
+B        -0.047  1.000  0.361  0.361  0.049  0.209  0.182 -0.131   -0.151
+TM       -0.262  0.361  1.000  0.981  0.806  0.895  0.138 -0.327   -0.194
+TH       -0.287  0.361  0.981  1.000  0.760  0.859  0.123 -0.265   -0.184
+E1       -0.119  0.049  0.806  0.760  1.000  0.973 -0.017 -0.438   -0.112
+E2       -0.181  0.209  0.895  0.859  0.973  1.000  0.027 -0.428   -0.144
+D1        0.052  0.182  0.138  0.123 -0.017  0.027  1.000 -0.389   -0.198
+gc        0.067 -0.131 -0.327 -0.265 -0.438 -0.428 -0.389  1.000    0.226
+extra_cg -0.061 -0.151 -0.194 -0.184 -0.112 -0.144 -0.198  0.226    1.000
+       model feature      vif
+1      joint      TM 30.21820
+2      joint      TH 29.54117
+3  titration      E1 44.94436
+4  titration      E2 46.01251
+5 substrates      TM 26.21576
+6 substrates      TH 26.65068
+                         H8         H9         H10         H11
+common A         0.42281993  0.4153129  0.41686436  0.42120606
+common B        -0.27143733 -0.2335526 -0.25927388 -0.24556427
+common TM        1.08548196  1.0351523  1.07517757  1.05305812
+common D1        0.58268521  0.5798884  0.58340074  0.57441418
+common gc        0.52963420  0.5559190  0.53246018  0.53037953
+common extra_cg -0.07682833 -0.1073826 -0.07138037 -0.07930537
+   feature        value            lo           hi      pool_lo      pool_hi
+1        A -0.001432853 -0.0062819180  0.003416212 -0.010490088  0.007624382
+2        B  0.003705276 -0.0007896701  0.008200223 -0.020988782  0.028399335
+3       TM -0.047420129 -0.0575262784 -0.037313980 -0.051163609 -0.043676650
+4       D1 -0.003981377 -0.0092896817  0.001326929 -0.016684753  0.008722000
+5       gc -0.026732818 -0.0320769880 -0.021388649 -0.056906592  0.003440956
+6 extra_cg  0.031683501  0.0238135659  0.039553437 -0.001494402  0.064861405
+             F1           F2           M1           M2
+1 -0.0006843137 -0.004925252  0.006290253 -0.006412100
+2 -0.0122707736  0.013183787 -0.006393705  0.020301797
+3 -0.0450644905 -0.046158228 -0.048020767 -0.050437032
+4 -0.0030567799 -0.008426572 -0.011287284  0.006845130
+5 -0.0433651526 -0.022170923 -0.039518474 -0.001876724
+6  0.0598735135  0.029326763  0.027995308  0.009538421
+1387 rows in 53_sequence/tables/lab_support.tsv.gz 
+54180 rows in 53_sequence/tables/lab_effects.tsv.gz 
+3010 rows in 53_sequence/tables/lab_pace.tsv.gz 
+0 rows in 53_sequence/tables/lab_unsupported.tsv 
+5532 rows in 53_sequence/tables/sensitivity_support.tsv.gz 
+181395 rows in 53_sequence/tables/sensitivity_effects.tsv.gz 
+10540 rows in 53_sequence/tables/sensitivity_pace.tsv.gz 
+2 rows in 53_sequence/tables/sensitivity_unsupported.tsv 
+  source    version spec        group tiles_min dyads_min cells_min tiles_max
+1    lab palindrome  all    gain_both        77       163        77        82
+2    lab palindrome  all loss_ac_loss        29        68        29        36
+  dyads_max cells_max
+1       178        82
+2        81        36
+                                                            reason
+1 fewer than 200 cells, missing split or fewer than 40 on deletion
+2 fewer than 200 cells, missing split or fewer than 40 on deletion
+        version spec       value         lo           hi cells_min
+1      lim_free  all -0.24881861 -0.4335314 -0.064105818      3158
+2      no_extra  all -0.22529606 -0.4106019 -0.039990246      3157
+3    max_strand  all -0.16993399 -0.3713808  0.031512831      3158
+4     geometric  all -0.20902683 -0.3750458 -0.043007867      3158
+5        rescue  all -0.17625684 -0.3659266  0.013412876      3158
+6       shifted  all -0.02666831 -0.1446306  0.091293964      3158
+7  site_weights  all -0.29331087 -0.4417799 -0.144841808      3158
+8          tet1  all -0.22554349 -0.4147841 -0.036302898      3158
+9          tet2  all -0.25040032 -0.4324530 -0.068347644      3158
+10   titration1  all -0.24110376 -0.4252514 -0.056956127      3158
+11   titration2  all -0.24110376 -0.4252514 -0.056956127      3158
+12       depth5  all -0.18990621 -0.3881390  0.008326552      2944
+10108 rows in 53_sequence/tables/match_support.tsv.gz 
+257355 rows in 53_sequence/tables/match_effects.tsv.gz 
+15050 rows in 53_sequence/tables/match_pace.tsv.gz 
+0 rows in 53_sequence/tables/match_unsupported.tsv 
+ [1] source    version   spec      group     tiles_min dyads_min cells_min
+ [8] tiles_max dyads_max cells_max reason   
+<0 rows> (or 0-length row.names)
+  version                           spec      value         lo           hi
+1 primary                      P12_total -0.1016154 -0.2644201  0.061189311
+2 primary                    adult_total -0.1510443 -0.3458842  0.043795490
+3 primary                     both_total -0.1957333 -0.3932662  0.001799622
+4 primary                  adult_T_and_H -0.1231431 -0.4049413  0.158654988
+5 primary                   both_T_and_H -0.1830034 -0.3689071  0.002900320
+6 primary                adult_C_and_Mut -0.3818044 -0.6246636 -0.138945252
+7 primary young_and_adult_both_genotypes -0.2763095 -0.4785721 -0.074046859
+  cells_min
+1      6256
+2      6706
+3      4996
+4      5524
+5      5820
+6      4708
+7      4796
+12160 rows in 53_sequence/tables/selection_support.tsv.gz 
+305730 rows in 53_sequence/tables/selection_effects.tsv.gz 
+33970 rows in 53_sequence/tables/selection_pace.tsv.gz 
+2 rows in 53_sequence/tables/selection_unsupported.tsv 
+  source version       spec     group tiles_min dyads_min cells_min tiles_max
+1    lab windows both_total loss_both       194      1744       194       209
+2    lab   sites both_total loss_both       194       627       194       209
+  dyads_max cells_max
+1      1899       209
+2       743       209
+                                                            reason
+1 fewer than 200 cells, missing split or fewer than 40 on deletion
+2 fewer than 200 cells, missing split or fewer than 40 on deletion
+    version          spec        value         lo           hi cells_min
+1   windows     P12_total -0.224545144 -0.3795142 -0.069576055      2881
+2     sites     P12_total  0.005130736 -0.1431312  0.153392675      2881
+3  weighted     P12_total -0.145989312 -0.3016814  0.009702787      6256
+4    within     P12_total -0.101615401 -0.2644201  0.061189311      6256
+5   windows   adult_total -0.262166200 -0.4387373 -0.085595077      2812
+6     sites   adult_total -0.225861963 -0.4532459  0.001521996      2812
+7  weighted   adult_total -0.315571278 -0.4714267 -0.159715855      6706
+8    within   adult_total -0.151044346 -0.3458842  0.043795490      6706
+9   windows    both_total -0.221828044 -0.3917073 -0.051948839      2392
+10    sites    both_total -0.247671024 -0.4923945 -0.002947520      2392
+11 weighted    both_total -0.288906936 -0.5118858 -0.065928072      4996
+12   within    both_total -0.195733288 -0.3932662  0.001799622      4996
+13  windows adult_T_and_H -0.246091742 -0.4294536 -0.062729849      2540
+14    sites adult_T_and_H -0.229062293 -0.4430050 -0.015119565      2540
+15 weighted adult_T_and_H -0.358824935 -0.5682553 -0.149394601      5524
+16   within adult_T_and_H -0.123143137 -0.4049413  0.158654988      5524
+Saved sequence fits, omissions summaries and pool comparisons in 53_sequence/tables 
+	Command being timed: "Rscript 53_sequence/section_53j_local_effects.R"
+	User time (seconds): 82.18
+	System time (seconds): 0.75
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:22.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 991176
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 268709
+	Voluntary context switches: 56
+	Involuntary context switches: 158
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 264008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 17:08:11 UTC 2026

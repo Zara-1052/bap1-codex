@@ -1,0 +1,37 @@
+Sat Dec 26 18:19:01 UTC 2026
+Rscript 25_ring1b/section_25y2_background.R
+       library core_bp flank_bp core_enrich flank_enrich quiet_enrich
+        <char>   <int>    <int>       <num>        <num>        <num>
+1: Ring1Bctrl1    2705    15433   0.3776557    1.7872147    0.4941761
+2:  Ring1Bmut1    2705    15433   0.3749205    1.3680404    0.4753230
+3: Ring1Bctrl2    2705    15433   0.5822135    1.5102920    0.3883818
+4:  Ring1Bmut2    2705    15433   0.3086781    0.9468056    0.4449651
+5: Ring1Bctrl3    2705    15433   0.6360190    1.4269113    0.5132221
+6:  Ring1Bmut3    2705    15433   0.2114258    2.0381566    0.7111120
+7: Ring1Bctrl4    2705    15433   1.0929444    1.5538008    0.7549889
+8:  Ring1Bmut4    2705    15433   0.3276370    1.6079330    0.8285500
+   me3_only_enrich
+             <num>
+1:        7.171480
+2:        7.883498
+3:        9.408274
+4:        7.975180
+5:        7.162514
+6:        4.120799
+7:        4.299663
+8:        3.389537
+   version          counts reference      test  core flank ref_core ref_flank
+    <char>          <char>    <char>    <char> <int> <int>    <int>     <int>
+1:    full with_duplicates ctrl2+3+4 mut1+mut2    17   334       44       551
+2:    full with_duplicates  all4ctrl mut1+mut2    17   334       54       821
+3:    full           dedup ctrl2+3+4 mut1+mut2     6    86       15       147
+4:    full           dedup  all4ctrl mut1+mut2     6    86       22       302
+   flank_retention  flank_lo flank_hi bg_retention     bg_lo     bg_hi
+             <num>     <num>    <num>        <num>     <num>     <num>
+1:       0.6376701 0.3358212 1.160814    0.5493282 0.2942537 0.9810494
+2:       0.7739950 0.4143061 1.379651    0.6262648 0.3403536 1.0970385
+3:       0.6846952 0.2095813 1.954541    0.6613829 0.2102429 1.8038583
+4:       0.9578151 0.3077786 2.536986    0.8249717 0.2736494 2.0979746
+Saved reference comparisons in 25_ring1b/tables/core 
+Sat Dec 26 18:19:02 UTC 2026
+status=0

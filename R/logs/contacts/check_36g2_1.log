@@ -1,0 +1,150 @@
+Sun Dec 27 11:20:58 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_36g2.R
+f55642a79476b552982f5a5763f7313888924b33753e9def08e6abd44d2109ee  verification/contacts/check_36g2.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+          Q2
+       <num>
+1: 0.3622139
+          Q2
+       <num>
+1: 0.3621207
+   increment
+       <num>
+1: 0.2572366
+   increment
+       <num>
+1: 0.2576588
+   fraction_static_tree_null
+                       <num>
+1:                -0.2233795
+   fraction_static_tree_null
+                       <num>
+1:                -0.2234133
+   fraction_static_tree_pc
+                     <num>
+1:                1.292336
+   fraction_static_tree_pc
+                     <num>
+1:                1.278485
+   fraction_static_tree_range
+                        <num>
+1:                 -0.2642054
+   fraction_static_tree_range
+                        <num>
+1:                 -0.3167622
+   fraction_static_tree_trans
+                        <num>
+1:                  0.4632065
+   fraction_static_tree_trans
+                        <num>
+1:                  0.4635799
+   fraction_static_tree_pc_trans
+                           <num>
+1:                      1.306224
+   fraction_static_tree_pc_trans
+                           <num>
+1:                      1.282671
+   fraction_static_tree_all
+                      <num>
+1:                0.6099753
+   fraction_static_tree_all
+                      <num>
+1:                0.6541071
+   fraction_full_tree_range
+                      <num>
+1:                -2.001219
+   fraction_full_tree_range
+                      <num>
+1:                -2.010503
+   total_static_tree_range
+                     <num>
+1:              -0.2010387
+   total_static_tree_range
+                     <num>
+1:              -0.1962599
+   total_full_tree_null
+                  <num>
+1:           -0.2600261
+   total_full_tree_null
+                  <num>
+1:           -0.2765366
+                stage fields      largest failures
+               <char>  <int>        <num>    <int>
+1:        predict.tsv      7 0.0007862344       21
+2: predictions.tsv.gz     95 0.1994030717     2907
+                 stage                         field     n missing abs_tol
+                <char>                        <char> <int>   <int>   <num>
+ 1:        predict.tsv                            Q2    90       0   2e-09
+ 2:        predict.tsv                     increment    90       0   2e-09
+ 3: predictions.tsv.gz     fraction_static_tree_null  1691       1   2e-09
+ 4: predictions.tsv.gz       fraction_static_tree_pc  1691       1   2e-09
+ 5: predictions.tsv.gz    fraction_static_tree_range  1691       1   2e-09
+ 6: predictions.tsv.gz    fraction_static_tree_trans  1691       1   2e-09
+ 7: predictions.tsv.gz fraction_static_tree_pc_trans  1691       1   2e-09
+ 8: predictions.tsv.gz      fraction_static_tree_all  1691       1   2e-09
+ 9: predictions.tsv.gz      fraction_full_tree_range  1691       1   2e-09
+10: predictions.tsv.gz       total_static_tree_range  1691       1   2e-09
+11: predictions.tsv.gz          total_full_tree_null  1691       1   2e-09
+    rel_tol      max_abs different failures   row record
+      <num>        <num>     <int>    <int> <int> <char>
+ 1: 5.1e-11 0.0006930980        90        9    25       
+ 2: 5.1e-11 0.0007862344        75       12    26       
+ 3: 5.1e-11 0.1994030717      1690      569     1       
+ 4: 5.1e-11 0.1143940911      1690      155   184       
+ 5: 5.1e-11 0.0994266886      1690      777     1       
+ 6: 5.1e-11 0.0789525263      1690      406   184       
+ 7: 5.1e-11 0.0371559575      1690      265   184       
+ 8: 5.1e-11 0.1585675402      1690      418   184       
+ 9: 5.1e-11 0.0289396180      1690       76  1181       
+10: 5.1e-11 0.0109128874      1690      145     1       
+11: 5.1e-11 0.0595057856      1690       96   743       
+Error in write_comparisons(checks, "36g2.tsv") : 
+  Unresolved comparison in 36g2.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_36g2.R"
+	User time (seconds): 0.55
+	System time (seconds): 0.10
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 103512
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34284
+	Voluntary context switches: 27
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 11656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 11:20:59 UTC 2026

@@ -1,0 +1,101 @@
+Sat Dec 26 16:52:39 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66r2_CH_groups.R
+b5bab9e429f517f1c5baa6bf2ca9c49b4cd612443e41752da3133fd15e3e6412  66_noncg/section_66r2_CH_groups.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Index: <group>
+              group      n   median_ch     mean_ch pct_ch_detected   median_cg
+             <char>  <int>       <num>       <num>           <num>       <num>
+1: Non-CG Candidate   2726 0.015930818 0.017642842       100.00000 0.009553752
+2:    CG-Concordant   4960 0.012864310 0.014330706       100.00000 0.013638694
+3:       MeCP2 Down   1200 0.021947114 0.023065724       100.00000 0.019408266
+4:  Not Significant 193764 0.005232813 0.007842068        99.95304 0.015488927
+      mean_cg median_evoc_chg median_evoc_chh pct_evoc_chg_detected
+        <num>           <num>           <num>                 <num>
+1: 0.01196185               0               0             0.2934703
+2: 0.01561866               0               0             0.4032258
+3: 0.02237043               0               0             0.3333333
+4: 0.01949134               0               0             0.3834562
+   pct_evoc_chh_detected wilcox_ch_vs_concordant_p wilcox_cg_vs_concordant_p
+                   <num>                     <num>                     <num>
+1:             0.9537784              2.630087e-60              1.394956e-55
+2:             1.1290323                        NA                        NA
+3:             0.6666667             1.349069e-106              3.626474e-52
+4:             0.8654858                        NA                        NA
+               left         right         field first second pos_first
+             <char>        <char>        <char> <int>  <int>     <int>
+1: Non-CG Candidate CG-Concordant      ecker_ch  2726   4960      2726
+2: Non-CG Candidate CG-Concordant      ecker_cg  2726   4960      2083
+3: Non-CG Candidate CG-Concordant evoc_chg_mean  2726   4960         8
+4: Non-CG Candidate CG-Concordant evoc_chh_mean  2726   4960        26
+5:       MeCP2 Down CG-Concordant      ecker_ch  1200   4960      1200
+6:       MeCP2 Down CG-Concordant      ecker_cg  1200   4960      1175
+7:       MeCP2 Down CG-Concordant evoc_chg_mean  1200   4960         4
+8:       MeCP2 Down CG-Concordant evoc_chh_mean  1200   4960         8
+9:         MeCP2 Up    MeCP2 Down      ecker_ch  7686   1200      7686
+   pos_second median_first median_second       W             p
+        <int>        <num>         <num>   <num>         <num>
+1:       4960  0.015930818    0.01286431 8284962  2.630087e-60
+2:       4944  0.009553752    0.01363869 5299325  1.394956e-55
+3:         20  0.000000000    0.00000000 6750627  4.873748e-01
+4:         56  0.000000000    0.00000000 6773368  6.120935e-01
+5:       4960  0.021947114    0.01286431 4188278 1.349069e-106
+6:       4944  0.019408266    0.01363869 3816162  3.626474e-52
+7:         20  0.000000000    0.00000000 2978451  7.686644e-01
+8:         56  0.000000000    0.00000000 2970630  7.244374e-01
+9:       1200  0.013855537    0.02194711 3000380  1.206776e-84
+         [,1] [,2]
+detected 2726 4960
+absent      0    0
+   estimated     p point_identifiable
+       <num> <num>             <lgcl>
+1:         0     1              FALSE
+                 metric        rho      p_value     n
+                 <char>      <num>        <num> <int>
+1: residual_vs_ecker_ch -0.1756021 1.811494e-62  8886
+Saved group measurements, nominal tests and the historical direction sample in 66_noncg/tables/legacy58 
+	Command being timed: "Rscript 66_noncg/section_66r2_CH_groups.R"
+	User time (seconds): 1.02
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 155612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45123
+	Voluntary context switches: 28
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 792
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:52:40 UTC 2026

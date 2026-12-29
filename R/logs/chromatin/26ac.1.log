@@ -1,0 +1,50 @@
+Sat Dec 26 16:08:20 UTC 2026
+Rscript 26_igg/section_26ac_quiet_shape.R
+Warning message:
+In `[.data.table`(values, , ..dates) :
+  Both 'dates' and '..dates' exist in calling scope. Please remove the '..dates' variable in calling scope for clarity.
+     keep complete     N
+   <lgcl>   <lgcl> <int>
+1:  FALSE     TRUE   130
+2:   TRUE     TRUE  2343
+                      a            b     n pearson_log_scale    spearman
+                 <char>       <char> <int>             <num>       <num>
+ 1:         IgGnegCtrl1  IgGnegCtrl2  2343        0.71553557  0.60145409
+ 2:            IgG_mean ub_frag_ctrl  2343        0.14905132  0.37142467
+ 3:            IgG_mean  ub_cov_ctrl  2343        0.30356813  0.41093593
+ 4:            IgG_mean       ub_map  2343       -0.02749407  0.04909729
+ 5: IgG2_over_IgG1_log2       ub_map  2343        0.02181534  0.02575152
+ 6:        ub_frag_ctrl       ub_map  2343        0.51534260  0.61417361
+ 7:          log2_r_igg       ub_map  2343       -0.52511942 -0.64520137
+ 8:         log2_r_terr       ub_map  2343       -0.51534260 -0.61417361
+ 9:            IgG_mean      mean_rf  2343        0.36099292  0.49537012
+10:        ub_frag_ctrl      mean_rf  2343        0.61424053  0.59585435
+11:        ub_frag_ctrl  ub_cov_ctrl  2343        0.88809942  0.97134693
+   IgGnegCtrl1 IgGnegCtrl2 ub_frag_ctrl
+         <num>       <num>        <num>
+1:   0.1122197   0.1108302    0.7236717
+               map_dates                         predictor   R2_on_A   R2_on_B
+                  <char>                            <char>     <num>     <num>
+1: 2023-09-27+2024-01-03         territory_bg: log density 0.2424731 0.3808805
+2: 2023-09-27+2024-01-03          IgG_bg: log(IgG/density) 0.2818516 0.4251474
+3: 2023-09-27+2024-01-03 both: spline(density)+spline(IgG) 0.2792930 0.4243834
+4: 2023-09-27+2024-07-25         territory_bg: log density 0.3638696 0.2940472
+5: 2023-09-27+2024-07-25          IgG_bg: log(IgG/density) 0.4127304 0.3383302
+6: 2023-09-27+2024-07-25 both: spline(density)+spline(IgG) 0.4165259 0.3380696
+7: 2023-09-27+2025-05-14         territory_bg: log density 0.3918711 0.2736871
+8: 2023-09-27+2025-05-14          IgG_bg: log(IgG/density) 0.4430492 0.3160102
+9: 2023-09-27+2025-05-14 both: spline(density)+spline(IgG) 0.4504977 0.3113018
+   r_residuals_A_vs_B r_raw_maps     n
+                <num>      <num> <int>
+1:          0.8786118  0.9791650  2343
+2:          0.8569268  0.9791650  2343
+3:          0.8535608  0.9791650  2343
+4:          0.9714696  0.9782936  2343
+5:          0.9706143  0.9782936  2343
+6:          0.9705725  0.9782936  2343
+7:          0.9472384  0.9429388  2343
+8:          0.9482932  0.9429388  2343
+9:          0.9478558  0.9429388  2343
+Saved all region and disjoint-date model inputs in 26_igg/tables/spatial 
+Sat Dec 26 16:08:21 UTC 2026
+status=0

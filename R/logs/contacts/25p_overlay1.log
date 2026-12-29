@@ -1,0 +1,91 @@
+Mon Dec 28 23:20:04 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25p_date_inference.R
+c2d05dddb18f4fbb120461aa3145d074d260bf9438a669751f2c9dd97456ada0  25_assays/section_25p_date_inference.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                  quantity     n
+                                    <char> <int>
+1: shares H2AK119ub: date me3_only - quiet     4
+                            values          mean         sd        t_lo
+                            <char>         <num>      <num>       <num>
+1: +0.0360,-0.0417,+0.0133,-0.0101 -0.0006051482 0.03322349 -0.05347114
+         t_hi       t_p weighted_mean weighted_lo weighted_hi     loo_min
+        <num>     <num>         <num>       <num>       <num>       <num>
+1: 0.05226084 0.9732288  0.0001339499 -0.04482065  0.04508855 -0.01281468
+      loo_max signflip_p signflip_floor
+        <num>      <num>          <num>
+1: 0.01308258          1          0.125
+     Var1  Var2  Var3  Var4          mean
+    <num> <num> <num> <num>         <num>
+ 1:     1     1     1     1 -0.0006051482
+ 2:    -1     1     1     1 -0.0186168668
+ 3:     1    -1     1     1  0.0202290130
+ 4:    -1    -1     1     1  0.0022172944
+ 5:     1     1    -1     1 -0.0072606999
+ 6:    -1     1    -1     1 -0.0252724185
+ 7:     1    -1    -1     1  0.0135734614
+ 8:    -1    -1    -1     1 -0.0044382572
+ 9:     1     1     1    -1  0.0044382572
+10:    -1     1     1    -1 -0.0135734614
+11:     1    -1     1    -1  0.0252724185
+12:    -1    -1     1    -1  0.0072606999
+13:     1     1    -1    -1 -0.0022172944
+14:    -1     1    -1    -1 -0.0202290130
+15:     1    -1    -1    -1  0.0186168668
+16:    -1    -1    -1    -1  0.0006051482
+                                         quantity     n          mean
+                                           <char> <int>         <num>
+1:        shares H2AK119ub: date me3_only - quiet     4 -0.0006051482
+2:          shares H2AK119ub: date active - quiet     4  0.4935308569
+3: shares H2AK119ub: suffix pair me3_only - quiet     6  0.0001339499
+          t_lo       t_hi weighted_mean signflip_p
+         <num>      <num>         <num>      <num>
+1: -0.05347114 0.05226084  0.0001339499      1.000
+2:  0.20470999 0.78235172  0.4897531614      0.125
+3: -0.11580109 0.11606899  0.0001339499      1.000
+Saved full sign assignments and t intervals in 92_provenance/tables/overlay/assays/uncertainty 
+	Command being timed: "Rscript 25_assays/section_25p_date_inference.R"
+	User time (seconds): 0.30
+	System time (seconds): 0.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24802
+	Voluntary context switches: 29
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:20:04 UTC 2026

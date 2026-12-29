@@ -1,0 +1,63 @@
+Sat Dec 26 15:31:23 UTC 2026
+Rscript 28_spike/section_28x_reference_checks.R
+           set     n spearman_depth_rho spearman_depth_p spearman_date_rho
+        <char> <int>              <num>            <num>             <num>
+1: ub+me1 (20)    20          0.7684211     7.571881e-05        -0.8679497
+2:      all 24    24          0.4034783     5.056592e-02        -0.7472319
+3:     ub (12)    12          0.6643357     1.845272e-02        -0.4367131
+4:     me1 (8)     8          0.7619048     2.800494e-02        -0.8728716
+   spearman_date_p n_dates date_eta2 anova_date_p
+             <num>   <int>     <num>        <num>
+1:    7.109743e-07       6 0.9904527 1.271288e-13
+2:    2.721285e-05       6 0.9313211 7.620408e-10
+3:    1.557615e-01       4 0.9906607 1.865224e-08
+4:    4.659215e-03       2 0.9726580 6.454265e-06
+           set within_date_spearman_rho         p
+        <char>                    <num>     <num>
+1: ub+me1 (20)               0.05563910 0.8157740
+2:      all 24               0.11739130 0.5848655
+3:     ub (12)               0.06993007 0.8290236
+4:     me1 (8)               0.09523810 0.8225054
+        minimum    maximum max_over_min
+          <num>      <num>        <num>
+1: 0.0001604724 0.02664763     166.0574
+        basis            library collection_date genotype      mark cre_pairs
+       <char>             <char>          <char>   <char>    <char>     <int>
+1: historical H2AK119ubLateCtrl3      2024-07-25     ctrl H2AK119ub       105
+2:   readable H2AK119ubLateCtrl3      2024-07-25     ctrl H2AK119ub       105
+   left_237_clip10 right_309_clip10 overlap_237_309  s_active    s_ov_up
+             <int>            <int>           <int>     <num>      <num>
+1:               8                5              13 0.1034242 0.08592180
+2:               8                5              13 0.1034242 0.08571279
+    s_ov_down   s_quiet
+        <num>     <num>
+1: 0.04516927 0.4841943
+2: 0.04504420 0.4841943
+        basis genotype cre_min cre_max     up_min     up_max   down_min
+       <char>   <char>   <int>   <int>      <num>      <num>      <num>
+1: historical     ctrl       0     105 0.08331626 0.09348785 0.03670631
+2: historical      mut      41      96 0.13483783 0.15735732 0.02570476
+3:   readable     ctrl       0     105 0.08325109 0.09327861 0.03665810
+4:   readable      mut      41      96 0.13475815 0.15702012 0.02565455
+     down_max
+        <num>
+1: 0.05029552
+2: 0.03612942
+3: 0.05016829
+4: 0.03604501
+     bin   start   mut  ctrl in_mask log2_mut_ctrl_vs_global            p
+   <int>   <int> <int> <int>  <lgcl>                   <num>        <num>
+1:   294 2940000    66   174   FALSE               -1.218736 7.596501e-10
+              q
+          <num>
+1: 3.524777e-07
+              library   raw distinct raw_excluded distinct_excluded     change
+               <char> <int>    <int>        <int>             <int>      <num>
+1: H2AK119ubLateCtrl1 10270     8202           98                94 0.01383281
+           scope      mark       date  historical     updated       delta
+          <char>    <char>     <char>       <num>       <num>       <num>
+1: all_libraries H2AK119ub 2023-09-27 -0.01597043 -0.02924697 -0.01327654
+2: control1_only H2AK119ub 2023-09-27 -0.01597043 -0.02980325 -0.01383281
+Saved controls, depth and calendar tests in 28_spike/tables/checks 
+Sat Dec 26 15:31:24 UTC 2026
+status=0

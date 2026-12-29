@@ -1,0 +1,56 @@
+Sun Dec 27 10:50:50 UTC 2026
+Rscript 29_polycomb/section_29d5_prediction_changes.R
+               model outcome     n    nf        q2       rho       mae
+              <char>  <char> <int> <int>     <num>     <num>     <num>
+1:               all   me3_d   848   120 0.6552848 0.7718594 0.2055257
+2:             H2Aub   me3_d   848     7 0.1592880 0.4135044 0.2978393
+3:          H2Aub_ac   me3_d   848    11 0.3126791 0.5710154 0.2743742
+4: all_minus_history   me3_d   848    96 0.6175389 0.7571449 0.2143320
+      kind           version     n        q2     change_q2       rho
+    <char>            <char> <int>     <num>         <num>     <num>
+ 1:  ridge          recorded   848 0.6552848  0.0000000000 0.7718594
+ 2:  ridge          exchange   848 0.6563538  0.0010690134 0.7724539
+ 3:  ridge           exclude   848 0.6559470  0.0006621523 0.7723069
+ 4:  ridge exchange_rescaled   848 0.6564453  0.0011604764 0.7724188
+ 5:  ridge  exclude_rescaled   848 0.6559474  0.0006625766 0.7722871
+ 6:   tree          recorded   848 0.7004648  0.0000000000 0.7603900
+ 7:   tree          exchange   848 0.6936760 -0.0067888213 0.7595214
+ 8:   tree           exclude   848 0.6926609 -0.0078039244 0.7576467
+ 9:   tree exchange_rescaled   848 0.6940829 -0.0063818868 0.7593661
+10:   tree  exclude_rescaled   848 0.6926260 -0.0078387850 0.7576234
+    sign_changes
+           <num>
+ 1:            0
+ 2:            0
+ 3:            2
+ 4:            0
+ 5:            2
+ 6:            0
+ 7:            2
+ 8:            2
+ 9:            4
+10:            2
+      kind           version added_to_full
+    <char>            <char>         <num>
+ 1:  ridge          recorded    0.03774597
+ 2:  ridge          exchange    0.03881498
+ 3:  ridge           exclude    0.03840812
+ 4:  ridge exchange_rescaled    0.03890645
+ 5:  ridge  exclude_rescaled    0.03840855
+ 6:   tree          recorded    0.02142425
+ 7:   tree          exchange    0.01463543
+ 8:   tree           exclude    0.01362032
+ 9:   tree exchange_rescaled    0.01504236
+10:   tree  exclude_rescaled    0.01358546
+Key: <outcome>
+   outcome                   model     n    nf        q2       rho       mae
+    <char>                  <char> <int> <int>     <num>     <num>     <num>
+1:   me3_d     all_minus_K27me1mut  3915   120 0.6971031 0.7900885 0.2030664
+2:   me3_d all_minus_overall_combo  3915   111 0.6440859 0.7579779 0.2195471
+   full_features   full_q2 apparent_increment
+           <int>     <num>              <num>
+1:           120 0.6971031         0.00000000
+2:           120 0.6971031         0.05301722
+Saved model differences and historical-only comparisons under 29_polycomb/tables/prediction 
+Sun Dec 27 10:50:52 UTC 2026
+status=0

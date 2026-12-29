@@ -1,0 +1,35 @@
+Mon Dec 28 23:18:33 UTC 2026
+ Rscript 65_gst_genes/section_65gg05_cache_eligibility.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 9
+  source      key              cached_rows matched same_delta same_q same_q_call
+  <chr>       <chr>                  <int>   <int>      <int>  <int>       <int>
+1 old_January gene                    9824    9710          0    357        3729
+2 old_January gene,chr,start,…        9824    9710          0    357        3729
+3 run5_April  gene                    9824    9824       9824   9824        9824
+4 run5_April  gene,chr,start,…        9824    9824       9824   9824        9824
+# ℹ 2 more variables: median_delta_error <dbl>, max_delta_error <dbl>
+                 recorded_in_cache
+direction         FALSE TRUE
+  below_threshold  7117    0
+  hyper               0 6862
+  hypo                0 2962
+  chr_mc  start_mc    end_mc          gene chr_hmc start_hmc   end_hmc
+1  chr18  38676717  39110533      Arhgap26   chr18  38993144  39376283
+2   chr4  57717656  57896983         Pakap    chr4  57434246  57712015
+3   chr2  25244818  25246862         Ndor1    chr2  25244862  25255385
+4  chr19  12767019  12796125         Zfp91   chr19  12763659  12796125
+5   chr3  90051635  90063340 4933434E20Rik    chr3  90052903  90066068
+6   chr1 133309826 133329721       Gm28040    chr1 133309826 133329900
+  coordinated adult_assigned_GST recorded same_interval     n
+1       FALSE              FALSE    FALSE         FALSE     1
+2       FALSE              FALSE    FALSE          TRUE  3507
+3       FALSE               TRUE    FALSE         FALSE     5
+4       FALSE               TRUE    FALSE          TRUE 10867
+5        TRUE              FALSE    FALSE          TRUE   520
+6        TRUE               TRUE     TRUE         FALSE     5
+7        TRUE               TRUE     TRUE          TRUE  6064
+Saved 39296 cache checks and 20969 gene assignments in 65_gst_genes/tables 
+Mon Dec 28 23:18:38 UTC 2026

@@ -1,0 +1,62 @@
+Sun Dec 27 11:56:38 UTC 2026
+ Rscript 65_histones/01_runs/section_65c_report_versions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+  row  chr     start       end width      Conc         A        B     Fold
+1   0 chr6  51839735  51855094 15360 10.318315 10.836848 9.501013 1.325286
+2   1 chr1  23443204  23448253  5050  9.109252  9.750943 7.924311 1.792597
+3   2 chr2 136673491 136676610  3120  8.585205  9.289132 7.154961 2.078835
+             p          FDR significant   up  down               coordinate
+1 3.575155e-86 1.479828e-81        TRUE TRUE FALSE   chr6:51839735-51855094
+2 4.581510e-84 9.481892e-80        TRUE TRUE FALSE   chr1:23443204-23448253
+3 1.901938e-82 2.462748e-78        TRUE TRUE FALSE chr2:136673491-136676610
+  summit_chr summit_start summit_end
+1       chr6     51851480   51851880
+2       chr1     23446127   23446527
+3       chr2    136674072  136674472
+  row   chr    start      end width     Conc        A        B     Fold
+1   0 chr16 49977999 49978399   401 5.882394 6.621363 4.287372 2.176070
+2   1 chr13 76307665 76308065   401 5.420628 6.245808 3.289279 2.640892
+3   2 chr12 31848412 31848812   401 5.796223 6.499059 4.370753 2.011500
+             p          FDR significant   up  down              coordinate
+1 5.269995e-31 2.142727e-26        TRUE TRUE FALSE chr16:49977999-49978399
+2 2.819379e-30 5.731656e-26        TRUE TRUE FALSE chr13:76307665-76308065
+3 3.421463e-29 4.637109e-25        TRUE TRUE FALSE chr12:31848412-31848812
+       
+        FALSE  TRUE
+  FALSE 19580  5097
+  TRUE  16715     0
+                      label  rows   sig    up down width_median n_width_lt150
+1     adult_ub_original_401 37228  7203  6726  477        401.0             0
+2           adult_ub_v2_401 40659 11700 10068 1632        401.0             0
+3           adult_ub_v3_401 33093  7414  6164 1250        401.0             0
+4      adult_ub_fullpeak_ap 41392 21812 16715 5097       2337.0            44
+5    adult_ub_earlylate_401 39357 14211  6245 7966        401.0             0
+6      p12_ub_early_2025-05 39455     0     0    0        401.0             0
+7           p12_ub_08052025 39455     6     6    0        401.0             0
+8             p12_ub_250823 39337  2838  2568  270       2382.0             7
+9          p12_ub_250823_ap 39337  2838  2568  270       2382.0             7
+10 p12_ub_261008_originaldb 39456     6     6    0        401.0             0
+11             adult_ac_401 25257  8736  3328 5408        401.0             0
+12     adult_ac_fullpeak_ap 25669 11783  5077 6706       2093.0            19
+13     p12_ac_early_2025-05 28831  1096   280  816        401.0             0
+14          p12_ac_08052025 29913  1765   320 1445        401.0             0
+15   p12_ac_261031_fullpeak 29282  6716  1703 5013       1889.0             0
+16            adult_me3_401 17609  2936  1373 1563        401.0             0
+17    adult_me3_fullpeak_ap 18324  7104  2293 4811       2306.5             7
+18    p12_me3_early_2025-05 25494     3     0    3        401.0             0
+19      p12_me3_08052025_CT 25494  3507  1594 1913        401.0             0
+20  p12_me3_261031_fullpeak 25879 10337  3193 7144       1669.0             0
+                                      label
+adult_ub_fullpeak_ap   adult_ub_fullpeak_ap
+adult_ac_fullpeak_ap   adult_ac_fullpeak_ap
+adult_me3_fullpeak_ap adult_me3_fullpeak_ap
+                                                                                                                               file
+adult_ub_fullpeak_ap  /data2/rs_256/hic/cool/mariner_hi-c/peaks/diffbind/K119ub_diffbind_results_summit_appended_ap_crefiltered.txt
+adult_ac_fullpeak_ap   /data2/rs_256/hic/cool/mariner_hi-c/peaks/diffbind/K27ac_diffbind_results_summit_appended_ap_crefiltered.txt
+adult_me3_fullpeak_ap /data2/rs_256/hic/cool/mariner_hi-c/peaks/diffbind/K27me3_diffbind_results_summit_appended_ap_crefiltered.txt
+                       rows    up down down_pct down_over_up
+adult_ub_fullpeak_ap  41188 16568 5092 12.36282    0.3073394
+adult_ac_fullpeak_ap  25569  5070 6672 26.09410    1.3159763
+adult_me3_fullpeak_ap 18244  2276 4785 26.22780    2.1023726
+Saved 20 full, summit and historical releases in 65_histones/01_runs/tables 
+Sun Dec 27 11:56:46 UTC 2026

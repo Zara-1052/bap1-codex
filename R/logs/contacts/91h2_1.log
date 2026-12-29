@@ -1,0 +1,123 @@
+Mon Dec 28 22:04:12 UTC 2026
+PATH=/home/ubuntu/miniconda3/envs/diffbind/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 91_alignment/section_91h2_real_summits.R
+128e8ed66931346c8a997203c6a0b5cfbf75eca654e4432639822c4bd8cd6a0d  91_alignment/section_91h2_real_summits.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+DiffBind 3.16.0 
+2026-12-28 22:04:29 p12_true 
+ctrl3  H2AK119ub ctrl  3 bed
+mut4  H2AK119ub mut  4 bed
+Computing summits...
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+       test column summits sites matched positive   median constant within
+     <char> <char>  <lgcl> <int>   <int>    <int>    <num>    <num>  <num>
+1: p12_true  ctrl3    TRUE 39338   39338    39336 1.646012        1      1
+2: p12_true   mut4    TRUE 39338   39338    39330 1.646012        1      1
+   correlation             sizes
+         <num>            <char>
+1:           1 17898684/13064488
+2:           1 17898684/13064488
+2026-12-28 22:05:17 p12_false 
+ctrl3  H2AK119ub ctrl  3 bed
+mut4  H2AK119ub mut  4 bed
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_25_early_ctrl_3_H2AK119ub_S41_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+Sample: /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam125 
+Reads will be counted as Paired-end.
+        test column summits sites matched positive   median  constant    within
+      <char> <char>  <lgcl> <int>   <int>    <int>    <num>     <num>     <num>
+1: p12_false  ctrl3   FALSE 39338   39338    39334 3.292025 0.8293080 0.8365790
+2: p12_false   mut4   FALSE 39338   39338    39329 3.292025 0.8430675 0.8464492
+   correlation           sizes
+         <num>          <char>
+1:   0.9999406 8949342/6532244
+2:   0.9999097 8949342/6532244
+2026-12-28 22:07:34 ub_261011 
+H2AK119ub_ctrl_early_1  x a  1 bed
+H2AK119ub_ctrl_late_1  x b  2 bed
+Computing summits...
+Sample: /data/rs_256/workdir/aligned.aug10/H2AK119ub_dev/sorted_H2AK119ub_ctrl_1_early_aligned_reads.bam125 
+Sample: /data/rs_256/workdir/aligned.aug10/H2AK119ub_dev/sorted_H2AK119ub_ctrl_1_late_aligned_reads.bam125 
+        test                 column summits sites matched positive   median
+      <char>                 <char>  <lgcl> <int>   <int>    <int>    <num>
+1: ub_261011 H2AK119ub_ctrl_early_1    TRUE 17877   17877    17861 1.167866
+2: ub_261011  H2AK119ub_ctrl_late_1    TRUE 17877   17877    17869 1.167866
+   constant within correlation             sizes
+      <num>  <num>       <num>            <char>
+1:        1      1           1 17038176/26213576
+2:        1      1           1 17038176/26213576
+2026-12-28 22:08:44 ub_261012 
+H2AK119ub_ctrl_early_1  x a  1 bed
+H2AK119ub_ctrl_late_1  x b  2 bed
+Computing summits...
+Sample: /data/rs_256/workdir/aligned.aug10/H2AK119ub_dev/sorted_H2AK119ub_ctrl_1_early_aligned_reads.bam125 
+Sample: /data/rs_256/workdir/aligned.aug10/H2AK119ub_dev/sorted_H2AK119ub_ctrl_1_late_aligned_reads.bam125 
+        test                 column summits sites matched positive   median
+      <char>                 <char>  <lgcl> <int>   <int>    <int>    <num>
+1: ub_261012 H2AK119ub_ctrl_early_1    TRUE 40830   40830    40817 1.167866
+2: ub_261012  H2AK119ub_ctrl_late_1    TRUE 40830   40830    40828 1.167866
+   constant within correlation             sizes
+      <num>  <num>       <num>            <char>
+1:        1      1           1 17038176/26213576
+2:        1      1           1 17038176/26213576
+2026-12-28 22:09:57 zub_260401 
+H2AZub_mut_early_1  x a  1 bed
+H2AZub_mut_late_1  x b  2 bed
+Computing summits...
+Sample: /data/rs_256/workdir/aligned.aug10/H2AZ_mut_early_sorted_2/sorted/sorted_H2AZub_mut_1_early_aligned_reads.bam125 
+Sample: /data/rs_256/workdir/aligned.aug10/H2AZ_mut_late_sorted_2/sorted/sorted_H2AZub_mut_1_late_aligned_reads.bam125 
+         test             column summits sites matched positive   median
+       <char>             <char>  <lgcl> <int>   <int>    <int>    <num>
+1: zub_260401 H2AZub_mut_early_1    TRUE 12761   12761    12743 0.918875
+2: zub_260401  H2AZub_mut_late_1    TRUE 12761   12761    12751 0.918875
+   constant within correlation             sizes
+      <num>  <num>       <num>            <char>
+1:        1      1           1 16761626/17536054
+2:        1      1           1 16761626/17536054
+Saved mode probes in 91_alignment/tables/summits 
+	Command being timed: "Rscript 91_alignment/section_91h2_real_summits.R"
+	User time (seconds): 384.91
+	System time (seconds): 16.28
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:41.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3641360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 72
+	Minor (reclaiming a frame) page faults: 6849151
+	Voluntary context switches: 694
+	Involuntary context switches: 982
+	Swaps: 0
+	File system inputs: 8261760
+	File system outputs: 12736
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:10:54 UTC 2026

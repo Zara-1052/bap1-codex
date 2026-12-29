@@ -1,0 +1,49 @@
+Mon Dec 28 22:55:17 UTC 2026
+ Rscript 65_gst_young/section_65gy18b_corrected_background.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 15 × 6
+   site_set grp     genotype original visible inflation
+   <chr>    <chr>   <chr>       <dbl>   <dbl>     <dbl>
+ 1 lab_down P12     ctrl         3.51    2.08      1.69
+ 2 lab_down P13     ctrl         3.35    1.99      1.69
+ 3 lab_down a250724 ctrl        20.7    12.3       1.69
+ 4 lab_down a250917 ctrl         9.26    5.49      1.69
+ 5 lab_down a260404 ctrl         8.68    5.14      1.69
+ 6 lab_ns   P12     ctrl         4.00    2.29      1.75
+ 7 lab_ns   P13     ctrl         3.75    2.15      1.75
+ 8 lab_ns   a250724 ctrl         7.16    4.09      1.75
+ 9 lab_ns   a250917 ctrl         5.01    2.86      1.75
+10 lab_ns   a260404 ctrl         4.38    2.50      1.75
+11 lab_up   P12     ctrl         2.35    1.40      1.68
+12 lab_up   P13     ctrl         2.46    1.46      1.68
+13 lab_up   a250724 ctrl         6.19    3.68      1.68
+14 lab_up   a250917 ctrl         3.47    2.07      1.68
+15 lab_up   a260404 ctrl         4.19    2.49      1.68
+  site_set run ctrl_enrichment  which observed_log2 specific_log2  visible
+1   lab_up P13        2.460468  point -0.0004210319 -0.0007093884 1.463369
+2   lab_up P13        2.460468 rep_lo -0.1549405904 -0.2715227261 1.463369
+3   lab_up P13        2.460468 rep_hi  0.1540985267  0.2508537245 1.463369
+4 lab_down P13        3.351699  point -0.1117472967 -0.1620195420 1.985379
+5 lab_down P13        3.351699 rep_lo -0.2593020951 -0.3854519292 1.985379
+6 lab_down P13        3.351699 rep_hi  0.0358075018  0.0507684838 1.985379
+  mut_excess ctrl_excess corrected_log2   difference
+1  0.4629417   0.4633687   -0.001330083 -0.000620695
+2  0.3143529   0.4633687   -0.559775416 -0.288252689
+3  0.6283285   0.4633687    0.439358572  0.188504848
+4  0.8374021   0.9853794   -0.234758670 -0.072739128
+5  0.6587686   0.9853794   -0.580907550 -0.195455621
+6  1.0352729   0.9853794    0.071259857  0.020491373
+    adult      estimate p13_upper adult_point      ratio
+1 a250917      measured 0.1540985    1.601376 0.09622882
+2 a250917     all bases 0.2508537    1.947524 0.12880648
+3 a250917 visible bases 0.4393586    2.305690 0.19055407
+4 a250724      measured 0.1540985    1.539031 0.10012701
+5 a250724     all bases 0.2508537    1.710594 0.14664717
+6 a250724 visible bases 0.4393586    1.854457 0.23692030
+7 a260404      measured 0.1540985    2.022670 0.07618569
+8 a260404     all bases 0.2508537    2.329054 0.10770628
+9 a260404 visible bases 0.4393586    2.613421 0.16811625
+Saved corrected enrichment and direct calibration results in 65_gst_young/tables 
+Mon Dec 28 22:55:18 UTC 2026

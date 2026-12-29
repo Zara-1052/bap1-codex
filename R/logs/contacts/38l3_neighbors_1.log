@@ -1,0 +1,131 @@
+Sat Dec 26 11:48:24 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38l3_neighbors.R
+f27234e848b7892deed141f17ed4d84101f5c25466c4be2a39cea3e22a69001a  38_gene_contacts/section_38l3_neighbors.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom               gene_id    name
+   <char>                <char>  <char>
+1:   chr1 ENSMUSG00000026074.15  Map4k4
+2:   chr1 ENSMUSG00000026073.13   Il1r2
+3:   chr1 ENSMUSG00000038242.12    Aox4
+4:   chr1 ENSMUSG00000025949.16 Pikfyve
+5:   chr1 ENSMUSG00000025945.11   Crygf
+6:   chr1 ENSMUSG00000015222.18    Map2
+all defined 867 pairs, median separation 188.805 kb
+all RNA 469 pairs, median separation 199.6615 kb
+    chrom               gene_id   name
+   <char>                <char> <char>
+1:   chr1 ENSMUSG00000026074.15 Map4k4
+2:   chr1 ENSMUSG00000026073.13  Il1r2
+3:   chr1 ENSMUSG00000038242.12   Aox4
+4:   chr1 ENSMUSG00000015222.18   Map2
+5:   chr1 ENSMUSG00000053161.16   Daw1
+6:   chr1  ENSMUSG00000026574.5    Dpt
+body defined 519 pairs, median separation 270.9245 kb
+body RNA 262 pairs, median separation 303.1207 kb
+      test  subset n_genes n_pairs median_kb metric        comparison
+    <char>  <char>   <int>   <int>     <num> <char>            <char>
+ 1:    all defined    2237     867  188.8050      F B1_inside_B2_rest
+ 2:    all defined    2237     867  188.8050      F B1_inside_B2_rest
+ 3:    all defined    2237     867  188.8050      F B1_inside_B2_rest
+ 4:    all defined    2237     867  188.8050      F B1_inside_B2_rest
+ 5:    all defined    2237     867  188.8050      F B2_inside_B1_rest
+ 6:    all defined    2237     867  188.8050      F B2_inside_B1_rest
+ 7:    all defined    2237     867  188.8050      F B2_inside_B1_rest
+ 8:    all defined    2237     867  188.8050      F B2_inside_B1_rest
+ 9:    all     RNA    1377     469  199.6615      F        RNA_inside
+10:    all     RNA    1377     469  199.6615      F        RNA_inside
+11:    all     RNA    1377     469  199.6615      F        RNA_inside
+12:    all     RNA    1377     469  199.6615      F        RNA_inside
+13:    all     RNA    1377     469  199.6615      F          RNA_rest
+14:    all     RNA    1377     469  199.6615      F          RNA_rest
+15:    all     RNA    1377     469  199.6615      F          RNA_rest
+16:    all     RNA    1377     469  199.6615      F          RNA_rest
+        measure   estimate   genome_lo  genome_hi
+         <char>      <num>       <num>      <num>
+ 1:        same 0.55367560  0.51739092 0.58996027
+ 2:     swapped 0.09198219  0.04460173 0.13936264
+ 3:      excess 0.46169341  0.40860765 0.51477917
+ 4: within_pair 0.44729316  0.39692594 0.49766038
+ 5:        same 0.55733475  0.52368422 0.59098529
+ 6:     swapped 0.10058196  0.04945927 0.15170465
+ 7:      excess 0.45675279  0.40438552 0.50912006
+ 8: within_pair 0.47726240  0.42716557 0.52735922
+ 9:        same 0.24063272  0.18971084 0.29155459
+10:     swapped 0.01910398 -0.03978145 0.07798941
+11:      excess 0.22152874  0.14013616 0.30292132
+12: within_pair 0.17496292  0.08020403 0.26972182
+13:        same 0.33321501  0.28325119 0.38317883
+14:     swapped 0.07058961  0.02154690 0.11963231
+15:      excess 0.26262540  0.20329364 0.32195716
+16: within_pair 0.27549777  0.17827082 0.37272473
+     test     n metric      where       stage      pool_lo    pool_hi  pool_df
+   <char> <int> <char>     <char>      <char>        <num>      <num>    <num>
+1:    all  2351      H difference         P12 -0.075055211 0.08461888 3.000000
+2:    all  2351      H difference       adult  1.476310471 1.95959973 3.000000
+3:    all  2351      H difference interaction  1.482417232 1.94392930 3.647235
+4:   body  1525      H difference         P12 -0.004137248 0.17918117 3.000000
+5:   body  1525      H difference       adult  1.630005317 1.88495425 3.000000
+6:   body  1525      H difference interaction  1.546209644 1.79370601 5.447794
+          mean       ge_lo      ge_hi         F1          F2          M1
+         <num>       <num>      <num>      <num>       <num>       <num>
+1: 0.004781834 -0.03283815 0.04240182 0.04713704 -0.03995314 -0.03735317
+2: 1.717955099  1.61541569 1.82049451 1.88622602  1.74177081  1.72644479
+3: 1.713173265  1.61039878 1.81594775         NA          NA          NA
+4: 0.087521960  0.03058508 0.14445884 0.03062210  0.06255870  0.09142131
+5: 1.757479785  1.62441384 1.89054573 1.85181977  1.79477121  1.70389550
+6: 1.669957825  1.53241271 1.80750294         NA          NA          NA
+           M2
+        <num>
+1: 0.04929661
+2: 1.51737878
+3:         NA
+4: 0.16548573
+5: 1.67943265
+6:         NA
+Saved neighboring-gene and age comparisons in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38l3_neighbors.R"
+	User time (seconds): 3.82
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 187748
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 55778
+	Voluntary context switches: 26
+	Involuntary context switches: 11
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 7472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:48:28 UTC 2026

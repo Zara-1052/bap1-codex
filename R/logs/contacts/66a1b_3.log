@@ -1,0 +1,91 @@
+Sun Dec 27 16:47:54 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 66_noncg/section_66a1b_pilot_WGBS.R
+afb43f0c47a89f16774333addd7c143cf14c978cc863a14c2b431bf82a6c180f  66_noncg/section_66a1b_pilot_WGBS.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      sample  mate    reads      q20      q30
+      <char> <int>    <num>    <num>    <num>
+1: ctrl_3139     1 16755383 16733654 15570850
+2: ctrl_3139     2 16755383 16666199 16281061
+3: ctrl_3200     1 13754287 13738507 12971017
+4: ctrl_3200     2 13754287 13693031 13416639
+5:  mut_3201     1  4338481  4334614  4148223
+6:  mut_3201     2  4338481  4319537  4228898
+7:  mut_3391     1 13563377 13545284 12647837
+8:  mut_3391     2 13563377 13493159 13200713
+      sample raw_reads mapping_pct duplication_pct unique_pairs retained_pct
+      <char>     <num>       <num>           <num>        <num>        <num>
+1: ctrl_3139  33510766    72.42191        18.10658      9063573     54.09350
+2: ctrl_3200  27508574    70.21376        16.31136      7444658     54.12609
+3:  mut_3201   8676962    70.20648        15.86282      2303072     53.08475
+4:  mut_3391  27126754    77.50048        13.50313      8312135     61.28367
+    coverage
+       <num>
+1: 0.6451871
+2: 0.5332963
+3: 0.1597283
+4: 0.5908092
+      sample method context modified unmethylated      pct
+      <char> <char>  <char>    <num>        <num>    <num>
+1: ctrl_3139   WGBS      CH  3493003    257010951 1.340864
+2: ctrl_3200   WGBS      CH  2064115    192235933 1.062334
+3:  mut_3201   WGBS      CH   719052     56926296 1.247372
+4:  mut_3391   WGBS      CH  2798795    243504472 1.136321
+      sample method unique_pairs displayed_pairs not_shown max_shown_bp
+      <char> <char>        <num>           <num>     <num>        <num>
+1: ctrl_3139   WGBS      9063573         9063573         0          500
+2: ctrl_3200   WGBS      7444658         7409368     35290          454
+3:  mut_3201   WGBS      2303072         2281558     21514          446
+4:  mut_3391   WGBS      8312135         8312135         0          500
+   histogram_bp extended_bp full_bp
+          <num>       <num>   <num>
+1:          207         207     207
+2:          165         165     165
+3:          157         158     158
+4:          201         201     201
+Saved both WGBS input reads, cytosine counts and insert-size denominators in 66_noncg/tables/pilot_quality 
+	Command being timed: "Rscript 66_noncg/section_66a1b_pilot_WGBS.R"
+	User time (seconds): 0.85
+	System time (seconds): 0.07
+	Percent of CPU this job got: 90%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 100676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 31520
+	Voluntary context switches: 194
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 11200
+	File system outputs: 184
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:47:55 UTC 2026

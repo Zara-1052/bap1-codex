@@ -1,0 +1,122 @@
+Sun Dec 27 15:06:48 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p10_within_promoter_pairs.R
+32c6b0330794da6d2ac27ab953ad0efbbdf53b1a066ecbc0ac3d7b6bf9a06e9d  29_contacts/section_29p10_within_promoter_pairs.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     cluster   gene partner    id     me3_d       ac_d            key
+      <char> <char>   <int> <int>     <num>      <num>         <char>
+1: chr1_1297   St18    1345   115 0.9458278 -0.5054770 chr1_1297_1345
+2: chr1_1297   St18    1352   130 1.1144619 -0.0917004 chr1_1297_1352
+3: chr1_1297   St18    1361   138 0.2382326  0.2298590 chr1_1297_1361
+4: chr1_1297   St18    1364   140 0.3427265 -0.3269435 chr1_1297_1364
+     cluster   low  high low_score high_score   keep
+      <char> <int> <int>     <num>      <num> <lgcl>
+1: chr1_1297     3     2 0.2382326   1.114462   TRUE
+    panel  score     n nhigh  nlow nchrom  feature valid          high
+   <char> <char> <int> <int> <int>  <int>   <char> <int>         <num>
+1:     P7  me3_d  1140   801   809     13 distance  1140  2.583421e+05
+2:     P7  me3_d  1140   801   809     13    me3_d  1140  4.916936e-01
+3:     P7  me3_d  1140   801   809     13     ac_d  1140  2.713394e-02
+4:     P7  me3_d  1140   801   809     13     ub_d  1140  7.631634e-03
+5:     ub  me3_d   154   122   129     13 distance   154  2.946753e+05
+6:     ub  me3_d   154   122   129     13    me3_d   154  7.097765e-01
+7:     ub  me3_d   154   122   129     13     ac_d   154 -7.113141e-01
+8:     ub  me3_d   154   122   129     13     ub_d   154  4.613579e-01
+             low high_gt low_gt    difference
+           <num>   <int>  <int>         <num>
+1:  2.531491e+05     574    562  5.192982e+03
+2:  7.966919e-02    1140      0  4.120244e-01
+3:  1.138194e-01     466    674 -8.668548e-02
+4: -6.693008e-02     679    461  7.456171e-02
+5:  3.067857e+05      72     82 -1.211039e+04
+6:  2.682457e-01     154      0  4.415308e-01
+7: -5.402932e-01      59     95 -1.710209e-01
+8:  4.342275e-01      81     73  2.713037e-02
+Saved within-promoter memberships and measured contrasts for training 
+    panel  score     n nhigh  nlow nchrom  feature valid          high
+   <char> <char> <int> <int> <int>  <int>   <char> <int>         <num>
+1:     P7  me3_d   661   389   410      5 distance   661  2.438048e+05
+2:     P7  me3_d   661   389   410      5    me3_d   661  4.084623e-01
+3:     P7  me3_d   661   389   410      5     ac_d   661  6.865744e-02
+4:     P7  me3_d   661   389   410      5     ub_d   661 -7.232758e-02
+5:     ub  me3_d    49    36    37      5 distance    49  2.669388e+05
+6:     ub  me3_d    49    36    37      5    me3_d    49  6.347536e-01
+7:     ub  me3_d    49    36    37      5     ac_d    49 -5.665013e-01
+8:     ub  me3_d    49    36    37      5     ub_d    49  4.103133e-01
+             low high_gt low_gt    difference
+           <num>   <int>  <int>         <num>
+1:  2.299924e+05     346    315  1.381241e+04
+2:  5.077982e-02     661      0  3.576825e-01
+3:  1.471171e-01     283    378 -7.845971e-02
+4: -1.527980e-01     392    269  8.047045e-02
+5:  2.780612e+05      24     25 -1.112245e+04
+6:  2.410537e-01      49      0  3.936999e-01
+7: -6.358890e-01      26     23  6.938772e-02
+8:  4.472669e-01      21     28 -3.695362e-02
+Saved within-promoter memberships and measured contrasts for holdout 
+    panel  score     n nhigh  nlow nchrom  feature valid          high
+   <char> <char> <int> <int> <int>  <int>   <char> <int>         <num>
+1:     P7  me3_d  1801  1190  1219     18 distance  1801  2.530067e+05
+2:     P7  me3_d  1801  1190  1219     18    me3_d  1801  4.611462e-01
+3:     P7  me3_d  1801  1190  1219     18     ac_d  1801  4.237383e-02
+4:     P7  me3_d  1801  1190  1219     18     ub_d  1801 -2.171486e-02
+5:     ub  me3_d   203   158   166     18 distance   203  2.879803e+05
+6:     ub  me3_d   203   158   166     18    me3_d   203  6.916675e-01
+7:     ub  me3_d   203   158   166     18     ac_d   203 -6.763593e-01
+8:     ub  me3_d   203   158   166     18     ub_d   203  4.490368e-01
+             low high_gt low_gt    difference
+           <num>   <int>  <int>         <num>
+1:  2.446502e+05     920    877  8.356469e+03
+2:  6.906626e-02    1801      0  3.920799e-01
+3:  1.260403e-01     749   1052 -8.366647e-02
+4: -9.844519e-02    1071    730  7.673033e-02
+5:  2.998522e+05      96    107 -1.187192e+04
+6:  2.616821e-01     203      0  4.299854e-01
+7: -5.633681e-01      85    118 -1.129912e-01
+8:  4.373750e-01     102    101  1.166182e-02
+Saved within-promoter memberships and measured contrasts for all 
+	Command being timed: "Rscript 29_contacts/section_29p10_within_promoter_pairs.R"
+	User time (seconds): 1.69
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.76
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 142944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 42439
+	Voluntary context switches: 28
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:06:49 UTC 2026

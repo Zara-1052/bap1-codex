@@ -1,0 +1,27 @@
+# From research/R   Rscript verification/rna/check_67e.R
+# Compare all 62 independently read BAMs to audit eligibility totals
+# and the seven coordinates still present in the local B6N table.
+source("verification/rna/snp_checks.R")
+observed <- read67("alignment_filters.tsv")
+fields <- c("records","used","dup","lowmapq","flag","other_chrom","bases_tested","lowbq","mate_overlap")
+summary <- do.call(rbind,lapply(observed$lib,function(id) {
+  lines <- readLines(file.path(audit,"logs/counts",paste0(id,".log")))
+  line <- grep(" done .*sites with data ",lines,value=TRUE)
+  result <- vapply(fields,function(field)
+     as.numeric(sub(paste0("^.*'",field,"': ([0-9]+).*"),"\\1",line)),0)
+  data.frame(lib=id,t(result),sites=as.numeric(sub("^.*sites with data ","",line)))
+}))
+write_precise(summary,"verification/rna/67e_source_totals.tsv")
+checked <- c("lib",fields[1:6])
+checks <- list(filters=compare_sheet(observed[checked],summary[checked],"alignment eligibility",atol=0,rtol=0))
+old <- read67("b6n_sites_near_bap1.tsv",reference67)
+bases <- read67("retained_bases.tsv")
+tested <- subset(bases,ref+non_reference>0,c(lib,genotype,pos1,ref,non_reference))
+names(tested) <- names(old)
+checks$positions <- compare_sheet(tested,old,"supplied positions, reference vs other",atol=0,rtol=0)
+stopifnot(nrow(bases)==7L*62L,!anyDuplicated(bases[c("lib","pos1")]))
+pooled <- aggregate(cbind(A,C,G,T,other)~pos1+ref_base,bases,sum)
+print(pooled)
+print(aggregate(cbind(ref,non_reference)~genotype,subset(bases,pos1>28000000 & pos1<35000000),sum))
+print(colSums(observed[fields]))
+write_checks(do.call(rbind,checks),"verification/rna/67e.tsv")

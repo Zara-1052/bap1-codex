@@ -1,0 +1,73 @@
+Tue Dec 29 00:27:36 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93f2_replication_language.R
+72613fc10cce6fc82595754db2ea78dea9db698f79f82c4437083744a4b53af4  93_rechecks/section_93f2_replication_language.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 7 × 3
+  study            found shown
+  <chr>            <int> <int>
+1 asymmetry            5     5
+2 cerebellar_dnmt     21    21
+3 four_dna             7     7
+4 inside_genes        11    11
+5 local_rna           18    18
+6 nsd_check           11    11
+7 perturbation_rna   265    25
+                                  label line
+1                   Raw RNA replication   54
+2        Matched raw/pooled replication   58
+3 independent control-split replication   58
+     category claims table_rows
+1       first     25         22
+2      second      4          4
+3 approximate      1          1
+4 not reached      5         NA
+Reported reached 30 claims across 27 rows. Multiple numbers may share a row.
+Saved the text and review comparisons in 93_rechecks/tables/roles 
+	Command being timed: "Rscript 93_rechecks/section_93f2_replication_language.R"
+	User time (seconds): 3.64
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 108348
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 32994
+	Voluntary context switches: 29
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:27:40 UTC 2026

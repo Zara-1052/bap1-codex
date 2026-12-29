@@ -1,0 +1,73 @@
+Tue Dec 29 02:35:24 UTC 2026
+ Rscript 97_rna_discussion/section_97r01_long_gene_contrast.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+       
+        both_down  Brd  Etv Etv_up opposite other
+  FALSE         2   15   12     38        0   782
+  TRUE          6   65   33    104        4  1533
+                   gid          name chrom length        biotype expressed
+48  ENSMUSG00000026109        Tmeff2  chr1 286624 protein_coding      TRUE
+148 ENSMUSG00000026452          Syt2  chr1 115917 protein_coding      TRUE
+232 ENSMUSG00000087125 A230108P19Rik  chr2 128361      antisense     FALSE
+354 ENSMUSG00000027217       Tspan18  chr2 132746 protein_coding      TRUE
+456 ENSMUSG00000102938       Gm38112  chr3   2942        lincRNA      TRUE
+500 ENSMUSG00000027827        Kcnab1  chr3 268840 protein_coding      TRUE
+    full_support measured  main changed_parent brd4_loss etv1_loss etv1_gain
+48          TRUE     TRUE  TRUE          FALSE      TRUE     FALSE      TRUE
+148         TRUE     TRUE  TRUE          FALSE      TRUE      TRUE     FALSE
+232        FALSE     TRUE FALSE          FALSE     FALSE      TRUE     FALSE
+354         TRUE     TRUE  TRUE          FALSE      TRUE      TRUE     FALSE
+456        FALSE     TRUE FALSE           TRUE      TRUE     FALSE     FALSE
+500         TRUE     TRUE  TRUE          FALSE      TRUE     FALSE      TRUE
+        panel complete_reference
+48   opposite               TRUE
+148 both_down               TRUE
+232       Etv               TRUE
+354 both_down               TRUE
+456       Brd              FALSE
+500  opposite               TRUE
+  n1 n0     ess1     ess0   largest1   largest0
+1 65 33 47.73403 26.05417 0.04812688 0.06853936
+                      covariate        Brd4        Etv1 std_difference
+1                    log_length 18.06982483 18.06982483  -1.311208e-09
+2                       density  9.85759173  9.85759173  -9.375551e-10
+3                     normal_ex  7.44089438  7.44089438  -2.420194e-09
+4                        P14_ex  7.27450860  7.27450860  -1.276078e-09
+5                         P7_ex  6.34775193  6.34775193   2.594307e-09
+6  adult_GC_defined_specificity  0.30916853  0.30916853   2.776049e-09
+7                        d8_enh  0.23027201  0.23027201   3.086388e-09
+8                       d14_enh  0.29910438  0.29910438  -8.324157e-10
+9                      d14_gene  0.06276181  0.06276181  -3.851347e-10
+10                    d4_signal -3.80634041 -3.80634041  -5.031690e-10
+11                    d8_signal -3.57351016 -3.57351016  -2.867141e-09
+12                   d14_signal -3.48193872 -3.48193872  -1.208539e-09
+13                wt_brd_signal -3.80703792 -3.80703792  -1.327960e-10
+14                    enh_touch  0.16894374  0.16894374   1.589649e-09
+                 sample mutant brd_score etv_score difference
+SRR37101516 SRR37101516   TRUE  8.809627  8.310697  0.4989303
+SRR37101527 SRR37101527   TRUE  8.651421  8.328125  0.3232958
+SRR37101538 SRR37101538   TRUE  8.706758  8.298271  0.4084867
+SRR37101549 SRR37101549  FALSE  9.036787  8.464289  0.5724973
+SRR37101560 SRR37101560  FALSE  8.974104  8.369133  0.6049709
+SRR37101571 SRR37101571  FALSE  9.009851  8.399995  0.6098565
+SRR37101582 SRR37101582  FALSE  9.033389  8.283648  0.7497413
+SRR37101593 SRR37101593  FALSE  9.013101  8.473765  0.5393359
+SRR37101600 SRR37101600   TRUE  8.717519  8.468118  0.2494016
+SRR37101601 SRR37101601   TRUE  8.764759  8.358032  0.4067268
+SRR37101602 SRR37101602   TRUE  8.746668  8.354766  0.3919016
+SRR37101608 SRR37101608   TRUE  8.748418  8.448137  0.3002813
+SRR37101609 SRR37101609  FALSE  9.024015  8.324849  0.6991653
+SRR37101610 SRR37101610  FALSE  9.020114  8.371597  0.6485173
+    estimate         se df         lo         hi      ctrl      mut n_ctrl
+1 -0.2635801 0.04734956  8 -0.3727683 -0.1543918 0.6320121 0.368432      7
+  n_mut smallest_pair largest_pair
+1     7    -0.5003397  -0.04040556
+           readout  units n_ctrl n_mut     estimate          lo          hi
+ub       H2AK119ub   log2      6     6  0.001560537 -0.03381778  0.03693886
+ac         H3K27ac   log2      5     5 -0.237856250 -0.29237945 -0.18333305
+exons  Nuclear RNA   log2      7     7 -0.263580055 -0.37276833 -0.15439178
+mc            5mCG points      4     4  1.686115544  1.47318113  1.89904995
+hmc          5hmCG points      4     4 -1.595638621 -1.76790386 -1.42337338
+total 5mCG + 5hmCG points      4     4  0.090476923 -0.11016144  0.29111528
+Saved six measurements for 65 Brd4-only and 33 Etv1-only genes in 97_rna_discussion/tables 
+Tue Dec 29 02:35:24 UTC 2026

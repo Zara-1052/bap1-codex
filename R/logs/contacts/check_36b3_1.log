@@ -1,0 +1,75 @@
+Sun Dec 27 10:59:11 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_36b3.R
+345b6b071ba390ba4a8e55f1636634532a5f53a6cfadf156e5cb1e484afe4205  verification/contacts/check_36b3.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        sum
+      <num>
+1: 0.056428
+        sum
+      <num>
+1: 0.056428
+                                             stage fields      largest failures
+                                            <char>  <int>        <num>    <int>
+1:   dipc-mouse-cerebellum-p007_cell0215 endpoints      2 0.000000e+00        0
+2:   dipc-mouse-cerebellum-p007_cell0215 all cells      1 0.000000e+00        0
+3: dipc-mouse-cerebellum-p007_cell0215 five totals      1 0.000000e+00        0
+4:                      first complete, final file      1 0.000000e+00        0
+5:   dipc-mouse-cerebellum-p385_cell0037 endpoints      2 1.387779e-17        4
+6:   dipc-mouse-cerebellum-p385_cell0037 all cells      1 0.000000e+00        0
+7: dipc-mouse-cerebellum-p385_cell0037 five totals      1 0.000000e+00        0
+                                           stage  field     n missing abs_tol
+                                          <char> <char> <int>   <int>   <num>
+1: dipc-mouse-cerebellum-p385_cell0037 endpoints    sum  2746       0       0
+   rel_tol      max_abs different failures   row record
+     <num>        <num>     <int>    <int> <int> <char>
+1:       0 1.387779e-17         4        4   383       
+Error in write_comparisons(checks, "36b3.tsv") : 
+  Unresolved comparison in 36b3.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_36b3.R"
+	User time (seconds): 5.09
+	System time (seconds): 0.95
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1140040
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 187
+	Minor (reclaiming a frame) page faults: 443556
+	Voluntary context switches: 2079
+	Involuntary context switches: 34
+	Swaps: 0
+	File system inputs: 43560
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 10:59:17 UTC 2026

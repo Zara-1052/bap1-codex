@@ -1,0 +1,112 @@
+Tue Dec 29 03:06:33 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_contact_discussion/section_97d01_gene_means.R
+3bd02182cd28beef12596c82bccb7c911587e5dfb11a9bb224e0e4022d3a06f0  97_contact_discussion/section_97d01_gene_means.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   covariance prediction genes  bins
+       <lgcl>     <lgcl> <int> <int>
+1:       TRUE       TRUE  2922 62567
+2:      FALSE      FALSE  2970  7653
+3:       TRUE      FALSE    98   980
+                 gene_id    name positions
+                  <char>  <char>     <int>
+1: ENSMUSG00000026069.15  Il1rl1         6
+2: ENSMUSG00000026070.15  Il18r1         6
+3:  ENSMUSG00000079588.3 Tmem182         9
+4:  ENSMUSG00000026303.6    Mlph         6
+5: ENSMUSG00000026407.17 Cacna1s        12
+6:  ENSMUSG00000072295.7   C2cd6        18
+             sample_id  stage batch    sex condition offset
+                <char> <char> <int> <char>    <char>  <int>
+1:    evoC-Bap1-ctrl-F  adult     1 female   control      8
+2: evoC-Bap1-ctrl-F-B2  adult     2 female   control      9
+3:    evoC-Bap1-ctrl-M  adult     1   male   control     10
+4: evoC-Bap1-ctrl-M-B2  adult     2   male   control     11
+5:     evoC-Bap1-mut-F  adult     1 female    mutant     12
+6:  evoC-Bap1-mut-F-B2  adult     2 female    mutant     13
+7:     evoC-Bap1-mut-M  adult     1   male    mutant     14
+8:  evoC-Bap1-mut-M-B2  adult     2   male    mutant     15
+    chrom    start  gene     n
+   <char>    <int> <int> <int>
+1:   chr9 34490000 10588    33
+             sample_id offset        M        H        T    share
+                <char>  <int>    <num>    <num>    <num>    <num>
+1:    evoC-Bap1-ctrl-F      8 12.80302 19.74824 32.55126 60.66813
+2: evoC-Bap1-ctrl-F-B2      9 17.63881 19.29044 37.20983 52.23621
+3:    evoC-Bap1-ctrl-M     10 16.71138 22.25994 39.36815 57.11878
+4: evoC-Bap1-ctrl-M-B2     11 15.70087 26.21018 41.91105 62.53763
+5:     evoC-Bap1-mut-F     12 20.03371 23.94321 44.24606 54.44494
+6:  evoC-Bap1-mut-F-B2     13 21.11827 21.75895 42.87722 50.74711
+7:     evoC-Bap1-mut-M     14 19.61682 23.83748 43.45430 54.85643
+8:  evoC-Bap1-mut-M-B2     15 21.53583 22.11846 43.65428 50.66732
+Key: <gene>
+    gene  chrom positions    batch1    batch2   within   product   mark
+   <int> <char>     <int>     <num>     <num>    <num>     <num> <char>
+1: 10588   chr9       109 -4.105734 -3.167184 1.675470 14.679084      F
+2: 10588   chr9       109 -2.521463 -1.955975 1.305375  6.237293      H
+3: 10588   chr9       109  4.437275  3.329628 4.869628 19.644103      M
+4: 10588   chr9       109  1.882481  1.336370 7.420872  9.936563      T
+                 gene_id    name
+                  <char>  <char>
+1: ENSMUSG00000032036.15 Kirrel3
+2: ENSMUSG00000032036.15 Kirrel3
+3: ENSMUSG00000032036.15 Kirrel3
+4: ENSMUSG00000032036.15 Kirrel3
+     mark genes  bins  between   within    cross percent_between      low
+   <char> <int> <int>    <num>    <num>    <num>           <num>    <num>
+1:      F  3020 63547 5.215564 1.750828 6.966392        74.86751 73.77110
+2:      H  3020 63547 2.839885 1.393940 4.233825        67.07611 65.59909
+3:      M  3020 63547 6.007579 3.366226 9.373804        64.08901 62.72560
+4:      T  3020 63547 2.322164 3.335402 5.657566        41.04529 38.81545
+       high
+      <num>
+1: 75.96391
+2: 68.55313
+3: 65.45242
+4: 43.27513
+Saved all measured genes and four covariance fractions in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d01_gene_means.R"
+	User time (seconds): 1.06
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 187008
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 52916
+	Voluntary context switches: 25
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:06:35 UTC 2026

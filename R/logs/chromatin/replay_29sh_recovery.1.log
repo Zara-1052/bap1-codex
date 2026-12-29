@@ -1,0 +1,33 @@
+Tue Dec 29 00:26:30 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/chromatin/replay_29sh_recovery.py
+Original functions ../investigations/polycomb/code/shipman_test.py bc3f602b0cc27aef0155cc13ec3826b27b24f2a8a955ac5217d0e67e942c7979 ['regions', 'weight_extremes', 'effects', 'summarize']
+Original functions ../investigations/polycomb/code/shipman_controls.py 238f38e2a17d4265d3af22ec0fe5b5928b83f5701586f523c5d8c09060692f4c ['background', 'brain', 'match', 'thresholds', 'counts']
+Original functions ../investigations/polycomb/earlier/shipman_controls_float32.py 74009dad2887222be12a87be64faf0967d64ba2230763025dbc4e37ccd112bc3 ['background']
+Retained brain inputs ['GSM6957475', 'GSM6957476', 'GSM6957477', 'GSM6957478', 'GSM6957479', 'GSM6957480', 'GSM6957481', 'GSM6957482', 'GSM6957483', 'GSM6957484', 'GSM6957485']
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/chromatin/replay_29sh_recovery.py", line 63, in <module>
+    rejected["background"](brain.to_numpy(),grid)
+  File "../investigations/polycomb/earlier/shipman_controls_float32.py", line 75, in background
+    if n[i]>=6:np.testing.assert_allclose(h[pos[i]],y[choose].mean(axis=0),atol=1e-7)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=1e-07
+
+Mismatched elements: 11 / 11 (100%)
+Max absolute difference among violations: 1.20058656e-05
+Max relative difference among violations: 0.00012939
+ ACTUAL: array([0.093595, 0.077667, 0.074739, 0.08707 , 0.087976, 0.066417,
+       0.069304, 0.094499, 0.064042, 0.067585, 0.084837])
+ DESIRED: array([0.093607, 0.077657, 0.074734, 0.087062, 0.08798 , 0.066417,
+       0.069306, 0.094507, 0.064046, 0.067584, 0.084839], dtype=float32)
+Average grid dimensions (246266, 11) legacy minimum flank 0.012575438090910515
+H3K27me3_1 all recovery rules captured
+H3K27me3_2 all recovery rules captured
+H3K9me3_1 all recovery rules captured
+H3K9me3_2 all recovery rules captured
+Tue Dec 29 00:26:47 UTC 2026
+status=0

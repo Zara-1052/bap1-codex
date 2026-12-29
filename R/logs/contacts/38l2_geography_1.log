@@ -1,0 +1,120 @@
+Sat Dec 26 11:46:34 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38l2_geography.R
+3cf641594d9df31f6bff79f8ff2d061eebece6812807e11c4c075949f3fbc7ab  38_gene_contacts/section_38l2_geography.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     test   fold metric  arms compared      max_abs
+   <char> <char> <char> <int>    <int>        <num>
+1:    all    all      T  4702     4702 8.453063e-06
+      test   fold  subset        arm     n        metric       median positive
+    <char> <char>  <char>     <char> <int>        <char>        <num>    <int>
+ 1:    all    all defined     inside  2237             H  0.116392625     1240
+ 2:    all    all defined       rest  2237             H -1.102773408      602
+ 3:    all    all defined difference  2237             H  1.421951442     1740
+ 4:    all    all defined     inside  2237             F -1.895562912      785
+ 5:    all    all defined       rest  2237             F -1.392938898      618
+ 6:    all    all defined difference  2237             F -0.118187506     1083
+ 7:    all    all defined     inside  2237      H_amount  0.309472571     1578
+ 8:    all    all defined       rest  2237      H_amount -0.005536922     1081
+ 9:    all    all defined difference  2237      H_amount  0.260674599     1536
+10:    all    all defined     inside  2237 H_composition -0.313654688      784
+11:    all    all defined       rest  2237 H_composition -1.168128340      617
+12:    all    all defined difference  2237 H_composition  0.899343972     1588
+    negative       mean      ge_lo      ge_hi    pool_lo    pool_hi         F1
+       <int>      <num>      <num>      <num>      <num>      <num>      <num>
+ 1:      997  0.3755120  0.2722637  0.4787604  0.1733118  0.5777123  0.2264369
+ 2:     1635 -1.3365624 -1.4286837 -1.2444411 -1.7697216 -0.9034031 -1.6472596
+ 3:      497  1.7120744  1.6027528  1.8213960  1.4789056  1.9452432  1.8736965
+ 4:     1452 -2.3918153 -2.7243112 -2.0593193 -3.0718387 -1.7117918 -2.9081111
+ 5:     1619 -1.8862367 -2.0278080 -1.7446654 -2.3800539 -1.3924195 -2.2539098
+ 6:     1154 -0.5055786 -0.7718811 -0.2392760 -0.7067092 -0.3044479 -0.6542012
+ 7:      659  0.8354352  0.7201988  0.9506717  0.7275614  0.9433091  0.8696161
+ 8:     1156  0.1711508  0.1273542  0.2149473  0.1410544  0.2012471  0.1679007
+ 9:      701  0.6642845  0.5656214  0.7629476  0.5743694  0.7541995  0.7017155
+10:     1453 -0.4599232 -0.5481381 -0.3717083 -0.6913885 -0.2284578 -0.6431793
+11:     1620 -1.5077131 -1.6221494 -1.3932769 -1.9232586 -1.0921676 -1.8151603
+12:      649  1.0477899  0.9603963  1.1351836  0.8331474  1.2624324  1.1719810
+            F2         M1         M2
+         <num>      <num>      <num>
+ 1:  0.3850682  0.3547328  0.5358104
+ 2: -1.3589845 -1.3568017 -0.9832037
+ 3:  1.7440526  1.7115345  1.5190140
+ 4: -2.3436214 -2.4488513 -1.8666772
+ 5: -1.9082411 -1.8880413 -1.4947545
+ 6: -0.4353803 -0.5608101 -0.3719227
+ 7:  0.8878872  0.7368218  0.8474159
+ 8:  0.1749179  0.1479976  0.1937868
+ 9:  0.7129692  0.5888242  0.6536290
+10: -0.5028190 -0.3820890 -0.3116055
+11: -1.5339024 -1.5047993 -1.1769905
+12:  1.0310834  1.1227103  0.8653850
+      test subset       assess   order     n inside  rest joint
+    <char> <char>       <char>  <char> <int>  <int> <int> <int>
+ 1:    all    all          all up_down  2351   1283  1733   819
+ 2:    all    all          all down_up  2351   1035   616   149
+ 3:    all    all       batch1 up_down  2351   1210  1766   804
+ 4:    all    all       batch1 down_up  2351   1085   582   172
+ 5:    all    all       batch2 up_down  2351   1303  1656   791
+ 6:    all    all       batch2 down_up  2351   1005   690   176
+ 7:    all    all both_batches up_down  2351    932  1574   502
+ 8:    all    all both_batches down_up  2351    719   500    61
+ 9:    all    all     all_four up_down  2351    544  1388   239
+10:    all    all     all_four down_up  2351    387   353    12
+    product_marginal both_M_up  F_ok F_down_both
+               <num>     <int> <int>       <int>
+ 1:        945.74181       618  2237         505
+ 2:        271.18673        26  2237           6
+ 3:        908.91536       576  2237         450
+ 4:        268.59634        20  2237           8
+ 5:        917.80859       588  2237         467
+ 6:        294.95959        25  2237           8
+ 7:        623.97618       379  2237         271
+ 8:        152.91365         5  2237           2
+ 9:        321.17057       183  2237          96
+10:         58.10761         0  2237           0
+Saved all paired review summaries in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38l2_geography.R"
+	User time (seconds): 3.69
+	System time (seconds): 0.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 223596
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62354
+	Voluntary context switches: 27
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:46:38 UTC 2026

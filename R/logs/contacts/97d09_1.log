@@ -1,0 +1,66 @@
+Tue Dec 29 03:14:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 97_contact_discussion/section_97d09_prevalence.R
+203b6c82fe24892d6fa1aea5aa09518116179456cbbfffedd8cc3d089c9edde6  97_contact_discussion/section_97d09_prevalence.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     geometry  chrom    start      end     up   down source_row excluded   in_A
+       <char> <char>    <num>    <num> <lgcl> <lgcl>      <int>   <lgcl> <lgcl>
+1: annotation   chr6 51851479 51851880   TRUE  FALSE          2    FALSE   TRUE
+2:       full   chr6 51839734 51855094   TRUE  FALSE          2    FALSE   TRUE
+3:       live   chr6 51839735 51855094   TRUE  FALSE          2    FALSE   TRUE
+     geometry     n   n_A other_n other_A gain_percent other_percent     log2OR
+       <char> <int> <int>   <int>   <int>        <num>         <num>      <num>
+1: annotation 16412 12544   24230   19969     76.43188      82.41436 -0.5311562
+2:       full 16411 12579   24221   20010     76.64981      82.61426 -0.5336343
+3:       live 16412 12579   24225   20010     76.64514      82.60062 -0.5326411
+Key: <stage>
+    stage cells reversed later
+   <char> <int>    <int> <int>
+1:    P12    24        0     0
+2:  adult    48        0     0
+Saved compartment frequencies and the geometry comparison in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d09_prevalence.R"
+	User time (seconds): 3.69
+	System time (seconds): 0.19
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 329028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 89336
+	Voluntary context switches: 27
+	Involuntary context switches: 12
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:14:51 UTC 2026

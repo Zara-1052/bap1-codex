@@ -1,0 +1,43 @@
+Tue Dec 29 00:19:40 UTC 2026
+
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_68nd.py
+41f4d47bb2614b8afeaa43ef0ad01f3d4752ea460baaab4a0d9763fb9fce04fb  verification/external/replay_68nd.py
+quality 1 onments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 283, in arithmetic_op
+    res_values = _na_arithmetic_op(left, right, op)  # type: ignore[arg-type]
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 227, in _na_arithmetic_op
+    result = _masked_arith_op(left, right, op)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/ops/array_ops.py", line 163, in _masked_arith_op
+    result[mask] = op(xrav[mask], yrav[mask])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: unsupported operand type(s) for -: 'str' and 'str'
+ 
+quality_first_report 0  metric              A_slope_T  A_slope_fail  TM_gap_H  TM_gap_T  TM_slope_H  TM_slope_T  TM_slope_fail  mass_share  mean_H  mean_T  palindrome_H
+background                                                                                                                                      
+all                     1.060        -0.835     2.346    -1.250       1.178      -1.111         -2.442      15
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_68nd.py"
+	User time (seconds): 2.78
+	System time (seconds): 0.18
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 191624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62822
+	Voluntary context switches: 57
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 1224
+	File system outputs: 928
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 00:19:43 UTC 2026

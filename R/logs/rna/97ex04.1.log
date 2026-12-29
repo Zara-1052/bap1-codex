@@ -1,0 +1,50 @@
+Tue Dec 29 03:08:33 UTC 2026
+ Rscript 97_explanations/section_97ex04_matched_windows.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         positive_read_screen
+arm       FALSE  TRUE
+  Ac       4295  2742
+  both       46    75
+  KR       2444   694
+  neither 68059  5479
+      site chrom    start       weight   total1    total5   total9  total13
+426.1   66  chr1 13314000 6.115039e-04 12.92885  8.998913 47.94245 34.73000
+517    107  chr1 14757500 1.458486e-04 42.12534 32.205738 45.75996 59.64547
+590    127  chr1 16294000 5.257897e-05 16.53810 11.979016 40.01840 31.19521
+1001   204  chr1 23320500 6.730780e-04 27.10926 23.400543 67.99051 68.82395
+1002   205  chr1 23321000 4.986359e-04 21.71266 10.300752 42.60052 25.17628
+1003   206  chr1 23322000 3.830975e-04 11.04068 14.820728 67.63016 56.85056
+  total1   total5   total9  total13 
+30.29168 29.44350 63.59253 55.00253 
+  population arm P12_control P12_mutant adult_control adult_mutant         P12
+1 additional  Ac    33.21815   33.64330      65.50072     65.08800  0.42515488
+2 additional  KR    33.21614   33.26936      65.38242     60.23646  0.05322556
+3 calibrated  Ac    30.70057   32.35056      64.23943     68.70349  1.64998780
+4 calibrated  KR    30.75398   30.05892      64.15657     55.39955 -0.69505225
+5  read_only  Ac    29.72770   32.68461      64.35730     71.71532  2.95691520
+6  read_only  KR    29.96411   30.15401      63.93258     56.47288  0.18990266
+       adult   ub_log2 low_n high_n
+1 -0.4127228 0.1926261  5877   6192
+2 -5.1459691 0.1836106  2804   2995
+3  4.4640586 0.3087428  5982   6322
+4 -8.7570230 0.2080609  2861   3056
+5  7.3580185 0.7542152  1540   1665
+6 -7.4596942 0.7542152   568    592
+  population assignment site arm       weight carried
+1 calibrated       w11F   17  Ac 3.659852e-05      NA
+2 calibrated       w11F   66  KR 6.115039e-04      NA
+3 calibrated       w11F  204  KR 6.730780e-04      NA
+4 calibrated       w11F  231  Ac 1.332971e-04      NA
+5 calibrated       w11F  245  Ac 1.361568e-04      NA
+6 calibrated       w11F  248  Ac 1.858375e-04      NA
+# A tibble: 4 × 7
+  population arm   T_d_mean T_d_slope EM_d_mean EM_d_slope retained
+  <chr>      <chr>    <dbl>     <dbl>     <dbl>      <dbl>    <dbl>
+1 additional Ac      -0.958    -0.935    -0.844      -1.25    0.638
+2 additional KR      -5.96     -1.38     -5.82       -1.32    0.623
+3 calibrated Ac       4.11     -0.942     4.03       -1.19    0.644
+4 calibrated KR      -9.29     -1.67     -9.20       -1.96    0.642
+Saved the window populations and separate strand comparison in 97_explanations/tables 
+Tue Dec 29 03:08:40 UTC 2026

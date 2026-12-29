@@ -1,0 +1,88 @@
+Sat Dec 26 13:33:38 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 37_nuclear/section_37t1_control_splits.R
+51715cfc05319d7b78006edc03e2461dbc8e55758af8f6be57142e369c599a09  37_nuclear/section_37t1_control_splits.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     stage   mark   arm condition     N
+    <char> <char> <int>    <char> <int>
+ 1:    P12     ac     0      ctrl     2
+ 2:    P12     ac     1      ctrl     2
+ 3:    P12     ac     0       mut     2
+ 4:    P12     ac     1       mut     2
+ 5:  adult     ac     0      ctrl     3
+ 6:  adult     ac     1      ctrl     2
+ 7:  adult     ac     0       mut     3
+ 8:  adult     ac     1       mut     2
+ 9:  adult   atac     0      ctrl     3
+10:  adult   atac     1      ctrl     3
+11:  adult   atac     0       mut     3
+12:  adult   atac     1       mut     3
+13:    P12    me3     0      ctrl     2
+14:    P12    me3     1      ctrl     2
+15:    P12    me3     0       mut     2
+16:    P12    me3     1       mut     2
+17:  adult    me3     0      ctrl     2
+18:  adult    me3     1      ctrl     2
+19:  adult    me3     0       mut     2
+20:  adult    me3     1       mut     2
+21:    P12     ub     0      ctrl     2
+22:    P12     ub     1      ctrl     2
+23:    P12     ub     0       mut     2
+24:    P12     ub     1       mut     2
+25:  adult     ub     0      ctrl     4
+26:  adult     ub     1      ctrl     2
+27:  adult     ub     0       mut     4
+28:  adult     ub     1       mut     2
+     stage   mark   arm condition     N
+                  track nominal_date verified_date   arm verified_arm
+                 <char>       <char>        <char> <int>        <int>
+1: adult_me3_ctrl_all_1   2024-01-03    2024-07-25     0            0
+2: adult_me3_ctrl_all_2   2024-07-25    2024-01-03     0            0
+3:  adult_me3_mut_all_1   2024-01-03    2024-07-25     0            0
+4:  adult_me3_mut_all_2   2024-07-25    2024-01-03     0            0
+The date correction changes 0 arm assignments. Saved 37_nuclear/tables 
+	Command being timed: "Rscript 37_nuclear/section_37t1_control_splits.R"
+	User time (seconds): 0.36
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 77172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24357
+	Voluntary context switches: 23
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 13:33:38 UTC 2026

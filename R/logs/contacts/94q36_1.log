@@ -1,0 +1,104 @@
+Tue Dec 29 01:46:27 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 94_claims/section_94q36_trans_selection.R
+e92109eaafdf99f8f63074da8660f04e36ff13037cd58f471382e14824a1c235  94_claims/section_94q36_trans_selection.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 12 × 8
+   id         policy      calls original dropped added minimum percent_change
+   <chr>      <chr>       <int>    <int>   <int> <int>   <int>          <dbl>
+ 1 P13_ctrl   plus_spline  4472     5238     817    51      10         -14.6 
+ 2 P13_ctrl   q_corr_all   3885     5238    1365    12      11         -25.8 
+ 3 P13_ctrl   q_file       5238     5238       0     0      13           0   
+ 4 P13_mut    plus_spline  3116     3820     745    41      10         -18.4 
+ 5 P13_mut    q_corr_all   2693     3820    1139    12      11         -29.5 
+ 6 P13_mut    q_file       3820     3820       0     0      13           0   
+ 7 adult_ctrl plus_spline   539      492      27    74      10           9.55
+ 8 adult_ctrl q_corr_all    400      492      92     0      12         -18.7 
+ 9 adult_ctrl q_file        492      492       0     0      12           0   
+10 adult_mut  plus_spline   262      229      22    55       9          14.4 
+11 adult_mut  q_corr_all    183      229      48     2      11         -20.1 
+12 adult_mut  q_file        229      229       0     0      12           0   
+     selection n_finite lost gained fraction_weaker
+1          all      484  369    115       0.7623967
+2      control      423  369     54       0.8723404
+3       mutant      179   69    110       0.3854749
+4 control_only      305  300      5       0.9836066
+5  mutant_only       61    0     61       0.0000000
+6         both      118   69     49       0.5847458
+      policy n_ring_pairs n_finite lost gained zero fraction_weaker
+1     q_file         5766     5764 3256   2419   89       0.5648855
+2 q_corr_all         4279     4279 2493   1727   59       0.5826128
+  pooled_min   n weakened strengthened frac_weakened median_log2 log2_sum_OE
+1         15 950      643          307     0.6768421  -0.3439370  -0.3295141
+2         20 381      266          115     0.6981627  -0.4035518  -0.3623423
+  raw_share_ctrl depth_share_ctrl published_n difference_n
+1      0.5824431        0.5209015         484          466
+2      0.5934414        0.5209015         484         -103
+  excess_percentage_points summed_ratio_multiple median_multiple
+1                 8.555459              1.547274        1.927092
+2                 6.423396              1.407091        1.642412
+# A tibble: 3 × 9
+  pooled_min n_ctrl n_mut max_mut min_ctrl log2_contrast separated assignments
+       <int>  <int> <int>   <dbl>    <dbl>         <dbl> <lgl>           <dbl>
+1         10      3     3    7.45     8.52        -0.295 TRUE               20
+2         15      3     3   10.3     12.3         -0.354 TRUE               20
+3         20      3     3   13.3     16.5         -0.411 TRUE               20
+# ℹ 1 more variable: separated_p <dbl>
+  offset_removed scope     pearson   spearman n_gain    n   lab
+1          0.000  span -0.12913316 -0.1848299   1396 4709  TRUE
+2         -0.050  span -0.11318804 -0.1708519   1555 4709 FALSE
+3         -0.152  span -0.08123566 -0.1454601   1885 4709 FALSE
+4         -0.250  span -0.05272794 -0.1276616   2178 4709 FALSE
+5         -0.276  span -0.04566647 -0.1230251   2265 4709 FALSE
+6         -0.350  span -0.02685107 -0.1113611   2492 4709 FALSE
+   factor_removed scope     pearson   spearman n_gain    n frac_gain
+15         -0.300  span -0.03935346 -0.1188871   2346 4709 0.4981949
+16         -0.325  span -0.03299170 -0.1149547   2416 4709 0.5130601
+Saved the archived contact and TAD comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q36_trans_selection.R"
+	User time (seconds): 1.21
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 137700
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 40330
+	Voluntary context switches: 33
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 4032
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:46:28 UTC 2026

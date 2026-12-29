@@ -1,0 +1,48 @@
+Mon Dec 28 21:14:10 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_runs/section_65ga05_read_rules.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning messages:
+1: package ‘Rsamtools’ was built under R version 4.4.3 
+2: package ‘GenomicAlignments’ was built under R version 4.4.3 
+3: package ‘matrixStats’ was built under R version 4.4.3 
+4: package ‘dplyr’ was built under R version 4.4.3 
+  seed table  column   label seqnames    start      end source_row exported
+1    7   aug S48mut1 aug_S48    chr14 29967948 29968770      10218        7
+  eligible
+1    36260
+ pairs_proper  names_mapped  reads_mapped   both_mapped both_same_chr 
+            7             7            14             7             7 
+     mapq_ge1      fragment 
+            7             7 
+aug_calibration 400 sampled intervals, 1 candidate files
+aug_S48 400 sampled intervals, 1 candidate files
+age_S48 300 sampled intervals, 1 candidate files
+map_ctrl6 150 sampled intervals, 6 candidate files
+map_mut6 150 sampled intervals, 6 candidate files
+aug calib S50 300 sampled intervals, 1 candidate files
+aug S48 300 sampled intervals, 1 candidate files
+age calib S50 300 sampled intervals, 1 candidate files
+age S48 300 sampled intervals, 1 candidate files
+# A tibble: 8 × 11
+   seed label         column   bam                                 rule        
+  <int> <chr>         <chr>    <chr>                               <chr>       
+1    11 age S48       P90_mut1 250724_index_42_Bap1_Math1_P90_mut1 both_mapped 
+2    11 age S48       P90_mut1 250724_index_42_Bap1_Math1_P90_mut1 pairs_proper
+3    11 age calib S50 P90_mut2 250724_index_44_Bap1_Math1_P90_mut2 both_mapped 
+4    11 age calib S50 P90_mut2 250724_index_44_Bap1_Math1_P90_mut2 pairs_proper
+5    11 aug S48       S48mut1  250724_index_42_Bap1_Math1_P90_mut1 both_mapped 
+6    11 aug S48       S48mut1  250724_index_42_Bap1_Math1_P90_mut1 pairs_proper
+7    11 aug calib S50 S50mut2  250724_index_44_Bap1_Math1_P90_mut2 both_mapped 
+8    11 aug calib S50 S50mut2  250724_index_44_Bap1_Math1_P90_mut2 pairs_proper
+      n exact within1 median_difference ratio sd_log2
+  <int> <dbl>   <dbl>             <dbl> <dbl>   <dbl>
+1   300 0.99    0.993                 0 1.00   0.0175
+2   300 0.847   0.893                 0 0.932  0.419 
+3   300 0.977   0.987                 0 1.01   0.0921
+4   300 0.977   0.987                 0 1.01   0.0921
+5   300 0.947   0.97                  0 1.01   0.0845
+6   300 0.57    0.683                 0 0.946  0.179 
+7   300 0.96    0.983                 0 1.01   0.0880
+8   300 0.96    0.983                 0 1.01   0.0880
+Saved 4100 read-rule comparisons in 65_gst_runs/tables 
+Mon Dec 28 21:14:23 UTC 2026

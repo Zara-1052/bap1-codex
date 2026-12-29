@@ -1,0 +1,122 @@
+Sat Dec 26 14:58:45 UTC 2026
+Rscript 47_progression/section_47p_other_study.R
+5ca3c7dec560a5b52ed0fddb3b9157b6276adb5ea8313cadbf2d2179ce953ef6  47_progression/section_47p_other_study.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                              sample_id stage condition    sex batch     high
+evoC-Bap1-ctrl-F       evoC-Bap1-ctrl-F adult   control female     1 17.00097
+evoC-Bap1-ctrl-F-B2 evoC-Bap1-ctrl-F-B2 adult   control female     2 16.66626
+evoC-Bap1-ctrl-M       evoC-Bap1-ctrl-M adult   control   male     1 16.84280
+evoC-Bap1-ctrl-M-B2 evoC-Bap1-ctrl-M-B2 adult   control   male     2 16.43978
+evoC-Bap1-mut-F         evoC-Bap1-mut-F adult    mutant female     1 15.80523
+evoC-Bap1-mut-F-B2   evoC-Bap1-mut-F-B2 adult    mutant female     2 15.81347
+evoC-Bap1-mut-M         evoC-Bap1-mut-M adult    mutant   male     1 15.88203
+evoC-Bap1-mut-M-B2   evoC-Bap1-mut-M-B2 adult    mutant   male     2 15.85963
+                         low    delta
+evoC-Bap1-ctrl-F    11.13287 5.868101
+evoC-Bap1-ctrl-F-B2 10.88541 5.780847
+evoC-Bap1-ctrl-M    11.04332 5.799485
+evoC-Bap1-ctrl-M-B2 10.77915 5.660626
+evoC-Bap1-mut-F     11.69498 4.110241
+evoC-Bap1-mut-F-B2  11.69045 4.123017
+evoC-Bap1-mut-M     11.77105 4.110973
+evoC-Bap1-mut-M-B2  11.71634 4.143285
+      delta         se        lo        hi     ctrl      mut df paired_min
+1 -1.655386 0.04395861 -1.777434 -1.533337 5.777265 4.121879  4   -1.75786
+  paired_max
+1  -1.517341
+    age       side      delta         se         lo           hi       ctrl
+1   P12        low  0.6376473 0.09650523  0.3895727  0.885721853  6.0031035
+2   P12       high  0.5299951 0.10013397  0.2725926  0.787397709  6.1625414
+3   P12 difference -0.1076521 0.04069725 -0.2122677 -0.003036503  0.1594379
+4 adult        low  0.7580199 0.06834148  0.5682735  0.947766272 10.9601884
+5 adult       high -0.8973658 0.11127507 -1.2063149 -0.588416706 16.7374531
+6 adult difference -1.6553857 0.04395861 -1.7774344 -1.533337041  5.7772647
+          mut df paired_min  paired_max
+1  6.64075078  5  0.3928371  0.73460065
+2  6.69253655  5  0.2364376  0.68898147
+3  0.05178577  5 -0.1563995 -0.02992626
+4 11.71820832  4  0.5621127  0.93719191
+5 15.84008732  4 -1.1957474 -0.58014904
+6  4.12187900  4 -1.7578601 -1.51734095
+   reference group   n released_high_M released_high_H common_high_M
+1        P20  high 244             125              10           152
+2        P20   low 245               0             185             1
+3        P21  high 244             108              23           142
+4        P21   low 245               5             134            12
+5   P21ratio  high 244             103              30           133
+6   P21ratio   low 245               6             131            17
+7    P7ratio  high 244              73              51            96
+8    P7ratio   low 245              17             123            28
+9   P21input  high 244              54              67            81
+10  P21input   low 245              40              86            51
+11  P20inner  high 244             117              13           140
+12  P20inner   low 245               0             168             3
+13  P21inner  high 244              82              45           106
+14  P21inner   low 245              13             107            34
+15    P20tss  high 244             118              16           145
+16    P20tss   low 245               4             162             8
+17 P20around  high 244              67              37            90
+18 P20around   low 245              18             139            25
+19 P21minus7  high 244              64              71            86
+20 P21minus7   low 245              32              86            50
+   common_high_H
+1             18
+2            224
+3             40
+4            186
+5             47
+6            184
+7             74
+8            176
+9            105
+10           136
+11            26
+12           212
+13            69
+14           153
+15            24
+16           211
+17            62
+18           174
+19           104
+20           123
+   reference metric high_n low_n      delta          lo         hi
+1        P20     mc    244   245  2.5066809  1.99397020  3.0193916
+2        P20    hmc    244   245 -2.2149531 -2.46379276 -1.9661134
+3        P20  total    244   245  0.2917278 -0.07646275  0.6599184
+4        P20  share    243   245 -3.0917814 -3.53345686 -2.6501060
+5   P21ratio     mc    244   245  2.1150115  1.81426269  2.4157602
+6   P21ratio    hmc    244   245 -1.6553857 -1.77743439 -1.5333370
+7   P21ratio  total    244   245  0.4596257  0.24307133  0.6761801
+8   P21ratio  share    243   245 -2.4753992 -2.75086885 -2.1999296
+9   P21input     mc    244   245  0.3232678  0.20610265  0.4404329
+10  P21input    hmc    244   245 -0.1907930 -0.28078222 -0.1008039
+11  P21input  total    244   245  0.1324747  0.01111736  0.2538321
+12  P21input  share    243   245 -0.2490675 -0.36715828 -0.1309768
+All memberships, counts, pool means and fitted intervals in 47_progression/tables 
+	Command being timed: "Rscript 47_progression/section_47p_other_study.R"
+	User time (seconds): 4.09
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 188724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 53105
+	Voluntary context switches: 28
+	Involuntary context switches: 14
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 14:58:49 UTC 2026

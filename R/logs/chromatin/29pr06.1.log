@@ -1,0 +1,31 @@
+Tue Dec 29 01:11:45 UTC 2026
+Rscript 29_protocol/section_29pr06_nested_stages.R
+         parent            step sequence                          label
+         <char>          <char>    <int>                         <char>
+1: adult_driver        fragment        1        adult_complete_fragment
+2: adult_driver       fit_adult        4       adult_complete_fit_adult
+3: adult_driver fit_interaction        6 adult_complete_fit_interaction
+4: adult_driver     sideeffects       11     adult_complete_sideeffects
+5: adult_driver           paper       20           adult_complete_paper
+                        requested
+                           <char>
+1:        fragment_quant.py adult
+2:       precision_models.R adult
+3: precision_models.R interaction
+4:          side_inference.py raw
+5:        paper_examples.py adult
+                  parent intended completed failed interrupted unrun subsequent
+                  <char>    <int>     <int>  <int>       <int> <int>      <int>
+ 1:         adult_driver       20        20      0           0     0          0
+ 2:            ac_driver        9         9      0           0     0          0
+ 3:            k4_driver        4         4      0           0     0          0
+ 4: normal_marker_stages        7         7      0           0     0          0
+ 5:           me1_driver       10         0      0           1     9         10
+ 6:    me1_second_driver       10        10      0           0     0          0
+ 7:             reserved       13        12      1           0     0          1
+ 8:               pooled       11        11      0           0     0          0
+ 9:         pif_reserved        7         7      0           0     0          0
+10:         checks_locus        9         8      1           0     0          1
+100 stage records saved in 29_protocol/tables 
+Tue Dec 29 01:11:45 UTC 2026
+status=0

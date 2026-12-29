@@ -1,0 +1,187 @@
+Sun Dec 27 12:22:06 UTC 2026
+Rscript 29_raw/section_29r13_me3_count_changes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+                   (Intercept) date2024-12-06 conditionmut
+H3K27me3EarlyCtrl1           1              0            0
+H3K27me3EarlyMut1            1              0            1
+H3K27me3EarlyCtrl2           1              0            0
+H3K27me3EarlyMut2            1              0            1
+H3K27me3EarlyCtrl3           1              1            0
+H3K27me3EarlyMut3            1              1            1
+H3K27me3EarlyCtrl4           1              1            0
+H3K27me3EarlyMut4            1              1            1
+attr(,"assign")
+[1] 0 1 2
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$condition
+[1] "contr.treatment"
+
+     H3K27me3EarlyCtrl1 H3K27me3EarlyMut1 H3K27me3EarlyCtrl2 H3K27me3EarlyMut2
+ub_0                 84               140                103               107
+ub_1                 20                16                 23                 6
+ub_2                 20                13                 17                 6
+ub_3                 18                13                  8                 5
+     H3K27me3EarlyCtrl3 H3K27me3EarlyMut3 H3K27me3EarlyCtrl4 H3K27me3EarlyMut4
+ub_0                130               124                113               100
+ub_1                  8                27                  8                18
+ub_2                  7                26                  3                 9
+ub_3                 17                 9                  1                 8
+                 key collection_date condition    map30
+1 H3K27me3EarlyCtrl1      2023-08-15      ctrl 12501322
+2  H3K27me3EarlyMut1      2023-08-15       mut 12206013
+3 H3K27me3EarlyCtrl2      2023-08-15      ctrl 15109839
+4  H3K27me3EarlyMut2      2023-08-15       mut  6887051
+5 H3K27me3EarlyCtrl3      2024-12-06      ctrl 12235540
+6  H3K27me3EarlyMut3      2024-12-06       mut 10084317
+7 H3K27me3EarlyCtrl4      2024-12-06      ctrl 10032172
+8  H3K27me3EarlyMut4      2024-12-06       mut  7098107
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30     active  depth   date pooled  9132    9132  1555   135
+   gain2 loss2
+   <int> <int>
+1:    89     1
+    stage   mode population  scale    model filter     n n_total  gain  loss
+   <char> <char>     <char> <char>   <char> <char> <int>   <int> <int> <int>
+1:  early  map30     active  depth unpaired pooled  9132    9132  1284    57
+   gain2 loss2
+   <int> <int>
+1:    61     0
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30     active  depth   pair pooled  9132    9132  1594   149
+   gain2 loss2
+   <int> <int>
+1:    98     1
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30     active  depth   date strict  8449    9132  1550   136
+   gain2 loss2
+   <int> <int>
+1:    89     1
+    stage   mode population  scale  model   filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char>   <char> <int>   <int> <int> <int>
+1:  early  map30     active  depth   date positive  9132    9132  1555   135
+   gain2 loss2
+   <int> <int>
+1:    89     1
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30     active    tmm   date pooled  9132    9132   803   103
+   gain2 loss2
+   <int> <int>
+1:    27     0
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30     active historical   date pooled  9132    9132  2220    97
+   gain2 loss2
+   <int> <int>
+1:   152     1
+    stage   mode population               scale  model filter     n n_total
+   <char> <char>     <char>              <char> <char> <char> <int>   <int>
+1:  early  map30     active historical_disjoint   date pooled  9132    9132
+    gain  loss gain2 loss2
+   <int> <int> <int> <int>
+1:  2184    98   150     1
+    stage   mode population  scale    model filter     n n_total  gain  loss
+   <char> <char>     <char> <char>   <char> <char> <int>   <int> <int> <int>
+1:  early  map30     active  depth date_sex pooled  9132    9132  1691   136
+   gain2 loss2
+   <int> <int>
+1:    99     0
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30   historic  depth   date pooled 17701   17747  1611   121
+   gain2 loss2
+   <int> <int>
+1:    85     2
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30   historic    tmm   date pooled 17701   17747   788   103
+   gain2 loss2
+   <int> <int>
+1:    23     0
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  early  map30   historic historical   date pooled 17701   17747  2351    86
+   gain2 loss2
+   <int> <int>
+1:   130     2
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early unique     active  depth   date pooled  9131    9132  1603   142
+   gain2 loss2
+   <int> <int>
+1:    91     0
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early unique     active    tmm   date pooled  9131    9132   899   103
+   gain2 loss2
+   <int> <int>
+1:    28     0
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  early unique     active historical   date pooled  9131    9132  2264    94
+   gain2 loss2
+   <int> <int>
+1:   164     0
+    stage   mode population               scale  model filter     n n_total
+   <char> <char>     <char>              <char> <char> <char> <int>   <int>
+1:  early unique     active historical_disjoint   date pooled  9131    9132
+    gain  loss gain2 loss2
+   <int> <int> <int> <int>
+1:  2246    95   161     0
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early unique   historic  depth   date pooled 17673   17747  1638   132
+   gain2 loss2
+   <int> <int>
+1:    80     2
+    stage   mode population  scale  model filter     n n_total  gain  loss
+   <char> <char>     <char> <char> <char> <char> <int>   <int> <int> <int>
+1:  early unique   historic    tmm   date pooled 17673   17747   917   108
+   gain2 loss2
+   <int> <int>
+1:    31     0
+    stage   mode population      scale  model filter     n n_total  gain  loss
+   <char> <char>     <char>     <char> <char> <char> <int>   <int> <int> <int>
+1:  early unique   historic historical   date pooled 17673   17747  2464    89
+   gain2 loss2
+   <int> <int>
+1:   135     2
+   landmark     logFC         FDR p_twofold fdr_twofold
+     <char>     <num>       <num>     <num>       <num>
+1:     ub_0 0.6097616 0.005497642 0.9855138           1
+2:     ub_1 0.6371154 0.279608263 0.8193874           1
+3:     ub_2 0.6669107 0.313879081 0.7746934           1
+Saved 19 models and 224151 tested rows for raw_early_change 
+Saved age-specific comparisons under 29_raw/tables/precision 
+Sun Dec 27 12:22:41 UTC 2026
+status=0

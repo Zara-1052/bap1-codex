@@ -1,0 +1,87 @@
+Mon Dec 28 21:34:40 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_runs/section_65gb03_restricted_tests.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 10
+  feb_call tested_in_aug     n median_Conc median_Conc_ctrl median_Conc_mut
+  <chr>    <lgl>         <int>       <dbl>            <dbl>           <dbl>
+1 down     FALSE           406        2.87             3.42            1.98
+2 down     TRUE            789        4.18             4.71            3.35
+3 up       FALSE          2665        3.01             1.82            3.62
+4 up       TRUE           4906        4.05             2.71            4.71
+  median_abs_Fold median_FDR pct_promoter pct_distal
+            <dbl>      <dbl>        <dbl>      <dbl>
+1           0.986   0.0225           7.14       24.4
+2           0.985   0.0137           8.37       17.1
+3           1.35    0.00395          2.06       56.9
+4           1.63    0.000149         2.36       48.8
+# A tibble: 2 × 9
+  in_aug      n  mean    sd   min   q25 median   q75   max
+  <lgl>   <int> <dbl> <dbl> <dbl> <dbl>  <dbl> <dbl> <dbl>
+1 FALSE  162977  2.40 0.472     0  2.13   2.41  2.69  6.86
+2 TRUE    36538  3.53 0.953     0  2.88   3.39  4.07  9.05
+       f     a feb_id aug_id bp feb_call aug_call    feb_FDR     feb_Fold
+1   6216  2217   6308   2246  1        1        1 0.01154133  0.988638756
+2  13345   519  13519    525  1        0        1 0.17755590  0.417459714
+3 107466 18251 108588  18406  1        0        0 0.92986220  0.024217363
+4 139238 32674 140681  33027  1        0        0 0.97912887 -0.007679789
+   feb_dconc feb_start aug_start chrom
+1  1.2483754 124398935 124398000  chr2
+2  0.9730509  83751116  83748621  chr7
+3  0.1302497 124942749 124943149  chr5
+4 -0.1004071   4811564   4811964  chr7
+# A tibble: 6 × 18
+  test    sign inside   feb feb_outside feb_inside fraction_outside   aug
+  <chr>  <dbl>  <int> <int>       <int>      <int>            <dbl> <int>
+1 closed     1  36538  7571        2665       4906            0.352  6418
+2 closed    -1  36538  1195         406        789            0.340  1757
+3 direct     1  36534  7571        2666       4905            0.352  6418
+4 direct    -1  36534  1195         406        789            0.340  1757
+5 padded     1  36538  7571        2665       4906            0.352  6418
+6 padded    -1  36538  1195         406        789            0.340  1757
+  aug_untested aug_same aug_opposite aug_tested_without_same aug_no_same
+         <int>    <int>        <int>                   <int>       <int>
+1           10     4803            0                    1605        1615
+2            3      726            0                    1028        1031
+3           10     4803            0                    1605        1615
+4            3      726            0                    1028        1031
+5           10     4803            0                    1605        1615
+6            3      726            0                    1028        1031
+  fraction_no_same shared_pairs opposite_pairs up_down_inside up_down_outside
+             <dbl>        <int>          <int>          <dbl>           <dbl>
+1            0.252         5535              0           6.22            6.56
+2            0.587         5535              0           6.22            6.56
+3            0.252         5534              0           6.22            6.57
+4            0.587         5534              0           6.22            6.57
+5            0.252         5535              0           6.22            6.56
+6            0.587         5535              0           6.22            6.56
+# A tibble: 9 × 8
+  mapping aug_region_state n_feb n_regions with_feb_call_original_BH
+  <chr>   <chr>            <int>     <int>                     <int>
+1 first   Aug down         36538      1754                       726
+2 first   Aug not called   36538     28214                       161
+3 first   Aug up           36538      6407                      4802
+4 all     Aug down         36538      1754                       726
+5 all     Aug not called   36538     28214                       161
+6 all     Aug up           36538      6408                      4803
+7 direct  Aug down         36534      1754                       726
+8 direct  Aug not called   36534     28214                       161
+9 direct  Aug up           36534      6408                      4803
+  with_feb_call_BH_within_Aug_windows  same same_restricted
+                                <int> <int>           <int>
+1                                1074   726            1074
+2                                 511     0               0
+3                                5402  4802            5402
+4                                1074   726            1074
+5                                 511     0               0
+6                                5403  4803            5403
+7                                1074   726            1074
+8                                 511     0               0
+9                                5403  4803            5403
+     f    a feb_id aug_id  bp feb_call aug_call    feb_FDR feb_Fold feb_dconc
+1 7720 7331   7823   7398 336        1        1 0.02960608 0.749005  1.024262
+  feb_start aug_start restricted_q restricted_call
+1  29477033  29476530    0.0102212               1
+Saved both region mappings and the per-hypothesis decisions in 65_gst_runs/tables 
+Mon Dec 28 21:34:47 UTC 2026

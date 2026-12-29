@@ -1,0 +1,69 @@
+Sun Dec 27 15:51:28 UTC 2026
+Rscript 85_region_review/section_85r06_genomic_scale.R
+0751d67f4a688eca2ebdea3c39b3cb12d1869d7ce6c130b017a6a1ae5290cc5c  85_region_review/section_85r06_genomic_scale.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       
+        FALSE  TRUE
+  FALSE  1694     0
+  TRUE    449 84410
+  chrom   start     adult_T     parent     deviation
+1  chr1 3025000  0.01665707 0.01671522 -0.0000581507
+2  chr1 3050000 -0.02281828 0.01671522 -0.0395334977
+3  chr1 3075000  1.55010156 0.01671522  1.5333863349
+4  chr1 3125000 -0.25808221 0.01671522 -0.2747974334
+5  chr1 3150000  0.21312427 0.01671522  0.1964090532
+6  chr1 3175000 -0.33498641 0.01671522 -0.3517016279
+        unit    predictor     outcome     n         rho   reference
+1       25kb adult_ub_raw     adult_T 86553  0.41287184  0.41287184
+2       25kb adult_ub_raw adult_share 86553 -0.03681103 -0.03681103
+3 within_1Mb adult_ub_raw     adult_T 84410  0.42444162  0.42444162
+4 within_1Mb adult_ub_raw adult_share 84410  0.02493036  0.02493036
+5        1Mb       ub_map     adult_T  2270  0.57004992  0.57004992
+6        1Mb       ub_map adult_share  2270 -0.10199944 -0.10199944
+7        1Mb adult_ub_raw     adult_T  2270  0.53896516  0.53896516
+8        1Mb adult_ub_raw adult_share  2270 -0.23103919 -0.23103919
+# A tibble: 5 × 6
+  fifth field   n_units     avg negative positive
+  <dbl> <chr>     <int>   <dbl>    <int>    <int>
+1     1 adult_T     454 -0.385       393       61
+2     2 adult_T     454 -0.273       348      106
+3     3 adult_T     454 -0.113       290      164
+4     4 adult_T     454  0.0678      229      225
+5     5 adult_T     454  0.625        68      386
+  chrom     start       end
+1 chr19  37425000  37450000
+2  chr1 167675000 167700000
+3  chr4  99650000  99675000
+         field   n        mean  genome_lo   genome_hi positive
+1      adult_T 427  0.09211261 -0.3530968  0.53732199      194
+2  adult_share 427  1.48053956  1.1581860  1.80289312      372
+3      adult_M 427 -0.82671819 -1.0305785 -0.62285784       88
+4      adult_H 427  0.91438968  0.5818372  1.24694219      329
+5 all_CAC_diff 427 -0.40559638 -0.7570065 -0.05418627      141
+430 strong bins, 427 retained, 2270 megabases saved in 85_region_review/tables 
+	Command being timed: "Rscript 85_region_review/section_85r06_genomic_scale.R"
+	User time (seconds): 11.96
+	System time (seconds): 1.19
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1386580
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 583547
+	Voluntary context switches: 1925
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 952
+	File system outputs: 2680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:51:42 UTC 2026

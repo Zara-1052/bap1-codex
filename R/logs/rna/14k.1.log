@@ -1,0 +1,47 @@
+Sat Dec 26 10:43:49 UTC 2026
+Rscript 14_perturbations/section_14k_mapping_consequences.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+  panel                 tx    name source_row original_gid       verified_gid
+1  etv1 ENSMUST00000212526 Gm26953        112         <NA> ENSMUSG00000097986
+  archived_flag refreshed_flag
+1         FALSE           TRUE
+parent_flag_audit 3166 rows
+     version     panel           status n
+1  parent_id      brd4            added 1
+2  parent_id      brd4 new multiplicity 2
+3  parent_id      brd4          removed 1
+4  parent_id brd4_loss            added 2
+5  parent_id brd4_loss          removed 2
+6  parent_id      etv1            added 1
+7  parent_id      etv1 new multiplicity 5
+8     strict      brd4          removed 2
+9     strict brd4_loss          removed 2
+10    strict etv1_gain          removed 1
+11  verified      brd4 new multiplicity 2
+12  verified      brd4          removed 1
+13  verified brd4_loss            added 1
+14  verified brd4_loss          removed 2
+15  verified      etv1            added 1
+16  verified      etv1 new multiplicity 5
+membership_changes 31 rows
+gene_coefficients 216 rows
+library_coefficients 324 rows
+state_coefficients 189 rows
+state_gene_coefficients 468 rows
+# A tibble: 12 × 6
+   analysis      version   models max_abs_change sign_changes interval_changes
+   <chr>         <chr>      <int>          <dbl>        <int>            <int>
+ 1 gene          parent_id     72        0.0138             0                0
+ 2 gene          strict        72        0.0200             0                0
+ 3 gene          verified      72        0.0197             0                0
+ 4 signature     parent_id    108        0.00776            0                0
+ 5 signature     strict       108        0.0131             0                0
+ 6 signature     verified     108        0.0103             0                0
+ 7 state_gene    parent_id    156        0.0358             0                2
+ 8 state_gene    strict       156        0.00233            0                0
+ 9 state_gene    verified     156        0.0496             0                2
+10 state_matched parent_id     63        0.0202             0                0
+11 state_matched strict        63        0                  0                0
+12 state_matched verified      63        0.0276             0                0
+consequences 12 rows
+Sat Dec 26 10:43:50 UTC 2026

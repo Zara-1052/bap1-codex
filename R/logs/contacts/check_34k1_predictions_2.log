@@ -1,0 +1,84 @@
+Sun Dec 27 09:11:02 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_34k1_predictions.R
+b90d24ce306f438e9f76abc9338d4686f932dd23e9721f0f5d7b2e6df7bde84d  verification/contacts/check_34k1_predictions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Read-only source SHA256
+axes.py 5bfc1f36d2e722bb54e30a33664943da7ca565aa2752cb917f767d814177cc9e 
+prediction.py e746b6be3678eb9c70d78962749d218924920a856efa0a68796326a1ad1d1396 
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+all checked 6321384 predictions, 57000 draw counts
+100CG checked 5678928 predictions, 57000 draw counts
+marked_AB checked 98352 predictions, 57000 draw counts
+no_ub checked 4555944 predictions, 57000 draw counts
+non_genic checked 2935944 predictions, 57000 draw counts
+no_CGI checked 5473872 predictions, 57000 draw counts
+no_open checked 3693240 predictions, 57000 draw counts
+near checked 2095254 predictions, 57000 draw counts
+far checked 4717224 predictions, 57000 draw counts
+distal checked 3133458 predictions, 57000 draw counts
+    model     n max_difference unresolved
+   <char> <int>          <num>      <int>
+1:      U  1277   3.330669e-16          0
+2:      P 35818   1.776357e-15          0
+3:      K  1075   3.330669e-16          0
+                 stage fields      largest failures
+                <char>  <int>        <num>    <int>
+  1: all summed errors      9 1.818989e-12        0
+  2:             all U      6 0.000000e+00        0
+  3:             all P      6 0.000000e+00        0
+  4:             all K      6 0.000000e+00        0
+  5:            all UP      6 0.000000e+00        0
+ ---                                               
+186:   distal adjust_K      5 0.000000e+00        0
+187:  distal adjust_UP      5 0.000000e+00        0
+188:  distal adjust_UK      5 0.000000e+00        0
+189:  distal adjust_PK      5 0.000000e+00        0
+190: distal adjust_UPK      5 0.000000e+00        0
+All checked fields met the specified criteria. See verification/contacts/34k1_predictions.tsv
+	Command being timed: "Rscript verification/contacts/check_34k1_predictions.R"
+	User time (seconds): 63.40
+	System time (seconds): 2.26
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:05.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2207400
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 707686
+	Voluntary context switches: 2269
+	Involuntary context switches: 110
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 1488
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:12:08 UTC 2026

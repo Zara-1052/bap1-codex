@@ -1,0 +1,59 @@
+Mon Dec 28 23:29:17 UTC 2026
+ Rscript 65_gst_genes/section_65gg14_baseline_batches.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom   start     end    name    hmc_delta
+1  chr1 4807787 4848409  Lypla1 -0.030000626
+2  chr1 4807891 4886769 Gm37988 -0.031265321
+3  chr1 4857813 4897908   Tcea1 -0.038333574
+4  chr1 5070017 5162528 Atp6v1h -0.019464625
+5  chr1 5588465 5606130   Oprk1 -0.003351693
+6  chr1 6206196 6276647  Rb1cc1 -0.033432750
+   male female  first
+1 0.125  0.127 0.1260
+2 0.135  0.140 0.1375
+3 0.168  0.178 0.1730
+4 0.117  0.133 0.1250
+5 0.025  0.025 0.0250
+6 0.208  0.192 0.2000
+11 excluded by symbol ambiguity or absence
+      gene_name compartment  shift mean_ctrl_pc1   difference      mc_diff
+1 4933434E20Rik           A Stable     1.5750000 -0.111333333  0.030385143
+2      Arhgap26           A Stable     1.6816667 -0.098333333  0.084643090
+3         Dpep2           A Stable     1.6083333 -0.001333333 -0.017057399
+4       Fam220a           A Stable     1.4250000 -0.015333333  0.038217171
+5       Jakmip1           A Stable     1.0553333  0.212000000 -0.018477707
+6           Nnt           A Stable     0.6576667 -0.145000000 -0.002351724
+      hmc_diff   total_diff mc_ctrl_level mc_mut_level hmc_ctrl_level
+1 -0.026547945  0.003837198     0.5968419    0.6272271     0.14079722
+2 -0.066539739  0.018103352     0.6325029    0.7171460     0.25682516
+3  0.019425119  0.002367720     0.6700164    0.6529590     0.12111846
+4 -0.027549730  0.010667441     0.5609304    0.5991476     0.21698988
+5  0.006840590 -0.011637117     0.6978307    0.6793530     0.15365915
+6 -0.002717457 -0.005069181     0.8110296    0.8086779     0.06968621
+  hmc_mut_level mc_sig hmc_sig
+1    0.11424928   TRUE    TRUE
+2    0.19028542   TRUE    TRUE
+3    0.14054358   TRUE    TRUE
+4    0.18944015   TRUE    TRUE
+5    0.16049974   TRUE    TRUE
+6    0.06696875  FALSE   FALSE
+    predictor      outcome     n        rho autosome_rho chr_omit_low
+1 ctrl_hmc_b1 delta_hmc_b2 16078 -0.5372026   -0.5421375   -0.5600162
+  chr_omit_high
+1    -0.5242588
+         predictor               outcome     n        rho autosome_rho
+1      ctrl_hmc_b1          delta_hmc_b1 16078 -0.5952744   -0.5981858
+2      ctrl_hmc_b1          delta_hmc_b2 16078 -0.5372026   -0.5421375
+3      ctrl_hmc_b2          delta_hmc_b1 16078 -0.5670956   -0.5708033
+4      ctrl_hmc_b2          delta_hmc_b2 16078 -0.5536279   -0.5576144
+5 legacy_ctrl_mean legacy_mut_minus_ctrl 16083 -0.5888746   -0.5914378
+  chr_omit_low chr_omit_high
+1   -0.6156372    -0.5807344
+2   -0.5600162    -0.5242588
+3   -0.5899828    -0.5516238
+4   -0.5748790    -0.5403499
+5   -0.6086547    -0.5742209
+Saved 16083 matched gene records and five baseline tests in 65_gst_genes/tables 
+Mon Dec 28 23:29:22 UTC 2026

@@ -1,0 +1,57 @@
+Sat Dec 26 12:35:41 UTC 2026
+Rscript 46_ring_dna/section_46j_chromatin.R
+08fa5965b6cbff133bf16c28fa30a8399f9c8d980c2e81a6c8d7857955aff40a  46_ring_dna/section_46j_chromatin.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       sample   gt    collection   proper      q30   unique
+1 Ring1Bctrl1 ctrl       primary 20543730 19475576 11148149
+2 Ring1Bctrl2 ctrl       primary 19814255 18969230  6318009
+3 Ring1Bctrl3 ctrl       primary 24526371 23113351  4141128
+4  Ring1Bmut1  mut       primary 22663832 21588787  4772270
+5  Ring1Bmut2  mut       primary 15006148 14302012  3930232
+6  Ring1Bmut3  mut       primary 11321095 10414519  4243275
+7 Ring1Bctrl4 ctrl earlier_batch  6587891  6046788  2737662
+8  Ring1Bmut4  mut earlier_batch  7369465  6715940  2612373
+                 sample unique        cpm
+Ring1Bctrl1 Ring1Bctrl1    123  11.033222
+Ring1Bctrl2 Ring1Bctrl2     75  11.870828
+Ring1Bctrl3 Ring1Bctrl3     46  11.108085
+Ring1Bmut1   Ring1Bmut1    822 172.245074
+Ring1Bmut2   Ring1Bmut2    735 187.011861
+Ring1Bmut3   Ring1Bmut3    397  93.559809
+Ring1Bctrl4 Ring1Bctrl4      6   2.191651
+Ring1Bmut4   Ring1Bmut4    162  62.012584
+# A tibble: 4 × 11
+  panel direction method window role              n     m     c   mean higher
+  <chr> <chr>     <chr>  <chr>  <chr>         <int> <dbl> <dbl>  <dbl>  <int>
+1 ring  gain      unique near   primary         756 13.3   5.21  1.24     756
+2 ub    gain      unique near   primary       15567  3.69  3.57  0.112   8496
+3 ring  gain      unique near   earlier_batch   756  4.66  2.55  0.532    533
+4 ub    gain      unique near   earlier_batch 15567  1.66  1.99 -0.131   7534
+# ℹ 1 more variable: strictly_higher <int>
+55531 summits measured under 258 definitions in 46_ring_dna/tables 
+	Command being timed: "Rscript 46_ring_dna/section_46j_chromatin.R"
+	User time (seconds): 12.19
+	System time (seconds): 0.58
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 591152
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 165570
+	Voluntary context switches: 75
+	Involuntary context switches: 22
+	Swaps: 0
+	File system inputs: 268400
+	File system outputs: 185824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 12:35:54 UTC 2026

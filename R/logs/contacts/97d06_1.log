@@ -1,0 +1,86 @@
+Tue Dec 29 03:11:22 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_contact_discussion/section_97d06_nearby_loops.R
+0804c5ed1cfe397ae949da92d92e33b2f63e029cbdccdda588533ed7d0f31947  97_contact_discussion/section_97d06_nearby_loops.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      loop_id  chrom    start1    start2   near   gain
+       <char> <char>     <int>     <int> <lgcl> <lgcl>
+1:  loop_2354  chr11  33730000  33845000   TRUE   TRUE
+2:  loop_4540  chr13  72635000  72735000   TRUE   TRUE
+3:  loop_5777  chr15  73830000  73995000   TRUE   TRUE
+4: loop_22663   chr4 111490000 111620000   TRUE   TRUE
+5: loop_23537   chr6  51170000  52000000   TRUE  FALSE
+6: loop_26933  chr11  33725000  33825000   TRUE   TRUE
+7: loop_32628   chr2 159050000 159275000   TRUE   TRUE
+8: loop_32883   chr3  30500000  66950000  FALSE  FALSE
+9: loop_34222   chr4 111475000 111625000   TRUE   TRUE
+   version eligible stronger both_top both_stronger short_gains both_given_gain
+    <char>    <int>    <int>    <int>         <int>       <int>           <num>
+1:     lab      463      231        9             7           7      0.03030303
+2:     bed      463      231        9             7           7      0.03030303
+   gain_given_both
+             <num>
+1:       0.7777778
+2:       0.7777778
+   version pairs native
+    <char> <int>  <int>
+1:     lab   437    478
+2:     bed   439    480
+   version  chrom  left right native_loops       ids
+    <char> <char> <int> <int>        <int>    <char>
+1:     bed  chr14  4178  4192            1 loop_7296
+2:     bed   chr1  5356  5361            1 loop_9281
+   version     metric pairs delta_log2       pct     pct_lo   pct_hi
+    <char>     <char> <int>      <num>     <num>      <num>    <num>
+1:     lab enrichment   437 0.20765110 15.480647  9.0233395 22.32041
+2:     lab    margins   437 0.13690461  9.954345  7.8585229 12.09089
+3:     lab preference   437 0.07074648  5.025997 -0.2540502 10.58554
+4:     bed enrichment   439 0.20696843 15.426016  9.0196101 22.20889
+5:     bed    margins   439 0.13616834  9.898244  7.7928060 12.04481
+6:     bed preference   439 0.07080010  5.029900 -0.2629924 10.60368
+Saved the two denominators and both sets of nominated short pairs in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d06_nearby_loops.R"
+	User time (seconds): 0.55
+	System time (seconds): 0.03
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 81548
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 26308
+	Voluntary context switches: 33
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 880
+	File system outputs: 5056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:11:22 UTC 2026

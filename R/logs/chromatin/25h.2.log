@@ -1,0 +1,56 @@
+Sat Dec 26 12:14:56 UTC 2026
+Rscript 25_assays/section_25h_pair_table.R
+        unit primary      quiet   me3_only        hox   R_quiet     adj_hox
+      <char>  <lgcl>      <num>      <num>      <num>     <num>       <num>
+1: 260430_p4   FALSE  0.1341334 -0.3431354 -0.5758195 0.6997641 -0.09493641
+2: 260810_p1    TRUE -0.0561169  0.1365652 -0.0662595 1.0372720 -0.12082627
+3: 260810_p2    TRUE  0.1962168 -0.2384130 -0.6923023 0.9074858 -0.56718208
+4: 260810_p3    TRUE  0.4704935 -0.7975418 -1.2872213 0.5934698 -0.58847165
+   adj_ov_up adj_ov_down
+       <num>       <num>
+1: 0.3431206 -0.08243977
+2: 0.3053412 -0.04330193
+3: 0.5229579 -0.28727765
+4: 0.4209460 -0.38665948
+     cohort  release                     assay  route             quantity
+     <char>   <char>                    <char> <char>               <fctr>
+ 1: primary readable             H2AK119ub_P12  pairs me3_only_minus_quiet
+ 2: primary readable H2AK119ub_adult_reference  pairs me3_only_minus_quiet
+ 3: primary readable              H3K27me3_P12  pairs me3_only_minus_quiet
+ 4: primary readable            H3K27me3_adult  pairs me3_only_minus_quiet
+ 5: primary readable              RING1B_adult  pairs me3_only_minus_quiet
+ 6: primary readable             H2AK119ub_P12  pairs            adj_ov_up
+ 7: primary readable H2AK119ub_adult_reference  pairs            adj_ov_up
+ 8: primary readable              H3K27me3_P12  pairs            adj_ov_up
+ 9: primary readable            H3K27me3_adult  pairs            adj_ov_up
+10: primary readable              RING1B_adult  pairs            adj_ov_up
+11: primary readable             H2AK119ub_P12  pairs              adj_hox
+12: primary readable H2AK119ub_adult_reference  pairs              adj_hox
+13: primary readable              H3K27me3_P12  pairs              adj_hox
+14: primary readable            H3K27me3_adult  pairs              adj_hox
+15: primary readable              RING1B_adult  pairs              adj_hox
+             mean         min          max n_negative n_units
+            <num>       <num>        <num>      <int>   <int>
+ 1: -0.0187214693 -0.13426665  0.121166389          3       4
+ 2:  0.0001339499 -0.13380487  0.160427075          3       6
+ 3: -0.5357526429 -1.05222543 -0.104140744          4       4
+ 4: -0.2920404587 -0.45663186 -0.008980707          4       4
+ 5: -0.5033276913 -1.26803535  0.192682057          2       3
+ 6:  0.4257435664  0.08218975  0.777792508          0       4
+ 7:  0.6702118768  0.60973979  0.734419370          0       6
+ 8:  1.0813770466  0.92419935  1.238554748          0       2
+ 9:  1.1651489336  1.04292254  1.273947013          0       3
+10:  0.4164150338  0.30534117  0.522957933          0       3
+11: -0.8809166149 -1.23951517 -0.723491636          4       4
+12: -1.1643438493 -1.29323173 -0.890761833          6       6
+13: -0.2714206368 -0.47986994 -0.098212572          4       4
+14: -0.0159932458 -0.11185198  0.086630648          2       4
+15: -0.4254933309 -0.58847165 -0.120826270          3       3
+      class    lambda expected_R_dilution observed_mean_R
+     <char>     <num>               <num>           <num>
+1:    quiet 0.8940114           1.2463570       1.2530549
+2: me3_only 0.8940114           0.8399205       0.8435580
+3: bivalent 0.8940114           0.8716366       0.8828444
+Saved unadjusted and conditional effects in 25_assays/tables/pairs 
+Sat Dec 26 12:14:57 UTC 2026
+status=0

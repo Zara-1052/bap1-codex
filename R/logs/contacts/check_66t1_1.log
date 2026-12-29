@@ -1,0 +1,109 @@
+Sat Dec 26 17:04:05 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_66t1.R
+a0b0b2730e782fd1f86fcee95f708568570ef2130a472eb742b2a2f7221a675b  verification/contacts/check_66t1.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   gb_ctrl_signal
+            <num>
+1:       0.337006
+   gb_ctrl_signal
+            <num>
+1:       0.337006
+   gb_mut_signal
+           <num>
+1:      5.235846
+   gb_mut_signal
+           <num>
+1:      5.235846
+   gb_log2fc
+       <num>
+1: -0.453236
+   gb_log2fc
+       <num>
+1: -0.453236
+   pr_ctrl_signal
+            <num>
+1:       1.437056
+   pr_ctrl_signal
+            <num>
+1:       1.437056
+   pr_mut_signal
+           <num>
+1:      0.159622
+   pr_mut_signal
+           <num>
+1:      0.159622
+   pr_log2fc
+       <num>
+1:  0.654113
+   pr_log2fc
+       <num>
+1:  0.654113
+                  stage fields      largest failures
+                 <char>  <int>        <num>    <int>
+1: complete gene matrix     14 8.881784e-16       37
+                  stage          field     n missing abs_tol rel_tol
+                 <char>         <char> <int>   <int>   <num>   <num>
+1: complete gene matrix gb_ctrl_signal 23150       0       0       0
+2: complete gene matrix  gb_mut_signal 23150       0       0       0
+3: complete gene matrix      gb_log2fc 23150     767       0       0
+4: complete gene matrix pr_ctrl_signal 23150       0       0       0
+5: complete gene matrix  pr_mut_signal 23150       0       0       0
+6: complete gene matrix      pr_log2fc 23150     763       0       0
+        max_abs different failures   row record
+          <num>     <int>    <int> <int> <char>
+1: 4.440892e-16         5        5  2903       
+2: 8.881784e-16         7        7  3509       
+3: 1.110223e-16         7        7  8664       
+4: 2.220446e-16         5        5  4798       
+5: 8.881784e-16         6        6  1235       
+6: 1.110223e-16         7        7   153       
+Error in write_comparisons(list(check_columns(actual, expected, "complete gene matrix")),  : 
+  Unresolved comparison in 66t1.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_66t1.R"
+	User time (seconds): 0.96
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 137996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 40874
+	Voluntary context switches: 29
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 17:04:06 UTC 2026

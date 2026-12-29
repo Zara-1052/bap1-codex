@@ -1,0 +1,172 @@
+Sun Dec 27 16:38:03 UTC 2026
+Rscript verification/chromatin/replay_29mr_labels.R
+/data2/codex/research/investigations/polycomb/code/methyl_validate.R 876906417a9a8312610adfdc80c3e204a950fdffdfd0475028d49db7447b61e7 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2 digest_0.6.37 
+Data and complete assignment sensitivity checked for main 
+Data and complete assignment sensitivity checked for genes 
+  population    deviation
+1      genes 1.387779e-14
+2       main 9.980905e-14
+    population measurement   scale selection    n                    contrast
+61        main       adult meanlog       all 4752                   K_average
+62        main       adult meanlog       all 4752                   M_average
+63        main       adult meanlog       all 4752 lowM_highK_minus_highM_lowK
+64        main       adult meanlog       all 4752    high_both_minus_low_both
+65        main       adult meanlog       all 4752   difference_of_differences
+165       main       early meanlog       all 4752                   K_average
+166       main       early meanlog       all 4752                   M_average
+167       main       early meanlog       all 4752 lowM_highK_minus_highM_lowK
+168       main       early meanlog       all 4752    high_both_minus_low_both
+169       main       early meanlog       all 4752   difference_of_differences
+269       main   rna_exact meanlog       all 4752                   K_average
+270       main   rna_exact meanlog       all 4752                   M_average
+271       main   rna_exact meanlog       all 4752 lowM_highK_minus_highM_lowK
+272       main   rna_exact meanlog       all 4752    high_both_minus_low_both
+273       main   rna_exact meanlog       all 4752   difference_of_differences
+321       main    rna_25kb meanlog       all 4752                   K_average
+322       main    rna_25kb meanlog       all 4752                   M_average
+323       main    rna_25kb meanlog       all 4752 lowM_highK_minus_highM_lowK
+324       main    rna_25kb meanlog       all 4752    high_both_minus_low_both
+325       main    rna_25kb meanlog       all 4752   difference_of_differences
+386      genes       adult meanlog       all  760                   K_average
+387      genes       adult meanlog       all  760                   M_average
+388      genes       adult meanlog       all  760 lowM_highK_minus_highM_lowK
+389      genes       adult meanlog       all  760    high_both_minus_low_both
+390      genes       adult meanlog       all  760   difference_of_differences
+412      genes       early meanlog       all  760                   K_average
+413      genes       early meanlog       all  760                   M_average
+414      genes       early meanlog       all  760 lowM_highK_minus_highM_lowK
+415      genes       early meanlog       all  760    high_both_minus_low_both
+416      genes       early meanlog       all  760   difference_of_differences
+438      genes   rna_exact meanlog       all  760                   K_average
+439      genes   rna_exact meanlog       all  760                   M_average
+440      genes   rna_exact meanlog       all  760 lowM_highK_minus_highM_lowK
+441      genes   rna_exact meanlog       all  760    high_both_minus_low_both
+442      genes   rna_exact meanlog       all  760   difference_of_differences
+451      genes    rna_25kb meanlog       all  760                   K_average
+452      genes    rna_25kb meanlog       all  760                   M_average
+453      genes    rna_25kb meanlog       all  760 lowM_highK_minus_highM_lowK
+454      genes    rna_25kb meanlog       all  760    high_both_minus_low_both
+455      genes    rna_25kb meanlog       all  760   difference_of_differences
+464      genes    gene_RNA meanlog       all  760                   K_average
+465      genes    gene_RNA meanlog       all  760                   M_average
+466      genes    gene_RNA meanlog       all  760 lowM_highK_minus_highM_lowK
+467      genes    gene_RNA meanlog       all  760    high_both_minus_low_both
+468      genes    gene_RNA meanlog       all  760   difference_of_differences
+        estimate          low          high    deviation permutations
+61  -0.194598194 -0.279015220 -1.101812e-01 1.587619e-14           24
+62  -0.221797716 -0.283048666 -1.605468e-01 3.114176e-14           24
+63   0.027199522 -0.053470208  1.078693e-01 1.524128e-14           24
+64  -0.416395909 -0.539879597 -2.929122e-01 4.696243e-14           24
+65  -0.011213412 -0.064706603  4.227978e-02 8.165343e-15           24
+165 -0.092476822 -0.130045389 -5.490825e-02 9.547918e-15           24
+166 -0.043645888 -0.074814699 -1.247708e-02 3.642919e-15           24
+167 -0.048830934 -0.097628870 -3.299786e-05 5.974388e-15           24
+168 -0.136122709 -0.184954518 -8.729090e-02 1.307288e-14           24
+169 -0.004137469 -0.030691254  2.241632e-02 2.746935e-15           24
+269 -0.103345277 -0.123603187 -8.308737e-02 6.536438e-15           24
+270  0.107586559  0.067956750  1.472164e-01 1.125489e-14           24
+271 -0.210931835 -0.261863236 -1.600004e-01 1.781908e-14           24
+272  0.004241282 -0.032742523  4.122509e-02 4.826868e-15           24
+273  0.022399509 -0.002500072  4.729909e-02 4.055783e-15           24
+321 -0.126997155 -0.162583114 -9.141120e-02 8.437695e-15           24
+322  0.108292774  0.076051623  1.405339e-01 1.347533e-14           24
+323 -0.235289928 -0.301934139 -1.686457e-01 2.181588e-14           24
+324 -0.018704381 -0.031752510 -5.656252e-03 4.999473e-15           24
+325  0.022761049 -0.013424663  5.894676e-02 2.890049e-15           24
+386 -0.109049497 -0.174008890 -4.409010e-02 1.096345e-15           24
+387 -0.197419130 -0.337694290 -5.714397e-02 6.744605e-15           24
+388  0.088369633 -0.063483670  2.402229e-01 5.634382e-15           24
+389 -0.306468626 -0.463739925 -1.491973e-01 7.827072e-15           24
+390 -0.014690683 -0.125729790  9.634842e-02 8.014422e-16           24
+412 -0.007958418 -0.064414765  4.849793e-02 9.055257e-16           24
+413 -0.037894112 -0.094298768  1.851054e-02 1.512679e-15           24
+414  0.029935694 -0.069415697  1.292871e-01 6.557255e-16           24
+415 -0.045852530 -0.099396059  7.690998e-03 2.484124e-15           24
+416  0.080778771  0.047926204  1.136313e-01 1.942890e-16           24
+438 -0.139614670 -0.200602393 -7.862695e-02 1.471046e-15           24
+439  0.090546277  0.033349421  1.477431e-01 2.886580e-15           24
+440 -0.230160947 -0.320478954 -1.398429e-01 4.218847e-15           24
+441 -0.049068394 -0.125387611  2.725082e-02 1.353084e-15           24
+442  0.065595612 -0.023460974  1.546522e-01 1.998401e-15           24
+451 -0.160486201 -0.207626588 -1.133458e-01 2.109424e-15           24
+452  0.127952831  0.079123398  1.767823e-01 4.884981e-15           24
+453 -0.288439031 -0.371552945 -2.053251e-01 6.883383e-15           24
+454 -0.032533370 -0.080545208  1.547847e-02 2.671474e-15           24
+455  0.041653877  0.014126584  6.918117e-02 6.425416e-15           24
+464 -0.133348636 -0.166080479 -1.006168e-01 2.664535e-15           24
+465  0.091744553  0.053295799  1.301933e-01 4.218847e-15           24
+466 -0.225093189 -0.294439846 -1.557465e-01 6.245005e-15           24
+467 -0.041604083 -0.058645261 -2.456290e-02 8.951173e-16           24
+468  0.031348594 -0.028622845  9.132003e-02 8.951173e-16           24
+    absolute_at_least less_equal greater_equal
+61                  2          1            24
+62                  2          1            24
+63                 16         17             8
+64                  2          1            24
+65                 10          5            20
+165                 2          1            24
+166                 2          1            24
+167                 4          2            23
+168                 2          1            24
+169                18          9            16
+269                 2          1            24
+270                 2         24             1
+271                 2          1            24
+272                20         15            10
+273                 6         22             3
+321                 2          1            24
+322                 2         24             1
+323                 2          1            24
+324                 2          1            24
+325                 6         22             3
+386                 2          1            24
+387                 2          1            24
+388                 4         23             2
+389                 2          1            24
+390                18          9            16
+412                16          8            17
+413                 2          1            24
+414                14         18             7
+415                 4          2            23
+416                 2         24             1
+438                 2          1            24
+439                 2         24             1
+440                 2          1            24
+441                 4          2            23
+442                 2         24             1
+451                 2          1            24
+452                 2         24             1
+453                 2          1            24
+454                 6          3            22
+455                 2         24             1
+464                 2          1            24
+465                 2         24             1
+466                 2          1            24
+467                 2          1            24
+468                 8         21             4
+Sun Dec 27 16:38:08 UTC 2026
+status=0

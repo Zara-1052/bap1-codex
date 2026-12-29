@@ -1,0 +1,55 @@
+Sat Dec 26 13:16:54 UTC 2026
+Rscript 18_local_rna/section_18i_summit_balance.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+    site_id  group total_core total_flank total_far plus_core minus_core
+r2       r2 R_gain  0.0000000   0.0000000 0.0000000 0.0000000  0.0000000
+r10     r10 R_gain  0.0000000   0.4917735 2.9737134 0.0000000  0.0000000
+r11     r11 R_gain  0.1817316   0.3359310 0.8366138 0.0000000  0.1817316
+r12     r12 R_gain  0.0000000   0.1755798 0.5140644 0.0000000  0.0000000
+r38     r38 R_gain  0.0000000   0.0000000 1.6553652 0.0000000  0.0000000
+r44     r44 R_gain  0.2328365   0.0000000 0.4568077 0.2328365  0.0000000
+       weight
+r2  0.6102785
+r10 0.3618846
+r11 0.9386694
+r12 0.5685625
+r38 0.4921855
+r44 0.5308303
+               covariate      before         after
+1                     gc -0.20203128 -8.025890e-04
+2            visible_500  0.27480907  2.135455e-04
+3              e_total_c  0.24383489 -3.154500e-04
+4              a_total_c  0.73899877  1.336289e-03
+5                log_cpg  0.49292070  1.263068e-03
+6            log_any_tss  0.24308308  6.782724e-04
+7               log_exon  0.24666790  3.583834e-04
+8           log_all_body  0.07128651 -5.224130e-04
+9            log_repeats  0.16004745 -1.990789e-04
+10            log_island  0.28007652  8.060880e-04
+11          context_both -0.06948999  3.553799e-05
+12          context_exon -0.15563058 -1.802780e-04
+13          context_none  0.04734926 -2.609838e-05
+14    context_other_gene -0.06449561 -1.837693e-05
+15 context_unique_intron  0.04968173  1.034374e-04
+16        RNA_total_core -0.12493770  3.128045e-03
+17       RNA_total_flank -0.09767375  6.023210e-04
+18         RNA_total_far -0.11936463 -2.307775e-04
+19         RNA_plus_core -0.02547706 -2.755855e-03
+20        RNA_minus_core -0.18080220 -2.214575e-03
+  early late subset          design n_gain n_below            group
+1     1    1 distal   fixed_context    100     317 gain_minus_below
+2     1    1 distal   fixed_context    100     317 gain_minus_below
+3     1    1 distal add_control_RNA    100     317 gain_minus_below
+4     1    1 distal add_control_RNA    100     317 gain_minus_below
+              metric    control     mutant      effect         lo        hi
+1 total_core_logmean -0.6715947 -0.7153560 -0.04376135 -0.3061590 0.2186363
+2          focal_log  0.2445241  0.3214629  0.07693882 -0.2493493 0.4032270
+3 total_core_logmean -0.4365575 -0.4840534 -0.04749589 -0.3341472 0.2391554
+4          focal_log  0.2776198  0.3441809  0.06656113 -0.2718290 0.4049513
+  n_pairs n_positive
+1       7          4
+2       7          4
+3       7          4
+4       7          4
+Saved 81886 weights and 1536 paired summaries to 18_local_rna/tables 
+Sat Dec 26 13:16:59 UTC 2026

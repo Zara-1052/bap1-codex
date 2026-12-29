@@ -1,0 +1,153 @@
+Sat Dec 26 11:14:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38c_grid.R
+57e18488fc09881c2cbf0491838e686b59b04407b5bef0058bb18d786e62ad2d  38_gene_contacts/section_38c_grid.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        pos   bin    M8    H8    T8
+      <int> <int> <num> <num> <num>
+1: 34485943  6897     0     0     0
+2: 34485967  6897     0     0     0
+3: 34485976  6897     0     0     0
+4: 34486102  6897     0     0     0
+5: 34486134  6897     0     0     0
+6: 34486225  6897     0     0     0
+    chrom    start      end  valid  safe3 safe3_all   bin   body  gene  whole
+   <char>    <int>    <int> <lgcl> <lgcl>    <lgcl> <int> <lgcl> <int> <lgcl>
+1:   chr9 34490000 34495000   TRUE   TRUE      TRUE  6898   TRUE 10588  FALSE
+2:   chr9 34495000 34500000   TRUE   TRUE      TRUE  6899   TRUE 10588   TRUE
+3:   chr9 34500000 34505000   TRUE   TRUE      TRUE  6900   TRUE 10588   TRUE
+4:   chr9 34505000 34510000   TRUE   TRUE      TRUE  6901   TRUE 10588   TRUE
+5:   chr9 34510000 34515000   TRUE   TRUE      TRUE  6902   TRUE 10588   TRUE
+6:   chr9 34515000 34520000   TRUE   TRUE      TRUE  6903   TRUE 10588   TRUE
+       n positive    use
+   <int>   <lgcl> <lgcl>
+1:    33     TRUE   TRUE
+2:    52     TRUE   TRUE
+3:    53     TRUE   TRUE
+4:    33     TRUE   TRUE
+5:    35     TRUE   TRUE
+6:    53     TRUE   TRUE
+At 20 kb the example has 0 eligible triplets.
+   center  same other focal partner inside15 distance_kb
+    <int> <int> <int> <int>   <int>   <lgcl>       <num>
+1:   7006  6987  7025 10588   11205    FALSE          95
+2:   7005  6985  7025 10588   11205    FALSE         100
+3:   7006  6986  7026 10588   11205    FALSE         100
+4:   7004  6983  7025 10588   11205    FALSE         105
+5:   7005  6984  7026 10588   11205     TRUE         105
+6:   7006  6985  7027 10588   11205    FALSE         105
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr1 39095    36778  10324  7584   42692   296
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr2 36423    32643   7488  5450   22487   307
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr3 32008    28898   4791  2978   12810   156
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr4 31302    28273   7523  5087   19935   251
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr5 30367    27835   8377  6164   30605   292
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr6 29948    27382   6563  4275   17591   196
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr7 29089    24326   5613  3693   16677   195
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr8 25881    15996   4572  3155   13035   141
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:   chr9 24920    22486   5644  4239   18164   208
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr10 26139    23557   4868  3274   12648   156
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr11 24417    22655   6004  4352   19241   237
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr12 24026    20910   4508  3253   13245   136
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr13 24085    21808   4771  3363   16873   126
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr14 24981    21299   3843  2874   10616   120
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr15 20809    18641   3461  2124    6358   120
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr16 19642    17808   3993  2618   12332   129
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr17 18998    17235   4229  2720   11946   136
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr18 18141    16359   3311  2145    7855    94
+    chrom  bins contacts tested  seen triples genes
+   <char> <int>    <int>  <int> <int>   <int> <int>
+1:  chr19 12287    10873   2683  1852    6134    98
+311244 eligible comparisons, 71200 unique bins, 5990 genes in any arm
+    bins  safe enough_CGs typed tested  seen
+   <int> <int>      <int> <int>  <int> <int>
+1:   109   109        109   109    109   109
+    chrom    start     n       M8       H8       T8    share
+   <char>    <int> <int>    <num>    <num>    <num>    <num>
+1:   chr9 34490000    33 12.80302 19.74824 32.55126 60.66813
+2:   chr9 34495000    52 30.78821 40.37192 71.44907 56.73391
+3:   chr9 34500000    53 37.69559 43.33758 81.21737 53.48128
+4:   chr9 34505000    33 42.82650 40.71328 83.81526 48.73520
+5:   chr9 34510000    35 46.06986 40.30478 86.49369 46.66275
+6:   chr9 34515000    53 45.51247 42.53651 88.14333 48.31005
+Saved the complete grid, eligible triplets and sampling decisions in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38c_grid.R"
+	User time (seconds): 48.95
+	System time (seconds): 1.74
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1477188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 803439
+	Voluntary context switches: 101
+	Involuntary context switches: 106
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 41816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:15:34 UTC 2026

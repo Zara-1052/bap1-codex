@@ -1,0 +1,136 @@
+Sat Dec 26 15:10:57 UTC 2026
+ATAC_BOUNDS=main ATAC_REFERENCE=M Rscript 61_state_mixture/section_61l_marker_limits.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+   mode assay split train reference classes markers   origin fixed         rule
+1  main   end    11     F         M  states     all     free FALSE     marginal
+2  main   end    11     F         M  states     all     free FALSE simultaneous
+3  main   end    11     F         M  states     all     free FALSE simultaneous
+4  main   end    11     F         M  states     all     free FALSE simultaneous
+5  main   end    11     F         M  states     all dominant FALSE     marginal
+6  main   end    11     F         M  states     all dominant FALSE simultaneous
+7  main   end    11     F         M  states     all dominant FALSE simultaneous
+8  main   end    11     F         M  states     all dominant FALSE simultaneous
+9  main   end    11     F         M fine_bg     all     free FALSE     marginal
+10 main   end    11     F         M fine_bg     all     free FALSE simultaneous
+11 main   end    11     F         M fine_bg     all     free FALSE simultaneous
+12 main   end    11     F         M fine_bg     all     free FALSE simultaneous
+13 main   end    11     F         M fine_bg     all dominant FALSE     marginal
+14 main   end    11     F         M fine_bg     all dominant FALSE simultaneous
+15 main   end    11     F         M fine_bg     all dominant FALSE simultaneous
+16 main   end    11     F         M fine_bg     all dominant FALSE simultaneous
+   slack
+1   0.05
+2   0.00
+3   0.15
+4   0.30
+5   0.05
+6   0.00
+7   0.15
+8   0.30
+9   0.05
+10  0.00
+11  0.15
+12  0.30
+13  0.05
+14  0.00
+15  0.15
+16  0.30
+sys:1: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+main M 1 of 16 free states marginal slack 0.05 feasible TRUE 
+     group     effect    pred_min   pred_max n_lp
+1   R_gain  0.7776174 -0.05272457 0.31972091  150
+2   G_both  0.3848994 -0.04135882 0.07599577  200
+3 L_acloss -0.4627665 -0.21299976 0.02334021  192
+main M 2 of 16 free states simultaneous slack 0 feasible TRUE 
+     group     effect    pred_min  pred_max n_lp
+1   R_gain  0.7776174 -0.22616116 0.4569239  150
+2   G_both  0.3848994 -0.09290864 0.1149482  224
+3 L_acloss -0.4627665 -0.30531575 0.1314900  192
+main M 3 of 16 free states simultaneous slack 0.15 feasible TRUE 
+      group     effect   pred_min  pred_max n_lp
+1    R_gain  0.7776174 -0.4117177 0.6546199  196
+2    G_both  0.3848994 -0.1469398 0.1594243  300
+3  L_acloss -0.4627665 -0.3773687 0.2441763  266
+4   GD_both  0.3987831 -0.1540675 0.1988856  332
+5 LD_acloss -0.4819646 -0.4379754 0.2501322  288
+6   RD_gain  0.9315574 -0.9935538 1.1260811  118
+main M 4 of 16 free states simultaneous slack 0.3 feasible TRUE 
+     group     effect   pred_min  pred_max n_lp
+1   R_gain  0.7776174 -0.5535832 0.7950224  236
+2   G_both  0.3848994 -0.1846356 0.1989317  396
+3 L_acloss -0.4627665 -0.4379128 0.3147360  334
+main M 5 of 16 dominant states marginal slack 0.05 feasible TRUE 
+     group     effect     pred_min   pred_max n_lp
+1   R_gain  0.7776174  0.052654674 0.25206580   38
+2   G_both  0.3848994 -0.004169174 0.06115648  120
+3 L_acloss -0.4627665 -0.057642758 0.00110030   70
+main M 6 of 16 dominant states simultaneous slack 0 feasible TRUE 
+     group     effect    pred_min   pred_max n_lp
+1   R_gain  0.7776174 -0.10400968 0.39065377  104
+2   G_both  0.3848994 -0.05789059 0.10137103  194
+3 L_acloss -0.4627665 -0.09376438 0.03009465  174
+main M 7 of 16 dominant states simultaneous slack 0.15 feasible TRUE 
+      group     effect   pred_min  pred_max n_lp
+1    R_gain  0.7776174 -0.2066301 0.5614869  156
+2    G_both  0.3848994 -0.0957902 0.1440625  326
+3  L_acloss -0.4627665 -0.1418158 0.0534063  270
+4   GD_both  0.3987831 -0.1019267 0.1741704  312
+5 LD_acloss -0.4819646 -0.1360122 0.0472526  322
+6   RD_gain  0.9315574 -0.2215899 0.5632773  228
+main M 8 of 16 dominant states simultaneous slack 0.3 feasible TRUE 
+     group     effect   pred_min   pred_max n_lp
+1   R_gain  0.7776174 -0.2969488 0.71086504  174
+2   G_both  0.3848994 -0.1189851 0.18070875  466
+3 L_acloss -0.4627665 -0.1857642 0.07109213  350
+main M 9 of 16 free fine_bg marginal slack 0.05 feasible TRUE 
+     group     effect    pred_min   pred_max n_lp
+1   R_gain  0.7776174 -0.28932326 0.40323613   70
+2   G_both  0.3848994 -0.08182436 0.26009810  188
+3 L_acloss -0.4627665 -0.22764825 0.03038184  198
+main M 10 of 16 free fine_bg simultaneous slack 0 feasible TRUE 
+     group     effect   pred_min  pred_max n_lp
+1   R_gain  0.7776174 -0.5075826 0.6268758   76
+2   G_both  0.3848994 -0.2015788 0.3401910  228
+3 L_acloss -0.4627665 -0.3132712 0.1655176  260
+main M 11 of 16 free fine_bg simultaneous slack 0.15 feasible TRUE 
+      group     effect   pred_min  pred_max n_lp
+1    R_gain  0.7776174 -0.6679552 0.8411509  116
+2    G_both  0.3848994 -0.3089126 0.4072094  290
+3  L_acloss -0.4627665 -0.3927575 0.2669623  296
+4   GD_both  0.3987831 -0.3591475 0.4621789  306
+5 LD_acloss -0.4819646 -0.4517205 0.2734674  342
+6   RD_gain  0.9315574 -1.0161302 1.2225409  118
+main M 12 of 16 free fine_bg simultaneous slack 0.3 feasible TRUE 
+     group     effect   pred_min  pred_max n_lp
+1   R_gain  0.7776174 -0.8110546 0.9915066  120
+2   G_both  0.3848994 -0.3896099 0.4437065  350
+3 L_acloss -0.4627665 -0.4552168 0.3431209  314
+main M 13 of 16 dominant fine_bg marginal slack 0.05 feasible TRUE 
+     group     effect    pred_min   pred_max n_lp
+1   R_gain  0.7776174 -0.14684428 0.29336895   66
+2   G_both  0.3848994 -0.02439782 0.25861485  154
+3 L_acloss -0.4627665 -0.10491421 0.01135082  134
+main M 14 of 16 dominant fine_bg simultaneous slack 0 feasible TRUE 
+     group     effect   pred_min  pred_max n_lp
+1   R_gain  0.7776174 -0.2691913 0.4424629  116
+2   G_both  0.3848994 -0.1370287 0.3348236  208
+3 L_acloss -0.4627665 -0.1370893 0.0427266  156
+main M 15 of 16 dominant fine_bg simultaneous slack 0.15 feasible TRUE 
+      group     effect   pred_min   pred_max n_lp
+1    R_gain  0.7776174 -0.3819480 0.61712844  182
+2    G_both  0.3848994 -0.2458000 0.37324405  276
+3  L_acloss -0.4627665 -0.1790228 0.07684248  228
+4   GD_both  0.3987831 -0.2671161 0.43377168  308
+5 LD_acloss -0.4819646 -0.1868391 0.09318662  288
+6   RD_gain  0.9315574 -0.4080093 0.68477876  174
+main M 16 of 16 dominant fine_bg simultaneous slack 0.3 feasible TRUE 
+     group     effect   pred_min   pred_max n_lp
+1   R_gain  0.7776174 -0.4732866 0.77837643  178
+2   G_both  0.3848994 -0.2607826 0.40406204  440
+3 L_acloss -0.4627665 -0.2212574 0.09647276  310
+Saved 61_state_mixture/tables/bounds_main_M.tsv.gz 
+Saved 61_state_mixture/tables/feasible_main_M.tsv.gz 
+Saved 61_state_mixture/tables/prediction_pairs_main_M.tsv.gz 
+Saved 61_state_mixture/tables/shift_main_M.tsv.gz 
+Saved 61_state_mixture/tables/witness_main_M.tsv.gz 
+Sat Dec 26 15:13:57 UTC 2026

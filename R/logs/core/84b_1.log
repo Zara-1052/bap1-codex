@@ -1,0 +1,85 @@
+Sun Dec 27 15:04:24 UTC 2026
+Rscript 84_spatial_recount/section_84b_two_sources_of_variation.R
+9233a108beaedca53cb57992be3c31423d5716a51c4980de5ada5caa7c9b443c  84_spatial_recount/section_84b_two_sources_of_variation.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 13
+  panel stage zone  group  pair  drop     n     T     M     H  share       CAC
+  <chr> <chr> <chr> <chr> <int> <int> <int> <dbl> <dbl> <dbl>  <dbl>     <dbl>
+1 main  adult core  U         0     0    24 1.88  1.32  0.532 -3.47  -0.0243  
+2 main  adult core  U         1     0    24 2.02  0.993 1.03   0.490 -0.000763
+3 main  adult core  U         2     0    24 0.524 0.245 0.279  0.102 -0.0243  
+4 main  adult core  U         3     0    24 1.42  0.898 0.482 -1.92  -0.000763
+# ℹ 1 more variable: CC <dbl>
+# A tibble: 6 × 9
+  panel zone  group   CAC_low  CAC_high CAC_range   CC_low CC_high CC_range
+  <chr> <chr> <chr>     <dbl>     <dbl>     <dbl>    <dbl>   <dbl>    <dbl>
+1 main  core  A        0.276   0.290      0.0145  -0.0241  -0.0117  0.0124 
+2 main  core  U       -0.0243 -0.000763   0.0236   0.0845   0.104   0.0194 
+3 main  core  both     0.458   0.463      0.00483  0.00935  0.0135  0.00416
+4 main  core  neither -0.0234 -0.0195     0.00395  0.0694   0.0876  0.0182 
+5 raw_U core  Ac       4.17    4.38       0.215    0.226    0.264   0.0383 
+6 raw_U core  KR      -0.962  -0.939      0.0227   0.0237   0.0696  0.0458 
+           F1       F2       M1       M2
+[1,] 4.064460 3.301584 3.042721 3.390574
+[2,] 4.455273 3.583217 3.253619 3.612640
+[3,] 4.034013 3.350937 3.077639 3.516686
+[4,] 3.863387 3.021884 2.963809 3.400467
+[5,] 4.130469 3.350249 3.185207 3.459032
+[6,] 4.131368 3.528037 3.226443 3.553217
+  outcome   effect genome_lo genome_hi  pool_lo  pool_hi      F1       F2
+1 adult_T 3.449835  1.693021  5.206649 2.756848 4.142821 4.06446 3.301584
+        M1       M2
+1 3.042721 3.390574
+   design   comparison zone outcome        effect    genome_lo   genome_hi
+1    main       A_vs_U core adult_T   3.775601823   1.83322300   5.7179806
+2    main       A_vs_U core     CAC   0.295529312   0.05594237   0.5351162
+3    main U_vs_neither core adult_T  -0.325767043  -1.06581498   0.4142809
+4    main U_vs_neither core     CAC   0.008887234  -0.25076307   0.2685375
+5    main    both_vs_A core adult_T  -0.263620872  -2.35416669   1.8269249
+6    main    both_vs_A core     CAC   0.177887389  -0.07627249   0.4320473
+7   raw_U           Ac core adult_T   7.290706650   6.44455020   8.1368631
+8   raw_U           Ac core     CAC   4.273257700   3.61452300   4.9319924
+9   raw_U           KR core adult_T  -7.523842005  -8.73701503  -6.3106690
+10  raw_U           KR core     CAC  -0.947047790  -1.42455322  -0.4695424
+11  raw_U     KR_vs_Ac core adult_T -14.814548656 -16.16086292 -13.4682344
+12  raw_U     KR_vs_Ac core     CAC  -5.220305490  -5.98561975  -4.4549912
+       pool_lo     pool_hi          F1          F2           M1          M2
+1    3.1154723   4.4357313   3.8409208   3.1830321   3.93454688   4.1439075
+2           NA          NA          NA          NA           NA          NA
+3   -1.2455587   0.5940246   0.2235391   0.1185524  -0.89182569  -0.7533340
+4           NA          NA          NA          NA           NA          NA
+5   -0.8120546   0.2848128  -0.7395929  -0.2443268   0.07691451  -0.1474783
+6           NA          NA          NA          NA           NA          NA
+7    5.9395292   8.6418841   7.3230400   7.4573067   6.16300176   8.2194782
+8           NA          NA          NA          NA           NA          NA
+9   -8.1019758  -6.9457082  -7.6334170  -7.8478152  -7.61126471  -7.0028710
+10          NA          NA          NA          NA           NA          NA
+11 -15.9431916 -13.6859057 -14.9564570 -15.3051219 -13.77426647 -15.2223493
+12          NA          NA          NA          NA           NA          NA
+1040 contrasts and 48 review selections saved in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84b_two_sources_of_variation.R"
+	User time (seconds): 1.89
+	System time (seconds): 0.10
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 132384
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39035
+	Voluntary context switches: 28
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:04:26 UTC 2026

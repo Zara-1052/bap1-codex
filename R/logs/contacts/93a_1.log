@@ -1,0 +1,132 @@
+Mon Dec 28 21:23:25 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93a_lineage_sides.R
+589efc7640a973f7e407b20122807a07002813e7ab567f6c6e42889193a52a00  93_rechecks/section_93a_lineage_sides.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                  track   mark condition replicate  split
+                 <char> <char>    <char>     <int> <char>
+ 1: adult_ub_ctrl_all_1     ub      ctrl         1      A
+ 2: adult_ub_ctrl_all_2     ub      ctrl         2      B
+ 3: adult_ub_ctrl_all_3     ub      ctrl         3      A
+ 4: adult_ub_ctrl_all_4     ub      ctrl         4      A
+ 5: adult_ub_ctrl_all_5     ub      ctrl         5      B
+ 6: adult_ub_ctrl_all_6     ub      ctrl         6      B
+ 7:  adult_ub_mut_all_1     ub       mut         1      A
+ 8:  adult_ub_mut_all_2     ub       mut         2      B
+ 9:  adult_ub_mut_all_3     ub       mut         3      A
+10:  adult_ub_mut_all_4     ub       mut         4      A
+11:  adult_ub_mut_all_5     ub       mut         5      B
+12:  adult_ub_mut_all_6     ub       mut         6      B
+     band eligible      N
+    <num>   <lgcl>  <int>
+ 1:     0    FALSE  77485
+ 2:     0     TRUE 106085
+ 3:     1    FALSE  49919
+ 4:     1     TRUE 133651
+ 5:     2     TRUE 177983
+ 6:     2    FALSE   5587
+ 7:     3     TRUE 180251
+ 8:     3    FALSE   2208
+ 9:     4     TRUE 177762
+10:     4    FALSE   1773
+11:     5     TRUE 163626
+12:     5    FALSE   2099
+    chrom    id  band  center    nL   nsL     i    nR   nsR     j eligible
+   <char> <num> <num>   <num> <num> <num> <int> <num> <num> <int>   <lgcl>
+1:   chr1     1     3 3212981     6     0 40030    22     0 40030     TRUE
+2:   chr1     2     3 3292770    18     0 40031     7     0 40031     TRUE
+3:   chr1     3     3 3293687    23     0 40032     5     0 40032     TRUE
+    band eligible       r_AB
+   <num>    <int>      <num>
+1:     0   106085 0.05931061
+2:     1   133651 0.12407652
+3:     2   177983 0.25966315
+4:     3   180251 0.51561151
+5:     4   177762 0.75915477
+6:     5   163626 0.92694787
+    band audit inclusive changed threshold at_threshold selected_at_threshold
+   <num> <int>     <int>   <int>     <num>        <int>                 <int>
+1:     0 21217     21217       0 0.5730926            1                     1
+2:     1 26730     26731       1 0.5877967            1                     1
+3:     2 35597     35597       0 0.4658765            1                     1
+4:     3 36050     36051       1 0.4400065            1                     1
+5:     4 35552     35553       1 0.4123209            1                     1
+6:     5 32725     32726       1 0.3725204            1                     1
+    chrom    id  band  center direction  batch oriented_mc ctrl_imbalance_mc
+   <char> <num> <num>   <num>     <num> <char>       <num>             <num>
+1:   chr1     2     3 3292770         1     b1   0.2206345        -19.888893
+2:   chr1     3     3 3293687         1     b1  -0.1621780        -38.736954
+3:   chr1     8     3 3395432         1     b1   4.0141850        -39.055611
+4:   chr1     9     3 3395986         1     b1   4.1985188        -28.922592
+5:   chr1    13     3 3477717        -1     b1  13.2769241          4.108963
+6:   chr1    15     3 3514801         1     b1  -4.6476936          4.782318
+   oriented_hmc ctrl_imbalance_hmc
+          <num>              <num>
+1:     4.919840           3.988096
+2:     4.819565          11.176087
+3:    -2.693476           9.621967
+4:    -1.694815           5.474443
+5:   -10.634616          -1.139743
+6:     5.763333          -3.902308
+    band  batch selected oriented_mc oriented_hmc ctrl_imbalance_mc
+   <num> <char>    <int>       <num>        <num>             <num>
+1:     3     b1    36050   0.2169780    0.8959620         -8.378208
+2:     4     b1    35552   0.5483728    1.2129887        -10.724111
+3:     5     b1    32725   1.1976203    0.7006610         -6.469521
+4:     3     b2    36050   0.3280682    0.8785503         -8.346139
+5:     4     b2    35552   0.7496027    1.1108278        -10.744407
+6:     5     b2    32725   1.2603969    0.6633783         -6.415395
+   ctrl_imbalance_hmc oriented_sum ctrl_imbalance_sum
+                <num>        <num>              <num>
+1:          0.3387700     1.112940          -8.039438
+2:         -0.3334181     1.761361         -11.057529
+3:          0.3314568     1.898281          -6.138064
+4:          0.3663869     1.206619          -7.979752
+5:         -0.2644566     1.860430         -11.008864
+6:          0.3111787     1.923775          -6.104216
+Saved unbalanced comparisons and cutoff decisions in 93_rechecks/tables 
+	Command being timed: "Rscript 93_rechecks/section_93a_lineage_sides.R"
+	User time (seconds): 37.77
+	System time (seconds): 2.53
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:41.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2926360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1128747
+	Voluntary context switches: 3460
+	Involuntary context switches: 96
+	Swaps: 0
+	File system inputs: 879480
+	File system outputs: 110920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:24:07 UTC 2026

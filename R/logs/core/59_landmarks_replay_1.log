@@ -1,0 +1,58 @@
+Sun Dec 27 13:01:23 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/external/replay_59_landmarks.py
+675416f540177045fe9848fe0b04b1dcd0c25d89ffdfc8194faf3749a6ea4376  verification/external/replay_59_landmarks.py
+Panel 140508 /data2/codex/research/investigations/masking/results/locus_mask.parquet 682ef6eac7ab4055a14e719e14eddd28ae6639f1a315216b62c022141f5e27f6 /data2/codex/research/investigations/acquisition/results/ring_early_only.parquet b4e318969eb218d7051ee78f16210b440f946cabe8a66fe9743b07bf10baa301
+Control H3K27ac criterion /data2/codex/work/retained/ring_dna/properties.parquet 926f771b90defabd47740548f6d261aa65a153f93731afea150fd6e62c75f11f
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_59_landmarks.py", line 31, in <module>
+    with mp.get_context('fork').Pool(2) as workers:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 119, in Pool
+    return Pool(processes, initializer, initargs, maxtasksperchild,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/pool.py", line 191, in __init__
+    self._setup_queues()
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/pool.py", line 346, in _setup_queues
+    self._inqueue = self._ctx.SimpleQueue()
+                    ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 113, in SimpleQueue
+    return SimpleQueue(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/queues.py", line 363, in __init__
+    self._rlock = ctx.Lock()
+                  ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/context.py", line 68, in Lock
+    return Lock(ctx=self.get_context())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 169, in __init__
+    SemLock.__init__(self, SEMAPHORE, 1, 1, ctx=ctx)
+  File "/data2/codex/work/environments/astra/lib/python3.12/multiprocessing/synchronize.py", line 57, in __init__
+    sl = self._semlock = _multiprocessing.SemLock(
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 30] Read-only file system
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B verification/external/replay_59_landmarks.py"
+	User time (seconds): 2.31
+	System time (seconds): 0.32
+	Percent of CPU this job got: 84%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 475168
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 91574
+	Voluntary context switches: 815
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 338752
+	File system outputs: 744
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sun Dec 27 13:01:26 UTC 2026

@@ -1,0 +1,100 @@
+Sun Dec 27 13:22:33 UTC 2026
+Rscript 59_masking/section_59l_exposure_bins.R
+801ce59fd8eb04aed982097eff7cec443d89d70db803030dbf3543fedee754a5  59_masking/section_59l_exposure_bins.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  site arm       weight  lab_logc lab_logFC control change          Ac
+1  199  Ac 0.0012879334 0.4695341 0.9585432       1      9 0.009783959
+2  240  Ac 0.0011134104 0.7392529 0.7014158       2      7 0.020344041
+3  241  Ac 0.0002385200 0.5830059 0.7968725       2      7 0.020344041
+4  242  Ac 0.0020458662 0.4768639 0.7975928       1      7 0.023439379
+5  244  Ac 0.0004621530 1.2242584 0.6423766       4      6 0.026982464
+6  248  Ac 0.0005308283 0.4105495 1.4160430       1     14 0.001331877
+           KR      shared     adjusted
+1 0.003153701 0.003153701 0.0004151446
+2 0.015919100 0.015919100 0.0008712375
+3 0.015919100 0.015919100 0.0001866406
+4 0.017569170 0.017569170 0.0015334950
+5 0.039372435 0.026982464 0.0004621530
+6 0.000000000 0.000000000 0.0000000000
+# A tibble: 2 × 4
+  arm   before retained  mass
+  <chr>  <int>    <int> <dbl>
+1 Ac      1559     1342 0.749
+2 KR       579      571 0.749
+  site arm       weight  lab_logc lab_logFC control change           Ac KR
+1  248  Ac 5.308283e-04 0.4105495  1.416043       1     14 0.0013318769  0
+2  273  Ac 2.416942e-04 0.4402773  1.583482       1     15 0.0003497743  0
+3 1907  Ac 3.005015e-04 0.2175788  1.400786       0     14 0.0004600834  0
+4 1976  Ac 1.016329e-03 0.2060399  1.327062       0     13 0.0020401092  0
+5 3928  Ac 5.990014e-07 0.4199110  1.331667       1     13 0.0002858890  0
+6 5708  Ac 7.326915e-05 1.0180218  1.534532       4     15 0.0003555416  0
+  shared adjusted
+1      0        0
+2      0        0
+3      0        0
+4      0        0
+5      0        0
+6      0        0
+# A tibble: 8 × 4
+  tag   adjustment  mass min_effective
+  <chr> <chr>      <dbl>         <dbl>
+1 ub_3  coarse     0.818          296.
+2 ub_3  fine       0.492          247.
+3 ub_3  narrow     0.746          290.
+4 ub_3  original   1              303.
+5 ub_6  coarse     0.825          326.
+6 ub_6  fine       0.494          261.
+7 ub_6  narrow     0.712          308.
+8 ub_6  original   1              322.
+    tag adjustment             term        value        low        high
+1  ub_6   original total_adult_ctrl  -0.42472432  -2.481314   1.6318652
+2  ub_6   original   hmc_adult_ctrl  -0.84449306  -2.122766   0.4337797
+3  ub_6   original      total_adult -14.81771265 -16.056111 -13.5793147
+4  ub_6     coarse total_adult_ctrl  -0.34974083  -2.304503   1.6050209
+5  ub_6     coarse   hmc_adult_ctrl  -0.86999821  -2.163970   0.4239734
+6  ub_6     coarse      total_adult -14.78595482 -15.942610 -13.6292995
+7  ub_6     narrow total_adult_ctrl  -0.19083539  -2.104066   1.7223949
+8  ub_6     narrow   hmc_adult_ctrl  -0.78019675  -2.102731   0.5423370
+9  ub_6     narrow      total_adult -14.90804599 -15.999196 -13.8168959
+10 ub_6       fine total_adult_ctrl  -0.08501113  -2.360725   2.1907026
+11 ub_6       fine   hmc_adult_ctrl  -1.17954292  -2.572716   0.2136306
+12 ub_6       fine      total_adult -15.05359932 -16.169573 -13.9376259
+13 ub_3   original total_adult_ctrl  -0.39185440  -2.239001   1.4552921
+14 ub_3   original   hmc_adult_ctrl  -0.71828887  -1.853554   0.4169767
+15 ub_3   original      total_adult -14.96120419 -16.337570 -13.5848382
+16 ub_3     coarse total_adult_ctrl  -0.56020066  -2.268391   1.1479892
+17 ub_3     coarse   hmc_adult_ctrl  -0.82553289  -1.971956   0.3208905
+18 ub_3     coarse      total_adult -14.71413316 -16.028319 -13.3999477
+19 ub_3     narrow total_adult_ctrl  -0.22319469  -2.043260   1.5968711
+20 ub_3     narrow   hmc_adult_ctrl  -0.84736825  -2.059857   0.3651206
+21 ub_3     narrow      total_adult -14.82130072 -16.171207 -13.4713942
+22 ub_3       fine total_adult_ctrl  -0.42374618  -2.607241   1.7597490
+23 ub_3       fine   hmc_adult_ctrl  -1.22025465  -2.640784   0.2002746
+24 ub_3       fine      total_adult -15.14690442 -16.749838 -13.5439706
+546 estimates and 224 group summaries in 59_masking/tables 
+	Command being timed: "Rscript 59_masking/section_59l_exposure_bins.R"
+	User time (seconds): 3.93
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 260392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 71143
+	Voluntary context switches: 28
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4664
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 13:22:37 UTC 2026

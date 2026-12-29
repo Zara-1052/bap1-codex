@@ -1,0 +1,91 @@
+Mon Dec 28 23:28:14 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92p2_read_markers.R
+5a2abc3bbf025ff9e7096a5abc8f2e6de1ab46a0c2869a6ab74578349f5e0cb0  92_provenance/section_92p2_read_markers.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘Rsamtools’ was built under R version 4.4.3 
+     assay genotype indexed     N
+    <char>   <char>  <lgcl> <int>
+ 1:   H2AZ     ctrl    TRUE     5
+ 2: H2AZac     ctrl    TRUE     6
+ 3: H2AZub     ctrl    TRUE     6
+ 4:   H2AZ      mut    TRUE     5
+ 5: H2AZac      mut    TRUE     6
+ 6: H2AZub      mut    TRUE     6
+ 7:   H2AZ     ctrl   FALSE     5
+ 8: H2AZac     ctrl   FALSE     6
+ 9: H2AZub     ctrl   FALSE     6
+10:   H2AZ      mut   FALSE     5
+11: H2AZac      mut   FALSE     6
+12: H2AZub      mut   FALSE     6
+    genotype replicate  fp_ratio bap1_del bap1_flank bap1_ratio all_reads_del
+      <char>     <int>     <num>    <int>      <int>      <num>         <int>
+ 1:     ctrl         1  72.62566       14        104 0.23332032            14
+ 2:     ctrl         2  32.87226       12        113 0.18406053            18
+ 3:     ctrl         3  47.38979       19        180 0.18295276            19
+ 4:     ctrl         4  31.12015       13         69 0.32655184            13
+ 5:     ctrl         5  30.35664        0        104 0.00000000             0
+ 6:      mut         1 138.74617        0        125 0.00000000             0
+ 7:      mut         2 154.68402        0        124 0.00000000             0
+ 8:      mut         3 123.67717        2         82 0.04227407             2
+ 9:      mut         4 105.49167        6         91 0.11427934             6
+10:      mut         5  90.30846        0         68 0.00000000             0
+    all_flank
+        <int>
+ 1:       115
+ 2:       127
+ 3:       197
+ 4:        75
+ 5:       113
+ 6:       143
+ 7:       135
+ 8:        88
+ 9:        97
+10:        73
+Saved 34 indexed BAM results under 92_provenance/tables/markers 
+	Command being timed: "Rscript 92_provenance/section_92p2_read_markers.R"
+	User time (seconds): 5.12
+	System time (seconds): 0.30
+	Percent of CPU this job got: 92%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 414860
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 109062
+	Voluntary context switches: 975
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 220976
+	File system outputs: 88
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:28:20 UTC 2026

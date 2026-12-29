@@ -1,0 +1,62 @@
+Sat Dec 26 15:20:30 UTC 2026
+Rscript 09_endpoint_effects/section_09e_early_groups.R
+08140dd81f361d974fe63c7e50e983d1c2bc407599f93fe1506cdece35b2550d  09_endpoint_effects/section_09e_early_groups.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 15 × 8
+   panel             quintile     n   old corrected      m      h   total
+   <chr>                <int> <int> <int>     <int>  <dbl>  <dbl>   <dbl>
+ 1 historical               1   245     0         0 -1.49   1.19  -0.297 
+ 2 historical               2   244     0         0 -1.27   0.745 -0.526 
+ 3 historical               3   244    15        15 -0.932  0.212 -0.721 
+ 4 historical               4   244    79        79  0.130 -0.735 -0.603 
+ 5 historical               5   244   100       100  1.26  -1.19   0.0733
+ 6 young_transformed        1    46     0         0 -2.00   2.08   0.0911
+ 7 young_transformed        2    45     0         0 -2.02   1.15  -0.864 
+ 8 young_transformed        3    45     0         0 -1.52   0.878 -0.643 
+ 9 young_transformed        4    45    13        13 -0.456 -0.495 -0.946 
+10 young_transformed        5    45    12        12  0.284 -0.691 -0.410 
+11 young_edgeR              1    50     0         0 -1.91   1.96   0.0547
+12 young_edgeR              2    49     0         0 -1.93   0.949 -0.984 
+13 young_edgeR              3    49     0         0 -1.46   0.857 -0.601 
+14 young_edgeR              4    49     9         9 -0.807 -0.122 -0.926 
+15 young_edgeR              5    49    15        15  0.485 -0.682 -0.199 
+       
+        FALSE  TRUE
+  FALSE 19821     0
+  TRUE      0   277
+# A tibble: 6 × 6
+  version    panel              largest signs intervals equivalence
+  <chr>      <chr>                <dbl> <int>     <int>       <int>
+1 adult_only historical        0.000269     0         0           0
+2 adult_only young_edgeR       0.000313     0         0           0
+3 adult_only young_transformed 0.000340     0         0           0
+4 both       historical        0.000269     0         0           0
+5 both       young_edgeR       0.000313     0         0           0
+6 both       young_transformed 0.000340     0         0           0
+Saved fixed-membership and reselected estimates in 09_endpoint_effects/tables 
+	Command being timed: "Rscript 09_endpoint_effects/section_09e_early_groups.R"
+	User time (seconds): 2.80
+	System time (seconds): 0.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 207316
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 71405
+	Voluntary context switches: 28
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 328
+	File system outputs: 73688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 15:20:33 UTC 2026

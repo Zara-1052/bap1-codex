@@ -1,0 +1,145 @@
+Sat Dec 26 12:10:58 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38p4_reference_models.R
+5ab94d879bd30eee9efdb32a0aae4eea8e0e51cc5bc652be27522427a2807bd8  38_gene_contacts/section_38p4_reference_models.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+$granule
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "P7_gc"        "P14_gc"      
+[16] "adult_gc"     "P7_gc2"       "P14_gc2"      "adult_gc2"   
+
+$granule_only
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P7_gc"        "P14_gc"      
+[11] "adult_gc"     "P7_gc2"       "P14_gc2"      "adult_gc2"   
+
+$joint
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "P7_gc"        "P14_gc"      
+[16] "adult_gc"     "P7_other"     "P14_other"    "adult_other"  "ac10"        
+[21] "ac14"         "ac20"         "cov_c"        "near_100_c"   "near_500_c"  
+[26] "ar_tpm"       "P7_gc2"       "P14_gc2"      "adult_gc2"    "P7_other2"   
+[31] "P14_other2"   "adult_other2" "ac102"        "ac142"        "ac202"       
+[36] "cov_c2"       "near_100_c2"  "near_500_c2"  "ar_tpm2"     
+
+raw prediction scores NA NA NA NA 
+shape prediction scores 0.0157 0.0151 0.025 0.0238 
+P12 prediction scores 0.0734 0.0946 0.1013 0.0963 
+granule prediction scores 0.0801 0.1019 0.287 0.2712 
+granule_only prediction scores 0.0256 0.0267 0.2741 0.2598 
+other prediction scores 0.0746 0.096 0.1824 0.1704 
+other_only prediction scores 0.0168 0.0166 0.154 0.1428 
+P7 prediction scores 0.0754 0.0966 0.1757 0.167 
+adult prediction scores 0.0731 0.0945 0.2862 0.2706 
+acetyl prediction scores 0.2137 0.2461 0.2432 0.2438 
+acetyl_only prediction scores 0.2036 0.2372 0.2084 0.2111 
+external prediction scores 0.2391 0.2732 0.3297 0.3206 
+external_only prediction scores 0.2197 0.2551 0.3197 0.3117 
+own prediction scores 0.0744 0.0957 0.2331 0.2197 
+local prediction scores 0.078 0.0986 0.2639 0.2491 
+both prediction scores 0.0778 0.0984 0.2681 0.253 
+joint prediction scores 0.2493 0.2838 0.3405 0.3308 
+66978 bins and 277858 triplets available for normal-reference models
+Compared raw across six contact subsets
+Compared shape across six contact subsets
+Compared P12 across six contact subsets
+Compared granule across six contact subsets
+Compared granule_only across six contact subsets
+Compared other across six contact subsets
+Compared other_only across six contact subsets
+Compared P7 across six contact subsets
+Compared adult across six contact subsets
+Compared acetyl across six contact subsets
+Compared acetyl_only across six contact subsets
+Compared external across six contact subsets
+Compared external_only across six contact subsets
+Compared own across six contact subsets
+Compared local across six contact subsets
+Compared both across six contact subsets
+Compared joint across six contact subsets
+            model       group  rows genes chromosomes target    stat      value
+           <char>      <char> <int> <int>       <int> <char>  <char>      <num>
+ 1:           P12 P13_other15 28169   592          19      F rho_gap 0.19272875
+ 2:            P7 P13_other15 28169   592          19      F rho_gap 0.15079371
+ 3:        acetyl P13_other15 28169   592          19      F rho_gap 0.15288503
+ 4:   acetyl_only P13_other15 28169   592          19      F rho_gap 0.17871613
+ 5:         adult P13_other15 28169   592          19      F rho_gap 0.04776610
+ 6:          both P13_other15 28169   592          19      F rho_gap 0.05474347
+ 7:      external P13_other15 28169   592          19      F rho_gap 0.06556036
+ 8: external_only P13_other15 28169   592          19      F rho_gap 0.07360434
+ 9:       granule P13_other15 28169   592          19      F rho_gap 0.04681009
+10:  granule_only P13_other15 28169   592          19      F rho_gap 0.04378564
+11:         joint P13_other15 28169   592          19      F rho_gap 0.04517241
+12:         local P13_other15 28169   592          19      F rho_gap 0.05874369
+13:         other P13_other15 28169   592          19      F rho_gap 0.13096608
+14:    other_only P13_other15 28169   592          19      F rho_gap 0.13550504
+15:           own P13_other15 28169   592          19      F rho_gap 0.07674438
+16:           raw P13_other15 28169   592          19      F rho_gap 0.20591795
+17:         shape P13_other15 28169   592          19      F rho_gap 0.22981964
+               lo        hi
+            <num>     <num>
+ 1:  0.1136437410 0.2718138
+ 2:  0.0835899122 0.2179975
+ 3:  0.0787784056 0.2269917
+ 4:  0.1103725905 0.2470597
+ 5: -0.0209219753 0.1164542
+ 6: -0.0162309160 0.1257179
+ 7:  0.0081314804 0.1229892
+ 8:  0.0187859935 0.1284227
+ 9: -0.0244889455 0.1181091
+10: -0.0215045609 0.1090758
+11: -0.0140629236 0.1044077
+12: -0.0119066371 0.1293940
+13:  0.0558888758 0.2060433
+14:  0.0578262441 0.2131838
+15: -0.0004198549 0.1539086
+16:  0.1307012588 0.2811346
+17:  0.1537166636 0.3059226
+Saved normal-reference transfer results in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38p4_reference_models.R"
+	User time (seconds): 83.39
+	System time (seconds): 1.45
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:24.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 855404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 716946
+	Voluntary context switches: 33
+	Involuntary context switches: 121
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:12:23 UTC 2026

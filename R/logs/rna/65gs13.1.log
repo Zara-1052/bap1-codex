@@ -1,0 +1,97 @@
+Mon Dec 28 22:44:07 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_scale/section_65gs13_heldout_fragments.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+6755 selected gains and 460 selected losses
+  assignment                 track stage  batch genotype      E_up    E_down
+1   original P12_gst_ctrl_260404_1   P12 260404     ctrl -5.475240 -8.541961
+2   original P12_gst_ctrl_260404_2   P12 260404     ctrl -5.395463 -8.625067
+3   original  P12_gst_mut_260404_1   P12 260404      mut -5.122295 -8.694492
+4   original  P12_gst_mut_260404_2   P12 260404      mut -5.258285 -8.821330
+5   original P13_gst_ctrl_260226_1   P13 260226     ctrl -5.474171 -8.696391
+6   original P13_gst_ctrl_260226_2   P13 260226     ctrl -5.221297 -8.560327
+     E_upbg      FRiP  gain loss   total  outside
+1 -8.047688 -2.796634 58592 6993 2606453 15503640
+2 -8.118221 -2.926253 48467 5167 2040057 13467102
+3 -7.920902 -2.992349 48493 4077 1689054 11751905
+4 -8.041238 -2.978671 48080 4068 1840204 12665378
+5 -8.106290 -2.847868 22304 2390  991454  6146379
+6 -7.961209 -2.941162 21554 2130  804072  5371438
+     assignment stage  batch E_up_mut_minus_ctrl E_down_mut_minus_ctrl
+1      original adult 250724          1.45227351            -1.7860854
+2  outside_only adult 250724          1.45227351            -1.7860854
+3        unique adult 250724          1.45224117            -1.7861050
+4      original adult 250917          1.72887339            -1.3166309
+5  outside_only adult 250917          1.72887339            -1.3166309
+6        unique adult 250917          1.72875954            -1.3167364
+7      original   P13 260226          0.05504582            -0.1979660
+8  outside_only   P13 260226          0.05504582            -0.1979660
+9        unique   P13 260226          0.05489927            -0.1981055
+10     original adult 260404          1.64229660            -0.8772241
+11 outside_only adult 260404          1.64229660            -0.8772241
+12       unique adult 260404          1.64200056            -0.8775134
+13     original   P12 260404          0.24506153            -0.1743973
+14 outside_only   P12 260404          0.24506153            -0.1743973
+15       unique   P12 260404          0.24518638            -0.1742872
+   E_upbg_mut_minus_ctrl FRiP_mut_minus_ctrl
+1            1.454150222         0.002845587
+2            1.454153858         0.002845587
+3            1.454141137         0.002865207
+4            1.874571462         0.122237550
+5            1.874578930         0.122237550
+6            1.874570559         0.122343030
+7            0.009610660        -0.039294921
+8            0.009638487        -0.039294921
+9            0.009631509        -0.039155350
+10           2.222295989         0.484010928
+11           2.222298298         0.484010928
+12           2.222291493         0.484300167
+13           0.101884277        -0.124066024
+14           0.101880762        -0.124066024
+15           0.101895534        -0.124176097
+# A tibble: 12 × 8
+   assignment   age   genotype  mean count   min   max frip_share
+   <chr>        <chr> <chr>    <dbl> <int> <dbl> <dbl>      <dbl>
+ 1 original     adult ctrl     -2.58     8 -2.90 -2.22      0.167
+ 2 original     adult mut      -2.45     8 -2.59 -2.32      0.184
+ 3 original     young ctrl     -2.86     7 -2.94 -2.77      0.138
+ 4 original     young mut      -2.92     7 -2.99 -2.77      0.132
+ 5 outside_only adult ctrl     -2.58     8 -2.90 -2.22      0.167
+ 6 outside_only adult mut      -2.45     8 -2.59 -2.32      0.184
+ 7 outside_only young ctrl     -2.86     7 -2.94 -2.77      0.138
+ 8 outside_only young mut      -2.92     7 -2.99 -2.77      0.132
+ 9 unique       adult ctrl     -2.58     8 -2.90 -2.22      0.167
+10 unique       adult mut      -2.45     8 -2.59 -2.32      0.184
+11 unique       young ctrl     -2.86     7 -2.94 -2.77      0.138
+12 unique       young mut      -2.92     7 -2.99 -2.77      0.132
+# A tibble: 10 × 10
+   stage  batch assignment share_in_lab_UP_ctrl share_in_lab_UP_mut
+   <chr>  <int> <chr>                     <dbl>               <dbl>
+ 1 P12   260404 original                0.00344             0.00377
+ 2 P13   260226 original                0.00370             0.00377
+ 3 adult 250724 original                0.00958             0.0338 
+ 4 adult 250917 original                0.00527             0.0207 
+ 5 adult 260404 original                0.00659             0.0307 
+ 6 P12   260404 unique                  0.00344             0.00377
+ 7 P13   260226 unique                  0.00370             0.00377
+ 8 adult 250724 unique                  0.00958             0.0338 
+ 9 adult 250917 unique                  0.00527             0.0207 
+10 adult 260404 unique                  0.00659             0.0307 
+# ℹ 5 more variables: log2_UP_share_mut_over_ctrl <dbl>,
+#   predicted_dilution_rest <dbl>, share_in_all_windows_ctrl <dbl>,
+#   share_in_all_windows_mut <dbl>, predicted_dilution_outside_windows <dbl>
+   batch n_windows aggregate_log2 median_window_log2 all_ns
+1 250724    187781   -0.168262587        -0.12028165 190749
+2 250917    190728   -0.004035912        -0.06612116 190749
+3 260404    189006    0.314997621         0.09482011 190749
+  aggregate_same_windows aggregate_q1_by_count aggregate_q2_by_count
+1           -0.167680331           -0.05670398           -0.07659673
+2           -0.004050607           -0.03016928           -0.06235159
+3            0.316502274           -0.23074952           -0.18518322
+  aggregate_q3_by_count aggregate_q4_by_count aggregate_q5_by_count
+1           -0.08070948           -0.08602531           -0.25648033
+2           -0.07387154           -0.06052800            0.08984557
+3           -0.09598572            0.11196129            0.74977910
+Saved scale-independent genotype comparisons and denominator tests in 65_gst_scale/tables 
+Mon Dec 28 22:44:10 UTC 2026

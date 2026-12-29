@@ -1,0 +1,125 @@
+Tue Dec 29 01:41:19 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 94_claims/section_94q35_linked_interval.R
+0a98d568fae7cca67f5affcd951fe4ef8ee77c2f6f5cff6132fad42ac0180171  94_claims/section_94q35_linked_interval.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom  n
+1  chr8 28
+        genotype carrier  n
+1           ctrl    TRUE 25
+2            mut    TRUE 25
+3 wt_development    TRUE  4
+   mb tested called mut_carriers n_mut ctrl_carriers n_ctrl included_bp
+1  44  FALSE  FALSE           NA    NA            NA     NA           0
+2  45  FALSE  FALSE            1     1             0      0           0
+3  46  FALSE  FALSE           NA    NA            NA     NA           0
+4  47  FALSE  FALSE           NA    NA            NA     NA           0
+5  48  FALSE  FALSE           NA    NA            NA     NA           0
+6  49  FALSE  FALSE            0     0             0      1      175000
+7  51  FALSE  FALSE            3     7             0      8           0
+8  52  FALSE  FALSE           NA    NA            NA     NA           0
+9  53  FALSE  FALSE           NA    NA            NA     NA           0
+10 55  FALSE  FALSE            2     6             0      7           0
+11 69   TRUE   TRUE           24    25            11     25           0
+12 70   TRUE   TRUE           25    25            11     25           0
+13 71   TRUE   TRUE           25    25            11     25           0
+           rule    start      end inside hits     odds        lo       hi
+1  initial_core 49000000 69000000     84   11 1.619220 0.7727297 3.078990
+2 minority_core 47500000 69000000     92   14 1.931890 1.0072751 3.448887
+3 extended_test 44000000 69000000    118   15 1.566154 0.8437806 2.713594
+4   review_flag 30000000 72000000    277   25 1.064210 0.6734495 1.614281
+           p holm_four already_flagged
+1 0.16525575 0.3994538          175000
+2 0.03617427 0.1446971          175000
+3 0.13315126 0.3994538          175000
+4 0.74493093 0.7449309        13175000
+         model               gene_id gene_symbol    start      end      mid
+1     retained ENSMUSG00000038102.15    Trappc11 47490114 47533470 47511792
+2     retained  ENSMUSG00000074357.3    AA386476 47675390 47685239 47680314
+3     retained ENSMUSG00000031561.15       Tenm3 48227681 48844026 48535854
+4 requantified ENSMUSG00000038102.15    Trappc11 47490114 47533470 47511792
+5 requantified  ENSMUSG00000074357.3    AA386476 47675390 47685239 47680314
+6 requantified ENSMUSG00000031561.15       Tenm3 48227681 48844026 48535854
+        padj positive minority_core_contained
+1 0.02192088     TRUE                   FALSE
+2 0.02562182     TRUE                    TRUE
+3 0.01856672     TRUE                    TRUE
+4 0.02225808     TRUE                   FALSE
+5 0.02549934     TRUE                    TRUE
+6 0.01779265     TRUE                    TRUE
+           rule hits inside gain_fraction_inside gain_fraction_outside
+1  initial_core  102    134            0.7611940             0.4041947
+2 minority_core  118    161            0.7329193             0.4040697
+3 extended_test  158    220            0.7181818             0.4036720
+4   review_flag  312    509            0.6129666             0.4027464
+# A tibble: 6 × 6
+  coordinates group               n   low mean_fpm  high
+  <chr>       <chr>           <int> <dbl>    <dbl> <dbl>
+1 corrected   carrier_control     1  429.     429.  429.
+2 corrected   ctrl                5  408.     457.  503.
+3 corrected   mut                 6  760.     852. 1028.
+4 previous    carrier_control     1  429.     429.  429.
+5 previous    ctrl                5  408.     457.  503.
+6 previous    mut                 6  760.     852. 1028.
+         region windows        rho rho_unrounded
+1 all autosomes    1649 -0.0259801   -0.02598933
+2          chr8      72 -0.1784104   -0.17841041
+# A tibble: 8 × 6
+  family windows scored nonB6_observed tested nominal
+  <chr>    <int>  <int>          <int>  <int>   <int>
+1 Esp          3      3              0      3       0
+2 Hox          5      5              0      5       0
+3 Mup          3      3              1      2       0
+4 Olfr        62     52              7     49       0
+5 Scgb         4      4              0      3       0
+6 Skint        1      1              0      1       0
+7 Vmn1r       19     13              0     13       0
+8 Vmn2r       19     14              4     14       0
+Saved the chr8 and genome-wide comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q35_linked_interval.R"
+	User time (seconds): 0.76
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 118292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35545
+	Voluntary context switches: 29
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:41:20 UTC 2026

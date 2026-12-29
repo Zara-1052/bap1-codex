@@ -1,0 +1,49 @@
+Sat Dec 26 16:27:05 UTC 2026
+Rscript 62_mixture_critique/section_62f_missing_profiles.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+$m
+                 A        B
+Granule   53.19830 64.39070
+Purkinje  50.47479 68.69310
+Golgi     61.05115 74.89173
+MLI       50.13585 61.63848
+MLI_Cdh22 50.89152 64.13109
+Bergmann  37.18292 53.12920
+Oligo     49.27801 65.26977
+
+$change
+         A          B 
+-10.335735   6.912798 
+
+$control
+            A        B
+[1,] 26.68017 38.17971
+[2,] 60.42779 69.75590
+
+sys:1: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+  success maximum_missing  missing_c  missing_m tv offset_in_solution  fitted_A
+1    TRUE      0.05297407 0.05297407 0.05297407  1          -2.459094 -10.33573
+  fitted_B ctrl_Granule ctrl_Purkinje ctrl_Golgi ctrl_MLI ctrl_MLI_Cdh22
+1 6.912798    0.9470259             0          0        0              0
+  ctrl_Bergmann ctrl_Oligo ctrl_other_A ctrl_other_B mut_Granule mut_Purkinje
+1             0          0          100            0           0    0.9470259
+  mut_Golgi mut_MLI mut_MLI_Cdh22 mut_Bergmann mut_Oligo mut_other_A
+1         0       0             0            0         0           0
+  mut_other_B
+1         100
+shared7 mean observed 17.24853 common-profile range 7.025909 
+shared7 11 observed 16.85569 common-profile range 6.804736 
+shared7 12 observed 17.62814 common-profile range 7.012017 
+shared7 21 observed 16.83596 common-profile range 6.736501 
+shared7 22 observed 17.67434 common-profile range 7.550382 
+shared12 mean observed 17.03956 common-profile range 8.12959 
+shared12 11 observed 16.6638 common-profile range 8.355731 
+shared12 12 observed 17.67842 common-profile range 8.785075 
+shared12 21 observed 16.35482 common-profile range 7.852033 
+shared12 22 observed 17.46118 common-profile range 8.204722 
+          success
+spec       FALSE TRUE
+  shared12   156  564
+  shared7    147  573
+1440 feasibility tests saved to 62_mixture_critique/tables 
+Sat Dec 26 16:27:17 UTC 2026

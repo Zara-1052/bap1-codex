@@ -1,0 +1,65 @@
+Sat Dec 26 16:57:28 UTC 2026
+Rscript 63_chromatin_identity/section_63i_retention.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+    library core   A   B n_ref core_ref flankA_ref flankB_ref n_mut core_mut
+7 ATAC_mut1   28 597 222     6      169       1981        779     5       17
+  flankA_mut flankB_mut
+7       1304        416
+ estimate        lo        hi 
+0.5813743 0.3650776 0.8992058 
+estimate       lo       hi 
+3.086380 1.588878 6.140338 
+Iteration 0 excluded ATAC_mut1, H2AK119ubLateCtrl3, H2AZ_adult_ctrl5, H3K36me2_260221_i21_adult_ctrl4 
+Iteration 1 excluded ATAC_mut1, H2AK119ubLateCtrl3, H2AZ_adult_ctrl5, H3K36me2_260221_i21_adult_ctrl4 
+                            library core flank_B      retB    retB_lo   retB_hi
+7                         ATAC_mut1   28     222 0.5813743 0.36507756 0.8992058
+17                 H2AZ_adult_ctrl5    0      33 0.0000000 0.00000000 0.7659582
+178              H2AK119ubLateCtrl3   11     132 0.5137363 0.24094832 0.9995125
+197 H3K36me2_260221_i21_adult_ctrl4    2      46 0.7672634 0.08336916 3.4088294
+        vsMB       class2   atoh1_call
+7   3.086380      between cre_neg_like
+17  0.000000 mutant_level cre_neg_like
+178 2.733333      between     cre_like
+197 1.440994   unresolved     cre_like
+                                       verdict
+7                        MISMATCH_corroborated
+17  bap1_disagrees_cre_agrees_or_uninformative
+178                      MISMATCH_corroborated
+197  cre_marker_opposite_label_bap1_unresolved
+                 class2_phi2
+class2            below_mutants control_level flanks_disagree mutant_level
+  above_controls              0             0               1            0
+  below_mutants               1             0               0            1
+  control_level               0            55               3            0
+  flanks_disagree             0             3               2            0
+  mutant_level                0             0              11           40
+  no_reference                0             0               0            0
+  unresolved                  0             0               0            0
+                 class2_phi2
+class2            no_reference unresolved
+  above_controls             0          0
+  below_mutants              0          0
+  control_level              0         16
+  flanks_disagree            0          1
+  mutant_level               1         17
+  no_reference               1          0
+  unresolved                 0          1
+                                            label
+verdict                                      ctrl mut wt_dev
+  bap1_disagrees_cre_agrees_or_uninformative    3   1      0
+  consistent                                   82  72      0
+  cre_marker_opposite_label_bap1_unresolved     3   0      0
+  MISMATCH_corroborated                         1   1      0
+  no_same_mark_control                          2   3      0
+  reference_wt                                  0   0      8
+  unresolved_sparse                            30  42      0
+                   group n_ctrl n_mut pooled_mut_retB         lo        hi
+1      ATAC|adult|counts      6     5       0.1883677 0.10578302 0.3163801
+7   H2AK119ub|P12|counts      4     4       0.1541889 0.05337103 0.3675673
+8 H2AK119ub|adult|counts      5     6       0.1879523 0.09982543 0.3323179
+  ctrl_core ctrl_flankB mut_core mut_flankB
+1       169         779       17        416
+7        51         346        6        264
+8        91         561       15        492
+Saved historical per-library and per-mark measurements to 63_chromatin_identity/historical 
+Sat Dec 26 16:57:31 UTC 2026

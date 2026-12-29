@@ -1,0 +1,77 @@
+Tue Dec 29 02:41:26 UTC 2026
+Rscript 97_conference/section_97cf03_compartments.R
+dafdeb377251e07e9a18f5d0db973895b3bcf8e1f82b24e6e922f7b82081fcb9  97_conference/section_97cf03_compartments.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+[1] "/expanse/lustre/projects/csd940/ctea/homer/bwt2_bam/tags/ctrl_M1/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp"
+[2] "/expanse/lustre/projects/csd940/ctea/homer/bwt2_bam/tags/ctrl_M2/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp"
+[3] "/expanse/lustre/projects/csd940/ctea/homer/bwt2_bam/tags/ctrl_M3/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp"
+[4] "/expanse/lustre/projects/csd940/ctea/homer/bwt2_bam/tags/mut_M1/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp" 
+[5] "/expanse/lustre/projects/csd940/ctea/homer/bwt2_bam/tags/mut_M2/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp" 
+[6] "/expanse/lustre/projects/csd940/ctea/homer/bwt2_bam/tags/mut_M3/tagdirs/tagdirs.25x50kb.PC1.bedGraph bedGraph avg over given bp" 
+  compartment  shift     n
+1           A A to B  1611
+2           A B to A  2151
+3           A Stable 44445
+4           B A to B  1093
+5           B B to A  3334
+6           B Stable 51437
+# A tibble: 6 × 13
+  bin_row gene  chr       start       end dist_to_tss mean_ctrl_pc1 difference
+    <int> <chr> <chr>     <int>     <int>       <int>         <dbl>      <dbl>
+1   73588 Syt1  chr10 109000000 109025000       -1525         1.22      -0.836
+2   78959 Syt1  chr10 108975000 109000000       21611         1.43      -0.971
+3    9371 Syt1  chr10 109025000 109050000      -26525         0.789     -0.725
+4   60659 Syt1  chr10 108950000 108975000       46611         1.49      -1.23 
+5   56331 Syt1  chr10 109050000 109075000      -51525         0.658     -0.714
+6    3444 Syt1  chr10 108925000 108950000       71611         1.47      -1.36 
+# ℹ 5 more variables: adj_pvalue <dbl>, compartment <chr>, shift <chr>,
+#   rank <int>, tied_min <int>
+  missing    n
+1     DNA 6049
+2     bin 4875
+                    test positive_set_n expected_compartment    a   b    c    d
+1 mC hyper -> A enriched           6266                    A 6022 244 6329 3499
+  odds_ratio ci_lower ci_upper p_value pct_in_expected pct_in_other
+1   13.64231 11.91581  15.6693       0        48.75719     6.518835
+                     test positive_set_n expected_compartment    a    b    c
+1  mC hyper -> A enriched           6266                    A 6022  244 6329
+2   mC hypo -> B enriched           2834                    B  906 1928 2837
+3  hmC hypo -> A enriched           7917                    A 7418  499 4933
+4 hmC hyper -> B enriched           1772                    B  782  990 2961
+      d odds_ratio  ci_lower  ci_upper      p_value pct_in_expected
+1  3499  13.642312 11.915812 15.669303 0.000000e+00        48.75719
+2 10423   1.726308  1.577141  1.889031 8.334916e-32        24.20518
+3  3244   9.774483  8.829709 10.833161 0.000000e+00        60.05991
+4 11361   3.030380  2.732415  3.360609 4.301792e-95        20.89233
+  pct_in_other
+1     6.518835
+2    15.610072
+3    13.331552
+4     8.015545
+Saved the four compartment comparisons in 97_conference/tables 
+	Command being timed: "Rscript 97_conference/section_97cf03_compartments.R"
+	User time (seconds): 5.13
+	System time (seconds): 0.22
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 278688
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 79680
+	Voluntary context switches: 35
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 65728
+	File system outputs: 24224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:41:32 UTC 2026

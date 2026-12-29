@@ -1,0 +1,34 @@
+Tue Dec 29 01:13:49 UTC 2026
+Rscript 29_protocol/section_29pr07_checkpoints.R
+       name              label     state                          signal
+     <char>             <char>    <char>                          <char>
+1:  prepare mask_first_archive completed                            more
+2:  prepare    mask_first_trim completed                            more
+3:   paired       mask_step_91 completed                            more
+4: esc_full  esc_full_step_123 completed                            more
+5: esc_full  esc_full_step_124 completed deferred at collection boundary
+        name invocations completed failed interrupted finished measured
+      <char>       <int>     <int>  <int>       <int>    <int>    <int>
+1:     adult          67        65      0           2        1        8
+2:   prepare           2         2      0           0        0        1
+3:    paired          91        89      1           1        0       13
+4:    normal         140       133      1           6        1        4
+5:       rna          16        15      1           0        1       14
+6:   shipman          12        11      0           1        1        6
+7:  depleted          39        36      0           3        0        3
+8: esc_pilot          12        12      0           0        0        2
+9:  esc_full         124       121      1           2        0       14
+                                     evidence
+                                       <char>
+1:                          reported finished
+2: verified downstream, no final prepare call
+3:                    stopped at named target
+4:                          reported finished
+5:                          reported finished
+6:                          reported finished
+7:                    stopped at named target
+8:                         two pilot profiles
+9:                 deferred after last target
+Saved 503 checkpoint calls and separate per-series sample lists in 29_protocol/tables 
+Tue Dec 29 01:13:49 UTC 2026
+status=0

@@ -1,0 +1,80 @@
+Tue Dec 29 01:50:08 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 94_claims/section_94q37_age_and_separation.R
+4907a8eff3df473cfe5a98b02ab7c5657e898584344d966372d56796a78efde8  94_claims/section_94q37_age_and_separation.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 8
+  stage libraries_ctrl libraries_mut log2_late_early_ctrl log2_late_early_mut
+  <chr>          <int>         <int>                <dbl>               <dbl>
+1 P12                4             4                -1.16              -0.805
+2 adult              5             5                 2.89               2.38 
+# ℹ 3 more variables: effect <dbl>, retained <dbl>, fraction_lost <dbl>
+                 series  difference          t_lo       t_hi excludes_zero_z
+1              frag_RoM  0.12725579 -0.0116193858  0.2661310            TRUE
+2           frag_MoL_p1  0.08366012 -0.0598991705  0.2272194           FALSE
+3        track_RoM_zero  0.13568890 -0.0008215412  0.2721993            TRUE
+4 frag_RoM_farflank_sub -0.02646556 -0.1588695611  0.1059384           FALSE
+5 frag_local_enrichment -0.38554670 -0.5831879354 -0.1879055            TRUE
+  excludes_zero_t
+1           FALSE
+2           FALSE
+3           FALSE
+4           FALSE
+5            TRUE
+  max_lam min_difference max_difference intervals_spanning_zero  n
+1     0.5     0.08750117      0.1272558                      21 21
+# A tibble: 4 × 6
+  measurement method       adult    P12 adult_minus_P12 percent_of_adult
+  <chr>       <chr>        <dbl>  <dbl>           <dbl>            <dbl>
+1 track       ratio       -0.490 -0.229          -0.261             46.8
+2 track       average_log -0.459 -0.235          -0.224             51.1
+3 fragments   RoM         -0.495 -0.239          -0.255             48.3
+4 fragments   MoL_p1      -0.452 -0.231          -0.222             51.0
+Saved the age contrasts in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q37_age_and_separation.R"
+	User time (seconds): 0.83
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 121976
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36404
+	Voluntary context switches: 29
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:50:09 UTC 2026

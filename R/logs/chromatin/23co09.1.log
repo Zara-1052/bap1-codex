@@ -1,0 +1,69 @@
+Mon Dec 28 23:42:03 UTC 2026
+Rscript 23_peak_coordinates/section_23co09_peak_decisions.R
+        mark analysis   method   design tested up_before up_after down_before
+      <char>   <char>   <char>   <char>  <int>     <int>    <int>       <int>
+1: H2AK119ub  initial M1_depth genotype  40768     15940    15938        4609
+   down_after changed changed_at_unchanged_count FDR_crossings sign_changes
+        <int>   <int>                      <int>         <int>        <int>
+1:       4606       7                          1             7            5
+   max_abs_log2 max_abs_FDR largest_chrom largest_start largest_end
+          <num>       <num>        <char>         <int>       <int>
+1:   0.03303151  0.04884431          chr7     101345791   101346731
+                                                    model_before
+                                                          <char>
+1: 24_normalization/tables/fits/H2AK119ub/M1_depth__genotype.rds
+                                                                         model_after
+                                                                              <char>
+1: 23_peak_coordinates/tables/24_normalization/fits/H2AK119ub/M1_depth__genotype.rds
+        mark analysis   method   design  chrom workbook_start bed_start
+      <char>   <char>   <char>   <char> <char>          <int>     <int>
+1: H2AK119ub  initial M1_depth genotype   chr1      191349225 191349224
+2: H2AK119ub  initial M1_depth genotype   chr2      172909179 172909178
+3: H2AK119ub  initial M1_depth genotype   chr4      139760442 139760441
+4: H2AK119ub  initial M1_depth genotype   chr9       61399907  61399906
+5: H2AK119ub  initial M1_depth genotype  chr11       72048596  72048595
+6: H2AK119ub  initial M1_depth genotype  chr14       62964983  62964982
+7: H2AK119ub  initial M1_depth genotype  chr18       25608162  25608161
+         end     label kept_before kept_after extra_midpoints      as_read
+       <int>    <char>      <lgcl>     <lgcl>           <int>       <char>
+1: 191351161 invariant        TRUE       TRUE               1 below_cutoff
+2: 172910446      down        TRUE       TRUE               1         down
+3: 139762534      down        TRUE       TRUE               1         down
+4:  61401190      down        TRUE       TRUE               0         down
+5:  72052297 invariant        TRUE       TRUE               1         down
+6:  62966721        up        TRUE       TRUE               1           up
+7:  25610860        up        TRUE       TRUE               1           up
+       workbook log2_before log2_after FDR_before  FDR_after changed_label
+         <char>       <num>      <num>      <num>      <num>        <lgcl>
+1:         down  -0.3789331 -0.3831386 0.05120368 0.04728827          TRUE
+2: below_cutoff  -0.5654202 -0.5538492 0.04871323 0.05357589          TRUE
+3: below_cutoff  -0.6025840 -0.5939366 0.04872990 0.05239111          TRUE
+4: below_cutoff  -0.5959375 -0.5959384 0.04999511 0.05001085          TRUE
+5: below_cutoff  -0.4330456 -0.4292157 0.04900383 0.05130459          TRUE
+6: below_cutoff   0.4653982  0.4614953 0.04789665 0.05024495          TRUE
+7: below_cutoff   0.2831973  0.2805351 0.04951376 0.05118082          TRUE
+   changed_sign changed_FDR    difference
+         <lgcl>      <lgcl>         <num>
+1:        FALSE        TRUE -4.205549e-03
+2:        FALSE        TRUE  1.157100e-02
+3:        FALSE        TRUE  8.647453e-03
+4:        FALSE        TRUE -9.477708e-07
+5:        FALSE        TRUE  3.829888e-03
+6:        FALSE        TRUE -3.902813e-03
+7:        FALSE        TRUE -2.662281e-03
+        mark        design models min_changes max_changes largest_log2
+      <char>        <char>  <int>       <int>       <int>        <num>
+1: H2AK119ub      genotype     11           2          10   0.03382502
+2: H2AK119ub unit_genotype     11           2          10   0.03385657
+3:   H3K27ac      genotype     11           0           6   0.03259751
+4:   H3K27ac unit_genotype     11           0           3   0.02543134
+5:  H3K27me3      genotype     11           0           4   0.06996050
+6:  H3K27me3 unit_genotype     11           0           7   0.06456119
+        mark  loci among_unchanged_counts
+      <char> <int>                  <int>
+1: H2AK119ub   121                     10
+2:   H3K27ac    35                      3
+3:  H3K27me3    38                     17
+Saved 205 fitted comparisons and 1042 decision rows in 23_peak_coordinates/tables/differences 
+Mon Dec 28 23:42:13 UTC 2026
+status=0

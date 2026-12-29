@@ -1,0 +1,69 @@
+Sun Dec 27 15:35:09 UTC 2026
+Rscript 85_window_prediction/section_85f_transfer_to_markers.R
+c17505ce8a2bbad81108ce0cb846e26806f1e3ddce27b2f490a78cb30e4497fc  85_window_prediction/section_85f_transfer_to_markers.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    row comparison assignment group       weight
+1 28477      raw_U       w11F    KR 9.032582e-05
+2 28478      raw_U       w11F    KR 1.339555e-03
+3 42913      raw_U       w11F    KR 7.963224e-04
+4 42914      raw_U       w11F    KR 4.910533e-04
+5 80281      raw_U       w11F    KR 7.180007e-05
+6 80316      raw_U       w11F    KR 1.359449e-03
+  site   row chrom    start       weight    response    control        all
+1  127 19232  chr1 16294000 5.229329e-04  -8.8231907  -5.985204 -11.782247
+2  204 19309  chr1 23320500 3.292380e-03   0.8334427   2.100083  -1.580176
+3  206 19311  chr1 23322000 3.191665e-04 -10.7795944  -2.504390  -3.440999
+4  460 19565  chr1 34536000 6.381376e-05  -5.4954453 -11.141030 -15.243678
+5  547 19652  chr1 35869500 2.064127e-03 -19.1481476  -4.710226  -9.486716
+6  869 19974  chr1 38319500 1.994775e-03   8.6435852  -1.028963  -2.411425
+    all_other
+1 -13.0269411
+2  -0.9693679
+3  -2.9081728
+4 -11.3583123
+5  -8.5707623
+6  -2.4062114
+   before     after 
+1.0000000 0.9664286 
+[1] -7.723732
+# A tibble: 4 × 9
+  outcome arm   response cpg_k36 control early_U plus_KR control_other all_other
+  <chr>   <chr>    <dbl>   <dbl>   <dbl>   <dbl>   <dbl>         <dbl>     <dbl>
+1 core    Ac        7.29   1.06     3.61   5.44     7.14         0.402      3.96
+2 core    KR       -7.45  -0.559   -1.80  -0.336   -6.73        -1.79      -5.46
+3 shape   Ac        4.42  -0.225    1.57   2.79     4.46        -0.984      1.34
+4 shape   KR       -8.67  -1.06    -2.48  -1.53    -8.00        -2.33      -6.48
+# A tibble: 4 × 6
+  arm     response cpg_k36 control control_other     all
+  <chr>      <dbl>   <dbl>   <dbl>         <dbl>   <dbl>
+1 Ac         6.29    0.432   3.45          0.615  5.99  
+2 KR       -10.4    -1.74   -4.13         -3.51  -9.72  
+3 other      0.425  -0.565  -0.768        -0.898 -0.0241
+4 overlap   -3.85   -0.878   1.78         -0.985 -2.93  
+16 matched and 64 unweighted comparisons saved in 85_window_prediction/tables 
+	Command being timed: "Rscript 85_window_prediction/section_85f_transfer_to_markers.R"
+	User time (seconds): 8.56
+	System time (seconds): 0.60
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 377620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 293230
+	Voluntary context switches: 1911
+	Involuntary context switches: 39
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:35:18 UTC 2026

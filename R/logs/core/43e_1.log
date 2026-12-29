@@ -1,0 +1,94 @@
+Sat Dec 26 11:39:02 UTC 2026
+Rscript 43_specificity/section_43e_matched_dna.R
+f5276f7f800cd422dd4ca8237622aa32cd9ba9f18515eb7908a5f9cbed9a1072  43_specificity/section_43e_matched_dna.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+          evoC-Bap1-P12-ctrl-F-1 evoC-Bap1-P12-ctrl-F-2 evoC-Bap1-P12-ctrl-M-1
+case                       -2.07                  -2.20                  -2.06
+reference                  -2.01                  -2.12                  -1.99
+          evoC-Bap1-P12-ctrl-M-2 evoC-Bap1-P12-mut-F-1 evoC-Bap1-P12-mut-F-2
+case                       -1.68                 -1.98                 -2.32
+reference                  -1.90                 -2.11                 -2.62
+          evoC-Bap1-P12-mut-M-1 evoC-Bap1-P12-mut-M-2 evoC-Bap1-ctrl-F
+case                      -2.32                 -2.11           -17.09
+reference                 -2.58                 -2.63           -15.89
+          evoC-Bap1-ctrl-F-B2 evoC-Bap1-ctrl-M evoC-Bap1-ctrl-M-B2
+case                   -16.48           -16.61              -16.12
+reference              -15.54           -15.53              -15.03
+          evoC-Bap1-mut-F evoC-Bap1-mut-F-B2 evoC-Bap1-mut-M evoC-Bap1-mut-M-B2
+case                -9.73              -9.40          -10.01              -9.41
+reference          -13.11             -12.74          -13.31             -12.97
+                sample_id stage condition    sex batch loss_minus_small
+1  evoC-Bap1-P12-ctrl-F-1   P12   control female     3      -0.06091082
+2  evoC-Bap1-P12-ctrl-F-2   P12   control female     3      -0.08520304
+3  evoC-Bap1-P12-ctrl-M-1   P12   control   male     3      -0.06643398
+4  evoC-Bap1-P12-ctrl-M-2   P12   control   male     3       0.21255233
+5   evoC-Bap1-P12-mut-F-1   P12    mutant female     3       0.13015924
+6   evoC-Bap1-P12-mut-F-2   P12    mutant female     3       0.29890440
+7   evoC-Bap1-P12-mut-M-1   P12    mutant   male     3       0.26023492
+8   evoC-Bap1-P12-mut-M-2   P12    mutant   male     3       0.51759262
+9        evoC-Bap1-ctrl-F adult   control female     1      -1.19331540
+10    evoC-Bap1-ctrl-F-B2 adult   control female     2      -0.94015665
+11       evoC-Bap1-ctrl-M adult   control   male     1      -1.07759151
+12    evoC-Bap1-ctrl-M-B2 adult   control   male     2      -1.08328206
+13        evoC-Bap1-mut-F adult    mutant female     1       3.37686427
+14     evoC-Bap1-mut-F-B2 adult    mutant female     2       3.34659581
+15        evoC-Bap1-mut-M adult    mutant   male     1       3.29536638
+16     evoC-Bap1-mut-M-B2 adult    mutant   male     2       3.55788523
+Adult difference 4.467764 percentage points
+   case               model train_batch pairs difference        lo        hi
+1  loss       sequence_ATAC           0     4   5.791917  5.579697  6.004136
+2  loss         preexisting           0     4   4.467764  4.204192  4.731336
+3  loss      other_batch_CG           1     2   4.077227        NA        NA
+4  loss      other_batch_CG           2     2   4.079422        NA        NA
+5  loss       also_match_ub           0     4   4.467580  4.238337  4.696824
+6  loss       also_match_ac           0     4   1.911642  1.492237  2.331046
+7  loss also_match_response           0     4   1.933878  1.629990  2.237766
+8  gain       sequence_ATAC           0     4  -2.783138 -2.953615 -2.612661
+9  gain         preexisting           0     4  -2.461755 -2.626326 -2.297184
+10 gain      other_batch_CG           1     2  -2.415254        NA        NA
+11 gain      other_batch_CG           2     2  -2.593646        NA        NA
+12 gain       also_match_ub           0     4  -2.384852 -2.527540 -2.242165
+13 gain       also_match_ac           0     4  -1.487548 -1.684493 -1.290603
+14 gain also_match_response           0     4  -1.261000 -1.457388 -1.064612
+      chr025    chr975  min_pair  max_pair
+1   5.292865  6.342757  5.658938  5.961981
+2   3.959295  5.031494  4.286752  4.641167
+3   3.566341  4.623280  3.885367  4.269086
+4   3.546551  4.668278  3.973075  4.185769
+5   3.946117  5.036665  4.295582  4.615564
+6   1.474687  2.375455  1.585412  2.145143
+7   1.474181  2.446782  1.705454  2.096917
+8  -2.909960 -2.650369 -2.890153 -2.635657
+9  -2.591881 -2.334394 -2.573560 -2.323990
+10 -2.574151 -2.258711 -2.499423 -2.331084
+11 -2.760862 -2.437464 -2.646933 -2.540358
+12 -2.560042 -2.231280 -2.476086 -2.263774
+13 -1.632791 -1.326533 -1.671868 -1.406191
+14 -1.397134 -1.119014 -1.430637 -1.137301
+Individual pair differences and both intervals in 43_specificity/tables 
+	Command being timed: "Rscript 43_specificity/section_43e_matched_dna.R"
+	User time (seconds): 7.63
+	System time (seconds): 0.75
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 654840
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 350283
+	Voluntary context switches: 1790
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 11:39:11 UTC 2026

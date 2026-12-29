@@ -1,0 +1,103 @@
+Sat Dec 26 16:20:58 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66q1_legacy_dmr_direction.R
+b21a88bbf1a739138a4f1b72307ec817f39f3763c246ecf98703eac93cce4ebe  66_noncg/section_66q1_legacy_dmr_direction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   original corrected     N
+      <num>     <num> <int>
+1:        1         1  7513
+2:        1        -1  3262
+            gene    chr    start      end mean_mod_group1 mean_mod_group2
+          <char> <char>    <int>    <int>           <num>           <num>
+1: 0610040J01Rik   chr5 63812362 63899624       0.7617202       0.7469616
+   mod_fold_change mod_difference
+             <num>          <num>
+1:       0.9806247    -0.01475853
+       mecp2_class      n changed mixed coordinate_only
+            <char>  <int>   <int> <int>           <int>
+1:        MeCP2 Up   7686     401     1               0
+2:      MeCP2 Down   1200     547     1               0
+3: Not Significant 193764   36054   248               3
+      version     mecp2_class dmr_overlap  count  total       pct
+       <char>          <char>      <char>  <int>  <int>     <num>
+ 1:  original      MeCP2 Down   Hyper-DMR    755   1200 62.916667
+ 2:  original        MeCP2 Up   Hyper-DMR   2687   7686 34.959667
+ 3:  original Not Significant   Hyper-DMR  88844 193764 45.851655
+ 4:  original      MeCP2 Down   No CG DMR    445   1200 37.083333
+ 5:  original        MeCP2 Up   No CG DMR   4999   7686 65.040333
+ 6:  original Not Significant   No CG DMR 104920 193764 54.148345
+ 7: corrected      MeCP2 Down   Hyper-DMR    208   1200 17.333333
+ 8: corrected        MeCP2 Up   Hyper-DMR   2286   7686 29.742389
+ 9: corrected Not Significant   Hyper-DMR  52790 193764 27.244483
+10: corrected      MeCP2 Down    Hypo-DMR    547   1200 45.583333
+11: corrected        MeCP2 Up    Hypo-DMR    401   7686  5.217278
+12: corrected Not Significant    Hypo-DMR  36054 193764 18.607172
+13: corrected      MeCP2 Down   No CG DMR    445   1200 37.083333
+14: corrected        MeCP2 Up   No CG DMR   4999   7686 65.040333
+15: corrected Not Significant   No CG DMR 104920 193764 54.148345
+16:       bed      MeCP2 Down   Hyper-DMR    208   1200 17.333333
+17:       bed        MeCP2 Up   Hyper-DMR   2286   7686 29.742389
+18:       bed Not Significant   Hyper-DMR  52787 193764 27.242935
+19:       bed      MeCP2 Down    Hypo-DMR    547   1200 45.583333
+20:       bed        MeCP2 Up    Hypo-DMR    401   7686  5.217278
+21:       bed Not Significant    Hypo-DMR  36054 193764 18.607172
+22:       bed      MeCP2 Down   No CG DMR    445   1200 37.083333
+23:       bed        MeCP2 Up   No CG DMR   4999   7686 65.040333
+24:       bed Not Significant   No CG DMR 104923 193764 54.149894
+      version     mecp2_class dmr_overlap  count  total       pct
+     version columns             p    p_any_hit any_hit_odds_ratio any_hit_low
+      <char>   <int>         <num>        <num>              <num>       <num>
+1:  original       2  3.581623e-74 3.581623e-74          0.3168527   0.2786065
+2: corrected       3 2.656177e-268 3.581623e-74          0.3168527   0.2786065
+3:       bed       3 2.656177e-268 3.581623e-74          0.3168527   0.2786065
+   any_hit_high
+          <num>
+1:    0.3600509
+2:    0.3600509
+3:    0.3600509
+Saved interval assignments, all three tables and the two historical label comparisons in 66_noncg/tables/legacy56 
+	Command being timed: "Rscript 66_noncg/section_66q1_legacy_dmr_direction.R"
+	User time (seconds): 16.68
+	System time (seconds): 0.45
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 651660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 172803
+	Voluntary context switches: 60
+	Involuntary context switches: 49
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 61248
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:21:16 UTC 2026

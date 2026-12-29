@@ -1,0 +1,31 @@
+Tue Dec 29 00:17:57 UTC 2026
+Rscript verification/chromatin/check_29sh06_09.R
+29sh_runs 6 rows, 14 fields, maximum error 0 beyond 0 threshold changes 0 
+     accession selected   fraction          route ena_sra_checked full_received
+        <char>    <int>      <num>         <char>          <lgcl>        <lgcl>
+1: SRR26115384  1500000 0.10229177            ENA            TRUE          TRUE
+2: SRR26115387  1500000 0.06843094 SRA Normalized           FALSE          TRUE
+3: SRR26115383  1500000 0.05843449 SRA Normalized           FALSE          TRUE
+4: SRR26115386  1500000 0.02419468 SRA Normalized           FALSE         FALSE
+5: SRR26115382  1500000 0.06715721 SRA Normalized           FALSE         FALSE
+6: SRR26115385  1500000 0.04005489 SRA Normalized           FALSE         FALSE
+29sh_mappings 6 rows, 12 fields, maximum error 0 beyond 0 threshold changes 0 
+29sh_original_ranges 9 rows, 8 fields, maximum error 0 beyond 0 threshold changes 0 
+29sh_alignment_checks 18 rows, 14 fields, maximum error 0 beyond 0 threshold changes 0 
+29sh_full_verification 3 rows, 19 fields, maximum error 0 beyond 0 threshold changes 0 
+                     log   accession status           stage
+                  <char>      <char>  <int>          <char>
+1:   external_read_1.log SRR26115384      1 source transfer
+2:   external_read_4.log SRR26115387      1 source transfer
+3:    archive_step_5.log SRR26115386     NA  SRA extraction
+4: depletion_step_11.log SRR26115387     NA  SRA extraction
+5: depletion_step_26.log SRR26115383     NA           align
+6: depletion_step_27.log SRR26115383     NA           align
+29sh_alignment_logs 18 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+   reference  runs autosomal  mapq30
+      <char> <int>     <int>   <int>
+1:      hard     6   2160262 1882761
+2:      full     3   3119036 2481869
+All observed spot sets and 18 accepted alignment blocks checked. Missing ten ENA mate digests, original reads and three remaining full-index products.
+Tue Dec 29 00:17:59 UTC 2026
+status=0

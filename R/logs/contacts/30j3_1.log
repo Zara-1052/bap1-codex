@@ -1,0 +1,114 @@
+Sun Dec 27 17:07:39 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 30_loops/section_30j3_contact_gradients.R
+22d88f69788f393e93fbdadc4c8a9e77d42a869876f6314c91aa843d2c56041a  30_loops/section_30j3_contact_gradients.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     rule  loop_id cluster anchor  chrom    start      end      logFC
+   <char>   <char>   <int>  <int> <char>    <int>    <int>      <num>
+1:    lab loop_506    9889      2   chr1 88275000 88280000 -0.6625916
+        direction loop_number peaks peak_row k27ac_db k27ac_fold k27ac_bw
+           <char>       <int> <int>    <int>    <num>      <num>    <num>
+1: down_in_mutant         506     0       NA       NA         NA   16.985
+   native_mean use_summary   edition
+         <num>      <lgcl>    <char>
+1:      16.985       FALSE later_lab
+    ends coordinates loops
+   <int>       <int> <int>
+1: 28795       16983 20048
+Spearman correlation of the full paired sample 0.3016399 
+      edition     x_axis decile     n shown          xm          ym         lo
+       <char>     <char>  <int> <int> <int>       <num>       <num>      <num>
+ 1: later_lab delta_fold      1  2881  2780 -1.78252754 -0.19534873 -0.3576587
+ 2: later_lab delta_fold      2  2878  2856 -1.09464743 -0.12134397 -0.2474302
+ 3: later_lab delta_fold      3  2883  2872 -0.64206913 -0.08103080 -0.1797836
+ 4: later_lab delta_fold      4  2881  2868 -0.34472831 -0.05872468 -0.1627262
+ 5: later_lab delta_fold      5  2877  2867 -0.16837056 -0.04628634 -0.1446641
+ 6: later_lab delta_fold      6  2888  2875 -0.04122745 -0.03981715 -0.1369274
+ 7: later_lab delta_fold      7  2868  2846  0.04510538 -0.03158195 -0.1262820
+ 8: later_lab delta_fold      8  2883  2861  0.12123643 -0.02637116 -0.1276917
+ 9: later_lab delta_fold      9  2881  2864  0.21799978 -0.01414388 -0.1136941
+10: later_lab delta_fold     10  2875  2818  0.47320425  0.01627936 -0.0852381
+              hi         left        right
+           <num>        <num>        <num>
+ 1: -0.059974906 -3.410894835 -1.394184842
+ 2: -0.008583434 -1.394184842 -0.841698832
+ 3:  0.019699022 -0.841698832 -0.488098369
+ 4:  0.034232982 -0.488098369 -0.249808722
+ 5:  0.046626462 -0.249808722 -0.100240221
+ 6:  0.057540543 -0.100240221  0.006024789
+ 7:  0.064142804  0.006024789  0.084014707
+ 8:  0.068393975  0.084014707  0.163560154
+ 9:  0.089772873  0.163560154  0.298362238
+10:  0.129829113  0.298362238  2.369446664
+     edition     x_axis     n shown       rho     slope   intercept      xmin
+      <char>     <char> <int> <int>     <num>     <num>       <num>     <num>
+1: later_lab delta_fold 28795 28507 0.3016399 0.1044459 -0.02741242 -3.410895
+       xmax   tail_low tail_high       ymin      ymax
+      <num>      <num>     <num>      <num>     <num>
+1: 2.369447 -0.7764643 0.5991442 -0.8314303 0.6541133
+Key: <edition>
+        edition     bigwig delta_fold    diffbind     native
+         <char>      <num>      <num>       <num>      <num>
+1:      earlier -0.1105642  0.2937645 -0.09345129 -0.1155395
+2: earlier_wide -0.1105642  0.2974668 -0.09404904 -0.1155395
+3:       finest -0.1400040  0.3015714 -0.10331598 -0.1430319
+4:    later_lab -0.1400472  0.3016399 -0.10333830 -0.1430674
+5:      mariner -0.1195167  0.2559470 -0.09632334 -0.1316574
+        edition     n       rho reported   t_tail log10_shift
+         <char> <int>     <num>   <char>   <char>       <num>
+1:      mariner 28616 0.2559470 4.8e-438 1.9e-423    14.60350
+2:      earlier 27915 0.2937645 5.2e-575 1.5e-549    25.46384
+3: earlier_wide 29819 0.2974668 4.3e-631 2.1e-602    28.68712
+4:    later_lab 28795 0.3016399 2.3e-628 5.6e-599    29.39618
+5:       finest 28802 0.3015714 3.3e-628 7.7e-599    29.37485
+     edition width     n summary_changed decile_changed max_log10_gap
+      <char> <int> <int>           <int>          <int>         <num>
+1: later_lab  5000 13360               0           1654     0.0000000
+2: later_lab 10000  5964            5964           1892     0.8528166
+3: later_lab 25000  9903            9903           2166     0.7045571
+Saved full ranks, assignment cutoffs and plotting records in 30_loops/tables 
+	Command being timed: "Rscript 30_loops/section_30j3_contact_gradients.R"
+	User time (seconds): 6.15
+	System time (seconds): 0.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 281000
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 81818
+	Voluntary context switches: 26
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 91232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:07:45 UTC 2026

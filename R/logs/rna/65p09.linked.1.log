@@ -1,0 +1,108 @@
+Sun Dec 27 17:50:39 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p09_gene_pools.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                  chrom
+reason             chr1 chr10 chr11 chr13 chr15 chr16 chr18 chr19 chr2 chr3
+  no count release    0     0     0     0     0     0     0     0    0    0
+  no selected gene    3     1     1     1     1     1     2     1    2    2
+                  chrom
+reason             chr4 chr5 chr7 chr8 chrX chrY
+  no count release    0    0    0    0  869   13
+  no selected gene    2    2    2    1    0    0
+  chrom     start       end          name source_idx    chromatin_state
+1 chr11  51685385  51688873 0610009B22Rik      13552           Unmarked
+2 chr11  23564960  23633638 0610010F05Rik      13466           Unmarked
+3 chr11  70235205  70237913 0610010K14Rik      13704           Unmarked
+4 chr16  31947049  31948493 0610012G03Rik      17705    Active_Promoter
+5  chr5  63812362  63899624 0610040J01Rik       5380 Repressed_Promoter
+6  chr3 138065051 138081505 1110002E22Rik       3413           Unmarked
+  analysis
+1    FALSE
+2     TRUE
+3     TRUE
+4     TRUE
+5     TRUE
+6     TRUE
+     chromatin_state n_joined n_edgeR_analysis_set mc_edgeR_pct_up_of_tested
+1    Active_Promoter     6231                 5786                 64.016592
+2 Repressed_Promoter     3124                 2910                  1.752577
+3  Bivalent_Promoter      135                  111                 30.630631
+4           Polycomb       55                   35                  2.857143
+5    Active_Enhancer       49                   46                 54.347826
+6    Poised_Enhancer       88                   78                 17.948718
+7           Unmarked    10405                 9602                 20.683191
+8                ALL    20087                18568                 31.317320
+  mc_edgeR_pct_down_of_tested mc_mean_diff_pp_pair_F mc_mean_diff_pp_pair_M
+1                    3.836848             3.04490118              2.4240508
+2                   36.426117            -1.24189571             -1.1616337
+3                   36.036036             0.01265734             -0.3327874
+4                   25.714286            -0.62988494             -0.4089285
+5                    0.000000             2.80487219              2.1124684
+6                   11.538462             0.89465667              0.3442076
+7                    5.957092             0.50910781              0.7724533
+8                   10.297286             1.02422450              0.9747138
+  mc_mean_diff_pp_pair_F-B2 mc_mean_diff_pp_pair_M-B2
+1                2.51079791                2.29222219
+2               -1.42392728               -1.19518340
+3                0.19154430               -0.17557541
+4               -0.03333704               -0.48483514
+5                2.68151165                1.78940711
+6                0.31252474                0.03322942
+7                0.24785876                0.53240485
+8                0.69489344                0.80295677
+  hmc_edgeR_pct_up_of_tested hmc_edgeR_pct_down_of_tested
+1                   2.125821                    77.998617
+2                  31.340206                     8.934708
+3                  20.720721                    46.846847
+4                  22.857143                     8.571429
+5                   2.173913                    60.869565
+6                   6.410256                    39.743590
+7                   4.863570                    33.586753
+8                   8.288453                    43.688065
+  hmc_mean_diff_pp_pair_F hmc_mean_diff_pp_pair_M hmc_mean_diff_pp_pair_F-B2
+1              -2.4153063              -2.0976068                -2.02950580
+2               0.1663785               0.2981198                 0.31430778
+3              -0.9096565              -0.5173519                -0.84100199
+4               0.2281035               0.2531919                -0.09222795
+5              -1.7483165              -1.7182394                -2.29541685
+6              -1.3085296              -0.9460966                -1.13539235
+7              -0.9586010              -0.8094257                -0.76963968
+8              -1.2353924              -1.0347142                -0.99582077
+  hmc_mean_diff_pp_pair_M-B2
+1                 -1.6352809
+2                  0.5213063
+3                 -0.4042239
+4                  0.3851702
+5                 -1.5700962
+6                 -0.6987783
+7                 -0.5206282
+8                 -0.7044270
+, , analysis = TRUE
+
+     chromatin_state
+mark  Active_Promoter Unmarked
+  hmc               1        2
+  mc                2        1
+
+     chromatin_state n_joined n_edgeR_analysis_set mc_edgeR_pct_up_of_tested
+1    Active_Promoter     6231                 5786                 63.999309
+2 Repressed_Promoter     3124                 2910                  1.752577
+  mc_edgeR_pct_down_of_tested mc_mean_diff_pp_pair_F mc_mean_diff_pp_pair_M
+1                    3.854131               3.044880               2.423605
+2                   36.426117              -1.242457              -1.160572
+  mc_mean_diff_pp_pair_F-B2 mc_mean_diff_pp_pair_M-B2
+1                  2.510754                  2.291902
+2                 -1.423911                 -1.194244
+  hmc_edgeR_pct_up_of_tested hmc_edgeR_pct_down_of_tested
+1                   2.125821                    77.981334
+2                  31.340206                     8.934708
+  hmc_mean_diff_pp_pair_F hmc_mean_diff_pp_pair_M hmc_mean_diff_pp_pair_F-B2
+1              -2.4150820              -2.0977121                 -2.0294477
+2               0.1659628               0.2992636                  0.3150369
+  hmc_mean_diff_pp_pair_M-B2
+1                 -1.6351428
+2                  0.5197622
+Saved 20087 matched records and 6 altered calls in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:48 UTC 2026

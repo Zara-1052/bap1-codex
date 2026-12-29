@@ -1,0 +1,73 @@
+Sun Dec 27 14:10:54 UTC 2026
+ Rscript 65_histones/06_development/section_65z3_held_controls.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+            sample pair age collection_date
+2  SRR37101575_lab    1 P55      2023-09-27
+4  SRR37101574_lab    2 P68      2024-01-03
+6  SRR37101573_lab    3 P50      2024-07-25
+8  SRR37101572_lab    4 P50      2024-07-25
+10 SRR37101570_lab    5 P60      2025-05-14
+12 SRR37101569_lab    6 P60      2025-05-14
+1  SRR37101568_lab    1 P55      2023-09-27
+3  SRR37101567_lab    2 P68      2024-01-03
+5  SRR37101566_lab    3 P50      2024-07-25
+7  SRR37101565_lab    4 P50      2024-07-25
+9  SRR37101564_lab    5 P60      2025-05-14
+11 SRR37101563_lab    6 P60      2025-05-14
+                     adjust    external     trained   held_ctrl     effect
+development.3   development -0.02687422  0.06564014  0.07572345  0.1913196
+held_control.3 held_control -0.34816778 -0.02404002 -0.08913374  0.1059085
+both.3                 both -0.03083310  0.00384756  0.02752757  0.2007839
+no_balance.3     no_balance -1.00977315 -0.83630327 -0.72826479 -0.1360971
+                                contrast   train       adjust train_size
+up younger.development.3              up younger  development      12209
+up younger.held_control.3             up younger held_control      12211
+up younger.both.3                     up younger         both      11906
+up younger.no_balance.3               up younger   no_balance      12223
+up older.development.3                up   older  development      12209
+up older.held_control.3               up   older held_control      12211
+up older.both.3                       up   older         both      11901
+up older.no_balance.3                 up   older   no_balance      12223
+dn younger.development.3              dn younger  development      12752
+dn younger.held_control.3             dn younger held_control      12942
+dn younger.both.3                     dn younger         both      11711
+dn younger.no_balance.3               dn younger   no_balance      12969
+dn older.development.3                dn   older  development      12752
+dn older.held_control.3               dn   older held_control      12727
+dn older.both.3                       dn   older         both      11994
+dn older.no_balance.3                 dn   older   no_balance      12969
+up_vs_dn younger.development.3  up_vs_dn younger  development      10993
+up_vs_dn younger.held_control.3 up_vs_dn younger held_control      11493
+up_vs_dn younger.both.3         up_vs_dn younger         both       8072
+up_vs_dn younger.no_balance.3   up_vs_dn younger   no_balance      12223
+up_vs_dn older.development.3    up_vs_dn   older  development      10993
+up_vs_dn older.held_control.3   up_vs_dn   older held_control      11524
+up_vs_dn older.both.3           up_vs_dn   older         both       8238
+up_vs_dn older.no_balance.3     up_vs_dn   older   no_balance      12223
+                                ref_size       effect
+up younger.development.3           23787 -0.007031059
+up younger.held_control.3          26438  0.047597882
+up younger.both.3                  19972 -0.033880602
+up younger.no_balance.3            28060  0.164550589
+up older.development.3             23787  0.018495863
+up older.held_control.3            26306  0.062850122
+up older.both.3                    20329  0.006514152
+up older.no_balance.3              28060  0.171670919
+dn younger.development.3           25448  0.191319597
+dn younger.held_control.3          26153  0.105908468
+dn younger.both.3                  20439  0.200783897
+dn younger.no_balance.3            27314 -0.136097085
+dn older.development.3             25448  0.140184476
+dn older.held_control.3            26289  0.069571063
+dn older.both.3                    20678  0.142098575
+dn older.no_balance.3              27314 -0.146418195
+up_vs_dn younger.development.3      9025 -0.175835422
+up_vs_dn younger.held_control.3    11404 -0.065111008
+up_vs_dn younger.both.3             6617 -0.189577884
+up_vs_dn younger.no_balance.3      12969  0.206902299
+up_vs_dn older.development.3        9025 -0.108853348
+up_vs_dn older.held_control.3      11288 -0.018587846
+up_vs_dn older.both.3               6950 -0.110911220
+up_vs_dn older.no_balance.3        12969  0.218860377
+Saved held-out comparisons and matching records in 65_histones/06_development/tables 
+Sun Dec 27 14:10:59 UTC 2026

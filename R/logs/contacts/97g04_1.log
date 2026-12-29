@@ -1,0 +1,111 @@
+Tue Dec 29 03:26:57 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 97_gene_discussion/section_97g04_overlapping_activity.R
+575ab90f2d1a3a0045878e4369e82422a95d2eb9a8beea9272838987033d4663  97_gene_discussion/section_97g04_overlapping_activity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      top common genes      high       low effective_weight
+   <lgcl> <lgcl> <int>     <num>     <num>            <num>
+1:  FALSE   TRUE   219 -2.367925 -3.348157               68
+2:   TRUE  FALSE   450 -1.148234 -3.120437                0
+3:  FALSE  FALSE  2119 -3.107118 -3.441623                0
+4:   TRUE   TRUE   134 -2.087430 -3.310542               68
+    gene       low      high   name    top high_bin low_bin n_top n_other  mass
+   <int>     <num>     <num> <char> <lgcl>    <num>   <num> <int>   <int> <int>
+1:   712 -3.306338 -2.179074   Pms1   TRUE      -22     -34    11      12    11
+2:  1125 -3.337914 -2.150554   Rgs7   TRUE      -22     -34    11      12    11
+3:  3082 -3.377949 -2.141591 Kcnab1  FALSE      -22     -34    11      12    11
+4:  4176 -3.305834 -2.171992  Pde4b   TRUE      -22     -34    11      12    11
+5:  4177 -3.387463 -2.186834  Sgip1  FALSE      -22     -34    11      12    11
+6:  4206 -3.338129 -2.157003   Tut4  FALSE      -22     -34    11      12    11
+      weight common gene_rank  local bin_width
+       <num> <lgcl>    <char> <char>     <num>
+1: 1.0000000   TRUE      ac20   ac20       0.1
+2: 1.0000000   TRUE      ac20   ac20       0.1
+3: 0.9166667   TRUE      ac20   ac20       0.1
+4: 1.0000000   TRUE      ac20   ac20       0.1
+5: 0.9166667   TRUE      ac20   ac20       0.1
+6: 0.9166667   TRUE      ac20   ac20       0.1
+             sample_id   top_gap other_gap    extra
+                <char>     <num>     <num>    <num>
+1:    evoC-Bap1-ctrl-F  9.681233  8.017803 1.663430
+2: evoC-Bap1-ctrl-F-B2  9.814734  8.226782 1.587952
+3:    evoC-Bap1-ctrl-M  9.533397  8.052920 1.480477
+4: evoC-Bap1-ctrl-M-B2  9.601916  8.529553 1.072363
+5:     evoC-Bap1-mut-F 10.161800  8.773911 1.387890
+6:  evoC-Bap1-mut-F-B2 10.159560  8.916196 1.243364
+7:     evoC-Bap1-mut-M 10.170079  8.639096 1.530982
+8:  evoC-Bap1-mut-M-B2 10.267554  8.850459 1.417095
+    gene_rank    local    match top_n other_n       adult    adult_lo
+       <char>   <char>   <char> <int>   <int>       <num>       <num>
+ 1:      ac20     ac20     full   584    2338  1.79952528  1.55432534
+ 2:      ac20     ac20   common   134     219  0.18883981  0.07614291
+ 3:      ac20     ac20 weighted   134     219 -0.05622238 -0.56226337
+ 4:      ac20 P21ratio     full   584    2338  1.59146928  1.32296136
+ 5:      ac20 P21ratio   common   436    1992  1.02126445  0.80593573
+ 6:      ac20 P21ratio weighted   436    1992  0.85654231  0.60980482
+ 7:  P21ratio     ac20     full   584    2338  1.00233453  0.79035442
+ 8:  P21ratio     ac20   common   423    2131  0.25602077  0.10780586
+ 9:  P21ratio     ac20 weighted   423    2131 -0.14185868 -0.26652300
+10:  P21ratio P21ratio     full   584    2338  0.94116032  0.79511077
+11:  P21ratio P21ratio   common   404     962  0.15295321  0.01606304
+12:  P21ratio P21ratio weighted   404     962 -0.13347341 -0.35221686
+       adult_hi
+          <num>
+ 1:  2.04472523
+ 2:  0.30153671
+ 3:  0.44981861
+ 4:  1.85997719
+ 5:  1.23659318
+ 6:  1.10327980
+ 7:  1.21431464
+ 8:  0.40423568
+ 9: -0.01719437
+10:  1.08720988
+11:  0.28984338
+12:  0.08527004
+Saved the matched populations, weights and pool effects in 97_gene_discussion/tables 
+	Command being timed: "Rscript 97_gene_discussion/section_97g04_overlapping_activity.R"
+	User time (seconds): 1.00
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.11
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 131088
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45249
+	Voluntary context switches: 29
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 49048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:26:59 UTC 2026

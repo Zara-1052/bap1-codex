@@ -1,0 +1,55 @@
+Sun Dec 27 10:21:30 UTC 2026
+Rscript 28_redteam/section_28r05_element_counts.R
+                          id ctrl_adult_ac_cpm base_ok
+                      <char>             <num>  <lgcl>
+1:   chr10:58230870-58233418         0.5623551   FALSE
+2:   chr10:81704270-81705788         0.1375702   FALSE
+3:   chr10:81863347-81864909         0.1485002   FALSE
+4:   chr11:95003442-95003724         0.5906394   FALSE
+5: chr11:101641176-101641753         4.2313476   FALSE
+6: chr11:101645915-101646498         4.4502859   FALSE
+                     id ctrl_adult_ac_cpm  chrom   start     end width
+                 <char>             <num> <char>   <int>   <int> <int>
+1: chr1:3671650-3672669          7.997316   chr1 3671650 3672669  1019
+2: chr1:4784918-4786491          9.855654   chr1 4784918 4786491  1573
+3: chr1:4807113-4809086         13.004131   chr1 4807113 4809086  1973
+4: chr1:4856646-4859274         16.842570   chr1 4856646 4859274  2628
+5: chr1:5017791-5021209         11.052578   chr1 5017791 5021209  3418
+6: chr1:6213528-6215957         25.042406   chr1 6213528 6215957  2429
+   ac_density ac_cpm_decile ac_density_decile ac_density_quintile width_tertile
+        <num>         <int>             <int>               <int>        <char>
+1:   7.848201             1                 6                   3        narrow
+2:   6.265514             3                 4                   2        narrow
+3:   6.591044             5                 4                   2           mid
+4:   6.408893             6                 4                   2           mid
+5:   3.233639             3                 1                   1          wide
+6:  10.309760             8                 7                   4           mid
+       n median_width_bp   rho_CPM rho_density
+   <int>           <num>     <num>       <num>
+1: 19050            2173 0.6172291  -0.1458064
+         date genotype n_libraries incidences readable        share
+       <char>   <char>       <int>      <num>    <int>        <num>
+1: 2025-05-14      mut           2         64 24675579 2.593657e-06
+2: 2024-07-25      mut           2        147 43881649 3.349920e-06
+3: 2024-01-03      mut           1         34 14883991 2.284334e-06
+4: 2023-09-27      mut           1         44 17646694 2.493385e-06
+5: 2025-05-14     ctrl           2         95 27410599 3.465813e-06
+6: 2024-07-25     ctrl           2        139 34161858 4.068865e-06
+7: 2024-01-03     ctrl           1         41 17054556 2.404050e-06
+8: 2023-09-27     ctrl           1         85 27275201 3.116384e-06
+         date genotype n_libraries incidences readable      share
+       <char>   <char>       <int>      <num>    <int>      <num>
+1: 2025-05-14      mut           2    2463838 24675579 0.09984925
+2: 2024-07-25      mut           2    4735809 43881649 0.10792231
+3: 2024-01-03      mut           1    1377524 14883991 0.09255071
+4: 2023-09-27      mut           1    1589421 17646694 0.09006905
+5: 2025-05-14     ctrl           2    2175938 27410599 0.07938309
+6: 2024-07-25     ctrl           2    2751015 34161858 0.08052885
+7: 2024-01-03     ctrl           1    1066870 17054556 0.06255630
+8: 2023-09-27     ctrl           1    2094371 27275201 0.07678664
+2023-09-27 2024-01-03 2024-07-25 2025-05-14 
+ 0.2301762  0.5650888  0.4224156  0.3309199 
+Mean of four date-specific log2 ratios 0.3871501 
+19050 retained and 55 excluded. Saved counts to 28_redteam/tables 
+Sun Dec 27 10:21:35 UTC 2026
+status=0

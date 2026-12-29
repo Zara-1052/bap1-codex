@@ -1,0 +1,139 @@
+Sun Dec 27 11:52:59 UTC 2026
+Rscript 74_tet_reads/section_74d_balance_channels.R
+6e7c74b59a615eb2e0925035ac871303430a0f798c2cf536b60ec64e9ddbd32d  74_tet_reads/section_74d_balance_channels.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  bin common tkOx tkBs wt1Ox wt1Bs wt2Ox wt2Bs tkOx_weight tkBs_weight
+1   0   TRUE 2791 3950 10127 14969  7725 10254   0.3568733   0.2521603
+5   4   TRUE 1698 2369  5836  8903  4512  6055   0.3502391   0.2510367
+6   5   TRUE 1580 2233  5620  8258  4179  5873   0.3537137   0.2502766
+9   8   TRUE  867 1241  3323  5118  2701  3792   0.3733332   0.2608218
+  wt1Ox_weight wt1Bs_weight wt2Ox_weight wt2Bs_weight
+1   0.09835423   0.06653974    0.1289364   0.09713607
+5   0.10190302   0.06679838    0.1318054   0.09821734
+6   0.09944264   0.06767591    0.1337324   0.09515880
+9   0.09740592   0.06324343    0.1198370   0.08535861
+$tkOx
+[1] 52713
+
+$tkBs
+[1] 68051
+
+$wt1Ox
+[1] 189316
+
+$wt1Bs
+[1] 276092
+
+$wt2Ox
+[1] 153435
+
+$wt2Bs
+[1] 210429
+
+$n
+[1] 51671
+
+$blocks
+[1] 19
+
+$retained_bins
+[1] 40
+
+     tkOx      tkBs     wt1Ox     wt1Bs     wt2Ox     wt2Bs 
+ 51671.22  67491.36 188710.08 274727.86 152738.19 208130.50 
+    tkOx  tkBs  wt1Ox  wt1Bs  wt2Ox  wt2Bs     n blocks retained_bins contrast
+1  52713 68051 189316 276092 153435 210429 51671     19            40   vs_WT1
+2  52713 68051 189316 276092 153435 210429 51671     19            40   vs_WT1
+3  52713 68051 189316 276092 153435 210429 51671     19            40   vs_WT1
+4  52713 68051 189316 276092 153435 210429 51671     19            40   vs_WT2
+5  52713 68051 189316 276092 153435 210429 51671     19            40   vs_WT2
+6  52713 68051 189316 276092 153435 210429 51671     19            40   vs_WT2
+7  52713 68051 189316 276092 153435 210429 51671     19            40  vs_mean
+8  52713 68051 189316 276092 153435 210429 51671     19            40  vs_mean
+9  52713 68051 189316 276092 153435 210429 51671     19            40  vs_mean
+10 52713 68051 189316 276092 153435 210429 51671     19            40  WT2_WT1
+11 52713 68051 189316 276092 153435 210429 51671     19            40  WT2_WT1
+12 52713 68051 189316 276092 153435 210429 51671     19            40  WT2_WT1
+   mark     value        lo        hi
+1     m 13.334894 12.732700 13.995076
+2     s 16.556292 15.965166 17.103213
+3     h  3.221398  2.359715  3.967090
+4     m  4.459229  3.854261  5.104295
+5     s 10.106005  9.658053 10.547245
+6     h  5.646776  4.823057  6.417877
+7     m  8.897062  8.323365  9.517278
+8     s 13.331149 12.837390 13.791590
+9     h  4.434087  3.613398  5.172221
+10    m  8.875665  8.540002  9.246740
+11    s  6.450287  6.128803  6.794025
+12    h -2.425378 -2.788553 -2.113245
+r1 71 group windows
+r2 71 group windows
+r1_single 71 group windows
+r2_single 71 group windows
+r1_allpaired 71 group windows
+r1_first 71 group windows
+r1_last 71 group windows
+r1_or_r2 71 group windows
+  mode    kind      support   group         window subtract tkOx tkBs wt1Ox
+1   r1 stratum    none_none pc_late coreMinusFlank     none   NA   NA    NA
+2   r1 stratum      none_p7 pc_late coreMinusFlank     none   NA   NA    NA
+3   r1 stratum density_none pc_late coreMinusFlank     none   NA   NA    NA
+4   r1 stratum   density_p7 pc_late coreMinusFlank     none   NA   NA    NA
+5   r1 stratum      p7_none pc_late coreMinusFlank     none   NA   NA    NA
+6   r1 stratum        p7_p7 pc_late coreMinusFlank     none   NA   NA    NA
+  wt1Bs wt2Ox wt2Bs     n blocks retained_bins contrast mark     value
+1    NA    NA    NA 52713     19            NA  vs_mean    h -2.570678
+2    NA    NA    NA 52713     19            NA  vs_mean    h  3.926507
+3    NA    NA    NA 52180     19            NA  vs_mean    h  2.787737
+4    NA    NA    NA 52180     19            NA  vs_mean    h  4.422632
+5    NA    NA    NA 51671     19            NA  vs_mean    h  4.060005
+6    NA    NA    NA 51671     19            NA  vs_mean    h  4.051446
+         lo        hi
+1 -3.596169 -1.632307
+2  3.171282  4.648386
+3  1.894562  3.541800
+4  3.655511  5.139430
+5  3.158759  4.831492
+6  3.289861  4.801232
+  mode               group window match  tkOx  tkBs  wt1Ox  wt1Bs  wt2Ox  wt2Bs
+1   r1 frank_late_pc_early   core  none   381   314   1101   1527    877   1143
+2   r1     gc_late_pc_late   core  none  2050  2085   6311   8714   5298   7020
+3   r1  gc_late_pc_neither   core  none  3500  4659  13535  20503  10973  15752
+4   r1 pc_both_p7_2_distal   core  none 30923 27102  87301 112455  69035  86082
+5   r1 pc_late_p7_0_distal   core  none 34196 47053 128404 190357 106421 146887
+6   r1 frank_early_pc_late  flank  none  1758  2179   6820   9542   5289   7230
+      n blocks retained_bins computed effective
+1   314     18             1      314       314
+2  2050     19             1     2050      2050
+3  3500     19             1     3500      3500
+4 27102     19             1    27102     27102
+5 34196     19             1    34196     34196
+6  1758     19             1     1758      1758
+127914 raw contrasts in 74_tet_reads/tables 
+	Command being timed: "Rscript 74_tet_reads/section_74d_balance_channels.R"
+	User time (seconds): 32.61
+	System time (seconds): 0.36
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 571488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 163046
+	Voluntary context switches: 39
+	Involuntary context switches: 56
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 34240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:53:32 UTC 2026

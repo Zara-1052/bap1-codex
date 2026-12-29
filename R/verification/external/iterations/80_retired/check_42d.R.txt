@@ -1,0 +1,5 @@
+# Rscript verification/external/check_42d.R
+source("verification/external/measurements.R")
+retained <- file.path(Sys.getenv("BAP1_WORK","/data2/codex/work"), "retained/lineage/loci")
+checks <- compare_windows("42_lineage/tables", retained, "lineage", c("core","near","local","regional"))
+save_comparison(checks, "verification/external/42d.tsv")

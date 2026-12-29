@@ -1,0 +1,68 @@
+Sat Dec 26 13:23:33 UTC 2026
+Rscript 18_local_rna/section_18m2_arithmetic_rna.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+# A tibble: 4 × 4
+  split direction before  after
+  <int> <chr>      <dbl>  <dbl>
+1    11 gain       1.26  -0.511
+2    11 loss      -1.39  -3.61 
+3    22 gain       1.48  -0.480
+4    22 loss      -0.441 -3.01 
+11 gain 43033 sites
+11 loss 6809 sites
+22 gain 41898 sites
+22 loss 6535 sites
+# A tibble: 4 × 4
+  split direction min_ess mean_held
+  <chr> <chr>       <dbl>     <dbl>
+1 11    gain        1502.  -0.00398
+2 11    loss         201.  -0.108  
+3 22    gain        1453.   0.00219
+4 22    loss         199.  -0.0121 
+   split direction n_both n_neither              group            metric
+1     11      gain   1517     41516 both_minus_neither              frag
+2     11      gain   1517     41516 both_minus_neither      frag_logmean
+3     11      gain   1517     41516 both_minus_neither      frag_meanlog
+4     11      gain   1517     41516 both_minus_neither         focal_log
+5     11      gain   1517     41516 both_minus_neither       outward_log
+6     11      gain   1517     41516 both_minus_neither      outward_diff
+7     11      gain   1517     41516 both_minus_neither anti_frag_meanlog
+8     11      loss    202      6607 both_minus_neither              frag
+9     11      loss    202      6607 both_minus_neither      frag_logmean
+10    11      loss    202      6607 both_minus_neither      frag_meanlog
+11    11      loss    202      6607 both_minus_neither         focal_log
+12    11      loss    202      6607 both_minus_neither       outward_log
+13    11      loss    202      6607 both_minus_neither      outward_diff
+14    11      loss    202      6607 both_minus_neither anti_frag_meanlog
+         control        mutant        effect           lo          hi n_pairs
+1  -0.0039826987  2.167361e-01  2.207188e-01  0.106476875 0.334960710       7
+2  -0.0007121494  6.995575e-02  7.066790e-02  0.036747042 0.104588755       7
+3   0.0061651202  2.147870e-02  1.531358e-02 -0.003030711 0.033657877       7
+4   0.0036121329 -1.511924e-02 -1.873137e-02 -0.043894372 0.006431636       7
+5  -0.0159644696 -2.735525e-03  1.322894e-02 -0.025984600 0.052442489       7
+6  -0.0061983710 -7.406484e-06  6.190964e-03 -0.008231847 0.020613776       7
+7   0.0030328146  2.256822e-03 -7.759921e-04 -0.006840790 0.005288805       7
+8  -0.1083207119  1.866958e+00  1.975279e+00  1.233547705 2.717009784       7
+9  -0.0079535929  1.225684e-01  1.305220e-01  0.081554192 0.179489811       7
+10  0.0039052815  7.629863e-02  7.239335e-02  0.041012897 0.103773803       7
+11  0.0051125602  2.923498e-03 -2.189062e-03 -0.045226925 0.040848801       7
+12  0.0683649006  1.411151e-01  7.275022e-02  0.034436746 0.111063693       7
+13  0.1111971561  2.446501e-01  1.334530e-01  0.080632221 0.186273693       7
+14 -0.0369033569 -3.690222e-02  1.133302e-06 -0.020275174 0.020277440       7
+   n_positive
+1           7
+2           7
+3           5
+4           1
+5           3
+6           4
+7           4
+8           7
+9           7
+10          7
+11          3
+12          7
+13          7
+14          4
+Saved arithmetic-balance sensitivity for 28 held-out pairs to 18_local_rna/tables 
+Sat Dec 26 13:23:52 UTC 2026

@@ -1,0 +1,38 @@
+Sun Dec 27 09:26:46 UTC 2026
+Rscript verification/rna/check_67l2.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+   chrom mb cohort measured_mut carrier_mut measured_ctrl carrier_ctrl
+25  chr8 61 August            3           0             3            0
+26  chr8 61    all            4           1             4            0
+27  chr8 62 August            3           3             3            0
+28  chr8 62    all            4           4             4            0
+29  chr8 63 August            3           3             3            0
+30  chr8 63    all            4           4             4            0
+31  chr8 64 August            3           0             3            0
+32  chr8 64    all            4           1             4            0
+   perfect_separation animal_mut tested_mut animal_ctrl tested_ctrl
+25              FALSE         22         25           1          25
+26              FALSE         22         25           1          25
+27               TRUE         19         19           5          21
+28               TRUE         19         19           5          21
+29               TRUE         20         21           5          24
+30               TRUE         20         21           5          24
+31              FALSE         21         25           1          25
+32              FALSE         21         25           1          25
+      control_carriers     fisher_p  adjusted_p
+25                 A19 1.069942e-09 0.000999001
+26                 A19 1.069942e-09 0.000999001
+27 A02,A03,A19,A20,A37 3.391772e-07 0.000999001
+28 A02,A03,A19,A20,A37 3.391772e-07 0.000999001
+29 A02,A03,A19,A20,A37 4.023353e-07 0.000999001
+30 A02,A03,A19,A20,A37 4.023353e-07 0.000999001
+31                 A19 7.178606e-09 0.000999001
+32                 A19 7.178606e-09 0.000999001
+  chrom mb lab_sites lab_significant dna_screen dna_selected
+1  chr8 62         0               0          0            0
+2  chr8 63         0               0          0            0
+
+TRUE 
+  27 
+27 field comparisons in 6 tables
+Sun Dec 27 09:26:50 UTC 2026

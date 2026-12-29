@@ -1,0 +1,63 @@
+Tue Dec 29 03:22:25 UTC 2026
+Rscript 97_meeting/section_97mt03_cac_and_compartments.R
+7d2f4f0cc2f9fbc149f70db4316778d229e07ccc02f8eb8a419157d0d20962c3  97_meeting/section_97mt03_cac_and_compartments.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  condition_donor n
+1            ctrl 2
+2             mut 2
+               sample batch_pool condition_pool n
+1    evoC-Bap1-ctrl-F          1        control 3
+2 evoC-Bap1-ctrl-F-B2          2        control 3
+3     evoC-Bap1-mut-F          1         mutant 3
+4  evoC-Bap1-mut-F-B2          2         mutant 3
+                  F_T     F_share
+emseq_CAC  0.39190404 0.008779074
+P13_change 0.03689119 0.439317904
+  CAC_total   CAC_share  PC1_total PC1_share  contrast     lower     upper
+1  0.391904 0.008779074 0.03689119 0.4393179 0.1718466 0.1600374 0.1836557
+  chrom    start      end emseq_CAC CAC_rank        F_M        F_H        F_T
+1  chr1  6675000  6700000 11.193142 99.45356 -0.1141954 -0.1141831 -0.2333222
+2  chr1 16800000 16825000  9.798705 99.15815  4.4852197 -1.7010887  2.7405008
+3  chr1 17050000 17075000 10.292038 99.27024 13.8197233 -4.9608614  8.9159643
+4  chr1 22925000 22950000 18.854948 99.95446  8.4795936 -2.2787584  6.1394074
+5  chr1 22950000 22975000 13.215352 99.71744  5.5054648 -2.7217996  2.6085126
+6  chr1 22975000 23000000 15.361275 99.84704 10.4490192 -2.2973002  8.0683798
+     F_share joint both_batches
+1  -0.100164 FALSE        FALSE
+2  -2.438174  TRUE         TRUE
+3 -10.315557  TRUE         TRUE
+4  -4.071033  TRUE         TRUE
+5  -3.384411  TRUE         TRUE
+6  -4.367057  TRUE         TRUE
+# A tibble: 2 × 9
+  upper     n joint   two   F_M    F_H    F_T F_share  untyped
+  <lgl> <int> <int> <int> <dbl>  <dbl>  <dbl>   <dbl>    <dbl>
+1 FALSE 84788 17489 10366 0.249 -0.468 -0.224  -0.647 -0.00426
+2 TRUE    857   581   494 4.49  -0.529  3.96   -1.89   0.00224
+Saved the matrix, support, omissions and individual high-CAC bins in 97_meeting/tables 
+	Command being timed: "Rscript 97_meeting/section_97mt03_cac_and_compartments.R"
+	User time (seconds): 9.18
+	System time (seconds): 1.23
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1037448
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 644109
+	Voluntary context switches: 1936
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 608
+	File system outputs: 328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 03:22:35 UTC 2026

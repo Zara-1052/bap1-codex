@@ -1,0 +1,65 @@
+Sat Dec 26 16:27:59 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+export NONCG_FEATURES=gene,K119ub NONCG_CHECK_SUFFIX=_gene_1;  Rscript verification/contacts/check_66i1.R
+58937d8748fda68b2859157b46efdf14c34be8c25567bd00394e1ff82125a03f  verification/contacts/check_66i1.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                            stage fields      largest failures
+                           <char>  <int>        <num>    <int>
+ 1:        heldout_model_gene.tsv     12 4.998024e-10        0
+ 2:         heldout_gain_gene.tsv     17 4.991203e-11        0
+ 3:    gene_emseq_primary.parquet     34 0.000000e+00        0
+ 4:   gene_emseq_coverage.parquet     20 0.000000e+00        0
+ 5:     gene_wgbs_primary.parquet     34 0.000000e+00        0
+ 6:    gene_wgbs_coverage.parquet     20 0.000000e+00        0
+ 7:      heldout_model_K119ub.tsv     12 4.992277e-10        0
+ 8:       heldout_gain_K119ub.tsv     17 4.358220e-10        0
+ 9:  K119ub_emseq_primary.parquet     34 0.000000e+00        0
+10: K119ub_emseq_coverage.parquet     20 0.000000e+00        0
+11:   K119ub_wgbs_primary.parquet     34 0.000000e+00        0
+12:  K119ub_wgbs_coverage.parquet     20 0.000000e+00        0
+All checked fields met the specified criteria. See verification/contacts/66i1_gene_1.tsv
+	Command being timed: "Rscript verification/contacts/check_66i1.R"
+	User time (seconds): 5.06
+	System time (seconds): 0.64
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 484504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 301440
+	Voluntary context switches: 2072
+	Involuntary context switches: 41
+	Swaps: 0
+	File system inputs: 56312
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:28:05 UTC 2026

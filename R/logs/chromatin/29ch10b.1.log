@@ -1,0 +1,99 @@
+Mon Dec 28 22:37:26 UTC 2026
+Rscript 29_chromhmm/section_29ch10b_input_ledgers.R
+H3K9ac 21668 20054 source peaks, 17845 supported and 23662 merged
+H3K9me3 13105 15049 source peaks, 5921 supported and 22025 merged
+       method      mark                                      relative
+       <char>    <char>                                        <char>
+ 1: intersect   H3K27ac         peaks/beds/H3K27acCerebellumLate2.bed
+ 2: intersect  H3K27me3        peaks/beds/H3K27me3CerebellumLate1.bed
+ 3: intersect   H3K4me1         peaks/beds/H3K4me1CerebellumLate1.bed
+ 4: intersect   H3K4me3         peaks/beds/H3K4me3CerebellumLate2.bed
+ 5: intersect      CTCF                                peaks/CTCF.bed
+ 6: intersect H2AK119ub peaks/intersect/P51_K119ub_ctrl_intersect.bed
+ 7: intersect      ATAC          peaks/atac_seq/consensus_control.bed
+ 8: intersect    H3K9ac     peaks/h3k9/H3K9ac_consensus_intersect.bed
+ 9: intersect   H3K9me3    peaks/h3k9/H3K9me3_consensus_intersect.bed
+10:     union   H3K27ac         peaks/beds/H3K27acCerebellumLate2.bed
+11:     union  H3K27me3        peaks/beds/H3K27me3CerebellumLate1.bed
+12:     union   H3K4me1         peaks/beds/H3K4me1CerebellumLate1.bed
+13:     union   H3K4me3         peaks/beds/H3K4me3CerebellumLate2.bed
+14:     union      CTCF                                peaks/CTCF.bed
+15:     union H2AK119ub peaks/intersect/P51_K119ub_ctrl_intersect.bed
+16:     union      ATAC          peaks/atac_seq/consensus_control.bed
+17:     union    H3K9ac         peaks/h3k9/H3K9ac_consensus_union.bed
+18:     union   H3K9me3        peaks/h3k9/H3K9me3_consensus_union.bed
+    raw_logged kept_logged  n_raw n_standard
+         <int>       <int>  <int>      <int>
+ 1:      15105       15100  15105      15100
+ 2:      15809       15801  15809      15801
+ 3:     113781      113722 113781     113722
+ 4:       6581        6581   6581       6581
+ 5:      32487       32474  32487      32474
+ 6:      20592       20583  20592      20583
+ 7:      65799       65799  65799      65799
+ 8:      17845       17840  17845      17840
+ 9:       5921        5551   5921       5551
+10:      15105       15100  15105      15100
+11:      15809       15801  15809      15801
+12:     113781      113722 113781     113722
+13:       6581        6581   6581       6581
+14:      32487       32474  32487      32474
+15:      20592       20583  20592      20583
+16:      65799       65799  65799      65799
+17:      23662       23650  23662      23650
+18:      22025       21501  22025      21501
+                                              file   modified    pairs index
+                                            <char>     <char>    <num> <int>
+ 1:                  10Cdh1H3K9ac_S76_L003.bowtie2 2022-11-24 29316079    NA
+ 2:                  10ctrlH3K9ac_S75_L003.bowtie2 2022-11-24 11777998    NA
+ 3:                  13Cdh1H3K9ac_S78_L003.bowtie2 2023-06-09 10208169    NA
+ 4:                  13ctrlH3K9ac_S77_L003.bowtie2 2023-05-22 22863782    NA
+ 5:  220405_index_1_P10_ctrl_SUZ12_S1_L003.bowtie2 2022-06-15  3371485     1
+ 6:  220405_index_2_P10_Cdh1_SUZ12_S2_L003.bowtie2 2022-06-15  4671809     2
+ 7:  220405_index_3_P13_ctrl_SUZ12_S3_L003.bowtie2 2022-06-15  3867564     3
+ 8:  220405_index_4_P13_Cdh1_SUZ12_S4_L003.bowtie2 2022-06-15  3022863     4
+ 9:  220405_index_5_P10_ctrl_SUZ12_S5_L003.bowtie2 2022-06-15  2511850     5
+10:  220405_index_6_P10_Cdh1_SUZ12_S6_L003.bowtie2 2022-06-15  3326922     6
+11:  220405_index_7_P13_ctrl_SUZ12_S7_L003.bowtie2 2022-06-15  2914885     7
+12:  220405_index_8_P13_Cdh1_SUZ12_S8_L003.bowtie2 2022-06-15  2349447     8
+13: 220405_index_9_P10_ctrl_H3K9ac_S9_L003.bowtie2 2022-06-15 11892998     9
+    control
+     <lgcl>
+ 1:   FALSE
+ 2:    TRUE
+ 3:   FALSE
+ 4:    TRUE
+ 5:    TRUE
+ 6:   FALSE
+ 7:    TRUE
+ 8:   FALSE
+ 9:    TRUE
+10:   FALSE
+11:    TRUE
+12:   FALSE
+13:    TRUE
+                                        phrase position
+                                        <char>    <int>
+1:      Chromatin hidden Markov model For each    84397
+2:    Next, we employed Hidden Markov Modeling    47373
+3:        (E) 15-state Chromatin Hidden Markov    47082
+4:              Separate models were generated    47810
+5:                             ChromHMM v.1.18    84489
+6:                                 BinarizeBed    84782
+7:          data from just the late cerebellum       -1
+8: two biological replicates at each timepoint    84685
+      panel  line uses_chromhmm uses_macs2  ref39  ref40
+     <char> <int>        <lgcl>     <lgcl> <lgcl> <lgcl>
+ 1:      1I   247          TRUE      FALSE  FALSE   TRUE
+ 2:      1L   250          TRUE      FALSE   TRUE  FALSE
+ 3:      2C   276          TRUE      FALSE   TRUE  FALSE
+ 4:      4E   300          TRUE      FALSE   TRUE  FALSE
+ 5:      4F   301          TRUE      FALSE   TRUE  FALSE
+ 6:      4J   305          TRUE      FALSE   TRUE  FALSE
+ 7:      1H   246         FALSE       TRUE   TRUE  FALSE
+ 8:      4D   299         FALSE       TRUE   TRUE  FALSE
+ 9:  ATAC B   421         FALSE       TRUE   TRUE  FALSE
+10: Methods   489         FALSE       TRUE   TRUE  FALSE
+Saved the model and document evidence in 29_chromhmm/tables/models 
+Mon Dec 28 22:37:30 UTC 2026
+status=0

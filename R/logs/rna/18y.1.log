@@ -1,0 +1,58 @@
+Sat Dec 26 13:40:18 UTC 2026
+Rscript 18_local_rna/section_18y_distance_audit.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+1517 distal dual-gain tiles outside tested RING1B peaks
+, , edge = FALSE, centered = FALSE
+
+       auditor
+primary FALSE TRUE
+  FALSE   976    0
+  TRUE      0    0
+
+, , edge = TRUE, centered = FALSE
+
+       auditor
+primary FALSE TRUE
+  FALSE     0    0
+  TRUE      0    0
+
+, , edge = FALSE, centered = TRUE
+
+       auditor
+primary FALSE TRUE
+  FALSE     0    0
+  TRUE      0    5
+
+, , edge = TRUE, centered = TRUE
+
+       auditor
+primary FALSE TRUE
+  FALSE     0    0
+  TRUE      0  536
+
+           row chrom    start      end   center all_body core base4 zero_core
+150866   19875  chr3  9974000  9974500  9974250     2250    0     0      TRUE
+237756   63150  chr8 93644000 93644500 93644250     2135   11  7146     FALSE
+37835    84909 chr11 64588000 64588500 64588250     2244    0     0      TRUE
+49589.2  92747 chr12  8311000  8311500  8311250     2181    1  1498     FALSE
+126901  130307 chr19 42697500 42698000 42697750     2026    0   192      TRUE
+        zero_4kb total_adult11 primary auditor  edge centered
+150866      TRUE    -25.571033    TRUE    TRUE FALSE     TRUE
+237756     FALSE      3.692896    TRUE    TRUE FALSE     TRUE
+37835       TRUE      3.837547    TRUE    TRUE FALSE     TRUE
+49589.2    FALSE     -7.556307    TRUE    TRUE FALSE     TRUE
+126901     FALSE      7.950396    TRUE    TRUE FALSE     TRUE
+  definition   n selection n_selected mean_selected   mean_lo   mean_hi
+1       edge 536 zero_core        305     -6.986867 -8.651794 -5.321940
+2       edge 536  zero_4kb        168     -6.954912 -9.103071 -4.806753
+3     center 541 zero_core        308     -6.963563 -8.670191 -5.256935
+4     center 541  zero_4kb        170     -7.000934 -9.220389 -4.781478
+  mean_others signed_fraction   frac_lo   frac_hi jk_df
+1   -8.071418       0.5333497 0.4346592 0.6320402    18
+2   -7.682246       0.2924359 0.1942687 0.3906031    18
+3   -8.018716       0.5344389 0.4321231 0.6367548    18
+4   -7.609110       0.2965656 0.1934820 0.3996492    18
+Saved both distance criteria, DNA summaries and 60 selected BAM checks to 18_local_rna/audit 
+Sat Dec 26 13:40:42 UTC 2026

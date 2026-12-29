@@ -1,0 +1,78 @@
+Sun Dec 27 10:24:53 UTC 2026
+Rscript 69_strand_index/section_69k_quality_selection.R
+c8d4e2ea80c1d0f057f45ef2ce9b9d3e086d2f9525939677deea01887c5d2b44  69_strand_index/section_69k_quality_selection.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+           run sequence strand    n
+1  SRR13665299   SQ1hmC      +  163
+2  SRR13665299   SQ1hmC      -  131
+3  SRR13665299   SQ3hmC      +  116
+4  SRR13665299   SQ3hmC      -  138
+5  SRR13665299   SQ6hmC      +   84
+6  SRR13665299   SQ6hmC      -   60
+7  SRR13665299      SQC      +  632
+8  SRR13665299      SQC      -  700
+9  SRR13665299     SQmC      +  119
+10 SRR13665299     SQmC      -  160
+11 SRR13665300   SQ1hmC      +  361
+12 SRR13665300   SQ1hmC      -  330
+13 SRR13665300   SQ3hmC      +  497
+14 SRR13665300   SQ3hmC      -  499
+15 SRR13665300   SQ6hmC      +  322
+16 SRR13665300   SQ6hmC      -  363
+17 SRR13665300      SQC      + 1086
+18 SRR13665300      SQC      - 1140
+19 SRR13665300     SQmC      +  231
+20 SRR13665300     SQmC      -  340
+# A tibble: 8 × 10
+  block  mate       n     n20 retainC retainT   all   q20 shift_pp run        
+  <int> <int>   <int>   <int>   <dbl>   <dbl> <dbl> <dbl>    <dbl> <chr>      
+1     0     1 1619417 1281295   0.556   0.956 0.411 0.289  -12.2   SRR13665299
+2     1     1 1600645 1281466   0.577   0.957 0.412 0.297  -11.5   SRR13665299
+3     4     1 1554755 1488369   0.937   0.972 0.417 0.408   -0.896 SRR13665299
+4    15     1 1567079 1507967   0.950   0.971 0.419 0.414   -0.545 SRR13665299
+5     0     1  710558  475935   0.585   0.957 0.772 0.674   -9.79  SRR13665300
+6     1     1  708286  439746   0.522   0.954 0.771 0.648  -12.3   SRR13665300
+7     4     1  690505  660694   0.952   0.973 0.771 0.767   -0.392 SRR13665300
+8    15     1  688449  657194   0.950   0.972 0.776 0.772   -0.404 SRR13665300
+# A tibble: 12 × 9
+   run         block state     n     C n_high C_high      p     p20
+   <chr>       <int> <chr> <int> <int>  <int>  <int>  <dbl>   <dbl>
+ 1 SRR13665299     0 5hmC   3594   214   3287     99 0.0595 0.0301 
+ 2 SRR13665299     0 5mC   21403 20830  10274   9802 0.973  0.954  
+ 3 SRR13665299     0 C     45614   638  40618    240 0.0140 0.00591
+ 4 SRR13665299    15 5hmC   3268   196   3082    179 0.0600 0.0581 
+ 5 SRR13665299    15 5mC   22702 22105  17621  17140 0.974  0.973  
+ 6 SRR13665299    15 C     39632   528  35641    396 0.0133 0.0111 
+ 7 SRR13665300     0 5hmC   9234  8995   4337   4110 0.974  0.948  
+ 8 SRR13665300     0 5mC   33638 32519  16076  15193 0.967  0.945  
+ 9 SRR13665300     0 C     53196   840  47792    313 0.0158 0.00655
+10 SRR13665300    15 5hmC   8128  7932   7029   6845 0.976  0.974  
+11 SRR13665300    15 5mC   33964 32896  25751  24896 0.969  0.967  
+12 SRR13665300    15 C     43859   651  39946    488 0.0148 0.0122 
+1216 genomic checks and 96 control groups in 69_strand_index/quality 
+	Command being timed: "Rscript 69_strand_index/section_69k_quality_selection.R"
+	User time (seconds): 146.06
+	System time (seconds): 0.68
+	Percent of CPU this job got: 197%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 300504
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 211993
+	Voluntary context switches: 169
+	Involuntary context switches: 118
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 1832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 10:26:07 UTC 2026

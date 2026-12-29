@@ -1,0 +1,59 @@
+Sat Dec 26 17:22:12 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export NONCG_CHECK_SUFFIX=_3_1 BAP1_BINS=/data2/bap1-r/work/core/signal_full NONCG_CHROMS=chr3,chr16,chr6,chr13,chr9,chr10;  Rscript verification/contacts/check_66k2.R
+3d6ef270ec45d04f9fe9bb6c336b220dabf19c0a5f1dc24de437a17bc2205ce6  verification/contacts/check_66k2.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    stage fields      largest failures
+   <char>  <int>        <num>    <int>
+1:   chr3    107 3.492460e-10        0
+2:  chr16    107 1.746230e-10        0
+3:   chr6    107 5.820766e-10        0
+4:  chr13    107 4.074536e-10        0
+5:   chr9    107 3.492460e-10        0
+6:  chr10    107 4.656613e-10        0
+All checked fields met the specified criteria. See verification/contacts/66k2_3_1.tsv
+	Command being timed: "Rscript verification/contacts/check_66k2.R"
+	User time (seconds): 3.08
+	System time (seconds): 0.44
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 277712
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 234380
+	Voluntary context switches: 1855
+	Involuntary context switches: 46
+	Swaps: 0
+	File system inputs: 1488
+	File system outputs: 192
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:22:15 UTC 2026

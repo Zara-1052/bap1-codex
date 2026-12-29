@@ -1,0 +1,92 @@
+Mon Dec 28 21:29:07 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_runs/section_65gb01_consensus.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+    SampleID      Factor Condition Replicate
+      <char>      <char>    <char>     <int>
+ 1: S47ctrl1   MeCP2_P90      ctrl         1
+ 2:  S48mut1   MeCP2_P90       mut         1
+ 3: S49ctrl2   MeCP2_P90      ctrl         2
+ 4:  S50mut2   MeCP2_P90       mut         2
+ 5:  S1ctrl1 MeCP2_adult      ctrl         3
+ 6:   S2mut1 MeCP2_adult       mut         3
+ 7:  S3ctrl2 MeCP2_adult      ctrl         4
+ 8:   S4mut2 MeCP2_adult       mut         4
+ 9:  S5ctrl3 MeCP2_adult      ctrl         5
+10:   S6mut3 MeCP2_adult       mut         5
+11:  S7ctrl4 MeCP2_adult      ctrl         6
+12:   S8mut4 MeCP2_adult       mut         6
+13:  S9ctrl5 MeCP2_adult      ctrl         7
+14:  S10mut5 MeCP2_adult       mut         7
+    chrom   start     end      fe       q sample_id
+   <char>   <int>   <int>   <num>   <num>     <int>
+1:   chr1 3007410 3007576 3.15376 1.30940         1
+2:   chr1 3073807 3074275 3.42674 1.74196         2
+3:   chr1 3094558 3094755 2.96396 1.13355         3
+4:   chr1 3094664 3095332 3.82488 1.74382         7
+       samples n_samples minOverlap n_regions exact_match_aug aug_regions
+        <char>     <int>      <int>     <int>           <int>       <int>
+ 1:      all14        14          1    542082               0       36804
+ 2:      all14        14          2    210147               0       36804
+ 3:      all14        14          3    122087               0       36804
+ 4:      all14        14          4     82496               0       36804
+ 5:    P90_2v2         4          1    305915               0       36804
+ 6:    P90_2v2         4          2     67956               0       36804
+ 7:    P90_2v2         4          3     27964               0       36804
+ 8:    P90_2v2         4          4     12753               0       36804
+ 9: 250917_5v5        10          1    399411               0       36804
+10: 250917_5v5        10          2    146671               0       36804
+11: 250917_5v5        10          3     82791               0       36804
+12: 250917_5v5        10          4     53890               0       36804
+    feb_centres_inside feb_windows
+                 <int>       <int>
+ 1:             202514      202650
+ 2:             202514      202650
+ 3:             117364      202650
+ 4:              78904      202650
+ 5:             120380      202650
+ 6:              60996      202650
+ 7:              25948      202650
+ 8:              11996      202650
+ 9:             175753      202650
+10:             134722      202650
+11:              76445      202650
+12:              49645      202650
+                                      candidate n_regions exact exact_shift1
+                                         <char>     <int> <int>        <int>
+ 1:         all14 default consensus minOverlap2    210147     0            0
+ 2:                     P90_MeCP2_consensus.bed     28245     0            0
+ 3:                adult_MeCP2_consensus_v2.bed     19757     0            0
+ 4: union of the two lab consensus BEDs, merged     38716     0            0
+ 5:      per-sample q>=2, consensus minOverlap2     61439     0            0
+ 6:      per-sample q>=2, consensus minOverlap3     35393     0            0
+ 7:      per-sample q>=3, consensus minOverlap2     21426     0            0
+ 8:      per-sample q>=3, consensus minOverlap3     14022     0            0
+ 9:     per-sample fe>=3, consensus minOverlap2    193157     0            0
+10:     per-sample fe>=3, consensus minOverlap3    109563     0            0
+11:     per-sample fe>=4, consensus minOverlap2     30265     0            0
+12:     per-sample fe>=4, consensus minOverlap3     17148     0            0
+    aug_overlapping aug_contained aug_n exact_direct
+              <int>         <int> <int>        <int>
+ 1:           36804            27 36804        36750
+ 2:           16609             0 36804            1
+ 3:           12634             0 36804            0
+ 4:           20804             0 36804            1
+ 5:           27404             3 36804        10207
+ 6:           22591             3 36804         9803
+ 7:           15049             0 36804         4204
+ 8:           11230             0 36804         3972
+ 9:           35687            19 36804        28352
+10:           34373            19 36804        27970
+11:           16326             0 36804         3424
+12:           11994             0 36804         3265
+-1 542533 components, 36804 direct matches
+0 542082 components, 36750 direct matches
+1 541646 components, 36699 direct matches
+2 541293 components, 36677 direct matches
+50 526001 components, 35228 direct matches
+100 513771 components, 34052 direct matches
+250 486711 components, 31445 direct matches
+500 448825 components, 26895 direct matches
+1000 364781 components, 14534 direct matches
+Saved consensus membership and 54 unmatched August regions in 65_gst_runs/tables 
+Mon Dec 28 21:29:50 UTC 2026

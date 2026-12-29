@@ -1,0 +1,75 @@
+Sat Dec 26 14:41:29 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_37_bridge.R
+10fa008f4d35f46b7a2d5758fe6b96f61cd6a34eca2ef7a1bf38ea803dca2e2f  verification/contacts/check_37_bridge.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+             study   gene                gid target  rows samples
+            <char> <char>             <char> <char> <int>   <int>
+1:          lab100  Cdh10 ENSMUSG00000022321    enh    12       6
+2:          lab100 Garnl3 ENSMUSG00000038860    enh    18       6
+3:          lab100 Garnl3 ENSMUSG00000038860   gene    18       6
+4:           lab25    Me1 ENSMUSG00000032418    enh    30       6
+5: public_unmasked  Itga1 ENSMUSG00000042284    enh     7       1
+6: public_unmasked   Kif6 ENSMUSG00000023999    enh    13       1
+   current_matches former_matches observed  conditional     expected
+             <int>          <int>    <int>        <num>        <num>
+1:              12             12        0 7.105427e-14 4.263256e-14
+2:              18             18        0 8.526513e-14 1.421085e-14
+3:              18             18        0 1.136868e-13 2.842171e-14
+4:              30             30        0 4.973799e-14 0.000000e+00
+5:               7              7        0 6.394885e-14 6.394885e-14
+6:              13             13        0 4.263256e-14 1.421085e-14
+   block_to_conditional block_to_expected final_expected_kernel
+                  <num>             <num>                 <num>
+1:         7.105427e-14      4.263256e-14          0.000000e+00
+2:         8.526513e-14      1.421085e-14          0.000000e+00
+3:         1.136868e-13      2.842171e-14          0.000000e+00
+4:         4.973799e-14      0.000000e+00          0.000000e+00
+5:         6.394885e-14      6.394885e-14          0.000000e+00
+6:         4.263256e-14      2.842171e-14          1.421085e-14
+Saved exact replays of the affected 37e inputs to chapter 19
+	Command being timed: "Rscript verification/contacts/check_37_bridge.R"
+	User time (seconds): 0.24
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 76996
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24269
+	Voluntary context switches: 29
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:41:30 UTC 2026

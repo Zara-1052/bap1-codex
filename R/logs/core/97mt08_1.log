@@ -1,0 +1,99 @@
+Tue Dec 29 03:33:11 UTC 2026
+Rscript 97_meeting/section_97mt08_pool_and_endpoint_decisions.R
+5e00a89b5358b29dfee5fb8dd6dce18767381b0d989b8bd7c7273e31247e2ee6  97_meeting/section_97mt08_pool_and_endpoint_decisions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                       (Intercept) male gt
+evoC-Bap1-P12-ctrl-F-1           1    0  0
+evoC-Bap1-P12-ctrl-F-2           1    0  0
+evoC-Bap1-P12-ctrl-M-1           1    1  0
+evoC-Bap1-P12-ctrl-M-2           1    1  0
+evoC-Bap1-P12-mut-F-1            1    0  1
+evoC-Bap1-P12-mut-F-2            1    0  1
+evoC-Bap1-P12-mut-M-1            1    1  1
+evoC-Bap1-P12-mut-M-2            1    1  1
+attr(,"assign")
+[1] 0 1 2
+                    (Intercept) male factor(batch)2 gt
+evoC-Bap1-ctrl-F              1    0              0  0
+evoC-Bap1-ctrl-F-B2           1    0              1  0
+evoC-Bap1-ctrl-M              1    1              0  0
+evoC-Bap1-ctrl-M-B2           1    1              1  0
+evoC-Bap1-mut-F               1    0              0  1
+evoC-Bap1-mut-F-B2            1    0              1  1
+evoC-Bap1-mut-M               1    1              0  1
+evoC-Bap1-mut-M-B2            1    1              1  1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$`factor(batch)`
+[1] "contr.treatment"
+
+    name chrom     start       end       mc_q     auto_q         q
+1  Ddx59  chr1 136415270 136440157 0.05059851 0.04973606 0.3137775
+2  Tyrp1  chr4  80834122  80851718 0.05020205 0.04935000 0.3237978
+3   Hes5  chr4 154960922 154962370 0.05021219 0.04935970 0.1183281
+4 Cfap69  chr5   5579277   5664238 0.05026431 0.04941016 0.3330142
+5 Il17ra  chr6 120463246 120487558 0.05047437 0.04961482 0.3152011
+6   Oca2  chr7  56239759  56536517 0.05074530 0.04987878 0.4557133
+  released binomial called     n
+1    FALSE    FALSE  FALSE 15124
+2    FALSE     TRUE  FALSE    23
+3     TRUE     TRUE  FALSE  3773
+4     TRUE     TRUE   TRUE  1178
+  genes released autosomal edgeR edgeR_loss retained paired_only      drop
+1 20098     4951      4974  1178       1073     1178           0 0.7631685
+  drop_from_release pools
+1         0.7620683     4
+# A tibble: 3 × 5
+  Annotation       width before after extra
+  <chr>            <int>  <int> <int> <int>
+1 K119ub_Down        401    227   227     0
+2 K119ub_Invariant   401  29120 29141    21
+3 K119ub_Up          401   2214  2215     1
+  chrom zero_based_start exclusive_end       Annotation min_depth_corrected
+1  chr1          9699738       9700139        K119ub_Up                   9
+2  chr1        136541327     136541728 K119ub_Invariant                  19
+3  chr1        156931066     156931467 K119ub_Invariant                   9
+4  chr1        172284635     172285036 K119ub_Invariant                   6
+5  chr1        174921466     174921867 K119ub_Invariant                   3
+6 chr12          4874018       4874419 K119ub_Invariant                   5
+  row_id chrom zero_based_start exclusive_end mark original_call call
+1   5113  chr2         94530362      94532251   mc             1    0
+2   5113  chr2         94530362      94532251 modc             1    0
+  original_pp   effect original_q          q
+1    6.663986 5.716319 0.02186067 0.05087683
+2    7.973549 6.011265 0.01850373 0.06694986
+  archived      gene_type     n
+1    FALSE protein_coding   484
+2     TRUE protein_coding 20109
+  name original_joint new_joint
+1 Jpt1           TRUE     FALSE
+  genes within equivalent genome_tested
+1  5559   3627        179         20109
+Saved the family, coordinate and equivalence decisions in 97_meeting/tables 
+	Command being timed: "Rscript 97_meeting/section_97mt08_pool_and_endpoint_decisions.R"
+	User time (seconds): 4.98
+	System time (seconds): 0.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 243880
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 68249
+	Voluntary context switches: 32
+	Involuntary context switches: 14
+	Swaps: 0
+	File system inputs: 23584
+	File system outputs: 3064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 03:33:16 UTC 2026

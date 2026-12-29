@@ -1,0 +1,116 @@
+Mon Dec 28 22:47:31 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92g_mixed_peaks.R
+616d0d0f88351363d77c6043a8ee23289a7e11ae6afedc29be645b9ade9f3cf7  92_provenance/section_92g_mixed_peaks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   shared_bin shared_bp     N
+       <lgcl>    <lgcl> <int>
+1:      FALSE     FALSE 13382
+2:       TRUE      TRUE  1707
+3:       TRUE     FALSE     2
+    chrom     start       end  peak shared_bp shared_bin
+   <char>     <int>     <int> <int>    <lgcl>     <lgcl>
+1:  chr11 119046334 119053862  2392     FALSE       TRUE
+    chrom     start       end  assay
+   <char>     <int>     <int> <char>
+1:  chr11 119053881 119059130  K4me3
+chr1 57482 class 6 bins, 0 boundary-dependent bins
+chr2 74896 class 6 bins, 0 boundary-dependent bins
+chr3 45888 class 6 bins, 0 boundary-dependent bins
+chr4 62674 class 6 bins, 0 boundary-dependent bins
+chr5 47385 class 6 bins, 0 boundary-dependent bins
+chr6 47817 class 6 bins, 0 boundary-dependent bins
+chr7 48664 class 6 bins, 0 boundary-dependent bins
+chr8 50855 class 6 bins, 0 boundary-dependent bins
+chr9 33866 class 6 bins, 0 boundary-dependent bins
+chr10 32266 class 6 bins, 0 boundary-dependent bins
+chr11 37540 class 6 bins, 146 boundary-dependent bins
+chr12 55646 class 6 bins, 0 boundary-dependent bins
+chr13 41240 class 6 bins, 40 boundary-dependent bins
+chr14 38971 class 6 bins, 0 boundary-dependent bins
+chr15 46815 class 6 bins, 0 boundary-dependent bins
+chr16 20340 class 6 bins, 0 boundary-dependent bins
+chr17 32203 class 6 bins, 0 boundary-dependent bins
+chr18 28047 class 6 bins, 0 boundary-dependent bins
+chr19 24874 class 6 bins, 0 boundary-dependent bins
+   me3_only_bp bivalent_bp shared_bin_bp shared_base_bp
+         <int>       <int>         <int>          <int>
+1:    41373450     1918050       5291700        5282400
+          rule equal_libraries    pooled
+        <fctr>           <num>     <num>
+1:  shared_bin       0.1801438 0.1797177
+2: shared_base       0.1796363 0.1792208
+          rule       date   me3_only   me3_pure me3_mixedpart      quiet
+        <fctr>     <char>      <num>      <num>         <num>      <num>
+1:  shared_bin 2023-09-27 -0.1021000 -0.1137075   -0.04940380 -0.1381235
+2:  shared_bin 2024-01-03 -0.2453169 -0.2730307   -0.11954227 -0.2036486
+3:  shared_bin 2024-07-25 -0.1611126 -0.1709957   -0.11710564 -0.1744237
+4:  shared_bin 2025-05-14 -0.1496816 -0.1524192   -0.13745884 -0.1395948
+5: shared_base 2023-09-27 -0.1021000 -0.1138428   -0.04863712 -0.1381235
+6: shared_base 2024-01-03 -0.2453169 -0.2730469   -0.11915470 -0.2036486
+7: shared_base 2024-07-25 -0.1611126 -0.1710236   -0.11684711 -0.1744237
+8: shared_base 2025-05-14 -0.1496816 -0.1527093   -0.13612856 -0.1395948
+   binlevel_minus_quiet peaklevel_minus_quiet
+                  <num>                 <num>
+1:           0.03602344           0.024415997
+2:          -0.04166832          -0.069382098
+3:           0.01331110           0.003428037
+4:          -0.01008681          -0.012824365
+5:           0.03602344           0.024280689
+6:          -0.04166832          -0.069398251
+7:           0.01331110           0.003400102
+8:          -0.01008681          -0.013114459
+          rule   me3_only   me3_pure me3_mixedpart      quiet
+        <fctr>      <num>      <num>         <num>      <num>
+1:  shared_bin -0.1645528 -0.1775383    -0.1058776 -0.1639476
+2: shared_base -0.1645528 -0.1776556    -0.1051919 -0.1639476
+   binlevel_minus_quiet peaklevel_minus_quiet
+                  <num>                 <num>
+1:        -0.0006051482           -0.01359061
+2:        -0.0006051482           -0.01370798
+Saved both overlap definitions and 24 library comparisons in 92_provenance/tables/mixed 
+	Command being timed: "Rscript 92_provenance/section_92g_mixed_peaks.R"
+	User time (seconds): 24.19
+	System time (seconds): 0.79
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 518340
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 370994
+	Voluntary context switches: 32
+	Involuntary context switches: 33
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:47:56 UTC 2026

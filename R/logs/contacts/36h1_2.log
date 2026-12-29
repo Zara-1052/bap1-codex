@@ -1,0 +1,103 @@
+Sun Dec 27 11:23:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36h1_match_windows.R
+b2be1f20b64f73d73ddfcf56c83c65da5680cefe754a745ec33575013a4691b4  36_architecture/section_36h1_match_windows.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     idx  chrom    center
+   <int> <char>     <int>
+1:   830   chr5 132000000
+[1] -0.6223933  0.6859010
+     gain   lose assigned     N
+   <lgcl> <lgcl>   <lgcl> <int>
+1:  FALSE  FALSE    FALSE   892
+2:   TRUE  FALSE     TRUE   213
+3:  FALSE   TRUE     TRUE   213
+4:   TRUE  FALSE    FALSE   190
+5:  FALSE   TRUE    FALSE   182
+     form        metric pairs n_gain n_loss          gain          loss
+   <char>        <char> <int>  <int>  <int>         <num>         <num>
+1:    mid        logCpG   213    403    395 -4.786727e+00 -4.804581e+00
+2:    mid      localCpG   213    403    395  8.747829e-03  8.760599e-03
+3:    mid         score   213    403    395  1.717760e+04  1.714919e+04
+4:    mid           B14   213    403    395  8.445390e+03  8.756523e+03
+5:    mid           B56   213    403    395  8.732214e+03  8.392669e+03
+6:    mid    dip_change   213    403    395  2.868242e+02 -3.638540e+02
+7:    mid hybrid_change   213    403    395  3.670503e+01 -4.258844e+02
+8:    mid       age_old   213    403    395  4.595987e+01 -8.249689e+01
+9:    mid   central_cpg   213    403    395  8.732794e+03  8.595081e+03
+            smd max_abs_z
+          <num>     <num>
+1:  0.051957590 0.4992526
+2: -0.005486712 0.4981336
+3:  0.009970770 0.4980246
+4: -0.208790268 0.7194461
+5:  0.247441205 0.8645943
+6:  2.204945099 5.4964737
+7:  1.758830809 5.6783130
+8:  0.776770665 3.5234876
+9:  0.046191167 0.6617072
+     form  chrom gain_idx loss_idx  distance   max_gap eligible selected
+   <char> <char>    <int>    <int>     <num>     <num>   <lgcl>   <lgcl>
+1:    mid   chr1        7       11 0.3839069 0.3267900     TRUE     TRUE
+2:    mid   chr1        7       20 0.4371252 0.3542669     TRUE    FALSE
+3:    mid   chr1        7      140 0.5737814 0.4102299     TRUE    FALSE
+4:    mid   chr1        7       70 0.6266136 0.5134290    FALSE    FALSE
+5:    mid   chr1        7       22 0.6406515 0.5377617    FALSE    FALSE
+6:    mid   chr1        7       12 0.6539041 0.5302712    FALSE    FALSE
+     idx  chrom   center    logCpG  localCpG    score    change  residual
+   <int> <char>    <int>     <num>     <num>    <num>     <num>     <num>
+1:     7   chr1  7000000 -5.128912 0.0059396 14659.03  457.3264  1.256215
+2:    11   chr1 11000000 -5.172390 0.0067002 14212.22 -400.2449 -1.859503
+     gain   lose assigned
+   <lgcl> <lgcl>   <lgcl>
+1:   TRUE  FALSE     TRUE
+2:  FALSE   TRUE     TRUE
+mid 213 pairs on 19 chromosomes
+early 201 pairs on 19 chromosomes
+late 199 pairs on 19 chromosomes
+Saved all candidate and final pairs in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36h1_match_windows.R"
+	User time (seconds): 3.88
+	System time (seconds): 0.54
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 330120
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 252991
+	Voluntary context switches: 1714
+	Involuntary context switches: 54
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:23:50 UTC 2026

@@ -1,0 +1,100 @@
+Sat Dec 26 17:07:01 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66t5_GST_any_peak.R
+783ab996b7e84d2956d3e12768fef84ff9d423761fdf49d67f6cf5d46fb4dd43  66_noncg/section_66t5_GST_any_peak.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       gene mecp2_nearest_fold mecp2_nearest_fdr mecp2_peak_chr
+     <char>              <num>             <num>         <char>
+1: Csnka2ip            -0.0251            1.0000          chr16
+2:      Fau             0.0600            0.7750          chr16
+3:   H2al1j             0.6356            0.0907           chrX
+   mecp2_peak_start mecp2_peak_end  mecp2_annotation mc_ctrl mc_mut
+              <int>          <int>            <char>   <num>  <num>
+1:         64647028       64647428 Distal Intergenic  0.8354 0.8312
+2:         76403245       76403645          Promoter  0.2735 0.3178
+3:         11329736       11330136 Distal Intergenic  0.8833 0.8824
+   mc_difference mc_qvalue
+           <num>     <num>
+1:       -0.0042    0.0500
+2:        0.0442    0.0861
+3:       -0.0009    0.5560
+356 of 359 selected genes have finite H2AK119ub change
+   weighted_status     full_status     N
+            <char>          <char> <int>
+1: Not Significant Not Significant   332
+2: Not Significant        MeCP2 Up    23
+3: Not Significant      MeCP2 Down     1
+   n_our n_rest  gain gain_rest our_pct_gained rest_pct_gained     odds
+   <int>  <int> <int>     <int>          <num>           <num>    <num>
+1:   356  22027   259     10107       72.75281         45.8846 3.148915
+              p
+          <num>
+1: 1.818268e-24
+                                        test   statistic      p_value n_our
+                                      <char>      <char>        <num> <int>
+1: Mann-Whitney (K119ub log2FC, our vs rest) U = 5337358 5.496137e-32   356
+2:       Fisher (K119ub gained, our vs rest)   OR = 3.15 1.818268e-24   356
+3:    Spearman (MeCP2 fold vs K119ub log2FC) rho = 0.241 4.379075e-06   356
+   n_rest our_median rest_median our_pct_gained rest_pct_gained
+    <int>      <num>       <num>          <num>           <num>
+1:  22027   0.201943   -0.036227             NA              NA
+2:  22027         NA          NA       72.75281         45.8846
+3:     NA         NA          NA             NA              NA
+                definition n_our n_rest  gain gain_rest our_pct_gained
+                    <char> <int>  <int> <int>     <int>          <num>
+1:              annotation   356  22027   259     10107       72.75281
+2:     jointly_tested_only   356  16224   259      7707       72.75281
+3:    violin_gain_vs_other    79  22304    72     10294       91.13924
+4: nearest_weighted_tested   102  16478    90      7876       88.23529
+   rest_pct_gained      odds            p
+             <num>     <num>        <num>
+1:        45.88460  3.148915 1.818268e-24
+2:        47.50370  2.950548 9.165660e-22
+3:        46.15316 11.998760 3.088341e-17
+4:        47.79706  8.190414 1.083808e-17
+Saved the identities and distinct Fisher populations in 66_noncg/tables/legacy86 
+	Command being timed: "Rscript 66_noncg/section_66t5_GST_any_peak.R"
+	User time (seconds): 0.65
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 112016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33860
+	Voluntary context switches: 27
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:07:02 UTC 2026

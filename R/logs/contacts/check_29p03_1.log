@@ -1,0 +1,93 @@
+Sun Dec 27 14:25:49 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript verification/contacts/check_29p03.R
+4d07dfdf10981bca1f5a93c3093d0f81566cb94d1134017e01094d5ff82f80f9  verification/contacts/check_29p03.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Classes ‘data.table’ and 'data.frame':	106589 obs. of  18 variables:
+ $ bait_name                                : chr  "orig anno overlaps tss:"| __truncated__ "orig anno overlaps tss:"| __truncated__ "orig anno overlaps tss:"| __truncated__ "orig anno overlaps tss:"| __truncated__ ...
+ $ bait_position                            : chr  "chr10:117622267-117631051" "chr10:117622267-117631051" "chr10:117708471-117720976" "chr10:117373648-117380048" ...
+ $ PIF_ID                                   : num  99991 99988 99985 99985 99980 ...
+ $ PIF_position                             : chr  "chr10:117461976-117462436" "chr10:117447678-117456361" "chr10:117428355-117443023" "chr10:117428355-117443023" ...
+ $ interaction_ID                           : chr  "99991-100037" "99988-100037" "99985-100058" "99970-99985" ...
+ $ interaction_absolute_distance            : num  164453 174639 279035 58841 41786 ...
+ $ interaction_type                         : chr  "cis > 10kb" "cis > 10kb" "cis > 10kb" "cis > 10kb" ...
+ $ interaction_chipseeker_genomic_annotation: chr  "Promoter (<=1kb) <-> Distal Intergenic" "Promoter (<=1kb) <-> Distal Intergenic" "Promoter (<=1kb) <-> Promoter (<=1kb)" "Promoter (<=1kb) <-> Promoter (<=1kb)" ...
+ $ simplified_interaction_genomic_annotation: chr  "tss_protein_coding <-> intergenic" "tss_protein_coding <-> intergenic" "tss_protein_coding <-> tss" "tss_protein_coding <-> tss" ...
+ $ PIF_chipseeker_nearest_gene_symbol       : chr  NA NA NA NA ...
+ $ bait_ensembl_transcript_name             : chr  "Cpm-004, Cpm-003, Cpm-001" "Cpm-004, Cpm-003, Cpm-001" "Mdm2-005, Mdm2-007, Mdm"| __truncated__ "Cpsf6-008, Cpsf6-001, C"| __truncated__ ...
+ $ active                                   : logi  FALSE FALSE FALSE FALSE FALSE FALSE ...
+ $ bait_chrom                               : chr  "chr10" "chr10" "chr10" "chr10" ...
+ $ bait_start                               : num  1.18e+08 1.18e+08 1.18e+0| __truncated__ ...
+ $ bait_end                                 : num  1.18e+08 1.18e+08 1.18e+0| __truncated__ ...
+ $ pif_chrom                                : chr  "chr10" "chr10" "chr10" "chr10" ...
+ $ pif_start                                : num  1.17e+08 1.17e+08 1.17e+0| __truncated__ ...
+ $ pif_end                                  : num  1.17e+08 1.17e+08 1.17e+0| __truncated__ ...
+ - attr(*, "pandas.index")=RangeIndex(start=0, stop=106589, step=1)
+ - attr(*, ".internal.selfref")=<externalptr> 
+NULL
+   relative_new whole_peak_coding summit_noncoding_only     N
+         <lgcl>            <lgcl>                <lgcl> <int>
+1:        FALSE             FALSE                  TRUE   263
+2:        FALSE              TRUE                 FALSE   366
+3:         TRUE             FALSE                  TRUE     6
+4:         TRUE              TRUE                 FALSE     3
+               field initial_missing final_missing
+              <char>           <num>         <num>
+1:          all_name               0          1462
+2:     all_gene_type               0          1462
+3: coding_body_names               0          1792
+                           stage fields largest failures
+                          <char>  <int>   <num>    <int>
+1:           riegman_sources.tsv      4       0        0
+2:        riegman_boundaries.tsv      5       0        0
+3:          zic_region_genes.tsv     13       0        0
+4:               zic_riegman.tsv     32       0        0
+5:       events_pif_links.tsv.gz     12       0        0
+6: events_all_annotations.tsv.gz     26       0        0
+7:        full P7 capture matrix     18       0        0
+All checked fields met the specified criteria. See verification/contacts/29p03.tsv
+	Command being timed: "Rscript verification/contacts/check_29p03.R"
+	User time (seconds): 5.71
+	System time (seconds): 0.66
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 562688
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 328789
+	Voluntary context switches: 1899
+	Involuntary context switches: 22
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:25:55 UTC 2026

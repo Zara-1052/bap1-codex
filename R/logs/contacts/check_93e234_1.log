@@ -1,0 +1,150 @@
+Tue Dec 29 00:24:28 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript verification/contacts/check_93e234.R
+cf6da4839661b79006a22f5160ffa8a8ae95d29f19de173f06647b06e9cb166b  verification/contacts/check_93e234.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   largest_scale_residual largest_fit_difference
+                    <num>                  <num>
+1:           3.552714e-15           2.220446e-16
+                                  stage fields      largest failures
+                                 <char>  <int>        <num>    <int>
+ 1:                   strand chr1 flox1      6 0.000000e+00        0
+ 2:                   strand chr1 flox2      6 0.000000e+00        0
+ 3:                    strand chr1 del1      6 0.000000e+00        0
+ 4:                    strand chr1 del2      6 0.000000e+00        0
+ 5:                   strand chr2 flox1      6 0.000000e+00        0
+ 6:                   strand chr2 flox2      6 0.000000e+00        0
+ 7:                    strand chr2 del1      6 0.000000e+00        0
+ 8:                    strand chr2 del2      6 0.000000e+00        0
+ 9:                   strand chr3 flox1      6 0.000000e+00        0
+10:                   strand chr3 flox2      6 0.000000e+00        0
+11:                    strand chr3 del1      6 0.000000e+00        0
+12:                    strand chr3 del2      6 0.000000e+00        0
+13:                   strand chr4 flox1      6 0.000000e+00        0
+14:                   strand chr4 flox2      6 0.000000e+00        0
+15:                    strand chr4 del1      6 0.000000e+00        0
+16:                    strand chr4 del2      6 0.000000e+00        0
+17:                   strand chr5 flox1      6 0.000000e+00        0
+18:                   strand chr5 flox2      6 0.000000e+00        0
+19:                    strand chr5 del1      6 0.000000e+00        0
+20:                    strand chr5 del2      6 0.000000e+00        0
+21:                   strand chr6 flox1      6 0.000000e+00        0
+22:                   strand chr6 flox2      6 0.000000e+00        0
+23:                    strand chr6 del1      6 0.000000e+00        0
+24:                    strand chr6 del2      6 0.000000e+00        0
+25:                   strand chr7 flox1      6 0.000000e+00        0
+26:                   strand chr7 flox2      6 0.000000e+00        0
+27:                    strand chr7 del1      6 0.000000e+00        0
+28:                    strand chr7 del2      6 0.000000e+00        0
+29:                   strand chr8 flox1      6 0.000000e+00        0
+30:                   strand chr8 flox2      6 0.000000e+00        0
+31:                    strand chr8 del1      6 0.000000e+00        0
+32:                    strand chr8 del2      6 0.000000e+00        0
+33:                   strand chr9 flox1      6 0.000000e+00        0
+34:                   strand chr9 flox2      6 0.000000e+00        0
+35:                    strand chr9 del1      6 0.000000e+00        0
+36:                    strand chr9 del2      6 0.000000e+00        0
+37:                  strand chr10 flox1      6 0.000000e+00        0
+38:                  strand chr10 flox2      6 0.000000e+00        0
+39:                   strand chr10 del1      6 0.000000e+00        0
+40:                   strand chr10 del2      6 0.000000e+00        0
+41:                  strand chr11 flox1      6 0.000000e+00        0
+42:                  strand chr11 flox2      6 0.000000e+00        0
+43:                   strand chr11 del1      6 0.000000e+00        0
+44:                   strand chr11 del2      6 0.000000e+00        0
+45:                  strand chr12 flox1      6 0.000000e+00        0
+46:                  strand chr12 flox2      6 0.000000e+00        0
+47:                   strand chr12 del1      6 0.000000e+00        0
+48:                   strand chr12 del2      6 0.000000e+00        0
+49:                  strand chr13 flox1      6 0.000000e+00        0
+50:                  strand chr13 flox2      6 0.000000e+00        0
+51:                   strand chr13 del1      6 0.000000e+00        0
+52:                   strand chr13 del2      6 0.000000e+00        0
+53:                  strand chr14 flox1      6 0.000000e+00        0
+54:                  strand chr14 flox2      6 0.000000e+00        0
+55:                   strand chr14 del1      6 0.000000e+00        0
+56:                   strand chr14 del2      6 0.000000e+00        0
+57:                  strand chr15 flox1      6 0.000000e+00        0
+58:                  strand chr15 flox2      6 0.000000e+00        0
+59:                   strand chr15 del1      6 0.000000e+00        0
+60:                   strand chr15 del2      6 0.000000e+00        0
+61:                  strand chr16 flox1      6 0.000000e+00        0
+62:                  strand chr16 flox2      6 0.000000e+00        0
+63:                   strand chr16 del1      6 0.000000e+00        0
+64:                   strand chr16 del2      6 0.000000e+00        0
+65:                  strand chr17 flox1      6 0.000000e+00        0
+66:                  strand chr17 flox2      6 0.000000e+00        0
+67:                   strand chr17 del1      6 0.000000e+00        0
+68:                   strand chr17 del2      6 0.000000e+00        0
+69:                  strand chr18 flox1      6 0.000000e+00        0
+70:                  strand chr18 flox2      6 0.000000e+00        0
+71:                   strand chr18 del1      6 0.000000e+00        0
+72:                   strand chr18 del2      6 0.000000e+00        0
+73:                  strand chr19 flox1      6 0.000000e+00        0
+74:                  strand chr19 flox2      6 0.000000e+00        0
+75:                   strand chr19 del1      6 0.000000e+00        0
+76:                   strand chr19 del2      6 0.000000e+00        0
+77:          chromosome counts and sums      6 4.656613e-10        0
+78:                  unrounded libmeans      5 4.641567e-05        0
+79:                  displayed libmeans      5 0.000000e+00        0
+80:                         unrounded T      4 4.762104e-05        0
+81:                         displayed T      4 0.000000e+00        0
+82:                 restored study mask      8 1.421085e-14        0
+83:                       paired design     11 1.776357e-15        0
+84:                     oriented scores      7 2.664535e-15        0
+85:                     slope omissions      2 4.440892e-15        0
+86:                  16 fitted A slopes      3 5.329071e-15        0
+87:           corrected paired interval      3 1.243450e-14        0
+88:   double_difference logged interval      1 0.000000e+00        0
+89:     double_difference per-library A      2 0.000000e+00        0
+90:     double_difference paired counts      5 0.000000e+00        0
+91: single_strand_units logged interval      1 0.000000e+00        0
+92:   single_strand_units per-library A      2 0.000000e+00        0
+93:   single_strand_units paired counts      5 0.000000e+00        0
+                                  stage fields      largest failures
+All checked fields met the specified criteria. See verification/contacts/93e234.tsv
+	Command being timed: "Rscript verification/contacts/check_93e234.R"
+	User time (seconds): 6.06
+	System time (seconds): 0.49
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 308156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 265048
+	Voluntary context switches: 1923
+	Involuntary context switches: 34
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5768
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:24:35 UTC 2026

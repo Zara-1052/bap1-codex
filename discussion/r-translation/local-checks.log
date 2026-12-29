@@ -1,0 +1,47 @@
+Local static checks only. Cargo reads TOML syntax, not Codex semantics. Shell syntax checks use no-execute mode.
+Working directory: discussion/r-translation
+
+$ ruff check --isolated --no-cache prepare_session.py
+All checks passed!
+exit 0
+
+$ ruff format --check --isolated --no-cache prepare_session.py
+1 file already formatted
+exit 0
+
+$ cargo --offline --config "$PWD/translation.toml" version
+cargo 1.99.0 (5f94df478 2026-08-27) (Homebrew)
+exit 0
+
+$ sed -n '/^```bash$/,/^```$/p' README.md | grep -v '^```' | /bin/bash -n
+exit 0
+
+$ sed -n '/^```bash$/,/^```$/p' README.md | grep -v '^```' | /bin/zsh -fn
+exit 0
+
+$ grep -n ' = "write"$' translation.toml
+63:"/data2/codex/research/R" = "write"
+64:"/data2/bap1-r" = "write"
+exit 0
+
+$ ls -l /Users/zakiralibhai/early-modality/viz_sections/section_{05_coordinated_changes,33_multi_mark_diffbind_integration,96_escaper_histone_vs_rna,102_k119ub_peak_methylation}.R
+-rwx------@ 1 zakiralibhai  staff  11114 Oct 11 14:45 /Users/zakiralibhai/early-modality/viz_sections/section_05_coordinated_changes.R
+-rw-r--r--@ 1 zakiralibhai  staff  55238 Dec 16 13:15 /Users/zakiralibhai/early-modality/viz_sections/section_102_k119ub_peak_methylation.R
+-rwx------@ 1 zakiralibhai  staff  43969 Jul 29 16:44 /Users/zakiralibhai/early-modality/viz_sections/section_33_multi_mark_diffbind_integration.R
+-rw-r--r--@ 1 zakiralibhai  staff  15125 Nov 15 22:32 /Users/zakiralibhai/early-modality/viz_sections/section_96_escaper_histone_vs_rna.R
+exit 0
+
+$ grep -c '^/goal ' README.md
+1
+exit 0
+
+$ openssl dgst -sha256 AGENTS.source.md GOAL.md STYLE.md EQUIVALENCE.md PROCESS.md README.md prepare_session.py translation.toml
+SHA2-256(AGENTS.source.md)= b5f816e83e9c51c46ef5fe0602754c43ebb8c9b9719eb69452d41334d035c001
+SHA2-256(GOAL.md)= de359d875ef50785b431147f4b531c08f864d04e16ce50b9f036dccc22b24f44
+SHA2-256(STYLE.md)= b347da4a755031f2ccf0d227cf4381fe1f563957eb59cf09dfcd1311605ec11f
+SHA2-256(EQUIVALENCE.md)= f1542eaf4cc4dd36e1b08e891b6dbd5ed17afa11bd6c8f5937545b52800b0424
+SHA2-256(PROCESS.md)= d950aab17473e0f33ce08c291cbdf33f1cee8d6d54f25fe231a1b80eb219122e
+SHA2-256(README.md)= 105e3cffc69a95cc8b4440b12ec28b1c78d041bf9ff6d129d60dc02f4c9b8bff
+SHA2-256(prepare_session.py)= 0341f00433c33f8e239d199006b90875fcee59280f9371f04999f418abcacfe1
+SHA2-256(translation.toml)= 89494761714d91d2f797969a897b02ba6d4e086032f3fff8a92cfdde97045632
+exit 0

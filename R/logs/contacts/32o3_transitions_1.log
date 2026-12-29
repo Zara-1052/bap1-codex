@@ -1,0 +1,80 @@
+Sat Dec 26 14:27:56 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 32_promoters/section_32o3_abc_thresholds.R
+fcedd5d8c892345126c424d5c386016f93d88a8c073c95d3ad0e9869636c5c21  32_promoters/section_32o3_abc_thresholds.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      _merge    chr     start       end    TargetGene delta_ABC
+      <char> <char>     <num>     <num>        <char>     <num>
+1: left_only  chr10  20018336  20018836 1700124M09Rik     -0.01
+2: left_only  chr11  20200938  20201681        Bcl11a     -0.01
+3: left_only   chr4 117887052 117887583        Ccdc24     -0.01
+   genotype matching_self matching_all pairs
+     <char>         <int>        <int> <int>
+1:       WT           384          146  1086
+2:       KO           395          159  1254
+         population          gate source_class     n  gain  loss other
+             <char>        <char>       <char> <int> <int> <int> <int>
+ 1:             all           all         gain 42110 37950  1089  3071
+ 2:             all           all         loss 44516  1169 40117  3230
+ 3:             all           all        other 93083     0     0 93083
+ 4:             all restored_only         gain  7380  3220  1089  3071
+ 5:             all restored_only         loss  7077  1169  2678  3230
+ 6:             all restored_only        other     0     0     0     0
+ 7:             RNA           all         gain 22519 21549   229   741
+ 8:             RNA           all         loss 25086   241 24102   743
+ 9:             RNA           all        other 66338     0     0 66338
+10:             RNA restored_only         gain  1580   610   229   741
+11:             RNA restored_only         loss  1455   241   471   743
+12:             RNA restored_only        other     0     0     0     0
+13: RNA_nonpromoter           all         gain 10352  9815   133   404
+14: RNA_nonpromoter           all         loss 14984   104 14473   407
+15: RNA_nonpromoter           all        other 32591     0     0 32591
+16: RNA_nonpromoter restored_only         gain   817   280   133   404
+17: RNA_nonpromoter restored_only         loss   794   104   283   407
+18: RNA_nonpromoter restored_only        other     0     0     0     0
+Saved strict threshold decisions and both self-contact checks in 32_promoters/tables/abc 
+	Command being timed: "Rscript 32_promoters/section_32o3_abc_thresholds.R"
+	User time (seconds): 11.77
+	System time (seconds): 0.68
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 544396
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 330959
+	Voluntary context switches: 1928
+	Involuntary context switches: 58
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 22456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:28:08 UTC 2026

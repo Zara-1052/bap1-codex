@@ -1,0 +1,24 @@
+Sat Dec 26 13:11:24 UTC 2026
+Rscript verification/chromatin/check_26_bam.R
+[1] "samtools 1.22"
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260430_index_9_Bap1Math1_adult_ctrl_RING1B_S39_L002_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 -e 'tlen>0' /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260430_index_9_Bap1Math1_adult_ctrl_RING1B_S39_L002_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 -e 'tlen<0' /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260430_index_9_Bap1Math1_adult_ctrl_RING1B_S39_L002_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 130 /data2/rs_256/workdir/aligned.aug10/sorted/sorted_260430_index_9_Bap1Math1_adult_ctrl_RING1B_S39_L002_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27me3EarlyMut2_SRR37101605_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 -e 'tlen>0' /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27me3EarlyMut2_SRR37101605_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 -e 'tlen<0' /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27me3EarlyMut2_SRR37101605_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 130 /data2/rs_256/workdir/aligned.aug10/sorted/P12/sorted_H3K27me3EarlyMut2_SRR37101605_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 -e 'tlen>0' /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 66 -e 'tlen<0' /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+/data2/codex/work/environments/mariner_env/bin/samtools view -c -@ 2 -f 130 /data2/rs_256/workdir/aligned.aug10/sorted/P12/index_28_early_mut_4_H2AK119ub_S46_L001_aligned_reads.bam chr1 chr2 chr3 chr4 chr5 chr6 chr7 chr8 chr9 chr10 chr11 chr12 chr13 chr14 chr15 chr16 chr17 chr18 chr19 
+26_proper_pairs 2 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+26_P12_proper 1 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+              library   read1 positive negative   read2  zero
+               <char>   <int>    <int>    <int>   <int> <int>
+1:        Ring1Bctrl4 6587891  3294493  3293398 6587891     0
+2:  H3K27me3EarlyMut2 7251962  3622492  3629470 7251962     0
+3: H2AK119ubEarlyMut4 6722356  3361250  3361106 6722356     0
+Sat Dec 26 13:12:02 UTC 2026
+status=0

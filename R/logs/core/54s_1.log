@@ -1,0 +1,95 @@
+Sun Dec 27 09:12:29 UTC 2026
+Rscript 54_tissue/section_54s_predict_recovery.R
+28587f0bb39b838ec674fd7ad0e5c51cf89a12d72b81cde288f83556f6d45b06  54_tissue/section_54s_predict_recovery.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  id    six    eight weight    spike     genome
+1  1 AACGAA AAACGAAA    348 74.63733 -17.539943
+2  2 AACGAA AAACGAAC    132 74.63733 -17.835606
+3  3 AACGAA AAACGAAG    184 74.63733 -14.021739
+4  4 AACGAA AAACGAAT    121 74.63733 -14.921488
+5  5 AACGAC AAACGACA    164 88.53308  -6.402134
+6  6 AACGAC AAACGACC     37 88.53308 -18.514865
+   n_all      n canon8         r         b partial_r partial_b
+1 589517 399009   1366 0.8007735 0.7359009  0.172381  0.150742
+         panel k  mask quantity   n_all       n canon8          r           b
+1          all 6 FALSE      gap 4661389 3001598   1366  0.7353182  0.51943514
+2 constitutive 6 FALSE      gap  589517  399009   1366  0.7402334  0.66812071
+3          low 6 FALSE      gap  214302  146466   1366 -0.2317870 -0.02536491
+  partial_r  partial_b
+1 0.1851118 0.09877572
+2 0.2144802 0.15084408
+3 0.1567013 0.02523102
+# A tibble: 2 × 3
+  material    low   high
+  <chr>     <dbl>  <dbl>
+1 cortex   -0.451 -0.124
+2 neurons   3.36   4.33 
+quarter 252 genotype comparisons in 54_tissue/review 
+         panel k  mask quantity   n_all       n canon8          r           b
+1          all 6 FALSE      gap 4661389 3001598   1366  0.7859744  0.57768695
+2 constitutive 6 FALSE      gap  589517  399009   1366  0.8007735  0.73590086
+3          low 6 FALSE      gap  214302  146466   1366 -0.2581449 -0.02780517
+  partial_r  partial_b
+1 0.1485238 0.09661911
+2 0.1723810 0.15074198
+3 0.1778360 0.03275795
+# A tibble: 2 × 3
+  material    low    high
+  <chr>     <dbl>   <dbl>
+1 cortex   -0.464 -0.0610
+2 neurons   3.54   4.11  
+heldout 252 genotype comparisons in 54_tissue/review 
+         panel k  mask quantity   n_all       n canon8          r           b
+1          all 6 FALSE      gap 4661389 3001598   1366  0.7955986  0.60084814
+2 constitutive 6 FALSE      gap  589517  399009   1366  0.8113643  0.76919611
+3          low 6 FALSE      gap  214302  146466   1366 -0.2695839 -0.03038333
+  partial_r  partial_b
+1 0.1737404 0.11824831
+2 0.2071410 0.19060857
+3 0.1786450 0.03633138
+# A tibble: 2 × 3
+  material    low    high
+  <chr>     <dbl>   <dbl>
+1 cortex   -0.479 -0.0725
+2 neurons   3.51   4.25  
+late 252 genotype comparisons in 54_tissue/review/extensions 
+         panel k  mask quantity   n_all       n canon8          r           b
+1          all 6 FALSE      gap 4661389 3001598   1366  0.7949598  0.60175475
+2 constitutive 6 FALSE      gap  589517  399009   1366  0.8093583  0.77392157
+3          low 6 FALSE      gap  214302  146466   1366 -0.2674569 -0.03027096
+  partial_r  partial_b
+1 0.1861436 0.12604040
+2 0.2182882 0.19984552
+3 0.1777682 0.03581494
+# A tibble: 2 × 3
+  material    low    high
+  <chr>     <dbl>   <dbl>
+1 cortex   -0.474 -0.0830
+2 neurons   3.55   4.31  
+final 252 genotype comparisons in 54_tissue/review/extensions 
+	Command being timed: "Rscript 54_tissue/section_54s_predict_recovery.R"
+	User time (seconds): 9.09
+	System time (seconds): 0.23
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 279716
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 94950
+	Voluntary context switches: 35
+	Involuntary context switches: 23
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 85200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 09:12:38 UTC 2026

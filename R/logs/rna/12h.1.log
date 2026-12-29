@@ -1,0 +1,61 @@
+Sat Dec 26 10:09:38 UTC 2026
+Rscript 12_splicing/section_12h_measurement_agreement.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+                                source  baseMean log2FoldChange      lfcSE
+1                       adult_workbook        NA             NA         NA
+2                             adult_te  528.1596     0.34503412 0.08520124
+3                    adult_te_adjusted  528.1596     0.33983963 0.07809763
+4                       early_workbook        NA             NA         NA
+5                      early_alternate        NA             NA         NA
+6              early_workbook_adjusted        NA             NA         NA
+7           early_salmon_original_only 1091.4391     0.40574215 0.14277520
+8  early_salmon_original_only_adjusted 1091.4391     0.40159316 0.13740902
+9     early_salmon_no_largest_adjusted 1103.8270     0.35828643 0.10946531
+10                        early_salmon 1239.1240     0.38981319 0.10785753
+11               early_salmon_adjusted 1239.1240     0.36066695 0.09354633
+12                        adult_salmon  520.5865     0.32464818 0.08884348
+13               adult_salmon_adjusted  520.5865     0.31586183 0.08487581
+14                  salmon_interaction  751.3935    -0.07465210 0.13714913
+15         salmon_interaction_adjusted  751.3935    -0.03016562 0.11463593
+16     salmon_common_genotype_adjusted  751.3935     0.33132593 0.05479568
+           padj
+1            NA
+2  1.346113e-03
+3  3.424413e-04
+4            NA
+5            NA
+6            NA
+7  1.137116e-01
+8  9.755735e-02
+9  2.973545e-02
+10 9.663846e-03
+11 3.798167e-03
+12 5.724287e-03
+13 3.879745e-03
+14 9.525512e-01
+15 9.965456e-01
+16 9.013850e-08
+all_candidate_quantifications 896 rows
+tet_regulator_candidate_effects 624 rows
+                              source1                             source2
+1                      adult_workbook                            adult_te
+2                      adult_workbook                        adult_salmon
+3                            adult_te                        adult_salmon
+4                   adult_te_adjusted               adult_salmon_adjusted
+5                      early_workbook                        early_salmon
+6             early_workbook_adjusted               early_salmon_adjusted
+7             early_workbook_adjusted early_salmon_original_only_adjusted
+8                     early_alternate                        early_salmon
+9 early_salmon_original_only_adjusted               early_salmon_adjusted
+  n_common   pearson  spearman
+1    12286 0.9409397 0.8901261
+2    11849 0.7199996 0.7434447
+3    13565 0.7570503 0.7925144
+4    13565 0.8463739 0.7927484
+5    13078 0.8305502 0.7855142
+6    13078 0.8044537 0.7777226
+7    13002 0.7415102 0.7338001
+8    13092 0.8207702 0.7715534
+9    16630 0.8337568 0.9069811
+gene_quantification_agreement 36 rows
+Sat Dec 26 10:09:44 UTC 2026

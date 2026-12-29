@@ -1,0 +1,131 @@
+Sat Dec 26 18:09:35 UTC 2026
+Rscript 25_ring1b/section_25w1_consensus.R
+     id cond pair   prep index primary
+1 ctrl1 ctrl   p1 260810     1    TRUE
+2  mut1  mut   p1 260810     2    TRUE
+3 ctrl2 ctrl   p2 260810     3    TRUE
+4  mut2  mut   p2 260810     4    TRUE
+5 ctrl3 ctrl   p3 260810     5    TRUE
+6  mut3  mut   p3 260810     6    TRUE
+7 ctrl4 ctrl   p4 260430     9   FALSE
+8  mut4  mut   p4 260430    10   FALSE
+ctrl1  Ring1B ctrl  1 bed
+mut1  Ring1B mut  1 bed
+ctrl2  Ring1B ctrl  2 bed
+mut2  Ring1B mut  2 bed
+ctrl3  Ring1B ctrl  3 bed
+mut3  Ring1B mut  3 bed
+Computing summits...
+     ID Factor Condition Replicate Caller Intervals    Reads FRiP
+1 ctrl1 Ring1B      ctrl         1 counts     17558 39987092 0.42
+2  mut1 Ring1B       mut         1 counts     17558 44265360 0.44
+3 ctrl2 Ring1B      ctrl         2 counts     17558 39202826 0.52
+4  mut2 Ring1B       mut         2 counts     17558 29562672 0.46
+5 ctrl3 Ring1B      ctrl         3 counts     17558 48043756 0.42
+6  mut3 Ring1B       mut         3 counts     17558 21816622 0.24
+Consensus before blacklist 17558 intervals
+Computing results names...
+Applying Blacklist/Greylists...
+Genome detected: Mmusculus.UCSC.mm10
+Applying blacklist...
+Removed: 382 of 17558 intervals.
+Removed 382 (of 17558) consensus peaks.
+Normalize DESeq2 with defaults...
+Analyzing...
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+$norm.method
+[1] "lib"
+
+$norm.factors
+[1] 1.0764732 1.1916464 1.0553604 0.7958424 1.2933628 0.5873148
+
+$lib.method
+[1] "full"
+
+$lib.sizes
+[1] 39987092 44265360 39202826 29562672 48043756 21816622
+
+$control.subtract
+[1] TRUE
+
+$filter.value
+[1] 1
+
+       gain
+called  FALSE  TRUE  <NA>
+  FALSE 10549  4776     0
+  TRUE   1061   789     0
+  <NA>      0     0     0
+      seqnames     start       end width strand      Conc  Conc_mut Conc_ctrl
+15328     chr8  49672728  49678428  5701      *  9.060452  9.910002  6.724468
+4726     chr13 104284930 104291229  6300      * 13.616253 14.500585 10.918092
+10935     chr4  13565180  13566641  1462      *  9.294603 10.076039  7.464067
+          Fold      p.value          FDR
+15328 2.970572 8.732589e-25 1.499822e-20
+4726  3.272244 7.428324e-23 6.379073e-19
+10935 2.450662 2.381994e-21 1.363691e-17
+Saved primary fit and full report in 25_ring1b/tables 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] BiocParallel_1.40.0         DESeq2_1.46.0              
+ [3] DiffBind_3.16.0             SummarizedExperiment_1.36.0
+ [5] Biobase_2.66.0              MatrixGenerics_1.18.0      
+ [7] matrixStats_1.5.0           GenomicRanges_1.58.0       
+ [9] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+[11] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] amap_0.8-20              tidyselect_1.2.1         dplyr_1.1.4             
+ [4] Biostrings_2.74.0        bitops_1.0-9             RCurl_1.98-1.16         
+ [7] fastmap_1.2.0            apeglm_1.28.0            GenomicAlignments_1.42.0
+[10] XML_3.99-0.17            digest_0.6.37            lifecycle_1.0.4         
+[13] pwalign_1.2.0            statmod_1.5.0            invgamma_1.1            
+[16] magrittr_2.0.3           compiler_4.4.2           rlang_1.1.5             
+[19] tools_4.4.2              yaml_2.3.10              data.table_1.17.0       
+[22] rtracklayer_1.66.0       S4Arrays_1.6.0           htmlwidgets_1.6.4       
+[25] curl_6.2.2               interp_1.1-6             DelayedArray_0.32.0     
+[28] plyr_1.8.9               RColorBrewer_1.1-3       ShortRead_1.64.0        
+[31] abind_1.4-5              KernSmooth_2.23-26       numDeriv_2016.8-1.1     
+[34] hwriter_1.3.2.1          grid_4.4.2               latticeExtra_0.6-30     
+[37] caTools_1.18.3           colorspace_2.1-1         ggplot2_3.5.1           
+[40] scales_1.3.0             gtools_3.9.5             MASS_7.3-64             
+[43] bbmle_1.0.25.1           cli_3.6.4                mvtnorm_1.3-3           
+[46] crayon_1.5.3             generics_0.1.3           rjson_0.2.23            
+[49] httr_1.4.7               bdsmatrix_1.3-7          stringr_1.5.1           
+[52] zlibbioc_1.52.0          parallel_4.4.2           restfulr_0.0.15         
+[55] XVector_0.46.0           vctrs_0.6.5              Matrix_1.7-3            
+[58] jsonlite_2.0.0           mixsqp_0.3-54            ggrepel_0.9.6           
+[61] irlba_2.3.5.1            systemPipeR_2.12.0       jpeg_0.1-11             
+[64] locfit_1.5-9.12          limma_3.62.1             glue_1.8.0              
+[67] emdbook_1.3.13           codetools_0.2-20         stringi_1.8.7           
+[70] gtable_0.3.6             deldir_2.0-4             BiocIO_1.16.0           
+[73] UCSC.utils_1.2.0         munsell_0.5.1            tibble_3.2.1            
+[76] pillar_1.10.1            htmltools_0.5.8.1        gplots_3.2.0            
+[79] BSgenome_1.74.0          GenomeInfoDbData_1.2.13  truncnorm_1.0-9         
+[82] R6_2.6.1                 GreyListChIP_1.38.0      lattice_0.22-6          
+[85] png_0.1-8                Rsamtools_2.22.0         SQUAREM_2021.1          
+[88] ashr_2.2-63              Rcpp_1.0.14              coda_0.19-4.1           
+[91] SparseArray_1.6.0        pkgconfig_2.0.3         
+Sat Dec 26 18:12:16 UTC 2026
+status=0

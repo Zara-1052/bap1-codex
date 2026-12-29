@@ -1,0 +1,122 @@
+Sat Dec 26 09:51:27 UTC 2026
+Rscript 11_workbooks/section_11b_stable_ids.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+             workbook n_labels n_ensmusg_labels n_symbol_labels
+1               adult    16572              236           16336
+2            p12_tads    15220              193           15027
+3  p12_early_modality    15704              210           15494
+4 young_vs_adult_ctrl    20286              378           19908
+11_workbooks/tables/workbook_mixed_label_audit.tsv   4 rows
+  original_workbook_label label_type vM10_n_matches vM10_gene_id
+1                      .1     symbol              0         <NA>
+2                      .2     symbol              0         <NA>
+3           0610005C13Rik     symbol              0         <NA>
+4           1600017P15Rik     symbol              2         <NA>
+5           1700015I17Rik     symbol              0         <NA>
+6           1700017M07Rik     symbol              0         <NA>
+  vM10_gene_id_unversioned vM10_gene_symbol vM10_chrom vM10_start vM10_end
+1                     <NA>             <NA>       <NA>         NA       NA
+2                     <NA>             <NA>       <NA>         NA       NA
+3                     <NA>             <NA>       <NA>         NA       NA
+4                     <NA>             <NA>       <NA>         NA       NA
+5                     <NA>             <NA>       <NA>         NA       NA
+6                     <NA>             <NA>       <NA>         NA       NA
+  vM10_strand vM10_biotype
+1        <NA>         <NA>
+2        <NA>         <NA>
+3        <NA>         <NA>
+4        <NA>         <NA>
+5        <NA>         <NA>
+6        <NA>         <NA>
+11_workbooks/tables/workbook_gene_label_annotation.tsv   20303 rows
+  original_workbook_label             mapping_method direct_candidates
+1           1600017P15Rik conflicting_exact_mappings                  
+2           1700030C10Rik conflicting_exact_mappings                  
+3           4933416I08Rik conflicting_exact_mappings                  
+4                  Arfip1 conflicting_exact_mappings                  
+5                 Ccdc121 conflicting_exact_mappings                  
+6                 Ccdc162 conflicting_exact_mappings                  
+                  old_symbol_candidates           current_official_candidates
+1 ENSMUSG00000065361,ENSMUSG00000102505                                      
+2 ENSMUSG00000091071,ENSMUSG00000099759                    ENSMUSG00000099759
+3                    ENSMUSG00000071763                    ENSMUSG00000079593
+4                    ENSMUSG00000074513 ENSMUSG00000074513,ENSMUSG00000102805
+5                    ENSMUSG00000050625                    ENSMUSG00000029138
+6 ENSMUSG00000075225,ENSMUSG00000109989                    ENSMUSG00000075225
+    alias_candidates                                 exact assigned
+1                    ENSMUSG00000065361,ENSMUSG00000102505     <NA>
+2                    ENSMUSG00000091071,ENSMUSG00000099759     <NA>
+3                    ENSMUSG00000071763,ENSMUSG00000079593     <NA>
+4                    ENSMUSG00000074513,ENSMUSG00000102805     <NA>
+5 ENSMUSG00000050625 ENSMUSG00000029138,ENSMUSG00000050625     <NA>
+6                    ENSMUSG00000075225,ENSMUSG00000109989     <NA>
+11_workbooks/tables/workbook_gene_label_annotation_updated_symbols.tsv   20303 rows
+                source                mapping_method     n
+1                adult             exact_vM10_symbol 15224
+2                adult       updated_official_symbol   922
+3                adult              direct_stable_id   236
+4                adult                      unmapped   153
+5                adult    conflicting_exact_mappings    26
+6                adult             unique_NCBI_alias    10
+7                adult          ambiguous_NCBI_alias     1
+8                adult mapped_duplicate_gene_id_rows     2
+9             p12_tads             exact_vM10_symbol 14055
+10            p12_tads       updated_official_symbol   845
+11            p12_tads              direct_stable_id   193
+12            p12_tads                      unmapped   101
+13            p12_tads    conflicting_exact_mappings    22
+14            p12_tads             unique_NCBI_alias     3
+15            p12_tads          ambiguous_NCBI_alias     1
+16            p12_tads mapped_duplicate_gene_id_rows     2
+17  p12_early_modality             exact_vM10_symbol 14473
+18  p12_early_modality       updated_official_symbol   875
+19  p12_early_modality              direct_stable_id   210
+20  p12_early_modality                      unmapped   116
+21  p12_early_modality    conflicting_exact_mappings    24
+22  p12_early_modality             unique_NCBI_alias     5
+23  p12_early_modality          ambiguous_NCBI_alias     1
+24  p12_early_modality mapped_duplicate_gene_id_rows     2
+25 young_vs_adult_ctrl             exact_vM10_symbol 18422
+26 young_vs_adult_ctrl       updated_official_symbol  1159
+27 young_vs_adult_ctrl              direct_stable_id   378
+28 young_vs_adult_ctrl                      unmapped   278
+29 young_vs_adult_ctrl    conflicting_exact_mappings    39
+30 young_vs_adult_ctrl             unique_NCBI_alias     9
+31 young_vs_adult_ctrl          ambiguous_NCBI_alias     1
+32 young_vs_adult_ctrl mapped_duplicate_gene_id_rows     2
+11_workbooks/tables/workbook_updated_mapping_audit.tsv   32 rows
+  gene_symbol               gene_id gene_id_unversioned chrom        biotype
+1      Dnmt3a ENSMUSG00000020661.15  ENSMUSG00000020661 chr12 protein_coding
+2       Dnmt1 ENSMUSG00000004099.15  ENSMUSG00000004099  chr9 protein_coding
+   baseMean log2FoldChange        padj
+1 1133.2795      0.1529081 0.105610330
+2  528.1596      0.3450341 0.001346113
+              feature_set min_te_baseMean     n missing_from_release
+1             all_modeled               0 24047                 8025
+2             all_modeled              10 15791                 3267
+3             all_modeled              50 10020                 1144
+4             all_modeled             100  7397                  621
+5             all_modeled             500  1937                   84
+6             all_modeled            1000   805                   43
+7  protein_coding_modeled               0 15766                 1758
+8  protein_coding_modeled              10 12621                  956
+9  protein_coding_modeled              50  9173                  547
+10 protein_coding_modeled             100  7009                  359
+11 protein_coding_modeled             500  1893                   68
+12 protein_coding_modeled            1000   780                   29
+   missing_fraction
+1        0.33372146
+2        0.20689000
+3        0.11417166
+4        0.08395295
+5        0.04336603
+6        0.05341615
+7        0.11150577
+8        0.07574677
+9        0.05963153
+10       0.05121986
+11       0.03592182
+12       0.03717949
+11_workbooks/tables/adult_workbook_release_coverage.tsv   12 rows
+11_workbooks/tables/adult_workbook_high_expression_missing_genes.tsv   621 rows
+Sat Dec 26 09:51:41 UTC 2026

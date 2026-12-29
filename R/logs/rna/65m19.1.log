@@ -1,0 +1,59 @@
+Sun Dec 27 17:04:49 UTC 2026
+ Rscript 65_methylation_context/section_65m19_reporting.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    context total sites_differ same_percent all_overlap distinct_overlap
+1     genes 20991           62     99.70464        2664             2664
+2    shores 32581            7     99.97852        3227             2234
+3   shelves 29094            4     99.98625        2310             1846
+4 promoters 20417            4     99.98041         964              951
+5       cgi  8910            2     99.97755           0                0
+6       tss 14165            2     99.98588         549              537
+  duplicates mc_median_pp    mc_p99_pp hmc_median_pp   hmc_p99_pp
+1          0 1.110223e-14 4.112520e-02  1.387779e-15 1.860737e-02
+2        993 0.000000e+00 7.309942e-02  0.000000e+00 6.446629e-02
+3        464 0.000000e+00 9.003725e-02  0.000000e+00 7.530120e-02
+4         13 0.000000e+00 9.183185e-02  0.000000e+00 3.535116e-02
+5          0 0.000000e+00 2.220446e-14  0.000000e+00 5.551115e-15
+6         12 0.000000e+00 2.220446e-14  0.000000e+00 5.551115e-15
+Site counts agree for 99.93579 % of all tested rows
+# A tibble: 8 × 7
+  context   inside  rows   lab limma edgeR method_difference
+  <chr>     <lgl>  <int> <dbl> <dbl> <dbl>             <dbl>
+1 genes     FALSE  20056 52.5  41.5  41.5            -0.0299
+2 genes     TRUE      53 79.2  73.6  75.5             1.89  
+3 promoters FALSE  19563  8.53  3.90  4.60            0.700 
+4 promoters TRUE      51 23.5   7.84  7.84            0     
+5 shelves   FALSE  28160 24.3  17.6  18.8             1.16  
+6 shelves   TRUE      86 46.5  33.7  39.5             5.81  
+7 shores    FALSE  31582 30.7  18.0  19.5             1.50  
+8 shores    TRUE      86 54.7  34.9  37.2             2.33  
+# A tibble: 2 × 6
+  context mark  stat         last_half first_free   sex
+  <chr>   <chr> <chr>            <int>      <int> <int>
+1 tss     hmc   msq                 18         17    22
+2 tss     hmc   msq_centered        18         17    23
+# A tibble: 12 × 11
+   context name     start sex    batch total_min total_max low_observed
+   <chr>   <chr>    <int> <chr>  <int>     <int>     <int>        <dbl>
+ 1 cgi     <NA>  90741077 female     1      4143      4965        16.6 
+ 2 cgi     <NA>  90741077 female     2      6311      7051        25.2 
+ 3 cgi     <NA>  90741077 male       1      3156      3197        12.9 
+ 4 cgi     <NA>  90741077 male       2      4855      5341        19.3 
+ 5 genes   Kdm5d   897787 female     1        26        27         1.86
+ 6 genes   Kdm5d   897787 female     2        32        32         2   
+ 7 genes   Kdm5d   897787 male       1      3964      4501         9.81
+ 8 genes   Kdm5d   897787 male       2      5181      5657        12.9 
+ 9 genes   Uty    1096860 female     1        36        43         6.14
+10 genes   Uty    1096860 female     2        45        86         4.10
+11 genes   Uty    1096860 male       1      6116      6792         8.64
+12 genes   Uty    1096860 male       2      8426      8889        11.8 
+# ℹ 3 more variables: high_observed <dbl>, low_passing <dbl>,
+#   high_passing <dbl>
+       
+        FALSE TRUE
+  FALSE  3746   76
+  TRUE     43 2666
+Saved the six reporting comparisons in 65_methylation_context/tables 
+Sun Dec 27 17:04:53 UTC 2026

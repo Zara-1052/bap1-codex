@@ -1,0 +1,65 @@
+Mon Dec 28 23:10:01 UTC 2026
+ Rscript 65_histones/05_placement/section_65x4_coordinate_effects.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+          variant         study geometry       query chrom     start       end
+41958  adult_full S1G_candidate fullpeak GenoLate_up  chr5 129456000 129457088
+111150 adult_full          H2AZ fullpeak glK119ub_up  chr5 129456000 129457088
+169278 adult_full          H2AZ   summit glK119ub_up chr14  15360133  15360533
+172178 adult_full          H2AZ   summit glK119ub_up  chr2  65930354  65930754
+174848 adult_full          H2AZ   summit glK119ub_up  chr5 129456049 129456449
+176377 adult_full          H2AZ   summit glK119ub_dn  chr1 182098686 182099086
+       index bed_start newly_masked old_inside new_inside
+41958  13956 129455999         TRUE       TRUE         NA
+111150 13956 129455999         TRUE       TRUE         NA
+169278  2891  15360133        FALSE      FALSE       TRUE
+172178  5791  65930354        FALSE      FALSE       TRUE
+174848  8461 129456049        FALSE       TRUE      FALSE
+176377    90 182098686        FALSE      FALSE       TRUE
+            query
+variant      Dev_up GenoLate_up glK119ub_dn glK119ub_up
+  adult_full      0           1           1           4
+  ub_reports      1           1           0           2
+       variant  query      target pairs legal_expected change_in_pairs
+12  adult_full Dev_dn GenoLate_dn  1003       3279.397               0
+848 ub_reports Dev_dn GenoLate_dn  1003       3279.324               0
+    change_in_expectation
+12             0.05873479
+848           -0.01441108
+     variant         study geometry cells changed_pairs changed_legal
+1 adult_full          H2AZ fullpeak   360             2            71
+2 ub_reports          H2AZ fullpeak   360             2            71
+3 adult_full S1G_candidate fullpeak    24             2            16
+4 ub_reports S1G_candidate fullpeak    24             2            24
+5 adult_full          H2AZ   summit   360             1            36
+6 ub_reports          H2AZ   summit   360             5            72
+  changed_sign changed_reversal changed_floor reverses informative
+1            0                0             0      149         113
+2            0                0             0      149         113
+3            0                0             0       13          17
+4            0                0             0       13          17
+5            0                0             0       76          22
+6            0                0             0       76          22
+  reversed_above_floor
+1                   80
+2                   80
+3                    9
+4                    9
+5                    4
+6                    4
+      variant       query      target pairs legal_expected      low     high
+1  adult_full   glH2Az_dn glK119ub_up   916       558.3602  525.000  593.000
+2  adult_full   glH2Az_up glK119ub_up   965      1761.0232 1704.000 1822.000
+3  adult_full glH2Azub_up glK119ub_up  2825      3393.7797 3314.875 3483.900
+4  adult_full      Dev_dn GenoLate_dn  1003      3279.3974 3181.325 3376.225
+5  adult_full      Dev_up GenoLate_up  4559      2736.8996 2649.000 2833.225
+6  adult_full GenoLate_dn      Dev_dn  1003       844.1928  790.550  901.000
+7  adult_full GenoLate_up      Dev_up  4559      6433.8877 6289.100 6560.000
+8  ub_reports   glH2Az_dn glK119ub_up   916       558.3602  525.000  593.000
+9  ub_reports   glH2Az_up glK119ub_up   965      1761.0232 1704.000 1822.000
+10 ub_reports glH2Azub_up glK119ub_up  2825      3393.7797 3314.875 3483.900
+11 ub_reports      Dev_dn GenoLate_dn  1003      3279.3243 3179.550 3389.225
+12 ub_reports      Dev_up GenoLate_up  4559      2736.6677 2643.000 2827.025
+13 ub_reports GenoLate_dn      Dev_dn  1003       844.2237  790.550  901.000
+14 ub_reports GenoLate_up      Dev_up  4559      6434.2848 6291.775 6566.225
+Saved 1672 ordered comparisons and 14 plotted examples in 65_histones/05_placement/coordinates 
+Mon Dec 28 23:10:16 UTC 2026

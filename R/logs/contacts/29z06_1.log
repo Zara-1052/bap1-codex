@@ -1,0 +1,125 @@
+Sun Dec 27 14:34:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29z06_locus_effects.R
+974cabf1aa0f4cd9462868298f40dc7fd0af9a792f7f7edd1d4b1bdbc4247be5  29_contacts/section_29z06_locus_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    sample nvalid n_raw       oe   log_oe log_preference log_fixed_bait
+    <char>  <int> <int>    <num>    <num>          <num>          <num>
+1: ctrl_M1     36   480 18.98288 4.246627       2.355656       4.450219
+2: ctrl_M2     36   595 17.19923 4.104272       2.222559       4.143782
+3: ctrl_M3     36   778 19.13908 4.258450       2.462855       4.173890
+4:  mut_M1     36   370 12.81309 3.679547       2.036855       4.194176
+5:  mut_M2     36   417 13.86034 3.792891       2.067474       3.903778
+6:  mut_M3     36   360 12.74896 3.672307       1.951932       3.751792
+    control      mutant      effect         low        high          gt 
+ 4.20311640  3.71491505 -0.48820134 -0.66716606 -0.30923663  0.00000000 
+         lt          se      rank_p 
+ 9.00000000  0.06307628  0.10000000 
+       age     partner   control      mutant      effect         low
+    <char>      <char>     <num>       <num>       <num>       <num>
+ 1:    P13    P7_90698 3.7282574  3.71815450 -0.01010288 -0.39010358
+ 2:    P13    P7_90827 2.0631606  1.59128317 -0.47187740 -1.04327077
+ 3:    P13    P7_91130 2.2806054  2.04800768 -0.23259770 -0.52864694
+ 4:    P13    P7_91548 1.3942123  1.23960462 -0.15460771 -0.49353435
+ 5:    P13    P7_91799 2.0676559  2.27422949  0.20657362 -0.40638103
+ 6:    P13    P7_91957 3.0354546  3.19670295  0.16124840 -0.21134184
+ 7:    P13    P7_92040 3.1551475  3.32603685  0.17088933 -0.15237356
+ 8:    P13    P7_92045 2.9286220  3.00481442  0.07619245 -0.35283828
+ 9:    P13 Gm29478_TSS 0.5159659 -0.03985175 -0.55581767 -0.90337625
+10:    P13     summits 0.4317413  0.01191179 -0.41982952 -0.79764241
+11:    P13 Gm28703_TSS 2.3228434  1.95790786 -0.36493555 -0.96207485
+12:    P13   ABC_90693 4.4829414  4.72125614  0.23831470 -0.18542246
+13:    P13   PIF_91548 1.3785629  1.30138151 -0.07718134 -0.23210995
+14:    P13 Gm31409_TSS 3.9171000  4.03858624  0.12148627 -0.36541036
+15:  adult    P7_90698 4.2031164  3.71491505 -0.48820134 -0.66716606
+16:  adult    P7_90827 2.0712811  0.30823363 -1.76304743 -3.15679228
+17:  adult    P7_91130 2.6526557  2.15661138 -0.49604428 -0.91778226
+18:  adult    P7_91548 1.4521585  1.07940873 -0.37274976 -0.58309415
+19:  adult    P7_91799 2.9202626  2.97993605  0.05967348 -0.22846299
+20:  adult    P7_91957 3.6857988  3.73225366  0.04645481 -0.07154575
+21:  adult    P7_92040 3.9428916  4.05677723  0.11388559 -0.35379397
+22:  adult    P7_92045 3.6292374  3.77016021  0.14092279 -0.22715635
+23:  adult Gm29478_TSS 0.4387857  0.12940523 -0.30938051 -0.50161629
+24:  adult     summits 0.4997756  0.12951670 -0.37025894 -0.75222958
+25:  adult Gm28703_TSS 2.3504253  0.59338409 -1.75704122 -3.48445605
+26:  adult   ABC_90693 5.0512832  4.62097585 -0.43030735 -0.72119459
+27:  adult   PIF_91548 1.5434300  1.20872087 -0.33470911 -0.62013609
+28:  adult Gm31409_TSS 4.4725937  4.54803680  0.07544307 -0.10953688
+       age     partner   control      mutant      effect         low
+           high label_rank
+          <num>      <num>
+ 1:  0.36989781        0.9
+ 2:  0.09951598        0.1
+ 3:  0.06345154        0.1
+ 4:  0.18431893        0.3
+ 5:  0.81952826        0.4
+ 6:  0.53383863        0.2
+ 7:  0.49415222        0.2
+ 8:  0.50522318        0.7
+ 9: -0.20825910        0.1
+10: -0.04201663        0.1
+11:  0.23220375        0.2
+12:  0.66205187        0.2
+13:  0.07774726        0.1
+14:  0.60838290        0.5
+15: -0.30923663        0.1
+16: -0.36930258        0.1
+17: -0.07430629        0.1
+18: -0.16240537        0.1
+19:  0.34780996        0.8
+20:  0.16445538        0.3
+21:  0.58156515        0.6
+22:  0.50900193        0.2
+23: -0.11714474        0.1
+24:  0.01171169        0.1
+25: -0.02962639        0.1
+26: -0.13942012        0.1
+27: -0.04928212        0.1
+28:  0.26042302        0.2
+           high label_rank
+Saved 1200 age-specific estimates and 450 interactions in 29_contacts/tables
+	Command being timed: "Rscript 29_contacts/section_29z06_locus_effects.R"
+	User time (seconds): 1.27
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 88084
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 28171
+	Voluntary context switches: 27
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:34:36 UTC 2026

@@ -1,0 +1,49 @@
+Sun Dec 27 16:25:46 UTC 2026
+ Rscript verification/rna/check_62u.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    9    33 
+                                      table             field rows checked
+9        unrounded coverage_sensitivity.tsv          observed   96      96
+10       unrounded coverage_sensitivity.tsv              span   96      96
+11       unrounded coverage_sensitivity.tsv            excess   96      96
+14       unrounded coverage_sensitivity.tsv minimum_variation   96      96
+23         archive coverage_sensitivity.tsv          observed   96      96
+24         archive coverage_sensitivity.tsv              span   96      96
+25         archive coverage_sensitivity.tsv            excess   96      96
+28         archive coverage_sensitivity.tsv minimum_variation   96      96
+39 full precision versus historical handoff            excess   96      96
+   missing_disagreement outside decision      max_abs
+9                     0       1        0 1.000004e-09
+10                    0       2        0 1.000004e-09
+11                    0       3        0 1.000004e-09
+14                    0       3        0 1.555933e-10
+23                    0       1        0 1.000004e-09
+24                    0       2        0 1.000004e-09
+25                    0       3        0 1.000004e-09
+28                    0       3        0 1.555933e-10
+39                    0       1        0 2.041524e-09
+                    largest_key           example_key             current
+9          7|ub|rise|1|1|M|2|10  7|ub|rise|1|1|M|2|10        14.917904806
+10         7|ub|rise|2|2|M|1|10  7|ub|rise|2|2|M|1|10          9.36190614
+11         7|ub|rise|1|1|M|2|10  7|ub|rise|1|1|M|2|10    8.29719418499999
+14         7|ub|rise|2|2|M|1|10  7|ub|rise|1|1|M|2|10    2.25321806977674
+23         7|ub|rise|1|1|M|2|10  7|ub|rise|1|1|M|2|10        14.917904806
+24         7|ub|rise|2|2|M|1|10  7|ub|rise|2|2|M|1|10          9.36190614
+25         7|ub|rise|1|1|M|2|10  7|ub|rise|1|1|M|2|10    8.29719418499999
+28         7|ub|rise|2|2|M|1|10  7|ub|rise|1|1|M|2|10    2.25321806977674
+39 7|core|calibrated|1|1|M|2|10 12|ub|rise|2|2|F|1|10 -0.0750291128046854
+             reference  pass
+9         14.917904807 FALSE
+10    9.36190614100001 FALSE
+11         8.297194186 FALSE
+14    2.25321806992778 FALSE
+23        14.917904807 FALSE
+24    9.36190614100001 FALSE
+25         8.297194186 FALSE
+28    2.25321806992778 FALSE
+39 -0.0750291139999959 FALSE
+Error in write_checks(do.call(rbind, checks), file.path(products, "62u.tsv")) : 
+  Inspect differences in verification/rna/62u.tsv
+Execution halted

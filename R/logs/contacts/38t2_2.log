@@ -1,0 +1,102 @@
+Sun Dec 27 16:08:57 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38t2_opposite_batch.R
+3cea80d2bc1361889b8b8462620df1afb873962cf7e8fb977e24fe35ae9c3ee1  38_gene_contacts/section_38t2_opposite_batch.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom   start  gene      ac20 c_adult_ac        RNA  RNA_diff
+   <char>   <int> <int>     <num>      <num>      <num>     <num>
+1:   chr1 3210000   604 -3.293630  55.450562  3.0147321 0.7018430
+2:   chr1 3215000   604 -3.256935  56.552247  2.7392899 0.4688842
+3:   chr1 3220000   604 -3.267324  47.737781  0.9744084 0.4964059
+4:   chr1 3225000   604 -3.367149  34.798034  0.7951997 0.6945319
+5:   chr1 3230000   604 -3.388727   1.101404 -3.3219281 0.0000000
+6:   chr1 3235000   604 -3.411592   1.101404 -3.3219281 0.0000000
+  adult_gc      ac20         T1         T2          F1          F2
+1 7.674931 -3.000689  0.3518603  0.6485764 -5.75821103 -3.61164724
+2 8.614119 -2.857781  1.8658001  1.5218102 -3.45120367 -2.69377419
+3 7.233102 -3.132220  0.8051463  1.0520681 -6.56812667 -5.82518562
+4 5.183683 -3.365307 -0.8659465 -1.1011224 -0.44497754 -0.04349822
+5 4.373125 -3.330345  0.1784915  0.2572616  0.40758869  0.22795733
+6 6.107495 -3.340512 -0.2137004  0.1975599  0.09096305  0.26931007
+        [,1]         [,2]
+1  0.3518603 -0.009226322
+2  1.8658001  0.369374356
+3  0.8051463  0.361513442
+4 -0.8659465 -0.543823342
+5  0.1784915  0.038308521
+6 -0.2137004 -0.217937225
+First training weight times penalty 53 
+between P12 13 predictors, 2922 held-out rows
+between lab_RNA 15 predictors, 2922 held-out rows
+between lab_ac 15 predictors, 2922 held-out rows
+between external_ac 19 predictors, 2922 held-out rows
+between granule 19 predictors, 2922 held-out rows
+between external 31 predictors, 2922 held-out rows
+between normal 39 predictors, 2922 held-out rows
+between normal_plus_A 45 predictors, 2922 held-out rows
+between full 47 predictors, 2922 held-out rows
+within P12 11 predictors, 62567 held-out rows
+within lab_RNA 13 predictors, 62567 held-out rows
+within lab_ac 13 predictors, 62567 held-out rows
+within external_ac 17 predictors, 62567 held-out rows
+within granule 11 predictors, 62567 held-out rows
+within external 17 predictors, 62567 held-out rows
+within normal 25 predictors, 62567 held-out rows
+within normal_plus_A 31 predictors, 62567 held-out rows
+within full 33 predictors, 62567 held-out rows
+     level outcome        score   test
+    <char>  <char>        <num> <char>
+1: between      T1 0.0536857764 U_last
+2: between      T2 0.0550089696 U_last
+3: between      F1 0.0009733734 U_last
+4: between      F2 0.0002929961 U_last
+5:  within      T1 0.0059057865 U_last
+6:  within      T2 0.0072169875 U_last
+7:  within      F1 0.0016981419 U_last
+8:  within      F2 0.0019241508 U_last
+Saved full-matrix scores and predictions in 38_gene_contacts/tables/synthesis 
+	Command being timed: "Rscript 38_gene_contacts/section_38t2_opposite_batch.R"
+	User time (seconds): 12.22
+	System time (seconds): 0.75
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 790828
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 379545
+	Voluntary context switches: 27
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 38776
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:09:10 UTC 2026

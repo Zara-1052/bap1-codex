@@ -1,0 +1,128 @@
+Sat Dec 26 16:47:31 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66s2_laboratory_models.R
+77e44e57d611a0ef2123b4b5e8b014335321fe1cbcb08441dbef9df6b3e1e7ab  66_noncg/section_66s2_laboratory_models.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning messages:
+1: In as_stored(d[[field]]) : NAs introduced by coercion
+2: In as_stored(get(ratio)) : NAs introduced by coercion
+3: In as_stored(d[[field]]) : NAs introduced by coercion
+4: In as_stored(get(ratio)) : NAs introduced by coercion
+        n  r_squared adj_r_squared   f_stat   f_p      aic      bic
+    <int>      <num>         <num>    <num> <num>    <num>    <num>
+1: 202574 0.01679541    0.01678571 1730.191     0 310968.3 311009.1
+            type                 model      n  r_squared adj_r_squared   f_stat
+          <char>                <char>  <int>      <num>         <num>    <num>
+1: Binding level               CG only 202574 0.01679541    0.01678571 1730.191
+2: Binding level        Chromatin only 202574 0.24564993    0.24562386 9423.500
+3: Binding level Full (CG + Chromatin) 202574 0.26025066    0.26021779 7918.210
+4:  Differential               CG only 202574 0.01276140    0.01275653 2618.518
+5:  Differential        Chromatin only 202574 0.17038950    0.17036083 5943.429
+6:  Differential Full (CG + Chromatin) 202574 0.17319600    0.17315927 4714.711
+     f_p      aic      bic
+   <num>    <num>    <num>
+1:     0 310968.3 311009.1
+2:     0 257304.1 257396.1
+3:     0 253348.8 253461.2
+4:     0 190544.9 190575.5
+5:     0 155318.0 155410.0
+6:     0 154635.6 154748.0
+      kind  model        original canonical_offset          direct
+    <char> <char>           <num>            <num>           <num>
+1: binding     CG 0.0167954145716  0.0167955413934 0.0167955413934
+2: binding  chrom 0.2456499317830  0.2456548908785 0.2456548908785
+3: binding   full 0.2602506599454  0.2602560738268 0.2602560738268
+4:  change     CG 0.0127613989169  0.0127613989169 0.0127613989169
+5:  change  chrom 0.1703894995410  0.1703924672127 0.1703924672127
+6:  change   full 0.1731960032742  0.1731989162922 0.1731989162922
+        offset_change integration_change
+                <num>              <num>
+1:  1.26821893008e-07  4.92661467177e-16
+2:  4.95909548529e-06 -3.83026943496e-15
+3:  5.41388144121e-06 -3.38618022511e-15
+4: -1.73472347598e-18 -7.63278329430e-17
+5:  2.96767170307e-06 -8.32667268469e-17
+6:  2.91301791816e-06  0.00000000000e+00
+       version         type        component    fraction      R2_cg  R2_chrom
+        <char>       <char>           <char>       <num>      <num>     <num>
+ 1: laboratory Differential        CG unique 0.002806504 0.01276140 0.1703895
+ 2: laboratory Differential           Shared 0.009954895 0.01276140 0.1703895
+ 3: laboratory Differential Chromatin unique 0.160434604 0.01276140 0.1703895
+ 4: laboratory Differential      Unexplained 0.826803997 0.01276140 0.1703895
+ 5:    both_CG Differential        CG unique 0.002806504 0.01294068 0.1703895
+ 6:    both_CG Differential           Shared 0.010134178 0.01294068 0.1703895
+ 7:    both_CG Differential Chromatin unique 0.160255321 0.01294068 0.1703895
+ 8:    both_CG Differential      Unexplained 0.826803997 0.01294068 0.1703895
+ 9:  5mCG_only Differential        CG unique 0.002620090 0.01276140 0.1703895
+10:  5mCG_only Differential           Shared 0.010141309 0.01276140 0.1703895
+11:  5mCG_only Differential Chromatin unique 0.160248191 0.01276140 0.1703895
+12:  5mCG_only Differential      Unexplained 0.826990410 0.01276140 0.1703895
+      R2_full
+        <num>
+ 1: 0.1731960
+ 2: 0.1731960
+ 3: 0.1731960
+ 4: 0.1731960
+ 5: 0.1731960
+ 6: 0.1731960
+ 7: 0.1731960
+ 8: 0.1731960
+ 9: 0.1730096
+10: 0.1730096
+11: 0.1730096
+12: 0.1730096
+            mark          rho       p_value
+          <char>        <num>         <num>
+1: k27me3_log2fc  0.126732392  0.000000e+00
+2:  k27ac_log2fc -0.058043790 1.084080e-150
+3: k119ub_log2fc  0.209058493  0.000000e+00
+4:   atac_log2fc  0.045374204  8.595125e-93
+5:  k4me3_log2fc  0.006456288  3.662303e-03
+6: k36me3_log2fc  0.015088212  1.111424e-11
+7: k27me1_log2fc -0.025976853  1.374019e-31
+Saved model, partition, coefficients and signal checks in 66_noncg/tables/legacy62 
+	Command being timed: "Rscript 66_noncg/section_66s2_laboratory_models.R"
+	User time (seconds): 14.85
+	System time (seconds): 0.71
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1165016
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 318907
+	Voluntary context switches: 28
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 58608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:47:47 UTC 2026

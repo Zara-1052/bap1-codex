@@ -1,0 +1,55 @@
+Tue Dec 29 01:27:24 UTC 2026
+Rscript 56_strand_audit/section_56sa09_coverage_odds.R
+068f7e1a4ce01d2161fd3b4d48409bf9c13ac4e7ddc6163bd0defc4845fce824  56_strand_audit/section_56sa09_coverage_odds.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  pair group model term       outcome    control     mutant     estimate
+1    1  gain joint    A odds_coverage -0.1688901 -0.1429747  0.025915381
+2    1  gain joint    A  odds_missing -0.2093207 -0.1814443  0.027876471
+3    1  gain joint    A      odds_mod  0.4654568  0.2417507 -0.223706136
+4    2  gain joint    A odds_coverage -0.2082281 -0.2327753 -0.024547167
+5    2  gain joint    A  odds_missing -0.2427550 -0.2450302 -0.002275143
+6    2  gain joint    A      odds_mod  0.4771903  0.3187890 -0.158401259
+           se          lo           hi     omit_min     omit_max
+1 0.004669066  0.01610604  0.035724725  0.022773753  0.028167924
+2 0.005891148  0.01549963  0.040253314  0.023896940  0.030995802
+3 0.036516265 -0.30042396 -0.146988309 -0.241093061 -0.208879258
+4 0.008347008 -0.04208358 -0.007010754 -0.029269629 -0.021381057
+5 0.009000170 -0.02118380  0.016633513 -0.007513204  0.001185745
+6 0.115577218 -0.40121998  0.084417467 -0.222545518 -0.118204815
+  pair group sample support    both       pct one_each  mean_mod   discord
+1    1  gain      c  634123 26416.5 4.1658322  20048.5 0.7188806 0.2948422
+2    1  gain      m  634123 31554.0 4.9760062  23646.5 0.6847811 0.2961634
+3    2  gain      c  661819 15357.5 2.3204985  12528.0 0.7266781 0.2916924
+4    2  gain      m  661819  1895.0 0.2863321   1786.5 0.7202067 0.2705805
+  shared_plus shared_minus
+1     24725.5      24489.5
+2     24725.5      24489.5
+3      6615.0       6918.5
+4      6615.0       6918.5
+Saved 162 log odds contrasts in 56_strand_audit/tables 
+	Command being timed: "Rscript 56_strand_audit/section_56sa09_coverage_odds.R"
+	User time (seconds): 8.65
+	System time (seconds): 0.54
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 894140
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 230445
+	Voluntary context switches: 31
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 01:27:34 UTC 2026

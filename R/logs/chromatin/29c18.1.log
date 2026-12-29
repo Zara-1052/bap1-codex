@@ -1,0 +1,54 @@
+Sun Dec 27 09:54:29 UTC 2026
+Rscript 29_coding/section_29c18_block_responses.R
+           key condition high_signal low_signal log_contrast
+        <char>    <char>       <num>      <num>        <num>
+1: SRR37101551      ctrl   0.3296605  0.2430582  0.439679286
+2: SRR37101550      ctrl   0.3555167  0.2445438  0.539824079
+3: SRR37101548      ctrl   0.3305395  0.2488542  0.409522263
+4: SRR37101547      ctrl   0.3302859  0.2597020  0.346858036
+5: SRR37101546       mut   0.3048485  0.3063129 -0.006913452
+6: SRR37101545       mut   0.3142246  0.2968692  0.081968653
+7: SRR37101544       mut   0.2942664  0.2901495  0.020326426
+8: SRR37101543       mut   0.3147748  0.3108134  0.018271769
+            factor(as.character(collection))2024-01-03
+SRR37101551                                          1
+SRR37101550                                          0
+SRR37101548                                          0
+SRR37101547                                          0
+SRR37101546                                          1
+SRR37101545                                          0
+SRR37101544                                          0
+SRR37101543                                          0
+            factor(as.character(collection))2024-07-25
+SRR37101551                                          0
+SRR37101550                                          1
+SRR37101548                                          0
+SRR37101547                                          0
+SRR37101546                                          0
+SRR37101545                                          1
+SRR37101544                                          0
+SRR37101543                                          0
+            factor(as.character(collection))2025-04-01 comparison
+SRR37101551                                          0          0
+SRR37101550                                          0          0
+SRR37101548                                          1          0
+SRR37101547                                          1          0
+SRR37101546                                          0          1
+SRR37101545                                          0          1
+SRR37101544                                          1          1
+SRR37101543                                          1          1
+             readout    estimate         low        high    chr_low    chr_high
+              <char>       <num>       <num>       <num>      <num>       <num>
+1:               me1 -0.07479447 -0.09317434 -0.05641461 -0.0933980 -0.05364272
+2:             early -0.17233474 -0.26501865 -0.07965083 -0.2178451 -0.12483004
+3:             adult -0.40555757 -0.48379689 -0.32731825 -0.4613097 -0.35191823
+4:                ac  0.09661814  0.07544607  0.11779022  0.0549831  0.13536697
+5: adult_minus_early -0.23322283 -0.33445893 -0.13198673 -0.2857434 -0.18660636
+Error: Check me1_within selection 1 Error in `contrasts<-`(`*tmp*`, value = contr.funs[1 + isOF[nn]]) : 
+  contrasts can be applied only to factors with 2 or more levels
+In addition: Warning message:
+In parallel::mclapply(weights, function(x) measure_pair(panels[[x$tag$mode]],  :
+  all scheduled cores encountered errors in user code
+Execution halted
+Sun Dec 27 09:54:33 UTC 2026
+status=1

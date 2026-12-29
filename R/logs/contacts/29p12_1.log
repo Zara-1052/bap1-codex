@@ -1,0 +1,144 @@
+Sun Dec 27 15:09:04 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p12_adjusted_preferences.R
+048b5442c342cd9b6885a1191f9797a1a90c78ebd3fad315dc66c9678aa2ea1f  29_contacts/section_29p12_adjusted_preferences.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     cluster partner     me3_d members          x            y
+      <char>   <int>     <num>   <int>      <num>        <num>
+1: chr1_1297    1345 0.9458278       4  0.1427578  0.131410591
+2: chr1_1297    1352 1.1144619       4  0.2270749  0.005404761
+3: chr1_1297    1361 0.2382326       4 -0.2110398 -0.103974017
+4: chr1_1297    1364 0.3427265       4 -0.1587928 -0.032841335
+First adult control ICE slope 0.06255342 
+     panel         model     n n_prom early_effect  adult_effect   adult_low
+    <char>        <char> <int>  <int>        <num>         <num>       <num>
+ 1:     P7         alone  3387   1140 -0.006649872 -0.0134641555 -0.05818455
+ 2:     P7      location  3387   1140 -0.006936241 -0.0127057436 -0.05480095
+ 3:     P7      baseline  3387   1140 -0.013589165 -0.0140196009 -0.06784765
+ 4:     P7 plus_activity  3387   1140 -0.005128163 -0.0074814090 -0.05705938
+ 5:     P7      expanded  3369   1135  0.004291390 -0.0007038379 -0.05279438
+ 6:     P7 plus_ring_dna  3339   1122  0.008294737 -0.0087393161 -0.06111794
+ 7:     ub         alone   399    154  0.038463854 -0.0186896853 -0.08004250
+ 8:     ub      location   399    154  0.041207710 -0.0217551201 -0.07707008
+ 9:     ub      baseline   399    154  0.045052968 -0.0596046079 -0.11543110
+10:     ub plus_activity   399    154  0.032570670 -0.0430379841 -0.14317828
+11:     ub      expanded   399    154  0.045342564 -0.0565683495 -0.19935698
+12:     ub plus_ring_dna   399    154  0.045815264 -0.0358713845 -0.21490016
+      adult_high jack_adult_low jack_adult_high
+           <num>          <num>           <num>
+ 1:  0.031256237    -0.06259114     0.035662831
+ 2:  0.029389462    -0.06085466     0.035443169
+ 3:  0.039808453    -0.06493031     0.036891103
+ 4:  0.042096559    -0.05694447     0.041981650
+ 5:  0.051386701    -0.03914848     0.037740805
+ 6:  0.043639305    -0.04472282     0.027244192
+ 7:  0.042663132    -0.06714783     0.029768458
+ 8:  0.033559836    -0.07373181     0.030221571
+ 9: -0.003778117    -0.11344113    -0.005768089
+10:  0.057102308    -0.11808144     0.032005468
+11:  0.086220283    -0.14443023     0.031293530
+12:  0.143157391    -0.12234508     0.050602314
+Saved model memberships, omissions and coefficients for training 
+     panel         model     n n_prom early_effect adult_effect   adult_low
+    <char>        <char> <int>  <int>        <num>        <num>       <num>
+ 1:     P7         alone  1925    661  0.010558803 -0.003298061 -0.06219122
+ 2:     P7      location  1925    661  0.009559190 -0.002944152 -0.06765877
+ 3:     P7      baseline  1925    661  0.009064102 -0.006245812 -0.07600779
+ 4:     P7 plus_activity  1925    661  0.019787381 -0.002934955 -0.07351971
+ 5:     P7      expanded  1904    657  0.027301567 -0.007468746 -0.07924838
+ 6:     P7 plus_ring_dna  1853    644  0.029874465 -0.008573654 -0.08019490
+ 7:     ub         alone   120     49 -0.035008851 -0.049832785 -0.15211739
+ 8:     ub      location   120     49 -0.038687725 -0.060187542 -0.16776112
+ 9:     ub      baseline   120     49 -0.008491684 -0.011470585 -0.16958680
+10:     ub plus_activity   120     49 -0.026682362 -0.027146273 -0.16795746
+11:     ub      expanded   120     49 -0.031621529 -0.176579692 -0.40165297
+12:     ub plus_ring_dna   120     49 -0.038988128 -0.192505519 -0.42438389
+    adult_high jack_adult_low jack_adult_high
+         <num>          <num>           <num>
+ 1: 0.05559510    -0.09208622      0.08549010
+ 2: 0.06177047    -0.08033203      0.07444372
+ 3: 0.06351617    -0.09601427      0.08352265
+ 4: 0.06764980    -0.09735739      0.09148748
+ 5: 0.06431088    -0.08327346      0.06833597
+ 6: 0.06304760    -0.08555267      0.06840537
+ 7: 0.05245182    -0.50811034      0.40844477
+ 8: 0.04738604    -0.52161782      0.40124274
+ 9: 0.14664563    -0.43704276      0.41410159
+10: 0.11366491    -0.39791251      0.34361996
+11: 0.04849359    -0.45291510      0.09975571
+12: 0.03937285    -1.03417135      0.64916031
+Saved model memberships, omissions and coefficients for holdout 
+     panel         model     n n_prom early_effect adult_effect   adult_low
+    <char>        <char> <int>  <int>        <num>        <num>       <num>
+ 1:     P7         alone  5312   1801 -0.001312640 -0.010311164 -0.04445516
+ 2:     P7      location  5312   1801 -0.002097626 -0.009402983 -0.04086192
+ 3:     P7      baseline  5312   1801 -0.005094747 -0.009778967 -0.05223475
+ 4:     P7 plus_activity  5312   1801  0.004144597 -0.004944078 -0.03989687
+ 5:     P7      expanded  5273   1792  0.014374833 -0.002651565 -0.04214147
+ 6:     P7 plus_ring_dna  5192   1766  0.017685752 -0.007185553 -0.04886784
+ 7:     ub         alone   519    203  0.023549928 -0.025011296 -0.05367210
+ 8:     ub      location   519    203  0.025332609 -0.029086183 -0.05843258
+ 9:     ub      baseline   519    203  0.035850285 -0.060135311 -0.11456698
+10:     ub plus_activity   519    203  0.025342856 -0.055271869 -0.14013112
+11:     ub      expanded   519    203  0.033411182 -0.082421199 -0.20402674
+12:     ub plus_ring_dna   519    203  0.030457449 -0.063044435 -0.20299008
+       adult_high jack_adult_low jack_adult_high
+            <num>          <num>           <num>
+ 1:  0.0238328320    -0.04687714      0.02625482
+ 2:  0.0220559485    -0.04515651      0.02635054
+ 3:  0.0326768191    -0.04895449      0.02939656
+ 4:  0.0300087113    -0.04407761      0.03418945
+ 5:  0.0368383440    -0.03511562      0.02981248
+ 6:  0.0344967304    -0.03702902      0.02265791
+ 7:  0.0036495036    -0.09175154      0.04172894
+ 8:  0.0002602142    -0.09498850      0.03681613
+ 9: -0.0057036407    -0.13090518      0.01063456
+10:  0.0295873783    -0.13121664      0.02067290
+11:  0.0391843466    -0.16921738      0.00437498
+12:  0.0769012119    -0.14604572      0.01995685
+Saved model memberships, omissions and coefficients for all 
+	Command being timed: "Rscript 29_contacts/section_29p12_adjusted_preferences.R"
+	User time (seconds): 4.35
+	System time (seconds): 0.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 269392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 75758
+	Voluntary context switches: 26
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16032
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:09:09 UTC 2026

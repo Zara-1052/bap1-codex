@@ -1,0 +1,61 @@
+Tue Dec 29 04:31:25 UTC 2026
+Rscript 25_assays/section_25v5_early_tables.R
+            unit      quiet   me3_only      hox
+          <char>      <num>      <num>    <num>
+1: 2023-08-15_p1 -0.0312906 -0.1655570 -0.47947
+2: 2023-08-15_p2 -0.1189290 -0.1598960 -0.55127
+3: 2024-12-06_p3 -0.0627405  0.0584259 -0.36251
+4: 2024-12-06_p4 -0.0431444 -0.0639630 -0.38592
+Key: <assay, route, unit>
+           assay  route          unit
+          <char> <char>        <char>
+1: H2AK119ub_P12  pairs 2023-08-15_p1
+2: H2AK119ub_P12  pairs 2023-08-15_p2
+3: H2AK119ub_P12  pairs 2024-12-06_p3
+4: H2AK119ub_P12  pairs 2024-12-06_p4
+       quantity     N
+         <char> <int>
+1:   adj_active     4
+2: adj_bivalent     4
+3:      adj_hox     4
+4: adj_me3_only     4
+5:  adj_ov_down     4
+6:    adj_ov_up     4
+7: adj_ub_other     4
+            assay    route     quantity     N
+           <char>   <char>       <char> <int>
+1:  H2AK119ub_P12    pairs   adj_active     1
+2:  H2AK119ub_P12 samtools   adj_active     1
+3:   H3K27me3_P12    pairs   adj_active     4
+4:   H3K27me3_P12    pairs    adj_ov_up     3
+5:   H3K27me3_P12    pairs adj_ub_other     1
+6: H3K27me3_adult    pairs   adj_active     4
+7: H3K27me3_adult    pairs    adj_ov_up     2
+8:   RING1B_adult    pairs adj_ub_other     4
+9:   RING1B_adult samtools adj_ub_other     4
+Key: <assay, route, quantity>
+            assay    route     quantity n_units_before n_units_after
+           <char>   <char>       <char>          <int>         <int>
+1:  H2AK119ub_P12    pairs   adj_active              4             3
+2:  H2AK119ub_P12 samtools   adj_active              4             3
+3:   H3K27me3_P12    pairs   adj_active              4            NA
+4:   H3K27me3_P12    pairs    adj_ov_up              4             1
+5:   H3K27me3_P12    pairs adj_ub_other              4             3
+6: H3K27me3_adult    pairs   adj_active              4            NA
+7: H3K27me3_adult    pairs    adj_ov_up              4             2
+8:   RING1B_adult    pairs adj_ub_other              4            NA
+9:   RING1B_adult samtools adj_ub_other              4            NA
+   mean_before mean_after
+         <num>      <num>
+1:   0.2168828 0.05367033
+2:   0.2168828 0.05367033
+3:   1.2700075         NA
+4:   1.0310125 0.95385000
+5:   0.5999000 0.65818333
+6:  -0.5549575         NA
+7:   1.2941500 1.14790000
+8:   0.7289600         NA
+9:   0.7289600         NA
+93 early, 100 after completing P12, and 202 all-route statistics saved in 25_assays/tables/revisions/first_reports 
+Tue Dec 29 04:31:26 UTC 2026
+status=0

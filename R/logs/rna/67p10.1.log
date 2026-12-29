@@ -1,0 +1,63 @@
+Sun Dec 27 10:01:01 UTC 2026
+Rscript 67_snp_blocks/section_67p10_rna_boundaries.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                    gene_id gene_symbol    start      end      mid
+24963 ENSMUSG00000038102.15    Trappc11 47490114 47533470 47511792
+24964 ENSMUSG00000031568.16      Rwdd4a 47533663 47552955 47543309
+24969  ENSMUSG00000063049.4        Ing2 47667177 47675556 47671366
+24970  ENSMUSG00000074357.3    AA386476 47675390 47685239 47680314
+24971  ENSMUSG00000038069.5    Cdkn2aip 47709343 47713931 47711637
+24976  ENSMUSG00000031563.7        Wwc2 47826082 47990543 47908312
+24978 ENSMUSG00000031562.15        Dctd 48099091 48153233 48126162
+24979 ENSMUSG00000031561.15       Tenm3 48227681 48844026 48535854
+      log2FoldChange       padj
+24963     0.34014277 0.02192088
+24964    -0.09422013 0.90255591
+24969    -0.04884672 0.95771265
+24970    -1.05905320 0.02562182
+24971     0.06185099 0.91606721
+24976     0.37721250 0.19739811
+24978    -0.45221493 0.77570713
+24979     0.72544010 0.01856672
+          model assignment background          rule inside hits outside
+2      retained   midpoint     genome minority_core     92   14   17987
+6  requantified   midpoint     genome minority_core     90   14   17574
+10     retained    overlap     genome minority_core     92   14   17987
+14 requantified    overlap     genome minority_core     90   14   17574
+18     retained  contained     genome minority_core     91   13   17988
+22 requantified  contained     genome minority_core     89   13   17575
+26     retained   midpoint  autosomes minority_core     92   14   17388
+30 requantified   midpoint  autosomes minority_core     90   14   16988
+34     retained    overlap  autosomes minority_core     92   14   17388
+38 requantified    overlap  autosomes minority_core     90   14   16988
+42     retained  contained  autosomes minority_core     91   13   17389
+46 requantified  contained  autosomes minority_core     89   13   16989
+   other_hits     odds        lo       hi          p holm_four
+2        1529 1.931890 1.0072751 3.448887 0.03617427 0.1446971
+6        1536 1.923324 1.0016850 3.438738 0.03657654 0.1463062
+10       1529 1.931890 1.0072751 3.448887 0.03617427 0.1446971
+14       1536 1.923324 1.0016850 3.438738 0.03657654 0.1463062
+18       1530 1.792737 0.9118118 3.256875 0.05821309 0.2328523
+22       1537 1.784794 0.9067857 3.247192 0.05917738 0.2367095
+26       1465 1.950738 1.0169956 3.482979 0.03536704 0.1414681
+30       1472 1.941620 1.0111086 3.471888 0.03571256 0.1428503
+34       1465 1.950738 1.0169956 3.482979 0.03536704 0.1414681
+38       1472 1.941620 1.0111086 3.471888 0.03571256 0.1428503
+42       1466 1.810176 0.9205883 3.288967 0.05642535 0.2257014
+46       1473 1.801722 0.9152941 3.278394 0.05733861 0.2293544
+              model               gene_id gene_symbol       padj
+24963      retained ENSMUSG00000038102.15    Trappc11 0.02192088
+24970      retained  ENSMUSG00000074357.3    AA386476 0.02562182
+24979      retained ENSMUSG00000031561.15       Tenm3 0.01856672
+249631 requantified ENSMUSG00000038102.15    Trappc11 0.02225808
+249701 requantified  ENSMUSG00000074357.3    AA386476 0.02549934
+249791 requantified ENSMUSG00000031561.15       Tenm3 0.01779265
+       minority_core_contained
+24963                    FALSE
+24970                     TRUE
+24979                     TRUE
+249631                   FALSE
+249701                    TRUE
+249791                    TRUE
+Saved the boundary-sensitivity estimates and assignments in 67_snp_blocks/regional 
+Sun Dec 27 10:01:03 UTC 2026

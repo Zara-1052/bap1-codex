@@ -1,0 +1,147 @@
+Sun Dec 27 12:44:49 UTC 2026
+HISTONE_COUNTS=bed_q0 Rscript 65_histones/02_crossmark/section_65j2_crossed_models.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+                          H3K27me3LateCtrl1 H3K27me3LateCtrl2 H3K27me3LateCtrl3
+chr10:109002635-109012724                51                86                73
+chr18:82910941-82914305                  14                20                35
+chr15:42674952-42677207                  13                11                21
+chr10:108760550-108765489                13                29                28
+chr18:82916381-82919150                   2                 2                13
+chr13:84749010-84763885                  19                34                25
+                          H3K27me3LateCtrl4 H3K27me3LateMut1 H3K27me3LateMut2
+chr10:109002635-109012724                48              841              980
+chr18:82910941-82914305                  11              165              311
+chr15:42674952-42677207                   8              198              256
+chr10:108760550-108765489                10              200              267
+chr18:82916381-82919150                   1              141              198
+chr13:84749010-84763885                  14              424              376
+                          H3K27me3LateMut3 H3K27me3LateMut4
+chr10:109002635-109012724             1177              520
+chr18:82910941-82914305                594              250
+chr15:42674952-42677207                407              183
+chr10:108760550-108765489              326              185
+chr18:82916381-82919150                365              151
+chr13:84749010-84763885                493              200
+            genotype
+date         ctrl mut
+  2024-01-03    1   1
+  2024-07-25    1   1
+  2025-04-01    2   2
+                    peak_id baseMean log2FoldChange     lfcSE     stat
+1 chr10:109002635-109012724 503.9291       3.853322 0.2504466 15.38580
+2   chr18:82910941-82914305 171.9724       4.094497 0.2658663 15.40059
+3   chr15:42674952-42677207 141.7030       4.384236 0.2824731 15.52090
+4 chr10:108760550-108765489 139.0701       3.743164 0.2570326 14.56299
+5   chr18:82916381-82919150 109.8773       5.688591 0.4130906 13.77081
+6   chr13:84749010-84763885 216.2898       4.147823 0.3101670 13.37287
+        pvalue         padj
+1 2.038402e-53 6.473287e-50
+2 1.621951e-53 6.473287e-50
+3 2.505307e-54 2.386806e-50
+4 4.829582e-48 1.150286e-44
+5 3.819262e-43 7.277222e-40
+6 8.711426e-41 1.383229e-37
+  coordinate variant       analysis  claim      arm n_tested   up down
+1        bed      q0 K27me3_inK27ac 4C/S7B D_full_g    17817 1657   69
+  up_over_down median_logFC frac_logFC_pos norm_offset_vs_full lab_up lab_down
+1     24.01449    0.6205151      0.7931751                   0   1599       70
+  lab_up_recovered lab_down_recovered lab_sig_sign_flipped
+1             1585                 69                    0
+  spearman_vs_lab_dConc
+1              0.957614
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+        analysis         arm   up down median_logFC norm_offset_vs_full
+1 K27me3_inK27ac    D_full_g 1657   69   0.62051514          0.00000000
+2 K27me3_inK27ac   D_full_dg 1689   77   0.60174544          0.00000000
+3 K27me3_inK27ac    E_full_g 1800   62   0.59639286          0.00000000
+4 K27me3_inK27ac   E_full_dg 2102   78   0.59115017          0.00000000
+5 K27me3_inK27ac     E_tmm_g  823  145   0.03144564          0.54280290
+6 K27me3_inK27ac    E_tmm_dg  970  185   0.02930028          0.54280290
+7 K27me3_inK27ac     E_bg_dg 2079   79   0.51952569          0.06789293
+8 K27me3_inK27ac E_anchor_dg 2603   56   0.81062006         -0.23873931
+2026-12-27 12:45:49 saved 8 contrasts in 65_histones/02_crossmark/tables/models/bed_q0/K27me3_inK27ac 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+        analysis         arm   up down median_logFC norm_offset_vs_full
+1 K27ac_inK27me3    D_full_g  713   40  0.270472182           0.0000000
+2 K27ac_inK27me3   D_full_dg 1089   49  0.308871752           0.0000000
+3 K27ac_inK27me3    E_full_g  295   20  0.275814453           0.0000000
+4 K27ac_inK27me3   E_full_dg 1176   51  0.295929631           0.0000000
+5 K27ac_inK27me3     E_tmm_g   30   15 -0.004106290           0.3099393
+6 K27ac_inK27me3    E_tmm_dg  285   93  0.008656548           0.3099393
+7 K27ac_inK27me3     E_bg_dg  380   64  0.071133035           0.2112752
+8 K27ac_inK27me3 E_anchor_dg 3095   29  0.566426002          -0.2506521
+2026-12-27 12:46:33 saved 8 contrasts in 65_histones/02_crossmark/tables/models/bed_q0/K27ac_inK27me3 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+      analysis       arm   up down median_logFC norm_offset_vs_full
+1 ATAC_inK27ac  D_full_g  667 1322   0.05723911          0.00000000
+2 ATAC_inK27ac D_full_dg  788 1399   0.06535486          0.00000000
+3 ATAC_inK27ac  E_full_g  634 1213   0.05757351          0.00000000
+4 ATAC_inK27ac E_full_dg  718 1313   0.06509433          0.00000000
+5 ATAC_inK27ac   E_tmm_g 1524 2346   0.01467777          0.06201891
+6 ATAC_inK27ac  E_tmm_dg 2555 3106   0.01785404          0.06201891
+7 ATAC_inK27ac   E_bg_dg   69  267   0.08276170         -0.04730202
+2026-12-27 12:47:21 saved 7 contrasts in 65_histones/02_crossmark/tables/models/bed_q0/ATAC_inK27ac 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+       analysis       arm   up down median_logFC norm_offset_vs_full
+1 ATAC_inK27me3  D_full_g 1134   38  -0.04970685          0.00000000
+2 ATAC_inK27me3 D_full_dg 1157   36  -0.04426828          0.00000000
+3 ATAC_inK27me3  E_full_g  781   17  -0.02561327          0.00000000
+4 ATAC_inK27me3 E_full_dg  805   17  -0.02365846          0.00000000
+5 ATAC_inK27me3   E_tmm_g  577   57  -0.04255949          0.02551803
+6 ATAC_inK27me3  E_tmm_dg  590   67  -0.04228944          0.02551803
+7 ATAC_inK27me3   E_bg_dg  643   33   0.01721237         -0.04730202
+2026-12-27 12:48:01 saved 7 contrasts in 65_histones/02_crossmark/tables/models/bed_q0/ATAC_inK27me3 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+       analysis         arm   up down median_logFC norm_offset_vs_full
+1 K27ac_inK27ac    D_full_g 1599 5983  -0.12593013           0.0000000
+2 K27ac_inK27ac   D_full_dg 2467 7166  -0.13673836           0.0000000
+3 K27ac_inK27ac    E_full_g 1332 5728  -0.12621658           0.0000000
+4 K27ac_inK27ac   E_full_dg 2336 6990  -0.13611427           0.0000000
+5 K27ac_inK27ac     E_tmm_g 4285 5491   0.02801495          -0.1660772
+6 K27ac_inK27ac    E_tmm_dg 5835 6159   0.03003019          -0.1660772
+7 K27ac_inK27ac     E_bg_dg  410 6875  -0.33890410           0.2112752
+8 K27ac_inK27ac E_anchor_dg 7223 5550   0.11177161          -0.2506521
+2026-12-27 12:48:52 saved 8 contrasts in 65_histones/02_crossmark/tables/models/bed_q0/K27ac_inK27ac 
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]

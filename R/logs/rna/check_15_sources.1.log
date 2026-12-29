@@ -1,0 +1,33 @@
+Sat Dec 26 10:59:18 UTC 2026
+Rscript verification/rna/check_15_sources.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    index total detected      n        umi fraction_of_Eomes      CPM
+1 Granule 14496    13224 477176 1320045857        0.93048334 10.98144
+2     UBC   763      533   1613    8012499        0.04897619 95.22622
+Composition-only lower limit -0.07244663 
+# A tibble: 2 × 5
+  condition sense spliced   CDS outside_antisense
+  <chr>     <int>   <int> <int>             <int>
+1 ctrl       1276     392   745              1157
+2 mut         651     158   363               581
+Residualized genotype 420 effects, max error 1.409983e-14 
+DNA values 384 max error 6.391647e-07 percentage points
+Chromatin values 72 max absolute error 2.797318e-05 
+# A tibble: 8 × 3
+  stage mark  log_change
+  <chr> <chr>      <dbl>
+1 P12   ac        -1.13 
+2 P12   me3        1.54 
+3 P12   ub         0.195
+4 adult ac        -1.27 
+5 adult atac      -1.13 
+6 adult me3        2.21 
+7 adult ring       1.67 
+8 adult ub         0.106
+
+TRUE 
+  28 
+28 field comparisons in 3 tables
+Sat Dec 26 10:59:24 UTC 2026

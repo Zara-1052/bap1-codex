@@ -1,0 +1,154 @@
+Tue Dec 29 01:51:44 UTC 2026
+export BAP1_BINS="/data2/bap1-r/work/core/signal_full"
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_41_history.py
+20ddb42522842ad817c0a3015e27a20f1450e076188dac4dbfbfb9b72ff457bf  verification/external/replay_41_history.py
+common.py acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464 1a63db2be314031432553acd593776b881309c77fd45e1d3ebf0da4b9c90283a
+external.py 9484d95a6c7ac349c083244e500cd77713359c74ee229a49d4002e208a07615d 9484d95a6c7ac349c083244e500cd77713359c74ee229a49d4002e208a07615d
+measure.py 9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c 9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c
+regions.py 6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd 6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd
+track_catalog.py 77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e 77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e
+list_geo.py 532b2a5ddc590ac9961d3893fc5b1ff3e7cbb9d9d1ef5e3d9729dc6ac07025e0 532b2a5ddc590ac9961d3893fc5b1ff3e7cbb9d9d1ef5e3d9729dc6ac07025e0
+public_peaks.py 6d9740b2d82e18d5917308dc48370454a9266dd86dd80d12a183602cfce9de2b c46a6958f2c32d0d952b106f6ea9edbfe8a802e1d9bbd8c08de7b8d581aa0661
+zic_anchors fb1d66b1b71e4fc93b468fc2cbe6815a8aa6005bf9b468016088983006fb277a ['/data2/codex/work/environments/astra/bin/python', '-B', '-u', '/data2/codex/research/R/verification/external/iterations/41/history1/investigations/development/code/zic_anchors_initial.py']
+1 ory1/investigations/development/code/zic_anchors_initial.py", line 12, in parse_class
+    if not u<={"Early","Late","Static"}: raise ValueError(s)
+                                         ^^^^^^^^^^^^^^^^^^^
+ValueError: Late , NA
+
+Verified outcome zic_anchors
+frank_union 6b6afdd065656b539792e29e8617f7db6a4045bbfbcd69b08db14fa019a14456 ['/data2/codex/work/environments/astra/bin/python', '-B', '-u', '/data2/codex/research/R/verification/external/iterations/41/history1/investigations/development/code/frank_anchors.py', 'assemble']
+0                         
+Both       19077    473   381       1312
+Early       2850   2160    46       1149
+Late        2308     85  3018        925
+Neither    21491   9767  7399       8511
+Uncertain  17396   4435  4213       4865
+
+Verified outcome frank_union
+frank_lift 1157b037bb9da836f74a94dc4878ed4db55c4ab96c1b785a4dc751b0dcccfb8f ['Rscript', '/data2/codex/research/R/verification/external/iterations/41/history1/investigations/development/code/lift_frank_initial.R']
+1 ng the argument 'x' in selecting a method for function 'which': the 2 objects to compare have seqlevels in incompatible orders
+Calls: which ... OP2_Vector_method -> pcompare -> pcompare -> .pcompare_GenomicRanges
+Execution halted
+
+Verified outcome frank_lift
+frank_reciprocal db8fadad356f8fa82e012e71dff7d7e99254e9e389168dcb3f290b0a342172c0 ['Rscript', '/data2/codex/research/R/verification/external/iterations/41/history1/investigations/development/code/lift_frank_orders.R']
+1  the argument 'x' in selecting a method for function 'liftOver': type 'S4' passed to shift(). Must be a vector, list, data.frame or data.table
+Calls: lapply ... one -> liftOver -> shift -> .handleSimpleError -> h
+Execution halted
+
+Verified outcome frank_reciprocal
+frank_map 90e12a0d9719dfc73bf1b94223c722bea95c8197066c83e79224da4bb845112d ['Rscript', '/data2/codex/research/R/verification/external/iterations/41/history1/investigations/development/code/lift_frank.R']
+0              
+[29] RCurl_1.98-1.17             restfulr_0.0.16            
+[31] httr_1.4.7                  matrixStats_1.5.0          
+[33] tools_4.4.2                 BiocIO_1.16.0              
+[35] UCSC.utils_1.2.0           
+
+Verified outcome frank_map
+zic_regions 30e8acf5dcee52d9c77be240a5736a2865c9f233b4b8f5d37cb72bedd8f3c452 ['/data2/codex/work/environments/astra/bin/python', '-B', '-u', '/data2/codex/research/R/verification/external/iterations/41/history1/investigations/development/code/zic_anchors.py']
+0 7976
+chr6 14800 918917
+chr9 16940 1102040
+chr10 13960 964171
+chr12 11760 765660
+chr13 11605 757439
+chr14 11245 683152
+chr11 20830 1544543
+chr15 12045 838173
+chr19 7230 528778
+chr16 9830 604232
+chr17 12765 917788
+chr18 9235 583863
+
+Verified outcome zic_regions
+frank_sites 6b6afdd065656b539792e29e8617f7db6a4045bbfbcd69b08db14fa019a14456 ['/data2/codex/work/environments/astra/bin/python', '-B', '-u', '/data2/codex/research/R/verification/external/iterations/41/history1/investigations/development/code/frank_anchors.py', 'annotate']
+0 496 1961660
+chr12 19344 1415653
+chr7 29152 2231415
+chr10 21708 1688907
+chr11 32864 2730690
+chr16 14944 1026403
+chr15 19628 1535216
+chr13 18488 1350657
+chr17 20116 1606620
+chr14 17400 1207016
+chr18 14804 1066642
+chr19 12088 968058
+
+Verified outcome frank_sites
+retained/development/frank/anchors.parquet 27374911 500bd46b583bac4973c78431b4d3b3622416fd314dda5057ed9f156f09cb8fb9
+retained/development/frank/chr1.parquet 34396661 48e28e32c0baf0c9911a53a6547a85c6ca5f96be99a589d53493b91aac65b962
+retained/development/frank/chr10.parquet 24742952 d57109c478c25931a96b3ade84a11281064acc17d517194d187a1a2310e308fb
+retained/development/frank/chr11.parquet 36954378 3e02738729571bbd884c21593874e788babb5b1ed1888f907416faed4509a994
+retained/development/frank/chr12.parquet 22092278 3fd69ebc9937576f3230795f74b61062e2fac16334fecf138194e824c4dee79c
+retained/development/frank/chr13.parquet 21108394 dab370f68ec05814ef4d449435b3d5fa38c1e52de98fe4b508c828136371ea2f
+retained/development/frank/chr14.parquet 19708992 bf2d85f54a66aced4e2f2cf0fd1e01c67d9e75b64576c7987ec19c2dedceb915
+retained/development/frank/chr15.parquet 22496988 28ab94af06def547ae8a6138463f71dbbad58096994c0cc1ad9034f917190d3f
+retained/development/frank/chr16.parquet 16869153 d5ce379c5af3757d269d6f17a57ea855a2807900a2afe71b64ec8b246e340ec9
+retained/development/frank/chr17.parquet 22913564 aac949e249196206f87f11351a650fda3551c0d9a0e69454a2a73343df590f66
+retained/development/frank/chr18.parquet 16802253 567f13c621c6915cc633c0b2567da6328a8a3cc5e5e6a479476a08005682ba10
+retained/development/frank/chr19.parquet 13696756 ae7ffe97fb6727f08b063f54e28338e2742568009cf70be61f03986fc3c2bc9b
+retained/development/frank/chr2.parquet 41257498 bc24c6bf47de1e9945e2a99d4558d7595531ce5165f6211a14ed155c82d4ac90
+retained/development/frank/chr3.parquet 23270409 cf10a27168ec4068f9ae306da044bb672062f1d8de0536950028f8e44610731b
+retained/development/frank/chr4.parquet 36157752 4930b5bb9426eb4ac9a9c11a458d64a9c2bdda27acbb8c221f0fc8fa6870fc5e
+retained/development/frank/chr5.parquet 35114241 b93559be10873f83bd955145c720d89012a4c474b6cc91edcc1ef02989bc62ac
+retained/development/frank/chr6.parquet 27440422 4ce9b45bb10d586a0f13af075f5088cc85a8bc8331563e1259cbd085ed5d2257
+retained/development/frank/chr7.parquet 32709645 a5fbc296d6c9e6382b96aabf4f830fef384de1a00c5fe7c280f7fe928c7c2aa4
+retained/development/frank/chr8.parquet 27916824 c7dfb0263ebd16f7ab1c0ff5ae0a17652eab022b7a95845746198c0ecf374e1d
+retained/development/frank/chr9.parquet 30539870 94b107b177e9695d3c33e30ad17e4251dbc1c4962bb2958a0dd03715664ee81e
+retained/development/frank/core.parquet 97850711 4e4810408b7c342982b37e49812c918efb1c04153c7de0335db5319205aac193
+retained/development/frank/local.parquet 118974005 1db35ee642a8ad48e678d99f90ee31bf675076cf4b91b5ee5b02a550fa071fc8
+retained/development/frank/near.parquet 107861038 b784262096ad941b3165e32449bbc8509199c075ec42da3e5f927da2f5c31f5e
+retained/development/frank/regional.parquet 130054175 eebfa8f39cb1223054567fe3ad655c3ee915ac19e387d954690eccbfc0dbf197
+retained/development/frank/requests.parquet 6675976 03e2ca2c1181efa8efc92e89cb837dddb93e96f90e64c49def9065c10f81924c
+retained/development/zic/anchors.parquet 4063237 9b9f3930708422cf18ab839c50d642ac1f9828fc14db15701f976df07b8dd52b
+retained/development/zic/chr1.parquet 21163491 6a17bef3086fb7b5dbcce931051ef275b33eaf86f03c60c0c793d2abdc91fb50
+retained/development/zic/chr10.parquet 15934118 549e9348085b44b0f62dce10179fbe936a8eb7c2c598df961cb57b1d8f7c6f4b
+retained/development/zic/chr11.parquet 24049126 4ccb5323db22e76f5c6ed0bc024d9497f569014d5df33503e3a401bd05608d6a
+retained/development/zic/chr12.parquet 13493579 3b6e85370c6bc26021ddc55ea2e03c855be3195c3c0ba62e74b640d43aa24b95
+retained/development/zic/chr13.parquet 13325810 490d0d91e85be273ba1d73d53fa451981621557e0802514963afbcff1015e515
+retained/development/zic/chr14.parquet 12842907 54bdbaed8d688f7f33a73c250f737f3ea6876d8d82baa4a3a84c304bf7a2d7eb
+retained/development/zic/chr15.parquet 13823904 f964e917f9a1f44e1282577661df436f579cb209d52b72dec8e2a006e5eface6
+retained/development/zic/chr16.parquet 11281939 61e5dfade6c53a6c236df1a00c481dbe7b580ac47ba27186fe0fc987d4bc40cd
+retained/development/zic/chr17.parquet 14623808 696189d49c84f1383a490942a4d642692cca3c4a1c79d026b7ec644ab7db52c4
+retained/development/zic/chr18.parquet 10659163 fa448331bf1ac192ac913cc14964db302ddb5081884c94d10f7e098202d437d1
+retained/development/zic/chr19.parquet 8191728 4b75f4b72784b0b13e965d9b48401040f4945a970f7c292fb4ad1301e1773229
+retained/development/zic/chr2.parquet 25804371 89da833e29be8c638b614a805d1b55d4dc57b9923bd2c303c43883299f018128
+retained/development/zic/chr3.parquet 14655943 3588d350155faaa6f0723ac4c3ca0eeb5b363c18bcc8c368a5cfda105ab11d68
+retained/development/zic/chr4.parquet 23157739 0638823f7d7d2fe0846653aa4bd20d9ffbb8b32db06791d533951103984b747f
+retained/development/zic/chr5.parquet 22210251 2370da8caabc602e9047da35fd1154f360fe5816eefcd46d98539f3ddf0951b0
+retained/development/zic/chr6.parquet 16889669 03d590379782d9d4dd9b6534487c45ed4ce78e2d71833db7080e3aeff574c723
+retained/development/zic/chr7.parquet 21191758 5844525e6f3712119d3f26f6770d8a344dd9d6e1fda56d18fdf304ecdca8bfbf
+retained/development/zic/chr8.parquet 17815588 c0be528c61f264d60dbe510ba25ba34171f575b92cda333c1f8b2326ebe84129
+retained/development/zic/chr9.parquet 19061989 d23ea9643ae5df83004434d8a96f428ada47d874b1bcce044c527ba51c7beceb
+retained/development/zic/core.parquet 53133594 d863e7becf7bdf8af650f4b02f2d86d73a48708d066ce89c634930272a8d1e25
+retained/development/zic/full.parquet 63158454 929d456da581f2e8d1b2ad725707c2967c9a8b223056c59f19dbb08fbb1aac88
+retained/development/zic/local.parquet 61328598 cfc1e2ffb901ed51e95be89d9592f8c5370af04f7855e3b2dc92446fd84fe8e8
+retained/development/zic/near.parquet 57787546 3b31e8936de7bce5d850052dbf6a0a4ff4462d668f6442591b2d6da5123a9064
+retained/development/zic/regional.parquet 66049538 962952bf15a07746c7de911829ade2c74215d61a20b2b30957c4a75b7ad5aa40
+retained/development/zic/requests.parquet 4388002 998a4e3e13412b72ca269269248679ebf313549a877e7c116e64e0a4e6a25df4
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_41_history.py"
+	User time (seconds): 651.28
+	System time (seconds): 114.90
+	Percent of CPU this job got: 297%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:17.93
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1862904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 166
+	Minor (reclaiming a frame) page faults: 10313176
+	Voluntary context switches: 19076
+	Involuntary context switches: 6882
+	Swaps: 0
+	File system inputs: 19160888
+	File system outputs: 3240968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 01:56:02 UTC 2026

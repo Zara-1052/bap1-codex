@@ -1,0 +1,180 @@
+Sun Dec 27 13:02:00 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=3;  Rscript 39_trans/section_39q3_matched_calls.R
+027e9a00833dc1660252d8fd9ea44ca366d620cd732073d7e7a21c879a5c53c6  39_trans/section_39q3_matched_calls.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     chr1      mid1   chr2     mid2 count thinned  probability            p
+   <char>     <int> <char>    <int> <int>   <int>        <num>        <num>
+1:   chr1   4450000   chr2  9850000     2       2 8.293197e-09 5.106150e-01
+2:  chr15 103050000  chr19 45250000    59      56 1.090831e-08 8.633089e-57
+            p_R
+          <num>
+1: 5.106150e-01
+2: 8.633089e-57
+adult_mut through 20 of 71 blocks
+P13_ctrl through 20 of 104 blocks
+adult_ctrl through 20 of 75 blocks
+P13_ctrl through 40 of 104 blocks
+adult_mut through 40 of 71 blocks
+adult_ctrl through 40 of 75 blocks
+P13_ctrl through 60 of 104 blocks
+adult_mut through 60 of 71 blocks
+adult_ctrl through 60 of 75 blocks
+P13_ctrl through 80 of 104 blocks
+          id      policy     tests through evaluated genome_trans genome_cis
+      <char>      <char>     <int>   <num>     <int>        <int>      <int>
+1: adult_mut   installed 144974752       1  14057494       402263    1806508
+2: adult_mut      single 129611835       1  14057494       411370    1822689
+3: adult_mut   unordered 129658282       1  14057494       411339    1822645
+4: adult_mut actual_grid 129658282       1  14055655       410718    1806186
+5: adult_mut  trans_only 114248918       1   9226772       295828          0
+         last_p   first_fail anchors called added  lost display_switch
+          <num>        <num>   <int>  <int> <int> <int>          <int>
+1: 1.523546e-05 1.523561e-05   47024    260     0     0              0
+2: 1.723651e-05 1.723657e-05   47024    269     9     0              0
+3: 1.722978e-05 1.722986e-05   47024    269     9     0              0
+4: 1.709800e-05 1.709820e-05   47024    268     8     0              0
+5: 2.589309e-06 2.589354e-06   47024    189     0    71              0
+Saved adult_mut at all five adjustment definitions in 39_trans/tables/matched 
+P13_ctrl through 100 of 104 blocks
+           id      policy     tests through evaluated genome_trans genome_cis
+       <char>      <char>     <int>   <num>     <int>        <int>      <int>
+1: adult_ctrl   installed 146151140       1  13975100       378365    1843181
+2: adult_ctrl      single 130727788       1  13975100       387367    1859545
+3: adult_ctrl   unordered 130769817       1  13975100       387337    1859488
+4: adult_ctrl actual_grid 130769817       1  13973827       386836    1844100
+5: adult_ctrl  trans_only 115304436       1   9085741       273471          0
+         last_p   first_fail anchors called added  lost display_switch
+          <num>        <num>   <int>  <int> <int> <int>          <int>
+1: 1.520031e-05 1.520034e-05   48306    441     0     0              0
+2: 1.718758e-05 1.718781e-05   48306    453    12     0              0
+3: 1.718150e-05 1.718157e-05   48306    453    12     0              0
+4: 1.706001e-05 1.706053e-05   48306    453    12     0              0
+5: 2.371715e-06 2.371743e-06   48306    342     0    99              0
+Saved adult_ctrl at all five adjustment definitions in 39_trans/tables/matched 
+P13_mut through 20 of 103 blocks
+         id      policy     tests through evaluated genome_trans genome_cis
+     <char>      <char>     <int>   <num>     <int>        <int>      <int>
+1: P13_ctrl   installed 200970182       1  21355694       488838    1226877
+2: P13_ctrl      single 185603803       1  21355694       497328    1236185
+3: P13_ctrl   unordered 185651036       1  21355694       497306    1236159
+4: P13_ctrl actual_grid 185651036       1  21353990       496513    1222701
+5: P13_ctrl  trans_only 170237424       1  16631513       383792          0
+         last_p   first_fail anchors called added  lost display_switch
+          <num>        <num>   <int>  <int> <int> <int>          <int>
+1: 8.537104e-06 8.537197e-06   74024   4438     0     0              0
+2: 9.339856e-06 9.339895e-06   74024   4479    41     0              0
+3: 9.337127e-06 9.337308e-06   74024   4479    41     0              0
+4: 9.260420e-06 9.260482e-06   74024   4479    41     0              0
+5: 2.254426e-06 2.254493e-06   74024   3943     0   495              0
+Saved P13_ctrl at all five adjustment definitions in 39_trans/tables/matched 
+P13_mut through 40 of 103 blocks
+P13_mut through 60 of 103 blocks
+P13_mut through 80 of 103 blocks
+P13_mut through 100 of 103 blocks
+        id      policy     tests through evaluated genome_trans genome_cis
+    <char>      <char>     <int>   <num>     <int>        <int>      <int>
+1: P13_mut   installed 199511778       1  21175984       524207    1280998
+2: P13_mut      single 184132511       1  21175984       533034    1290362
+3: P13_mut   unordered 184177347       1  21175984       533015    1290328
+4: P13_mut actual_grid 184177347       1  21175205       532287    1278741
+5: P13_mut  trans_only 168753244       1  16487714       416088          0
+         last_p   first_fail anchors called added  lost display_switch
+          <num>        <num>   <int>  <int> <int> <int>          <int>
+1: 9.047954e-06 9.048134e-06   72690   3049     0     0              0
+2: 9.902557e-06 9.902636e-06   72690   3076    27     0              0
+3: 9.899927e-06 9.899987e-06   72690   3076    27     0              0
+4: 9.832968e-06 9.833149e-06   72690   3076    27     0              0
+5: 2.465612e-06 2.465694e-06   72690   2690     0   359              0
+Saved P13_mut at all five adjustment definitions in 39_trans/tables/matched 
+            id      policy     tests through evaluated genome_trans genome_cis
+        <char>      <char>     <int>   <num>     <int>        <int>      <int>
+ 1: adult_ctrl   installed 146151140       1  13975100       378365    1843181
+ 2: adult_ctrl      single 130727788       1  13975100       387367    1859545
+ 3: adult_ctrl   unordered 130769817       1  13975100       387337    1859488
+ 4: adult_ctrl actual_grid 130769817       1  13973827       386836    1844100
+ 5: adult_ctrl  trans_only 115304436       1   9085741       273471          0
+ 6:  adult_mut   installed 144974752       1  14057494       402263    1806508
+ 7:  adult_mut      single 129611835       1  14057494       411370    1822689
+ 8:  adult_mut   unordered 129658282       1  14057494       411339    1822645
+ 9:  adult_mut actual_grid 129658282       1  14055655       410718    1806186
+10:  adult_mut  trans_only 114248918       1   9226772       295828          0
+11:   P13_ctrl   installed 200970182       1  21355694       488838    1226877
+12:   P13_ctrl      single 185603803       1  21355694       497328    1236185
+13:   P13_ctrl   unordered 185651036       1  21355694       497306    1236159
+14:   P13_ctrl actual_grid 185651036       1  21353990       496513    1222701
+15:   P13_ctrl  trans_only 170237424       1  16631513       383792          0
+16:    P13_mut   installed 199511778       1  21175984       524207    1280998
+17:    P13_mut      single 184132511       1  21175984       533034    1290362
+18:    P13_mut   unordered 184177347       1  21175984       533015    1290328
+19:    P13_mut actual_grid 184177347       1  21175205       532287    1278741
+20:    P13_mut  trans_only 168753244       1  16487714       416088          0
+            id      policy     tests through evaluated genome_trans genome_cis
+          last_p   first_fail anchors called added  lost display_switch
+           <num>        <num>   <int>  <int> <int> <int>          <int>
+ 1: 1.520031e-05 1.520034e-05   48306    441     0     0              0
+ 2: 1.718758e-05 1.718781e-05   48306    453    12     0              0
+ 3: 1.718150e-05 1.718157e-05   48306    453    12     0              0
+ 4: 1.706001e-05 1.706053e-05   48306    453    12     0              0
+ 5: 2.371715e-06 2.371743e-06   48306    342     0    99              0
+ 6: 1.523546e-05 1.523561e-05   47024    260     0     0              0
+ 7: 1.723651e-05 1.723657e-05   47024    269     9     0              0
+ 8: 1.722978e-05 1.722986e-05   47024    269     9     0              0
+ 9: 1.709800e-05 1.709820e-05   47024    268     8     0              0
+10: 2.589309e-06 2.589354e-06   47024    189     0    71              0
+11: 8.537104e-06 8.537197e-06   74024   4438     0     0              0
+12: 9.339856e-06 9.339895e-06   74024   4479    41     0              0
+13: 9.337127e-06 9.337308e-06   74024   4479    41     0              0
+14: 9.260420e-06 9.260482e-06   74024   4479    41     0              0
+15: 2.254426e-06 2.254493e-06   74024   3943     0   495              0
+16: 9.047954e-06 9.048134e-06   72690   3049     0     0              0
+17: 9.902557e-06 9.902636e-06   72690   3076    27     0              0
+18: 9.899927e-06 9.899987e-06   72690   3076    27     0              0
+19: 9.832968e-06 9.833149e-06   72690   3076    27     0              0
+20: 2.465612e-06 2.465694e-06   72690   2690     0   359              0
+          last_p   first_fail anchors called added  lost display_switch
+	Command being timed: "Rscript 39_trans/section_39q3_matched_calls.R"
+	User time (seconds): 526.58
+	System time (seconds): 24.50
+	Percent of CPU this job got: 197%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:39.01
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2860912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11298945
+	Voluntary context switches: 2748
+	Involuntary context switches: 1244
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 26128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 13:06:39 UTC 2026

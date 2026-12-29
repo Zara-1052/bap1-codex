@@ -1,0 +1,126 @@
+Mon Dec 28 20:59:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90a_deletion_maps.R
+25a2a297a54ff62946f0429ae75523a49218ea2ffceb4fd340594c2bd72227ff  90_genotype/section_90a_deletion_maps.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   accepted ambiguous selected     N
+     <lgcl>    <lgcl>   <lgcl> <int>
+1:     TRUE     FALSE     TRUE   300
+2:     TRUE      TRUE    FALSE    21
+3:    FALSE        NA    FALSE     8
+4:     TRUE     FALSE    FALSE   579
+            locus  chrom     block
+           <char> <char>     <int>
+1:           Bap1  chr14  31243000
+2:  chr6:60292000   chr6  60292000
+3: chr1:189780000   chr1 189780000
+4: chr13:75626000  chr13  75626000
+5:  chr4:53696000   chr4  53696000
+6: chr11:27472000  chr11  27472000
+    offset   part
+     <int> <char>
+ 1:      0  flank
+ 2:      1  flank
+ 3:      2  flank
+ 4:      3  flank
+ 5:      4  flank
+ 6:      5  flank
+ 7:      6  flank
+ 8:      7  flank
+ 9:      8  flank
+10:      9  flank
+11:     10    gap
+12:     11   core
+13:     12   core
+14:     13   core
+15:     14    gap
+16:     15  flank
+17:     16  flank
+18:     17  flank
+19:     18  flank
+20:     19  flank
+21:     20  flank
+22:     21  flank
+23:     22  flank
+24:     23  flank
+25:     24  flank
+    offset   part
+Warning message:
+In parallel::mclapply(seq_len(nrow(libraries)), map_counts, mc.cores = workers,  :
+  12 function calls resulted in an error
+     stage library condition
+    <char>  <char>    <char>
+ 1:  adult ctrl_M1   control
+ 2:  adult ctrl_M2   control
+ 3:  adult ctrl_M3   control
+ 4:  adult  mut_M1    mutant
+ 5:  adult  mut_M2    mutant
+ 6:  adult  mut_M3    mutant
+ 7:    P13 ctrl_M1   control
+ 8:    P13 ctrl_M2   control
+ 9:    P13 ctrl_M3   control
+10:    P13  mut_M1    mutant
+11:    P13  mut_M2    mutant
+12:    P13  mut_M3    mutant
+                                                   path      bytes
+                                                 <char>      <num>
+ 1: /data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M1.hic 2394385054
+ 2: /data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M2.hic 3348984717
+ 3: /data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M3.hic 3125104789
+ 4:  /data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M1.hic 2843849202
+ 5:  /data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M2.hic 2892321142
+ 6:  /data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M3.hic 2595158149
+ 7:   /data2/rs_256/hic/GENOVA/hic/P13_reps/ctrl_M1.hic 3665544748
+ 8:   /data2/rs_256/hic/GENOVA/hic/P13_reps/ctrl_M2.hic 3641164217
+ 9:   /data2/rs_256/hic/GENOVA/hic/P13_reps/ctrl_M3.hic 3979770349
+10:    /data2/rs_256/hic/GENOVA/hic/P13_reps/mut_M1.hic 3884555604
+11:    /data2/rs_256/hic/GENOVA/hic/P13_reps/mut_M2.hic 3566449585
+12:    /data2/rs_256/hic/GENOVA/hic/P13_reps/mut_M3.hic 3891360321
+Error: A map failed
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 90_genotype/section_90a_deletion_maps.R"
+	User time (seconds): 13.69
+	System time (seconds): 2.83
+	Percent of CPU this job got: 144%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 495312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 21
+	Minor (reclaiming a frame) page faults: 973297
+	Voluntary context switches: 23925
+	Involuntary context switches: 49
+	Swaps: 0
+	File system inputs: 134472
+	File system outputs: 360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Mon Dec 28 20:59:46 UTC 2026

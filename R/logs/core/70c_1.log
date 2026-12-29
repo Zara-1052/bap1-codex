@@ -1,0 +1,93 @@
+Sun Dec 27 09:41:48 UTC 2026
+Rscript 70_purkinje/section_70c_lab_shares.R
+2e9e6f120f003e5b9a55aa773e9087a71efeb7e84ded774fcff375510fe2047e  70_purkinje/section_70c_lab_shares.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       
+        FALSE  TRUE
+  FALSE     0    54
+  TRUE     11 20904
+  66 genes were dropped because they have exons located on both strands
+  of the same reference sequence or on more than one reference sequence,
+  so cannot be represented by a single genomic range.
+  Use 'single.strand.genes.only=FALSE' to get all the genes in a
+  GRangesList object, or use suppressMessages() to suppress this message.
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_JH584304, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chr4_GL456216_random, chrUn_JH584304, chrX_GL456233_random
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chrUn_GL456392, chrUn_GL456393, chrUn_JH584304, chrUn_GL456239, chrUn_GL456366, chrUn_GL456359
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chrY
+  - in 'y': chr4_GL456216_random, chrUn_JH584304, chrX_GL456233_random
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+                    
+                     Active_Enhancer Active_Promoter Bivalent_Promoter
+  Active_Enhancer                 49               0                 0
+  Active_Promoter                  0            6356                 0
+  Bivalent_Promoter                0               0               150
+  Poised_Enhancer                  0               0                 0
+  Polycomb                         0               0                 0
+  Repressed_Promoter               0               0                 0
+  Unmarked                         0               0                 0
+                    
+                     Poised_Enhancer Polycomb Repressed_Promoter Unmarked
+  Active_Enhancer                  0        0                  0        0
+  Active_Promoter                  0        0                  0        0
+  Bivalent_Promoter                0        0                  0        0
+  Poised_Enhancer                 92        0                  0        0
+  Polycomb                         0       56                  0        0
+  Repressed_Promoter               0        0               3241        0
+  Unmarked                         0        0                  0    10971
+# A tibble: 6 × 5
+  gene   ratio_ctrl ratio_mut delta_ratio chromatin_state
+  <chr>       <dbl>     <dbl>       <dbl> <chr>          
+1 Fndc10      1         0.457      -0.543 Active_Promoter
+2 H2ac4       1         0.5        -0.5   Unmarked       
+3 Fam89b      0.885     0.485      -0.400 Active_Promoter
+4 H1f0        0.864     0.502      -0.363 Active_Promoter
+5 Naa38       0.740     0.387      -0.353 Active_Promoter
+6 Ier3        0.707     0.379      -0.328 Active_Promoter
+20915 lab gene shares in 70_purkinje 
+	Command being timed: "Rscript 70_purkinje/section_70c_lab_shares.R"
+	User time (seconds): 12.93
+	System time (seconds): 0.58
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 867392
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 68
+	Minor (reclaiming a frame) page faults: 225330
+	Voluntary context switches: 294
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 46784
+	File system outputs: 17848
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 09:42:01 UTC 2026

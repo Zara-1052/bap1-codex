@@ -1,0 +1,160 @@
+Mon Dec 28 23:37:36 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep PWD=/data2/codex/research/R
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs; export AUDIT_FILTER_WORKERS=2;  Rscript 91_alignment/section_91j_call_changes.R
+0e4b923ca9fd5d7e6424aede2e22be9e57e02d669970a9ab34a1fbcc30e8cb1a  91_alignment/section_91j_call_changes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   included   lab current     N
+     <lgcl> <int>   <num> <int>
+1:     TRUE     0       0 36478
+2:     TRUE     1       1  1883
+3:     TRUE     1       0   685
+4:     TRUE    -1      -1   159
+5:     TRUE    -1       0   110
+6:    FALSE     0       0    22
+7:    FALSE    -1       0     1
+   setting n_calls_autosomal  n_up n_down lab_up_autosomal lab_down_autosomal
+    <char>             <int> <int>  <int>            <int>              <int>
+1:     Q15             21009 16215   4794            16560               5008
+   agree_up agree_down jaccard_vs_lab sign_disagree_vs_lab jaccard_vs_Q15
+      <int>      <int>          <num>                <int>          <num>
+1:    16048       4602      0.9417613                    0              1
+   setting n_calls  n_up n_down calls_shared_with_ref jaccard_vs_ref
+    <char>   <int> <int>  <int>                 <int>          <num>
+1:     Q15    8193  6534   1659                  8193              1
+   sign_disagree_vs_ref calls_shared_with_lab jaccard_vs_lab
+                  <int>                 <int>          <num>
+1:                    0                  8095      0.9699257
+   sign_disagree_vs_lab lost_vs_ref gained_vs_ref spearman_lfc_vs_ref
+                  <int>       <int>         <int>               <num>
+1:                    0           0             0                   1
+   spearman_lfc_vs_labFold median_abs_lfc_change_vs_ref
+                     <num>                        <num>
+1:               0.9976744                            0
+   setting n_calls  n_up n_down calls_shared_with_ref jaccard_vs_ref
+    <char>   <int> <int>  <int>                 <int>          <num>
+1:  Q15LAB    8248  6483   1765                  8248              1
+   sign_disagree_vs_ref calls_shared_with_lab jaccard_vs_lab
+                  <int>                 <int>          <num>
+1:                    0                  8248              1
+   sign_disagree_vs_lab lost_vs_ref gained_vs_ref spearman_lfc_vs_ref
+                  <int>       <int>         <int>               <num>
+1:                    0           0             0                   1
+   spearman_lfc_vs_labFold median_abs_lfc_change_vs_ref
+                     <num>                        <num>
+1:               0.9987294                            0
+   setting n_calls  n_up n_down calls_shared_with_ref jaccard_vs_ref
+    <char>   <int> <int>  <int>                 <int>          <num>
+1:     Q15    2042  1883    159                  2042              1
+   sign_disagree_vs_ref calls_shared_with_lab jaccard_vs_lab
+                  <int>                 <int>          <num>
+1:                    0                  2042      0.7195208
+   sign_disagree_vs_lab lost_vs_ref gained_vs_ref spearman_lfc_vs_ref
+                  <int>       <int>         <int>               <num>
+1:                    0           0             0                   1
+   spearman_lfc_vs_labFold median_abs_lfc_change_vs_ref
+                     <num>                        <num>
+1:               0.9891169                            0
+   setting n_calls  n_up n_down calls_shared_with_ref jaccard_vs_ref
+    <char>   <int> <int>  <int>                 <int>          <num>
+1:   Q15x2    2828  2563    265                  2828              1
+   sign_disagree_vs_ref calls_shared_with_lab jaccard_vs_lab
+                  <int>                 <int>          <num>
+1:                    0                  2795      0.9735284
+   sign_disagree_vs_lab lost_vs_ref gained_vs_ref spearman_lfc_vs_ref
+                  <int>       <int>         <int>               <num>
+1:                    0           0             0                   1
+   spearman_lfc_vs_labFold median_abs_lfc_change_vs_ref
+                     <num>                        <num>
+1:               0.9894252                            0
+   setting n_calls  n_up n_down calls_shared_with_ref jaccard_vs_ref
+    <char>   <int> <int>  <int>                 <int>          <num>
+1:     Q15    1787   781   1006                  1787              1
+   sign_disagree_vs_ref calls_shared_with_lab jaccard_vs_lab
+                  <int>                 <int>          <num>
+1:                    0                  1770       0.948045
+   sign_disagree_vs_lab lost_vs_ref gained_vs_ref spearman_lfc_vs_ref
+                  <int>       <int>         <int>               <num>
+1:                    0           0             0                   1
+   spearman_lfc_vs_labFold median_abs_lfc_change_vs_ref
+                     <num>                        <num>
+1:               0.9924109                            0
+   setting n_calls  n_up n_down calls_shared_with_ref jaccard_vs_ref
+    <char>   <int> <int>  <int>                 <int>          <num>
+1:   Q15x2    1840   784   1056                  1840              1
+   sign_disagree_vs_ref calls_shared_with_lab jaccard_vs_lab
+                  <int>                 <int>          <num>
+1:                    0                  1824       0.977492
+   sign_disagree_vs_lab lost_vs_ref gained_vs_ref spearman_lfc_vs_ref
+                  <int>       <int>         <int>               <num>
+1:                    0           0             0                   1
+   spearman_lfc_vs_labFold median_abs_lfc_change_vs_ref
+                     <num>                        <num>
+1:               0.9923017                            0
+   matched     n calls max_log10_q    fold_r
+     <int> <int> <int>       <num>     <num>
+1:   36804 36804  8248  0.06941826 0.9987294
+         version setting sites lab_calls lab_up calls    up
+          <char>  <char> <int>     <int>  <int> <int> <int>
+ 1:  mecp2_adult      Q0   133        44     43    44    43
+ 2:  mecp2_adult     Q15   133        44     43    44    43
+ 3:  mecp2_adult    Q15D   133        44     43    45    44
+ 4:  mecp2_adult     Q30   133        44     43    43    42
+ 5: p12ub_250823      Q0   186        15     15    13    13
+ 6: p12ub_250823     Q15   186        15     15    10    10
+ 7: p12ub_250823    Q15D   186        15     15     9     9
+ 8: p12ub_250823     Q30   186        15     15     7     7
+ 9:  ring1b_3rep      Q0    86         6      2     6     2
+10:  ring1b_3rep     Q15    86         6      2     6     2
+11:  ring1b_3rep    Q15D    86         6      2     4     2
+12:  ring1b_3rep     Q30    86         6      2     8     2
+    group sites up_Q0 up_Q15 Ctrl_pct Mut_pct block
+   <char> <int> <int>  <int>    <num>   <num> <int>
+1: gained   278   277      0        0       0     3
+2:   lost    23     3      3        0       0     0
+3:  prior  2042  1883   1883        0       0    10
+Saved signed memberships and call comparisons in 92_provenance/tables/overlay/alignment/calls 
+	Command being timed: "Rscript 91_alignment/section_91j_call_changes.R"
+	User time (seconds): 21.87
+	System time (seconds): 0.43
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:22.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 569384
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 151139
+	Voluntary context switches: 30
+	Involuntary context switches: 65
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 173624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:37:59 UTC 2026

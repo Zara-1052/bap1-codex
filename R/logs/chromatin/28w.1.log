@@ -1,0 +1,54 @@
+Sat Dec 26 15:30:24 UTC 2026
+Rscript 28_spike/section_28w_precision.R
+        mark                               quantity              detail
+      <char>                                 <char>              <char>
+1: H2AK119ub replicate SD from same-date duplicates k=4 duplicate pairs
+2:  H3K27me1 replicate SD from same-date duplicates k=4 duplicate pairs
+       value
+       <num>
+1: 0.3816139
+2: 0.1808654
+         mark                                             variant       mean
+       <char>                                              <char>      <num>
+ 1: H2AK119ub                   suffix pairs, raw pairs (primary)  0.2500782
+ 2: H2AK119ub                      suffix pairs, unique fragments  0.2151370
+ 3: H2AK119ub                                    leave out pair 1  0.3032879
+ 4: H2AK119ub                                    leave out pair 2  0.2367118
+ 5: H2AK119ub                                    leave out pair 3  0.2167838
+ 6: H2AK119ub                                    leave out pair 4  0.2143308
+ 7: H2AK119ub                                    leave out pair 5  0.2105466
+ 8: H2AK119ub                                    leave out pair 6  0.3188084
+ 9: H2AK119ub                 drop pair 3 (Ctrl3 carries Cre DNA)  0.2167838
+10: H2AK119ub                          date means, Ctrl3 excluded  0.1435630
+11: H2AK119ub suffix pairs, excluding low-E. coli date 2025-05-14  0.2865763
+12:  H3K27me1                   suffix pairs, raw pairs (primary) -0.2952226
+13:  H3K27me1                      suffix pairs, unique fragments -0.2711522
+14:  H3K27me1                                    leave out pair 1 -0.2931846
+15:  H3K27me1                                    leave out pair 2 -0.2993640
+16:  H3K27me1                                    leave out pair 3 -0.2787799
+17:  H3K27me1                                    leave out pair 4 -0.3095618
+               p
+           <num>
+ 1: 0.0522431677
+ 2: 0.0391240914
+ 3: 0.0407312499
+ 4: 0.1192073773
+ 5: 0.1293917200
+ 6: 0.1298091357
+ 7: 0.1300037537
+ 8: 0.0212618103
+ 9: 0.1293917200
+10: 0.1327919502
+11: 0.0702817487
+12: 0.0006079447
+13: 0.0030638564
+14: 0.0084722542
+15: 0.0078471229
+16: 0.0026298465
+17: 0.0034744370
+Error in uniroot(function(ncp) power_at(ncp, df, 1) - requested_power,  : 
+  f() values at end points not of opposite sign
+Calls: [ ... [.data.table -> eval -> eval -> vapply -> FUN -> uniroot
+Execution halted
+Sat Dec 26 15:30:24 UTC 2026
+status=1

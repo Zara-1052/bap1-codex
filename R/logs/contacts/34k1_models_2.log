@@ -1,0 +1,119 @@
+Sun Dec 27 09:09:59 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34k1_chromosome_prediction.R
+defb3ff7bdfcf5d6632e03476905833eed47dc429b5027be5757c7521b2c1e52  34_regional/section_34k1_chromosome_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+87797 clean bins with 17587064 common CpGs
+       model1  outcome      delta_q2          p025          p975 chrom_better
+       <char>   <char>         <num>         <num>         <num>        <int>
+ 1: adjust_PK       mc  0.0118974948  0.0090251847  1.446929e-02           18
+ 2: adjust_UK       mc  0.0179191265  0.0130360495  2.372735e-02           18
+ 3: adjust_UP       mc  0.0072792148  0.0052188321  9.206914e-03           18
+ 4: adjust_PK      hmc  0.0032889193  0.0015567312  5.021486e-03           15
+ 5: adjust_UK      hmc  0.0619718029  0.0491344186  7.565387e-02           19
+ 6: adjust_UP      hmc  0.0010573843 -0.0002865251  2.216257e-03           14
+ 7: adjust_PK    total  0.0406950603  0.0344391671  4.670470e-02           19
+ 8: adjust_UK    total  0.0028376078  0.0008881932  4.749459e-03           14
+ 9: adjust_UP    total  0.0064729354  0.0034083661  9.795386e-03           16
+10: adjust_PK fraction -0.0001099598 -0.0001857873 -3.988684e-05            7
+11: adjust_UK fraction  0.0500025059  0.0405335065  6.088194e-02           19
+12: adjust_UP fraction  0.0011830572  0.0001017624  2.189811e-03           15
+    chrom_total
+          <int>
+ 1:          19
+ 2:          19
+ 3:          19
+ 4:          19
+ 5:          19
+ 6:          19
+ 7:          19
+ 8:          19
+ 9:          19
+10:          19
+11:          19
+12:          19
+    chrom    start      end   ncg adult_ub_response  measured     no_ub
+   <char>    <int>    <int> <int>             <num>     <num>     <num>
+1:   chr2 46375000 46400000   111          50.53459 0.6326574 0.1409003
+       full
+      <num>
+1: 1.947115
+100CG 78874 bins
+marked_AB 1366 bins
+no_ub 63277 bins
+non_genic 40777 bins
+no_CGI 76026 bins
+no_open 51295 bins
+near 38801 bins
+far 87356 bins
+distal 58027 bins
+       cohort    model1     model2     n    delta_q2         p025        p975
+       <char>    <char>     <char> <int>       <num>        <num>       <num>
+ 1:       all adjust_PK adjust_UPK 87797 0.040695060  0.034439167 0.046704696
+ 2:     100CG adjust_PK adjust_UPK 78874 0.041220819  0.034581596 0.047374168
+ 3: marked_AB adjust_PK adjust_UPK  1366 0.002189771 -0.003304301 0.006907401
+ 4:     no_ub adjust_PK adjust_UPK 63277 0.055540076  0.046958986 0.063330299
+ 5: non_genic adjust_PK adjust_UPK 40777 0.019825358  0.015000389 0.025048704
+ 6:    no_CGI adjust_PK adjust_UPK 76026 0.045474307  0.038005416 0.052598411
+ 7:   no_open adjust_PK adjust_UPK 51295 0.039856132  0.032482680 0.047220131
+ 8:      near adjust_PK adjust_UPK 38801 0.037003923  0.032144186 0.041985978
+ 9:       far adjust_PK adjust_UPK 87356 0.029524418  0.024645069 0.034120031
+10:    distal adjust_PK adjust_UPK 58027 0.016501487  0.013076573 0.019764039
+    chrom_better chrom_total outcome
+           <int>       <int>  <char>
+ 1:           19          19   total
+ 2:           19          19   total
+ 3:           12          19   total
+ 4:           19          19   total
+ 5:           19          19   total
+ 6:           19          19   total
+ 7:           19          19   total
+ 8:           19          19   total
+ 9:           19          19   total
+10:           19          19   total
+Saved model scores, chromosome errors, eligibility and full-cohort forecasts in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34k1_chromosome_prediction.R"
+	User time (seconds): 31.47
+	System time (seconds): 1.00
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1096188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 485252
+	Voluntary context switches: 2008
+	Involuntary context switches: 108
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 95176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:10:32 UTC 2026

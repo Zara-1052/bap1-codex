@@ -1,0 +1,88 @@
+Sat Dec 26 17:26:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66k5_paired_signal.R
+f9c04995050e6bc16650861f91d8ccdfc1d1e2b003a1a31a6debec80b2e880f9  66_noncg/section_66k5_paired_signal.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      chr   row tile_start emseq_CAother wgbs_CAother emseq_CA wgbs_CA subset
+   <char> <int>      <int>         <int>        <int>    <int>   <int> <char>
+1:   chr1  -314    3130000            -1            0        0       0   main
+2:   chr1  -326    3250000             1            1        0       1   main
+3:   chr1  -328    3270000             0            0        0       1   main
+   n_candidate_pairs CAC_start CTC_start CAC_CAC CTC_CAC CAC_CTC CTC_CTC CAC_CG
+               <int>     <int>     <int>   <int>   <int>   <int>   <int>  <int>
+1:                 1   3138000   3138600       3       0       2       5      1
+2:                 1   3252000   3253600      10       6       4       8      0
+3:                 1   3276600   3278600       4       0       6      10      4
+   CTC_CG CAC_GC CTC_GC CAC_id CTC_id CAC_index CTC_index
+    <int>  <int>  <int>  <int>  <int>     <int>     <int>
+1:      1     76     75      0      1         1         2
+2:      0     87     87      2      3         3         4
+3:      4     74     78      4      5         5         6
+            subset n_high n_low diff_log2ratio   ci95_low  ci95_high
+            <char>  <int> <int>          <num>      <num>      <num>
+1:            main  16119 15802     0.13834646 0.10918499 0.16750794
+2:         exactGC   3374  3209     0.17881421 0.10688980 0.25073862
+3:            noCG   7890  6713     0.22391247 0.16184462 0.28598032
+4:     noCG_pad100   1872  1510     0.16316091 0.04229682 0.28402500
+5:     noCG_pad200    497   399     0.26976001 0.07372837 0.46579166
+6:        noSimple  14704 14411     0.11927431 0.09320426 0.14534436
+7:        noRepeat   5329  5109     0.14363844 0.10414952 0.18312736
+8:      noGST_peak  14091 14181     0.06464475 0.03204583 0.09724366
+9: zero_GCgap_noCG   1357  1058     0.12769988 0.06386192 0.19153783
+   two_sided_batch_permutation
+                         <num>
+1:                 0.001322751
+2:                 0.001322751
+3:                 0.001322751
+4:                 0.017195767
+5:                 0.007936508
+6:                 0.001322751
+7:                 0.001322751
+8:                 0.001322751
+9:                 0.002645503
+Saved all paired library tests and measurement checks under 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66k5_paired_signal.R"
+	User time (seconds): 13.36
+	System time (seconds): 0.72
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.95
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 677300
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 364215
+	Voluntary context switches: 1868
+	Involuntary context switches: 60
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 11576
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:26:57 UTC 2026

@@ -1,0 +1,112 @@
+Mon Dec 28 22:18:06 UTC 2026
+Rscript 29_parmar_method/section_29pm13_neighboring_samples.R
+        set                  variant   baseline      n affected added_signal
+     <char>                   <char>     <char>  <int>    <int>        <int>
+ 1: me3late                   scaled     scaled 189708        0            0
+ 2: pcgenes                   scaled     scaled 251916        0            0
+ 3: me3late               compressed     scaled 189708   189696            0
+ 4: pcgenes               compressed     scaled 251916   250680            0
+ 5: me3late       compressed_overlap compressed 189708   132378            2
+ 6: pcgenes       compressed_overlap compressed 251916   195404          214
+ 7: me3late                     text     scaled 189708   189696            0
+ 8: pcgenes                     text     scaled 251916   250680            0
+ 9: me3late     text_grouped_overlap       text 189708   132378            2
+10: pcgenes     text_grouped_overlap       text 251916   195404          214
+11: me3late text_alternating_overlap       text 189708   132378            3
+12: pcgenes text_alternating_overlap       text 251916   195404          294
+    median_relative largest_relative
+              <num>            <num>
+ 1:    0.000000e+00     0.000000e+00
+ 2:    0.000000e+00     0.000000e+00
+ 3:    3.881453e-09     4.291569e-08
+ 4:    4.671783e-09     4.478833e-07
+ 5:    9.330595e-05     4.083989e-03
+ 6:    7.977216e-04     5.176471e-01
+ 7:    6.501911e-09     1.074914e-04
+ 8:    7.516220e-07     1.197490e-04
+ 9:    9.330589e-05     4.083986e-03
+10:    7.977222e-04     5.176471e-01
+11:    9.157527e-05     6.432972e-03
+12:    8.047621e-04     6.101190e-01
+There were 12 warnings (use warnings() to see them)
+                     variant   panel      scale  down    up changed
+                      <char>  <char>     <char> <int> <int>   <int>
+ 1:                   scaled me3late percentile  9916   456       0
+ 2:               compressed me3late percentile  9916   456       0
+ 3:       compressed_overlap me3late percentile  9917   456       1
+ 4:                     text me3late percentile  9916   456       0
+ 5:     text_grouped_overlap me3late percentile  9917   456       1
+ 6: text_alternating_overlap me3late percentile  9915   456       1
+ 7:                   scaled me3late      depth  4888  1238       0
+ 8:               compressed me3late      depth  4888  1238       0
+ 9:       compressed_overlap me3late      depth  4890  1238       6
+10:                     text me3late      depth  4888  1238       0
+11:     text_grouped_overlap me3late      depth  4890  1238       6
+12: text_alternating_overlap me3late      depth  4885  1237       4
+13:                   scaled pcgenes percentile 11421   707       0
+14:               compressed pcgenes percentile 11421   707       0
+15:       compressed_overlap pcgenes percentile 11345   711     106
+16:                     text pcgenes percentile 11421   707       0
+17:     text_grouped_overlap pcgenes percentile 11345   711     106
+18: text_alternating_overlap pcgenes percentile 11330   710     150
+19:                   scaled pcgenes      depth  5758  1921       0
+20:               compressed pcgenes      depth  5758  1921       0
+21:       compressed_overlap pcgenes      depth  5734  1922      49
+22:                     text pcgenes      depth  5758  1921       0
+23:     text_grouped_overlap pcgenes      depth  5734  1922      49
+24: text_alternating_overlap pcgenes      depth  5692  1907      84
+                     variant   panel      scale  down    up changed
+    testable_changed changed_1.5
+               <int>       <int>
+ 1:                0           0
+ 2:                0           0
+ 3:                0           1
+ 4:                0           0
+ 5:                0           1
+ 6:                0           2
+ 7:                0           0
+ 8:                0           0
+ 9:                0           1
+10:                0           0
+11:                0           1
+12:                0           5
+13:                0           0
+14:                0           0
+15:                0          91
+16:                0           0
+17:                0          91
+18:                2         120
+19:                0           0
+20:                0           0
+21:                0          38
+22:                0           0
+23:                0          38
+24:                2          68
+    testable_changed changed_1.5
+                     region                  variant   panel      scale
+                     <char>                   <char>  <char>     <char>
+1: chr7:103660243-103661318 text_alternating_overlap pcgenes percentile
+2: chr6:132956911-132957844       compressed_overlap pcgenes      depth
+3: chr6:132956911-132957844     text_grouped_overlap pcgenes      depth
+4: chr9:114330134-114330578       compressed_overlap pcgenes      depth
+5: chr9:114330134-114330578     text_grouped_overlap pcgenes      depth
+6:   chrX:31336386-31338320 text_alternating_overlap pcgenes percentile
+   historical corrected historical_strong corrected_strong ratio_before
+       <char>    <char>            <lgcl>           <lgcl>        <num>
+1:    no call      down             FALSE             TRUE    -1.313713
+2:    no call      down             FALSE             TRUE    -1.312184
+3:    no call      down             FALSE             TRUE    -1.312184
+4:    no call      down             FALSE             TRUE    -1.565079
+5:    no call      down             FALSE             TRUE    -1.565079
+6:    no call      down             FALSE             TRUE    -1.185431
+   ratio_after  q_before     q_after
+         <num>     <num>       <num>
+1:   -1.315091 0.9923336 0.008735937
+2:   -1.312767 0.9876547 0.006472153
+3:   -1.312767 0.9876527 0.006472154
+4:   -1.565551 0.9736877 0.012595347
+5:   -1.565551 0.9736877 0.012595347
+6:   -1.185803 0.9936940 0.033063875
+Saved separate overlap and precision consequences in 29_parmar_method/tables/fits 
+Mon Dec 28 22:18:36 UTC 2026
+status=0

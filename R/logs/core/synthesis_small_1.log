@@ -1,0 +1,84 @@
+Tue Dec 29 02:49:46 UTC 2026
+
+/data2/codex/work/environments/astra/bin/python -B -u verification/core/replay_synthesis_small.py
+96eb141c3c7000f49f0b5b9c6d6faf2688fee74a8e049128c19ec0fda4d94259  verification/core/replay_synthesis_small.py
+ee1095567ec27d02ae184ff1a4cbc4474784b9bc22178e737abd8f8a291d8c0c code/figures.py
+b99f9d8988c7d63a8684269ad1489c2f146f83f7b4439bcdffa0a919864580fd code/isolated.py
+8b07e52f71200c662dd845a2022f92fc6b582a958893453dcb4301003dcd3f3a code/verify.py
+/data2/bap1-r/work/core/synthesis_44_ki1lcs7d
+Independent copy 44 files, no lab variables
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+Source hashes for all four figures match.
+Spatial effects, all four pool contrasts and chromosome intervals 12
+Within gene 2351 defined share 2237 age interaction 1.7131732647260107 1.482417232432677 1.9439292970193445
+Between and within genes in 71200 grid bins. Recovered all 4 variance partitions and both activity tails.
+Matched genes, assignments, correlations and absolute closeness 24 rows. Verified paired review figure values.
+Direct 19-fold fits from the scale panel, predicting the opposite DNA batch: 72
+Traceback (most recent call last):
+  File "/data2/bap1-r/work/core/synthesis_44_ki1lcs7d/download/synthesis/code/verify.py", line 417, in <module>
+    main()
+  File "/data2/bap1-r/work/core/synthesis_44_ki1lcs7d/download/synthesis/code/verify.py", line 402, in main
+    supporting()
+  File "/data2/bap1-r/work/core/synthesis_44_ki1lcs7d/download/synthesis/code/verify.py", line 377, in supporting
+    x=read(D/'regional.parquet',fields)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/bap1-r/work/core/synthesis_44_ki1lcs7d/download/synthesis/code/verify.py", line 30, in read
+    return pd.read_parquet(path,columns=cols,use_threads=False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parquet.py", line 669, in read_parquet
+    return impl.read(
+           ^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/io/parquet.py", line 265, in read
+    pa_table = self.api.parquet.read_table(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1774, in read_table
+    dataset = ParquetDataset(
+              ^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pyarrow/parquet/core.py", line 1350, in __init__
+    [fragment], schema=schema or fragment.physical_schema,
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "pyarrow/_dataset.pyx", line 1473, in pyarrow._dataset.Fragment.physical_schema.__get__
+  File "pyarrow/error.pxi", line 155, in pyarrow.lib.pyarrow_internal_check_status
+  File "pyarrow/error.pxi", line 92, in pyarrow.lib.check_status
+pyarrow.lib.ArrowInvalid: Could not open Parquet input source '<Buffer>': Parquet magic bytes not found in footer. Either the file is corrupted or this is not a parquet file.
+Traceback (most recent call last):
+  File "/data2/bap1-r/work/core/synthesis_44_ki1lcs7d/isolated.py", line 54, in <module>
+    main()
+  File "/data2/bap1-r/work/core/synthesis_44_ki1lcs7d/isolated.py", line 32, in main
+    subprocess.run([sys.executable,'-I','-B',CHECK],env=env,cwd=base,check=True)
+  File "/data2/codex/work/environments/astra/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/data2/codex/work/environments/astra/bin/python', '-I', '-B', 'synthesis/code/verify.py']' returned non-zero exit status 1.
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/core/replay_synthesis_small.py", line 27, in <module>
+    subprocess.run([sys.executable,"-B","-u",str(script)],env=env,check=True)
+  File "/data2/codex/work/environments/astra/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/data2/codex/work/environments/astra/bin/python', '-B', '-u', '/data2/bap1-r/work/core/synthesis_44_ki1lcs7d/isolated.py']' returned non-zero exit status 1.
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/core/replay_synthesis_small.py"
+	User time (seconds): 16.33
+	System time (seconds): 0.87
+	Percent of CPU this job got: 95%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 911800
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 13
+	Minor (reclaiming a frame) page faults: 228756
+	Voluntary context switches: 2183
+	Involuntary context switches: 93
+	Swaps: 0
+	File system inputs: 418696
+	File system outputs: 420944
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Tue Dec 29 02:50:04 UTC 2026

@@ -1,0 +1,731 @@
+Sun Dec 27 16:43:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export JOBLIB_MULTIPROCESSING=0; Rscript verification/contacts/check_35_forecasts.R
+0c28e50eda78a3e46f6ec02b9d8bf7791d456989bc740674714456f992e15fe2  verification/contacts/check_35_forecasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+../investigations/contacts/code/axes.py 5bfc1f36d2e722bb54e30a33664943da7ca565aa2752cb917f767d814177cc9e lines 11 to 68 
+../investigations/contacts/code/age_models.py fef06b3706a13f75c4278cd856736dfa2fa0384f76a96abaf8cef4b081fe8950 lines 10 to 16 
+../investigations/contacts/code/rna_adjust.py 6116fd16490ee35bb21e5ced6c536977846a9745b251fb16172e95675f8f9571 lines 14 to 63 
+../investigations/contacts/code/rna_ablation.py 4f70be5182eb5f4bb67d927c89da2bbc785891310eeb6f125132e43d924c4e80 lines 8 to 39 
+../investigations/contacts/code/k36_context.py a7c305eeba47f28b0e18f350d28df8322fcf97bb57509371098875a19f881b4b lines 14 to 15 
+../investigations/contacts/code/mirror.py c8806e7b7e89a80043e634b736496a787ef3fb0dc859713b9b6cfdc2b6a2434c lines 10 to 25 
+../investigations/contacts/code/mirror_models.py dcc7467e137499a318a2fa72b62b0fbc8a773b31edbadcf8ed4b0b9cac72b271 lines 12 to 26 
+../investigations/contacts/code/mirror_models.py dcc7467e137499a318a2fa72b62b0fbc8a773b31edbadcf8ed4b0b9cac72b271 lines 44 to 66 
+Usable P13_ice_ctrl 68910
+                                                    stage fields largest
+                                                   <char>  <int>   <num>
+ 1:                                     P13_ice_ctrl keys      3       0
+ 2:                  P13_ice_ctrl early_predict responses      3       0
+ 3:                     P13_ice_ctrl early_predict linear      3       0
+ 4:                    P13_ice_ctrl early_predict contact      3       0
+ 5:                      P13_ice_ctrl early_predict shift      3       0
+ 6:                       P13_ice_ctrl early_predict null      3       0
+ 7:                 P13_ice_ctrl early_histones responses      3       0
+ 8:                    P13_ice_ctrl early_histones linear      3       0
+ 9:                   P13_ice_ctrl early_histones contact      3       0
+10:                     P13_ice_ctrl early_histones shift      3       0
+11:                      P13_ice_ctrl early_histones null      3       0
+12:                 P13_ice_ctrl early_Polycomb responses      3       0
+13:                    P13_ice_ctrl early_Polycomb linear      3       0
+14:                   P13_ice_ctrl early_Polycomb contact      3       0
+15:                     P13_ice_ctrl early_Polycomb shift      3       0
+16:                      P13_ice_ctrl early_Polycomb null      3       0
+17:    P13_ice_ctrl adult_fraction_batch1 early responses      1       0
+18:       P13_ice_ctrl adult_fraction_batch1 early linear      1       0
+19:      P13_ice_ctrl adult_fraction_batch1 early contact      1       0
+20:        P13_ice_ctrl adult_fraction_batch1 early shift      1       0
+21:         P13_ice_ctrl adult_fraction_batch1 early null      1       0
+22: P13_ice_ctrl adult_fraction_batch1 adjusted responses      1       0
+23:    P13_ice_ctrl adult_fraction_batch1 adjusted linear      1       0
+24:   P13_ice_ctrl adult_fraction_batch1 adjusted contact      1       0
+25:     P13_ice_ctrl adult_fraction_batch1 adjusted shift      1       0
+26:      P13_ice_ctrl adult_fraction_batch1 adjusted null      1       0
+27:    P13_ice_ctrl adult_fraction_batch2 early responses      1       0
+28:       P13_ice_ctrl adult_fraction_batch2 early linear      1       0
+29:      P13_ice_ctrl adult_fraction_batch2 early contact      1       0
+30:        P13_ice_ctrl adult_fraction_batch2 early shift      1       0
+31:         P13_ice_ctrl adult_fraction_batch2 early null      1       0
+32: P13_ice_ctrl adult_fraction_batch2 adjusted responses      1       0
+33:    P13_ice_ctrl adult_fraction_batch2 adjusted linear      1       0
+34:   P13_ice_ctrl adult_fraction_batch2 adjusted contact      1       0
+35:     P13_ice_ctrl adult_fraction_batch2 adjusted shift      1       0
+36:      P13_ice_ctrl adult_fraction_batch2 adjusted null      1       0
+37:       P13_ice_ctrl adult_total_batch1 early responses      1       0
+38:          P13_ice_ctrl adult_total_batch1 early linear      1       0
+39:         P13_ice_ctrl adult_total_batch1 early contact      1       0
+40:           P13_ice_ctrl adult_total_batch1 early shift      1       0
+41:            P13_ice_ctrl adult_total_batch1 early null      1       0
+42:    P13_ice_ctrl adult_total_batch1 adjusted responses      1       0
+43:       P13_ice_ctrl adult_total_batch1 adjusted linear      1       0
+44:      P13_ice_ctrl adult_total_batch1 adjusted contact      1       0
+45:        P13_ice_ctrl adult_total_batch1 adjusted shift      1       0
+46:         P13_ice_ctrl adult_total_batch1 adjusted null      1       0
+47:       P13_ice_ctrl adult_total_batch2 early responses      1       0
+48:          P13_ice_ctrl adult_total_batch2 early linear      1       0
+49:         P13_ice_ctrl adult_total_batch2 early contact      1       0
+50:           P13_ice_ctrl adult_total_batch2 early shift      1       0
+51:            P13_ice_ctrl adult_total_batch2 early null      1       0
+52:    P13_ice_ctrl adult_total_batch2 adjusted responses      1       0
+53:       P13_ice_ctrl adult_total_batch2 adjusted linear      1       0
+54:      P13_ice_ctrl adult_total_batch2 adjusted contact      1       0
+55:        P13_ice_ctrl adult_total_batch2 adjusted shift      1       0
+56:         P13_ice_ctrl adult_total_batch2 adjusted null      1       0
+57:                           previously saved 35c linear      3       0
+58:                          previously saved 35c contact      3       0
+59:                            previously saved 35c shift      3       0
+60:                             previously saved 35c null      3       0
+                                                    stage fields largest
+    failures
+       <int>
+ 1:        0
+ 2:        0
+ 3:        0
+ 4:        0
+ 5:        0
+ 6:        0
+ 7:        0
+ 8:        0
+ 9:        0
+10:        0
+11:        0
+12:        0
+13:        0
+14:        0
+15:        0
+16:        0
+17:        0
+18:        0
+19:        0
+20:        0
+21:        0
+22:        0
+23:        0
+24:        0
+25:        0
+26:        0
+27:        0
+28:        0
+29:        0
+30:        0
+31:        0
+32:        0
+33:        0
+34:        0
+35:        0
+36:        0
+37:        0
+38:        0
+39:        0
+40:        0
+41:        0
+42:        0
+43:        0
+44:        0
+45:        0
+46:        0
+47:        0
+48:        0
+49:        0
+50:        0
+51:        0
+52:        0
+53:        0
+54:        0
+55:        0
+56:        0
+57:        0
+58:        0
+59:        0
+60:        0
+    failures
+All checked fields met the specified criteria. See verification/contacts/35_forecasts_P13_ice_ctrl.tsv
+Usable P13_ice_mut 68910
+                                                   stage fields largest
+                                                  <char>  <int>   <num>
+ 1:                                     P13_ice_mut keys      3       0
+ 2:                  P13_ice_mut early_predict responses      3       0
+ 3:                     P13_ice_mut early_predict linear      3       0
+ 4:                    P13_ice_mut early_predict contact      3       0
+ 5:                      P13_ice_mut early_predict shift      3       0
+ 6:                       P13_ice_mut early_predict null      3       0
+ 7:                 P13_ice_mut early_histones responses      3       0
+ 8:                    P13_ice_mut early_histones linear      3       0
+ 9:                   P13_ice_mut early_histones contact      3       0
+10:                     P13_ice_mut early_histones shift      3       0
+11:                      P13_ice_mut early_histones null      3       0
+12:    P13_ice_mut adult_fraction_batch1 early responses      1       0
+13:       P13_ice_mut adult_fraction_batch1 early linear      1       0
+14:      P13_ice_mut adult_fraction_batch1 early contact      1       0
+15:        P13_ice_mut adult_fraction_batch1 early shift      1       0
+16:         P13_ice_mut adult_fraction_batch1 early null      1       0
+17: P13_ice_mut adult_fraction_batch1 adjusted responses      1       0
+18:    P13_ice_mut adult_fraction_batch1 adjusted linear      1       0
+19:   P13_ice_mut adult_fraction_batch1 adjusted contact      1       0
+20:     P13_ice_mut adult_fraction_batch1 adjusted shift      1       0
+21:      P13_ice_mut adult_fraction_batch1 adjusted null      1       0
+22:    P13_ice_mut adult_fraction_batch2 early responses      1       0
+23:       P13_ice_mut adult_fraction_batch2 early linear      1       0
+24:      P13_ice_mut adult_fraction_batch2 early contact      1       0
+25:        P13_ice_mut adult_fraction_batch2 early shift      1       0
+26:         P13_ice_mut adult_fraction_batch2 early null      1       0
+27: P13_ice_mut adult_fraction_batch2 adjusted responses      1       0
+28:    P13_ice_mut adult_fraction_batch2 adjusted linear      1       0
+29:   P13_ice_mut adult_fraction_batch2 adjusted contact      1       0
+30:     P13_ice_mut adult_fraction_batch2 adjusted shift      1       0
+31:      P13_ice_mut adult_fraction_batch2 adjusted null      1       0
+32:       P13_ice_mut adult_total_batch1 early responses      1       0
+33:          P13_ice_mut adult_total_batch1 early linear      1       0
+34:         P13_ice_mut adult_total_batch1 early contact      1       0
+35:           P13_ice_mut adult_total_batch1 early shift      1       0
+36:            P13_ice_mut adult_total_batch1 early null      1       0
+37:    P13_ice_mut adult_total_batch1 adjusted responses      1       0
+38:       P13_ice_mut adult_total_batch1 adjusted linear      1       0
+39:      P13_ice_mut adult_total_batch1 adjusted contact      1       0
+40:        P13_ice_mut adult_total_batch1 adjusted shift      1       0
+41:         P13_ice_mut adult_total_batch1 adjusted null      1       0
+42:       P13_ice_mut adult_total_batch2 early responses      1       0
+43:          P13_ice_mut adult_total_batch2 early linear      1       0
+44:         P13_ice_mut adult_total_batch2 early contact      1       0
+45:           P13_ice_mut adult_total_batch2 early shift      1       0
+46:            P13_ice_mut adult_total_batch2 early null      1       0
+47:    P13_ice_mut adult_total_batch2 adjusted responses      1       0
+48:       P13_ice_mut adult_total_batch2 adjusted linear      1       0
+49:      P13_ice_mut adult_total_batch2 adjusted contact      1       0
+50:        P13_ice_mut adult_total_batch2 adjusted shift      1       0
+51:         P13_ice_mut adult_total_batch2 adjusted null      1       0
+                                                   stage fields largest
+    failures
+       <int>
+ 1:        0
+ 2:        0
+ 3:        0
+ 4:        0
+ 5:        0
+ 6:        0
+ 7:        0
+ 8:        0
+ 9:        0
+10:        0
+11:        0
+12:        0
+13:        0
+14:        0
+15:        0
+16:        0
+17:        0
+18:        0
+19:        0
+20:        0
+21:        0
+22:        0
+23:        0
+24:        0
+25:        0
+26:        0
+27:        0
+28:        0
+29:        0
+30:        0
+31:        0
+32:        0
+33:        0
+34:        0
+35:        0
+36:        0
+37:        0
+38:        0
+39:        0
+40:        0
+41:        0
+42:        0
+43:        0
+44:        0
+45:        0
+46:        0
+47:        0
+48:        0
+49:        0
+50:        0
+51:        0
+    failures
+All checked fields met the specified criteria. See verification/contacts/35_forecasts_P13_ice_mut.tsv
+Usable adult_ice_ctrl 70409
+                                                      stage fields largest
+                                                     <char>  <int>   <num>
+ 1:                                     adult_ice_ctrl keys      3       0
+ 2:                  adult_ice_ctrl early_predict responses      3       0
+ 3:                     adult_ice_ctrl early_predict linear      3       0
+ 4:                    adult_ice_ctrl early_predict contact      3       0
+ 5:                      adult_ice_ctrl early_predict shift      3       0
+ 6:                       adult_ice_ctrl early_predict null      3       0
+ 7:                 adult_ice_ctrl early_histones responses      3       0
+ 8:                    adult_ice_ctrl early_histones linear      3       0
+ 9:                   adult_ice_ctrl early_histones contact      3       0
+10:                     adult_ice_ctrl early_histones shift      3       0
+11:                      adult_ice_ctrl early_histones null      3       0
+12:    adult_ice_ctrl adult_fraction_batch1 early responses      1       0
+13:       adult_ice_ctrl adult_fraction_batch1 early linear      1       0
+14:      adult_ice_ctrl adult_fraction_batch1 early contact      1       0
+15:        adult_ice_ctrl adult_fraction_batch1 early shift      1       0
+16:         adult_ice_ctrl adult_fraction_batch1 early null      1       0
+17: adult_ice_ctrl adult_fraction_batch1 adjusted responses      1       0
+18:    adult_ice_ctrl adult_fraction_batch1 adjusted linear      1       0
+19:   adult_ice_ctrl adult_fraction_batch1 adjusted contact      1       0
+20:     adult_ice_ctrl adult_fraction_batch1 adjusted shift      1       0
+21:      adult_ice_ctrl adult_fraction_batch1 adjusted null      1       0
+22:    adult_ice_ctrl adult_fraction_batch2 early responses      1       0
+23:       adult_ice_ctrl adult_fraction_batch2 early linear      1       0
+24:      adult_ice_ctrl adult_fraction_batch2 early contact      1       0
+25:        adult_ice_ctrl adult_fraction_batch2 early shift      1       0
+26:         adult_ice_ctrl adult_fraction_batch2 early null      1       0
+27: adult_ice_ctrl adult_fraction_batch2 adjusted responses      1       0
+28:    adult_ice_ctrl adult_fraction_batch2 adjusted linear      1       0
+29:   adult_ice_ctrl adult_fraction_batch2 adjusted contact      1       0
+30:     adult_ice_ctrl adult_fraction_batch2 adjusted shift      1       0
+31:      adult_ice_ctrl adult_fraction_batch2 adjusted null      1       0
+32:       adult_ice_ctrl adult_total_batch1 early responses      1       0
+33:          adult_ice_ctrl adult_total_batch1 early linear      1       0
+34:         adult_ice_ctrl adult_total_batch1 early contact      1       0
+35:           adult_ice_ctrl adult_total_batch1 early shift      1       0
+36:            adult_ice_ctrl adult_total_batch1 early null      1       0
+37:    adult_ice_ctrl adult_total_batch1 adjusted responses      1       0
+38:       adult_ice_ctrl adult_total_batch1 adjusted linear      1       0
+39:      adult_ice_ctrl adult_total_batch1 adjusted contact      1       0
+40:        adult_ice_ctrl adult_total_batch1 adjusted shift      1       0
+41:         adult_ice_ctrl adult_total_batch1 adjusted null      1       0
+42:       adult_ice_ctrl adult_total_batch2 early responses      1       0
+43:          adult_ice_ctrl adult_total_batch2 early linear      1       0
+44:         adult_ice_ctrl adult_total_batch2 early contact      1       0
+45:           adult_ice_ctrl adult_total_batch2 early shift      1       0
+46:            adult_ice_ctrl adult_total_batch2 early null      1       0
+47:    adult_ice_ctrl adult_total_batch2 adjusted responses      1       0
+48:       adult_ice_ctrl adult_total_batch2 adjusted linear      1       0
+49:      adult_ice_ctrl adult_total_batch2 adjusted contact      1       0
+50:        adult_ice_ctrl adult_total_batch2 adjusted shift      1       0
+51:         adult_ice_ctrl adult_total_batch2 adjusted null      1       0
+                                                      stage fields largest
+    failures
+       <int>
+ 1:        0
+ 2:        0
+ 3:        0
+ 4:        0
+ 5:        0
+ 6:        0
+ 7:        0
+ 8:        0
+ 9:        0
+10:        0
+11:        0
+12:        0
+13:        0
+14:        0
+15:        0
+16:        0
+17:        0
+18:        0
+19:        0
+20:        0
+21:        0
+22:        0
+23:        0
+24:        0
+25:        0
+26:        0
+27:        0
+28:        0
+29:        0
+30:        0
+31:        0
+32:        0
+33:        0
+34:        0
+35:        0
+36:        0
+37:        0
+38:        0
+39:        0
+40:        0
+41:        0
+42:        0
+43:        0
+44:        0
+45:        0
+46:        0
+47:        0
+48:        0
+49:        0
+50:        0
+51:        0
+    failures
+All checked fields met the specified criteria. See verification/contacts/35_forecasts_adult_ice_ctrl.tsv
+Usable adult_ice_mut 70409
+                                                     stage fields largest
+                                                    <char>  <int>   <num>
+ 1:                                     adult_ice_mut keys      3       0
+ 2:                  adult_ice_mut early_predict responses      3       0
+ 3:                     adult_ice_mut early_predict linear      3       0
+ 4:                    adult_ice_mut early_predict contact      3       0
+ 5:                      adult_ice_mut early_predict shift      3       0
+ 6:                       adult_ice_mut early_predict null      3       0
+ 7:                 adult_ice_mut early_histones responses      3       0
+ 8:                    adult_ice_mut early_histones linear      3       0
+ 9:                   adult_ice_mut early_histones contact      3       0
+10:                     adult_ice_mut early_histones shift      3       0
+11:                      adult_ice_mut early_histones null      3       0
+12:    adult_ice_mut adult_fraction_batch1 early responses      1       0
+13:       adult_ice_mut adult_fraction_batch1 early linear      1       0
+14:      adult_ice_mut adult_fraction_batch1 early contact      1       0
+15:        adult_ice_mut adult_fraction_batch1 early shift      1       0
+16:         adult_ice_mut adult_fraction_batch1 early null      1       0
+17: adult_ice_mut adult_fraction_batch1 adjusted responses      1       0
+18:    adult_ice_mut adult_fraction_batch1 adjusted linear      1       0
+19:   adult_ice_mut adult_fraction_batch1 adjusted contact      1       0
+20:     adult_ice_mut adult_fraction_batch1 adjusted shift      1       0
+21:      adult_ice_mut adult_fraction_batch1 adjusted null      1       0
+22:    adult_ice_mut adult_fraction_batch2 early responses      1       0
+23:       adult_ice_mut adult_fraction_batch2 early linear      1       0
+24:      adult_ice_mut adult_fraction_batch2 early contact      1       0
+25:        adult_ice_mut adult_fraction_batch2 early shift      1       0
+26:         adult_ice_mut adult_fraction_batch2 early null      1       0
+27: adult_ice_mut adult_fraction_batch2 adjusted responses      1       0
+28:    adult_ice_mut adult_fraction_batch2 adjusted linear      1       0
+29:   adult_ice_mut adult_fraction_batch2 adjusted contact      1       0
+30:     adult_ice_mut adult_fraction_batch2 adjusted shift      1       0
+31:      adult_ice_mut adult_fraction_batch2 adjusted null      1       0
+32:       adult_ice_mut adult_total_batch1 early responses      1       0
+33:          adult_ice_mut adult_total_batch1 early linear      1       0
+34:         adult_ice_mut adult_total_batch1 early contact      1       0
+35:           adult_ice_mut adult_total_batch1 early shift      1       0
+36:            adult_ice_mut adult_total_batch1 early null      1       0
+37:    adult_ice_mut adult_total_batch1 adjusted responses      1       0
+38:       adult_ice_mut adult_total_batch1 adjusted linear      1       0
+39:      adult_ice_mut adult_total_batch1 adjusted contact      1       0
+40:        adult_ice_mut adult_total_batch1 adjusted shift      1       0
+41:         adult_ice_mut adult_total_batch1 adjusted null      1       0
+42:       adult_ice_mut adult_total_batch2 early responses      1       0
+43:          adult_ice_mut adult_total_batch2 early linear      1       0
+44:         adult_ice_mut adult_total_batch2 early contact      1       0
+45:           adult_ice_mut adult_total_batch2 early shift      1       0
+46:            adult_ice_mut adult_total_batch2 early null      1       0
+47:    adult_ice_mut adult_total_batch2 adjusted responses      1       0
+48:       adult_ice_mut adult_total_batch2 adjusted linear      1       0
+49:      adult_ice_mut adult_total_batch2 adjusted contact      1       0
+50:        adult_ice_mut adult_total_batch2 adjusted shift      1       0
+51:         adult_ice_mut adult_total_batch2 adjusted null      1       0
+                                                     stage fields largest
+    failures
+       <int>
+ 1:        0
+ 2:        0
+ 3:        0
+ 4:        0
+ 5:        0
+ 6:        0
+ 7:        0
+ 8:        0
+ 9:        0
+10:        0
+11:        0
+12:        0
+13:        0
+14:        0
+15:        0
+16:        0
+17:        0
+18:        0
+19:        0
+20:        0
+21:        0
+22:        0
+23:        0
+24:        0
+25:        0
+26:        0
+27:        0
+28:        0
+29:        0
+30:        0
+31:        0
+32:        0
+33:        0
+34:        0
+35:        0
+36:        0
+37:        0
+38:        0
+39:        0
+40:        0
+41:        0
+42:        0
+43:        0
+44:        0
+45:        0
+46:        0
+47:        0
+48:        0
+49:        0
+50:        0
+51:        0
+    failures
+All checked fields met the specified criteria. See verification/contacts/35_forecasts_adult_ice_mut.tsv
+Usable P13_raw_ctrl 72522
+                                                    stage fields largest
+                                                   <char>  <int>   <num>
+ 1:                                     P13_raw_ctrl keys      3       0
+ 2:                  P13_raw_ctrl early_predict responses      3       0
+ 3:                     P13_raw_ctrl early_predict linear      3       0
+ 4:                    P13_raw_ctrl early_predict contact      3       0
+ 5:                      P13_raw_ctrl early_predict shift      3       0
+ 6:                       P13_raw_ctrl early_predict null      3       0
+ 7:                 P13_raw_ctrl early_histones responses      3       0
+ 8:                    P13_raw_ctrl early_histones linear      3       0
+ 9:                   P13_raw_ctrl early_histones contact      3       0
+10:                     P13_raw_ctrl early_histones shift      3       0
+11:                      P13_raw_ctrl early_histones null      3       0
+12:    P13_raw_ctrl adult_fraction_batch1 early responses      1       0
+13:       P13_raw_ctrl adult_fraction_batch1 early linear      1       0
+14:      P13_raw_ctrl adult_fraction_batch1 early contact      1       0
+15:        P13_raw_ctrl adult_fraction_batch1 early shift      1       0
+16:         P13_raw_ctrl adult_fraction_batch1 early null      1       0
+17: P13_raw_ctrl adult_fraction_batch1 adjusted responses      1       0
+18:    P13_raw_ctrl adult_fraction_batch1 adjusted linear      1       0
+19:   P13_raw_ctrl adult_fraction_batch1 adjusted contact      1       0
+20:     P13_raw_ctrl adult_fraction_batch1 adjusted shift      1       0
+21:      P13_raw_ctrl adult_fraction_batch1 adjusted null      1       0
+22:    P13_raw_ctrl adult_fraction_batch2 early responses      1       0
+23:       P13_raw_ctrl adult_fraction_batch2 early linear      1       0
+24:      P13_raw_ctrl adult_fraction_batch2 early contact      1       0
+25:        P13_raw_ctrl adult_fraction_batch2 early shift      1       0
+26:         P13_raw_ctrl adult_fraction_batch2 early null      1       0
+27: P13_raw_ctrl adult_fraction_batch2 adjusted responses      1       0
+28:    P13_raw_ctrl adult_fraction_batch2 adjusted linear      1       0
+29:   P13_raw_ctrl adult_fraction_batch2 adjusted contact      1       0
+30:     P13_raw_ctrl adult_fraction_batch2 adjusted shift      1       0
+31:      P13_raw_ctrl adult_fraction_batch2 adjusted null      1       0
+32:       P13_raw_ctrl adult_total_batch1 early responses      1       0
+33:          P13_raw_ctrl adult_total_batch1 early linear      1       0
+34:         P13_raw_ctrl adult_total_batch1 early contact      1       0
+35:           P13_raw_ctrl adult_total_batch1 early shift      1       0
+36:            P13_raw_ctrl adult_total_batch1 early null      1       0
+37:    P13_raw_ctrl adult_total_batch1 adjusted responses      1       0
+38:       P13_raw_ctrl adult_total_batch1 adjusted linear      1       0
+39:      P13_raw_ctrl adult_total_batch1 adjusted contact      1       0
+40:        P13_raw_ctrl adult_total_batch1 adjusted shift      1       0
+41:         P13_raw_ctrl adult_total_batch1 adjusted null      1       0
+42:       P13_raw_ctrl adult_total_batch2 early responses      1       0
+43:          P13_raw_ctrl adult_total_batch2 early linear      1       0
+44:         P13_raw_ctrl adult_total_batch2 early contact      1       0
+45:           P13_raw_ctrl adult_total_batch2 early shift      1       0
+46:            P13_raw_ctrl adult_total_batch2 early null      1       0
+47:    P13_raw_ctrl adult_total_batch2 adjusted responses      1       0
+48:       P13_raw_ctrl adult_total_batch2 adjusted linear      1       0
+49:      P13_raw_ctrl adult_total_batch2 adjusted contact      1       0
+50:        P13_raw_ctrl adult_total_batch2 adjusted shift      1       0
+51:         P13_raw_ctrl adult_total_batch2 adjusted null      1       0
+                                                    stage fields largest
+    failures
+       <int>
+ 1:        0
+ 2:        0
+ 3:        0
+ 4:        0
+ 5:        0
+ 6:        0
+ 7:        0
+ 8:        0
+ 9:        0
+10:        0
+11:        0
+12:        0
+13:        0
+14:        0
+15:        0
+16:        0
+17:        0
+18:        0
+19:        0
+20:        0
+21:        0
+22:        0
+23:        0
+24:        0
+25:        0
+26:        0
+27:        0
+28:        0
+29:        0
+30:        0
+31:        0
+32:        0
+33:        0
+34:        0
+35:        0
+36:        0
+37:        0
+38:        0
+39:        0
+40:        0
+41:        0
+42:        0
+43:        0
+44:        0
+45:        0
+46:        0
+47:        0
+48:        0
+49:        0
+50:        0
+51:        0
+    failures
+All checked fields met the specified criteria. See verification/contacts/35_forecasts_P13_raw_ctrl.tsv
+../investigations/contacts/code/mirror_histones.py fb819890e060b7d0a0a5877ca28716b661fe9e9eb969704147a4d843f2bf84a7 lines 11 to 86 
+chr1 6251
+chr10 2450
+chr11 3162
+chr12 2431
+chr13 3335
+chr14 2574
+chr15 1664
+chr16 2276
+chr17 2411
+chr18 1593
+chr19 1053
+chr2 3388
+chr3 2862
+chr4 4548
+chr5 4695
+chr6 3706
+chr7 2726
+chr8 3668
+chr9 2582
+35_partners/section_35g_histone_forecasts.R 9e1aa24fcaa7d392a642238562a814234e12b41fe7da156423cdbddc4de625d6 
+                                         stage fields largest failures
+                                        <char>  <int>   <num>    <int>
+ 1:                        histone target keys      3       0        0
+ 2:          histone adult_me3_half0 responses      1       0        0
+ 3:           histone adult_me3_half0 distance      1       0        0
+ 4:    histone adult_me3_half0 distance_actual      1       0        0
+ 5:      histone adult_me3_half0 distance_near      1       0        0
+ 6:      histone adult_me3_half0 distance_null      1       0        0
+ 7:              histone adult_me3_half0 local      1       0        0
+ 8:       histone adult_me3_half0 local_actual      1       0        0
+ 9:         histone adult_me3_half0 local_near      1       0        0
+10:         histone adult_me3_half0 local_null      1       0        0
+11:           histone adult_me3_half0 combined      1       0        0
+12:    histone adult_me3_half0 combined_actual      1       0        0
+13:      histone adult_me3_half0 combined_near      1       0        0
+14:      histone adult_me3_half0 combined_null      1       0        0
+15:          histone adult_me3_half1 responses      1       0        0
+16:           histone adult_me3_half1 distance      1       0        0
+17:    histone adult_me3_half1 distance_actual      1       0        0
+18:      histone adult_me3_half1 distance_near      1       0        0
+19:      histone adult_me3_half1 distance_null      1       0        0
+20:              histone adult_me3_half1 local      1       0        0
+21:       histone adult_me3_half1 local_actual      1       0        0
+22:         histone adult_me3_half1 local_near      1       0        0
+23:         histone adult_me3_half1 local_null      1       0        0
+24:           histone adult_me3_half1 combined      1       0        0
+25:    histone adult_me3_half1 combined_actual      1       0        0
+26:      histone adult_me3_half1 combined_near      1       0        0
+27:      histone adult_me3_half1 combined_null      1       0        0
+28:           histone adult_ub_half0 responses      1       0        0
+29:            histone adult_ub_half0 distance      1       0        0
+30:     histone adult_ub_half0 distance_actual      1       0        0
+31:       histone adult_ub_half0 distance_near      1       0        0
+32:       histone adult_ub_half0 distance_null      1       0        0
+33:               histone adult_ub_half0 local      1       0        0
+34:        histone adult_ub_half0 local_actual      1       0        0
+35:          histone adult_ub_half0 local_near      1       0        0
+36:          histone adult_ub_half0 local_null      1       0        0
+37:            histone adult_ub_half0 combined      1       0        0
+38:     histone adult_ub_half0 combined_actual      1       0        0
+39:       histone adult_ub_half0 combined_near      1       0        0
+40:       histone adult_ub_half0 combined_null      1       0        0
+41:           histone adult_ub_half1 responses      1       0        0
+42:            histone adult_ub_half1 distance      1       0        0
+43:     histone adult_ub_half1 distance_actual      1       0        0
+44:       histone adult_ub_half1 distance_near      1       0        0
+45:       histone adult_ub_half1 distance_null      1       0        0
+46:               histone adult_ub_half1 local      1       0        0
+47:        histone adult_ub_half1 local_actual      1       0        0
+48:          histone adult_ub_half1 local_near      1       0        0
+49:          histone adult_ub_half1 local_null      1       0        0
+50:            histone adult_ub_half1 combined      1       0        0
+51:     histone adult_ub_half1 combined_actual      1       0        0
+52:       histone adult_ub_half1 combined_near      1       0        0
+53:       histone adult_ub_half1 combined_null      1       0        0
+54:       histone adult_k36me2_half0 responses      1       0        0
+55:        histone adult_k36me2_half0 distance      1       0        0
+56: histone adult_k36me2_half0 distance_actual      1       0        0
+57:   histone adult_k36me2_half0 distance_near      1       0        0
+58:   histone adult_k36me2_half0 distance_null      1       0        0
+59:           histone adult_k36me2_half0 local      1       0        0
+60:    histone adult_k36me2_half0 local_actual      1       0        0
+61:      histone adult_k36me2_half0 local_near      1       0        0
+62:      histone adult_k36me2_half0 local_null      1       0        0
+63:        histone adult_k36me2_half0 combined      1       0        0
+64: histone adult_k36me2_half0 combined_actual      1       0        0
+65:   histone adult_k36me2_half0 combined_near      1       0        0
+66:   histone adult_k36me2_half0 combined_null      1       0        0
+67:       histone adult_k36me2_half1 responses      1       0        0
+68:        histone adult_k36me2_half1 distance      1       0        0
+69: histone adult_k36me2_half1 distance_actual      1       0        0
+70:   histone adult_k36me2_half1 distance_near      1       0        0
+71:   histone adult_k36me2_half1 distance_null      1       0        0
+72:           histone adult_k36me2_half1 local      1       0        0
+73:    histone adult_k36me2_half1 local_actual      1       0        0
+74:      histone adult_k36me2_half1 local_near      1       0        0
+75:      histone adult_k36me2_half1 local_null      1       0        0
+76:        histone adult_k36me2_half1 combined      1       0        0
+77: histone adult_k36me2_half1 combined_actual      1       0        0
+78:   histone adult_k36me2_half1 combined_near      1       0        0
+79:   histone adult_k36me2_half1 combined_null      1       0        0
+                                         stage fields largest failures
+All checked fields met the specified criteria. See verification/contacts/35_forecasts_histone.tsv
+Completed 6 panels, 32142625 entries including keys and measured responses
+	Command being timed: "Rscript verification/contacts/check_35_forecasts.R"
+	User time (seconds): 107.68
+	System time (seconds): 8.84
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:00.48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4840416
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2401950
+	Voluntary context switches: 12731
+	Involuntary context switches: 370
+	Swaps: 0
+	File system inputs: 4887560
+	File system outputs: 128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:45:44 UTC 2026

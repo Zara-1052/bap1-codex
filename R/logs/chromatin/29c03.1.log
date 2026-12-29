@@ -1,0 +1,43 @@
+Sun Dec 27 09:28:30 UTC 2026
+Rscript 29_coding/section_29c03_gene_overlap.R
+   M25_overlap M25_end_shift M25_none M25_one M25_multi       M25_gene
+         <int>         <int>   <lgcl>  <lgcl>    <lgcl>         <char>
+1:           2             0    FALSE   FALSE      TRUE Lypla1,Gm37988
+2:           2             0    FALSE   FALSE      TRUE  Gm37988,Tcea1
+3:           2             0    FALSE   FALSE      TRUE  Rgs20,Atp6v1h
+4:           2             0    FALSE   FALSE      TRUE     Adhfe1,Vxn
+5:           2             0    FALSE   FALSE      TRUE    Cops5,Cspp1
+6:           2             0    FALSE   FALSE      TRUE   B3gat2,Smap1
+                                  M25_id M25_reciprocal_max M25_unambiguous
+                                  <char>              <num>          <lgcl>
+1: ENSMUSG00000025903,ENSMUSG00000104217          0.9579056           FALSE
+2: ENSMUSG00000104217,ENSMUSG00000033813          0.9970161           FALSE
+3: ENSMUSG00000002459,ENSMUSG00000033793          1.0000000           FALSE
+4: ENSMUSG00000025911,ENSMUSG00000067879          0.3936015           FALSE
+5: ENSMUSG00000025917,ENSMUSG00000056763          0.9993367           FALSE
+6: ENSMUSG00000026156,ENSMUSG00000026155          0.5436568           FALSE
+   both_unique nr_only     n    up  down
+        <lgcl>  <lgcl> <int> <int> <int>
+1:        TRUE   FALSE 12065   334   240
+2:       FALSE   FALSE  5171   103    63
+3:       FALSE    TRUE  2361     4    36
+4:        TRUE    TRUE    36     0     0
+         pop     attribute     n n_with n_other    up  down up_with down_with
+      <char>        <char> <int>  <int>   <int> <int> <int>   <int>     <int>
+1:     figS5       nr_only 20519   2519   18000   458   344       4        37
+2:     figS5 coding_member 20519  18000    2519   458   344     454       307
+3:     figS5   mixed_NM_NR 20519   2565   17954   458   344      82        63
+4:     figS5      multi_tx 20519   8596   11923   458   344     249       177
+5:     figS5   two_strands 20519   1820   18699   458   344      51        51
+6: autosomes   both_unique 19633  12101    7532   441   339     334       240
+   up_other down_other
+      <int>      <int>
+1:      454        307
+2:        4         37
+3:      376        281
+4:      209        167
+5:      407        293
+6:      107         99
+Saved all coordinate matches and omissions in 29_coding/tables 
+Sun Dec 27 09:28:34 UTC 2026
+status=0

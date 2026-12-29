@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_80.py", line 37, in expect
+    try:fn()
+        ^^^^
+  File "/data2/codex/research/R/verification/external/replay_80.py", line 55, in <lambda>
+    expect('selection_axis',lambda:region['select_elements'](peaks),IndexError,
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "regions.py", line 149, in select_elements
+    # difference by itself plus a constant preserves these ranks.
+                         ^^^^^^^
+IndexError: boolean index did not match indexed array along axis 0; size of axis is 2 but size of corresponding boolean axis is 19105

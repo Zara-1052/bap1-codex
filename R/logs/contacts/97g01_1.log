@@ -1,0 +1,96 @@
+Tue Dec 29 03:25:15 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 97_gene_discussion/section_97g01_ranked_positions.R
+0b6f614718dc9194e4a31c7fdcdb4476f7b4ad3f4add73c049bfde78a8fac587  97_gene_discussion/section_97g01_ranked_positions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom  gene    start        ac20  P21ratio source_row sites
+   <char> <int>    <int>       <num>     <num>      <int> <int>
+1:   chr9 10588 34900000  0.63075444 2.1330268      34482    40
+2:   chr9 10588 34905000  0.11534810 1.7131675      34483    44
+3:   chr9 10588 34490000 -0.08066442 1.2429461      34400    33
+4:   chr9 10588 34960000 -0.13254800 0.7479725      34494    71
+Key: <ranking, fifth>
+     ranking fifth genes  bins intervals_per_tail min_positions
+      <char> <int> <int> <int>              <int>         <int>
+ 1: P21ratio     1   584 11352               2032             6
+ 2: P21ratio     2   585 14041               2578             6
+ 3: P21ratio     3   584 13879               2541             6
+ 4: P21ratio     4   585 12880               2344             6
+ 5: P21ratio     5   584 10415               1847             6
+ 6:     ac20     1   584 12845               2326             6
+ 7:     ac20     2   585 12711               2321             6
+ 8:     ac20     3   584 11329               2032             6
+ 9:     ac20     4   585 12273               2222             6
+10:     ac20     5   584 13409               2441             6
+    ranking  gene               gene_id    name positions  mean_signal
+     <char> <int>                <char>  <char>     <int>        <num>
+1:     ac20 10588 ENSMUSG00000032036.15 Kirrel3       109 -2.404338983
+2: P21ratio 10588 ENSMUSG00000032036.15 Kirrel3       109  0.001562829
+   gene_rank fifth per_tail
+       <int> <int>    <int>
+1:      2756     5       21
+2:      2423     5       21
+                 sample_id   overall      high       low   local_gap
+                    <char>     <num>     <num>     <num>       <num>
+ 1: evoC-Bap1-P12-ctrl-F-1  9.031200 10.263723  7.735496  2.52822717
+ 2: evoC-Bap1-P12-ctrl-F-2  9.210222 10.120306  7.921871  2.19843485
+ 3: evoC-Bap1-P12-ctrl-M-1  9.023564 10.014847  8.018194  1.99665381
+ 4: evoC-Bap1-P12-ctrl-M-2  8.831496  9.769127  7.656533  2.11259349
+ 5:  evoC-Bap1-P12-mut-F-1  8.767714  9.554633  7.668912  1.88572064
+ 6:  evoC-Bap1-P12-mut-F-2  9.162826  9.972383  8.211846  1.76053767
+ 7:  evoC-Bap1-P12-mut-M-1  9.213155 10.325066  8.389198  1.93586863
+ 8:  evoC-Bap1-P12-mut-M-2  9.237241 10.210941  8.294592  1.91634880
+ 9:       evoC-Bap1-ctrl-F 33.621079 33.105772 33.185669 -0.07989774
+10:    evoC-Bap1-ctrl-F-B2 32.822849 32.442350 32.684527 -0.24217642
+11:       evoC-Bap1-ctrl-M 32.649668 32.307460 32.015313  0.29214714
+12:    evoC-Bap1-ctrl-M-B2 32.735622 32.427429 32.579220 -0.15179089
+13:        evoC-Bap1-mut-F 30.628291 30.747147 29.741116  1.00603167
+14:     evoC-Bap1-mut-F-B2 31.065069 31.726727 30.287369  1.43935867
+15:        evoC-Bap1-mut-M 30.599530 31.581698 28.976768  2.60493006
+16:     evoC-Bap1-mut-M-B2 30.581452 31.719679 29.572671  2.14700781
+93504 gene, ranking and library combinations saved under 97_gene_discussion/tables 
+	Command being timed: "Rscript 97_gene_discussion/section_97g01_ranked_positions.R"
+	User time (seconds): 3.48
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 233208
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 64749
+	Voluntary context switches: 31
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 3024
+	File system outputs: 14008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:25:19 UTC 2026

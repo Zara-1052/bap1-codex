@@ -1,0 +1,152 @@
+Mon Dec 28 23:16:11 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25u_quoted_changes.R
+e6cc3a4ee1eaab78c40bc2b748fdf81b23034066d091007003cf4dc4d5077957  25_assays/section_25u_quoted_changes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                   group before_ac after_pairs_ac independent_ac before_ub
+                  <char>     <num>          <num>          <num>     <num>
+1: canonical_ubUp_acDown  1.438204      1.4486561      1.4543436 0.4206975
+2:               neither  0.824584      0.8388623      0.8155014 0.1321855
+   after_pairs_ub independent_ub
+            <num>          <num>
+1:      0.4485458      0.4502330
+2:      0.1605976      0.1247874
+      row                          measurement                           old
+    <int>                               <char>                        <char>
+ 1:     1                          P12 ub mean                        +0.457
+ 2:     2                         P12 ub range              +0.423 to +0.481
+ 3:     3                          P12 ac mean                        -0.426
+ 4:     4                         P12 ac range              -0.451 to -0.384
+ 5:     7                          ub fraction                         45.7%
+ 6:     8                          ac fraction                         32.9%
+ 7:    10    ubUp_acFlat early pair of effects          +0.328; -0.085 (959)
+ 8:    11  acDown_ubFlat early pair of effects          +0.139; -0.213 (604)
+ 9:    12 canonical_ubUp_acDown development ac                        +1.438
+10:    13 canonical_ubUp_acDown development ub                        +0.421
+11:    14               neither development ac                        +0.825
+12:    15               neither development ub                        +0.132
+13:    16                  P12 date effects ub               +0.433 / +0.488
+14:    17                  P12 date effects ac               -0.476 / -0.387
+15:    18                             ac by ac -0.062 -> -0.371 (min -0.415)
+16:    19                             ub by ac              +0.064 -> +0.436
+17:    24            adult ring1b me3_only all                  -0.424 [3/4]
+18:    25        adult ring1b me3_only A(q3-4)                  -0.595 [3/4]
+19:    26        adult ring1b me3_only B(q0-1)                  -0.176 [3/4]
+20:    27              adult ring1b active all                  -0.501 [4/4]
+21:    28                 P12 me3 me3_only all                  -0.537 [2/2]
+22:    29             P12 me3 me3_only A(q3-4)                  -0.556 [2/2]
+23:    30             P12 me3 me3_only B(q0-1)                  -0.497 [2/2]
+24:    31                  P12 ub me3_only all                  -0.018 [1/2]
+25:    32              P12 ub me3_only A(q3-4)                  -0.028 [1/2]
+26:    33              P12 ub me3_only B(q0-1)                  +0.052 [1/2]
+27:    36                     Matched overview                             -
+28:    37                   Unmatched overview                             -
+      row                          measurement                           old
+                                                new  changed
+                                             <char>   <char>
+ 1:                                          +0.450      yes
+ 2:                                +0.419 to +0.471      yes
+ 3:                                          -0.434      yes
+ 4:                                -0.458 to -0.392      yes
+ 5:                                           45.0%      yes
+ 6:                                           33.5%      yes
+ 7:                            +0.330; -0.080 (959)      yes
+ 8:                            +0.145; -0.213 (604)      yes
+ 9:                                          +1.454      yes
+10:                                          +0.450      yes
+11:                                          +0.816      yes
+12:                                          +0.125      yes
+13:                                 +0.437 / +0.470      yes
+14:                                 -0.484 / -0.395      yes
+15:                   -0.120 -> -0.382 (min -0.416)      yes
+16:                                +0.076 -> +0.456      yes
+17:                                    -0.415 [3/4]      yes
+18:                                    -0.580 [3/4]      yes
+19:                                    -0.173 [3/4]      yes
+20:                                    -0.498 [4/4]      yes
+21:                                    -0.531 [2/2]      yes
+22:                                    -0.551 [2/2]      yes
+23:                                    -0.493 [2/2]      yes
+24:                                    -0.019 [1/2]      yes
+25:                                    -0.029 [1/2]      yes
+26:                                    +0.054 [1/2]      yes
+27:            max |change| 0.0149; n_neg changes 0 see note
+28: 144 cells; max |change| 0.0292; n_neg changes 5 see note
+                                                new  changed
+    ring1b_260810_pairs_only_new
+                          <char>
+ 1:                         <NA>
+ 2:                         <NA>
+ 3:                         <NA>
+ 4:                         <NA>
+ 5:                         <NA>
+ 6:                         <NA>
+ 7:                         <NA>
+ 8:                         <NA>
+ 9:                         <NA>
+10:                         <NA>
+11:                         <NA>
+12:                         <NA>
+13:                         <NA>
+14:                         <NA>
+15:                         <NA>
+16:                         <NA>
+17:                 -0.422 [2/3]
+18:                 -0.584 [2/3]
+19:                 -0.179 [2/3]
+20:                 -0.448 [3/3]
+21:                         <NA>
+22:                         <NA>
+23:                         <NA>
+24:                         <NA>
+25:                         <NA>
+26:                         <NA>
+27:                         <NA>
+28:                         <NA>
+    ring1b_260810_pairs_only_new
+Saved the comparison of historical quotations in 92_provenance/tables/overlay/assays/revisions 
+	Command being timed: "Rscript 25_assays/section_25u_quoted_changes.R"
+	User time (seconds): 0.50
+	System time (seconds): 0.05
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 25061
+	Voluntary context switches: 37
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 440
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:16:12 UTC 2026

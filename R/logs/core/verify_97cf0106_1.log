@@ -1,0 +1,66 @@
+Tue Dec 29 02:50:49 UTC 2026
+Rscript verification/external/check_97cf0106.R
+991ab92f177f634e086df092c88b5bf631d102a03a2b167616b777ea54745d5c  verification/external/check_97cf0106.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                        table changed failed
+1                   age calls       0      0
+2                age universe       0      0
+3                 ATAC counts   20243      5
+4                compartments      22      0
+5            dual significant   39254      6
+6           duplicated events       2      0
+7                  expression   23585      0
+8                  GST target       0      0
+9                       HOMER   41325      0
+10            legacy features   68165      4
+11                   log odds      19      0
+12             logistic input       0      0
+13 mutant-only age comparison       4      0
+14            nearest choices       0      0
+15             probe overlaps       4      0
+16                state class       0      0
+                      table      field  rows missing changed failed
+coord.3    dual significant       mc_q  8371       0    7830      5
+coord.5    dual significant      hmc_q  8371       0    7839      1
+atac.6          ATAC counts dmr_qvalue 10775       0   10076      5
+feature.10  legacy features dmr_qvalue 11937       0   11108      4
+                max_abs abs_limit rel_limit    at             actual
+coord.3    5.551115e-17         0     1e-13 Emid1 0.0398817232106624
+coord.5    5.030698e-17         0     1e-13  Ndnf 0.0124200121696225
+atac.6     5.551115e-17         0     1e-13 Emid1 0.0398817232106624
+feature.10 5.551115e-16         0     1e-13 Abcb9  0.914528545844709
+                     expected
+coord.3    0.0398817232106623
+coord.5    0.0124200121696225
+atac.6     0.0398817232106623
+feature.10   0.91452854584471
+Error in save_comparison(do.call(rbind, checks), "verification/external/97cf0106.tsv") : 
+  See verification/external/97cf0106.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_97cf0106.R"
+	User time (seconds): 1.70
+	System time (seconds): 0.17
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 179568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 19
+	Minor (reclaiming a frame) page faults: 64078
+	Voluntary context switches: 70
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 6456
+	File system outputs: 50688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Tue Dec 29 02:50:51 UTC 2026

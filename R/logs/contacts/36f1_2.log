@@ -1,0 +1,144 @@
+Sun Dec 27 11:23:18 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36f1_contact_range.R
+d104000feab73a053db983ddc5150712738020a22d71dfd8f6f01e60c845665b  36_architecture/section_36f1_contact_range.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom  center   idx trans local  near short   mid   u10   u20   u40     u5
+   <char>   <int> <int> <num> <num> <num> <num> <num> <num> <num> <num>  <num>
+1:   chr1 4000000     4 47923 62904 40357 23912 16445 84712 77068 67058  93761
+2:   chr1 5000000     5 48597 62667 69172 48978 20194 97113 88173 76160 107336
+3:   chr1 6000000     6 39993 57270 90121 70015 20106 83078 75080 62807  90709
+4:   chr1 7000000     7 47844 72302 82672 58522 24150 94188 85144 70042 102493
+5:   chr1 8000000     8 25668 48668 66492 48422 18070 60672 54873 44162  65728
+6:   chr1 9000000     9 29641 51966 73701 44564 29137 69449 63599 50695  80623
+   long_over_near
+            <num>
+1:     1.06974742
+2:     0.48947626
+3:    -0.11739684
+4:     0.18814448
+5:    -0.13214990
+6:    -0.08573027
+Empty data.table (0 rows and 13 cols): chrom,center,idx,trans,local,near...
+raw_full P13_ctrl_M1 1691 finite log ratios
+raw_full P13_ctrl_M2 1691 finite log ratios
+raw_full P13_ctrl_M3 1691 finite log ratios
+raw_full P13_mut_M1 1691 finite log ratios
+raw_full P13_mut_M2 1691 finite log ratios
+raw_full P13_mut_M3 1691 finite log ratios
+raw_full adult_ctrl_M1 1691 finite log ratios
+raw_full adult_ctrl_M2 1691 finite log ratios
+raw_full adult_ctrl_M3 1691 finite log ratios
+raw_full adult_mut_M1 1691 finite log ratios
+raw_full adult_mut_M2 1691 finite log ratios
+raw_full adult_mut_M3 1691 finite log ratios
+raw_common P13_ctrl_M1 1691 finite log ratios
+raw_common P13_ctrl_M2 1691 finite log ratios
+raw_common P13_ctrl_M3 1691 finite log ratios
+raw_common P13_mut_M1 1691 finite log ratios
+raw_common P13_mut_M2 1691 finite log ratios
+raw_common P13_mut_M3 1691 finite log ratios
+raw_common adult_ctrl_M1 1691 finite log ratios
+raw_common adult_ctrl_M2 1691 finite log ratios
+raw_common adult_ctrl_M3 1691 finite log ratios
+raw_common adult_mut_M1 1691 finite log ratios
+raw_common adult_mut_M2 1691 finite log ratios
+raw_common adult_mut_M3 1691 finite log ratios
+balanced_common P13_ctrl_M1 1691 finite log ratios
+balanced_common P13_ctrl_M2 1691 finite log ratios
+balanced_common P13_ctrl_M3 1691 finite log ratios
+balanced_common P13_mut_M1 1691 finite log ratios
+balanced_common P13_mut_M2 1691 finite log ratios
+balanced_common P13_mut_M3 1691 finite log ratios
+balanced_common adult_ctrl_M1 1691 finite log ratios
+balanced_common adult_ctrl_M2 1691 finite log ratios
+balanced_common adult_ctrl_M3 1691 finite log ratios
+balanced_common adult_mut_M1 1691 finite log ratios
+balanced_common adult_mut_M2 1691 finite log ratios
+balanced_common adult_mut_M3 1691 finite log ratios
+        form partners    contrast     estimate           lo           hi
+      <char>   <char>      <char>        <num>        <num>        <num>
+ 1:      raw     full  controlAge -0.070049413 -0.090479062 -0.049619764
+ 2:      raw     full      mutAge -0.042675162 -0.050587669 -0.034762654
+ 3:      raw     full         P13  0.014481482 -0.004694875  0.033657838
+ 4:      raw     full       adult  0.041855733  0.035708373  0.048003092
+ 5:      raw     full interaction  0.027374251  0.009598320  0.045150183
+ 6:      raw     full    mean_age -0.056362287 -0.065250253 -0.047474322
+ 7:      raw   common  controlAge -0.058262754 -0.075746363 -0.040779146
+ 8:      raw   common      mutAge -0.029197367 -0.037596102 -0.020798632
+ 9:      raw   common         P13  0.011753624 -0.004357444  0.027864693
+10:      raw   common       adult  0.040819012  0.035080925  0.046557099
+11:      raw   common interaction  0.029065388  0.013848000  0.044282775
+12:      raw   common    mean_age -0.043730061 -0.051338754 -0.036121367
+13: balanced   common  controlAge -0.036658040 -0.043304879 -0.030011200
+14: balanced   common      mutAge -0.006212302 -0.011009087 -0.001415518
+15: balanced   common         P13  0.013510323  0.007004838  0.020015807
+16: balanced   common       adult  0.043956060  0.039386451  0.048525668
+17: balanced   common interaction  0.030445737  0.023957123  0.036934351
+18: balanced   common    mean_age -0.021435171 -0.024679478 -0.018190864
+        pearson
+          <num>
+ 1: -0.17540200
+ 2: -0.10443309
+ 3:  0.18548587
+ 4:  0.31295535
+ 5:  0.23581778
+ 6: -0.14096332
+ 7: -0.14431940
+ 8: -0.07107032
+ 9:  0.15087240
+10:  0.30971324
+11:  0.25145913
+12: -0.10846837
+13: -0.08858029
+14: -0.01465908
+15:  0.17782609
+16:  0.32734478
+17:  0.25952878
+18: -0.05168656
+Saved 630 range contrasts in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36f1_contact_range.R"
+	User time (seconds): 50.22
+	System time (seconds): 6.45
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:56.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1892736
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3112483
+	Voluntary context switches: 1917
+	Involuntary context switches: 260
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 23280
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:24:15 UTC 2026

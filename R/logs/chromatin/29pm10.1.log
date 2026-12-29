@@ -1,0 +1,109 @@
+Mon Dec 28 22:15:59 UTC 2026
+Rscript 29_parmar_method/section_29pm10_genotype_effects.R
+      ctrl mut
+Ctrl1    1   0
+Ctrl2    1   0
+Ctrl3    1   0
+Ctrl4    1   0
+Ctrl5    1   0
+Ctrl6    1   0
+Mut1     0   1
+Mut2     0   1
+Mut3     0   1
+Mut4     0   1
+Mut5     0   1
+Mut6     0   1
+attr(,"assign")
+[1] 1 1
+attr(,"contrasts")
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+       lib genotype    scaled    factor equal_total
+    <char>   <fctr>     <num>     <num>       <num>
+ 1:  Ctrl1     ctrl  7723.576 0.8235365    6360.646
+ 2:  Ctrl2     ctrl 10840.837 0.8442050    9151.889
+ 3:  Ctrl3     ctrl  9120.792 0.9082477    8283.938
+ 4:  Ctrl4     ctrl  7922.599 1.0261522    8129.793
+ 5:  Ctrl5     ctrl  6578.407 0.9367688    6162.447
+ 6:  Ctrl6     ctrl  6723.967 0.9889019    6649.343
+ 7:   Mut1      mut  4383.908 1.0129672    4440.754
+ 8:   Mut2      mut  3753.788 1.1411103    4283.486
+ 9:   Mut3      mut  4395.597 1.0846160    4767.535
+10:   Mut4      mut  3707.494 1.0869149    4029.731
+11:   Mut5      mut  3858.009 1.0792348    4163.698
+12:   Mut6      mut  3584.152 1.1328099    4060.162
+   genotype mean_log log_mean adjusted_mean_log
+     <fctr>    <num>    <num>             <num>
+1:     ctrl 12.97076 12.99288          12.84803
+2:      mut 11.94188 11.94660          12.06460
+        logFC  AveExpr         t      P.Value    adj.P.Val residual_df prior_df
+        <num>    <num>     <num>        <num>        <num>       <num>    <num>
+1: -1.0288834 12.45632 -7.767302 6.647220e-07 3.877709e-05          10 6.493228
+2: -0.7834289 12.45632 -6.301788 7.802673e-06 4.800874e-04          10 7.073545
+     s2_prior posterior_variance total_df        se               region
+        <num>              <num>    <num>     <num>               <char>
+1: 0.06380720         0.05263967 16.49323 0.1324634 chr1:4488208-4494872
+2: 0.06640782         0.04636527 17.07354 0.1243185 chr1:4488208-4494872
+   FC_ratio_of_means n_zero significant decision strong
+               <num>  <num>      <lgcl>   <char> <lgcl>
+1:        -1.0462860      0        TRUE     down   TRUE
+2:        -0.7971897      0        TRUE     down   TRUE
+     panel all_covered positive
+    <char>       <int>    <int>
+1: me3late       15369    15346
+        mean           sd median_ratio min_ratio max_ratio
+       <num>        <num>        <num>     <num>     <num>
+1: 0.2454551 6.769587e-05    0.2463396 0.1932733  0.311283
+   zeroes  rows    median           sd
+   <lgcl> <int>     <num>        <num>
+1:  FALSE 15808 0.2454545 3.328222e-15
+2:   TRUE     1 0.2539662           NA
+     panel all_covered positive
+    <char>       <int>    <int>
+1: pcgenes       19995    19832
+        mean          sd median_ratio  min_ratio max_ratio
+       <num>       <num>        <num>      <num>     <num>
+1: 0.2454554 0.003805718    0.2474951 0.07993958 0.3844891
+   zeroes  rows    median           sd
+   <lgcl> <int>     <num>        <num>
+1:  FALSE 20422 0.2454545 2.826489e-15
+2:   TRUE   571 0.2422315 2.317467e-02
+Warning messages:
+1: Partial NA coefficients for 9 probe(s) 
+2: Partial NA coefficients for 4 probe(s) 
+3: Partial NA coefficients for 4 probe(s) 
+4: Partial NA coefficients for 4 probe(s) 
+5: Partial NA coefficients for 4 probe(s) 
+6: Partial NA coefficients for 39 probe(s) 
+    regions                                scale n_tested down_adjP05 up_adjP05
+     <char>                               <char>    <int>       <int>     <int>
+ 1: me3late              percentile (lab tracks)    15809        9916       456
+ 2: me3late            depth (equal track total)    15809        4888      1238
+ 3: me3late                  percentile, chr1-19    15378        9702       456
+ 4: me3late                       depth, chr1-19    15378        4870      1225
+ 5: me3late depth (fragment q30u, 50bp bin sums)    15337        4991      1136
+ 6: pcgenes              percentile (lab tracks)    20989       11421       707
+ 7: pcgenes            depth (equal track total)    20989        5758      1921
+ 8: pcgenes            percentile, unique coords    20986       11420       707
+ 9: pcgenes                 depth, unique coords    20986        5759      1921
+10: pcgenes                  percentile, chr1-19    19994       11131       706
+11: pcgenes                       depth, chr1-19    19994        5742      1922
+12: pcgenes depth (fragment q30u, 50bp bin sums)    19793        5705      1849
+    median_FC_ratio_of_means
+                       <num>
+ 1:               -0.4735291
+ 2:               -0.2292311
+ 3:               -0.4715755
+ 4:               -0.2268162
+ 5:               -0.2396863
+ 6:               -0.4907992
+ 7:               -0.2451618
+ 8:               -0.4908386
+ 9:               -0.2451761
+10:               -0.4833112
+11:               -0.2378708
+12:               -0.2428794
+Saved measured adult effects and model inputs in 29_parmar_method/tables/fits 
+Mon Dec 28 22:16:23 UTC 2026
+status=0

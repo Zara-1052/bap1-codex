@@ -1,0 +1,100 @@
+Sun Dec 27 17:23:10 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 31_panels/section_31b_compartments.R
+df7a8f6dc23a910a60d9bd87b7d0fc0ac5b3170b1e62ee53cf05053f95851357  31_panels/section_31b_compartments.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+adult 95460 bins. Largest difference from rounded PC1 coefficient 3.333339e-10 
+P13 95425 bins. Largest difference from rounded PC1 coefficient 3.333339e-10 
+    chrom    start      end ctrl_M1 ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3
+   <char>    <int>    <int>   <num>   <num>   <num>  <num>  <num>  <num>
+1:   chr8 16850000 16875000  -0.898  -0.898   -0.93  0.002  -0.03 -0.013
+   Difference    p.adj       ctrl         mut ctrl_milli mut_milli change
+        <num>    <num>      <num>       <num>      <num>     <num>  <num>
+1:      0.895 9.75e-06 -0.9086667 -0.01366667      -2726       -41  0.895
+   A_cmpt B_cmpt PC1_up PC1_down  clean
+   <lgcl> <lgcl> <lgcl>   <lgcl> <lgcl>
+1:  FALSE   TRUE   TRUE    FALSE   TRUE
+    stage positions residual_A_or_B
+   <char>     <int>           <int>
+1:  adult        15               3
+2:    P13        10               2
+         target total clean_bins clean_after_merge extra_loss merged
+         <char> <int>      <int>             <int>      <int>  <int>
+1:       A_cmpt 44298      43949             35549       8400   1954
+2:       B_cmpt 51160      50482             38583      11899   2032
+3:       PC1_up 19803      19676             18776        900   2865
+4:     PC1_down 27448      27112             24907       2205   4131
+5:   A_cmpt_P13 44325      43990             27729      16261   1139
+6:   B_cmpt_P13 51098      50410             30659      19751   1239
+7:   PC1_up_P13 15888      15736             14992        744   2661
+8: PC1_down_P13 17592      17454             16793        661   3897
+   retained_merged
+             <int>
+1:            1837
+2:            1814
+3:            2802
+4:            4004
+5:            1033
+6:            1051
+7:            2599
+8:            3831
+    chrom     start       end ctrl_M1 ctrl_M2 ctrl_M3 mut_M1 mut_M2 mut_M3
+   <char>     <int>     <int>   <num>   <num>   <num>  <num>  <num>  <num>
+1:   chr1 118900000 118925000   0.532   0.488   0.509  1.205  1.211  1.256
+   Difference    p.adj      ctrl   mut ctrl_milli mut_milli    change A_cmpt
+        <num>    <num>     <num> <num>      <num>     <num>     <num> <lgcl>
+1:  0.7143333 1.01e-05 0.5096667 1.224       1529      3672 0.7143333   TRUE
+   B_cmpt PC1_up PC1_down  clean lost_A_cmpt lost_B_cmpt lost_PC1_up
+   <lgcl> <lgcl>   <lgcl> <lgcl>      <lgcl>      <lgcl>      <lgcl>
+1:  FALSE   TRUE    FALSE   TRUE        TRUE       FALSE       FALSE
+   lost_PC1_down
+          <lgcl>
+1:         FALSE
+adult 14576 measured genes with 729 higher and 1169 lower RNA
+P13 13849 measured genes with 447 higher and 998 lower RNA
+Saved coordinate keys and masking consequences in 31_panels/tables 
+	Command being timed: "Rscript 31_panels/section_31b_compartments.R"
+	User time (seconds): 6.75
+	System time (seconds): 0.22
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 363308
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 98042
+	Voluntary context switches: 39
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 23608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:23:17 UTC 2026

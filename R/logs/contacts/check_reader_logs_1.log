@@ -1,0 +1,112 @@
+Tue Dec 29 04:28:27 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_reader_logs.R
+5c555fd30b0256ac6d1cf56dcc0eacf153d6a5e8039057f7a7055e1dd1001acb  verification/contacts/check_reader_logs.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     stage library  pixels    bytes first_six_chromosomes first_last columns
+    <char>  <char>   <int>    <num>                <lgcl>     <lgcl>   <int>
+ 1:    P13 ctrl_M1 4174513 66793200                  TRUE      FALSE       3
+ 2:    P13 ctrl_M2 4077899 65247376                  TRUE      FALSE       3
+ 3:    P13 ctrl_M3 4359721 69756528                  TRUE      FALSE       3
+ 4:    P13  mut_M1 4191812 67069976                  TRUE      FALSE       3
+ 5:    P13  mut_M2 4096926 65551800                  TRUE      FALSE       3
+ 6:    P13  mut_M3 4478347 71654544                  TRUE      FALSE       3
+ 7:  adult ctrl_M1 3526707 56428304                  TRUE       TRUE       3
+ 8:  adult ctrl_M2 4853417 77655664                  TRUE      FALSE       3
+ 9:  adult ctrl_M3 4606507 73705104                  TRUE      FALSE       3
+10:  adult  mut_M1 4089154 65427448                  TRUE      FALSE       3
+11:  adult  mut_M2 4150815 66414032                  TRUE      FALSE       3
+12:  adult  mut_M3 3753927 60063824                  TRUE      FALSE       3
+      step     KR
+    <lgcl> <lgcl>
+ 1:   TRUE  FALSE
+ 2:   TRUE  FALSE
+ 3:   TRUE  FALSE
+ 4:   TRUE  FALSE
+ 5:   TRUE  FALSE
+ 6:   TRUE  FALSE
+ 7:   TRUE   TRUE
+ 8:   TRUE   TRUE
+ 9:   TRUE   TRUE
+10:   TRUE   TRUE
+11:   TRUE   TRUE
+12:   TRUE   TRUE
+Warning messages:
+1: In `[.data.table`(vc, , ..labels) :
+  Both 'labels' and '..labels' exist in calling scope. Please remove the '..labels' variable in calling scope for clarity.
+2: In `[.data.table`(vc, , ..labels) :
+  Both 'labels' and '..labels' exist in calling scope. Please remove the '..labels' variable in calling scope for clarity.
+3: In `[.data.table`(vc, , ..labels) :
+  Both 'labels' and '..labels' exist in calling scope. Please remove the '..labels' variable in calling scope for clarity.
+4: In `[.data.table`(vc, , ..labels) :
+  Both 'labels' and '..labels' exist in calling scope. Please remove the '..labels' variable in calling scope for clarity.
+5: In `[.data.table`(vc, , ..labels) :
+  Both 'labels' and '..labels' exist in calling scope. Please remove the '..labels' variable in calling scope for clarity.
+6: In `[.data.table`(vc, , ..labels) :
+  Both 'labels' and '..labels' exist in calling scope. Please remove the '..labels' variable in calling scope for clarity.
+      age resolution     n  match
+   <char>      <int> <int> <lgcl>
+1:  adult       5000     6   TRUE
+2:  adult      10000     6  FALSE
+3:  adult      25000     6  FALSE
+4:    P13       5000     6  FALSE
+5:    P13      10000     6  FALSE
+6:    P13      25000     6  FALSE
+   sample measured   same
+   <char>    <num> <lgcl>
+1: wtRep1     2541   TRUE
+2: wtRep2    17727  FALSE
+3: wtRep3    17788  FALSE
+4: koRep1     7766  FALSE
+5: koRep2    15391  FALSE
+6: koRep3    22968  FALSE
+                     stage fields     largest failures
+                    <char>  <int>       <num>    <int>
+1:       Juicer pixel rows      4 0.00000e+00        0
+2: earlier fractional sums      7 4.99176e-05        0
+All checked fields met the specified criteria. See verification/contacts/reader_logs.tsv
+	Command being timed: "Rscript verification/contacts/check_reader_logs.R"
+	User time (seconds): 6.85
+	System time (seconds): 1.14
+	Percent of CPU this job got: 160%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 331648
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 502146
+	Voluntary context switches: 389
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 300016
+	File system outputs: 65200
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 04:28:32 UTC 2026

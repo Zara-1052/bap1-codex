@@ -1,0 +1,52 @@
+Sun Dec 27 09:31:40 UTC 2026
+Rscript 29_polycomb/section_29a1_original_calls.R
+    chrom     start       end     Fold          FDR
+   <char>     <int>     <int>    <num>        <num>
+1:  chr10 109002634 109012724 3.758138 1.500992e-51
+2:  chr18  82910940  82914305 3.938448 4.858332e-51
+3:  chr15  42674951  42677207 4.196459 4.858332e-51
+4:  chr10 108760549 108765489 3.626011 3.125358e-45
+5:  chr18  82916380  82919150 5.296295 4.932528e-40
+6:  chr13  84749009  84763885 3.977226 1.086718e-38
+    source                        pop     n  gain  loss above0 below0
+    <char>                     <char> <int> <int> <int>  <int>  <int>
+ 1:  me3ac                        all 18138  1617    71  14329   3809
+ 2:  me3ac                  autosomes 17817  1599    70  14056   3761
+ 3:  me3ac         unmasked_autosomes 17747  1594    70  13993   3754
+ 4:  me3ac  clean_with_ub_gain_summit  4961  1252    19   4480    481
+ 5:  me3ac  clean_with_ub_loss_summit   535     2    11    365    170
+ 6:  me3ac clean_with_ub_other_summit  3588   178    29   2800    788
+ 7:   acac                        all 18287  1728  6160   7341  10946
+ 8:   acac                  autosomes 17956  1709  6086   7168  10788
+ 9:   acac         unmasked_autosomes 17886  1707  6063   7150  10736
+10: atacac                        all 18287   634  1376  10673   7614
+11: atacac                  autosomes 17956   619  1358  10436   7520
+12: atacac         unmasked_autosomes 17886   619  1355  10403   7483
+13:  dbme3                        all 17609  1373  1563   6509  11100
+14:  dbme3                  autosomes 17488  1371  1554   6479  11009
+15:  dbme3         unmasked_autosomes 17408  1359  1546   6439  10969
+         median          q10       q90
+          <num>        <num>     <num>
+ 1:  0.23557094 -0.130337717 0.9423095
+ 2:  0.23494359 -0.131638065 0.9431551
+ 3:  0.23471457 -0.131665957 0.9453566
+ 4:  0.47015278  0.007409578 1.8739308
+ 5:  0.12941211 -0.258462133 0.5105818
+ 6:  0.21753694 -0.141338298 0.6949680
+ 7: -0.07832430 -1.257815786 0.2932319
+ 8: -0.08088451 -1.260116952 0.2951009
+ 9: -0.08056848 -1.260699995 0.2955195
+10:  0.01913396 -0.228157717 0.1559796
+11:  0.01858088 -0.229175487 0.1553598
+12:  0.01866030 -0.229512151 0.1553598
+13: -0.06550358 -0.545641176 0.4522398
+14: -0.06504231 -0.546102511 0.4538630
+15: -0.06525627 -0.545957711 0.4516119
+   source   compare query   ref bed_start_plus exact overlap
+   <char>    <char> <int> <int>          <int> <int>   <int>
+1:  me3ac normal_ac 17817 18320             -1 17817   17817
+2:   acac normal_ac 17956 18320             -1 17956   17956
+3: atacac normal_ac 17956 18320             -1 17956   17956
+Saved the original reports and full-width tests in 29_polycomb/tables/legacy 
+Sun Dec 27 09:31:45 UTC 2026
+status=0

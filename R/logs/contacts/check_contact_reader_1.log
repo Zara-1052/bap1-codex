@@ -1,0 +1,115 @@
+Sun Dec 27 18:07:50 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_contact_reader.R
+22cc2911e69c63c78277768f501f2efa79a6cf4075a23442d6606877a06e6b45  verification/contacts/check_contact_reader.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Current reader 8151538817548a0c3687fd752da9b6caf2f4d7167a4cf28976f844739d617c1b 
+         rule  ends loops  chrX
+       <char> <int> <int> <int>
+1:     finest 29236 20208     0
+2: historical 30266 20871     0
+3:        lab 29227 20200     0
+4: mariner_vc 31015 21422   706
+Summary bin width 3589 bp. Next width 14356 bp.
+   width use_summary anchors stored_bp_over_width changed  max_abs
+   <int>      <lgcl>   <int>                <int>   <int>    <num>
+1:  5000       FALSE    8015                 8015       0  0.00000
+2: 10000        TRUE    7091                 7091    7091 19.63627
+3: 25000        TRUE    5848                 5848    5848  9.87459
+    chrom    start      end width use_summary native_mean summary_mean
+   <char>    <int>    <int> <int>      <lgcl>       <num>        <num>
+1:   chr1 73710000 73720000 10000        TRUE     32.0571     12.42083
+   summary_bp summary_area k27ac_bw
+        <num>        <num>    <num>
+1:   22659.35     281447.9 12.42083
+        edition  ends unassigned several matched  chrX
+         <char> <int>      <int>   <int>   <int> <int>
+1:      mariner 31015       2399    8145   28616   664
+2:      earlier 30266       2351    8006   27915     0
+3: earlier_wide 30266        447    9393   29819     0
+4:    later_lab 29227        432    7964   28795     0
+5:       finest 29236        434    7967   28802     0
+         rule  loop_id cluster anchor  chrom   start     end      logFC
+       <char>   <char>   <int>  <int> <char>   <int>   <int>      <num>
+1: mariner_vc loop_654     653      1   chrX 8205000 8210000 0.07213257
+         direction loop_number release_row peaks peak_row k27ac_db k27ac_fold
+            <char>       <int>       <int> <int>    <int>    <num>      <num>
+1: non_significant         654         654     1    24748 9.646424 0.01296561
+   k27ac_bw native_mean use_summary edition
+      <num>       <num>      <lgcl>  <char>
+1:  15.9103     15.9103       FALSE mariner
+Saved five paired measurements and native control signals in /data2/bap1-r/work/contacts/RtmppAnSnL/contact_reader_1b194820ba/30_loops/tables 
+           name summary_bp positions absent terminal nonzero
+         <char>      <int>     <int>  <int>    <int>   <int>
+1: adult_K27me3       8496     98501      0        0   95953
+                                            path
+                                          <char>
+1: /data2/rs_256/hic/ref_bigwigs/H3K27me3Ctrl.bw
+                                                             sha256
+                                                             <char>
+1: f19fce9c8c1c33af0920959200d1bd477c34e5b9b32df08eaa742c7800273e9a
+         name summary_bp positions absent terminal nonzero
+       <char>      <int>     <int>  <int>    <int>   <int>
+1: P13_K27me3       8088     98501      0        0   95963
+                                                 path
+                                               <char>
+1: /data2/rs_256/hic/ref_bigwigs/P12_H3K27me3_ctrl.bw
+                                                             sha256
+                                                             <char>
+1: ae78d9c8c74757014f01f8df32dc5898530e747ac05ec5ec9624cb32dbd8fba7
+           name summary_bp positions absent terminal nonzero
+         <char>      <int>     <int>  <int>    <int>   <int>
+1: adult_RING1B       8704     98520     81       19   95974
+                                                       path
+                                                     <char>
+1: /data2/rs_256/hic/ref_bigwigs/RING1B/RING1B_WT_merged.bw
+                                                             sha256
+                                                             <char>
+1: 5f8ddd1697ad739ee9c0355d42835f740b8b289eaacaf0bdaace659bdb8f5321
+Saved full-window contact scores and terminal-bin handling in /data2/bap1-r/work/contacts/RtmppAnSnL/contact_reader_1b194820ba/31_panels/tables/homer 
+All checked response files and position labels match byte for byte.
+	Command being timed: "Rscript verification/contacts/check_contact_reader.R"
+	User time (seconds): 26.07
+	System time (seconds): 2.00
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 919028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 926811
+	Voluntary context switches: 1881
+	Involuntary context switches: 122
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 206456
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 18:08:18 UTC 2026

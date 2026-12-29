@@ -1,0 +1,14 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_80.py", line 37, in expect
+    try:fn()
+        ^^^^
+  File "/data2/codex/research/R/verification/external/replay_80.py", line 98, in <lambda>
+    expect('missing_kept_bp',lambda:model['prepare'](initial.loc[initial.valid],'outside',[],[]),
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "regional_model.py", line 102, in prepare
+    t.ub_outside.notna()&(t.kept_bp>=12500)].copy()
+                          ^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'kept_bp'

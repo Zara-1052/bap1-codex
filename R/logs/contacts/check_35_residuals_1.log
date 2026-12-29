@@ -1,0 +1,117 @@
+Sun Dec 27 16:42:46 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export JOBLIB_MULTIPROCESSING=0; Rscript verification/contacts/check_35_residuals.R
+68f009bb49191937bab205537ffc8a5ac0e7dedd7f4916f635dff88e66463f53  verification/contacts/check_35_residuals.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+../investigations/contacts/code/axes.py 5bfc1f36d2e722bb54e30a33664943da7ca565aa2752cb917f767d814177cc9e lines 11 to 68 
+../investigations/contacts/code/age_models.py fef06b3706a13f75c4278cd856736dfa2fa0384f76a96abaf8cef4b081fe8950 lines 10 to 16 
+../investigations/contacts/code/rna_adjust.py 6116fd16490ee35bb21e5ced6c536977846a9745b251fb16172e95675f8f9571 lines 14 to 63 
+../investigations/contacts/code/rna_ablation.py 4f70be5182eb5f4bb67d927c89da2bbc785891310eeb6f125132e43d924c4e80 lines 8 to 39 
+../investigations/contacts/code/k36_context.py a7c305eeba47f28b0e18f350d28df8322fcf97bb57509371098875a19f881b4b lines 14 to 15 
+../investigations/contacts/code/partner_covariance.py 8d1eaec0cf5e8328f89cd889abafb7ac0b2a87f5eca179def0cfa3392b6011b9 lines 15 to 40 
+../investigations/contacts/code/partner_chromatin.py 72a1f3d63a113583986bd2b415e94ed0989fb94e91b5c5aef2c29d6aa3c8f6bf lines 12 to 32 
+../investigations/contacts/code/partner_choice.py 3269f2e933b4a30251f97d5072fa992b71d90bd5ee3700e2c3b390440c7a5f95 lines 14 to 40 
+35_partners/section_35f_histone_and_ch.R 2993576a58d80cd43027e6098e6e0036f9fecdbd178145cd7140b3cee529d7f8 
+CAC_emseq 87742 measured regions
+CAC_wgbs 86921 measured regions
+CC_emseq 87760 measured regions
+CC_wgbs 87649 measured regions
+CTC_emseq 87741 measured regions
+CTC_wgbs 86612 measured regions
+                                 stage fields      largest failures
+                                <char>  <int>        <num>    <int>
+ 1:                  DNA residual rows      3 0.000000e+00        0
+ 2:            chromatin residual rows      3 0.000000e+00        0
+ 3:           35e2 unadjusted/fraction      2 0.000000e+00        0
+ 4:              35e2 unadjusted/total      2 0.000000e+00        0
+ 5:                35e2 unadjusted/RNA      2 0.000000e+00        0
+ 6:      35e2 sex_interaction/fraction      2 0.000000e+00        0
+ 7:         35e2 sex_interaction/total      2 0.000000e+00        0
+ 8:          35e2 early_state/fraction      2 0.000000e+00        0
+ 9:             35e2 early_state/total      2 0.000000e+00        0
+10:                35e2 early/fraction      2 0.000000e+00        0
+11:                   35e2 early/total      2 0.000000e+00        0
+12:                  35e2 RNA/fraction      2 0.000000e+00        0
+13:                     35e2 RNA/total      2 0.000000e+00        0
+14:            35e2 chromatin/fraction      2 0.000000e+00        0
+15:               35e2 chromatin/total      2 0.000000e+00        0
+16: 35e2 chromatin_RNA_levels/fraction      2 0.000000e+00        0
+17:    35e2 chromatin_RNA_levels/total      2 0.000000e+00        0
+18:        35e2 chromatin_RNA/fraction      2 0.000000e+00        0
+19:           35e2 chromatin_RNA/total      2 0.000000e+00        0
+20:                  35e2 all/fraction      2 0.000000e+00        0
+21:                     35e2 all/total      2 0.000000e+00        0
+22:                  35f raw/CAC_emseq      2 0.000000e+00        0
+23:                   35f raw/CAC_wgbs      2 0.000000e+00        0
+24:                   35f raw/CC_emseq      2 0.000000e+00        0
+25:                    35f raw/CC_wgbs      2 0.000000e+00        0
+26:                  35f raw/CTC_emseq      2 0.000000e+00        0
+27:                   35f raw/CTC_wgbs      2 0.000000e+00        0
+28:                  35f raw/H2AK119ub      2 0.000000e+00        0
+29:                   35f raw/H3K36me2      2 0.000000e+00        0
+30:                   35f raw/H3K27me3      2 0.000000e+00        0
+31:                  35f RNA/CAC_emseq      2 1.607603e-13        0
+32:                   35f RNA/CAC_wgbs      2 7.283063e-14        0
+33:                   35f RNA/CC_emseq      2 4.644896e-14        0
+34:                    35f RNA/CC_wgbs      2 4.396483e-14        0
+35:                  35f RNA/CTC_emseq      2 1.773859e-13        0
+36:                   35f RNA/CTC_wgbs      2 2.043643e-13        0
+37:            35f chromatin/CAC_emseq      2 2.458922e-11        0
+38:             35f chromatin/CAC_wgbs      2 9.968915e-12        0
+39:             35f chromatin/CC_emseq      2 7.652101e-12        0
+40:              35f chromatin/CC_wgbs      2 8.021583e-12        0
+41:            35f chromatin/CTC_emseq      2 2.900591e-11        0
+42:             35f chromatin/CTC_wgbs      2 4.098410e-11        0
+43:             35f combined/CAC_emseq      2 2.480594e-11        0
+44:              35f combined/CAC_wgbs      2 1.007860e-11        0
+45:              35f combined/CC_emseq      2 7.746026e-12        0
+46:               35f combined/CC_wgbs      2 8.172352e-12        0
+47:             35f combined/CTC_emseq      2 2.949196e-11        0
+48:              35f combined/CTC_wgbs      2 4.185940e-11        0
+                                 stage fields      largest failures
+All checked fields met the specified criteria. See verification/contacts/35_residuals.tsv
+	Command being timed: "Rscript verification/contacts/check_35_residuals.R"
+	User time (seconds): 23.12
+	System time (seconds): 5.62
+	Percent of CPU this job got: 96%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3391972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1738120
+	Voluntary context switches: 4780
+	Involuntary context switches: 105
+	Swaps: 0
+	File system inputs: 1128040
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:43:16 UTC 2026

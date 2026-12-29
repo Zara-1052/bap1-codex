@@ -1,0 +1,78 @@
+Mon Dec 28 23:16:55 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 91_alignment/section_91k4_direct_comparisons.R
+99cda0f11154ac3048e156f39e07e845ab27ecee92da15b6d09faaebfcda9d6e  91_alignment/section_91k4_direct_comparisons.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                        test  rows shared_rows lab_called calls    up  down
+                      <char> <int>       <int>      <int> <int> <int> <int>
+1:          p12_sumFALSE_q15 39335       39334       2838  2044  1884   160
+2:            p12_sumTRUE_q0 39490       39337       2838  3093  2851   242
+3:           p12_sumTRUE_q15 39337       39337       2838  2838  2568   270
+4: ring1b_sumFALSE_q15_dedup 17175       17173       1850  1013   550   463
+5:       ring1b_sumFALSE_q15 17174       17174       1850  1788   781  1007
+6:  ring1b_sumTRUE_q15_dedup 17177       17175       1850  1310   637   673
+7:        ring1b_sumTRUE_q15 17175       17175       1850  1850   789  1061
+   shared_calls  lost added   jaccard sign_disagreements  spearman
+          <int> <int> <int>     <num>              <int>     <num>
+1:         2044   794     0 0.7202255                  0 0.9989011
+2:         2799    39   294 0.8936782                  0 0.9988715
+3:         2838     0     0 1.0000000                  0 1.0000000
+4:          947   903    66 0.4942589                  0 0.9448234
+5:         1773    77    15 0.9506702                  0 0.9995645
+6:         1154   696   156 0.5752742                  0 0.9451279
+7:         1850     0     0 1.0000000                  0 1.0000000
+    label       all       q15     pooled       mean      shift
+   <char>     <int>     <int>      <num>      <num>      <num>
+1:   ctrl 111412080 103791634 0.06839874 0.06920483 -0.0178472
+2:    mut 106098054 100071412 0.05680257 0.05728668 -0.0178472
+    pair     before       after      shift
+   <int>      <num>       <num>      <num>
+1:     1  0.1466438 -1.20276341 -1.3494072
+2:     2 -0.4071810 -0.68086257 -0.2736816
+3:     3 -1.1389212  0.01575263  1.1546738
+Saved native site memberships and normalization checks in 91_alignment/tables 
+	Command being timed: "Rscript 91_alignment/section_91k4_direct_comparisons.R"
+	User time (seconds): 3.59
+	System time (seconds): 0.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 145540
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 48724
+	Voluntary context switches: 25
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 79240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:16:59 UTC 2026

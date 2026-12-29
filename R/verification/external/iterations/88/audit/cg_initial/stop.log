@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_88_measurements.py", line 57, in <module>
+    run("logs/"+attempt+".py","cg")
+  File "/data2/codex/research/R/verification/external/replay_88_measurements.py", line 50, in run
+    exec(compile(body,str(path),"exec"),dict(__file__=str(model.BASE/"code"/path.name),__name__="__main__"))
+  File "/data2/codex/research/reviews/synthesis_maturation/logs/cg_initial.py", line 107, in <module>
+    if __name__=='__main__':generate()
+                            ^^^^^^^^^^
+  File "/data2/codex/research/reviews/synthesis_maturation/logs/cg_initial.py", line 51, in generate
+    np.testing.assert_array_equal(h['pos10'],pos)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1054, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 806, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+(shapes (1362577,), (1362579,) mismatch)
+ ACTUAL: array([  3000826,   3001006,   3001017, ..., 195371270, 195371362,
+       195371429], shape=(1362577,), dtype=int32)
+ DESIRED: array([  3000826,   3001006,   3001017, ..., 195371270, 195371362,
+       195371429], shape=(1362579,))

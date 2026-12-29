@@ -1,0 +1,116 @@
+Sun Dec 27 17:50:34 UTC 2026
+METH4_TABLES=verification/rna/iterations/65_context/connected/tables METH5_TABLES=verification/rna/iterations/65_panels/connected/tables METH5_FIGURES=verification/rna/iterations/65_panels/connected/figures Rscript 65_methylation_panels/section_65p08_state_denominators.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 7 × 7
+  chromatin_state    count_Hypermethylated count_Hypomethylated
+  <chr>                              <int>                <int>
+1 Active_Enhancer                       32                    3
+2 Active_Promoter                     4562                  344
+3 Bivalent_Promoter                     54                   59
+4 Poised_Enhancer                       23                   13
+5 Polycomb                               1                   14
+6 Repressed_Promoter                    97                 1621
+7 Unmarked                            2744                 1208
+  mean_mc_change_Hypermethylated mean_mc_change_Hypomethylated
+                           <dbl>                         <dbl>
+1                          3.55                          -1.91
+2                          3.59                          -2.18
+3                          3.30                          -3.00
+4                          4.21                          -3.99
+5                          0.736                         -1.84
+6                          2.19                          -2.22
+7                          3.26                          -2.34
+  median_mc_change_Hypermethylated median_mc_change_Hypomethylated
+                             <dbl>                           <dbl>
+1                            3.47                            -1.97
+2                            3.01                            -1.75
+3                            2.34                            -1.93
+4                            3.86                            -2.54
+5                            0.736                           -1.30
+6                            1.65                            -1.63
+7                            2.75                            -1.79
+                               unit mark    chromatin_state n_tested n_sig_up
+1 gene body (lab sections 10/22/30)  5mC    Active_Promoter     6388     4562
+2 gene body (lab sections 10/22/30)  5mC Repressed_Promoter     3244       97
+  n_sig_down n_not_sig pct_sig_up_of_tested pct_sig_down_of_tested
+1        344      1482            71.415153               5.385097
+2       1621      1526             2.990136              49.969174
+  pct_up_among_sig (lab metric) mean_diff_pp_all median_diff_pp_all
+1                      92.98818         2.540964          2.2210220
+2                       5.64610        -1.240042         -0.9271114
+  pct_positive_all median_ctrl_level_pct median_num_CpG median_width_bp
+1         86.83469              63.85734            278         31290.5
+2         17.13933              73.40981            253         25614.0
+                                                  unit mark    chromatin_state
+1 promoter, 1 kb upstream (state of promoter interval)  5mC    Active_Promoter
+2 promoter, 1 kb upstream (state of promoter interval)  5mC Repressed_Promoter
+  n_tested n_sig_up n_sig_down n_not_sig pct_sig_up_of_tested
+1     5471      474         84      4913            8.6638640
+2     2661       10        364      2287            0.3757986
+  pct_sig_down_of_tested pct_up_among_sig (lab metric) mean_diff_pp_all
+1               1.535368                     84.946237         1.217496
+2              13.679068                      2.673797        -2.480513
+  median_diff_pp_all pct_positive_all median_ctrl_level_pct median_num_CpG
+1          0.4464286         63.49845               10.7269             13
+2         -1.7876899         24.42691               39.2996             11
+  median_width_bp
+1            1000
+2            1000
+    region  chr    start      end num_contexts mean_coverage mean_mod_group1
+1  prom_mc chrX 10484157 10485157           13      18.34615       0.6146518
+2 prom_hmc chrX 10484157 10485157           13      18.34615       0.1859335
+  mean_mod_group2 mod_fold_change mod_difference test_statistic dmr_pvalue
+1       0.5969706       0.9712339    -0.01768115      0.7131629  0.3983958
+2       0.2206624       1.1867815     0.03472893      1.1750280  0.2783705
+  dmr_qvalue annotation   gene significant  CTCF H3K27ac H3K27me3 H3K4me1
+1  0.7430005   Promoter Tspan7       FALSE FALSE    TRUE    FALSE    TRUE
+2  0.7842429   Promoter Tspan7       FALSE FALSE    TRUE    FALSE    TRUE
+  H3K4me3 Bivalent distance_to_tss width_bp chromatin_state contains_tss
+1    TRUE    FALSE               0     1000 Active_Promoter        FALSE
+2    TRUE    FALSE               0     1000 Active_Promoter        FALSE
+  CTCF_bed H3K27ac_bed H3K27me3_bed H3K4me1_bed H3K4me3_bed Bivalent_bed
+1    FALSE       FALSE        FALSE        TRUE       FALSE        FALSE
+2    FALSE       FALSE        FALSE        TRUE       FALSE        FALSE
+  state_bed distance_bed duplicate
+1  Unmarked            0     FALSE
+2  Unmarked            0     FALSE
+[1]     1    44   115   232   503 51190
+# A tibble: 15 × 9
+   cpg_quintile chromatin_state    cpg_range     n pct_sig_up pct_sig_down
+   <chr>        <chr>              <chr>     <int>      <dbl>        <dbl>
+ 1 Q1           Active_Promoter    1-44        409      33.7          2.93
+ 2 Q1           Repressed_Promoter 1-44        384       2.34        27.9 
+ 3 Q1           Unmarked           1-44       3385       6.38         5.88
+ 4 Q2           Active_Promoter    45-115      958      60.5          4.07
+ 5 Q2           Repressed_Promoter 45-115      583       4.29        37.6 
+ 6 Q2           Unmarked           45-115     2552      24.1          9.05
+ 7 Q3           Active_Promoter    116-232    1394      70.7          3.30
+ 8 Q3           Repressed_Promoter 116-232     586       2.90        43.0 
+ 9 Q3           Unmarked           116-232    2159      33.4         10.2 
+10 Q4           Active_Promoter    233-503    1729      79.5          3.53
+11 Q4           Repressed_Promoter 233-503     650       1.85        49.4 
+12 Q4           Unmarked           233-502    1742      39.6         15.4 
+13 Q5           Active_Promoter    505-11469  1898      78.2          9.80
+14 Q5           Repressed_Promoter 504-11688  1041       3.27        69.4 
+15 Q5           Unmarked           504-51190  1149      43.9         25.2 
+   mean_diff_pp pct_positive median_ctrl_mC_pct
+          <dbl>        <dbl>              <dbl>
+ 1        2.41          75.8               27.6
+ 2       -2.22          26.6               49.4
+ 3       -0.129         46.0               76.1
+ 4        2.83          86.3               53.0
+ 5       -1.58          23.8               65.0
+ 6        0.684         54.7               72.6
+ 7        2.57          88.9               64.7
+ 8       -1.23          18.9               71.0
+ 9        0.811         60.0               73.6
+10        2.58          90.1               67.6
+11       -0.973         14.2               74.4
+12        0.813         60.3               75.1
+13        2.36          85.0               66.9
+14       -0.860         10.8               76.4
+15        0.685         54.7               75.1
+Saved the seven-state summaries and CpG groups in verification/rna/iterations/65_panels/connected/tables 
+Sun Dec 27 17:50:36 UTC 2026

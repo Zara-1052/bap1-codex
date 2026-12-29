@@ -1,0 +1,80 @@
+Tue Dec 29 02:40:37 UTC 2026
+Rscript 97_conference/section_97cf01_gene_directions.R
+f4ea43cc60f9a143112795cdac718b15811a1371789a03259cc52595249d8086  97_conference/section_97cf01_gene_directions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 1 × 12
+  mark  gene  chr       start       end difference points         q pass  height
+  <chr> <chr> <chr>     <int>     <int>      <dbl>  <dbl>     <dbl> <lgl>  <dbl>
+1 5mCG  Syt1  chr10 108497649 109010981      0.173   17.3 4.82e-306 TRUE     300
+# ℹ 2 more variables: direction <chr>, label <chr>
+   mark tested significant increased decreased mean_significant mean_increase
+1 5hmCG  20969       11484      1963      9521        -1.660414      1.392565
+2  5mCG  20969       10775      7513      3262         1.717249      3.453004
+  mean_decrease
+1     -2.289865
+2     -2.280519
+# A tibble: 4 × 3
+  same_interval both      n
+  <lgl>         <lgl> <int>
+1 FALSE         FALSE     5
+2 FALSE         TRUE      6
+3 TRUE          FALSE 12593
+4 TRUE          TRUE   8365
+# A tibble: 4 × 5
+  quadrant     n   pct      x      y
+  <chr>    <int> <dbl>  <dbl>  <dbl>
+1 Q1         411  4.91 -0.149 -0.127
+2 Q2        1255 15.0  -0.149  0.127
+3 Q3         116  1.39  0.149  0.127
+4 Q4        6589 78.7   0.149 -0.127
+# A tibble: 6 × 10
+  gene          pass_M pass_H points_M points_H same_interval mc_state hmc_state
+  <chr>         <lgl>  <lgl>     <dbl>    <dbl> <lgl>         <chr>    <chr>    
+1 1110012L19Rik FALSE  TRUE      2.33    -3.16  TRUE          Active_… Active_P…
+2 1190007I07Rik FALSE  TRUE      2.20    -2.73  TRUE          Unmarked Unmarked 
+3 1500009L16Rik FALSE  TRUE     -0.161    1.26  TRUE          Unmarked Unmarked 
+4 1600014C23Rik FALSE  TRUE     -7.08    -9.81  TRUE          Unmarked Unmarked 
+5 1700001P01Rik FALSE  TRUE     -0.612   -1.44  TRUE          Unmarked Unmarked 
+6 1700003H04Rik FALSE  TRUE     -0.789    0.755 TRUE          Unmarked Unmarked 
+# ℹ 2 more variables: historical_H <lgl>, own_H <lgl>
+# A tibble: 21 × 6
+   state              definition            measured increased decreased   pct
+   <chr>              <chr>                    <int>     <int>     <int> <dbl>
+ 1 Active_Enhancer    5mCG                        35        32         3 91.4 
+ 2 Active_Promoter    5mCG                      4906      4562       344 93.0 
+ 3 Bivalent_Promoter  5mCG                       113        54        59 47.8 
+ 4 Poised_Enhancer    5mCG                        36        23        13 63.9 
+ 5 Polycomb           5mCG                        15         1        14  6.67
+ 6 Repressed_Promoter 5mCG                      1718        97      1621  5.65
+ 7 Unmarked           5mCG                      3952      2744      1208 69.4 
+ 8 Active_Enhancer    5hmCG using 5mCG list       28         1        27  3.57
+ 9 Active_Promoter    5hmCG using 5mCG list     4467       140      4327  3.13
+10 Bivalent_Promoter  5hmCG using 5mCG list       85        29        56 34.1 
+# ℹ 11 more rows
+Saved the symbol-level comparisons and distribution data in 97_conference/tables 
+	Command being timed: "Rscript 97_conference/section_97cf01_gene_directions.R"
+	User time (seconds): 3.36
+	System time (seconds): 0.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.53
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 248596
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 73125
+	Voluntary context switches: 28
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:40:41 UTC 2026

@@ -1,0 +1,61 @@
+Tue Dec 29 05:05:03 UTC 2026
+Rscript 45_acquisition/historical/section_45u2_two_DNA_fields.R
+9ce544875b261ab36946862c45761a829a7fa3a7f8310b1f9651d7094c53daed  45_acquisition/historical/section_45u2_two_DNA_fields.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        DNA DNA.1
+1 -11.67875  6431
+2 -15.04822 23893
+3 -13.68386 12636
+4 -24.89356  1011
+5 -19.19505  2918
+6 -30.93074 13558
+Columns called DNA 2 for one proposed indicator
+  row chrom   center early late  group held_batch difference_pp
+1   2  chr4 13566243     1    1 R_gain          2     -11.67875
+2   2  chr4 13566243     1    2 R_gain          1     -14.49241
+3   2  chr4 13566243     2    1 R_gain          2     -11.67875
+4   2  chr4 13566243     2    2 R_gain          1     -14.49241
+  repeat_distance_bp down5 both_positive joint
+1               6431  TRUE          TRUE  TRUE
+2               6431  TRUE          TRUE  TRUE
+3               6431  TRUE          TRUE  TRUE
+4               6431  TRUE          TRUE  TRUE
+# A tibble: 8 × 7
+  group   early  late     n n_down5 n_both_positive n_joint
+  <chr>   <int> <int> <int>   <int>           <int>   <int>
+1 R_below     1     1   557     190             304     130
+2 R_below     1     2   534     206             297     140
+3 R_below     2     1   551     195             308     134
+4 R_below     2     2   533     202             303     141
+5 R_gain      1     1   144     105             116      85
+6 R_gain      1     2   143     106             112      83
+7 R_gain      2     1   145     104             114      83
+8 R_gain      2     2   144     109             110      85
+2751 summit appearances from 879 different panel rows
+Saved the two units and the joint decisions in 45_acquisition/historical 
+	Command being timed: "Rscript 45_acquisition/historical/section_45u2_two_DNA_fields.R"
+	User time (seconds): 2.65
+	System time (seconds): 0.24
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 399864
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 106104
+	Voluntary context switches: 35
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 2192
+	File system outputs: 144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 05:05:06 UTC 2026

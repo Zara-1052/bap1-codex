@@ -1,0 +1,44 @@
+Sun Dec 27 17:17:50 UTC 2026
+ Rscript 65_methylation_panels/section_65p01_pair_intervals.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom    start      end     gene   mc_ctrl    mc_mut    mc_diff          mc_q
+1 chr18 38676717 39110533 Arhgap26 0.6325029 0.7171460 0.08464309 4.815106e-306
+2 chr18 38993144 39376283 Arhgap26 0.5738152 0.7081139 0.13429874 4.815106e-306
+   hmc_ctrl   hmc_mut    hmc_diff         hmc_q cg_coordination cg_reverse
+1 0.2097158 0.1726140 -0.03710180 1.891447e-303            TRUE      FALSE
+2 0.2568252 0.1902854 -0.06653974 7.076746e-306            TRUE      FALSE
+  symbol_is_unique
+1            FALSE
+2            FALSE
+                cg_coordination
+symbol_is_unique FALSE  TRUE
+           FALSE    25    17
+           TRUE  14369  6580
+# A tibble: 20 × 4
+   gene          same_interval called_both coordinated
+   <chr>         <lgl>         <lgl>       <lgl>      
+ 1 4933434E20Rik FALSE         TRUE        TRUE       
+ 2 Aldoa         TRUE          TRUE        TRUE       
+ 3 Arhgap26      FALSE         TRUE        TRUE       
+ 4 Atp5o         TRUE          TRUE        TRUE       
+ 5 Ddit3         FALSE         TRUE        TRUE       
+ 6 Dpep2         TRUE          TRUE        FALSE      
+ 7 Fam220a       TRUE          TRUE        TRUE       
+ 8 Gcat          FALSE         FALSE       FALSE      
+ 9 Gm28040       FALSE         FALSE       FALSE      
+10 Jakmip1       TRUE          TRUE        FALSE      
+11 Lim2          TRUE          FALSE       FALSE      
+12 Ndor1         FALSE         TRUE        TRUE       
+13 Nnt           FALSE         FALSE       FALSE      
+14 Pakap         FALSE         TRUE        FALSE      
+15 Pcdha11       FALSE         FALSE       FALSE      
+16 Ptp4a1        TRUE          FALSE       FALSE      
+17 Septin2       TRUE          TRUE        TRUE       
+18 St6galnac2    TRUE          FALSE       FALSE      
+19 Tmigd3        FALSE         FALSE       FALSE      
+20 Zfp91         FALSE         TRUE        TRUE       
+11 cross-locus pairs among 20 ambiguous names
+Saved 20991 interval calls and 20949 unique gene symbols in 65_methylation_panels/tables 
+Sun Dec 27 17:17:53 UTC 2026

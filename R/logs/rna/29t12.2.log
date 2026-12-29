@@ -1,0 +1,38 @@
+Sun Dec 27 15:39:43 UTC 2026
+ Rscript 29_takei/section_29t12_marker_associations.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+   missing_rna missing_pc
+         <int>      <int>
+1:         432        359
+     bin_id clean_tiles Granule_H3K27ac      ac_c      me3_c     rna_c
+     <char>       <int>           <num>     <num>      <num>     <num>
+1: chr1-g15         188       -0.445660 0.1400688 0.09376238 -1.314442
+2: chr1-g16         200       -0.469570 0.7368039 0.18132714  3.594595
+3: chr1-g17         200       -0.473270 0.8875847 0.15102470  4.112134
+4: chr1-g18         200       -0.492200 0.6952286 0.31944470  1.005867
+5: chr1-g19         200       -0.511205 0.1723088 0.23722178 -2.345180
+Granule H3K27ac versus control acetylation, Spearman rho 0.7133018 across 10873 regions
+                 source target          rho         low        high
+                 <char> <char>        <num>       <num>       <num>
+1:     Granule_H3K27me2  me3_d  0.005693223 -0.04088259  0.05226904
+2:     Granule_H3K27me2    P21 -0.127405286 -0.22698024 -0.02783033
+3:     Granule_H3K27me2  rna_c  0.301397677  0.22153376  0.38126160
+4:     Granule_H3K27me3  me3_d -0.105085995 -0.15793171 -0.05224028
+5:     Granule_H3K27me3    P21 -0.015227971 -0.09936084  0.06890490
+6:     Granule_H3K27me3  rna_c  0.293563144  0.21833535  0.36879093
+7: Granule_RNAPIISer5-P  me3_d  0.108279566  0.05775377  0.15880536
+8: Granule_RNAPIISer5-P    P21 -0.430637222 -0.47048699 -0.39078746
+9: Granule_RNAPIISer5-P  rna_c  0.577114748  0.54897199  0.60525750
+                 source target          rho          low         high
+                 <char> <char>        <num>        <num>        <num>
+1:     Granule_H3K27me2  me3_d -0.006306284 -0.051983080  0.039370512
+2:     Granule_H3K27me2    P21  0.168160894  0.070431870  0.265889918
+3:     Granule_H3K27me2  rna_c -0.082165354 -0.160168514 -0.004162194
+4:     Granule_H3K27me3  me3_d -0.124829304 -0.179487671 -0.070170937
+5:     Granule_H3K27me3    P21  0.085481234  0.002677975  0.168284492
+6:     Granule_H3K27me3  rna_c  0.193001806  0.115380088  0.270623523
+7: Granule_RNAPIISer5-P  me3_d  0.095169946  0.047208016  0.143131876
+8: Granule_RNAPIISer5-P    P21 -0.424575429 -0.464806058 -0.384344799
+9: Granule_RNAPIISer5-P  rna_c  0.569870304  0.541161805  0.598578803
+Saved 5198 associations and within-profile correlations in 29_takei/tables/transfer 
+Sun Dec 27 15:39:58 UTC 2026

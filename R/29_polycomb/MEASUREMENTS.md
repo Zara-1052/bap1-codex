@@ -1,0 +1,62 @@
+# Repeated measurements at the same summit
+
+> [Mac reading edition](../MAC.md) · [View this page in the book](../index.html#read/29_polycomb/MEASUREMENTS.md) · Run code on EC2. Laptop instructions assume the complete dataset.
+
+## What was present before testing the prediction?
+
+Begin with [29a1–8](README.md). Adult peaks have a full span and, when available, a summit. [29b1](section_29b1_landmark_annotations.R) starts each assay's row numbering at zero and attaches the assay name. Its `landmark` is unique across peak assays and genes. It therefore survives the loss of summits with invalid coordinates. Genes use their first transcribed base. A point overlap places a summit inside a reference peak. Eligibility further requires a clean full interval and clean 4,001 bp surroundings. See [missing observations by assay](tables/landmarks/anchor_summary.tsv).
+
+- [03a and 03b](../03_regions/README.md) supply the coordinates, individual measurements and common CpG sets. Check [the four-gene and peak panels](../index.html#dir/29_polycomb/tables/landmarks) and [the 25 kb RNA measurements](../34_regional/section_34c_rna_neighbors.R). [41c](../41_development/section_41c_detect_peaks.R) counts developmental overlaps at verified mapped sites.
+- [29b2](section_29b2_local_signals.R) summarizes four window definitions in peak panels and two for genes. Inspect [the definitions](landmark_signals.R). A `_c` field is a control mean of log2(1 + signal), `_m` is the mutant mean and `_d` subtracts the first from the second. The `_lc`, `_lm` and `_ld` fields use the original linear heights. Two splits use libraries 1–2 and 3–4. The `e_` prefix distinguishes earlier measurements. Check the exact marker age in the key. `e_zac` uses the early H2A.Z series. `e_me3` uses P12 H3K27me3.
+- For DNA, each locus requires the same CpGs in all 16 pools. Each of the four samples per age and genotype contributes equally. The hydroxymethylated share is the mean 5hmCG fraction divided by the sum of the mean 5mCG and 5hmCG fractions. No CpG yields no measurement. See [the denominators](tables/landmarks/window_summary.tsv).
+- [29b3](section_29b3_flanking_signals.R) combines left and right flanks on the [1 kb tile grid](../03_regions/tables/tile_summary.tsv). For the principal 11–50 kb comparison, both sides need at least 28 of 40 usable tiles. Tile indices refer to tile centres, so physical distances from the summit can differ by up to 999 bp. Tiles with zero common CpGs still count toward the chromatin means. [All nine support summaries](tables/rings/ring_n.tsv) and [the five direct sums per chromosome and distance](tables/rings/direct_probes.tsv) are available.
+
+```r
+library(data.table)
+source("29_polycomb/landmark_tables.R")
+local <- landmark_set(use="all")
+local[landmark=="ub_0",.(chrom,center,start,end,epi_ac,epi_me3,me3_c,me3_m,me3_d)]
+far <- flank_table(use="all",fields=c("left_tiles","right_tiles","me3_d"))
+far[landmark=="ub_0"]
+```
+
+[Saved console output · example 1](../verification/core/reading/walk_bf3jrf6f/09_29_polycomb_MEASUREMENTS.log)
+
+The `start` and `end` columns returned by `landmark_set` are those of the full input feature. For the actual centered measurement interval use [the local window object · EC2 preview](../index.html#file/29_polycomb/tables/landmarks/ub_local.rds). [29b1](../logs/chromatin/check_29b1.2.log) matches all 156,567 point records. [29b2](../logs/chromatin/check_29b2.1.log) recovers 584,786 windows exactly and [29b3](../logs/chromatin/check_29b3.1.log) recovers all 242,839,998 entries in the stored flanking panels.
+
+## Which signals suggested a comparison?
+
+[29b6](section_29b6_response_screen.R) uses the 14 training chromosomes only. The separate five chromosomes are chr3, chr7, chr11, chr15 and chr19. Of [4,100 H2AK119ub gains at control H3K27ac peaks](tables/screen/screen_members.tsv), 3,906 have positive adult H3K27me3 changes within ±2 kb and 3,510 are positive on both halves. Only 44 of 4,092 sites outside an adult control H3K27me3 peak have a mutant peak. A positive signal change is a different event from acquiring a called peak.
+
+[29b7](section_29b7_local_associations.R) retains 3,962 training gains with adequate flanks. The [exploratory ordering](tables/screen/leaders.tsv) identified low H3K27me1 on a single mutant proxy track (Spearman −0.557) and high P12 H3K27me3 response (+0.413). These hypotheses arose after [6,968 overlapping comparisons](tables/screen/screen_associations.tsv). [29b8](section_29b8_distance_scan.R) finds an adult H3K27me3 rank correlation of 0.716 with 3–5 kb flanks and 0.187 with 501–1,000 kb flanks. Inspect [the full matrix](tables/screen/screen_distance.tsv) and [the changing support · EC2 preview](../index.html#file/29_polycomb/tables/screen/distance_support.tsv.gz). [Membership checks](../logs/chromatin/check_29b6.1.log) and [correlations and site traces](../logs/chromatin/check_29b78.1.log) cover the exploratory scope.
+
+## How sensitive is the early antibody signal?
+
+The identities of two early libraries remain uncertain. [29b4](section_29b4_antibody_windows.R) follows [02d](../02_chromatin_signals/section_02d_early_Z_identity.R) and [24zc](../24_offsets/README.md), recalculating heights before any averaging. [29b5](section_29b5_early_sensitivity.R) exchanges the two labels or removes both tracks, at fixed heights and after repeating percentile normalization. Verify a particular site with `landmark_set(version="exclude_rescaled")`. See [the measured changes](tables/identity/summary_differences.tsv) and [independent direct means](../logs/chromatin/check_29b45.1.log).
+
+Among the 3,962 sites, the [unadjusted association](tables/screen/early_associations.tsv) of early H2A.Zac change with adult H3K27me3 change is **sensitive to which label is used**. Its recorded rank correlation is −0.148. Exchange gives +0.016 and exclusion +0.073. After recalibration these become +0.050 and +0.073. The analogous H2A.Zub correlations remain positive. These variants leave adult inputs and early H3K27me3 intact.
+
+## Does the association predict other chromosomes?
+
+- [29d1](section_29d1_prediction_cohort.R) preserves 16,381 gains, with a separate test of eligibility for the matched analyses. [29d2](section_29d2_predictors.R) uses 3,915 complete training sites and 848 held-out sites. Review [the site IDs and folds](tables/prediction/folds.tsv) and [missing predictors](tables/prediction/excluded_predictors.tsv). Adult H3K27me3 is always reserved as the outcome. The sample groups are unchanged, so this test addresses genomic transfer within a study.
+- [29d3](section_29d3_nonlinear_predictions.R) uses the [tree feature lists](tables/prediction/tree_variables.tsv) and four groups of training chromosomes. [29d4](section_29d4_ridge_predictions.R) omits one training chromosome at a time for the [ridge models](tables/prediction/ridge_variables.tsv), with a penalty of 0.03 times the training size. The [fit and scoring functions](chromosome_prediction.R) exclude every tested chromosome. Both methods finally predict the five reserved chromosomes.
+- [The first ridge export](../../investigations/polycomb/results/screen_first) tried to remove `k27me1_m` from a model lacking that direct predictor. One attempted omission repeated the complete fit. Another removed nine other variables. Both are [preserved separately](tables/prediction/historical_changes.tsv). The [corrected definition](tables/prediction/omitted_comparisons.tsv) drops ten unreliable comparisons and leaves the common scores unchanged.
+- For the main adult response, the [held-out ridge Q²](tables/prediction/ridge/recorded/holdout_scores.tsv) rises from 0.159 with H2AK119ub only to 0.313 with acetylation and 0.655 with the full measured panel. [The corresponding full tree model](tables/prediction/tree/recorded/holdout_scores.tsv) gives 0.700. In [29d5](section_29d5_prediction_changes.R) the full ridge Q² spans 0.655–0.656 and the tree score spans 0.693–0.700 across the five early assignment and scaling choices. The latter changes at most four predicted signs in 848 sites. [All alternatives · EC2 preview](../index.html#file/29_polycomb/tables/prediction/identity_predictions.tsv.gz)
+
+[Exact case sets and model columns](../logs/chromatin/check_29d12.1.log), [the original and corrected forecasts](../logs/chromatin/check_29d34.1.log) and [the sensitivity comparisons](../logs/chromatin/check_29d5.1.log) were tested separately. Recalculation of the original binary32 target sums recovers the last digits of the chromosome reports. The R tables use double precision.
+
+## How do matched sites differ?
+
+[29e1](section_29e1_response_matching.R) selects extreme quarters of the H3K27me3 response. Inspect [the example design · EC2 preview](../index.html#file/29_polycomb/tables/matching/training_example.rds), [the covariates and interactions](site_matching.R), [overlap weights](overlap_weights.R), and [attained balance](tables/matching/branch_training_balance.tsv). [29e2](section_29e2_matched_differences.R) compares the upper and lower groups, resampling chromosomes 2,000 times with the fitted weights fixed. A weighted H3K36me2 difference of −0.172 and P12 H3K27me3 difference of +0.324 occur after location adjustment in the [training comparison](tables/matching/branch_training_effects.tsv). Supplementary features can have fewer usable sites. [Verification](../logs/chromatin/check_29e12.2.log)
+
+[29e3](section_29e3_candidate_matching.R) reverses the question. It selects extreme quarters of each candidate feature, adjusts as specified for that candidate and asks whether adult H3K27me3 differs. [29e4](section_29e4_candidate_outcomes.R) computes [weighted raw signals in each library](tables/matching/forecast_all_main_samples.tsv), then the change in log2 upper/lower ratio across four pairs. The [location-adjusted comparison](tables/matching/forecast_all_main_ratios.tsv) in the 4,752-site panel is +0.658 for P12 H3K27me3, −1.052 for H3K36me2 change and +0.236 for RING1B change. The paired intervals use four library pairs. The [separate genomic intervals](tables/matching/forecast_all_main_effects.tsv) use 1,200 chromosome draws. [Verification](../logs/chromatin/check_29e34.3.log)
+
+[29e5](section_29e5_overlap_failures.R) recovers the two [interrupted comparisons](tables/matching/overlap_failures.tsv). On the original numerical routine, 24 fits encountered separation and one failed covariate balance. The native solver sometimes reported nonconvergence. Both rejected exactly the same comparisons. [29e6](section_29e6_quartile_precision.R) isolates a [single change](tables/matching/quartile_changes.tsv) in lower-quartile membership at `ub_3009` when a binary32 H3K27me1 difference is compared to a double threshold. Thirty ratios move by at most 0.00155, with no direction or interval conclusion changes. [Checks](../logs/chromatin/check_29e56.1.log)
+
+## Run from the project root
+
+Use the `Rscript` commands in the script headers. Run 29b1–3 on EC2 after the inputs above. Generate 29b4 with `BAP1_BINS` pointing to the completed 02b files, then 29b5. Run 29b6–8, 29d1–5 and 29e1–4 in that order. The larger aggregation stages accept `BAP1_WORKERS`. Three workers were used for 29b3 and 29b5. The [R tables](../index.html#dir/29_polycomb/tables) and helpers let a local reader start at 29b6. The archived data decoders, boosted tree estimator, precise binary64 logarithms and resampling stream use the installed astra interpreter via reticulate. R constructs all eligibility rules, model matrices, response definitions, folds, weights, intervals and scores.
+
+29e5 is a historical diagnostic. For 29e6 first rerun 29e3 and 29e4 with `BAP1_QUARTILE_SCALE=double`. Two other optional calls have no archived estimates. Repeat 29d3 and 29d4 with `BAP1_GAIN_POPULATION` set to `ub_any` or `ub_in_ac_loss`. The [separate outputs](../index.html#dir/29_polycomb/tables/prediction/additional) have [internal checks](../logs/chromatin/check_29d_additional.1.log). Repeat 29e3 and 29e4 with `BAP1_POLYCOMB_SUBGROUP` set to `distal`, `promoter`, `aclost` or `external`. These [additional subsets](../index.html#dir/29_polycomb/tables/matching/additional) retain their own [failed comparisons](../verification/chromatin/fields/29e_extra.tsv).
+
+The [source-version comparison](../29_protocol/README.md) recovers all four original ridge exports and the four revised files in separate replays. [29pr09b](../29_protocol/section_29pr09b_versioned_outputs.R) identifies the two retired predictor-removal labels.

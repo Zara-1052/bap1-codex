@@ -1,0 +1,133 @@
+Mon Dec 28 22:50:42 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92h4_track_residuals.R
+b2822329fcba94cfa6d47d782d4e7873102513d9c6bead48d5dbc2463f5f74f4  92_provenance/section_92h4_track_residuals.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+2026-12-28 22:50:43 me3 8 tracks and 8 public libraries
+249380 of 1525832 windows pass
+   plotted                       public     resid_r     raw_r
+    <char>                       <char>       <num>     <num>
+1:   ctrl1 H3K27me3LateCtrl2|2024-07-25  0.90659362 0.9784629
+2:   ctrl1  H3K27me3LateMut1|2024-01-03  0.13436602 0.6941517
+3:   ctrl1  H3K27me3LateMut2|2024-07-25  0.11297799 0.7418264
+4:   ctrl1  H3K27me3LateMut3|2025-04-01 -0.03610464 0.7605890
+5:   ctrl1  H3K27me3LateMut4|2025-04-01 -0.24305213 0.7149962
+6:   ctrl1 H3K27me3LateCtrl1|2024-01-03 -0.24651868 0.8432080
+7:   ctrl1 H3K27me3LateCtrl3|2025-04-01 -0.26972268 0.9030689
+8:   ctrl1 H3K27me3LateCtrl4|2025-04-01 -0.43925314 0.8430542
+2026-12-28 22:50:55 ac 10 tracks and 10 public libraries
+246180 of 1525832 windows pass
+2026-12-28 22:51:06 ub 12 tracks and 12 public libraries
+731871 of 1525832 windows pass
+                 file            library       date   resid_r  runner_up
+               <char>             <char>     <char>     <num>      <num>
+ 1:   H3K27acCtrl1.bw   H3K27acLateCtrl1 2024-01-03 0.9447145 0.20068772
+ 2:   H3K27acCtrl2.bw   H3K27acLateCtrl2 2024-08-12 0.8720779 0.11186886
+ 3:   H3K27acCtrl3.bw   H3K27acLateCtrl3 2024-08-12 0.9378631 0.17128430
+ 4:   H3K27acCtrl4.bw   H3K27acLateCtrl4 2025-04-01 0.9523813 0.21429867
+ 5:   H3K27acCtrl5.bw   H3K27acLateCtrl5 2025-04-01 0.9524142 0.22357277
+ 6:    H3K27acMut1.bw    H3K27acLateMut1 2024-01-03 0.9566350 0.21067040
+ 7:    H3K27acMut2.bw    H3K27acLateMut2 2024-08-12 0.9214420 0.16961964
+ 8:    H3K27acMut3.bw    H3K27acLateMut3 2024-08-12 0.9257102 0.18010297
+ 9:    H3K27acMut4.bw    H3K27acLateMut4 2025-04-01 0.9542120 0.22754830
+10:    H3K27acMut5.bw    H3K27acLateMut5 2025-04-01 0.9485908 0.17400521
+11:  H3K27me3ctrl1.bw  H3K27me3LateCtrl2 2024-07-25 0.9065936 0.13436602
+12:  H3K27me3ctrl2.bw  H3K27me3LateCtrl1 2024-01-03 0.9368505 0.28004125
+13:  H3K27me3ctrl3.bw  H3K27me3LateCtrl3 2025-04-01 0.9316638 0.17651967
+14:  H3K27me3ctrl4.bw  H3K27me3LateCtrl4 2025-04-01 0.9577144 0.34102196
+15:   H3K27me3mut1.bw   H3K27me3LateMut2 2024-07-25 0.7870044 0.15387291
+16:   H3K27me3mut2.bw   H3K27me3LateMut1 2024-01-03 0.9351887 0.27225226
+17:   H3K27me3mut3.bw   H3K27me3LateMut3 2025-04-01 0.9198287 0.12526503
+18:   H3K27me3mut4.bw   H3K27me3LateMut4 2025-04-01 0.9400117 0.34808406
+19: H2AK119ubCtrl1.bw H2AK119ubLateCtrl1 2023-09-27 0.9408790 0.14905671
+20: H2AK119ubCtrl2.bw H2AK119ubLateCtrl2 2024-01-03 0.9524952 0.34761788
+21: H2AK119ubCtrl3.bw H2AK119ubLateCtrl3 2024-07-25 0.8996955 0.08733767
+22: H2AK119ubCtrl4.bw H2AK119ubLateCtrl4 2024-07-25 0.9066805 0.08926413
+23: H2AK119ubCtrl5.bw H2AK119ubLateCtrl5 2025-05-14 0.9296022 0.09327402
+24: H2AK119ubCtrl6.bw H2AK119ubLateCtrl6 2025-05-14 0.9388237 0.08698892
+25:  H2AK119ubMut1.bw  H2AK119ubLateMut1 2023-09-27 0.9515750 0.25257289
+26:  H2AK119ubMut2.bw  H2AK119ubLateMut2 2024-01-03 0.9508595 0.33511004
+27:  H2AK119ubMut3.bw  H2AK119ubLateMut3 2024-07-25 0.9229694 0.09104472
+28:  H2AK119ubMut4.bw  H2AK119ubLateMut4 2024-07-25 0.9135073 0.08703958
+29:  H2AK119ubMut5.bw  H2AK119ubLateMut5 2025-05-14 0.9358460 0.09201591
+30:  H2AK119ubMut6.bw  H2AK119ubLateMut6 2025-05-14 0.9385304 0.07420848
+                 file            library       date   resid_r  runner_up
+    matches_assumption
+                <lgcl>
+ 1:               TRUE
+ 2:               TRUE
+ 3:               TRUE
+ 4:               TRUE
+ 5:               TRUE
+ 6:               TRUE
+ 7:               TRUE
+ 8:               TRUE
+ 9:               TRUE
+10:               TRUE
+11:              FALSE
+12:              FALSE
+13:               TRUE
+14:               TRUE
+15:              FALSE
+16:              FALSE
+17:               TRUE
+18:               TRUE
+19:               TRUE
+20:               TRUE
+21:               TRUE
+22:               TRUE
+23:               TRUE
+24:               TRUE
+25:               TRUE
+26:               TRUE
+27:               TRUE
+28:               TRUE
+29:               TRUE
+30:               TRUE
+    matches_assumption
+Saved all 1 kb identities under 92_provenance/tables/identity 
+	Command being timed: "Rscript 92_provenance/section_92h4_track_residuals.R"
+	User time (seconds): 37.16
+	System time (seconds): 3.17
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:40.20
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1013420
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1170297
+	Voluntary context switches: 1998
+	Involuntary context switches: 110
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:51:23 UTC 2026

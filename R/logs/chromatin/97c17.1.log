@@ -1,0 +1,44 @@
+Tue Dec 29 03:05:32 UTC 2026
+Rscript 97_chromatin_discussion/section_97c17_call_units.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+      8    1767    2382    2846    3320   44132 
+  seqnames    start      end width      Fold          FDR called
+1     chr4  9516313  9519573  3261 1.8036998 5.456913e-18   TRUE
+2     chr7 92455999 92458232  2234 1.1948319 1.881751e-10   TRUE
+3    chr17 42285385 42287207  1823 1.4061378 2.881887e-09   TRUE
+4    chr13 91368558 91375956  7399 0.8130224 1.400772e-08   TRUE
+5    chr15 52414237 52417034  2798 1.0128979 1.547018e-08   TRUE
+6    chr10 46345959 46348183  2225 1.0105944 1.547018e-08   TRUE
+       
+           -1     1
+  FALSE 14265 23026
+  TRUE    160  1884
+              new_state
+original_state absent  down no call    up
+       absent       0     0       1     0
+       down         0   160     110     0
+       no call      3     0   36496     0
+       up           0     0     684  1884
+  seqnames     start       end width Fold_original FDR_original called_original
+1    chr11 119778058 119779874  1817    -0.0954009    0.6771810           FALSE
+2     chr1  25332000  25332011    12    -0.0373129    0.7864123           FALSE
+3     chr4  20832000  20832007     8     0.0120732    0.8552712           FALSE
+  Fold_new FDR_new called_new   comparison original_state new_state
+1       NA      NA         NA P12_fragment        no call    absent
+2       NA      NA         NA P12_fragment        no call    absent
+3       NA      NA         NA P12_fragment        no call    absent
+       comparison before_rows new_rows original_401 new_401 before after   up
+1    P12_fragment       39337    39335            0       0   2838  2044 1884
+2     RING1B_both       17175    17175            0       0   1850  1013  550
+3    RING1B_dedup       17175    17177            0       0   1850  1310  637
+4 RING1B_fragment       17175    17174            0       0   1850  1788  781
+  down lost gained opposite percent_fewer
+1  160  794      0        0     27.977449
+2  463  903     66        0     45.243243
+3  673  696    156        0     29.189189
+4 1007   77     15        0      3.351351
+Saved full-width calls and changes in 97_chromatin_discussion/tables 
+Tue Dec 29 03:05:36 UTC 2026
+status=0

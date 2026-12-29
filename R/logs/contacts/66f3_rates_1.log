@@ -1,0 +1,114 @@
+Sat Dec 26 16:02:19 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66f3_window_rates.R
+d99aa642020403d5f96b64d8c07a6e6f8682adc20194a5905457f726c2e2457a  66_noncg/section_66f3_window_rates.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   feature subset  group   zone context n_interval          sample n_site
+    <char> <char> <char> <char>  <char>      <int>          <char>  <num>
+1:  K119ub    all     up   core     CAC      16413 emseq_ctrl_3139 467919
+2:  K119ub    all     up   core     CAC      16413 emseq_ctrl_3200 452819
+3:  K119ub    all     up   core     CAC      16413  emseq_mut_3201 440035
+4:  K119ub    all     up   core     CAC      16413  emseq_mut_3391 378538
+5:  K119ub    all     up   core     CAC      16413  wgbs_ctrl_3139 314333
+6:  K119ub    all     up   core     CAC      16413  wgbs_ctrl_3200 236396
+7:  K119ub    all     up   core     CAC      16413   wgbs_mut_3201  81573
+8:  K119ub    all     up   core     CAC      16413   wgbs_mut_3391 316850
+   sum_frac      pct
+      <num>    <num>
+1: 51965.95 11.10576
+2: 48851.93 10.78840
+3: 64014.32 14.54755
+4: 54039.72 14.27590
+5: 43461.75 13.82666
+6: 26553.93 11.23282
+7: 13229.00 16.21738
+8: 45780.38 14.44860
+adjacent1 171 group definitions
+near1to5 171 group definitions
+local5to20 171 group definitions
+mid20to50 171 group definitions
+far50to100 171 group definitions
+center1 171 group definitions
+summit1 75 group definitions
+         zone records no_data
+       <char>   <int>   <int>
+1:       core   18064       0
+2: core_left1    1248       0
+3:  adjacent1    5472       0
+4:   near1to5    5472       0
+5: local5to20    5472       0
+6:  mid20to50    5472       0
+7: far50to100    5472       0
+8:    center1    5472       0
+9:    summit1    2400       0
+Key: <feature, subset, group, zone, context, n_interval>
+   feature subset     group      zone context n_interval emseq_ctrl_3139
+    <char> <char>    <char>    <char>  <char>      <int>           <num>
+1:  K119ub    all      down adjacent1     CAC       5003       10.401598
+2:  K119ub    all      down      core     CAC       5003        7.665295
+3:  K119ub    all invariant adjacent1     CAC      19232       13.426174
+4:  K119ub    all invariant      core     CAC      19232       10.197961
+5:  K119ub    all        up adjacent1     CAC      16413       13.780026
+6:  K119ub    all        up      core     CAC      16413       11.105758
+   emseq_ctrl_3200 emseq_mut_3201 emseq_mut_3391 wgbs_ctrl_3139 wgbs_ctrl_3200
+             <num>          <num>          <num>          <num>          <num>
+1:       10.197444       8.144279       7.949073      10.707232      10.373377
+2:        7.476399       6.014221       5.732254       8.019778       7.545573
+3:       13.203711      12.432312      12.040770      13.726461      13.059450
+4:        9.992332       9.183227       8.813719      12.165155      10.406943
+5:       13.329274      18.155458      17.629045      14.152851      13.080908
+6:       10.788402      14.547551      14.275903      13.826658      11.232818
+   wgbs_mut_3201 wgbs_mut_3391 emseq_delta wgbs_delta
+           <num>         <num>       <num>      <num>
+1:      8.202987      7.608117   -2.252845  -2.634752
+2:      6.014577      5.681227   -1.697610  -1.934773
+3:     12.836825     11.470161   -1.078401  -1.239462
+4:     10.137124      9.103400   -1.096673  -1.665787
+5:     18.631761     17.004620    4.337602   4.201311
+6:     16.217376     14.448598    3.464647   2.803249
+Saved all group measurements, paired changes and left-edge sensitivity in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66f3_window_rates.R"
+	User time (seconds): 68.22
+	System time (seconds): 6.87
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2311788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3200073
+	Voluntary context switches: 2063
+	Involuntary context switches: 178
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:03:34 UTC 2026

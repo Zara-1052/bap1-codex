@@ -1,0 +1,134 @@
+Sun Dec 27 15:23:08 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=3;  Rscript 29_contacts/section_29n06_held_chromosomes.R
+6403320be5881f998c5d5a15ae6e5f11d415a7627a530e10cd92f341745c3b98  29_contacts/section_29n06_held_chromosomes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+In `[.data.table`(x, , ..required_lags) :
+  Both 'required_lags' and '..required_lags' exist in calling scope. Please remove the '..required_lags' variable in calling scope for clarity.
+   included     N
+     <lgcl> <int>
+1:     TRUE  3072
+2:    FALSE   156
+   landmark  chrom    outcome    linear preferred
+     <char> <char>      <num>     <num>     <num>
+1:     ub_0   chr6 1.96187329 1.4162491 1.4055865
+2:     ub_1   chr1 0.67602372 0.7252014 0.7244733
+3:     ub_2   chr2 0.06436327 0.3435261 0.3379237
+4:     ub_5  chr16 0.42206836 0.5030571 0.4839049
+5:     ub_6  chr16 0.83418840 0.6177626 0.5983749
+6:     ub_7   chr6 0.26449621 0.5248182 0.5072784
+       n        q2       rho q2_double
+   <int>     <num>     <num>     <num>
+1:  3072 0.6063388 0.7237929 0.6063389
+       n        q2       rho q2_double
+   <int>     <num>     <num>     <num>
+1:  3072 0.6078177 0.7239717 0.6078178
+training P13_raw_ctrl 3099 eligible summits, 100 forecasts
+training P13_ice_ctrl 3072 eligible summits, 100 forecasts
+training P13_ice_mut 3072 eligible summits, 100 forecasts
+training adult_ice_ctrl 3081 eligible summits, 100 forecasts
+training adult_ice_mut 3081 eligible summits, 100 forecasts
+training adult_raw_ctrl 3110 eligible summits, 100 forecasts
+         method  fold adjust partner    model     n        q2       rho
+         <char> <int> <char>  <char>   <char> <int>     <num>     <num>
+1: P13_ice_ctrl     0   full  change    local  3072 0.5910418 0.7155618
+2: P13_ice_ctrl     0   full  change   linear  3072 0.6063388 0.7237929
+3: P13_ice_ctrl     0   full  change observed  3072 0.6078177 0.7239717
+4: P13_ice_ctrl     0   full  change displace  3072 0.6057373 0.7234588
+5: P13_ice_ctrl     0   full  change   remote  3072 0.6057407 0.7229572
+   q2_double
+       <num>
+1: 0.5910418
+2: 0.6063389
+3: 0.6078178
+4: 0.6057373
+5: 0.6057407
+Saved contact prediction results for training in 29_contacts/tables 
+holdout P13_ice_ctrl 689 eligible summits, 100 forecasts
+holdout P13_raw_ctrl 697 eligible summits, 100 forecasts
+holdout P13_ice_mut 689 eligible summits, 100 forecasts
+holdout adult_ice_ctrl 692 eligible summits, 100 forecasts
+holdout adult_ice_mut 692 eligible summits, 100 forecasts
+holdout adult_raw_ctrl 697 eligible summits, 100 forecasts
+         method  fold adjust partner    model     n        q2       rho
+         <char> <int> <char>  <char>   <char> <int>     <num>     <num>
+1: P13_ice_ctrl     0   full  change    local   689 0.5070926 0.6753691
+2: P13_ice_ctrl     0   full  change   linear   689 0.5179474 0.6877309
+3: P13_ice_ctrl     0   full  change observed   689 0.5093261 0.6826149
+4: P13_ice_ctrl     0   full  change displace   689 0.5010660 0.6731413
+5: P13_ice_ctrl     0   full  change   remote   689 0.5144621 0.6825916
+   q2_double
+       <num>
+1: 0.5070926
+2: 0.5179474
+3: 0.5093260
+4: 0.5010660
+5: 0.5144620
+Saved contact prediction results for holdout in 29_contacts/tables 
+all P13_raw_ctrl 3796 eligible summits, 100 forecasts
+all P13_ice_mut 3761 eligible summits, 100 forecasts
+all P13_ice_ctrl 3761 eligible summits, 100 forecasts
+all adult_ice_mut 3773 eligible summits, 100 forecasts
+all adult_raw_ctrl 3807 eligible summits, 100 forecasts
+all adult_ice_ctrl 3773 eligible summits, 100 forecasts
+         method  fold adjust partner    model     n        q2       rho
+         <char> <int> <char>  <char>   <char> <int>     <num>     <num>
+1: P13_ice_ctrl     0   full  change    local  3761 0.5880121 0.7140892
+2: P13_ice_ctrl     0   full  change   linear  3761 0.6047927 0.7236873
+3: P13_ice_ctrl     0   full  change observed  3761 0.6067669 0.7245845
+4: P13_ice_ctrl     0   full  change displace  3761 0.6041715 0.7233408
+5: P13_ice_ctrl     0   full  change   remote  3761 0.6039613 0.7225017
+   q2_double
+       <num>
+1: 0.5880121
+2: 0.6047926
+3: 0.6067669
+4: 0.6041715
+5: 0.6039613
+Saved contact prediction results for all in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29n06_held_chromosomes.R"
+	User time (seconds): 94.67
+	System time (seconds): 4.80
+	Percent of CPU this job got: 277%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 373296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1927871
+	Voluntary context switches: 2254
+	Involuntary context switches: 210
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 68904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:23:44 UTC 2026

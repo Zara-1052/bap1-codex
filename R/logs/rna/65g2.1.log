@@ -1,0 +1,262 @@
+Sun Dec 27 12:28:02 UTC 2026
+ Rscript 65_histones/01_runs/section_65g2_package_defaults.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+$version
+[1] "3.16.0"
+
+$count
+$count$DBA
+
+
+$count$peaks
+
+
+$count$minOverlap
+[1] 2
+
+$count$score
+DBA_SCORE_NORMALIZED
+
+$count$fragmentSize
+DBA$config$fragmentSize
+
+$count$summits
+[1] 200
+
+$count$filter
+[1] 1
+
+$count$bRemoveDuplicates
+[1] FALSE
+
+$count$bScaleControl
+[1] TRUE
+
+$count$bSubControl
+is.null(DBA$greylist)
+
+$count$mapQCth
+DBA$config$mapQCth
+
+$count$filterFun
+max
+
+$count$minCount
+[1] 0
+
+$count$bLog
+[1] FALSE
+
+$count$bUseSummarizeOverlaps
+[1] TRUE
+
+$count$readFormat
+DBA_READS_DEFAULT
+
+$count$bParallel
+DBA$config$RunParallel
+
+
+$plot
+$plot$DBA
+
+
+$plot$attributes
+
+
+$plot$minval
+
+
+$plot$maxval
+
+
+$plot$contrast
+
+
+$plot$method
+DBA$config$AnalysisMethod
+
+$plot$th
+DBA$config$th
+
+$plot$bUsePval
+DBA$config$bUsePval
+
+$plot$report
+
+
+$plot$score
+
+
+$plot$bLog
+[1] TRUE
+
+$plot$mask
+
+
+$plot$sites
+
+
+$plot$label
+
+
+$plot$cor
+[1] FALSE
+
+$plot$b3D
+[1] FALSE
+
+$plot$vColors
+
+
+$plot$dotSize
+
+
+$plot$labelSize
+
+
+$plot$labelCols
+
+
+$plot$components
+1:3
+
+$plot$...
+
+
+
+$normalization
+$normalization$DBA
+
+
+$normalization$method
+DBA$config$AnalysisMethod
+
+$normalization$normalize
+DBA_NORM_DEFAULT
+
+$normalization$library
+DBA_LIBSIZE_DEFAULT
+
+$normalization$background
+[1] FALSE
+
+$normalization$spikein
+[1] FALSE
+
+$normalization$offsets
+[1] FALSE
+
+$normalization$libFun
+mean
+
+$normalization$bRetrieve
+[1] FALSE
+
+$normalization$...
+
+
+
+$analysis
+$analysis$DBA
+
+
+$analysis$method
+DBA$config$AnalysisMethod
+
+$analysis$design
+
+
+$analysis$bBlacklist
+DBA$config$doBlacklist
+
+$analysis$bGreylist
+DBA$config$doGreylist
+
+$analysis$bRetrieveAnalysis
+[1] FALSE
+
+$analysis$bReduceObjects
+[1] TRUE
+
+$analysis$bParallel
+DBA$config$RunParallel
+
+
+    mask <- pv.setMask(DBA, mask, contrast)
+    if (missing(contrast) && !missing(score)) {
+        warning("score parameter ignored when contrast is specified")
+    if (!missing(contrast)) {
+        DBA <- pv.getPlotData(DBA, attributes = attributes, contrast = contrast, 
+            report = report, method = method, th = th, bUsePval = bUsePval, 
+            if (length(unique(DBA$class[PV_ID, ])) != ncol(DBA$class)) {
+function (pv, attributes = PV_GROUP, contrast = 1, method = DBA_DESEQ2, 
+    th = 0.05, bUsePval = FALSE, bNormalized = TRUE, report, 
+    if (contrast > length(pv$contrasts)) {
+        stop("Specified contrast number is greater than number of contrasts", 
+    con <- pv$contrasts[[contrast]]
+            attributes, contrast = contrast, method = method, 
+        report <- pv.DBAreport(pv, contrast = contrast, method = method, 
+            th = th, bUsePval = bUsePval, bNormalized = bNormalized, 
+            stop("Unable to plot -- no sites within threshold", 
+            if (max(mask) > length(pv$peaks)) {
+            temp <- rep(FALSE, length(pv$peaks))
+        sites <- as.numeric(rownames(report))
+        numsamps <- length(allsamps)
+        domap <- matrix(0, length(sites), 0)
+            domap <- cbind(domap, pv$binding[sites, 3 + which(group1)])
+            domap <- cbind(domap, pv$binding[sites, 3 + which(group2)])
+            domap <- cbind(domap, pv$binding[sites, 3 + which(extra)])
+        for (i in 1:length(peaks)) {
+            peaks[[i]] <- peaks[[i]][sites, ]
+        if (length(repcols) < (numsamps + 9)) {
+            stop("Report does not have count data, re-run dba.report with bCounts=TRUE", 
+            if (length(repcols) < (numsamps + 11)) {
+                stop("Report does not have count data, re-run dba.report with bCounts=TRUE", 
+        sites <- as.numeric(rownames(report))
+        for (i in 1:length(peaks)) {
+            peaks[[i]] <- peaks[[i]][sites, ]
+    pv$called <- pv$called[sites, allsamps]
+    pv$contrasts <- list(pv$contrasts[[contrast]])
+    pv$contrasts[[1]]$group1 <- rep(FALSE, ncol(pv$class))
+    pv$contrasts[[1]]$group2 <- rep(FALSE, ncol(pv$class))
+        pv$contrasts[[1]]$group1[1:sum(con$group1)] <- TRUE
+        pv$contrasts[[1]]$group2[(sum(con$group1) + 1):(sum(con$group1) + 
+                                                                file line
+5  /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R  112
+6  /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist_summits_false.R  114
+11               /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R   84
+12               /data2/rs_256/workdir/DPA/ap_ml_diffbind_peaklist.R   86
+17                        /data2/rs_256/workdir/DPA/ap_ml_diffbind.R  119
+18                        /data2/rs_256/workdir/DPA/ap_ml_diffbind.R  121
+22                         /data2/rs_256/workdir/DPA/diffbind_html.R   77
+26       /data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R   50
+27       /data2/rs_256/workdir/DPA/diffbind_peaklist_summits_false.R   52
+29                    /data2/rs_256/workdir/DPA/diffbind_plotunsig.R  129
+35                /data2/rs_256/workdir/DPA/diffbind_summits_false.R   50
+36                /data2/rs_256/workdir/DPA/diffbind_summits_false.R   52
+40                              /data2/rs_256/workdir/DPA/diffbind.R   49
+41                              /data2/rs_256/workdir/DPA/diffbind.R   51
+                                                                                       call
+5                                                      dba.plotPCA(dbAnalyze, contrast = 1)
+6                                                      dba.plotPCA(dbAnalyze, contrast = 1)
+11                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+12                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+17                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+18                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+22 save_plot(dba.plotPCA, file.path(results_dir, paste0(experiment_name, "_PCA_plot.png")),
+26                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+27                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+29                                     dba.plotPCA( dbObj, DBA_CONDITION, label = DBA_ID ),
+35                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+36                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+40                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+41                                                     dba.plotPCA(dbAnalyze, contrast = 1)
+                                                                                                          path
+1                                                                         /data2/rs_256/workdir/DPA/diffbind.R
+2 /data2/rs_256/workdir/DPA/early/261008_P12K119ub_originaldb/261008_P12K119ub_originaldb_diffbind_results.txt
+             modified
+1 2026-10-08 21:29:17
+2 2026-10-08 20:56:35
+Saved the local software and report diagnostics in 65_histones/01_runs/tables 
+Sun Dec 27 12:28:16 UTC 2026

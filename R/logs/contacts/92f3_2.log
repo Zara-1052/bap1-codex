@@ -1,0 +1,98 @@
+Mon Dec 28 22:43:58 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92f3_timing_ranges.R
+62519de59a51a4bee863140f584a211bf783fd86837bce4954088560d4f1cd2b  92_provenance/section_92f3_timing_ranges.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       version                  variable     n       mean    minimum    maximum
+        <char>                    <fctr> <int>      <num>      <num>      <num>
+ 1:       full          adult_ub_heldout    36  1.0007943  0.8297218  1.1326717
+ 2: historical          adult_ub_heldout    36  1.0007943  0.8297218  1.1326717
+ 3:       full          adult_ac_heldout    36 -1.2976505 -1.5852186 -1.0207714
+ 4: historical          adult_ac_heldout    36 -1.2976505 -1.5852186 -1.0207714
+ 5:       full                    p12_ub    36  0.4503655  0.4188505  0.4713684
+ 6: historical                    p12_ub    36  0.4571099  0.4227739  0.4806027
+ 7:       full                    p12_ac    36 -0.4343461 -0.4580070 -0.3917059
+ 8: historical                    p12_ac    36 -0.4264039 -0.4505573 -0.3844711
+ 9:       full               ctrl_dev_ac    36  1.4486561  1.3729772  1.4990771
+10: historical               ctrl_dev_ac    36  1.4382037  1.3627267  1.4895299
+11:       full ctrl_dev_ac_heldout_ctrls    36  1.4543436  1.2871791  1.6986257
+12: historical ctrl_dev_ac_heldout_ctrls    36  1.4438912  1.2762075  1.6881536
+      version        ub        ac pooled_ub pooled_ac
+       <char>     <num>     <num>     <num>     <num>
+1:       full 0.4500081 0.3347173 0.4497105 0.3693163
+2: historical 0.4567471 0.3285969 0.4556964 0.3711516
+        q splits ub_eff_heldout      ac_eff
+    <int>  <int>          <num>       <num>
+ 1:     0      2     0.06412056 -0.06150786
+ 2:     1      2     0.17614115 -0.21507344
+ 3:     2      2     0.22423086 -0.24019520
+ 4:     3      2     0.24488751 -0.26415648
+ 5:     4      2     0.28169931 -0.30807152
+ 6:     5      2     0.28477787 -0.31287483
+ 7:     6      2     0.31852384 -0.35714199
+ 8:     7      2     0.32163683 -0.36980407
+ 9:     8      2     0.39010413 -0.41466413
+10:     9      2     0.43628042 -0.37117315
+               script                    fields     n
+               <char>                    <char> <int>
+1:       count_all.py                               0
+2: claim2_activity.py base_ok,ctrl_adult_ac_cpm     2
+   peaks adjacent_overlap
+   <int>            <int>
+1: 19105                0
+                library                full half_rows full_rows  fraction
+                 <char>              <char>     <int>     <int>     <num>
+1: RING1B_260810_1_ctrl Ring1Bctrl1.parquet  10309844  20543730 0.5018487
+2:  RING1B_260810_2_mut  Ring1Bmut1.parquet  11359995  22663832 0.5012389
+3: RING1B_260810_3_ctrl Ring1Bctrl2.parquet   9939499  19814255 0.5016337
+4:  RING1B_260810_4_mut  Ring1Bmut2.parquet   7526337  15006148 0.5015502
+5: RING1B_260810_5_ctrl Ring1Bctrl3.parquet  12315968  24526371 0.5021521
+6:  RING1B_260810_6_mut  Ring1Bmut3.parquet   5667898  11321095 0.5006493
+7: RING1B_260430_9_ctrl Ring1Bctrl4.parquet   3294493   6587891 0.5000831
+8: RING1B_260430_10_mut  Ring1Bmut4.parquet   3684777   7369465 0.5000060
+Saved the temporal and denominator checks in 92_provenance/tables/checks 
+	Command being timed: "Rscript 92_provenance/section_92f3_timing_ranges.R"
+	User time (seconds): 0.27
+	System time (seconds): 0.06
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 81676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25482
+	Voluntary context switches: 32
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:43:58 UTC 2026

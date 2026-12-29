@@ -1,0 +1,103 @@
+Mon Dec 28 21:17:54 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript verification/contacts/check_90f.R
+96278ea74236c8b5bf1d5f9ddcef38746f5399496e07a8c73fec16fa68a741cb  verification/contacts/check_90f.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     assay  stage            library scenarios_not_excluded
+    <char> <char>             <char>                 <char>
+1: evoC_CG  adult evoC-Bap1-mut-F-B2   mut_pool_one_het_cre
+     assay  stage            library scenarios_not_excluded
+    <char> <char>             <char>                 <char>
+1: evoC_CG  adult evoC-Bap1-mut-F-B2                       
+     assay  stage          library
+    <char> <char>           <char>
+1: evoC_CG  adult evoC-Bap1-ctrl-F
+                                                                          scenarios_excluded
+                                                                                      <char>
+1: ctrl_pool_one_flfl_cre;mut_pool_one_intact;mut_pool_one_het_cre;single_het_cre;recombined
+     assay  stage          library
+    <char> <char>           <char>
+1: evoC_CG  adult evoC-Bap1-ctrl-F
+                                                     scenarios_excluded
+                                                                 <char>
+1: ctrl_pool_one_flfl_cre;mut_pool_one_intact;single_het_cre;recombined
+    assay  stage library
+   <char> <char>  <char>
+1:    HiC  adult ctrl_M1
+                                                                          scenarios_excluded
+                                                                                      <char>
+1: ctrl_pool_one_flfl_cre;mut_pool_one_intact;mut_pool_one_het_cre;single_het_cre;recombined
+    assay  stage library
+   <char> <char>  <char>
+1:    HiC  adult ctrl_M1
+                                                     scenarios_excluded
+                                                                 <char>
+1: ctrl_pool_one_flfl_cre;mut_pool_one_intact;single_het_cre;recombined
+                           stage fields      largest failures
+                          <char>  <int>        <num>    <int>
+1:       evoc/evoc_retention.tsv     21          Inf       16
+2:         hic/hic_retention.tsv     20          Inf       12
+3: em_wgbs/em_wgbs_retention.tsv     20 0.000000e+00        0
+4:               raw null inputs     10 9.094947e-13        0
+5:                centered nulls      6 1.376677e-14        0
+6:                covariance fit      7 1.136868e-13        0
+7:          continuous estimates      7 7.105427e-15        0
+                     stage                  field     n missing abs_tol rel_tol
+                    <char>                 <char> <int>   <int>   <num>   <num>
+1: evoc/evoc_retention.tsv scenarios_not_excluded    16       0       0       0
+2: evoc/evoc_retention.tsv     scenarios_excluded    16       0       0       0
+3:   hic/hic_retention.tsv     scenarios_excluded    12       0       0       0
+   max_abs different failures   row                           record
+     <num>     <int>    <int> <int>                           <char>
+1:     Inf         2        2     6 evoC_CG|adult|evoC-Bap1-mut-F-B2
+2:     Inf        14       14     1   evoC_CG|adult|evoC-Bap1-ctrl-F
+3:     Inf        12       12     1                HiC|adult|ctrl_M1
+Error in write_comparisons(checks, "90f.tsv") : 
+  Unresolved comparison in 90f.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_90f.R"
+	User time (seconds): 2.04
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 171896
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 54411
+	Voluntary context switches: 29
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 29968
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Mon Dec 28 21:17:57 UTC 2026

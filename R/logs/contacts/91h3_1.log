@@ -1,0 +1,124 @@
+Mon Dec 28 22:10:55 UTC 2026
+PATH=/home/ubuntu/miniconda3/envs/diffbind/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 91_alignment/section_91h3_counting_history.R
+304cf3a9357c2d19677eb98d419a2ee13580e0640631161794be6001452dfec5  91_alignment/section_91h3_counting_history.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                     script  line
+                                     <char> <int>
+ 1: ap_ml_diffbind_peaklist_summits_false.R    34
+ 2: ap_ml_diffbind_peaklist_summits_false.R    53
+ 3:               ap_ml_diffbind_peaklist.R    34
+ 4:               ap_ml_diffbind_peaklist.R    49
+ 5:                        ap_ml_diffbind.R    39
+ 6:                        ap_ml_diffbind.R    60
+ 7:                         diffbind_html.R    44
+ 8:       diffbind_peaklist_summits_false.R    34
+ 9:                    diffbind_plotunsig.R   119
+10:                    diffbind_plotunsig.R   121
+11:                diffbind_summits_false.R    34
+12:                              diffbind.R    33
+                                                                 code
+                                                               <char>
+ 1:           dbObj <- dba.count(dbRaw, peaks=peakset, summits=FALSE)
+ 2:         dbSummits <- dba.count(dbRaw, peaks=peakset, summits=200)
+ 3:            dbObj <- dba.count(dbObj, peaks=peakset, summits=TRUE)
+ 4:                        dbSummits <- dba.count(dbObj, summits=200)
+ 5:                           dbObj <- dba.count(dbObj, summits=TRUE)
+ 6:                        dbSummits <- dba.count(dbObj, summits=200)
+ 7:                                         dbObj <- dba.count(dbObj)
+ 8: dbObj <- dba.count(dbObj, peaks=peakset, summits=FALSE, filter=0)
+ 9:                                               dbObj <- dba.count(
+10:                                      bUseSummarizeOverlaps = TRUE
+11:                          dbObj <- dba.count(dbObj, summits=FALSE)
+12:                           dbObj <- dba.count(dbObj, summits=TRUE)
+     routine  line
+      <char> <int>
+1: dba.count     4
+2: dba.count    86
+3: dba.count   122
+4:  pv.check    89
+5:  pv.check    90
+6: pv.counts    25
+                                                                                code
+                                                                              <char>
+1:                     mapQCth = DBA$config$mapQCth, filterFun = max, minCount = 0, 
+2:                                        summits = 0, minMappingQuality = mapQCth, 
+3:             summits = summits, minMappingQuality = mapQCth, minCount = minCount, 
+4:                                                 if (is.null(pv$config$mapQCth)) {
+5:                                                           pv$config$mapQCth <- 15
+6:                                                            bLowMem <- bRecentered
+      evidence revised  runs range_low range_high
+        <char>  <char> <int>     <num>      <num>
+1: parity only   reads     8 0.5986160  0.8924548
+2: two columns   reads     3 0.5976589  0.7370333
+3: parity only   pairs    18 0.4836237  0.5249749
+4:  full sheet   reads     2 0.8518343  0.8813358
+Key: <run>
+                                                                                                                                                        run
+                                                                                                                                                     <char>
+1:      H2Az_genotype_diffbind_ayana/H2Az/260401_Milo_H2AzAc_mut_developmental_diffbind/260401_Milo_H2AzAc_mut_developmental_diffbind_normalized_counts.csv
+2:      H2Az_genotype_diffbind_ayana/H2Az/260401_Milo_H2AzUb_mut_developmental_diffbind/260401_Milo_H2AzUb_mut_developmental_diffbind_normalized_counts.csv
+3:          H2Az_genotype_diffbind_ayana/H2Az/260401_Milo_H2Az_mut_developmental_diffbind/260401_Milo_H2Az_mut_developmental_diffbind_normalized_counts.csv
+4:      H2Az_genotype_diffbind_ayana/H2Az/260404_Milo_H2AzAc_mut_developmental_diffbind/260404_Milo_H2AzAc_mut_developmental_diffbind_normalized_counts.csv
+5:          H2Az_genotype_diffbind_ayana/H2Az/260527_Milo_H2AzAc_in_H2Az_Peakset_diffbind/260526_Milo_H2AzUb_in_H2Az_Peakset_diffbind_normalized_counts.csv
+6:                             H2Az_genotype_diffbind_ayana/H2AzUB_diffbind_peaklist_R_5_19_2026/H2AzUB_diffbind_peaklist_R_5_19_2026_normalized_counts.csv
+7: H2Az_genotype_diffbind_ayana/H2AzUB_diffbind_peaklist_R_no_ctrl2_mut3_5_19_2026/H2AzUB_diffbind_peaklist_R_no_ctrl2_mut3_5_19_2026_normalized_counts.csv
+8:                                               Milo/261011_Milo_H2AK119ub_ctrl_dev_diffbind/261011_Milo_H2AK119ub_ctrl_dev_diffbind_normalized_counts.csv
+9:                                                     Milo/261012_Milo_K119ub_ctrl_dev_diffbind/261012_Milo_K119ub_ctrl_dev_diffbind_normalized_counts.csv
+   mean_even predicted_mode revised    evidence
+       <num>         <char>  <char>      <char>
+1: 0.6755879        unclear   reads parity only
+2: 0.5982953          pairs   reads two columns
+3: 0.6085384        unclear   reads parity only
+4: 0.6629792        unclear   reads parity only
+5: 0.6340046        unclear   reads parity only
+6: 0.6007864        unclear   reads parity only
+7: 0.6004132        unclear   reads parity only
+8: 0.5991216          pairs   reads two columns
+9: 0.7370761        unclear   reads two columns
+Saved sources and counting-mode inferences for 31 tables in 91_alignment/tables 
+	Command being timed: "Rscript 91_alignment/section_91h3_counting_history.R"
+	User time (seconds): 10.76
+	System time (seconds): 0.57
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 882484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 237066
+	Voluntary context switches: 38
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 104
+	File system outputs: 128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:11:06 UTC 2026

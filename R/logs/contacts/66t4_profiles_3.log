@@ -1,0 +1,123 @@
+Sat Dec 26 17:13:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66t4_gene_GST_profiles.R
+fff834eaadf96db1d438682673cf15b498f3e2ca990ba90aa7e9434b9734a33c  66_noncg/section_66t4_gene_GST_profiles.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     gene nearest mecp2_n_peaks selected_fdr       simple    weighted
+   <char>   <int>         <int>        <num>        <num>       <num>
+1:  Grip2    3077            16 0.0001323499 -0.002904888 0.002312588
+   simple_status weighted_status gb_log2fc
+          <char>          <char>     <num>
+1:    MeCP2 Down        MeCP2 Up -0.043689
+    version           group     n         mean     median         q1         q3
+     <char>          <char> <int>        <num>      <num>      <num>      <num>
+1:   simple Not Significant 22270 -0.005937206 -0.0338360 -0.2416972 0.20071875
+2:   simple      MeCP2 Down    35 -0.039122657 -0.0708390 -0.1811965 0.08268650
+3:   simple        MeCP2 Up    78  0.629811487  0.5583140  0.3594727 0.95677650
+4: weighted Not Significant 22270 -0.005937206 -0.0338360 -0.2416972 0.20071875
+5: weighted      MeCP2 Down    34 -0.038988353 -0.0737020 -0.1814763 0.08324275
+6: weighted        MeCP2 Up    79  0.621286165  0.5540030  0.3505455 0.95518200
+7:  all_GST Not Significant 19679  0.009853366 -0.0198740 -0.2197745 0.20503350
+8:  all_GST        MeCP2 Up   159  0.624658245  0.5539690  0.3384840 0.98324500
+9:  all_GST      MeCP2 Down    66 -0.025768167 -0.0127265 -0.1814763 0.14283350
+          low     high
+        <num>    <num>
+1: -0.9295815 1.490762
+2: -0.9295815 1.490762
+3: -0.9295815 1.490762
+4: -0.9295815 1.490762
+5: -0.9295815 1.490762
+6: -0.9295815 1.490762
+7: -0.8158003 1.491734
+8: -0.8158003 1.491734
+9: -0.8158003 1.491734
+    version           group     n gain_without_significant_mc missing_GST
+     <char>          <char> <int>                       <int>       <int>
+1:   simple Not Significant 22270                         356        2479
+2:   simple      MeCP2 Down    35                           0           0
+3:   simple        MeCP2 Up    78                           0           0
+4: weighted Not Significant 22270                         356        2479
+5: weighted      MeCP2 Down    34                           0           0
+6: weighted        MeCP2 Up    79                           0           0
+7:  all_GST Not Significant 19679                         332           0
+8:  all_GST        MeCP2 Up   159                          23           0
+9:  all_GST      MeCP2 Down    66                           1           0
+   outside_11_table one_condition
+              <int>         <int>
+1:            12640           779
+2:                0             0
+3:                0             0
+4:            12640           779
+5:                0             0
+6:                0             0
+7:            10049           463
+8:               80             0
+9:               32             0
+    version           group     n         mean        ci_lo      ci_hi
+     <char>          <char> <int>        <num>        <num>      <num>
+1:   simple        MeCP2 Up    78  0.629811487  0.529906534 0.72971644
+2:   simple      MeCP2 Down    35 -0.039122657 -0.115127978 0.03688266
+3:   simple Not Significant 21491  0.008028515  0.003375136 0.01268189
+4: weighted        MeCP2 Up    79  0.621286165  0.521248532 0.72132380
+5: weighted      MeCP2 Down    34 -0.038988353 -0.117262518 0.03928581
+6: weighted Not Significant 21491  0.008028515  0.003375136 0.01268189
+7:  all_GST        MeCP2 Up   159  0.624658245  0.552547675 0.69676882
+8:  all_GST      MeCP2 Down    66 -0.025768167 -0.086193057 0.03465672
+9:  all_GST Not Significant 19216  0.017806325  0.013098782 0.02251387
+       wilcox_q
+          <num>
+1: 4.696364e-13
+2: 1.819090e-01
+3: 4.324257e-03
+4: 4.040650e-13
+5: 1.938289e-01
+6: 4.324257e-03
+7: 1.189687e-24
+8: 5.524509e-01
+9: 5.524509e-01
+Saved profiles and classification sensitivities in 66_noncg/tables/legacy86 
+	Command being timed: "Rscript 66_noncg/section_66t4_gene_GST_profiles.R"
+	User time (seconds): 4.57
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 183296
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 53052
+	Voluntary context switches: 31
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:13:25 UTC 2026

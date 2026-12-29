@@ -1,0 +1,101 @@
+Sun Dec 27 11:43:54 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36k5_chd4_prediction.R
+b26d7ca69d7df43a0577e20fdce999df7a296550b1601d59cea945942382e3ec  36_architecture/section_36k5_chd4_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+              background  model     n partial_r baseline_Q2 Q2_with_Chd4
+                  <char> <char> <int>     <num>       <num>        <num>
+1: sequence_age_identity  ridge  1479 0.3263113   0.2840686    0.3612535
+         gain    chr_lo     chr_hi
+        <num>     <num>      <num>
+1: 0.07718496 0.0584491 0.09763605
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+              background  model     n partial_r baseline_Q2 Q2_with_Chd4
+                  <char> <char> <int>     <num>       <num>        <num>
+1: sequence_age_identity   tree  1479 0.3263113   0.2944471     0.374921
+        gain     chr_lo   chr_hi
+       <num>      <num>    <num>
+1: 0.0804739 0.05525198 0.109642
+            background  model     n partial_r baseline_Q2 Q2_with_Chd4
+                <char> <char> <int>     <num>       <num>        <num>
+1: normal_and_baseline  ridge  1479 0.1778805   0.4739783    0.4892771
+         gain      chr_lo     chr_hi
+        <num>       <num>      <num>
+1: 0.01529879 0.007801246 0.02158916
+            background  model     n partial_r baseline_Q2 Q2_with_Chd4
+                <char> <char> <int>     <num>       <num>        <num>
+1: normal_and_baseline   tree  1479 0.1778805   0.4753491    0.5015577
+         gain      chr_lo     chr_hi
+        <num>       <num>      <num>
+1: 0.02620857 0.009558445 0.04291108
+               background  model     n   partial_r baseline_Q2 Q2_with_Chd4
+                   <char> <char> <int>       <num>       <num>        <num>
+1: normal_baseline_deltas  ridge  1479 0.004436574   0.7824939    0.7817883
+            gain      chr_lo        chr_hi
+           <num>       <num>         <num>
+1: -0.0007056143 -0.00124397 -0.0002144674
+               background  model     n   partial_r baseline_Q2 Q2_with_Chd4
+                   <char> <char> <int>       <num>       <num>        <num>
+1: normal_baseline_deltas   tree  1479 0.004436574   0.7486881    0.7528091
+          gain     chr_lo      chr_hi
+         <num>      <num>       <num>
+1: 0.004120968 0.00111982 0.007723126
+                 background  model     n partial_r baseline_Q2 Q2_with_Chd4
+                     <char> <char> <int>     <num>       <num>        <num>
+1: normal_baseline_earlyDNA  ridge  1479 0.1497184    0.610666    0.6187922
+          gain      chr_lo     chr_hi
+         <num>       <num>      <num>
+1: 0.008126267 0.003750732 0.01240626
+                 background  model     n partial_r baseline_Q2 Q2_with_Chd4
+                     <char> <char> <int>     <num>       <num>        <num>
+1: normal_baseline_earlyDNA   tree  1479 0.1497184   0.5944015    0.6113178
+         gain      chr_lo     chr_hi
+        <num>       <num>      <num>
+1: 0.01691624 0.009677158 0.02510228
+Saved the Chd4 held-out comparisons and rotation distributions in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36k5_chd4_prediction.R"
+	User time (seconds): 27.01
+	System time (seconds): 0.88
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 513488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 318305
+	Voluntary context switches: 1957
+	Involuntary context switches: 80
+	Swaps: 0
+	File system inputs: 48
+	File system outputs: 4960
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:44:22 UTC 2026

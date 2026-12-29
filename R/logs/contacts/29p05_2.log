@@ -1,0 +1,80 @@
+Sun Dec 27 15:01:05 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p05_partner_locations.R
+c6cd985ff3e46e8ab9ff45b51e38c41fc94a9feb3c350e248d2903dd32bc18d6  29_contacts/section_29p05_partner_locations.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom    start      end      tss    gene               gene_id multiple_tss
+   <char>    <int>    <int>    <int>  <char>                <char>       <lgcl>
+1:   chr1  5064143  5070493  5070017 Atp6v1h ENSMUSG00000033793.12         TRUE
+2:   chr1  5064143  5070493  5070284   Rgs20 ENSMUSG00000002459.17         TRUE
+3:   chr1 10031136 10039429 10037986   Cspp1 ENSMUSG00000056763.16         TRUE
+4:   chr1 10031136 10039429 10038167   Cops5  ENSMUSG00000025917.9         TRUE
+5:   chr1 16100787 16109121 16104661    Rpl7 ENSMUSG00000043716.13         TRUE
+6:   chr1 16100787 16109121 16105773   Rdh10  ENSMUSG00000025921.7         TRUE
+   twice_distance representative
+            <int>         <lgcl>
+1:           5398           TRUE
+2:           5932          FALSE
+3:           5407           TRUE
+4:           5769          FALSE
+5:            586           TRUE
+6:           1638          FALSE
+93455 of 100055 contacts have a coding start, including 12024 of 12932 marked
+[1] "sa013:GCP_postnatal" "sa024:GCP_postnatal" "sa049:GCP_postnatal"
+[4] "sa056:GCP_postnatal"
+usable
+ FALSE   TRUE 
+  1934 256118 
+4752 potential summit-centered partners
+    panel    scope possibilities interactions in_range
+   <char>   <char>         <int>        <int>    <int>
+1:     P7 training         31106         7390     6257
+2:     P7  holdout         19002         4078     3426
+3:     ub training          1455         1342     1157
+4:     ub  holdout           436          394      343
+Saved within-fragment choices and eligible 5 kb endpoints in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29p05_partner_locations.R"
+	User time (seconds): 5.46
+	System time (seconds): 0.38
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.84
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 575680
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 153711
+	Voluntary context switches: 28
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:01:11 UTC 2026

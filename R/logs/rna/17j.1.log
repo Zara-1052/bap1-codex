@@ -1,0 +1,32 @@
+Sat Dec 26 12:34:03 UTC 2026
+Rscript 17_introns/section_17j_control_difference.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+$shared
+[1] "SRR39685817" "SRR39685816"
+
+$Etv1_only
+[1] "SRR39685812" "SRR39685813" "SRR39685814" "SRR39685815"
+
+$Top_only
+[1] "SRR39685796" "SRR39685797" "SRR39685798" "SRR39685799"
+
+  variant           population n_genes               contrast      effect
+1   sense external_parent_main    1322  control_Etv_minus_Top -0.06916038
+2   sense external_parent_main    1322       KD_Etv_minus_Top  0.03285399
+3   sense external_parent_main    1322 difference_in_response  0.10201437
+4   sense external_parent_main    1322          Etv1_response  0.01569580
+5   sense external_parent_main    1322       Top1_2b_response -0.08631857
+       ci_low     ci_high  welch_df n_control n_perturbed n_shared_control
+1 -0.10006952 -0.03825125  5.887728         4           4               NA
+2 -0.01795523  0.08366321  9.554676         6           6               NA
+3  0.04649466  0.15753408 14.165059        NA          NA                2
+4 -0.03073625  0.06212785  7.515719         6           6               NA
+5 -0.14375617 -0.02888097  8.790451         6           6               NA
+  n_control_a n_control_b n_treated_a n_treated_b
+1          NA          NA          NA          NA
+2          NA          NA          NA          NA
+3           6           6           6           6
+4          NA          NA          NA          NA
+5          NA          NA          NA          NA
+Saved shared-control decomposition in 16_external_rna/stages/fans_confirmed 
+Sat Dec 26 12:34:08 UTC 2026

@@ -1,0 +1,65 @@
+Sat Dec 26 16:41:53 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/trace_66i1.R
+8eb7cc33009dba4317a31fc35342b2ca38d960f1bb8a86c58a1f619836e7943c  verification/contacts/trace_66i1.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           field changed      max_abs    chr    start        R archived_math
+          <char>   <int>        <num> <char>    <int>    <num>         <num>
+1: gene_overlaps    7204 4.440892e-16  chr18 37000000 2.639057      2.639057
+2: cg_saturation   10557 4.440892e-16   chr1  4800000 2.933857      2.933857
+3:      logwidth       0 0.000000e+00   chr1  3010000 9.210340      9.210340
+         model index    chr     start       end             R      original
+        <char> <int> <char>     <int>     <int>         <num>         <num>
+1:         seq 25068   chr2  84710000  84720000 -1.394411e-01 -1.394410e-01
+2: rich_CA_CAC 60516   chr4 151420000 151430000 -1.316616e-05 -1.316616e-05
+Error in py_call_impl(callable, call_args$unnamed, call_args$named) : 
+  ValueError: matmul: Input operand 1 does not have enough dimensions (has 0, gufunc core with signature (n?,k),(k,m?)->(n?,m?) requires 1)
+Run `reticulate::py_last_error()` for details.
+Calls: predict_again ... is_py_object -> py_to_r_cpp -> <Anonymous> -> py_call_impl
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/trace_66i1.R"
+	User time (seconds): 20.30
+	System time (seconds): 5.68
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4275344
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2210031
+	Voluntary context switches: 1942
+	Involuntary context switches: 195
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sat Dec 26 16:42:19 UTC 2026

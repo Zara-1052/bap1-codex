@@ -1,0 +1,131 @@
+Sun Dec 27 13:12:54 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 39_trans/section_39r3_contact_and_pc1.R
+57e22eee36ff8b64474c9b6963bd587d8f0e0571530177c9a3b0f125599b7be0  39_trans/section_39r3_contact_and_pc1.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   excluded extended     N
+     <lgcl>   <lgcl> <int>
+1:    FALSE    FALSE  6361
+2:    FALSE     TRUE    90
+       c1    b1     c2    b2   oe_new   oe_old     pc_new     pc_old       dPC1
+   <char> <int> <char> <int>    <num>    <num>      <num>      <num>      <num>
+1:   chr1    44  chr12  1188 2.215498 5.336343 -0.9057500 -0.8363750 -0.0693750
+2:   chr1    44  chr18   110 1.459493 4.309018 -0.9750417 -0.8223750 -0.1526667
+3:   chr1   192  chr12  1188 1.243513 3.418509 -0.9782083 -0.7653333 -0.2128750
+         dOE
+       <num>
+1: -1.268220
+2: -1.561892
+3: -1.458946
+          policy             test n_pairs n_finite median_dOE frac_negative
+          <char>           <char>   <int>    <int>      <num>         <num>
+ 1:       q_file   dev_ctrl_union    5365     5365 -0.8437333     0.8357875
+ 2:   q_corr_all   dev_ctrl_union    3994     3994 -0.9333548     0.8635453
+ 3: q_corr_inter   dev_ctrl_union    4068     4068 -0.9273606     0.8623402
+ 4:  q_corr_once   dev_ctrl_union    4031     4031 -0.9288757     0.8625651
+ 5:  plus_spline   dev_ctrl_union    4633     4633 -0.8950220     0.8476149
+ 6:    installed   dev_ctrl_union    4561     4561 -0.9047207     0.8541986
+ 7:       single   dev_ctrl_union    4610     4610 -0.9026569     0.8529284
+ 8:    unordered   dev_ctrl_union    4610     4610 -0.9026569     0.8529284
+ 9:  actual_grid   dev_ctrl_union    4610     4610 -0.9026569     0.8529284
+10:   trans_only   dev_ctrl_union    4034     4034 -0.9327851     0.8666336
+11:       q_file adult_geno_union     568      568 -0.2453893     0.7500000
+12:   q_corr_all adult_geno_union     463      463 -0.2776405     0.7645788
+13: q_corr_inter adult_geno_union     478      478 -0.2587728     0.7677824
+14:  q_corr_once adult_geno_union     471      471 -0.2645957     0.7664544
+15:  plus_spline adult_geno_union     637      637 -0.2418302     0.7394035
+16:    installed adult_geno_union     550      550 -0.2406354     0.7363636
+17:       single adult_geno_union     571      571 -0.2400542     0.7390543
+18:    unordered adult_geno_union     571      571 -0.2400542     0.7390543
+19:  actual_grid adult_geno_union     570      570 -0.2401099     0.7403509
+20:   trans_only adult_geno_union     419      419 -0.2420357     0.7541766
+21:       q_file   P13_geno_union    6194     6194 -0.1988796     0.7358734
+22:   q_corr_all   P13_geno_union    4441     4441 -0.1999969     0.7520829
+23: q_corr_inter   P13_geno_union    4524     4524 -0.2002866     0.7515473
+24:  q_corr_once   P13_geno_union    4478     4478 -0.2000647     0.7518982
+25:  plus_spline   P13_geno_union    5152     5152 -0.2016490     0.7461180
+26:    installed   P13_geno_union    5088     5088 -0.2024428     0.7492138
+27:       single   P13_geno_union    5138     5138 -0.2024612     0.7483457
+28:    unordered   P13_geno_union    5138     5138 -0.2024612     0.7483457
+29:  actual_grid   P13_geno_union    5138     5138 -0.2024612     0.7483457
+30:   trans_only   P13_geno_union    4487     4487 -0.2014576     0.7530644
+          policy             test n_pairs n_finite median_dOE frac_negative
+    rho_dOE_dPC1
+           <num>
+ 1:   0.14367548
+ 2:   0.14020682
+ 3:   0.14096609
+ 4:   0.13901161
+ 5:   0.13676721
+ 6:   0.13825942
+ 7:   0.14014709
+ 8:   0.14014709
+ 9:   0.14014709
+10:   0.14332823
+11:   0.25123136
+12:   0.33167631
+13:   0.33274939
+14:   0.32900402
+15:   0.28739703
+16:   0.30524146
+17:   0.30047251
+18:   0.30047251
+19:   0.29929156
+20:   0.33729200
+21:  -0.10055930
+22:  -0.08582327
+23:  -0.08538104
+24:  -0.08528162
+25:  -0.08454031
+26:  -0.08313849
+27:  -0.08353260
+28:  -0.08353260
+29:  -0.08353260
+30:  -0.08405335
+    rho_dOE_dPC1
+Saved 300 masked contact comparisons in 39_trans/tables 
+	Command being timed: "Rscript 39_trans/section_39r3_contact_and_pc1.R"
+	User time (seconds): 2.88
+	System time (seconds): 0.14
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 167060
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 56384
+	Voluntary context switches: 27
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 43896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 13:12:57 UTC 2026

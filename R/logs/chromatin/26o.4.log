@@ -1,0 +1,54 @@
+Sat Dec 26 13:16:31 UTC 2026
+Rscript 26_background/section_26o_domain_comparisons.R
+      side         unit opus_reported replica_opus blind_primary
+    <char>       <char>         <num>        <num>         <num>
+ 1:      A 260430_pair5   -0.56289447  -0.56288168   -0.58494808
+ 2:      A 260810_pair1    0.08630211   0.08627458    0.06652635
+ 3:      A 260810_pair2   -0.52057202  -0.52057669   -0.54803273
+ 4:      A 260810_pair3   -1.38120401  -1.38121471   -1.40397284
+ 5:      B 260430_pair5   -0.14464097  -0.14464488   -0.19142997
+ 6:      B 260810_pair1    0.40588829   0.40588922    0.36677257
+ 7:      B 260810_pair2   -0.14571395  -0.14571395   -0.20940452
+ 8:      B 260810_pair3   -0.81766816  -0.81766829   -0.88377018
+ 9:    all 260430_pair5   -0.38556206  -0.38555664   -0.38394884
+10:    all 260810_pair1    0.22617235   0.22616038    0.22888880
+11:    all 260810_pair2   -0.37764231  -0.37764428   -0.37948495
+12:    all 260810_pair3   -1.15953003  -1.15953160   -1.16073213
+    diff_blind_primary
+                 <num>
+ 1:       -0.022053616
+ 2:       -0.019775764
+ 3:       -0.027460712
+ 4:       -0.022768833
+ 5:       -0.046788999
+ 6:       -0.039115720
+ 7:       -0.063690576
+ 8:       -0.066102026
+ 9:        0.001613215
+10:        0.002716453
+11:       -0.001842644
+12:       -0.001202094
+                              difference      max_abs more_than_003     n
+                                  <char>        <num>         <int> <int>
+1:                     diff_replica_opus 2.753675e-05             0    36
+2:          diff_replica_but_zero_filled 4.221908e-05             0    36
+3:     diff_replica_but_no_pseudo_thin10 5.871920e-05             0    36
+4: diff_replica_but_dist_split_20_50_100 6.244647e-03             0    36
+5:     diff_replica_but_quintiles_bins50 6.920053e-02             4    36
+6:                    diff_blind_primary 6.610203e-02             4    36
+    assay   side         unit       full        half full_minus_half
+   <char> <char>       <char>      <num>       <num>           <num>
+1: ring1b      A pair1_260810  0.1231512  0.08627458      0.03687663
+2: ring1b      A pair2_260810 -0.4943004 -0.52057669      0.02627625
+3: ring1b    all pair1_260810  0.2497316  0.22616038      0.02357119
+4: ring1b    all pair2_260810 -0.3559625 -0.37764428      0.02168176
+     kind stratum        mean n_neg     n
+   <char>  <char>       <num> <int> <int>
+1:      q     0.0 -0.38847677     4     4
+2:      q     1.0 -0.25439923     4     4
+3:      q     2.0 -0.09253757     4     4
+4:      q     3.0 -0.04269301     4     4
+5:      q     4.0 -0.13396335     4     4
+Saved matched rule comparisons in 26_background/tables/compartment/comparisons 
+Sat Dec 26 13:16:32 UTC 2026
+status=0

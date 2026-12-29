@@ -1,0 +1,78 @@
+Tue Dec 29 01:50:09 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 94_claims/section_94q37b_shared_tissue.R
+f2f842637c9b2f192cec3c3dc0bf2912f7eb189b1c0127ae52c46ac92d059810  94_claims/section_94q37b_shared_tissue.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 8 × 7
+  condition sex   batch sample              em_sample animals tags          
+  <chr>     <chr> <int> <chr>               <chr>       <int> <chr>         
+1 ctrl      F         1 evoC-Bap1-ctrl-F    ctrl_F1         3 3138,3379,3398
+2 ctrl      F         2 evoC-Bap1-ctrl-F-B2 ctrl_F2         3 3192,3196,3197
+3 ctrl      M         1 evoC-Bap1-ctrl-M    ctrl_M1         3 3139,3147,3387
+4 ctrl      M         2 evoC-Bap1-ctrl-M-B2 ctrl_M2         3 3200,3202,3238
+5 mut       F         1 evoC-Bap1-mut-F     mut_F1          3 3380,3381,3388
+6 mut       F         2 evoC-Bap1-mut-F-B2  mut_F2          3 3193,3194,3198
+7 mut       M         1 evoC-Bap1-mut-M     mut_M1          3 3386,3391,3392
+8 mut       M         2 evoC-Bap1-mut-M-B2  mut_M2          3 3201,3203,3237
+8 pools from 24 adult contributors
+# A tibble: 2 × 9
+  depth screens minimum_sites maximum_sites mean_evoC mean_EM mean_r  r_low
+  <int>   <int>         <int>         <int>     <dbl>   <dbl>  <dbl>  <dbl>
+1     1       4         18355         19320     -3.11   -3.06 0.0717 0.0645
+2     3       4          9560         10098     -2.55   -2.63 0.0856 0.0801
+# ℹ 1 more variable: r_high <dbl>
+    method          stat      value         lo          hi spans_zero
+1        A A_after_scale -0.1610453 -0.3835494  0.06145881       TRUE
+2        A    multiplier  0.6790199  0.6241837  0.73385617      FALSE
+3 original A_after_scale -1.4438724 -1.5388660 -1.34887880      FALSE
+4 original    multiplier  1.0000000  1.0000000  1.00000000      FALSE
+5  profile A_after_scale -0.4169544 -0.7970380 -0.03687068      FALSE
+6  profile    multiplier  0.7426959  0.6503809  0.83501088      FALSE
+Saved tissue and strand evidence in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q37b_shared_tissue.R"
+	User time (seconds): 0.76
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 111028
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33683
+	Voluntary context switches: 29
+	Involuntary context switches: 13
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:50:10 UTC 2026

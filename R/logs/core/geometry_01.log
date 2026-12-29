@@ -1,0 +1,88 @@
+Sat Dec 26 10:28:33 UTC 2026
+Rscript 09_endpoint_effects/section_09b_matched_geometry.R
+a26884fdb5812701c7ded2c5af037ad0b7bf08ab5b9a6801a1d39296064059e4  09_endpoint_effects/section_09b_matched_geometry.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       
+         gain  loss other
+  FALSE   154     7    81
+  TRUE  16410  5002 19215
+       
+         gain  loss other
+  FALSE    16     0   199
+  TRUE   2540   269 35937
+chr3 981553 common high-depth sites, 3880 covered peaks
+chr1 1202005 common high-depth sites, 5191 covered peaks
+chr2 1196922 common high-depth sites, 5444 covered peaks
+chr4 992549 common high-depth sites, 4800 covered peaks
+chr6 946755 common high-depth sites, 4188 covered peaks
+chr5 1042911 common high-depth sites, 3533 covered peaks
+chr9 860204 common high-depth sites, 2761 covered peaks
+chr7 897558 common high-depth sites, 3029 covered peaks
+chr8 895758 common high-depth sites, 3434 covered peaks
+chr12 757345 common high-depth sites, 3597 covered peaks
+chr10 895427 common high-depth sites, 3369 covered peaks
+chr11 876702 common high-depth sites, 2972 covered peaks
+chr13 811832 common high-depth sites, 3184 covered peaks
+chr14 741298 common high-depth sites, 3089 covered peaks
+chr15 680610 common high-depth sites, 3454 covered peaks
+chr16 619223 common high-depth sites, 2473 covered peaks
+chr18 593378 common high-depth sites, 2645 covered peaks
+chr17 645921 common high-depth sites, 2430 covered peaks
+chr19 436079 common high-depth sites, 1435 covered peaks
+# A tibble: 6 × 7
+  selection group eligible     n width_median n_central n_full
+  <chr>     <chr>    <int> <int>        <dbl>     <int>  <int>
+1 P12       gain      2540  2186         2560      2186   2529
+2 P12       loss       269   222         3920       222    265
+3 P12       other    35937 28628         2364     28629  35545
+4 adult     gain     16410 14537         2301     14539  16322
+5 adult     loss      5002  3934         2636      3935   4926
+6 adult     other    19215 15401         2300     15409  18967
+         term     value pool_low pool_high genome_low genome_high    P12_F1
+1         P12 0.8691276 0.659488  1.078767  0.7792172   0.9590381 0.9123385
+2       adult 3.1985810 3.060414  3.336748  2.9893753   3.4077867 0.9123385
+3 interaction 2.3294534 2.128891  2.530015  2.1163690   2.5425377 0.9123385
+   P12_F2    P12_M1    P12_M2       F1       F2       M1       M2
+1 1.03294 0.7967706 0.7344614 3.269989 3.269833 3.160918 3.093584
+2 1.03294 0.7967706 0.7344614 3.269989 3.269833 3.160918 3.093584
+3 1.03294 0.7967706 0.7344614 3.269989 3.269833 3.160918 3.093584
+            selection geometry            term     value  pool_low pool_high
+1     Selected at P12     full             P12 0.8990547 0.7856631  1.012446
+2     Selected at P12     full           Adult 2.2976288 2.2212954  2.373962
+3     Selected at P12     full Adult minus P12 1.3985741 1.2897604  1.507388
+4     Selected at P12   summit             P12 0.8551380 0.6457689  1.064507
+5     Selected at P12   summit           Adult 2.3154947 2.1236029  2.507386
+6     Selected at P12   summit Adult minus P12 1.4603567 1.2415922  1.679121
+7  Selected in adults     full             P12 0.8691276 0.6594880  1.078767
+8  Selected in adults     full           Adult 3.1985810 3.0604143  3.336748
+9  Selected in adults     full Adult minus P12 2.3294534 2.1288914  2.530015
+10 Selected in adults   summit             P12 0.8607504 0.5041848  1.217316
+11 Selected in adults   summit           Adult 3.3325727 3.0259678  3.639178
+12 Selected in adults   summit Adult minus P12 2.4718223 2.1082724  2.835372
+Saved matched geometries and estimates in 09_endpoint_effects/tables and figure in 09_endpoint_effects/figures 
+	Command being timed: "Rscript 09_endpoint_effects/section_09b_matched_geometry.R"
+	User time (seconds): 115.67
+	System time (seconds): 15.86
+	Percent of CPU this job got: 244%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.82
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1503328
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 7354459
+	Voluntary context switches: 2235
+	Involuntary context switches: 318
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 85288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 10:29:27 UTC 2026

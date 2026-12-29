@@ -1,0 +1,98 @@
+Sun Dec 27 10:58:28 UTC 2026
+Rscript 29_polycomb/section_29e3_candidate_matching.R
+$n
+[1] 3378
+
+$lower
+[1] 0.2107359
+
+$upper
+[1] 0.6751142
+
+[1] "raw"    "loc"    "early"  "joint"  "region"
+   landmark  chrom    e_me3_d     me3_d
+     <char> <char>      <num>     <num>
+1:     ub_0   chr6  0.8275958 2.1151462
+2:     ub_5  chr16  0.1726293 0.6642357
+3:     ub_7   chr6  0.0561158 0.1430881
+4:     ub_8  chr13 -0.2096922 0.3077359
+5:     ub_9  chr12  0.6799636 0.5123174
+6:    ub_10  chr16  0.1043999 1.1639317
+ [1] "Fold"         "Conc_ctrl"    "lnwidth"      "ub_c"         "ub_d"        
+ [6] "n_ub_d"       "n_ub_c"       "ac_c"         "ac_d"         "n_ac_c"      
+[11] "n_ac_d"       "gc"           "lnref"        "depth"        "lntss"       
+[16] "protein_body" "cgi"          "e_me3_c"      "atac_c"       "Fold_sq"     
+[21] "ub_c_sq"      "ub_d_sq"      "ac_c_sq"      "ac_d_sq"      "atac_c_sq"   
+[26] "e_me3_c_sq"   "gc_sq"        "lnref_sq"     "lntss_sq"     "ub_c_by_ub_d"
+[31] "ac_c_by_ac_d" "ub_d_by_ac_d" "chr10"        "chr12"        "chr13"       
+[36] "chr14"        "chr16"        "chr17"        "chr18"        "chr2"        
+[41] "chr4"         "chr5"         "chr6"         "chr8"         "chr9"        
+e_me3_d 1690 selected
+k36me2_d 1690 selected
+k36me3_d 1690 selected
+ring_d 1690 selected
+z_c 1690 selected
+k27me1_c 1690 selected
+      score n_upper n_lower eff_upper eff_lower
+     <char>   <int>   <int>     <num>     <num>
+1:  e_me3_d     845     845  541.7780  496.0103
+2: k36me2_d     845     845  441.2485  399.1029
+3: k36me3_d     845     845  636.7566  667.0460
+4:   ring_d     845     845  545.5593  611.4586
+5:      z_c     845     845  158.8685  207.6203
+6: k27me1_c     845     845  385.7361  400.8766
+Empty data.table (0 rows and 3 cols): score,mode,reason
+e_me3_d 374 selected
+k36me2_d 374 selected
+k36me3_d 374 selected
+ring_d 374 selected
+z_c loc not estimable logistic fit did not converge 
+z_c early not estimable logistic fit did not converge 
+z_c joint not estimable Perfect separation or prediction detected, parameter may not be identified 
+z_c region not estimable Perfect separation or prediction detected, parameter may not be identified 
+z_c 374 selected
+k27me1_c joint not estimable logistic fit did not converge 
+k27me1_c region not estimable logistic fit did not converge 
+k27me1_c 374 selected
+      score n_upper n_lower eff_upper eff_lower
+     <char>   <int>   <int>     <num>     <num>
+1:  e_me3_d     187     187  96.67355  95.25687
+2: k36me2_d     187     187  88.52332  88.76543
+3: k36me3_d     187     187 123.34728 130.41573
+4:   ring_d     187     187 105.23682 115.55504
+5: k27me1_c     187     187  50.00497  47.16649
+      score   mode
+     <char> <char>
+1:      z_c    loc
+2:      z_c  early
+3:      z_c  joint
+4:      z_c region
+5: k27me1_c  joint
+6: k27me1_c region
+                                                                       reason
+                                                                       <char>
+1:                                              logistic fit did not converge
+2:                                              logistic fit did not converge
+3: Perfect separation or prediction detected, parameter may not be identified
+4: Perfect separation or prediction detected, parameter may not be identified
+5:                                              logistic fit did not converge
+6:                                              logistic fit did not converge
+e_me3_d 2062 selected
+k36me2_d 2062 selected
+k36me3_d 2062 selected
+ring_d 2062 selected
+z_c 2062 selected
+k27me1_c 2062 selected
+      score n_upper n_lower eff_upper eff_lower
+     <char>   <int>   <int>     <num>     <num>
+1:  e_me3_d    1031    1031  654.9994  602.8474
+2: k36me2_d    1031    1031  540.8518  496.6583
+3: k36me3_d    1031    1031  781.3320  821.5207
+4:   ring_d    1031    1031  662.7238  736.3251
+5:      z_c    1031    1031  187.0859  246.5887
+6: k27me1_c    1031    1031  451.6084  460.3440
+Empty data.table (0 rows and 3 cols): score,mode,reason
+There were 14 warnings (use warnings() to see them)
+Saved selection, departures from balance and failed comparisons in 29_polycomb/tables/matching/additional/external 
+Sun Dec 27 10:58:33 UTC 2026
+status=0

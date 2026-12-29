@@ -1,0 +1,66 @@
++ date -u
+Tue Dec 29 05:46:19 UTC 2026
++ mkdir -p verification/core/iterations/calls_4
++ cp -n verification/core/file_calls.R verification/core/file_calls.tsv.gz verification/core/imports.tsv verification/core/reading_errors.tsv verification/core/package_references.tsv verification/consumers.tsv verification/sections.tsv verification/core/iterations/calls_4/
++ Rscript verification/core/file_calls.R
+500 files reached 25_assays/section_25v3_read_names.R 
+1000 files reached 29_methyl/section_29mr13_paired_adjustments.R 
+1500 files reached 29_within_rna/section_29r12_near_certain_detection.R 
+2000 files reached 39_contact_reviews/section_39i3_excess.R 
+2500 files reached 56_direction/section_56k_identical_sites.R 
+3000 files reached 65_gst_genes/section_65gg11_age_pairs.R 
+3500 files reached 67_snp_blocks/section_67r6_background.R 
+4000 files reached 88_maturation/section_88m16_external_range.R 
+Empty data.table (0 rows and 4 cols): script,line,path,available
+     role calls local present
+   <char> <int> <int>   <int>
+1:   read 10301  6683    6680
+2:  write 13622 10732   10686
+3: import  6655  6655    6655
+Direct path joins 5337 on 2296 different files. 2390 distinct readers and 1338 writers
++ Rscript verification/core/conditional_paths.R
+     role             reason     N
+   <char>             <char> <int>
+1:  write conditional reader     1
+2:   read conditional reader     2
+3:  write      planned study     3
+4:  write   raw input absent    37
+5:  write   no positive rows     1
+6:   read   raw input absent     1
+7:  write     separate rerun     4
+                                        script  line
+                                        <char> <int>
+1: 15_cell_identity/section_15e_eomes_panels.R    90
+2:    15_cell_identity/section_15g_carryover.R    15
+3:   67_snp_blocks/section_67p_panel_windows.R    20
+                                                path
+                                              <char>
+1: 15_cell_identity/tables/fresh_atlas_aggregate.rds
+2: 15_cell_identity/tables/fresh_atlas_aggregate.rds
+3:  67_snp_blocks/pileup/full/regional_positions.rds
+49 resolved call locations without a file at the default path
++ python3 -B verification/core/combine.py
+core 213
+contacts 1482
+rna 1633
+chromatin 1709
+dna 50
+external 1249
+Combined records match verification/coverage.tsv
+3212 inventoried programs 485 additional sources 6336 roles
+Counter({'matched': 3246, 'verified': 1291, 'corrected': 346, 'historical_matched': 171, 'infrastructure': 165, 'partial': 126, 'sensitivity': 123, 'reproduced historical stop': 101, 'matched from retained inputs': 89, 'historical error': 78, 'retained_tool': 72, 'historical failure': 69, 'duplicate': 64, 'historical': 52, 'input_missing': 40, 'superseded': 29, 'retained tool': 28, 'version change': 25, 'verified downstream': 23, 'numerical difference': 21, 'qualification': 20, 'matched with gap': 17, 'correction': 15, 'verified with numerical differences': 15, 'matched downstream': 14, 'retained renderer': 12, 'regenerated draws': 11, 'verified with differences': 10, 'supplied upstream': 9, 'documented': 9, 'missing upstream': 8, 'independent redraw': 6, 'matched with version changes': 5, 'extension': 5, 'verified sensitivity': 4, 'blocked': 4, 'decimal parsing difference': 3, 'inferred': 3, 'rounding': 2, 'protocol': 1, 'retained': 1, 'deferred': 1, 'version difference': 1, 'historical stop': 1})
++ /data2/codex/work/environments/astra/bin/python -B verification/core/command_index.py
+3396 numbered sections 5142 individual logs
+{'exit 0 and matching script': 1623, 'terminal date without exit code': 888, '14 adult library totals': 1, 'exit 0 without current script hash': 876, 'interrupted after full spans, separate paired pass in 65a2–7': 1, 'missing strain panel': 7}
+Recorded identity and exit Counter({('same bytes', 'exit 0'): 1887, ('not recorded', 'exit 0'): 1410, ('not recorded', 'terminal date only'): 1327, ('other revision', 'exit 0'): 227, ('not recorded', 'exit 1'): 91, ('other revision', 'exit 1'): 78, ('not recorded', 'halted'): 47, ('not recorded', 'no terminal status'): 34, ('same bytes', 'exit 1'): 14, ('other revision', 'no terminal status'): 13, ('same bytes', 'no terminal status'): 13, ('not recorded', '14 paired libraries reported'): 1})
+No role yet 0
++ /data2/codex/work/environments/astra/bin/python -B verification/core/reading_paths.py
+Current Markdown documents 317 local targets 24770 {'path': 24525, 'heading': 198, 'line': 16, 'HTML': 29, 'PDF': 2}
+Project documents reachable through local Markdown 316
+Other documents 1 ['documentation/results-and-limits.md']
+Ledger links 25344
+Numbered sections 3396 with reachable guide 3396
+Helpers 1001 study imports 6655 direct data file links 5337
+Unresolved 0 []
++ date -u
+Tue Dec 29 05:47:02 UTC 2026

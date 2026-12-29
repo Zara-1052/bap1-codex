@@ -1,0 +1,80 @@
+Mon Dec 28 22:42:19 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92k_index_and_route.R
+092691597a8cebf95a71c0593af3b00d3a805f1323e66e1d277fe19cc51a6d8a  92_provenance/section_92k_index_and_route.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   reference     n          min         max
+      <char> <int>        <num>       <num>
+1: lab_index    12 0.0008773258 0.004492363
+2: full_mm10     6 0.3365767033 0.350316491
+           srr        public_name       date genotype          route
+        <char>             <char>     <char>   <char>         <char>
+1: SRR37101564  H2AK119ubLateMut5 2025-05-14      mut       original
+2: SRR37101565  H2AK119ubLateMut4 2024-07-25      mut       original
+3: SRR37101566  H2AK119ubLateMut3 2024-07-25      mut normalized_sra
+4: SRR37101570 H2AK119ubLateCtrl5 2025-05-14     ctrl       original
+5: SRR37101572 H2AK119ubLateCtrl4 2024-07-25     ctrl       original
+6: SRR37101573 H2AK119ubLateCtrl3 2024-07-25     ctrl       original
+         date frac_unreadable_ctrl frac_unreadable_mut
+       <char>                <num>               <num>
+1: 2025-05-14            0.3423584           0.3417370
+2: 2024-01-03            0.3503165           0.3412410
+3: 2023-09-27            0.3392943           0.3365767
+   log2_mut_ctrl_readable_share log2_mut_ctrl_unreadable_share
+                          <num>                          <num>
+1:                  0.001362462                   -0.002620789
+2:                  0.020013604                   -0.037867758
+3:                  0.005921847                   -0.011601800
+Mean readable log2 contrast 0.009099304 
+                                 comparison    max_abs
+                                     <char>      <num>
+1:  original_vs_original (ctrl, 2024-07-25) 0.18656434
+2:  original_vs_original (ctrl, 2025-05-14) 0.16084842
+3: normalized_vs_original (mut, 2024-07-25) 0.07452815
+4:   original_vs_original (mut, 2025-05-14) 0.04468011
+Saved sample and date comparisons under 92_provenance/tables/routes 
+	Command being timed: "Rscript 92_provenance/section_92k_index_and_route.R"
+	User time (seconds): 0.57
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 124636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37096
+	Voluntary context switches: 26
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 3064
+	File system outputs: 27728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:42:20 UTC 2026

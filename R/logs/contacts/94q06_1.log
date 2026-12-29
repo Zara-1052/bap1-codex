@@ -1,0 +1,106 @@
+Tue Dec 29 00:40:55 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q06_shared_collection.R
+ee1a0f0ed2b6197eadf91eb1a8638394218557271476efc77413e4371a9b455a  94_claims/section_94q06_shared_collection.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                name genotype       date  sex          birth_date age_in_days
+1    H3K27acLateMut1      mut 2024-01-03 male 2023-10-27T00:00:00         P68
+2   H3K27acLateCtrl1     ctrl 2024-01-03 male 2023-10-27T00:00:00         P68
+3  H2AK119ubLateMut2      mut 2024-01-03 male 2023-10-27T00:00:00         P68
+4 H2AK119ubLateCtrl2     ctrl 2024-01-03 male 2023-10-27T00:00:00         P68
+  base_ok     n
+1   FALSE    55
+2    TRUE 19050
+# A tibble: 10 × 4
+   decile     n at_upper  high
+    <int> <int>    <int> <dbl>
+ 1      1  1908      112  2.82
+ 2      2  1980      128  3.19
+ 3      3  1921      132  3.46
+ 4      4  1851      121  3.70
+ 5      5  1871       77  3.95
+ 6      6  1950       52  4.26
+ 7      7  1863       25  4.62
+ 8      8  1906       22  5.08
+ 9      9  1901        7  5.74
+10     10  1899        1  9.65
+                                       id level_date    value decile      lower
+chr1:3671650-3672669 chr1:3671650-3672669 2024-01-03 2.732481      1 -0.7558054
+chr1:4784918-4786491 chr1:4784918-4786491 2024-01-03 3.293438      3  3.1932107
+chr1:4807113-4809086 chr1:4807113-4809086 2024-01-03 3.710894      5  3.6963214
+chr1:4856646-4859274 chr1:4856646-4859274 2024-01-03 4.010908      6  3.9507865
+chr1:5017791-5021209 chr1:5017791-5021209 2024-01-03 3.172302      2  2.8157366
+chr1:6213528-6215957 chr1:6213528-6215957 2024-01-03 4.496334      7  4.2591449
+                        upper at_upper      ac_held     ub_all    ub_held
+chr1:3671650-3672669 2.815737    FALSE  0.746139489 -0.2723370 -0.3397429
+chr1:4784918-4786491 3.457974    FALSE -0.127210361  0.8534969  0.7497668
+chr1:4807113-4809086 3.950787    FALSE -0.016203274  0.9729227  0.8608003
+chr1:4856646-4859274 4.259145    FALSE -0.164314588  0.9033558  0.8413142
+chr1:5017791-5021209 3.193211    FALSE  0.004148683  0.2131903  0.1444184
+chr1:6213528-6215957 4.617301    FALSE  0.163716155  0.4413811  0.4521947
+# A tibble: 9 × 9
+  version  variant    low  high slope ac_low ac_high ac_minimum ac_lowest_decile
+  <chr>    <chr>    <dbl> <dbl> <dbl>  <dbl>   <dbl>      <dbl>            <int>
+1 half     disjoi… 0.0463 0.419 0.372 -0.120  -0.382     -0.416                9
+2 half     excl_l… 0.0664 0.443 0.376 -0.120  -0.382     -0.416                9
+3 half     publis… 0.0762 0.456 0.380 -0.120  -0.382     -0.416                9
+4 original disjoi… 0.0463 0.419 0.372 -0.120  -0.382     -0.416                9
+5 original excl_l… 0.0664 0.443 0.376 -0.120  -0.382     -0.416                9
+6 original publis… 0.0762 0.456 0.380 -0.120  -0.382     -0.416                9
+7 readable disjoi… 0.0464 0.418 0.371 -0.118  -0.380     -0.415                9
+8 readable excl_l… 0.0662 0.442 0.376 -0.118  -0.380     -0.415                9
+9 readable publis… 0.0759 0.456 0.380 -0.118  -0.380     -0.415                9
+# A tibble: 3 × 3
+  version  additional component
+  <chr>         <dbl>     <dbl>
+1 half         0.0191   0.00159
+2 original     0.0191   0.00159
+3 readable     0.0184   0.00153
+Saved date-specific and fully held-out comparisons in 94_claims/tables/activity 
+	Command being timed: "Rscript 94_claims/section_94q06_shared_collection.R"
+	User time (seconds): 3.47
+	System time (seconds): 0.14
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 204440
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 61930
+	Voluntary context switches: 27
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 26408
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:40:59 UTC 2026

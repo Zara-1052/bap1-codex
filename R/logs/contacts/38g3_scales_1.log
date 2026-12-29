@@ -1,0 +1,142 @@
+Sat Dec 26 11:19:36 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 38_gene_contacts/section_38g3_scale_contrasts.R
+39cd13c53767c1be5fba2f151101ae5fec6ae316f507ffdda31345db9d4eb372  38_gene_contacts/section_38g3_scale_contrasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+             sample_id  stage batch    sex condition offset   within  between
+                <char> <char> <int> <char>    <char>  <int>    <num>    <num>
+1:    evoC-Bap1-ctrl-F  adult     1 female   control      8 4.813881 17.44409
+2: evoC-Bap1-ctrl-F-B2  adult     2 female   control      9 4.826150 17.06311
+3:    evoC-Bap1-ctrl-M  adult     1   male   control     10 4.792480 17.17350
+4: evoC-Bap1-ctrl-M-B2  adult     2   male   control     11 4.812391 16.92325
+5:     evoC-Bap1-mut-F  adult     1 female    mutant     12 5.204874 14.41036
+6:  evoC-Bap1-mut-F-B2  adult     2 female    mutant     13 5.177556 14.40676
+7:     evoC-Bap1-mut-M  adult     1   male    mutant     14 5.139450 14.53205
+8:  evoC-Bap1-mut-M-B2  adult     2   male    mutant     15 5.132369 14.51603
+         stage    estimate     variance       df     radius
+        <char>       <num>        <num>    <num>      <num>
+1:         P12 -0.01231499 0.0018501950 5.000000 0.11057073
+2:       adult  0.35233661 0.0002142573 3.000000 0.04658315
+3: interaction  0.36465160 0.0020644522 6.088985 0.11078582
+         stage   estimate    variance       df    radius
+        <char>      <num>       <num>    <num>     <num>
+1:         P12 -0.3069681 0.009200083 5.000000 0.2465627
+2:       adult -2.6846882 0.016790866 3.000000 0.4123800
+3: interaction -2.3777201 0.025990950 6.091007 0.3930597
+         stage  estimate    variance       df    radius
+        <char>     <num>       <num>    <num>     <num>
+1:         P12 0.2946531 0.003147797 5.000000 0.1442231
+2:       adult 3.0370248 0.020793406 3.000000 0.4589062
+3: interaction 2.7423717 0.023941203 3.923114 0.4329387
+     stage             control_id             mutant_id    sex weight
+    <char>                 <char>                <char> <char>  <num>
+ 1:    P12 evoC-Bap1-P12-ctrl-F-1 evoC-Bap1-P12-mut-F-1 female  0.125
+ 2:    P12 evoC-Bap1-P12-ctrl-F-1 evoC-Bap1-P12-mut-F-2 female  0.125
+ 3:    P12 evoC-Bap1-P12-ctrl-F-2 evoC-Bap1-P12-mut-F-1 female  0.125
+ 4:    P12 evoC-Bap1-P12-ctrl-F-2 evoC-Bap1-P12-mut-F-2 female  0.125
+ 5:    P12 evoC-Bap1-P12-ctrl-M-1 evoC-Bap1-P12-mut-M-1   male  0.125
+ 6:    P12 evoC-Bap1-P12-ctrl-M-1 evoC-Bap1-P12-mut-M-2   male  0.125
+ 7:    P12 evoC-Bap1-P12-ctrl-M-2 evoC-Bap1-P12-mut-M-1   male  0.125
+ 8:    P12 evoC-Bap1-P12-ctrl-M-2 evoC-Bap1-P12-mut-M-2   male  0.125
+ 9:  adult       evoC-Bap1-ctrl-F       evoC-Bap1-mut-F female  0.250
+10:  adult    evoC-Bap1-ctrl-F-B2    evoC-Bap1-mut-F-B2 female  0.250
+11:  adult       evoC-Bap1-ctrl-M       evoC-Bap1-mut-M   male  0.250
+12:  adult    evoC-Bap1-ctrl-M-B2    evoC-Bap1-mut-M-B2   male  0.250
+        amount composition
+[1,] 0.5948306   -0.242494
+all ac20 62567 bins in 2922 eligible genes
+all ac14 62567 bins in 2922 eligible genes
+all ac10 62567 bins in 2922 eligible genes
+all P21ratio 62567 bins in 2922 eligible genes
+all P21_IP 62567 bins in 2922 eligible genes
+all P21_input 62567 bins in 2922 eligible genes
+all P7ratio 62567 bins in 2922 eligible genes
+all P7_input 62567 bins in 2922 eligible genes
+all c_adult_ac 62567 bins in 2922 eligible genes
+shared ac20 62567 bins in 2922 eligible genes
+shared P21ratio 62567 bins in 2922 eligible genes
+long ac20 41485 bins in 966 eligible genes
+long P21ratio 41485 bins in 966 eligible genes
+many_CGs ac20 54513 bins in 2756 eligible genes
+many_CGs P21ratio 54513 bins in 2756 eligible genes
+interior ac20 51041 bins in 2211 eligible genes
+interior P21ratio 51041 bins in 2211 eligible genes
+    scope reference                scale statistic  bins genes   mark
+   <char>    <char>               <char>    <char> <int> <int> <char>
+1:    all      ac20               within  contrast 22684  2922      H
+2:    all      ac20               within  contrast 22684  2922      H
+3:    all      ac20               within  contrast 22684  2922      H
+4:    all      ac20              between  contrast 26254  1168      H
+5:    all      ac20              between  contrast 26254  1168      H
+6:    all      ac20              between  contrast 26254  1168      H
+7:    all      ac20 within_minus_between  contrast 39404  2922      H
+8:    all      ac20 within_minus_between  contrast 39404  2922      H
+9:    all      ac20 within_minus_between  contrast 39404  2922      H
+         stage    estimate  sample_lo   sample_hi       df       amount
+        <char>       <num>      <num>       <num>    <num>        <num>
+1:         P12 -0.01231499 -0.1228857  0.09825574 5.000000  0.002717052
+2:       adult  0.35233661  0.3057535  0.39891976 3.000000  0.594830649
+3: interaction  0.36465160  0.2538658  0.47543742 6.088985  0.592113597
+4:         P12 -0.30696811 -0.5535308 -0.06040545 5.000000 -0.026070512
+5:       adult -2.68468823 -3.0970683 -2.27230819 3.000000  0.711849481
+6: interaction -2.37772012 -2.7707798 -1.98466046 6.091007  0.737919993
+7:         P12  0.29465312  0.1504300  0.43887621 5.000000  0.028787564
+8:       adult  3.03702483  2.5781187  3.49593100 3.000000 -0.117018832
+9: interaction  2.74237171  2.3094330  3.17531042 3.923114 -0.145806396
+   composition
+         <num>
+1: -0.01503204
+2: -0.24249404
+3: -0.22746200
+4: -0.28089760
+5: -3.39653771
+6: -3.11564011
+7:  0.26586556
+8:  3.15404367
+9:  2.88817811
+Saved weighted contrasts, individual library values, limits and the figure table in 38_gene_contacts/tables 
+	Command being timed: "Rscript 38_gene_contacts/section_38g3_scale_contrasts.R"
+	User time (seconds): 20.27
+	System time (seconds): 0.33
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 505372
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 178386
+	Voluntary context switches: 32
+	Involuntary context switches: 28
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2656
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:19:57 UTC 2026

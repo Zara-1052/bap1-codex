@@ -1,0 +1,145 @@
+Sun Dec 27 10:04:33 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34x1_four_group_matching.R
+f8b2853b85aac23580cacf5173105aa36bb83f8389bf56b2fc4c7a7962816777  34_regional/section_34x1_four_group_matching.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     arm     k     u     N
+   <int> <int> <int> <int>
+1:     1     5     5  4928
+2:     2     5     1  2075
+3:     3     1     5  1748
+4:     4     1     1  1623
+     HH HL LH LL log_nref_K log_nref_U log_nref_interaction fraction_covered_K
+[1,]  0  0  1  0  0.9843434 -0.9843434            0.9843434          0.5426747
+[2,]  0  0  1  0  1.1147448 -1.1147448            1.1147448          0.7744180
+[3,]  1  0  0  0 -1.8983252 -1.8983252           -1.8983252          0.2145908
+[4,]  1  0  0  0 -1.4420245 -1.4420245           -1.4420245          0.4584559
+     fraction_covered_U fraction_covered_interaction
+[1,]         -0.5426747                    0.5426747
+[2,]         -0.7744180                    0.7744180
+[3,]          0.2145908                    0.2145908
+[4,]          0.4584559                    0.4584559
+5_pooled_sequence ok maximum constraint error 7.795707e-07 duality gap 5.325567e-09 
+5_pooled_history insufficientOverlap maximum constraint error 10.54165 duality gap 1.124665e+13 
+5_pooled_changes insufficientOverlap maximum constraint error 34.47212 duality gap 4.117978e+13 
+5_pooled_extended insufficientOverlap maximum constraint error 112.4211 duality gap 7.019081e+13 
+5_pooled_batch1 insufficientOverlap maximum constraint error 146.6846 duality gap 7.939488e+14 
+5_pooled_batch2 insufficientOverlap maximum constraint error 53.87628 duality gap 9.983566e+13 
+5_control_sequence ok maximum constraint error 1.205124e-06 duality gap 1.376614e-09 
+5_control_history insufficientOverlap maximum constraint error 1 duality gap 8.735044e+13 
+5_control_changes insufficientOverlap maximum constraint error 111.0925 duality gap 3.785921e+13 
+5_control_extended insufficientOverlap maximum constraint error 1 duality gap 2.614476e+14 
+5_control_batch1 insufficientOverlap maximum constraint error 125.6888 duality gap 7.342433e+13 
+5_control_batch2 insufficientOverlap maximum constraint error 33.73124 duality gap 2.195918e+14 
+3_pooled_sequence ok maximum constraint error 2.928431e-07 duality gap 2.239188e-10 
+3_pooled_history ok maximum constraint error 7.671118e-07 duality gap 6.497605e-11 
+3_pooled_changes ok maximum constraint error 3.192169e-07 duality gap 9.564984e-11 
+3_pooled_extended ok maximum constraint error 1.464956e-06 duality gap 4.275664e-09 
+3_pooled_batch1 ok maximum constraint error 4.377334e-07 duality gap 4.987381e-09 
+3_pooled_batch2 ok maximum constraint error 1.000028e-06 duality gap 1.690991e-09 
+3_control_sequence ok maximum constraint error 3.241028e-07 duality gap 1.879462e-11 
+3_control_history ok maximum constraint error 5.042456e-07 duality gap 3.473277e-11 
+3_control_changes ok maximum constraint error 2.94998e-07 duality gap 1.161466e-10 
+3_control_extended ok maximum constraint error 4.510577e-07 duality gap 1.068413e-08 
+3_control_batch1 ok maximum constraint error 8.223991e-07 duality gap 1.121706e-08 
+3_control_batch2 ok maximum constraint error 8.049309e-07 duality gap 2.539335e-09 
+    n_quantiles    mark  balance              status     ESS_HH     ESS_HL
+          <int>  <char>   <char>              <char>      <num>      <num>
+ 1:           5  pooled sequence                  ok  112.21046   53.74864
+ 2:           5  pooled  history insufficientOverlap    0.00000    0.00000
+ 3:           5  pooled  changes insufficientOverlap    0.00000    0.00000
+ 4:           5  pooled extended insufficientOverlap    0.00000    0.00000
+ 5:           5  pooled   batch1 insufficientOverlap    0.00000    0.00000
+ 6:           5  pooled   batch2 insufficientOverlap    0.00000    0.00000
+ 7:           5 control sequence                  ok  119.68648   97.68348
+ 8:           5 control  history insufficientOverlap    0.00000    0.00000
+ 9:           5 control  changes insufficientOverlap    0.00000    0.00000
+10:           5 control extended insufficientOverlap    0.00000    0.00000
+11:           5 control   batch1 insufficientOverlap    0.00000    0.00000
+12:           5 control   batch2 insufficientOverlap    0.00000    0.00000
+13:           3  pooled sequence                  ok 1340.92079  944.96391
+14:           3  pooled  history                  ok  383.64259  512.09619
+15:           3  pooled  changes                  ok  255.78300  277.34835
+16:           3  pooled extended                  ok  121.30064  133.90897
+17:           3  pooled   batch1                  ok  114.39149  111.43323
+18:           3  pooled   batch2                  ok  110.92034  107.96847
+19:           3 control sequence                  ok 1289.08446 1336.53814
+20:           3 control  history                  ok  345.75066  694.77805
+21:           3 control  changes                  ok  243.36814  241.19033
+22:           3 control extended                  ok  109.41550  118.03424
+23:           3 control   batch1                  ok   98.04336   94.45389
+24:           3 control   batch2                  ok   97.79115   93.39750
+    n_quantiles    mark  balance              status     ESS_HH     ESS_HL
+       ESS_LH     ESS_LL
+        <num>      <num>
+ 1:  25.85753   76.69941
+ 2:   0.00000    0.00000
+ 3:   0.00000    0.00000
+ 4:   0.00000    0.00000
+ 5:   0.00000    0.00000
+ 6:   0.00000    0.00000
+ 7:  41.93112  103.17099
+ 8:   0.00000    0.00000
+ 9:   0.00000    0.00000
+10:   0.00000    0.00000
+11:   0.00000    0.00000
+12:   0.00000    0.00000
+13: 500.70681 1198.45486
+14: 280.55413  284.55450
+15: 185.57189  205.81936
+16: 102.51566  104.11548
+17:  88.24486   97.06244
+18:  88.27822   97.24415
+19: 667.93268 1203.12981
+20: 365.10411  257.78223
+21: 168.65517  188.40036
+22:  90.71984   91.92010
+23:  78.18791   81.01097
+24:  77.17531   81.51074
+       ESS_LH     ESS_LL
+Saved four-arm weights, checks and solution statuses in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34x1_four_group_matching.R"
+	User time (seconds): 83.14
+	System time (seconds): 2.15
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:25.18
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1665656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 7
+	Minor (reclaiming a frame) page faults: 889695
+	Voluntary context switches: 2100
+	Involuntary context switches: 143
+	Swaps: 0
+	File system inputs: 1040
+	File system outputs: 5696
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 10:05:58 UTC 2026

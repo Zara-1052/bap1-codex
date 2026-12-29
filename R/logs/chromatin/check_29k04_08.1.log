@@ -1,0 +1,31 @@
+Sun Dec 27 11:07:47 UTC 2026
+Rscript verification/chromatin/check_29k04_08.R
+29k04_sources 19 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+29k04_me2 2909 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+29k04_me3 11952 rows, 4 fields, maximum error 0 beyond 0 threshold changes 0 
+     mark      n mean_width       sd   min median   max  wide   sig
+   <char>  <int>      <num>    <num> <int>  <int> <int> <int> <int>
+1:    me2 403123   401.3554 10.95241   401    401  1114   438  6626
+2:    me3  39636   401.0000  0.00000   401    401   401     0  1693
+   inconsistent
+          <int>
+1:            0
+2:            0
+29k05_boundaries 6 rows, 11 fields, maximum error 1.110223e-16 beyond 0 threshold changes 0 
+                  which   edge n_change median_change
+                 <char> <lgcl>    <int>         <num>
+1:                  all  FALSE        0  0.000000e+00
+2:                  all   TRUE        0  0.000000e+00
+3:                  sig  FALSE        0  0.000000e+00
+4:                  sig   TRUE        0  0.000000e+00
+5: without_peak_overlap  FALSE        0  0.000000e+00
+6: without_peak_overlap   TRUE        1 -2.720043e-06
+29k06_denominators 9 rows, 10 fields, maximum error 0 beyond 0 threshold changes 0 
+29k06_ranks 9 rows, 10 fields, maximum error 6.106227e-16 beyond 0 threshold changes 0 
+29k06_profile chromatin_state first disagreement 0610009B22Rik computed Unmarked archived Other 
+29k06_profile 20915 rows, 18 fields, maximum error 0 beyond 10971 threshold changes 0 
+Error in compare_tables("29k06_profile", a, b, "gene", names(a)[vapply(a,  : 
+  Inspect 29k06_profile
+Execution halted
+Sun Dec 27 11:07:48 UTC 2026
+status=1

@@ -1,0 +1,196 @@
+Tue Dec 29 02:38:43 UTC 2026
+ /data2/codex/work/environments/astra/bin/python -B -u verification/contacts/replay_89_native.py
+22b8e428736c2095a7dd1032e5e70962332257be08268909c76a015b42e866ec  verification/contacts/replay_89_native.py
+Versions 3.12.16 2.3.5 2.3.3 1.18.1
+private replay /data2/bap1-r/work/contacts/sweep/kinetic_ww6fh9_9/kinetics comparison files /data2/codex/research/R/verification/contacts/iterations/89/first
+source circulation.py d796d177be53c67bb0fa439850c024a601b270f1d5cc87b25dd666ff944dedb9
+source evaluate.py 8eacbeca31cadd3bb4bf90609b83dec2999e2cdc30398743cbacc683588d3de5
+source example.py d5980579a3e85afaec8e869aff596c1a08b95d37b325e322034451f12a4265d6
+source flows.py a403b4453284dbd3e9c969de6893677890a5ba14c8457f3c044303ba51338499
+source groups.py aebd8316ed2cb310e7ed78b203589a85c8b144703c4566df028a038e0d384672
+source heldout.py 3774bad9ddd356cb3c31cc7b09a35bc1a8965fd638a67d7b58b0a8379a2e1755
+source validate.py 02cf7161445f929655f6f23db0b76317b9bc2f888336714bc21e5d97bc7aba1d
+dependency investigations/acquisition/tiles.py 229afa54266d2a3085539661912928b746c2092d6a7c2d809c409ba0d3114063
+dependency investigations/acquisition/trajectory.py ffa5af728cf1748b196cc9b4f664649f83b9429e00d2f6912ec3bc100aca8982
+dependency investigations/acquisition/reach.py 9eddbbe4c820a4e3041d1ef8df12bc67c549059c8c8f1015efa5347efab19a28
+dependency investigations/acquisition/midpoints.py 34e6f3426ad8090c3187ac6af9f82c7bb4212746bf2858b309ffc9366d93e5c7
+dependency investigations/acquisition/readouts.py a4947b35c278e01ae817a6886ff56fcda202c24f82a707316686296f5ede6bf3
+dependency code/core/common.py acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464
+dependency investigations/assay_model/pilot.py 53c72db2c98cfb4cd386fa9039921fbd3c4cdfd9b168513d8b96e3bf506091f1
+dependency code/core/graphics.py d2e6c33688462c3de89d81beec6fc9620d256dfef0ced3d65c8945416edee09b
+scipy 1.18.1 numpy 2.3.5
+72 matrix checks with known rates and unidentifiable no-change case passed
+loss rates np.float64(1.0) 1.000000000000005 expm total 99.9992416985045 nontriangular total 99.99999999999997 expm max discrepancy 0.0007583014954830603 IVP discrepancy 2.9976021664879227e-13
+gain rates np.float64(1.0) 1.0000000000000182 expm total 100.00042732507578 nontriangular total 99.99999999999997 expm max discrepancy 0.00042732507578024936 IVP discrepancy 2.3936408410918375e-13
+240 independent numerical integrations at varying compositions and rate checks passed
+
+Earlier arithmetic failure recovered ff3c2f1d1e1e81b729325d2fbb0f26d4e409f200f03e35c25be55d520b026734
+chr1 3072 seconds 2.9
+chr2 6144 seconds 2.8
+chr3 9216 seconds 2.0
+chr4 12288 seconds 2.3
+chr5 15360 seconds 2.4
+chr6 18432 seconds 2.1
+chr7 21504 seconds 2.1
+chr8 24552 seconds 1.9
+chr9 27608 seconds 2.0
+chr10 30672 seconds 1.9
+chr11 33728 seconds 2.2
+chr12 36800 seconds 1.6
+chr13 39872 seconds 1.7
+chr14 42936 seconds 1.6
+chr15 46000 seconds 1.5
+chr16 49032 seconds 1.3
+chr17 52104 seconds 1.5
+chr18 55176 seconds 1.3
+chr19 58216 seconds 1.0
+windows and effects reproduced 64
+direction  version             status                
+by_mean    all_unknown_h       fitted                     3
+                               mutant total unreached     1
+           all_unknown_m       fitted                     3
+                               mutant total unreached     1
+           error_control       fitted                     3
+                               mutant total unreached     1
+           error_missing_to_m  fitted                     3
+                               mutant total unreached     1
+           raw                 fitted                     3
+                               mutant total unreached     1
+gain       all_unknown_h       fitted                    13
+           all_unknown_m       fitted                    13
+           error_control       fitted                    13
+           error_missing_to_m  fitted                    13
+           raw                 fitted                    46
+loss       all_unknown_h       fitted                    13
+           all_unknown_m       fitted                    13
+           error_control       fitted                    13
+           error_missing_to_m  fitted                    13
+           raw                 fitted                    46
+direction       selection  n_min  n_max  progress  total_normal  total_mutant  h_normal  h_mutant  h_resid_linear  h_resid_share  h_error  at74_sum_err  at74_h_err
+  by_mean       atac_gain  10762  10762     0.358         3.578         1.306     5.321     4.759           2.817          2.982    2.833        -1.372       0.845
+  by_mean       atac_loss   3957   3957       NaN        -5.881         3.890     6.791     9.881          14.373         16.210      NaN         8.022       3.660
+  by_mean       ring_gain   2665   2665     0.738        13.635        10.268     7.085     6.507           1.171          1.356    1.374        -0.024       1.360
+  by_mean         ub_gain  52063  52063     1.284         8.402        10.441     9.924     9.923          -2.409         -2.907   -2.739         4.123       2.538
+     gain         ac_down   7114   7250     1.310        31.533        36.592    19.707    17.457          -5.411         -6.731   -9.218        11.863       3.051
+     gain           ac_up  10080  10670     0.771        30.001        25.061    12.827    11.589           0.874          1.192    2.263         0.785       2.701
+     gain     at_least_10 224457 240460     0.935        18.111        17.205     9.835     8.938          -0.405         -0.417   -0.173         2.935       1.832
+     gain     at_least_20  80315  84860     0.918        29.970        28.121    12.627    11.271          -0.577         -0.561   -0.148         4.132       2.359
+     gain     at_least_30  35885  37909     0.904        39.504        36.776    14.634    12.823          -0.800         -0.711   -0.152         4.733       2.681
+     gain          h_down     52     90     0.907        22.728        21.226     4.432     3.945          -0.194         -0.368    0.026         3.104       0.842
+     gain            h_up  67947  71656     0.924        30.871        29.135    14.046    12.447          -0.809         -0.769   -0.362         4.345       2.515
+     gain     k4_and_ring   3158   3295     0.648        33.615        24.280    13.728    11.211           1.295          1.898    3.276        -2.727       1.853
+     gain k4_without_ring   6554   6861     0.779        31.541        26.370    15.820    13.381           0.154          0.683    1.760         1.034       2.440
+     gain             n10  17337  18265     0.822        31.354        27.320    12.509    10.676          -0.223          0.014    0.833         2.108       1.988
+     gain          n5_all  39146  41324     0.948        29.603        28.132    12.806    11.518          -0.652         -0.719   -0.588         4.585       2.373
+     gain         no_mask  38120  39995     0.908        30.923        28.831    12.747    11.331          -0.554         -0.504   -0.032         4.067       2.382
+     gain      no_ub_ring  50966  54673     0.918        28.421        26.586    11.703    10.338          -0.609         -0.603   -0.271         3.944       2.041
+     loss         ac_down   2952   3075     0.461       -30.318       -13.403     4.841    12.143          10.002          7.398    3.915         9.224       4.602
+     loss           ac_up   2241   2395     0.946       -28.537       -26.534     9.279     8.952           0.325         -0.058   -0.741        -6.211      -1.858
+     loss     at_least_10  36174  38270     0.727       -19.330       -13.259     9.896    11.344           4.557          3.354    1.225         0.282       1.197
+     loss     at_least_20  15601  16400     0.740       -30.375       -22.208     6.020     9.174           4.773          2.717    0.759        -0.001       0.759
+     loss     at_least_30   7427   7949     0.749       -39.052       -29.961     2.143     6.460           4.816          2.261    0.636        -0.359       0.531
+     loss          h_down   3230   3460     0.757       -37.086       -30.756    -7.575    -3.618           2.664          1.271    0.766        -0.510       0.573
+     loss            h_up   7558   8041     0.710       -27.171       -18.105    14.975    17.350           7.372          5.060    1.403         0.941       1.372
+     loss     k4_and_ring    316    339     0.964       -26.578       -25.319     8.117     7.540          -0.193         -0.219   -0.505        -6.244      -1.621
+     loss k4_without_ring   2132   2287     0.899       -29.095       -25.725     7.388     7.928           1.396          0.630   -0.288        -4.795      -1.287
+     loss             n10   3497   3644     0.753       -30.687       -22.841     4.773     7.566           4.014          2.227    0.505        -0.424       0.421
+     loss          n5_all   7933   8281     0.739       -31.136       -22.681     7.772    11.053           5.391          3.042    0.798         0.047       0.806
+     loss         no_mask   7172   7517     0.740       -30.912       -22.686     4.788     7.969           4.455          2.460    0.649         0.015       0.652
+     loss      no_ub_ring  11218  11882     0.759       -30.136       -22.442     7.697    10.433           4.701          2.651    0.569        -0.605       0.478
+target sets 3232 ineligible 64
+direction   selection trained metric  complete  observed  predicted  linear  error  linear_error  error_mae  linear_error_mae  err_min  err_max
+     gain     ac_down    gain      t         8    76.449     68.819  69.449  7.630         6.999      7.630             6.999    7.047    8.549
+     gain     ac_down    gain      h         8    26.590     27.373  27.624 -0.783        -1.035      0.795             1.035   -1.410   -0.147
+     gain       ac_up    gain      t         8    61.439     64.948  64.531 -3.508        -3.091      3.508             3.091   -4.058   -3.094
+     gain       ac_up    gain      h         8    19.335     19.186  19.781  0.148        -0.446      0.280             0.480   -0.045    0.350
+     gain at_least_20    gain      t         8    68.892     68.895  68.895 -0.003        -0.002      0.305             0.351   -0.351    0.349
+     gain at_least_20    gain      h         8    19.479     19.627  20.055 -0.148        -0.576      0.223             0.576   -0.384    0.111
+     gain at_least_20    loss      t         8    68.892     64.754  62.678  4.139         6.214      4.139             6.214    3.050    5.067
+     gain at_least_20    loss      h         8    19.479     17.120  17.439  2.359         2.040      2.359             2.040    1.844    2.844
+     gain k4_and_ring    gain      t         8    50.822     58.394  58.086 -7.572        -7.264      7.572             7.264   -8.038   -6.925
+     gain k4_and_ring    gain      h         8    17.739     18.754  19.408 -1.016        -1.669      1.016             1.669   -1.230   -0.712
+     loss     ac_down    loss      t         8    52.665     43.446  43.908  9.218         8.757      9.218             8.757    8.449   10.045
+     loss     ac_down    loss      h         8    25.075     20.468  16.466  4.607         8.609      4.607             8.609    4.126    4.854
+     loss       ac_up    loss      t         8    43.499     49.721  49.180 -6.222        -5.681      6.222             5.681   -7.105   -5.329
+     loss       ac_up    loss      h         8    22.176     24.028  19.997 -1.852         2.179      1.852             2.179   -2.297   -1.286
+     loss at_least_20    gain      t         8    44.912     39.362  38.618  5.549         6.294      5.549             6.294    4.225    6.725
+     loss at_least_20    gain      h         8    22.325     20.276  18.805  2.049         3.520      2.049             3.520    1.535    2.443
+     loss at_least_20    loss      t         8    44.912     44.921  44.918 -0.009        -0.006      0.643             0.638   -0.781    0.763
+     loss at_least_20    loss      h         8    22.325     21.560  17.545  0.765         4.781      0.765             4.781    0.428    1.054
+     loss k4_and_ring    loss      t         2    42.561     48.653  48.284 -6.092        -5.723      6.092             5.723   -6.885   -5.298
+     loss k4_and_ring    loss      h         2    21.398     22.828  19.358 -1.430         2.040      1.485             2.097   -1.505   -1.355
+gain ac_down 9
+gain ac_up 18
+gain at_least_20 27
+gain k4_and_ring 36
+loss ac_down 45
+loss ac_up 54
+loss at_least_20 63
+loss k4_and_ring 72
+direction  unmeasured status      a      b  t_min  t_max  h_obs  h_min  h_max  h_miss_low
+     gain       0.000 fitted  0.702  0.291  0.918  0.918 19.479 19.627 19.627      -0.148
+     gain       0.025 fitted  0.711  0.299  0.917  0.917 19.479 19.621 19.621      -0.142
+     gain       0.050 fitted  0.720  0.306  0.916  0.916 19.479 19.615 19.615      -0.136
+     gain       0.100 fitted  0.738  0.322  0.915  0.915 19.479 19.603 19.603      -0.124
+     gain       0.250 fitted  0.793  0.369  0.910  0.910 19.479 19.567 19.567      -0.088
+     gain       0.500 fitted  0.888  0.448  0.900  0.900 19.479 19.508 19.508      -0.029
+     gain       1.000 fitted  1.094  0.608  0.874  0.874 19.479 19.385 19.385       0.095
+     gain       2.000 fitted  1.567  0.940  0.784  0.784 19.479 19.088 19.088       0.391
+     gain       4.000 fitted  2.781  1.669  0.499  0.499 19.479 18.400 18.400       1.080
+     loss       0.000 fitted  1.132  1.489  0.740  0.740 22.325 21.566 21.566       0.759
+     loss       0.025 fitted  1.176  1.538  0.737  0.737 22.325 21.669 21.669       0.657
+     loss       0.050 fitted  1.221  1.586  0.733  0.733 22.325 21.771 21.771       0.555
+     loss       0.100 fitted  1.312  1.683  0.726  0.726 22.325 21.974 21.974       0.352
+     loss       0.250 fitted  1.605  1.967  0.700  0.700 22.325 22.577 22.577      -0.251
+     loss       0.500 fitted  2.168  2.437  0.646  0.646 22.325 23.566 23.566      -1.241
+     loss       1.000 fitted  3.639  3.493  0.500  0.500 22.325 25.273 25.273      -2.947
+     loss       2.000 fitted  7.292  6.461  0.271  0.271 22.325 26.177 26.177      -3.851
+     loss       4.000 fitted 14.597 12.932  0.135  0.135 22.325 26.181 26.181      -3.856
+  direction  selected_rate  first_oxidation  ...  formation     t_min    h_miss_low
+0      gain       0.619515         0.485705  ...   0.935704  0.895127 -1.421085e-14
+1      loss       0.187285         1.478735  ...   0.187285  0.711555 -2.344791e-13
+
+[2 rows x 7 columns]
+                     table                                                         archived                                                         replayed
+           by_group.tsv.gz cf216778f81117a62ac561b8b53a46154e180f424b690d7b2eec09e136c5f4e1 cf216778f81117a62ac561b8b53a46154e180f424b690d7b2eec09e136c5f4e1
+         comparison.tsv.gz 8610385fa4cdda9d6cc5a237803fff558cd9c2b7c2e91eb667dc71581f39b244 8610385fa4cdda9d6cc5a237803fff558cd9c2b7c2e91eb667dc71581f39b244
+  composition_chrom.tsv.gz 9494c7e728307fc296e542fe7364faa4b441479b790b30a35f405541db2e55be 9494c7e728307fc296e542fe7364faa4b441479b790b30a35f405541db2e55be
+     composition_pools.tsv db25b8f8487eb700523658ed90dd1396e279149120352ecc21378c06939c472b db25b8f8487eb700523658ed90dd1396e279149120352ecc21378c06939c472b
+             endpoints.tsv 48731a44da9147d66ec7d24f3639ee9fb9c149c7a03576d68650b58ca87e8ee1 48731a44da9147d66ec7d24f3639ee9fb9c149c7a03576d68650b58ca87e8ee1
+         exact_example.tsv f43d784a32881c935d838231fffe0041c5912394025896e264203c0a7c972d34 f43d784a32881c935d838231fffe0041c5912394025896e264203c0a7c972d34
+          figure_paths.tsv 503adf74c4c299195ae0232631b9a723e31a78f20b568eea879475546a79ecd1 503adf74c4c299195ae0232631b9a723e31a78f20b568eea879475546a79ecd1
+               heldout.tsv 1264aa5088370224585ae0309cb5bdee694d11a3c2d4f1b268fc0787aa2615ba 1264aa5088370224585ae0309cb5bdee694d11a3c2d4f1b268fc0787aa2615ba
+heldout_predictions.tsv.gz e0632cfda09d462125489e50b1531f06e552da6c7f1335354cbdb567a8a11e81 e0632cfda09d462125489e50b1531f06e552da6c7f1335354cbdb567a8a11e81
+            ineligible.tsv ef9e1c18e9af33835b46a822708b682bc8e301843699193f4389ee01ac5d58e3 ef9e1c18e9af33835b46a822708b682bc8e301843699193f4389ee01ac5d58e3
+          omissions.tsv.gz 04b4ded037ca7027ca3b193952eddb3e0f55fd8badb7986d6d2e7119e35f12a5 04b4ded037ca7027ca3b193952eddb3e0f55fd8badb7986d6d2e7119e35f12a5
+           return_flow.tsv af30012170a142ae2acf6be3a333a2fa897afbe08f37a24a2e254f5c98b29d29 af30012170a142ae2acf6be3a333a2fa897afbe08f37a24a2e254f5c98b29d29
+      selection_checks.tsv 2b52017b93a12f57c57314951440549ddcf629dedb1bfba6429d4024fff320f0 2b52017b93a12f57c57314951440549ddcf629dedb1bfba6429d4024fff320f0
+              training.tsv 426c0a5f1a83f2158fd73fa70061f2aacf52c0239d937842d4e465492dbf25fc 426c0a5f1a83f2158fd73fa70061f2aacf52c0239d937842d4e465492dbf25fc
+study text 191d7ca8 d3d3e55cc68446c6ec6e18a37050f4cc93c2cf745ee4b61b1f691fcd6a75e188
+study text 0fc1e194 a726584c986d0e32eeb00e646ab737418f3c23d26dd5077c7c45e0257c7e1115
+Matched printed validation, historical diagnostic, every result stream and release notes.
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/contacts/replay_89_native.py"
+	User time (seconds): 57.22
+	System time (seconds): 2.56
+	Percent of CPU this job got: 92%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1393832
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 16
+	Minor (reclaiming a frame) page faults: 664341
+	Voluntary context switches: 12492
+	Involuntary context switches: 210
+	Swaps: 0
+	File system inputs: 3120184
+	File system outputs: 28832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:39:47 UTC 2026

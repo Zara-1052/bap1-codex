@@ -1,0 +1,65 @@
+Sun Dec 27 13:11:17 UTC 2026
+Rscript 29_regions/section_29i09_developmental_groups.R
+   landmark  chrom    center valid_zero valid_center valid_near valid_outer
+     <char> <char>     <int>     <lgcl>       <lgcl>     <lgcl>      <lgcl>
+1:   ub_105  chr15  53823534       TRUE         TRUE      FALSE        TRUE
+2:   ub_240  chr12  59129852       TRUE         TRUE      FALSE        TRUE
+3:  ub_1150   chr2 113323840       TRUE         TRUE      FALSE        TRUE
+4:  ub_3872  chr10  63099294       TRUE         TRUE      FALSE        TRUE
+5:  ub_4249   chr3  60502581       TRUE         TRUE      FALSE        TRUE
+6: ub_10869  chr18  13305482       TRUE         TRUE      FALSE        TRUE
+   valid_distant valid_far included
+          <lgcl>    <lgcl>   <lgcl>
+1:          TRUE      TRUE    FALSE
+2:          TRUE     FALSE    FALSE
+3:          TRUE      TRUE    FALSE
+4:          TRUE      TRUE    FALSE
+5:          TRUE      TRUE    FALSE
+6:          TRUE      TRUE    FALSE
+        25%         75% 
+-0.63273618 -0.06262825 
+   landmark outer_P21mP7 center_P21mP7  outer_gc outer_cpg
+     <char>        <num>         <num>     <num>     <num>
+1:     ub_0   -1.1388154    -3.8050655 0.4308875    9.8125
+2:     ub_2   -1.5096697    -0.9480892 0.4039500    6.5625
+3:     ub_3   -0.0591378    -0.4483036 0.3910750    6.3000
+ [1] "Fold"                "Conc_ctrl"           "lnwidth"            
+ [4] "ub_c"                "ub_d"                "n_ub_d"             
+ [7] "n_ub_c"              "ac_c"                "ac_d"               
+[10] "n_ac_c"              "n_ac_d"              "gc"                 
+[13] "lnref"               "depth"               "lntss"              
+[16] "protein_body"        "cgi"                 "e_me3_c"            
+[19] "atac_c"              "Fold_sq"             "ub_c_sq"            
+[22] "ub_d_sq"             "ac_c_sq"             "ac_d_sq"            
+[25] "atac_c_sq"           "e_me3_c_sq"          "gc_sq"              
+[28] "lnref_sq"            "lntss_sq"            "ub_c_by_ub_d"       
+[31] "ac_c_by_ac_d"        "ub_d_by_ac_d"        "chr10"              
+[34] "chr11"               "chr12"               "chr13"              
+[37] "chr14"               "chr15"               "chr16"              
+[40] "chr17"               "chr18"               "chr19"              
+[43] "chr2"                "chr3"                "chr4"               
+[46] "chr5"                "chr6"                "chr7"               
+[49] "chr8"                "chr9"                "outer_gc"           
+[52] "outer_cpg"           "pc_c"                "outer_ub_c"         
+[55] "outer_ub_d"          "outer_ac_c"          "outer_ac_d"         
+[58] "outer_atac_c"        "outer_P21mP7_input"  "center_P21mP7_input"
+There were 33 warnings (use warnings() to see them)
+      scope      model accepted failed
+     <char>     <char>    <int>  <int>
+ 1:     all unadjusted       18      0
+ 2:     all      local       18      0
+ 3:     all   regional        4      0
+ 4:     all trajectory        4      0
+ 5:     all       full        4      0
+ 6:     all baseline_A        3      1
+ 7:     all baseline_B        3      1
+ 8: holdout unadjusted       18      0
+ 9: holdout      local       18      0
+10: holdout   regional        3      1
+11: holdout trajectory        0      4
+12: holdout       full        0      4
+13: holdout baseline_A        0      4
+14: holdout baseline_B        0      4
+Saved 93 supported regional tests among 112 attempts in 29_regions/tables 
+Sun Dec 27 13:11:31 UTC 2026
+status=0

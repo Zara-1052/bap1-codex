@@ -1,0 +1,72 @@
+Mon Dec 28 22:07:02 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export AUDIT_VALIDATION_IDS=H3K27acEarlyMut4,H2AK119ubEarlyMut4,RING1B_260810_2_mut;  Rscript 92_provenance/section_92a_template_identity.R
+4cc1ed5f40c00448076728b7f4d2deffd8b6af2a852d9d39f94c0722011f9185  92_provenance/section_92a_template_identity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+            mark                route     N
+          <char>               <char> <int>
+1:  RING1B_adult       polycomb_pairs     8
+2: H2AK119ub_P12   other_assays_pairs     8
+3:      H3K27me3       polycomb_pairs     8
+4:       H3K27ac astra_original_pairs     8
+2026-12-28 22:07:02 comparing H3K27acEarlyMut4 
+2026-12-28 22:07:24 H3K27acEarlyMut4 7672429 pairs 3834396 positive-TLEN records
+            library fixed_rows fixed_q30 ref_q30_pairmin
+             <char>      <int>     <int>           <int>
+1: H3K27acEarlyMut4    7672429   7369328         7369328
+2026-12-28 22:07:24 comparing H2AK119ubEarlyMut4 
+2026-12-28 22:07:33 H2AK119ubEarlyMut4 6722356 pairs 3361250 positive-TLEN records
+              library fixed_rows fixed_q30 ref_q30_pairmin
+               <char>      <int>     <int>           <int>
+1: H2AK119ubEarlyMut4    6722356   6352017         6352017
+2026-12-28 22:07:34 comparing RING1B_260810_2_mut 
+2026-12-28 22:08:11 RING1B_260810_2_mut 22663832 pairs 11359995 positive-TLEN records
+               library fixed_rows fixed_q30 ref_q30_pairmin
+                <char>      <int>     <int>           <int>
+1: RING1B_260810_2_mut   22663832  21588787        21588787
+Saved 3 complete library comparisons in 92_provenance/tables/templates 
+	Command being timed: "Rscript 92_provenance/section_92a_template_identity.R"
+	User time (seconds): 54.60
+	System time (seconds): 13.88
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5406140
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 6267115
+	Voluntary context switches: 3061
+	Involuntary context switches: 159
+	Swaps: 0
+	File system inputs: 639120
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:08:11 UTC 2026

@@ -1,0 +1,89 @@
+Sat Dec 26 11:20:47 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/38g12_rounding_before.R
+b75b9a1cb2ea09be8f8999a0c399601766c568ea847a7a92c74d8192e18343de  verification/contacts/38g12_rounding_before.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+22369 changed means out of 71200 
+    chrom    start  gene    first c_adult_ac initial_low correct_low
+   <char>    <int> <int>    <num>      <num>      <lgcl>      <lgcl>
+1:   chr3 57460000  3553 22.30239   22.30239       FALSE        TRUE
+2:   chr3 57555000  3553 22.30239   22.30239        TRUE       FALSE
+      mark       stage       first   corrected        change changed_sign
+    <char>      <char>       <num>       <num>         <num>       <lgcl>
+ 1:      M         P12  0.01985317  0.01982912 -2.405221e-05        FALSE
+ 2:      M       adult  0.99738416  0.99732724 -5.692705e-05        FALSE
+ 3:      M interaction  0.97753099  0.97749812 -3.287484e-05        FALSE
+ 4:      H         P12  0.01353740  0.01350893 -2.847165e-05        FALSE
+ 5:      H       adult  0.40633205  0.40642129  8.924677e-05        FALSE
+ 6:      H interaction  0.39279465  0.39291237  1.177184e-04        FALSE
+ 7:      T         P12  0.03280377  0.03277187 -3.189669e-05        FALSE
+ 8:      T       adult  1.40637812  1.40640780  2.968532e-05        FALSE
+ 9:      T interaction  1.37357435  1.37363593  6.158200e-05        FALSE
+10:      S         P12  0.03339057  0.03333805 -5.252386e-05        FALSE
+11:      S       adult  1.40371621  1.40374853  3.231972e-05        FALSE
+12:      S interaction  1.37032564  1.37041049  8.484358e-05        FALSE
+13:      F         P12  0.09232523  0.09229757 -2.765839e-05        FALSE
+14:      F       adult -0.43494566 -0.43484965  9.600757e-05        FALSE
+15:      F interaction -0.52727089 -0.52714722  1.236660e-04        FALSE
+    changed_interval
+              <lgcl>
+ 1:            FALSE
+ 2:            FALSE
+ 3:            FALSE
+ 4:            FALSE
+ 5:            FALSE
+ 6:            FALSE
+ 7:            FALSE
+ 8:            FALSE
+ 9:            FALSE
+10:            FALSE
+11:            FALSE
+12:            FALSE
+13:            FALSE
+14:            FALSE
+15:            FALSE
+	Command being timed: "Rscript verification/contacts/38g12_rounding_before.R"
+	User time (seconds): 5.24
+	System time (seconds): 0.79
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 641744
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 338036
+	Voluntary context switches: 1715
+	Involuntary context switches: 36
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 11:20:53 UTC 2026

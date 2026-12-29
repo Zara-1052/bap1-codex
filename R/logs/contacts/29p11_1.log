@@ -1,0 +1,203 @@
+Sun Dec 27 15:07:28 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p11_partner_effects.R
+ef0288aaa259f61f3c3bc0d3bb9945679f93555e80a09a7893336b67eaac50f9  29_contacts/section_29p11_partner_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+              ctrl_M1      ctrl_M2     ctrl_M3      mut_M1       mut_M2
+higher_me3 2.98790581  2.802066163  2.86699748  2.84528402  2.873501765
+lower_me3  2.96268802  2.815055948  2.89686730  2.87108679  2.882700846
+log2_ratio 0.01222796 -0.006672574 -0.01495297 -0.01302427 -0.004611192
+                mut_M3
+higher_me3  2.88200277
+lower_me3   2.92597206
+log2_ratio -0.02184427
+     control       mutant       effect          low         high           gt 
+-0.003132527 -0.013159911 -0.010027384 -0.038486874  0.018432107  3.000000000 
+          lt           se       rank_p 
+ 6.000000000  0.009457945  0.500000000 
+     panel     n          readout early_effect  adult_effect     adult_low
+    <char> <int>           <char>        <num>         <num>         <num>
+ 1:     P7  1140               oe -0.001783140 -0.0100273838 -0.0384868745
+ 2:     P7  1140          central  0.014532642 -0.0145921653 -0.0661064837
+ 3:     P7  1140          bg_same  0.007761600 -0.0044149009 -0.0102537266
+ 4:     P7  1140          bg_bait -0.003823802 -0.0055470116 -0.0138953797
+ 5:     P7  1140       bg_partner -0.005563493  0.0002571045 -0.0126860539
+ 6:     P7  1140         coverage  0.005366008  0.0020820696 -0.0115547607
+ 7:     P7  1140    relative_same -0.009544740 -0.0056124830 -0.0352396154
+ 8:     P7  1140    relative_bait  0.002040662 -0.0044803722 -0.0391803929
+ 9:     P7  1140 relative_partner  0.003780353 -0.0102844883 -0.0305901772
+10:     P7  1140          avg_log -0.002231131 -0.0160208401 -0.0380848934
+11:     ub   154               oe  0.018896173 -0.0037465041 -0.0659248238
+12:     ub   154          central  0.020620440  0.0451053045 -0.0910739944
+13:     ub   154          bg_same  0.006049535 -0.0131479074 -0.0479521869
+14:     ub   154          bg_bait  0.013145509  0.0211346806 -0.0002480866
+15:     ub   154       bg_partner -0.001793883 -0.0101143124 -0.0370619493
+16:     ub   154         coverage -0.006115441 -0.0073529319 -0.0369087338
+17:     ub   154    relative_same  0.012846638  0.0094014033 -0.0513947287
+18:     ub   154    relative_bait  0.005750665 -0.0248811847 -0.0845947691
+19:     ub   154 relative_partner  0.020690056  0.0063678084 -0.0707976782
+20:     ub   154          avg_log  0.025308444 -0.0131859803 -0.0543090659
+     panel     n          readout early_effect  adult_effect     adult_low
+     adult_high jack_adult_low jack_adult_high
+          <num>          <num>           <num>
+ 1: 0.018432107   -0.032708369     0.012653601
+ 2: 0.036922153   -0.063883691     0.034699361
+ 3: 0.001423925   -0.015536716     0.006706914
+ 4: 0.002801356   -0.015085097     0.003991074
+ 5: 0.013200263   -0.018964658     0.019478867
+ 6: 0.015718900   -0.004134792     0.008298931
+ 7: 0.024014650   -0.034414714     0.023189748
+ 8: 0.030219649   -0.029243034     0.020282290
+ 9: 0.010021201   -0.033173475     0.012604499
+10: 0.006043213   -0.033628925     0.001587245
+11: 0.058431816   -0.078251089     0.070758081
+12: 0.181284603   -0.041764994     0.131975603
+13: 0.021656372   -0.041845185     0.015549371
+14: 0.042517448   -0.007372561     0.049641922
+15: 0.016833324   -0.055520613     0.035291988
+16: 0.022202870   -0.028085984     0.013380121
+17: 0.070197535   -0.079080448     0.097883254
+18: 0.034832400   -0.103971944     0.054209575
+19: 0.083533295   -0.058404417     0.071140034
+20: 0.027937105   -0.037830021     0.011458060
+     adult_high jack_adult_low jack_adult_high
+Saved ranking effects and omissions for training 
+     panel     n          readout  early_effect  adult_effect    adult_low
+    <char> <int>           <char>         <num>         <num>        <num>
+ 1:     P7   661               oe  1.016715e-02 -0.0068083355 -0.020362309
+ 2:     P7   661          central  3.020650e-02 -0.0201806617 -0.083401382
+ 3:     P7   661          bg_same -7.708565e-03 -0.0268651255 -0.048347323
+ 4:     P7   661          bg_bait -2.161206e-03 -0.0179368471 -0.030452182
+ 5:     P7   661       bg_partner  6.416628e-03 -0.0016548126 -0.015783186
+ 6:     P7   661         coverage  8.156110e-03 -0.0028924291 -0.017057220
+ 7:     P7   661    relative_same  1.787571e-02  0.0200567899  0.003148080
+ 8:     P7   661    relative_bait  1.232835e-02  0.0111285116 -0.005164468
+ 9:     P7   661 relative_partner  3.750518e-03 -0.0051535229 -0.015475998
+10:     P7   661          avg_log  8.387398e-03 -0.0040538755 -0.009139352
+11:     ub    49               oe -1.104800e-02 -0.0176085881 -0.121357463
+12:     ub    49          central  3.225967e-05  0.0383362224 -0.141894042
+13:     ub    49          bg_same  1.693062e-04 -0.0246948790 -0.100185180
+14:     ub    49          bg_bait -1.560277e-02 -0.0525078058 -0.081571957
+15:     ub    49       bg_partner  6.018913e-03  0.0034935031 -0.025168238
+16:     ub    49         coverage -3.132109e-03  0.0008689622 -0.029251384
+17:     ub    49    relative_same -1.121730e-02  0.0070862909 -0.099349482
+18:     ub    49    relative_bait  4.554771e-03  0.0348992177 -0.063124460
+19:     ub    49 relative_partner -1.706691e-02 -0.0211020912 -0.126464226
+20:     ub    49          avg_log  6.906403e-03 -0.0035992153 -0.076499213
+     panel     n          readout  early_effect  adult_effect    adult_low
+      adult_high jack_adult_low jack_adult_high
+           <num>          <num>           <num>
+ 1:  0.006745637    -0.04668442     0.033067748
+ 2:  0.043040059    -0.12917644     0.088815119
+ 3: -0.005382928    -0.04462811    -0.009102137
+ 4: -0.005421513    -0.03197478    -0.003898913
+ 5:  0.012473561    -0.02160892     0.018299290
+ 6:  0.011272362    -0.01086157     0.005076708
+ 7:  0.036965500    -0.03369770     0.073811284
+ 8:  0.027421492    -0.03812767     0.060384696
+ 9:  0.005168952    -0.03750338     0.027196330
+10:  0.001031601    -0.03297282     0.024865065
+11:  0.086140287    -0.22346951     0.188252334
+12:  0.218566487    -0.20516512     0.281837564
+13:  0.050795422    -0.06953260     0.020142838
+14: -0.023443655    -0.12133631     0.016320702
+15:  0.032155244    -0.05300487     0.059991872
+16:  0.030989308    -0.01943698     0.021174906
+17:  0.113522064    -0.16313261     0.177305196
+18:  0.132922896    -0.15246626     0.222264698
+19:  0.084260043    -0.26317764     0.220973457
+20:  0.069300783    -0.15614525     0.148946820
+      adult_high jack_adult_low jack_adult_high
+Saved ranking effects and omissions for holdout 
+     panel     n          readout  early_effect  adult_effect    adult_low
+    <char> <int>           <char>         <num>         <num>        <num>
+ 1:     P7  1801               oe  0.0022463885 -8.916462e-03 -0.029452822
+ 2:     P7  1801          central  0.0196007508 -1.612995e-02 -0.052336285
+ 3:     P7  1801          bg_same  0.0023556523 -1.237616e-02 -0.015615805
+ 4:     P7  1801          bg_bait -0.0032507642 -9.899905e-03 -0.020376520
+ 5:     P7  1801       bg_partner -0.0014543514 -4.170992e-04 -0.012270170
+ 6:     P7  1801         coverage  0.0063251778  3.246899e-04 -0.009001381
+ 7:     P7  1801    relative_same -0.0001092638  3.459702e-03 -0.016112126
+ 8:     P7  1801    relative_bait  0.0054971527  9.834436e-04 -0.028004485
+ 9:     P7  1801 relative_partner  0.0037007399 -8.499363e-03 -0.018246920
+10:     P7  1801          avg_log  0.0016660636 -1.162874e-02 -0.026176846
+11:     ub   203               oe  0.0119898698 -7.006909e-03 -0.060209588
+12:     ub   203          central  0.0165750541  4.423826e-02 -0.084363399
+13:     ub   203          bg_same  0.0046687846 -1.588712e-02 -0.051247055
+14:     ub   203          bg_bait  0.0063012753  3.606576e-03 -0.009530831
+15:     ub   203       bg_partner  0.0001129795 -6.950587e-03 -0.030201256
+16:     ub   203         coverage -0.0055265428 -5.589169e-03 -0.031081071
+17:     ub   203    relative_same  0.0073210852  8.880215e-03 -0.053019072
+18:     ub   203    relative_bait  0.0056885945 -1.061348e-02 -0.070213533
+19:     ub   203 relative_partner  0.0118768903 -5.632213e-05 -0.080610738
+20:     ub   203          avg_log  0.0208665724 -1.087193e-02 -0.045222629
+     panel     n          readout  early_effect  adult_effect    adult_low
+       adult_high jack_adult_low jack_adult_high
+            <num>          <num>           <num>
+ 1:  0.0116198978   -0.026092628     0.008259704
+ 2:  0.0200763892   -0.055796929     0.023537034
+ 3: -0.0091365226   -0.021987400    -0.002764927
+ 4:  0.0005767094   -0.017391692    -0.002408119
+ 5:  0.0114359715   -0.013203594     0.012369395
+ 6:  0.0096507610   -0.004376228     0.005025608
+ 7:  0.0230315296   -0.018935249     0.025854652
+ 8:  0.0299713721   -0.018628037     0.020594924
+ 9:  0.0012481945   -0.024715528     0.007716803
+10:  0.0029193560   -0.024412459     0.001154970
+11:  0.0461957700   -0.069239318     0.055225500
+12:  0.1728399262   -0.028813222     0.117289749
+13:  0.0194728073   -0.038224413     0.006450166
+14:  0.0167439825   -0.026504844     0.033717996
+15:  0.0163000825   -0.041018479     0.027117306
+16:  0.0199027323   -0.021157885     0.009979547
+17:  0.0707795021   -0.060138480     0.077898910
+18:  0.0489865632   -0.074922823     0.053695853
+19:  0.0804980937   -0.059201165     0.059088521
+20:  0.0234787623   -0.040456626     0.018712759
+       adult_high jack_adult_low jack_adult_high
+Saved ranking effects and omissions for all 
+	Command being timed: "Rscript 29_contacts/section_29p11_partner_effects.R"
+	User time (seconds): 5.81
+	System time (seconds): 0.19
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 244660
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 71088
+	Voluntary context switches: 25
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:07:34 UTC 2026

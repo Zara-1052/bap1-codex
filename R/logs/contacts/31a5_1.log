@@ -1,0 +1,89 @@
+Sun Dec 27 17:25:22 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 31_panels/section_31a5_pc1_width.R
+f634df8044abb84305625addaf69f95105f0383320eb5ac370e38afcc3b37931  31_panels/section_31a5_pc1_width.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   autosome  decision  rows measurements changed_bins effect_changed
+     <lgcl>    <char> <int>        <num>        <int>          <int>
+1:    FALSE unchanged  8609         1889         1688           1585
+2:     TRUE unchanged 95418        20856        18671          17519
+3:     TRUE      lost    22           26           22             20
+4:    FALSE      lost     1            1            1              1
+5:     TRUE     added    20           23           20             18
+6:    FALSE     added     1            2            1              0
+      max_abs_q
+          <num>
+1: 0.0186122770
+2: 0.0338922275
+3: 0.0021573879
+4: 0.0003807939
+5: 0.0022333801
+6: 0.0015936065
+               id  chrom     start       end autosome shift_fixed   q_fixed
+           <char> <char>     <int>     <int>   <lgcl>       <num>     <num>
+1: chr8-108200000   chr8 108200000 108225000     TRUE      -0.058 0.0500457
+   call_fixed changes   shift_bed      q_bed call_bed decision
+       <lgcl>   <num>       <num>      <num>   <lgcl>   <char>
+1:      FALSE       1 -0.05766667 0.04978531     TRUE    added
+    stage     name n_before n_after removed added
+   <char>   <char>    <int>   <int>   <int> <int>
+1:    old   A_cmpt    35549   35549       0     0
+2: by_bin   A_cmpt    43949   43949       0     0
+3:    old   B_cmpt    38583   38583       0     0
+4: by_bin   B_cmpt    50482   50482       0     0
+5:    old   PC1_up    18776   18779       1     4
+6: by_bin   PC1_up    19676   19679       1     4
+7:    old PC1_down    24907   24903      20    16
+8: by_bin PC1_down    27112   27108      20    16
+   shared flip_change shifted_change positive_change
+    <int>       <int>          <int>           <int>
+1:  95394           0              0               0
+   before after above_zero_before above_zero_after shift_before shift_after
+    <int> <int>             <int>            <int>        <int>       <int>
+1:   1414  1414               430              430          604         604
+Saved altered adult PC1 membership and the fixed-P13 comparison in 31_panels/tables/homer 
+	Command being timed: "Rscript 31_panels/section_31a5_pc1_width.R"
+	User time (seconds): 9.18
+	System time (seconds): 0.35
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.54
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 552756
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 147887
+	Voluntary context switches: 38
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 12832
+	File system outputs: 31688
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:25:32 UTC 2026

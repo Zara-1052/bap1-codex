@@ -1,0 +1,12 @@
+--- e9d1138f7009310b09b386d345273ba6481daf55/investigations/fragments/align.py
++++ research/investigations/fragments/align.py
+@@ -40,7 +40,8 @@
+     return gb
+ 
+ def fetch(dest,url,size,md5):
+-    assert url.startswith(("https://sra-pub-src-1.s3.amazonaws.com/","https://sra-pub-run-odp.s3.amazonaws.com/"))
++    assert url.startswith(("https://sra-pub-src-1.s3.amazonaws.com/","https://sra-pub-src-2.s3.amazonaws.com/",
++                           "https://sra-pub-run-odp.s3.amazonaws.com/"))
+     if not dest.exists() or dest.stat().st_size!=size:
+         free()
+         subprocess.run(command(["curl","--fail","--location","--silent","--show-error","--retry","5",

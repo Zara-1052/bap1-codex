@@ -1,0 +1,69 @@
+Tue Dec 29 05:05:02 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_31o6.R
+a7e872cf302d5ee7fc0da2b1f6eb50c5dd606e3a810d3e0bf3d2ee5c612193ca  verification/contacts/check_31o6.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           QuerySet     TargetSet original_odds      log2OR original_q
+             <char>        <char>         <num>       <num>      <num>
+1:           DEG_up TAD_invariant    0.04167547 -0.02250760  0.8680521
+2:      K119ub_down TAD_invariant    0.02714613 -0.37781128  0.7713182
+3: K119ub_invariant TAD_invariant    0.02937505 -0.03666185  0.4780635
+4:        K119ub_up TAD_invariant   -0.04018831  0.13479919  0.3733210
+5:  K27ac_invariant TAD_invariant   -0.04491116 -0.11650240  0.2505667
+           padj    exact_adj
+          <num>        <num>
+1: 1.000000e+00 1.000000e+00
+2: 2.309998e-05 1.643865e-05
+3: 3.521406e-01 3.515596e-01
+4: 1.646645e-03 1.585772e-03
+5: 4.406496e-03 4.566341e-03
+                         stage fields      largest failures
+                        <char>  <int>        <num>    <int>
+1: whole TAD target BED counts      4 0.000000e+00        0
+2:            independent odds      5 4.440892e-15        0
+All checked fields met the specified criteria. See verification/contacts/31o6.tsv
+	Command being timed: "Rscript verification/contacts/check_31o6.R"
+	User time (seconds): 2.57
+	System time (seconds): 0.10
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 149900
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 44183
+	Voluntary context switches: 36
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 296
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 05:05:04 UTC 2026

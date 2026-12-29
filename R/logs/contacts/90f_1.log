@@ -1,0 +1,187 @@
+Mon Dec 28 21:17:52 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90f_retention.R
+ef9d12dbf4c6240ed3d178ce9f40b3496da5b3736559bba1690229282d61084b  90_genotype/section_90f_retention.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+               library condition  core flank core_cpg_rows
+                <char>    <char> <num> <num>         <int>
+1:    evoC-Bap1-ctrl-F   control   450  4457            38
+2: evoC-Bap1-ctrl-F-B2   control   444  5011            38
+3:    evoC-Bap1-ctrl-M   control   410  3959            38
+4: evoC-Bap1-ctrl-M-B2   control   574  5520            38
+5:     evoC-Bap1-mut-F    mutant   103  5580            33
+6:  evoC-Bap1-mut-F-B2    mutant   132  4552            36
+7:     evoC-Bap1-mut-M    mutant    94  5119            35
+8:  evoC-Bap1-mut-M-B2    mutant   118  5453            38
+evoC-Bap1-mut-F-B2 retention 0.2925611 
+                    assay  stage eligible  locus     N
+                   <char> <char>   <lgcl> <lgcl> <int>
+1:                evoC_CG    P12     TRUE  FALSE    84
+2:                evoC_CG  adult     TRUE  FALSE    87
+3:                    HiC  adult    FALSE  FALSE   192
+4:                    HiC    P13    FALSE  FALSE   186
+5: deep_EMseq_CH_features  adult     TRUE  FALSE     8
+6:          pilot_WGBS_CG  adult     TRUE  FALSE   565
+7:          pilot_WGBS_CG  adult     TRUE   TRUE     1
+8:      pilot_EM_CH_sites  adult     TRUE  FALSE   129
+(Intercept)           V 
+  0.0039901   1.3699633 
+                    assay  stage null_loci observations        phi
+                   <char> <char>     <int>        <int>      <num>
+1:                evoC_CG    P12      1491        11916  3.0219291
+2:                evoC_CG  adult      1490        11913  1.3699633
+3:                    HiC  adult       268         1608  1.1153219
+4:                    HiC    P13       269         1614  0.9586709
+5: deep_EMseq_CH_features  adult       789         6312 93.9751942
+6:          pilot_WGBS_CG  adult      1476         5435  1.1618419
+7:      pilot_EM_CH_sites  adult      1475         5871 26.9497946
+   unconstrained        tau
+           <num>      <num>
+1:  -0.001037341 0.00000000
+2:   0.003990100 0.06316723
+3:   0.001515613 0.03893087
+4:   0.001719651 0.04146868
+5:  -0.007429535 0.00000000
+6:   0.259846660 0.50975157
+7:   0.077423510 0.27825080
+Key: <assay, stage, library>
+                     assay  stage                library   label        core
+                    <char> <char>                 <char>  <char>       <num>
+ 1:                    HiC    P13                ctrl_M1 control   505.00000
+ 2:                    HiC    P13                ctrl_M2 control   583.00000
+ 3:                    HiC    P13                ctrl_M3 control   664.00000
+ 4:                    HiC    P13                 mut_M1  mutant   133.00000
+ 5:                    HiC    P13                 mut_M2  mutant   115.00000
+ 6:                    HiC    P13                 mut_M3  mutant   155.00000
+ 7:                    HiC  adult                ctrl_M1 control   317.00000
+ 8:                    HiC  adult                ctrl_M2 control   542.00000
+ 9:                    HiC  adult                ctrl_M3 control   501.00000
+10:                    HiC  adult                 mut_M1  mutant    69.00000
+11:                    HiC  adult                 mut_M2  mutant    99.00000
+12:                    HiC  adult                 mut_M3  mutant    81.00000
+13: deep_EMseq_CH_features  adult                ctrl_F1 control 16960.00000
+14: deep_EMseq_CH_features  adult                ctrl_F2 control 20184.00000
+15: deep_EMseq_CH_features  adult                ctrl_M1 control 14729.00000
+16: deep_EMseq_CH_features  adult                ctrl_M2 control 17701.00000
+17: deep_EMseq_CH_features  adult                 mut_F1  mutant  6995.00000
+18: deep_EMseq_CH_features  adult                 mut_F2  mutant  2592.00000
+19: deep_EMseq_CH_features  adult                 mut_M1  mutant  3151.00000
+20: deep_EMseq_CH_features  adult                 mut_M2  mutant  8949.00000
+21:                evoC_CG    P12 evoC-Bap1-P12-ctrl-F-1 control   448.00000
+22:                evoC_CG    P12 evoC-Bap1-P12-ctrl-F-2 control   606.00000
+23:                evoC_CG    P12 evoC-Bap1-P12-ctrl-M-1 control   821.00000
+24:                evoC_CG    P12 evoC-Bap1-P12-ctrl-M-2 control   471.00000
+25:                evoC_CG    P12  evoC-Bap1-P12-mut-F-1  mutant   125.00000
+26:                evoC_CG    P12  evoC-Bap1-P12-mut-F-2  mutant   177.00000
+27:                evoC_CG    P12  evoC-Bap1-P12-mut-M-1  mutant   156.00000
+28:                evoC_CG    P12  evoC-Bap1-P12-mut-M-2  mutant   144.00000
+29:                evoC_CG  adult       evoC-Bap1-ctrl-F control   450.00000
+30:                evoC_CG  adult    evoC-Bap1-ctrl-F-B2 control   444.00000
+31:                evoC_CG  adult       evoC-Bap1-ctrl-M control   410.00000
+32:                evoC_CG  adult    evoC-Bap1-ctrl-M-B2 control   574.00000
+33:                evoC_CG  adult        evoC-Bap1-mut-F  mutant   103.00000
+34:                evoC_CG  adult     evoC-Bap1-mut-F-B2  mutant   132.00000
+35:                evoC_CG  adult        evoC-Bap1-mut-M  mutant    94.00000
+36:                evoC_CG  adult     evoC-Bap1-mut-M-B2  mutant   118.00000
+37:      pilot_EM_CH_sites  adult              ctrl_3139 control   380.67051
+38:      pilot_EM_CH_sites  adult              ctrl_3200 control   544.72350
+39:      pilot_EM_CH_sites  adult               mut_3201  mutant    69.84302
+40:      pilot_EM_CH_sites  adult               mut_3391  mutant    22.18828
+41:          pilot_WGBS_CG  adult              ctrl_3139 control    13.00000
+42:          pilot_WGBS_CG  adult              ctrl_3200 control     4.00000
+43:          pilot_WGBS_CG  adult               mut_3201  mutant     0.00000
+44:          pilot_WGBS_CG  adult               mut_3391  mutant     3.00000
+                     assay  stage                library   label        core
+        flank  retention     ret_lo    ret_hi
+        <num>      <num>      <num>     <num>
+ 1:  5228.000 0.95867112 0.83876286 1.0957213
+ 2:  5808.000 1.01288980 0.88900436 1.1540391
+ 3:  6568.000 1.02545766 0.90208324 1.1657055
+ 4:  6349.000 0.21048617 0.17356949 0.2552547
+ 5:  5777.000 0.20001968 0.16312308 0.2452619
+ 6:  6410.000 0.24296903 0.20246804 0.2915717
+ 7:  3647.000 0.89295869 0.76231462 1.0459923
+ 8:  5478.000 1.07456454 0.93209877 1.2388054
+ 9:  5237.000 1.01623667 0.88020958 1.1732853
+10:  4276.000 0.17040699 0.13021338 0.2230074
+11:  4620.000 0.22629202 0.17957162 0.2851680
+12:  3935.000 0.21737835 0.16903923 0.2795407
+13: 29094.000 0.84396056 0.68216911 1.0441244
+14: 30009.000 1.02487137 0.83491290 1.2580490
+15: 21599.000 1.04030806 0.82796360 1.3071117
+16: 24565.000 1.12104737 0.90354257 1.3909109
+17: 58237.000 0.18173308 0.14044315 0.2351622
+18: 25809.000 0.15195293 0.10161784 0.2272209
+19: 22310.000 0.21369487 0.14711636 0.3104040
+20: 70020.000 0.19337382 0.15323877 0.2440207
+21:  4229.000 0.97724951 0.80956182 1.1796710
+22:  4987.000 1.16983537 0.98709532 1.3864059
+23:  8149.000 0.89775223 0.76883250 1.0482895
+24:  4373.000 0.99750469 0.82917081 1.2000128
+25:  5316.000 0.21787962 0.15867601 0.2991727
+26:  5154.000 0.31821484 0.24272887 0.4171761
+27:  5227.000 0.27654364 0.20763922 0.3683138
+28:  4674.000 0.28547321 0.21198522 0.3844370
+29:  4457.000 1.02449551 0.85608030 1.2260427
+30:  5011.000 0.86108803 0.71948202 1.0305645
+31:  3959.000 1.05734322 0.88066351 1.2694686
+32:  5520.000 1.07071580 0.90075111 1.2727515
+33:  5580.000 0.18622925 0.14281632 0.2428387
+34:  4552.000 0.29256108 0.22926557 0.3733312
+35:  5119.000 0.18526253 0.14077163 0.2438148
+36:  5453.000 0.21831892 0.16952934 0.2811499
+37:  2869.614 0.76873823 0.30939592 1.9100396
+38:  3156.668 1.30083293 0.52354936 3.2321046
+39:  3482.702 0.13059589 0.03245297 0.5255385
+40:  3158.091 0.04575324 0.00475577 0.4401724
+41:   231.000 1.40692641 0.28751855 6.8845712
+42:   100.000 0.71076923 0.14525233 3.4780365
+43:    31.000         NA         NA        NA
+44:   239.000 0.24440069 0.04612071 1.2951165
+        flank  retention     ret_lo    ret_hi
+Saved 44 Bap1 estimates and 44669 calibration rows in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90f_retention.R"
+	User time (seconds): 1.60
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 132480
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 40686
+	Voluntary context switches: 26
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 13680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:17:54 UTC 2026

@@ -1,0 +1,105 @@
+Sat Dec 26 17:59:45 UTC 2026
+Rscript 24_normalization/section_24nx_consequences.R
+        mark       unit                    method          cls effect_before
+      <char>     <char>                    <char>       <char>         <num>
+1: H2AK119ub 2024-07-25 M8_bound_territory_q0.005       far100   0.005500913
+2:  H3K27me3 2024-01-03            M2a_lab_tracks     me3_only   0.125918095
+3:  H3K27me3 2024-01-03            M2a_lab_tracks      ov_down   0.154784484
+4:  H3K27me3 2024-01-03            M2a_lab_tracks ov_invariant   0.198804542
+5:  H3K27me3 2024-07-25            M2a_lab_tracks          hox  -0.063226939
+6:  H3K27me3 2024-07-25            M2a_lab_tracks     me3_only  -0.135474536
+7:  H3K27me3 2024-07-25            M2a_lab_tracks      ov_down  -0.042962418
+   effect_after
+          <num>
+1: -0.002605176
+2: -0.094050267
+3: -0.065183877
+4: -0.021163820
+5:  0.156741380
+6:  0.084493783
+7:  0.177005901
+      version   class background methods      lowest    highest n_negative
+       <char>  <char>     <lgcl>   <int>       <num>      <num>      <int>
+1: historical  active       TRUE      22  0.05381029 0.98295710          0
+2: historical ov_down       TRUE      22 -0.78755444 0.14159237         16
+3: historical     hox       TRUE      22 -0.89826262 0.03088419         21
+4:      exact  active       TRUE      22  0.05381032 0.98363904          0
+5:      exact ov_down       TRUE      22 -0.78755441 0.14227430         16
+6:      exact     hox       TRUE      22 -0.89826259 0.03156612         21
+   n_positive reversal_offset
+        <int>           <num>
+1:         22      -0.3295832
+2:          6       0.5117815
+3:          1       0.6224897
+4:         22      -0.3295832
+5:          6       0.5117815
+6:          1       0.6224897
+         mark                   method        design n_tested_before calls
+       <char>                   <char>        <char>           <int> <int>
+ 1: H2AK119ub          M4a_tmm_bins10k unit_genotype           40768     2
+ 2: H2AK119ub M4b_tmm_bins10k_peakfree      genotype           40768     1
+ 3: H2AK119ub  M5_median_ratio_bins10k unit_genotype           40768     1
+ 4: H2AK119ub      M8_bound_IgG1_q0.01      genotype           40768     4
+ 5: H2AK119ub      M8_bound_IgG1_q0.01 unit_genotype           40768    19
+ 6: H2AK119ub    M9a_invariant_heldout      genotype           40768    17
+ 7: H2AK119ub    M9a_invariant_heldout unit_genotype           40768    23
+ 8:   H3K27ac          M4a_tmm_bins10k      genotype           25110     2
+ 9:   H3K27ac          M4a_tmm_bins10k unit_genotype           25110     5
+10:   H3K27ac M4b_tmm_bins10k_peakfree unit_genotype           25110     2
+11:   H3K27ac  M5_median_ratio_bins10k      genotype           25110     1
+12:   H3K27ac  M5_median_ratio_bins10k unit_genotype           25110     1
+13:   H3K27ac      M8_bound_IgG1_q0.01 unit_genotype           25110     6
+14:   H3K27ac    M9a_invariant_heldout      genotype           25110     4
+15:   H3K27ac    M9a_invariant_heldout unit_genotype           25110     3
+16:  H3K27me3           M2a_lab_tracks      genotype           18171   494
+17:  H3K27me3           M2a_lab_tracks unit_genotype           18171   485
+18:  H3K27me3          M4a_tmm_bins10k      genotype           18171     3
+19:  H3K27me3          M4a_tmm_bins10k unit_genotype           18171     1
+20:  H3K27me3      M8_bound_IgG1_q0.01      genotype           18171    51
+21:  H3K27me3      M8_bound_IgG1_q0.01 unit_genotype           18171    49
+22:  H3K27me3    M9a_invariant_heldout      genotype           18171     6
+         mark                   method        design n_tested_before calls
+    signs up_before up_after down_before down_after
+    <int>     <int>    <int>       <int>      <int>
+ 1:     0     24736    24737        3523       3522
+ 2:     0     24524    24523         438        438
+ 3:     0     24374    24374        3652       3651
+ 4:     3     31009    31013         104        104
+ 5:     4     33764    33781         339        339
+ 6:     5     17092    17099        4694       4684
+ 7:     7     19780    19792        7801       7790
+ 8:     0       763      763        5137       5135
+ 9:     0      2846     2844        9207       9204
+10:     0      1710     1709        7700       7699
+11:     0       569      569        3855       3854
+12:     1      2560     2560        7629       7628
+13:     6       504      506        4428       4432
+14:     5      4898     4895        7719       7720
+15:     1      6636     6633        8906       8906
+16:   208      2772     2888        1469       1727
+17:   176      4656     4691        4007       3795
+18:     0      1458     1457        3094       3092
+19:     0      1948     1947        5103       5103
+20:    47       564      561         667        619
+21:    49       584      583         682        634
+22:     0      2222     2221        2890       2885
+    signs up_before up_after down_before down_after
+   system      mark      suffix   bin       unit    S_before all_pass_before
+   <char>    <char>      <char> <int>     <char>       <num>          <lgcl>
+1:  adult H2AK119ub              5000 2024-07-25  0.07730229            TRUE
+2:  adult H2AK119ub _ds1p45M_s1  5000 2023-09-27 -0.18274019            TRUE
+3:  adult H2AK119ub             10000 2025-05-14  0.16551828            TRUE
+4:  adult H2AK119ub _ds1p45M_s1  5000 2025-05-14  0.37922229            TRUE
+5:  adult H2AK119ub             10000 2023-09-27  0.06837938            TRUE
+6:  adult H2AK119ub _ds1p45M_s1 10000 2024-07-25  0.42336835            TRUE
+       S_exact all_pass_exact difference changed_sign
+         <num>         <lgcl>      <num>       <lgcl>
+1:  0.35381254           TRUE  0.2765102        FALSE
+2: -0.44864103           TRUE -0.2659008        FALSE
+3:  0.31229252           TRUE  0.1467742        FALSE
+4:  0.23368888           TRUE -0.1455334        FALSE
+5: -0.04408701           TRUE -0.1124664         TRUE
+6:  0.31968760           TRUE -0.1036807        FALSE
+Saved side-by-side effects and direction changes in 24_normalization/tables/exact 
+Sat Dec 26 17:59:45 UTC 2026
+status=0

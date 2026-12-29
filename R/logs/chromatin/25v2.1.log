@@ -1,0 +1,56 @@
+Tue Dec 29 03:49:54 UTC 2026
+Rscript 25_assays/section_25v2_comparison_inputs.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    version column     name  R_type   first
+1  polycomb      1       ch integer       1
+2  polycomb      2     left  double 3010811
+3  polycomb      3     span integer     115
+4  polycomb      4     mapq integer      24
+5  polycomb      5   fwd_r1 integer       0
+6  repaired      1       ch integer       1
+7  repaired      2     left  double 3010811
+8  repaired      3     span integer     115
+9  repaired      4     mapq integer      42
+10 repaired      5 tlen_pos integer       1
+# A tibble: 2 × 3
+  version  templates     q30
+  <chr>        <int>   <int>
+1 polycomb   6587891 6046788
+2 repaired   6587891 6046788
+# A tibble: 19 × 5
+   chrom windows missing unclean overlap
+   <chr>   <int>   <int>   <int>   <int>
+ 1 chr1     7690       0     140       0
+ 2 chr10    5086       0     512       0
+ 3 chr11    4749       0     270       0
+ 4 chr12    4652       0     399       0
+ 5 chr13    4662       0     188       0
+ 6 chr14    4758       0     513       0
+ 7 chr15    4031       0     469       0
+ 8 chr16    3800       0     271       0
+ 9 chr17    3672       0     129       0
+10 chr18    3505       0     355       0
+11 chr19    2326       0     197       0
+12 chr2     7071       0     770       0
+13 chr3     6256       0     657       0
+14 chr4     6028       0     142       0
+15 chr5     5868       0      55       0
+16 chr6     5851       0     376       0
+17 chr7     5501       0     418       0
+18 chr8     5034       0     612       0
+19 chr9     4854       0     473       0
+       all_bases
+has_PC1 FALSE  TRUE
+  FALSE    16     0
+  TRUE      2 19087
+  chrom    start      end covered_bp overlap_other_ac pc_windows missing_bp
+1  chr1 88254354 88257028          0                0          0       2674
+2  chr1 88258997 88263971          0                0          0       4974
+3  chr1 88274200 88278528       3528                0          1        800
+4 chr11  3126225  3128852          0                0          0       2627
+5 chr11  3141505  3145036          0                0          0       3531
+6 chr11  3186779  3187647          0                0          0        868
+Saved the repaired control and interval-support checks in 25_assays/tables/revisions 
+Tue Dec 29 03:50:03 UTC 2026
+status=0

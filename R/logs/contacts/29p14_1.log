@@ -1,0 +1,153 @@
+Sun Dec 27 15:11:53 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p14_direct_comparison.R
+3a40538195561885cb834a9c581af7034eee69d99a9c6b2bf5a8fc796f0d3022  29_contacts/section_29p14_direct_comparison.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   promoters  same opposite
+       <int> <int>    <int>
+1:      1140   503      380
+       cluster               key       ac_d     me3_d
+        <char>            <char>      <num>     <num>
+1: chr10_11762 chr10_11762_11798 0.12296346 0.5392232
+2: chr10_11762 chr10_11762_11815 0.33031696 0.5705509
+3: chr10_11762 chr10_11762_11818 0.34158924 0.6743388
+4: chr10_11762 chr10_11762_11821 0.06168328 0.5222829
+    subset indicator     n same_choice early_effect  adult_effect   adult_low
+    <char>    <char> <int>       <int>        <num>         <num>       <num>
+ 1:    all        ac  1140         503 -0.022175925 -3.614003e-02 -0.06223023
+ 2:    all       me3  1140         503 -0.001783140 -1.002738e-02 -0.03848687
+ 3:    all    direct  1140         503 -0.020392785 -2.611265e-02 -0.03805002
+ 4:     ac        ac   287         111 -0.044372025 -9.690112e-02 -0.17326256
+ 5:     ac       me3   287         111  0.013177433 -9.656612e-03 -0.07156096
+ 6:     ac    direct   287         111 -0.057549458 -8.724451e-02 -0.13258064
+ 7:  other        ac   853         392 -0.014264897 -1.237164e-02 -0.03441521
+ 8:  other       me3   853         392 -0.007501915 -1.235384e-02 -0.05365765
+ 9:  other    direct   853         392 -0.006762982 -1.780618e-05 -0.01850187
+10:    me3        ac   129          46 -0.016290810 -1.068860e-01 -0.21580410
+11:    me3       me3   129          46 -0.025613908 -3.132637e-02 -0.08475065
+12:    me3    direct   129          46  0.009323099 -7.555967e-02 -0.22158057
+      adult_high jack_adult_low jack_adult_high
+           <num>          <num>           <num>
+ 1: -0.010049834    -0.06584522    -0.006434850
+ 2:  0.018432107    -0.03270837     0.012653601
+ 3: -0.014175281    -0.06377354     0.011548242
+ 4: -0.020539679    -0.14513165    -0.048670596
+ 5:  0.052247735    -0.05311319     0.033799962
+ 6: -0.041908379    -0.16511040    -0.009378615
+ 7:  0.009671919    -0.03889265     0.014149366
+ 8:  0.028949974    -0.03706035     0.012352671
+ 9:  0.018466262    -0.02820486     0.028169247
+10:  0.002032009    -0.18125552    -0.032516570
+11:  0.022097897    -0.10703590     0.044383153
+12:  0.070461225    -0.18184320     0.030723855
+Saved direct ranking estimates and all paired choices for training 
+    subset indicator     n same_choice  early_effect adult_effect   adult_low
+    <char>    <char> <int>       <int>         <num>        <num>       <num>
+ 1:    all        ac   661         292 -0.0150481466 -0.024764438 -0.03258017
+ 2:    all       me3   661         292  0.0101671460 -0.006808336 -0.02036231
+ 3:    all    direct   661         292 -0.0252152926 -0.017956103 -0.03859388
+ 4:     ac        ac   161          66 -0.0314739446 -0.027496895 -0.10290444
+ 5:     ac       me3   161          66 -0.0005802698 -0.015931632 -0.10256623
+ 6:     ac    direct   161          66 -0.0308936748 -0.011565263 -0.11450279
+ 7:  other        ac   500         226 -0.0086271487 -0.019508027 -0.04847063
+ 8:  other       me3   500         226  0.0139200500 -0.003794489 -0.03638310
+ 9:  other    direct   500         226 -0.0225471986 -0.015713537 -0.04850224
+10:    me3        ac    44          19 -0.0474227831 -0.116341839 -0.25789655
+11:    me3       me3    44          19  0.0237565527 -0.036713200 -0.16974915
+12:    me3    direct    44          19 -0.0711793358 -0.079628639 -0.18332942
+      adult_high jack_adult_low jack_adult_high
+           <num>          <num>           <num>
+ 1: -0.016948701    -0.03379346    -0.015735420
+ 2:  0.006745637    -0.04668442     0.033067748
+ 3:  0.002681674    -0.05142769     0.015515484
+ 4:  0.047910651    -0.08312986     0.028136067
+ 5:  0.070702966    -0.09472154     0.062858280
+ 6:  0.091372263    -0.12383248     0.100701957
+ 7:  0.009454579    -0.04491751     0.005901454
+ 8:  0.028794118    -0.04238161     0.034792634
+ 9:  0.017075163    -0.03729749     0.005870419
+10:  0.025212868    -0.20721086    -0.025472817
+11:  0.096322749    -0.18027243     0.106846027
+12:  0.024072142    -0.18134902     0.022091741
+Saved direct ranking estimates and all paired choices for holdout 
+    subset indicator     n same_choice  early_effect adult_effect   adult_low
+    <char>    <char> <int>       <int>         <num>        <num>       <num>
+ 1:    all        ac  1801         795 -0.0198458041 -0.032220953 -0.05179706
+ 2:    all       me3  1801         795  0.0022463885 -0.008916462 -0.02945282
+ 3:    all    direct  1801         795 -0.0220921926 -0.023304491 -0.03342911
+ 4:     ac        ac   448         177 -0.0402705450 -0.072716883 -0.13593690
+ 5:     ac       me3   448         177  0.0086860227 -0.011507831 -0.05247651
+ 6:     ac    direct   448         177 -0.0489565677 -0.061209052 -0.12152059
+ 7:  other        ac  1353         618 -0.0123169654 -0.014807565 -0.02827684
+ 8:  other       me3  1353         618 -0.0001295191 -0.009384267 -0.04980655
+ 9:  other    direct  1353         618 -0.0121874463 -0.005423298 -0.02907236
+10:    me3        ac   173          65 -0.0242290349 -0.109376185 -0.23072270
+11:    me3       me3   173          65 -0.0108904709 -0.033870461 -0.09436612
+12:    me3    direct   173          65 -0.0133385639 -0.075505725 -0.20735622
+       adult_high jack_adult_low jack_adult_high
+            <num>          <num>           <num>
+ 1: -0.0126448466    -0.05056338    -0.013878527
+ 2:  0.0116198978    -0.02609263     0.008259704
+ 3: -0.0131798675    -0.04826650     0.001657515
+ 4: -0.0094968651    -0.10730868    -0.038125086
+ 5:  0.0294608442    -0.04567332     0.022657660
+ 6: -0.0008975187    -0.11913678    -0.003281328
+ 7: -0.0013382903    -0.03267731     0.003062184
+ 8:  0.0310380207    -0.02703608     0.008267546
+ 9:  0.0182257676    -0.02427170     0.013425108
+10:  0.0119703254    -0.16453636    -0.054216015
+11:  0.0266252032    -0.09544601     0.027705093
+12:  0.0563447692    -0.15401601     0.003004564
+Saved direct ranking estimates and all paired choices for all 
+Warning messages:
+1: In `[.data.table`(ac, , ..split_keys) :
+  Both 'split_keys' and '..split_keys' exist in calling scope. Please remove the '..split_keys' variable in calling scope for clarity.
+2: In `[.data.table`(ac, , ..split_keys) :
+  Both 'split_keys' and '..split_keys' exist in calling scope. Please remove the '..split_keys' variable in calling scope for clarity.
+3: In `[.data.table`(ac, , ..split_keys) :
+  Both 'split_keys' and '..split_keys' exist in calling scope. Please remove the '..split_keys' variable in calling scope for clarity.
+	Command being timed: "Rscript 29_contacts/section_29p14_direct_comparison.R"
+	User time (seconds): 5.87
+	System time (seconds): 0.51
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 345312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 272695
+	Voluntary context switches: 1945
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:11:59 UTC 2026

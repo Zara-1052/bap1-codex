@@ -1,0 +1,138 @@
+Tue Dec 29 00:19:18 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93e1_stable_windows.R
+db1f8c8279d2ff180068aabbe588a64dc40f1c23fdfa5ae3fc274f2cb9d765ea  93_rechecks/section_93e1_stable_windows.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                sample_id stage batch    sex condition offset
+1  evoC-Bap1-P12-ctrl-F-1   P12     3 female   control      0
+2  evoC-Bap1-P12-ctrl-F-2   P12     3 female   control      1
+3  evoC-Bap1-P12-ctrl-M-1   P12     3   male   control      2
+4  evoC-Bap1-P12-ctrl-M-2   P12     3   male   control      3
+5   evoC-Bap1-P12-mut-F-1   P12     3 female    mutant      4
+6   evoC-Bap1-P12-mut-F-2   P12     3 female    mutant      5
+7   evoC-Bap1-P12-mut-M-1   P12     3   male    mutant      6
+8   evoC-Bap1-P12-mut-M-2   P12     3   male    mutant      7
+9        evoC-Bap1-ctrl-F adult     1 female   control      8
+10    evoC-Bap1-ctrl-F-B2 adult     2 female   control      9
+11       evoC-Bap1-ctrl-M adult     1   male   control     10
+12    evoC-Bap1-ctrl-M-B2 adult     2   male   control     11
+13        evoC-Bap1-mut-F adult     1 female    mutant     12
+14     evoC-Bap1-mut-F-B2 adult     2 female    mutant     13
+15        evoC-Bap1-mut-M adult     1   male    mutant     14
+16     evoC-Bap1-mut-M-B2 adult     2   male    mutant     15
+chr1 105636 eligible windows, 4 grid differences
+  chrom integer_common track_common sequence_common count_extras track_extras
+1  chr1        1362579      1362579         1362577            2            2
+  chrom  position count track
+1  chr1   7719447 FALSE  TRUE
+2  chr1  98951532 FALSE  TRUE
+3  chr1 121741365  TRUE FALSE
+4  chr1 121741372  TRUE FALSE
+        chrom   start n  wide screen track_change typed_change total_change
+208...1  chr1 3118500 5 FALSE     11     4.370000     4.374429     3.830315
+308      chr1 3180000 5  TRUE     11     6.790000     6.789474     4.539474
+408      chr1 3240500 6  TRUE     11     4.775000     5.256233     5.256237
+448      chr1 3264000 6  TRUE     11     6.033333     6.035560     4.815834
+655      chr1 3390500 5  TRUE     11     5.450000     5.428503     4.714214
+677      chr1 3402000 7  TRUE     11     5.264286     5.245123     4.998817
+         gain  loss all_clean stable_clean stable_wide stable_T_clean
+208...1 FALSE FALSE      TRUE         TRUE       FALSE           TRUE
+308     FALSE FALSE      TRUE        FALSE       FALSE           TRUE
+408     FALSE FALSE      TRUE         TRUE        TRUE          FALSE
+448     FALSE FALSE      TRUE        FALSE       FALSE           TRUE
+655     FALSE FALSE      TRUE        FALSE       FALSE           TRUE
+677     FALSE FALSE      TRUE        FALSE       FALSE           TRUE
+        stable_T_wide stable_typed_wide
+208...1         FALSE             FALSE
+308              TRUE             FALSE
+408             FALSE             FALSE
+448              TRUE             FALSE
+655              TRUE             FALSE
+677              TRUE             FALSE
+chr2 112143 eligible windows, 2 grid differences
+chr3 81887 eligible windows, 3 grid differences
+chr4 96387 eligible windows, 4 grid differences
+chr5 103440 eligible windows, 2 grid differences
+chr6 84060 eligible windows, 6 grid differences
+chr7 86207 eligible windows, 5 grid differences
+chr8 79822 eligible windows, 4 grid differences
+chr9 82004 eligible windows, 6 grid differences
+chr10 82010 eligible windows, 2 grid differences
+chr11 91372 eligible windows, 3 grid differences
+chr12 67442 eligible windows, 5 grid differences
+chr13 73534 eligible windows, 1 grid differences
+chr14 63959 eligible windows, 4 grid differences
+chr15 62668 eligible windows, 1 grid differences
+chr16 53666 eligible windows, 1 grid differences
+chr17 64206 eligible windows, 2 grid differences
+chr18 52783 eligible windows, 1 grid differences
+chr19 42786 eligible windows, 0 grid differences
+ integer_common    track_common sequence_common    count_extras    track_extras 
+       18698757        18698755        18698728              29              27 
+# A tibble: 8 × 6
+  screen group             windows     grid exact_big exact_little
+  <chr>  <chr>               <int>    <int>     <int>        <int>
+1 11     all_clean         1486012 11838557  11827266     11827222
+2 11     gain                83834   658194    657921       657921
+3 11     loss                16318   127800    127772       127772
+4 11     stable_T_clean     882304  7364263   7356288      7356268
+5 11     stable_T_wide      877403  7322304   7315208      7315186
+6 11     stable_clean       876454  7322550   7314654      7314639
+7 11     stable_typed_wide  871294  7278921   7271923      7271906
+8 11     stable_wide        871583  7280809   7273811      7273794
+# A tibble: 4 × 5
+  screen removed_by_clearance lost_using_total added_using_total
+  <chr>                 <int>            <int>             <int>
+1 11                     4871            12924             18744
+2 12                     5132            10968             17826
+3 21                     4904            12916             19019
+4 22                     5132            11176             17839
+# ℹ 1 more variable: changed_at_typed_precision <int>
+Saved the grid and all four control assignments in 93_rechecks/tables/cerebellum 
+	Command being timed: "Rscript 93_rechecks/section_93e1_stable_windows.R"
+	User time (seconds): 115.29
+	System time (seconds): 6.17
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:01.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2065224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2647039
+	Voluntary context switches: 69
+	Involuntary context switches: 283
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 199496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:21:20 UTC 2026

@@ -1,0 +1,107 @@
+Sun Dec 27 15:15:56 UTC 2026
+Rscript 84_spatial_recount/section_84i_adjust_activity.R
+4d3f3fc020a4f82adf4e2be37ad69a818a8c29d23c41f180d6286fd984726e01  84_spatial_recount/section_84i_adjust_activity.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  split     cal_ub     cal_ac    test_ub    test_ac
+1     0 2024-07-25 2024-08-12 2025-05-14 2025-04-01
+    row   group AcChange_mid atacchange_mid k36me2change_mid     held_ac
+17   16       U   -0.2904547    0.291699664     -0.008352985 -0.44246718
+20   19       U    0.4405769    0.005658342     -0.774154148 -0.06689414
+35   34       U   -0.2897993    0.209233696     -0.181993147 -0.50151219
+144 143 neither   -0.3710879    0.106915363     -0.418883621 -0.03021373
+145 144 neither   -0.2078002   -0.433894579     -0.390882928  0.23645556
+232 231       U   -0.8491472   -0.016732690     -0.388738416 -0.01756071
+       held_ub
+17   0.8510997
+20   1.0623402
+35   1.2640941
+144  0.3937612
+145 -0.1418899
+232  0.4496611
+   fit               term    positive  comparison standardized
+51   2      AcChange_core -0.35924124 -0.35965903 0.0013377005
+52   2       AcChange_mid -0.39378414 -0.39346228 0.0005949865
+53   2     AcChange_outer -0.13431440 -0.13387423 0.0009010703
+54   2      AcChange_full -0.41284088 -0.41222058 0.0022841355
+55   2    atacchange_core  0.05445534  0.05405200 0.0016280962
+56   2     atacchange_mid  0.01767524  0.01757499 0.0002826384
+57   2   atacchange_outer -0.03384365 -0.03367580 0.0008232595
+58   2  k36me2change_core -0.35929099 -0.35968856 0.0009663643
+59   2   k36me2change_mid -0.04643025 -0.04659547 0.0004530773
+60   2 k36me2change_outer -0.10553122 -0.10582815 0.0012163972
+     mid_ub     mid_ac mid_adult mid_CAC
+1 0.2836575 0.02506134 0.5220197 1.12248
+Completed paired fits at rotation 0 
+Completed paired fits at rotation 1 
+Completed paired fits at rotation 2 
+Completed paired fits at rotation 3 
+Completed paired fits at rotation 4 
+Completed paired fits at rotation 5 
+Completed paired fits at rotation 6 
+Completed paired fits at rotation 7 
+Completed paired fits at rotation 8 
+Completed paired fits at rotation 9 
+Completed paired fits at rotation 10 
+Completed paired fits at rotation 11 
+Completed paired fits at rotation 12 
+Completed paired fits at rotation 13 
+Completed paired fits at rotation 14 
+Completed paired fits at rotation 15 
+Completed paired fits at rotation 16 
+Completed paired fits at rotation 17 
+Completed paired fits at rotation 18 
+Completed paired fits at rotation 19 
+Completed paired fits at rotation 20 
+Completed paired fits at rotation 21 
+Completed paired fits at rotation 22 
+Completed paired fits at rotation 23 
+      contrast            step    mid_ub      mid_ac     mid_atac   mid_k36me2
+1 U_vs_neither          cal_Ac 0.3745829 -0.02692853 2.485131e-02 0.0651507431
+2 U_vs_neither cal_Ac_ATAC_K36 0.3507608 -0.02877518 7.434796e-05 0.0000934794
+3 U_vs_neither         control 0.4056311 -0.08929549 1.014658e-02 0.0737107020
+4    both_vs_A          cal_Ac 0.5403164 -0.04987719 6.165783e-02 0.2277062994
+5    both_vs_A cal_Ac_ATAC_K36 0.4519212 -0.06363069 1.779066e-04 0.0003168651
+6    both_vs_A         control 0.5503999 -0.11055526 4.630593e-02 0.2361650734
+  mid_adult  mid_CAC
+1 0.8337081 1.072177
+2 0.7534415 0.914636
+3 1.1943659 1.318812
+4 1.2936548 4.274134
+5 0.8135459 3.452317
+6 1.4917558 4.479394
+# A tibble: 6 × 6
+  contrast     step            mid_ac_low mid_ac_high mid_ub_low mid_ub_high
+  <chr>        <chr>                <dbl>       <dbl>      <dbl>       <dbl>
+1 U_vs_neither cal_Ac              -0.132     0.121        0.296       0.489
+2 U_vs_neither cal_Ac_ATAC_K36     -0.130     0.123        0.267       0.483
+3 U_vs_neither control             -0.181     0.0823       0.344       0.511
+4 both_vs_A    cal_Ac              -0.126     0.0308       0.472       0.602
+5 both_vs_A    cal_Ac_ATAC_K36     -0.140    -0.00120      0.404       0.500
+6 both_vs_A    control             -0.234    -0.0366       0.481       0.614
+584676 weights and 17280 held profiles in 84_spatial_recount 
+	Command being timed: "Rscript 84_spatial_recount/section_84i_adjust_activity.R"
+	User time (seconds): 27.08
+	System time (seconds): 0.82
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 498588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 405935
+	Voluntary context switches: 1982
+	Involuntary context switches: 106
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 12216
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:16:24 UTC 2026

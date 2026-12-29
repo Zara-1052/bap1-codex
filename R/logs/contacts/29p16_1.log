@@ -1,0 +1,72 @@
+Sun Dec 27 15:15:42 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p16_reserved_margin.R
+fd97b51e982df67f75e98e41ba0619783b1e0ceebfed955a3a5deadca043cf33  29_contacts/section_29p16_reserved_margin.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    panel   score     n   adult_effect    adult_low   adult_high jack_adult_low
+   <char>  <char> <int>          <num>        <num>        <num>          <num>
+1:     P7   me3_d   661 -0.00680833554 -0.020362309 0.0067456375   -0.046684419
+2:     P7 me3_a_d   661  0.00047427983 -0.027332029 0.0282805884   -0.049295826
+3:     P7 me3_b_d   661 -0.00389755075 -0.036572764 0.0287776629   -0.036809413
+4:     ub   me3_d    49 -0.01760858811 -0.121357463 0.0861402869   -0.223469510
+5:     ub me3_a_d    49 -0.02770182282 -0.101917713 0.0465140678   -0.246569824
+6:     ub me3_b_d    49  0.00043079494 -0.079980233 0.0808418230   -0.216893090
+   jack_adult_high library_inside chromosome_inside both_inside
+             <num>         <lgcl>            <lgcl>      <lgcl>
+1:     0.033067748           TRUE              TRUE        TRUE
+2:     0.050244386           TRUE             FALSE       FALSE
+3:     0.029014311           TRUE              TRUE        TRUE
+4:     0.188252334          FALSE             FALSE       FALSE
+5:     0.191166179          FALSE             FALSE       FALSE
+6:     0.217754680          FALSE             FALSE       FALSE
+      scope     n early_effect adult_effect  adult_low   adult_high  difference
+     <char> <int>        <num>        <num>      <num>        <num>       <num>
+1: training   287  -0.04437203  -0.09690112 -0.1732626 -0.020539679 -0.05252910
+2:  holdout   161  -0.03147394  -0.02749689 -0.1029044  0.047910651  0.00397705
+3:      all   448  -0.04027054  -0.07271688 -0.1359369 -0.009496865 -0.03244634
+Saved the unrounded margin comparisons and direct contrasts in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29p16_reserved_margin.R"
+	User time (seconds): 0.39
+	System time (seconds): 0.04
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79568
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 25289
+	Voluntary context switches: 29
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:15:42 UTC 2026

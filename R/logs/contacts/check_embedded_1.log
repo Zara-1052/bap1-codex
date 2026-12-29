@@ -1,0 +1,95 @@
+Sun Dec 27 18:04:24 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_embedded.R
+34a4069a75432ddea723dcb6f0032131ce68c6d89b6236fb309f4139665f4f14  verification/contacts/check_embedded.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     name assignment  valid
+   <char>     <char> <lgcl>
+1: Adgrl2     center   TRUE
+     name assignment  valid
+   <char>     <char> <char>
+1: Adgrl2     center   True
+The initial missing manifest link occurred before the later check of 268 paths.
+Confirmed available resolutions in 12 Hi-C files.
+     row
+   <int>
+1:    15
+     row
+   <int>
+1:    37
+                      record
+                      <char>
+1: adult|ATAC_up|B_cmpt|full
+                              record
+                              <char>
+1: P12|K27me3_down|PC1_down_P13|full
+                                           stage fields      largest failures
+                                          <char>  <int>        <num>    <int>
+1:    early S2 read, measurements before failure      9          Inf       20
+2:                            continuity_initial      4 2.747802e-13        0
+3:                         illustrations_initial      4 3.501987e-08        0
+4:                             continuity_shadow      4 2.747802e-13        0
+5:                          illustrations_shadow      4 3.501987e-08        0
+6:                                    continuity      4 2.747802e-13        0
+7:                                 illustrations      4 3.501987e-08        0
+8:             prior serialization 31c_early.tsv     11 2.423381e-27        0
+9: prior serialization 31d_labels_and_widths.tsv     11          Inf        3
+                                           stage  field     n missing abs_tol
+                                          <char> <char> <int>   <int>   <num>
+1:    early S2 read, measurements before failure  valid    20       0       0
+2: prior serialization 31d_labels_and_widths.tsv    row   321     305       0
+3: prior serialization 31d_labels_and_widths.tsv record   321       0       0
+   rel_tol max_abs different failures   row        record
+     <num>   <num>     <int>    <int> <int>        <char>
+1:       0     Inf        20       20     1 Adgrl2|center
+2:       0     Inf         2        2   144              
+3:       0     Inf         1        1   144              
+Error in write_comparisons(checks, "embedded.tsv") : 
+  Unresolved comparison in embedded.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_embedded.R"
+	User time (seconds): 0.92
+	System time (seconds): 0.14
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 133200
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 39595
+	Voluntary context switches: 65
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 2824
+	File system outputs: 7432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 18:04:26 UTC 2026

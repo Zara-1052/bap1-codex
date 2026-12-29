@@ -1,0 +1,72 @@
+Sun Dec 27 17:30:22 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_31a56.R
+b5ed87ca622ad3eeac0f7660ecf7a720df8ea8c5234c7abfd626e38f2564beca  verification/contacts/check_31a56.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   autosome   new removed
+     <lgcl> <int>   <int>
+1:    FALSE     1       1
+2:     TRUE    20      22
+   geometry QuerySet TargetSet log2OR_homer log2OR_bed
+     <char>   <char>    <char>        <num>      <num>
+1:    fixed TAD_down  PC1_down     1.645908   1.693345
+   method          spec geometry    query   target log2OR_homer log2OR_bed
+   <char>        <char>   <char>   <char>   <char>        <num>      <num>
+1: by_bin measured_only      31g TAD_down PC1_down     1.626145   1.673591
+                               stage fields      largest failures
+                              <char>  <int>        <num>    <int>
+1:     HOMER text from six bedGraphs     10 0.000000e+00        0
+2:         alternate half-open width     10 0.000000e+00        0
+3:                    33a joint bins      8 0.000000e+00        0
+4:    same-width TAD and mark labels     18 0.000000e+00        0
+5:            31e older loop queries     16 5.456968e-12        0
+6:                   31d lab anchors     16 3.637979e-11        0
+7:          31g chromosome estimates     18 2.364686e-11        0
+8:     31g2 alternate loop positions     18 4.365575e-11        0
+9: 31h alternate widths and releases     12 5.684342e-14        0
+All checked fields met the specified criteria. See verification/contacts/31a56.tsv
+	Command being timed: "Rscript verification/contacts/check_31a56.R"
+	User time (seconds): 5.21
+	System time (seconds): 0.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 371904
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 123398
+	Voluntary context switches: 28
+	Involuntary context switches: 14
+	Swaps: 0
+	File system inputs: 72
+	File system outputs: 71800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:30:28 UTC 2026

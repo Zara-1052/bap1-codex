@@ -1,0 +1,21 @@
+Mon Dec 28 23:39:56 UTC 2026
+ Rscript 65_gst_genes/section_65gg21_predictor_partition.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+keep
+  TRUE 
+202574 
+              model      n         R2
+1    legacy_mC_only 202574 0.01276140
+2 corrected_both_CG 202574 0.01294068
+3    chromatin_only 202574 0.17039247
+4              full 202574 0.17319892
+                                                                                     predictors
+1                                                                                     cg_mc_lfc
+2                                                                          cg_mc_lfc,cg_hmc_lfc
+3                      k27me3_lfc,k27ac_lfc,k119ub_lfc,atac_lfc,k4me3_lfc,k36me3_lfc,k27me1_lfc
+4 cg_mc_lfc,cg_hmc_lfc,k27me3_lfc,k27ac_lfc,k119ub_lfc,atac_lfc,k4me3_lfc,k36me3_lfc,k27me1_lfc
+        CG_baseline   CG_unique chromatin_unique     shared unexplained
+1    legacy_mC_only 0.002806449        0.1604375 0.00995495   0.8268011
+2 corrected_both_CG 0.002806449        0.1602582 0.01013423   0.8268011
+Saved four in-sample models and two variance partitions in 65_gst_genes/tables 
+Mon Dec 28 23:39:59 UTC 2026

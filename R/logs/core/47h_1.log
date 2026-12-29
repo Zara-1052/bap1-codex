@@ -1,0 +1,76 @@
+Sat Dec 26 14:41:35 UTC 2026
+Rscript 47_progression/section_47h_nonlinear.R
+4245b42dbdd0625497354441af7cfc45231c86ac0443ca05c6ed433f6e76d802  47_progression/section_47h_nonlinear.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+long hmc scored in both batches
+long total scored in both batches
+long share scored in both batches
+genes share scored in both batches
+genes hmc scored in both batches
+genes total scored in both batches
+                id chrom   start     end        D           D2          g
+90544 chr9_3075000  chr9 3075000 3100000 4.310527 -0.348830407  0.9368420
+90545 chr9_3100000  chr9 3100000 3125000 4.657955 -0.200284082 -0.7571027
+90546 chr9_3125000  chr9 3125000 3150000 2.108185 -0.450221229  0.1388271
+90547 chr9_3150000  chr9 3150000 3175000 5.063861  0.674752457 -0.2618813
+90548 chr9_3175000  chr9 3175000 3200000 2.671393  0.001243794  1.0205223
+90549 chr9_3200000  chr9 3200000 3225000 3.542011  0.213017757 -0.2014797
+          source     target       linear       hinge      spline spline_early
+90544 -1.0073100 -1.6500001 -0.060270333 -0.10196637 -0.25310451   0.39975776
+90545 -0.9409091 -0.5329542 -0.084413987 -0.11306076 -0.20692785  -0.56378052
+90546  0.8092918 -0.7931421  0.092775972 -0.03163919 -0.05254049   0.06743371
+90547 -1.1099007  2.2935649 -0.112621440 -0.12602253 -0.15666039  -0.32162450
+90548  0.4746266  0.5748755  0.053637277 -0.04962403 -0.20153136   0.58227365
+90549 -1.0443777 -0.3366868 -0.006864227 -0.07742543 -0.30568828  -0.36619142
+      both_changes separate_ages
+90544   0.28060530   0.605250300
+90545  -0.69721707  -0.323592741
+90546  -0.04886537   0.059290384
+90547  -0.43233407  -0.167592314
+90548   0.53566623   0.947237097
+90549  -0.41250530   0.004919392
+grid hmc scored in both batches
+grid share scored in both batches
+grid total scored in both batches
+# A tibble: 12 × 7
+   panel metric model         test_batch     n       q2      rho
+   <chr> <chr>  <chr>              <dbl> <dbl>    <dbl>    <dbl>
+ 1 grid  total  both_changes           1 87779  0.170    0.298  
+ 2 grid  total  both_changes           2 87779  0.190    0.319  
+ 3 grid  total  hinge                  1 87779  0.0416   0.0680 
+ 4 grid  total  hinge                  2 87779  0.0394  -0.0111 
+ 5 grid  total  linear                 1 87779  0.00803  0.0103 
+ 6 grid  total  linear                 2 87779 -0.00202 -0.00975
+ 7 grid  total  separate_ages          1 87779  0.124    0.278  
+ 8 grid  total  separate_ages          2 87779  0.124    0.270  
+ 9 grid  total  spline                 1 87779  0.0514   0.113  
+10 grid  total  spline                 2 87779  0.0533   0.113  
+11 grid  total  spline_early           1 87779  0.136    0.283  
+12 grid  total  spline_early           2 87779  0.144    0.289  
+Nonlinear sensitivity results in 47_progression/tables 
+	Command being timed: "Rscript 47_progression/section_47h_nonlinear.R"
+	User time (seconds): 228.02
+	System time (seconds): 11.58
+	Percent of CPU this job got: 303%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:18.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 554784
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 5702504
+	Voluntary context switches: 195
+	Involuntary context switches: 514
+	Swaps: 0
+	File system inputs: 312
+	File system outputs: 3232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 14:42:53 UTC 2026

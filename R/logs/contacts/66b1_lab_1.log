@@ -1,0 +1,154 @@
+Sat Dec 26 15:32:01 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export R_LIBS_USER=/data2/codex/work/retained/noncg/rlib;  Rscript 66_noncg/section_66b1_laboratory_models.R
+8a7fef0d741b47bf85d0a4ca1f375fc743e63ceae0250c9322d058b39e285af1  66_noncg/section_66b1_laboratory_models.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+edgeR 4.0.16 limma 3.58.1 
+[1] "/data2/codex/work/retained/noncg/rlib/edgeR"                        
+[2] "/data2/codex/work/retained/noncg/rlib/limma"                        
+[3] "/data2/codex/work/environments/mariner_env/lib/R/library/data.table"
+[4] "/data2/codex/work/environments/mariner_env/lib/R/library/statmod"   
+Quasi-likelihood dispersion defaults in this version
+$y
+
+
+$design
+NULL
+
+$dispersion
+NULL
+
+$abundance.trend
+[1] TRUE
+
+$robust
+[1] FALSE
+
+$winsor.tail.p
+c(0.05, 0.1)
+
+$legacy
+[1] TRUE
+
+$top.proportion
+[1] 0.05
+
+$...
+
+
+        (Intercept) genotypemut sexM lambda_ch_rate
+ctrl_M1           1           0    1     0.01326470
+ctrl_M2           1           0    1     0.00992853
+ctrl_F1           1           0    0     0.01019237
+ctrl_F2           1           0    0     0.01118056
+mut_M1            1           1    1     0.00866961
+mut_M2            1           1    1     0.01623241
+mut_F1            1           1    0     0.01175116
+mut_F2            1           1    0     0.01814481
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+attr(,"contrasts")$sex
+[1] "contr.treatment"
+
+                 gene_id gene_name   mch_ctrl    mch_mut edger_logFC
+                  <char>    <char>      <num>      <num>       <num>
+1: ENSMUSG00000029673.17     Auts2 0.05859304 0.04055517  -0.5894532
+2: ENSMUSG00000028804.20     Csmd2 0.04959548 0.03226625  -0.7024884
+3: ENSMUSG00000036452.18  Arhgap26 0.02406671 0.04116557   0.7042156
+4:  ENSMUSG00000089809.9  Rasgef1b 0.05439490 0.03690453  -0.6263582
+5: ENSMUSG00000047766.15    Lrrc49 0.02322402 0.04570472   0.9256629
+      edger_fdr
+          <num>
+1: 6.493158e-20
+2: 2.052295e-19
+3: 4.810316e-18
+4: 1.911836e-17
+5: 4.327162e-17
+        (Intercept) genotypemut sexM lambda_ch_rate
+ctrl_M1           1           0    1    0.010631736
+ctrl_M2           1           0    1    0.007868544
+ctrl_F1           1           0    0    0.007900387
+ctrl_F2           1           0    0    0.008668880
+mut_M1            1           1    1    0.006545781
+mut_M2            1           1    1    0.012507255
+mut_F1            1           1    0    0.009231191
+mut_F2            1           1    0    0.012953963
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+attr(,"contrasts")$sex
+[1] "contr.treatment"
+
+               genotype_mut     sex_F lambda_ch_rate
+genotype_mut      1.0000000 0.0000000      0.4170453
+sex_F             0.0000000 1.0000000      0.1293561
+lambda_ch_rate    0.4170453 0.1293561      1.0000000
+               genotype_mut      sex_F lambda_ch_rate
+genotype_mut      1.0000000 0.00000000     0.35877168
+sex_F             0.0000000 1.00000000     0.06985704
+lambda_ch_rate    0.3587717 0.06985704     1.00000000
+   context tested n_bonferroni n_q05 n_q10 gains losses     beta25     median
+    <char>  <int>        <int> <int> <int> <int>  <int>      <num>      <num>
+1:      CH  21097          949  5557  7141   642   4915 -0.2879045 -0.1731298
+2:      CA  20369         2548  8767 10195  1301   7466 -0.3387800 -0.1979303
+        beta75 genotype_lambda_r sexF_lambda_r     common median_tagwise
+         <num>             <num>         <num>      <num>          <num>
+1: -0.03869488         0.4170453    0.12935610 0.02985468    0.013903844
+2: -0.03571481         0.3587717    0.06985704 0.01696531    0.009636421
+   prior_df_median lambda_GC
+             <num>     <num>
+1:        22.10626  4.961982
+2:        16.45381  8.457236
+Saved the original tests, matrices and diagnostics under 66_noncg/tables/lab 
+	Command being timed: "Rscript 66_noncg/section_66b1_laboratory_models.R"
+	User time (seconds): 20.41
+	System time (seconds): 0.16
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.60
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 240984
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 6
+	Minor (reclaiming a frame) page faults: 80724
+	Voluntary context switches: 58
+	Involuntary context switches: 32
+	Swaps: 0
+	File system inputs: 4256
+	File system outputs: 79120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:32:22 UTC 2026

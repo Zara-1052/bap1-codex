@@ -1,0 +1,33 @@
+Sat Dec 26 15:38:44 UTC 2026
+Rscript verification/rna/check_61ac.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    7    58 
+              table     field rows checked missing_disagreement outside
+15 cell_balance.tsv      rule   82      82                    0      20
+20 cell_balance.tsv mean_time   82      62                    0      20
+21 cell_balance.tsv   sd_time   82      62                    0      20
+22 cell_balance.tsv     depth   82      82                    0      20
+23 cell_balance.tsv      tsse   82      82                    0      20
+24 cell_balance.tsv  doublets   82      82                    0      20
+25 cell_balance.tsv       nuc   82      82                    0      20
+   decision     max_abs largest_key example_key            current
+15        0          NA        <NA>           7               high
+20        0   0.2758028          47           7   0.32826325673806
+21        0   0.1134547          28           7 0.0231668166065522
+22        0 911.3158668          31           7   15206.8789473684
+23        0   4.3687211          30           7   8.88686315789474
+24        0   4.7854964          31           7   4.61320621103891
+25        0   0.1764963          31           7  0.713144928275568
+         reference  pass
+15             low FALSE
+20   0.18449773659 FALSE
+21 0.0387198423604 FALSE
+22   15471.2894737 FALSE
+23   9.31561052632 FALSE
+24   1.85516343517 FALSE
+25  0.685098438825 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/61ac.tsv") : 
+  Inspect differences in verification/rna/61ac.tsv
+Execution halted

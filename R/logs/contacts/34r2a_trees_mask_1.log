@@ -1,0 +1,135 @@
+Sun Dec 27 09:35:26 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export RNA_TREE_GROUP=no_ATAC;  Rscript 34_regional/section_34r2a_tree_forecasts.R
+d48d646f6a28b6632f7ae71d0fd41cc1bd460e45c8888349c2e345bf79d9f3e6  34_regional/section_34r2a_tree_forecasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+ [1] "log_nref"              "fraction_covered"      "log_genes_bp"         
+ [4] "log_islands_bp"        "log_ntss"              "log_atac_bp"          
+ [7] "log_ac_bp"             "log_ub_bp"             "P13_meanpc"           
+[10] "adult_meanpc"          "P12_ac_meanrank"       "P12_me3_meanrank"     
+[13] "P12_ub_meanrank"       "adult_ac_meanrank"     "adult_atac_meanrank"  
+[16] "adult_me3_meanrank"    "adult_ring_meanrank"   "adult_k36me3_meanrank"
+[19] "adult_ub_meanrank"     "adult_k36me2_meanrank" "adult_ac_response"    
+[22] "adult_atac_response"   "adult_me3_response"    "adult_ring_response"  
+[25] "adult_k36me3_response" "adult_ub_response"     "adult_k36me2_response"
+block
+    0     1     2     3     4 
+13805 20924 19018 17572 16469 
+1 of 70 no_ATAC_fraction_base_fold0 13805 held-out values
+2 of 70 no_ATAC_fraction_base_fold1 20924 held-out values
+3 of 70 no_ATAC_fraction_base_fold2 19018 held-out values
+4 of 70 no_ATAC_fraction_base_fold3 17572 held-out values
+5 of 70 no_ATAC_fraction_base_fold4 16469 held-out values
+6 of 70 no_ATAC_fraction_base_P_fold0 13805 held-out values
+7 of 70 no_ATAC_fraction_base_P_fold1 20924 held-out values
+8 of 70 no_ATAC_fraction_base_P_fold2 19018 held-out values
+9 of 70 no_ATAC_fraction_base_P_fold3 17572 held-out values
+10 of 70 no_ATAC_fraction_base_P_fold4 16469 held-out values
+11 of 70 no_ATAC_fraction_base_RNA_fold0 13805 held-out values
+12 of 70 no_ATAC_fraction_base_RNA_fold1 20924 held-out values
+13 of 70 no_ATAC_fraction_base_RNA_fold2 19018 held-out values
+14 of 70 no_ATAC_fraction_base_RNA_fold3 17572 held-out values
+15 of 70 no_ATAC_fraction_base_RNA_fold4 16469 held-out values
+16 of 70 no_ATAC_fraction_base_RNA_P_fold0 13805 held-out values
+17 of 70 no_ATAC_fraction_base_RNA_P_fold1 20924 held-out values
+18 of 70 no_ATAC_fraction_base_RNA_P_fold2 19018 held-out values
+19 of 70 no_ATAC_fraction_base_RNA_P_fold3 17572 held-out values
+20 of 70 no_ATAC_fraction_base_RNA_P_fold4 16469 held-out values
+21 of 70 no_ATAC_fraction_base_RNA_P_noU_fold0 13805 held-out values
+22 of 70 no_ATAC_fraction_base_RNA_P_noU_fold1 20924 held-out values
+23 of 70 no_ATAC_fraction_base_RNA_P_noU_fold2 19018 held-out values
+24 of 70 no_ATAC_fraction_base_RNA_P_noU_fold3 17572 held-out values
+25 of 70 no_ATAC_fraction_base_RNA_P_noU_fold4 16469 held-out values
+26 of 70 no_ATAC_fraction_history_RNA_fold0 13805 held-out values
+27 of 70 no_ATAC_fraction_history_RNA_fold1 20924 held-out values
+28 of 70 no_ATAC_fraction_history_RNA_fold2 19018 held-out values
+29 of 70 no_ATAC_fraction_history_RNA_fold3 17572 held-out values
+30 of 70 no_ATAC_fraction_history_RNA_fold4 16469 held-out values
+31 of 70 no_ATAC_fraction_history_RNA_P_fold0 13805 held-out values
+32 of 70 no_ATAC_fraction_history_RNA_P_fold1 20924 held-out values
+33 of 70 no_ATAC_fraction_history_RNA_P_fold2 19018 held-out values
+34 of 70 no_ATAC_fraction_history_RNA_P_fold3 17572 held-out values
+35 of 70 no_ATAC_fraction_history_RNA_P_fold4 16469 held-out values
+36 of 70 no_ATAC_total_base_fold0 13805 held-out values
+37 of 70 no_ATAC_total_base_fold1 20924 held-out values
+38 of 70 no_ATAC_total_base_fold2 19018 held-out values
+39 of 70 no_ATAC_total_base_fold3 17572 held-out values
+40 of 70 no_ATAC_total_base_fold4 16469 held-out values
+41 of 70 no_ATAC_total_base_P_fold0 13805 held-out values
+42 of 70 no_ATAC_total_base_P_fold1 20924 held-out values
+43 of 70 no_ATAC_total_base_P_fold2 19018 held-out values
+44 of 70 no_ATAC_total_base_P_fold3 17572 held-out values
+45 of 70 no_ATAC_total_base_P_fold4 16469 held-out values
+46 of 70 no_ATAC_total_base_RNA_fold0 13805 held-out values
+47 of 70 no_ATAC_total_base_RNA_fold1 20924 held-out values
+48 of 70 no_ATAC_total_base_RNA_fold2 19018 held-out values
+49 of 70 no_ATAC_total_base_RNA_fold3 17572 held-out values
+50 of 70 no_ATAC_total_base_RNA_fold4 16469 held-out values
+51 of 70 no_ATAC_total_base_RNA_P_fold0 13805 held-out values
+52 of 70 no_ATAC_total_base_RNA_P_fold1 20924 held-out values
+53 of 70 no_ATAC_total_base_RNA_P_fold2 19018 held-out values
+54 of 70 no_ATAC_total_base_RNA_P_fold3 17572 held-out values
+55 of 70 no_ATAC_total_base_RNA_P_fold4 16469 held-out values
+56 of 70 no_ATAC_total_base_RNA_P_noU_fold0 13805 held-out values
+57 of 70 no_ATAC_total_base_RNA_P_noU_fold1 20924 held-out values
+58 of 70 no_ATAC_total_base_RNA_P_noU_fold2 19018 held-out values
+59 of 70 no_ATAC_total_base_RNA_P_noU_fold3 17572 held-out values
+60 of 70 no_ATAC_total_base_RNA_P_noU_fold4 16469 held-out values
+61 of 70 no_ATAC_total_history_RNA_fold0 13805 held-out values
+62 of 70 no_ATAC_total_history_RNA_fold1 20924 held-out values
+63 of 70 no_ATAC_total_history_RNA_fold2 19018 held-out values
+64 of 70 no_ATAC_total_history_RNA_fold3 17572 held-out values
+65 of 70 no_ATAC_total_history_RNA_fold4 16469 held-out values
+66 of 70 no_ATAC_total_history_RNA_P_fold0 13805 held-out values
+67 of 70 no_ATAC_total_history_RNA_P_fold1 20924 held-out values
+68 of 70 no_ATAC_total_history_RNA_P_fold2 19018 held-out values
+69 of 70 no_ATAC_total_history_RNA_P_fold3 17572 held-out values
+70 of 70 no_ATAC_total_history_RNA_P_fold4 16469 held-out values
+Saved nonlinear test predictions in 34_regional/tables/tree 
+	Command being timed: "Rscript 34_regional/section_34r2a_tree_forecasts.R"
+	User time (seconds): 248.48
+	System time (seconds): 3.32
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:11.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1390156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 14
+	Minor (reclaiming a frame) page faults: 1024601
+	Voluntary context switches: 2501
+	Involuntary context switches: 559
+	Swaps: 0
+	File system inputs: 728
+	File system outputs: 42016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:39:38 UTC 2026

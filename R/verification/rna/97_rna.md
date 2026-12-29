@@ -1,0 +1,30 @@
+# RNA and GST meeting evidence
+
+> [Mac reading edition](../../MAC.md) · [View this page in the book](../../index.html#read/verification/rna/97_rna.md) · Run code on EC2. Laptop instructions assume the complete dataset.
+
+[Reading path](../../97_rna_discussion/README.md) · [Numerical criteria](PRECISION.md#rna-and-gst-discussion-figures) · [Source versions](97r12_sources.tsv) · [All display comparisons](97r12.tsv)
+
+The reconstruction uses the R analyses as inputs. The historical slide text and figures enter the verification only. The release comprises the [interpretation source](../../../discussion/astra-lab-meeting/build/interpretation.mjs) and [final inventory](../../../discussion/astra-lab-meeting/build/release/inventory.json). The other sources are the [earlier HTML deck](../../../discussion/BAP1-lab-meeting.html) and the [CAC note](../../../discussion/cac.md) from slide 17 onward. Existing condition labels, coordinates, exposures and units are linked below.
+
+| Release and HTML slides | Starting point and verification | Result |
+| --- | --- | --- |
+| 15 and 21 | [19e–f](../../19_long_genes/README.md) with [14d and 14h](../../14_perturbations/README.md), [checker](check_97r01_02.R), [differences](97r01_02.tsv), [log](../../logs/rna/check_97r01_02.1.log) | All 2,594 gene weights, 14 balanced means, 60 library rows, six fitted contrasts and 14 broader signature models. Largest difference from the 10-digit library export is 4.69 × 10⁻⁹. Independent Welch or QR limits agree within 1.34 × 10⁻¹⁵. |
+| 17 and 23 | [66g, k, l and u](../../66_noncg/README.md), [96mc02](../../96_matched_centers/section_96mc02_cac_and_width.R), [checker](check_97r03_05.R), [results](97r03_05.tsv), [log](../../logs/rna/check_97r03_05.1.log) | All 198,698 measured CAC deltas, plotted cumulative fractions, source widths and sign counts exact. All 40 model-by-fold inputs, ranks and coefficients checked. Eight R² differences below 10⁻¹⁵. The 31,921 matched tile IDs and all motif counts agree. The 14 library contrasts and limits agree within the source's nine-digit format. Relative shifts differ by at most 2.30 × 10⁻⁸ percentage point after exponentiating the printed log ratios. |
+| 18 and 31 | [65ge](../../65_gst_exposure/README.md) and [95lr03](../../95_lab_review/section_95lr03_gene_populations.R), [checker](check_97r06_07.R), [odds](97r06.tsv), [pools](97r07.tsv), [log](../../logs/rna/check_97r06_07.1.log) | All margins from the legacy, selected-nearest, measured-nearest, positional-tie and local analyses agree. The largest original interval discrepancy is 5.16 × 10⁻¹⁰. Solver precision changes the historical point estimate by about 0.000025 and the upper bound by 0.0016. The displayed two-decimal cells agree. All local estimates including genomic omissions and biological pairs were checked. The export-only 1.13 calculation is an added diagnostic. |
+| 19 and 34 | [10d](../../10_rna/section_10d_genotype.R), [11a](../../11_workbooks/section_11a_releases.R), [70e](../../70_purkinje/section_70e_coverage_threshold.R), [70j](../../70_purkinje/section_70j_independent_denominator.R), [checker](check_97r08_09.R), [results](97r08_09.tsv), [log](../../logs/rna/check_97r08_09.1.log) | The adult workbook family contains 16,572 finite adjusted values. All 14 original and requantified transcript indexes agree. The two fit histories are reported separately, with no changed candidate significance or direction. The original 14,292 apparent-loss identifiers and the single rounding boundary were inspected. |
+| 30 and 35 | [10f](../../10_rna/section_10f_equal_samples.R), [11f–g](../../11_workbooks/README.md), [95lr04](../../95_lab_review/section_95lr04_rna_claims.R), [checker](check_97r10_11.R), [memberships](97r10.tsv), [products](97r11.tsv), [log](../../logs/rna/check_97r10_11.1.log) | All 138 adjusted selections on the retained route were checked against the original `work/scratch/review_rna` gene fits on EC2. The fresh route used independent 10f refits. The common IDs match. All 26 stratum pairs and six means with intervals agree to 4.84 × 10⁻¹⁴. The adult full count and subset range can shift on re-quantification even when the median count at the fold screen is unchanged. |
+
+[The display checker](check_97r12.R) tests 75 release entries, 41 HTML entries and five CAC-note entries including numerical cells, notes, definitions and the alternate interval widths. Its [log](../../logs/rna/check_97r12.2.log) lists the changes. The 401 bp wording is too narrow for the quoted counts. Restriction to exact width removes five GST calls from the two significant groups, leaving the one-decimal proportions unchanged. Slide 19's first-column heading implies single transcripts. The corrected [meeting table](../../97_rna_discussion/tables/meeting_tet.tsv) uses Gene, with unchanged numbers. The complete release, HTML text and images are preserved outside this chapter. The underlying large-panel readout was already reconstructed in [66u1](../../66_noncg/section_66u1_figure_values.R) and [66u2](../../66_noncg/section_66u2_GST_figures.R). The underlying RNA panels are in [11g](../../11_workbooks/section_11g_age_figure.R).
+
+These checks do not resolve the missing full workbook input, unavailable primary non-CG extracts or absent early RNA reads. The inherited limitations are set out in [RNA quantification](../../10_rna/README.md), [the workbook study](../../11_workbooks/README.md) and [non-CG verification](../contacts/66.md). The biological samples are shared across reanalyses.
+
+Use the plain Rscript commands in [the numbered sections](../../index.html#dir/97_rna_discussion) with [mariner_env](README.md#software) and the original astra numerical libraries. The independent verification sequence from `research/R` is below.
+
+~~~bash
+Rscript verification/rna/check_97r01_02.R
+Rscript verification/rna/check_97r03_05.R
+Rscript verification/rna/check_97r06_07.R
+Rscript verification/rna/check_97r08_09.R
+Rscript verification/rna/check_97r10_11.R
+Rscript verification/rna/check_97r12.R
+~~~

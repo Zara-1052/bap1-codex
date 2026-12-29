@@ -1,0 +1,68 @@
+Sun Dec 27 11:53:13 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36l4_separate_offsets.R
+da73572c6df604b9de5a0890f5ca3ae39326b2067e5a7be071aeec0b7d0ba7f2  36_architecture/section_36l4_separate_offsets.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   source partners     n         r
+   <char>   <char> <int>     <num>
+1:      B      all  1691 0.7757500
+2:      F      all  1691 0.7633197
+3:      B   common  1455 0.7394731
+4:      F   common  1455 0.7291637
+          model      term     n        beta           r    r2_model
+         <char>    <char> <int>       <num>       <num>       <num>
+1: near_vs_long long_near  1690  0.22115682  0.25893357 0.067046593
+2:        joint      self  1690 -0.39857617 -0.24532761 0.179099211
+3:        joint  adjacent  1690 -0.03141290 -0.02163264 0.179099211
+4:        joint    second  1690  0.02355456  0.02859463 0.179099211
+5:        joint      long  1690  0.29084972  0.29356403 0.179099211
+6:         self      self  1690 -0.24400616 -0.30902503 0.095496470
+7:     adjacent  adjacent  1690 -0.22877115 -0.30311780 0.091880400
+8:       second    second  1690 -0.13567643 -0.19600491 0.038417924
+9:         long      long  1690  0.03870584  0.04779045 0.002283928
+Saved 432 offset-specific comparisons in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36l4_separate_offsets.R"
+	User time (seconds): 11.37
+	System time (seconds): 1.70
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.96
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1249844
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 824745
+	Voluntary context switches: 1880
+	Involuntary context switches: 41
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:53:26 UTC 2026

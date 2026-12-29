@@ -1,0 +1,178 @@
+Sun Dec 27 17:43:22 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_58_sensitivities.py
+0c3c58b95ec26e9d2f36d24c1891d6e562ad80663342d96c55a5cb893c0e8f3d  verification/external/replay_58_sensitivities.py
+/data2/codex/research/investigations/evoc_strands/line.py 5d058937b083b9d6f45cbc7f6fabc10ebeaf4470bee45ede91bfbc4d16e2b0cc
+Tested heterogeneous time distortions, alternative and row-level expansion.
+11 gain 180
+11 stable 312
+11 loss 444
+11 gain_KR 576
+11 gain_Aclow 708
+11 gain_neither_noac 840
+11 background 972
+12 gain 1152
+12 stable 1284
+12 loss 1416
+12 gain_KR 1548
+12 gain_Aclow 1680
+12 gain_neither_noac 1812
+12 background 1944
+21 gain 2124
+21 stable 2256
+21 loss 2388
+21 gain_KR 2520
+21 gain_Aclow 2652
+21 gain_neither_noac 2784
+21 background 2916
+22 gain 3096
+22 stable 3228
+22 loss 3360
+22 gain_KR 3492
+22 gain_Aclow 3624
+22 gain_neither_noac 3756
+22 background 3888
+Replayed line.tsv.gz 8808 archived text exact True
+Replayed line_screens.tsv.gz 3888 archived text exact True
+Replayed line_support.tsv.gz 128 archived text exact True
+stat                            A        B   age_x   age_y  constant_shift_prediction      det  effect_x  effect_y   end_x   end_y  scaled
+group      x      y                                                                                                                       
+gain       H_mean H_gap   -36.316  -36.903  12.990   5.119                     -0.466    0.586    -1.182    -0.838  20.267   5.934   0.045
+           M_gap  H_gap   351.836  331.210   0.734   5.119                        NaN   20.626    -2.282    -0.838  -0.987   5.934     NaN
+           M_mean M_gap   -50.078   -5.635  16.673   0.734                     -0.014  -44.444    -0.322    -2.282  51.163  -0.987  -2.666
+           T_F    H_F    -150.435 -112.772  32.592  15.549                     -1.462  -37.663    -3.065    -1.601  74.043  23.234  -1.156
+                  T_O      -7.863 -106.700  32.592  26.770                     -2.518   98.837    -3.065     0.043  74.043  69.128   3.033
+           T_O    H_O    -110.148  -66.836  26.770  10.430                      0.017  -43.312     0.043    -0.763  69.128  17.300  -1.618
+           T_gap  H_gap  -150.130 -170.735   5.822   5.119                     -2.733   20.605    -3.108    -0.838   4.914   5.934   3.539
+           T_mean H_mean  -92.759  -47.120  29.681  12.990                     -0.661  -45.639    -1.511    -1.182  71.585  20.267  -1.538
+                  T_gap   -83.835   15.003  29.681   5.822                     -0.296  -98.837    -1.511    -3.108  71.585   4.914  -3.330
+gain_Aclow H_mean H_gap     3.477  -29.955  20.569   5.474                     -0.643   33.432    -2.415     0.519  27.789   7.650   1.625
+           M_gap  H_gap   384.606  352.926  -2.549   5.474                      4.009   31.679    -1.867     0.519  -4.611   7.650 -12.429
+           M_mean M_gap   -13.157  -22.985  11.104  -2.549                     -2.061    9.828     8.978    -1.867  52.267  -4.611   0.885
+           T_F    H_F    -196.257   35.861  33.188  23.306                      4.141 -232.119     5.897    -2.156  81.748  31.614  -6.994
+                  T_O     246.636  182.878  33.188  30.328                      5.388   63.758     5.897     7.158  81.748  78.691   1.921
+           T_O    H_O    -200.146   34.126  30.328  17.832                      4.208 -234.272     7.158    -2.674  78.691  23.964  -7.725
+           T_gap  H_gap  -195.989 -224.375   2.860   5.474                     -2.413   28.385    -1.261     0.519   3.057   7.650   9.924
+           T_mean H_mean -149.204   91.087  31.758  20.569                      4.227 -240.292     6.527    -2.415  80.220  27.789  -7.566
+                  T_gap   -35.287   28.471  31.758   2.860                      0.588  -63.758     6.527    -1.261  80.220   3.057  -2.008
+gain_KR    H_mean H_gap   -67.612  -67.819  13.656   6.951                     -1.453    0.207    -2.854    -2.512  17.650   5.352   0.015
+           M_gap  H_gap   345.665  305.189  -0.893   6.951                        NaN   40.477    -1.821    -2.512  -2.097   5.352     NaN
+           M_mean M_gap   -67.322   -9.483  21.188  -0.893                      0.353  -57.839    -8.384    -1.821  34.501  -2.097  -2.730
+           T_F    H_F    -303.882 -343.443  37.853  17.131                     -6.067   39.561   -13.407    -4.110  53.890  20.326   1.045
+                  T_O    -424.533 -536.218  37.853  31.912                    -11.302  111.685   -13.407    -9.071  53.890  50.715   2.950
+           T_O    H_O    -174.108 -198.076  31.912  10.181                     -2.894   23.968    -9.071    -1.598  50.715  14.974   0.751
+           T_gap  H_gap  -176.432 -220.661   5.941   6.951                     -5.072   44.228    -4.336    -2.512   3.175   5.352   7.444
+           T_mean H_mean -194.887 -215.594  34.883  13.656                     -4.400   20.707   -11.239    -2.854  52.302  17.650   0.594
+                  T_gap  -160.976  -49.291  34.883   5.941                     -1.914 -111.685   -11.239    -4.336  52.302   3.175  -3.202
+     group orientation  depth ordering  spec      x      y   stat     value        lo        hi
+      gain      strong      1     same adult T_mean  T_gap    det  -98.8374 -109.2854  -88.3894
+      gain      strong      1     same adult T_mean  T_gap scaled   -3.3300   -3.6854   -2.9746
+      gain      strong      1     same adult T_mean H_mean    det  -45.6389  -51.3730  -39.9049
+      gain      strong      1     same adult T_mean H_mean scaled   -1.5377   -1.7302   -1.3451
+      gain      strong      1     same adult  T_gap  H_gap    det   20.6053   14.6181   26.5925
+      gain      strong      1     same adult  T_gap  H_gap scaled    3.5394    2.4490    4.6297
+   gain_KR      strong      1     same adult T_mean  T_gap    det -111.6850 -157.6266  -65.7435
+   gain_KR      strong      1     same adult T_mean  T_gap scaled   -3.2017   -4.4813   -1.9222
+   gain_KR      strong      1     same adult T_mean H_mean    det   20.7071    3.4622   37.9521
+   gain_KR      strong      1     same adult T_mean H_mean scaled    0.5936    0.1077    1.0795
+   gain_KR      strong      1     same adult  T_gap  H_gap    det   44.2284    1.9155   86.5414
+   gain_KR      strong      1     same adult  T_gap  H_gap scaled    7.4443    0.8729   14.0157
+gain_Aclow      strong      1     same adult T_mean  T_gap    det  -63.7577  -99.2421  -28.2733
+gain_Aclow      strong      1     same adult T_mean  T_gap scaled   -2.0076   -3.1123   -0.9029
+gain_Aclow      strong      1     same adult T_mean H_mean    det -240.2917 -263.8541 -216.7292
+gain_Aclow      strong      1     same adult T_mean H_mean scaled   -7.5663   -8.2843   -6.8483
+gain_Aclow      strong      1     same adult  T_gap  H_gap    det   28.3852   10.0195   46.7510
+gain_Aclow      strong      1     same adult  T_gap  H_gap scaled    9.9237    2.2611   17.5864
+/data2/codex/research/investigations/evoc_strands/earlier/scale_test_initial.py cfac4cd4038fd5007f6eea044f58bf58f8695e223c4693d83256965b3e74d990
+Heterogeneous progression and gap multiplier verified. Nested products verified at depth 3.
+individual 11 F 128
+individual 11 M 256
+individual 12 F 384
+individual 12 M 512
+individual 21 F 640
+individual 21 M 768
+individual 22 F 896
+individual 22 M 1024
+Replayed timing_site_support.tsv 1024 archived text exact True
+Replayed timing_site.tsv 128 archived text exact True
+     group method  depth      mode    first   second     delta        lo       hi        F2        M2        F1        M1
+      gain    all      1     other 1502.391 1915.446  -413.056  -506.141 -319.971  -471.596  -580.743  -352.822  -247.063
+      gain    all      2     other 1402.549 1740.097  -337.548  -424.945 -250.151  -410.446  -421.728  -360.665  -157.353
+      gain    all      2 corrected 1372.839 1719.073  -346.234  -445.970 -246.497  -415.949  -387.837  -364.384  -216.765
+      gain    all      3     other 1295.136 1585.265  -290.130  -371.821 -208.438  -352.704  -411.361  -270.303  -126.150
+      gain    all      3 corrected 1268.543 1583.730  -315.187  -399.310 -231.064  -389.109  -396.317  -255.601  -219.720
+      gain strong      1     other 2101.279 2978.531  -877.252 -1177.359 -577.145  -752.571 -1280.220  -657.157  -819.060
+      gain strong      2     other 1909.411 2658.180  -748.769 -1010.963 -486.575  -739.129 -1118.794  -659.376  -477.776
+      gain strong      2 corrected 1920.189 2600.704  -680.514  -934.643 -426.385  -648.443  -924.594  -626.238  -522.783
+      gain strong      3     other 1704.457 2371.854  -667.397  -887.641 -447.153  -496.995  -936.646  -744.343  -491.606
+      gain strong      3 corrected 1701.242 2363.126  -661.884  -879.380 -444.388  -556.271  -784.817  -736.749  -569.699
+   gain_KR    all      1     other 1102.641 1530.659  -428.017  -853.310   -2.725  -229.849  -970.941   243.824  -755.103
+   gain_KR    all      2     other 1078.004 1565.043  -487.039  -921.818  -52.260  -511.575  -740.270     8.506  -704.815
+   gain_KR    all      2 corrected 1111.190 1654.148  -542.958 -1038.126  -47.791  -539.636  -704.066  -305.192  -622.938
+   gain_KR    all      3     other  901.046 1519.400  -618.353 -1104.899 -131.808  -362.944  -671.008  -566.893  -872.568
+   gain_KR    all      3 corrected  969.455 1582.106  -612.651 -1120.080 -105.221  -417.503  -575.908  -672.359  -784.834
+   gain_KR strong      1     other 1427.552 2666.031 -1238.479 -2518.061   41.102  -292.208 -2663.072  -301.208 -1697.429
+   gain_KR strong      2     other 1359.016 2307.036  -948.019 -2165.490  269.451  -482.775 -2612.817   208.680  -905.165
+   gain_KR strong      2 corrected 1642.121 2328.368  -686.247 -2088.823  716.329   387.558 -1887.957  -130.920 -1113.670
+   gain_KR strong      3     other 1037.313 1857.702  -820.389 -1687.698   46.921  -869.007 -1390.607  -335.712  -686.228
+   gain_KR strong      3 corrected 1337.550 2011.853  -674.303 -1655.197  306.591  -518.335  -643.778  -539.123  -995.975
+gain_Aclow    all      1     other 1298.992 1932.356  -633.364  -936.926 -329.802 -1168.014  -846.441  -239.015  -279.986
+gain_Aclow    all      2     other 1197.747 1735.795  -538.048  -889.248 -186.848 -1293.316  -710.953   -85.850   -62.075
+gain_Aclow    all      2 corrected 1190.104 1706.663  -516.559  -899.262 -133.856 -1179.567  -664.755   -30.890  -191.024
+gain_Aclow    all      3     other 1150.155 1530.015  -379.860  -654.229 -105.491  -821.446  -609.516  -101.098    12.620
+gain_Aclow    all      3 corrected 1139.358 1533.637  -394.279  -697.876  -90.682  -836.402  -608.530   -37.685   -94.499
+gain_Aclow strong      1     other 1784.468 3150.077 -1365.609 -2036.165 -695.053 -3278.889 -1405.931  -488.026  -289.589
+gain_Aclow strong      2     other 1894.359 2952.458 -1058.098 -2012.840 -103.357 -2918.563 -1602.393  -831.854  1120.418
+gain_Aclow strong      2 corrected 1891.462 2941.328 -1049.866 -2007.649  -92.083 -2695.587 -1539.594  -784.382   820.099
+gain_Aclow strong      3     other 1863.586 2759.966  -896.380 -2072.696  279.936 -1518.270  -825.377  -961.449  -280.425
+gain_Aclow strong      3 corrected 1878.009 2667.597  -789.588 -2018.394  439.217 -1227.326  -596.988 -1098.898  -235.141
+/data2/codex/research/investigations/evoc_strands/scale_test.py 88c434bbe700d68b9af5ec5cc85ab88c71cfdeae673300e32ef0769726051ea7
+Heterogeneous progression and gap multiplier verified. Nested products verified at depth 3.
+projections 11 108
+projections 12 216
+projections 21 324
+projections 22 432
+Replayed scale.tsv 396 archived text exact True
+Replayed scale_training.tsv 456 archived text exact True
+Replayed scale_tests.tsv 432 archived text exact True
+stat                      A_after_scale  basis_H  basis_M  basis_T  common_T_H  multiplier  observed_H  observed_M  observed_T  residual_H  residual_M  residual_T
+group           method                                                                                                                                            
+gain            A                -0.161      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      54.162     -69.286     -14.894
+                original         -1.444  244.152   18.450  261.206  -17855.612       1.000     220.104     -57.000     162.369     -24.047     -75.450     -98.837
+                profile          -0.417      NaN      NaN      NaN         NaN       0.743         NaN         NaN         NaN      38.668     -70.651     -31.696
+gain_Aclow      A                 0.002      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      82.638     -94.156      -8.489
+                original         -0.781  313.876 -140.405  170.728  -17025.420       1.000     295.605    -189.701     106.970     -18.271     -49.296     -63.758
+                profile          -0.155      NaN      NaN      NaN         NaN       0.742         NaN         NaN         NaN      62.527     -85.418     -19.748
+gain_KR         A                -0.746      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      58.566     -98.307     -39.893
+                original         -1.960  242.058  -16.590  222.168  -22758.733       1.000     223.028    -110.387     110.483     -19.031     -93.797    -111.685
+                profile          -0.990      NaN      NaN      NaN         NaN       0.742         NaN         NaN         NaN      43.016     -98.141     -54.844
+random_gain     A                -0.288      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN      29.711     -38.435     -10.156
+                original         -1.507  289.616  -47.542  242.541   -9631.177       1.000     227.229     -67.787     158.228     -62.388     -20.245     -84.312
+                profile          -0.524      NaN      NaN      NaN         NaN       0.742         NaN         NaN         NaN      12.827     -32.852     -21.565
+random_non_gain A                -0.001      NaN      NaN      NaN         NaN       0.679         NaN         NaN         NaN       2.150      -3.943      -1.886
+                original         -0.302   13.154    3.539   16.576     -70.742       1.000      11.252      -1.716       9.365      -1.902      -5.255      -7.212
+                profile          -0.059      NaN      NaN      NaN         NaN       0.743         NaN         NaN         NaN       1.500      -4.319      -2.904
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_58_sensitivities.py"
+	User time (seconds): 27.96
+	System time (seconds): 2.65
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1086228
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 23
+	Minor (reclaiming a frame) page faults: 189241
+	Voluntary context switches: 173
+	Involuntary context switches: 194
+	Swaps: 0
+	File system inputs: 1848
+	File system outputs: 2344
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+Sun Dec 27 17:43:53 UTC 2026
+exit 0

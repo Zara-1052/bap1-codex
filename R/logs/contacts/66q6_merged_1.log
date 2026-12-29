@@ -1,0 +1,81 @@
+Sat Dec 26 16:36:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66q6_merged_regressions.R
+e661d7e75f2b760fbe3a283428f745bbfc5904dcbac47d112aceb572b9e9a10d  66_noncg/section_66q6_merged_regressions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      mark   pseudo_log   pseudo_lfc n_ctrl  n_mut
+    <char>        <num>        <num>  <int>  <int>
+ 1:  mecp2 1.5897495238 1.4458541169 202574 202574
+ 2:  cg_mc 0.0005635599 0.0005610973 186660 187260
+ 3: cg_hmc 0.0001246883 0.0001246883 185625 186246
+ 4: k27me3 0.1393017413 0.1571072270 174797 143906
+ 5:  k27ac 0.1999501147 0.1885286697 161589 153762
+ 6: k119ub 0.3830623500 0.2501745735 201430 197801
+ 7:   atac 0.0856359111 0.0962344146 197842 189842
+ 8:  k4me3 0.1031421444 0.1031421444  90691  81305
+ 9: k36me3 0.9088091767 0.7644170048 202568 202570
+10: k27me1 0.1600249371 0.2152369085 164960 192840
+          0%          50%          90%          95%          99%         100% 
+0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 0.000000e+00 3.716982e-10 
+      kind  model      n         R2
+    <char> <char>  <int>      <num>
+1: binding     CG 202574 0.01679554
+2: binding  chrom 202574 0.24565489
+3: binding   both 202574 0.26025607
+4:  change     CG 202574 0.01276140
+5:  change  chrom 202574 0.17039247
+6:  change   both 202574 0.17319892
+                                                                                      predictors
+                                                                                          <char>
+1:                                                                          cg_mc_log cg_hmc_log
+2:                      k27me3_log k27ac_log k119ub_log atac_log k4me3_log k36me3_log k27me1_log
+3: k27me3_log k27ac_log k119ub_log atac_log k4me3_log k36me3_log k27me1_log cg_mc_log cg_hmc_log
+4:                                                                                     cg_mc_lfc
+5:                      k27me3_lfc k27ac_lfc k119ub_lfc atac_lfc k4me3_lfc k36me3_lfc k27me1_lfc
+6: k27me3_lfc k27ac_lfc k119ub_lfc atac_lfc k4me3_lfc k36me3_lfc k27me1_lfc cg_mc_lfc cg_hmc_lfc
+Saved the complete merged signal and six in-sample comparisons in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66q6_merged_regressions.R"
+	User time (seconds): 5.91
+	System time (seconds): 0.32
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.23
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 314804
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 113289
+	Voluntary context switches: 28
+	Involuntary context switches: 14
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 103400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:36:51 UTC 2026

@@ -1,0 +1,67 @@
+Sun Dec 27 14:29:19 UTC 2026
+ Rscript 29_marker/section_29m03_masked_intervals.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     mark condition selected_reps threshold archived rebuilt extra_median
+   <char>    <char>        <char>     <int>    <int>   <int>        <num>
+1:  adult      ctrl       1,2,3,4         2    15091   15156       2057.0
+2:  adult       mut       1,2,3,4         2    14978   15067       1910.0
+3:     ac      ctrl     2,3,4,5,6         2    19105   19213       2023.0
+4:     ac       mut     2,3,4,5,6         2    23009   23124       1895.0
+5:     ub      ctrl           2,3         1    32986   33136       2586.0
+6:     ub       mut     2,3,4,5,6         2    28071   28275       2001.5
+7:    ub4      ctrl       3,4,5,6         2    27635   27784       1716.0
+8:    ub4       mut       3,4,5,6         2    25740   25918       1997.5
+    chrom     start       end archive   mark condition width    lab encode_v2
+   <char>     <int>     <int>  <lgcl> <char>    <char> <int> <lgcl>    <lgcl>
+1:   chr1 182972318 182976055   FALSE     ub      ctrl  3737  FALSE     FALSE
+2:   chr1 182983031 182984518   FALSE     ub      ctrl  1487  FALSE     FALSE
+3:   chr1 183039555 183041410   FALSE     ub      ctrl  1855  FALSE     FALSE
+4:   chr1 183296356 183299134   FALSE     ub      ctrl  2778  FALSE      TRUE
+5:   chr1 191954260 191957494   FALSE     ub      ctrl  3234  FALSE     FALSE
+6:   chr4  89309047  89312648   FALSE     ub      ctrl  3601  FALSE     FALSE
+   merged cre_mask    gap eligible
+   <lgcl>   <lgcl> <lgcl>   <lgcl>
+1:  FALSE    FALSE   TRUE     TRUE
+2:  FALSE    FALSE   TRUE     TRUE
+3:  FALSE    FALSE   TRUE     TRUE
+4:   TRUE    FALSE   TRUE     TRUE
+5:  FALSE    FALSE   TRUE     TRUE
+6:  FALSE    FALSE   TRUE     TRUE
+      mark condition     rule minimum    n0     n reported reported_in_mask
+    <char>    <char>   <char>   <int> <int> <int>    <int>            <int>
+ 1:  adult      ctrl cre_mask     150 15156 15151    15091                0
+ 2:  adult      ctrl      gap     150 15156 15151    15091                0
+ 3:  adult       mut cre_mask     150 15067 15058    14978                0
+ 4:  adult       mut      gap     150 15067 15058    14978                0
+ 5:     ac      ctrl cre_mask     150 19213 19200    19105                0
+ 6:     ac      ctrl      gap     150 19213 19200    19105                0
+ 7:     ac       mut cre_mask     150 23124 23105    23009                0
+ 8:     ac       mut      gap     150 23124 23105    23009                0
+ 9:     ub      ctrl cre_mask       1 33136 33136    32986                0
+10:     ub      ctrl      gap       1 33136 33136    32986                0
+11:     ub       mut cre_mask     150 28275 28242    28071                0
+12:     ub       mut      gap     150 28275 28242    28071                0
+13:    ub4      ctrl cre_mask     150 27784 27752    27635                0
+14:    ub4      ctrl      gap     150 27784 27752    27635                0
+15:    ub4       mut cre_mask     150 25918 25891    25740                0
+16:    ub4       mut      gap     150 25918 25891    25740                0
+    added_in_mask added_anywhere missed unreported_retained
+            <int>          <int>  <int>               <int>
+ 1:            51             60      0                   9
+ 2:             6             60      0                  54
+ 3:            71             80      0                   9
+ 4:             4             80      0                  76
+ 5:            89             95      0                   6
+ 6:             6             95      0                  89
+ 7:            82             96      0                  14
+ 8:             8             96      0                  88
+ 9:           136            150      0                  14
+10:            14            150      0                 136
+11:           159            171      0                  12
+12:             7            171      0                 164
+13:           102            117      0                  15
+14:             9            117      0                 108
+15:           142            151      0                   9
+16:             6            151      0                 145
+Saved all 1058 unreported peaks before masks and width limits in 29_marker/tables 
+Sun Dec 27 14:29:28 UTC 2026

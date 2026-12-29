@@ -1,0 +1,71 @@
+Sat Dec 26 13:41:56 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 37_nuclear/section_37u3_direct_comparisons.R
+5750ab7888af50cf0af10caa5e97960406b8bcf4ad15aa3c19590d4b9f313876  37_nuclear/section_37u3_direct_comparisons.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           model      mark      delta         lo         hi
+          <char>    <char>      <num>      <num>      <num>
+ 1:          raw        ac -0.6326745 -0.8542355 -0.4111135
+ 2: all_measured        ac -0.4901900 -0.6365470 -0.3438329
+ 3:          raw      atac -0.3108285 -0.3919650 -0.2296919
+ 4: all_measured      atac -0.2338113 -0.3275612 -0.1400614
+ 5:          raw        ub  0.4095158  0.2675708  0.5514607
+ 6: all_measured        ub  0.1911185  0.1404695  0.2417674
+ 7:          raw  core_sum  6.1222247  5.3436655  6.9007839
+ 8:          raw focal_hmc  3.3655495  2.8172421  3.9138570
+ 9: all_measured  core_sum  3.2041762  2.5291514  3.8792011
+10: all_measured focal_hmc  1.6345481  1.1457859  2.1233103
+Key: <model, stage, mark, method>
+        model  stage      mark method        mean         min        max
+       <char> <char>    <char> <char>       <num>       <num>      <num>
+1: study_both  adult        ac  ratio -0.25290096 -0.30138250 -0.2058278
+2: study_both  adult      atac  ratio -0.16574184 -0.19368663 -0.1385626
+3: study_both  adult  core_sum   mean  2.22584697  1.95956833  2.4283034
+4: study_both  adult focal_hmc   mean  0.66436707  0.53116124  0.8651645
+5: study_both  adult        ub  ratio  0.07042793  0.04040518  0.1011085
+Saved paired history comparisons for biological libraries and held-out subsets in 37_nuclear/tables 
+	Command being timed: "Rscript 37_nuclear/section_37u3_direct_comparisons.R"
+	User time (seconds): 3.34
+	System time (seconds): 0.50
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 340192
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 243893
+	Voluntary context switches: 1929
+	Involuntary context switches: 18
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 13:42:00 UTC 2026

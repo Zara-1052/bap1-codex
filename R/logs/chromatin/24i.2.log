@@ -1,0 +1,81 @@
+Sat Dec 26 11:47:10 UTC 2026
+Rscript 24_scale/section_24i_density.R
+        set      scale     n median_lfc ratio_of_sums ctrl_share_top1pct
+     <char>     <char> <int>      <num>         <num>              <num>
+1: quietwin share_q30u 14889 -0.4058347    -0.1796282         0.05887353
+2: quietwin      rnorm 15000 -0.6557132    -0.4314219         0.25028002
+3: quietwin depth_q30u 14889 -0.3829368    -0.1594515         0.05909926
+   ratio_of_sums_drop_top1pct_by_ctrl ratio_of_sums_drop_top1pct_by_both
+                                <num>                              <num>
+1:                         -0.1924587                         -0.2091383
+2:                         -0.4375404                         -0.4529566
+3:                         -0.1721071                         -0.1884998
+   ctrl_share_top5pct ratio_of_sums_drop_top5pct_by_ctrl
+                <num>                              <num>
+1:          0.1555630                         -0.2229997
+2:          0.3241255                         -0.4709029
+3:          0.1560266                         -0.2022963
+   ratio_of_sums_drop_top5pct_by_both
+                                <num>
+1:                         -0.2734560
+2:                         -0.5175689
+3:                         -0.2518910
+    chrom   start     end    nb      ctrl      mut    density          A
+   <char>   <int>   <int> <int>     <num>    <num>      <num>      <num>
+1:   chr1 4488208 4494872   134 14.424423 8.510443 0.10764495 0.08557786
+2:   chr1 4495842 4502154   128 12.420934 8.088327 0.09703855 0.08011430
+3:   chr1 4505806 4509111    67  2.387238 1.216473 0.03563042 0.02689337
+4:   chr1 5587957 5589314    28  1.476031 1.196825 0.05271539 0.04772957
+5:   chr1 5914022 5918219    85  5.047632 4.059915 0.05938391 0.05357381
+    group      scale     n          up         down   invariant retained
+   <char>     <char> <int>       <num>        <num>       <num>    <int>
+1:    me3 share_q30u 15337 0.083197496 0.1628088935 0.335919671    15263
+2:  quiet share_q30u 14889 0.006783531 0.0003358184 0.002820874     4906
+    group  scale     n          up         down invariant retained
+   <char> <char> <int>       <num>        <num>     <num>    <int>
+1:    me3  rnorm 15369 0.083024270 0.1624699070 0.3352202    15293
+2:  quiet  rnorm 15000 0.006733333 0.0003333333 0.0028000     4953
+    group      scale     n          up         down   invariant retained
+   <char>     <char> <int>       <num>        <num>       <num>    <int>
+1:    me3 depth_q30u 15337 0.083197496 0.1628088935 0.335919671    15263
+2:  quiet depth_q30u 14889 0.006783531 0.0003358184 0.002820874     4906
+Key: <density_decile>
+    me3_set      scale density_decile n_me3 n_quiet median_lfc_me3
+     <char>     <char>          <int> <int>   <int>          <num>
+ 1: me3late share_q30u              1    50    2973     -0.6091551
+ 2: me3late share_q30u              2    20    3003     -0.5586929
+ 3: me3late share_q30u              3    29    2993     -0.5389835
+ 4: me3late share_q30u              4   110    2913     -0.6293236
+ 5: me3late share_q30u              5   908    2114     -0.5345778
+ 6: me3late share_q30u              6  2302     721     -0.4585161
+ 7: me3late share_q30u              7  2873     149     -0.2974950
+ 8: me3late share_q30u              8  3007      16     -0.1769620
+ 9: me3late share_q30u              9  3019       3     -0.1321598
+10: me3late share_q30u             10  3019       4     -0.1492993
+    median_lfc_quiet    ros_me3   ros_quiet median_diff_me3_minus_quiet
+               <num>      <num>       <num>                       <num>
+ 1:      -0.56117989 -0.4411912 -0.46196053                 -0.04797524
+ 2:      -0.49495836 -0.1567651 -0.38821883                 -0.06373457
+ 3:      -0.43615263 -0.2308766 -0.29200111                 -0.10283089
+ 4:      -0.35533522 -0.5054204 -0.19798092                 -0.27398838
+ 5:      -0.21984193 -0.4250865 -0.07750181                 -0.31473590
+ 6:      -0.09727862 -0.3490288  0.03385448                 -0.36123745
+ 7:       0.03118045 -0.2025749  0.12558920                 -0.32867547
+ 8:       0.17826143 -0.1166223  0.18729805                 -0.35522338
+ 9:       0.15578840 -0.1100307  0.18089838                 -0.28794818
+10:      -0.06731277 -0.1905686 -0.15767385                 -0.08198652
+    ros_diff_me3_minus_quiet density_median
+                       <num>          <num>
+ 1:               0.02076931    0.007438396
+ 2:               0.23145375    0.012343350
+ 3:               0.06112450    0.017127526
+ 4:              -0.30743945    0.023180186
+ 5:              -0.34758472    0.033630883
+ 6:              -0.38288330    0.049269602
+ 7:              -0.32816406    0.066429683
+ 8:              -0.30392038    0.087584186
+ 9:              -0.29092910    0.117769063
+10:              -0.03289472    0.180286009
+Saved paired density studies in 24_scale/tables/density 
+Sat Dec 26 11:47:13 UTC 2026
+status=0

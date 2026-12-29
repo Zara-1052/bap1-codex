@@ -1,0 +1,212 @@
+Mon Dec 28 22:28:04 UTC 2026
+Rscript 56_pilot/section_56pi02_measure_mice.R
+a5c59d0ae358825bf7c8d7ee0a74852acb3b1abb42bb0af66fe35aa19c1982b2  56_pilot/section_56pi02_measure_mice.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       pos   start plus minus pilot_T control_T     pilot single_raw
+18 3142453 3142000    1     0     100 100.00000  0.000000        100
+19 3142475 3142000    1     0     100  92.30769 15.384615        100
+20 3142495 3142000    1     0     100  95.45455  9.090909        100
+21 3142500 3142500    1     0     100 100.00000  0.000000        100
+22 3142520 3142500    1     0     100  96.42857  7.142857        100
+23 3142527 3142500    1     0     100  90.90909 18.181818        100
+   single_adj7 single_adj79
+18    33.33333     18.33333
+19    27.08333     35.00000
+20    33.33333     22.50000
+21    16.66667     10.00000
+22    52.97619     53.80952
+23    16.66667     40.95238
+   both_strands   paired_normal single_adjusted     exactly_one has_common_pair 
+          16468           14925          128057          113132            1025 
+       one_each 
+          12113 
+chr3 683 measured combinations, 0 with endpoint differences
+chr4 710 measured combinations, 0 with endpoint differences
+chr1 686 measured combinations, 0 with endpoint differences
+chr2 702 measured combinations, 10 with endpoint differences
+chr6 695 measured combinations, 0 with endpoint differences
+chr5 690 measured combinations, 0 with endpoint differences
+chr7 692 measured combinations, 0 with endpoint differences
+chr8 708 measured combinations, 7 with endpoint differences
+chr9 691 measured combinations, 11 with endpoint differences
+chr10 686 measured combinations, 0 with endpoint differences
+chr12 700 measured combinations, 6 with endpoint differences
+chr11 696 measured combinations, 0 with endpoint differences
+chr15 668 measured combinations, 0 with endpoint differences
+chr14 700 measured combinations, 11 with endpoint differences
+chr16 666 measured combinations, 0 with endpoint differences
+chr13 665 measured combinations, 2 with endpoint differences
+    offset          A          B         TM         D1    shift_A   shift_TM 
+-0.2830125  1.0328268 -0.2140637 -1.0954062  0.3160819  0.0976335  0.9705105 
+       offset             A             B            TM            D1 
+ 0.0957171403  0.9007952487 -0.0001318698 -1.4886799163  0.5781142248 
+      shift_A      shift_TM 
+ 0.0911466261 -0.0874865258 
+chr19 669 measured combinations, 0 with endpoint differences
+chr18 689 measured combinations, 0 with endpoint differences
+chr17 688 measured combinations, 14 with endpoint differences
+# A tibble: 24 × 3
+   sample    mode                  n
+   <chr>     <chr>             <int>
+ 1 ctrl_3139 both_strands     546820
+ 2 ctrl_3139 exactly_one     3745437
+ 3 ctrl_3139 has_common_pair   32511
+ 4 ctrl_3139 one_each         405172
+ 5 ctrl_3139 paired_normal    489226
+ 6 ctrl_3139 single_adjusted 4234663
+ 7 ctrl_3200 both_strands     300675
+ 8 ctrl_3200 exactly_one     3032222
+ 9 ctrl_3200 has_common_pair    1154
+10 ctrl_3200 one_each         240446
+# ℹ 14 more rows
+    chrom    sample batch genotype            mode    group screen original
+53   chr2 ctrl_3139     1  control single_adjusted P20_high     00    27046
+54   chr2 ctrl_3139     1  control single_adjusted  P20_low     00    24068
+55   chr2 ctrl_3139     1  control     exactly_one P20_high     00    24314
+56   chr2 ctrl_3139     1  control     exactly_one  P20_low     00    21468
+85   chr2  mut_3391     1   mutant    both_strands P20_high     00     4189
+89   chr2  mut_3391     1   mutant single_adjusted P20_high     00    31471
+90   chr2  mut_3391     1   mutant single_adjusted  P20_low     00    25289
+91   chr2  mut_3391     1   mutant     exactly_one P20_high     00    27712
+92   chr2  mut_3391     1   mutant     exactly_one  P20_low     00    22038
+95   chr2  mut_3391     1   mutant        one_each P20_high     00     3058
+342  chr8 ctrl_3139     1  control single_adjusted  P20_low     00    27321
+344  chr8 ctrl_3139     1  control     exactly_one  P20_low     00    24066
+374  chr8  mut_3391     1   mutant    both_strands  P20_low     00     3930
+376  chr8  mut_3391     1   mutant   paired_normal  P20_low     00     3462
+378  chr8  mut_3391     1   mutant single_adjusted  P20_low     00    27875
+380  chr8  mut_3391     1   mutant     exactly_one  P20_low     00    24413
+384  chr8  mut_3391     1   mutant        one_each  P20_low     00     2937
+389  chr9 ctrl_3139     1  control single_adjusted P20_high     00    15716
+391  chr9 ctrl_3139     1  control     exactly_one P20_high     00    14116
+401  chr9 ctrl_3200     2  control single_adjusted P20_high     00    12244
+403  chr9 ctrl_3200     2  control     exactly_one P20_high     00    11360
+413  chr9  mut_3201     2   mutant single_adjusted P20_high     00     4478
+415  chr9  mut_3201     2   mutant     exactly_one P20_high     00     4378
+421  chr9  mut_3391     1   mutant    both_strands P20_high     00     2364
+423  chr9  mut_3391     1   mutant   paired_normal P20_high     00     2152
+425  chr9  mut_3391     1   mutant single_adjusted P20_high     00    17468
+427  chr9  mut_3391     1   mutant     exactly_one P20_high     00    15316
+431  chr9  mut_3391     1   mutant        one_each P20_high     00     1722
+546 chr12 ctrl_3200     2  control single_adjusted  P20_low     00    10194
+548 chr12 ctrl_3200     2  control     exactly_one  P20_low     00     9373
+558 chr12  mut_3201     2   mutant single_adjusted  P20_low     00     3497
+560 chr12  mut_3201     2   mutant     exactly_one  P20_low     00     3422
+570 chr12  mut_3391     1   mutant single_adjusted  P20_low     00    13469
+572 chr12  mut_3391     1   mutant     exactly_one  P20_low     00    11772
+605 chr13  mut_3201     2   mutant single_adjusted P20_high     00     2065
+607 chr13  mut_3201     2   mutant     exactly_one P20_high     00     2002
+630 chr14 ctrl_3139     1  control single_adjusted  P20_low     00    13960
+632 chr14 ctrl_3139     1  control     exactly_one  P20_low     00    12362
+642 chr14 ctrl_3200     2  control single_adjusted  P20_low     00    11173
+644 chr14 ctrl_3200     2  control     exactly_one  P20_low     00    10225
+654 chr14  mut_3201     2   mutant single_adjusted  P20_low     00     3915
+656 chr14  mut_3201     2   mutant     exactly_one  P20_low     00     3816
+662 chr14  mut_3391     1   mutant    both_strands  P20_low     00     1951
+664 chr14  mut_3391     1   mutant   paired_normal  P20_low     00     1787
+666 chr14  mut_3391     1   mutant single_adjusted  P20_low     00    14582
+668 chr14  mut_3391     1   mutant     exactly_one  P20_low     00    12795
+672 chr14  mut_3391     1   mutant        one_each  P20_low     00     1449
+769 chr17 ctrl_3139     1  control    both_strands P20_high     00     1846
+771 chr17 ctrl_3139     1  control   paired_normal P20_high     00     1640
+773 chr17 ctrl_3139     1  control single_adjusted P20_high     00    17642
+775 chr17 ctrl_3139     1  control     exactly_one P20_high     00    16002
+779 chr17 ctrl_3139     1  control        one_each P20_high     00     1416
+785 chr17 ctrl_3200     2  control single_adjusted P20_high     00    13724
+787 chr17 ctrl_3200     2  control     exactly_one P20_high     00    12718
+797 chr17  mut_3201     2   mutant single_adjusted P20_high     00     5109
+799 chr17  mut_3201     2   mutant     exactly_one P20_high     00     4976
+805 chr17  mut_3391     1   mutant    both_strands P20_high     00     3027
+807 chr17  mut_3391     1   mutant   paired_normal P20_high     00     2713
+809 chr17  mut_3391     1   mutant single_adjusted P20_high     00    21167
+811 chr17  mut_3391     1   mutant     exactly_one P20_high     00    18454
+815 chr17  mut_3391     1   mutant        one_each P20_high     00     2215
+    restored added removed
+53     27048     2       0
+54     24081    13       0
+55     24316     2       0
+56     21481    13       0
+85      4194     5       0
+89     31474     3       0
+90     25317    28       0
+91     27715     3       0
+92     22066    28       0
+95      3063     5       0
+342    27340    19       0
+344    24085    19       0
+374     3933     3       0
+376     3465     3       0
+378    27892    17       0
+380    24427    14       0
+384     2940     3       0
+389    15721     5       0
+391    14121     5       0
+401    12250     6       0
+403    11366     6       0
+413     4486     8       0
+415     4386     8       0
+421     2370     6       0
+423     2158     6       0
+425    17486    18       0
+427    15328    12       0
+431     1723     1       0
+546    10201     7       0
+548     9380     7       0
+558     3512    15       0
+560     3437    15       0
+570    13470     1       0
+572    11773     1       0
+605     2068     3       0
+607     2005     3       0
+630    13963     3       0
+632    12365     3       0
+642    11176     3       0
+644    10228     3       0
+654     3921     6       0
+656     3822     6       0
+662     1957     6       0
+664     1793     6       0
+666    14599    17       0
+668    12806    11       0
+672     1454     5       0
+769     1849     3       0
+771     1643     3       0
+773    17634     5      13
+775    15991     2      13
+779     1418     2       0
+785    13714     2      12
+787    12708     2      12
+797     5110     1       0
+799     4977     1       0
+805     3024     1       4
+807     2710     1       4
+809    21158     5      14
+811    18448     4      10
+815     2211     0       4
+13084 coefficient and orientation panels in 56_pilot/products 
+	Command being timed: "Rscript 56_pilot/section_56pi02_measure_mice.R"
+	User time (seconds): 228.12
+	System time (seconds): 20.91
+	Percent of CPU this job got: 371%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1477952
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 10115031
+	Voluntary context switches: 217
+	Involuntary context switches: 691
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 425256
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Mon Dec 28 22:29:11 UTC 2026

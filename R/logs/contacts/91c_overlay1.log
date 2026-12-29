@@ -1,0 +1,312 @@
+Mon Dec 28 23:23:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep PWD=/data2/codex/research/R
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs; export AUDIT_FILTER_WORKERS=2;  Rscript 91_alignment/section_91c_fragment_filters.R
+bd2072e37e73a324a174ae66c823646a5a84293484d23bedd13d53b49800ea4d  91_alignment/section_91c_fragment_filters.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      ch    left  span  mapq midpoint
+   <int>   <num> <int> <int>    <num>
+1:     1 3006918    70    42  3006953
+2:     1 3006955    42    42  3006976
+3:     1 3006955    42    42  3006976
+4:     1 3007339   114    42  3007396
+5:     1 3007483    51    42  3007508
+6:     1 3007506    95    42  3007553
+   F0   Q10   Q15   Q30     D  Q10D  Q15D  Q30D   L30   L10 
+10000  9951  9948  9876  8879  8837  8834  8775   124    49 
+     chrom    mb quiet_bp
+    <char> <int>    <int>
+ 1:   chr8    29   482450
+ 2:   chr8    30        0
+ 3:   chr8    31        0
+ 4:   chr8    32        0
+ 5:   chr8    33        0
+ 6:   chr8    34        0
+ 7:   chr8    35        0
+ 8:   chr8    36        0
+ 9:   chr8    37        0
+10:   chr8    38        0
+11:   chr8    39        0
+12:   chr8    40        0
+13:   chr8    41        0
+14:   chr8    42        0
+15:   chr8    43   409600
+            run   call     N
+         <char> <char> <int>
+1:  ring1b_3rep     ns    22
+2:  ring1b_3rep   down     1
+3: p12ub_250823     ns    22
+4: p12ub_250823   down     1
+2026-12-28 23:23:35 H3K4me3Mut3 reading fragments
+2026-12-28 23:23:35 H3K4me3Mut2 reading fragments
+2026-12-28 23:23:56 H3K4me3Mut2 19781474 pairs
+2026-12-28 23:23:56 H3K4me3Mut1 reading fragments
+2026-12-28 23:24:02 H3K4me3Mut3 24901317 pairs
+2026-12-28 23:24:02 H3K4me3Ctrl4 reading fragments
+2026-12-28 23:24:03 H3K4me3Mut1 7368427 pairs
+2026-12-28 23:24:03 H3K4me3Ctrl3 reading fragments
+2026-12-28 23:24:22 H3K4me3Ctrl3 18012315 pairs
+2026-12-28 23:24:22 H3K4me3Ctrl2 reading fragments
+2026-12-28 23:24:23 H3K4me3Ctrl4 19820451 pairs
+2026-12-28 23:24:23 H3K4me3Ctrl1 reading fragments
+2026-12-28 23:24:27 H3K4me3Ctrl1 3917378 pairs
+2026-12-28 23:24:27 H3K27me1LateMut4 reading fragments
+2026-12-28 23:24:29 H3K4me3Ctrl2 6454355 pairs
+2026-12-28 23:24:29 H3K27me1LateMut3 reading fragments
+2026-12-28 23:24:40 H3K27me1LateMut4 12213635 pairs
+2026-12-28 23:24:40 H3K27me1LateMut2 reading fragments
+2026-12-28 23:24:43 H3K27me1LateMut3 13293040 pairs
+2026-12-28 23:24:43 H3K27me1LateMut1 reading fragments
+2026-12-28 23:24:57 H3K27me1LateMut1 13242718 pairs
+2026-12-28 23:24:57 H3K27me1LateCtrl4 reading fragments
+2026-12-28 23:24:58 H3K27me1LateMut2 16614142 pairs
+2026-12-28 23:24:58 H3K27me1LateCtrl3 reading fragments
+2026-12-28 23:25:09 H3K27me1LateCtrl4 11535760 pairs
+2026-12-28 23:25:09 H3K27me1LateCtrl2 reading fragments
+2026-12-28 23:25:11 H3K27me1LateCtrl3 11732384 pairs
+2026-12-28 23:25:11 H3K27me1LateCtrl1 reading fragments
+2026-12-28 23:25:24 H3K27me1LateCtrl1 12876683 pairs
+2026-12-28 23:25:24 H3K27me3LateMut4 reading fragments
+2026-12-28 23:25:27 H3K27me1LateCtrl2 17297005 pairs
+2026-12-28 23:25:27 H3K27me3LateMut3 reading fragments
+2026-12-28 23:25:33 H3K27me3LateMut4 8798860 pairs
+2026-12-28 23:25:33 H3K27me3LateMut2 reading fragments
+2026-12-28 23:25:42 H3K27me3LateMut3 13867885 pairs
+2026-12-28 23:25:42 H3K27me3LateMut1 reading fragments
+2026-12-28 23:25:44 H3K27me3LateMut2 10573389 pairs
+2026-12-28 23:25:44 H3K27me3LateCtrl4 reading fragments
+2026-12-28 23:25:49 H3K27me3LateMut1 6578026 pairs
+2026-12-28 23:25:49 H3K27me3LateCtrl3 reading fragments
+2026-12-28 23:25:53 H3K27me3LateCtrl4 8828355 pairs
+2026-12-28 23:25:53 H3K27me3LateCtrl2 reading fragments
+2026-12-28 23:26:05 H3K27me3LateCtrl2 11423256 pairs
+2026-12-28 23:26:05 H3K27me3LateCtrl1 reading fragments
+2026-12-28 23:26:07 H3K27me3LateCtrl3 16317407 pairs
+2026-12-28 23:26:07 H3K27acLateMut5 reading fragments
+2026-12-28 23:26:11 H3K27me3LateCtrl1 6300295 pairs
+2026-12-28 23:26:11 H3K27acLateMut4 reading fragments
+2026-12-28 23:26:22 H3K27acLateMut5 15243655 pairs
+2026-12-28 23:26:22 H3K27acLateMut3 reading fragments
+2026-12-28 23:26:25 H3K27acLateMut4 13127170 pairs
+2026-12-28 23:26:25 H3K27acLateMut2 reading fragments
+2026-12-28 23:26:37 H3K27acLateMut3 13939731 pairs
+2026-12-28 23:26:37 H3K27acLateMut1 reading fragments
+2026-12-28 23:26:39 H3K27acLateMut2 14141684 pairs
+2026-12-28 23:26:39 H3K27acLateCtrl5 reading fragments
+2026-12-28 23:26:46 H3K27acLateMut1 9164407 pairs
+2026-12-28 23:26:46 H3K27acLateCtrl4 reading fragments
+2026-12-28 23:26:51 H3K27acLateCtrl5 11925472 pairs
+2026-12-28 23:26:51 H3K27acLateCtrl3 reading fragments
+2026-12-28 23:27:00 H3K27acLateCtrl4 13608513 pairs
+2026-12-28 23:27:00 H3K27acLateCtrl2 reading fragments
+2026-12-28 23:27:08 H3K27acLateCtrl3 15371055 pairs
+2026-12-28 23:27:08 H3K27acLateCtrl1 reading fragments
+2026-12-28 23:27:12 H3K27acLateCtrl2 11584530 pairs
+2026-12-28 23:27:12 H2AK119ubLateMut6 reading fragments
+2026-12-28 23:27:17 H3K27acLateCtrl1 8795462 pairs
+2026-12-28 23:27:17 H2AK119ubLateMut5 reading fragments
+2026-12-28 23:27:32 H2AK119ubLateMut6 13184932 pairs
+2026-12-28 23:27:32 H2AK119ubLateMut4 reading fragments
+2026-12-28 23:27:41 H2AK119ubLateMut5 15805112 pairs
+2026-12-28 23:27:41 H2AK119ubLateMut3 reading fragments
+2026-12-28 23:28:12 H2AK119ubLateMut4 26169346 pairs
+2026-12-28 23:28:12 H2AK119ubLateMut2 reading fragments
+2026-12-28 23:28:30 H2AK119ubLateMut3 31623225 pairs
+2026-12-28 23:28:30 H2AK119ubLateMut1 reading fragments
+2026-12-28 23:28:39 H2AK119ubLateMut2 17199874 pairs
+2026-12-28 23:28:39 H2AK119ubLateCtrl6 reading fragments
+2026-12-28 23:29:03 H2AK119ubLateMut1 21375443 pairs
+2026-12-28 23:29:03 H2AK119ubLateCtrl6 15672806 pairs
+2026-12-28 23:29:03 H2AK119ubLateCtrl5 reading fragments
+2026-12-28 23:29:03 H2AK119ubLateCtrl4 reading fragments
+2026-12-28 23:29:30 H2AK119ubLateCtrl5 17229399 pairs
+2026-12-28 23:29:30 H2AK119ubLateCtrl3 reading fragments
+2026-12-28 23:29:37 H2AK119ubLateCtrl4 21999180 pairs
+2026-12-28 23:29:37 H2AK119ubLateCtrl2 reading fragments
+2026-12-28 23:30:07 H2AK119ubLateCtrl3 22849390 pairs
+2026-12-28 23:30:07 H2AK119ubLateCtrl1 reading fragments
+2026-12-28 23:30:11 H2AK119ubLateCtrl2 21352632 pairs
+2026-12-28 23:30:11 MeCP2adult_S47ctrl1 reading fragments
+2026-12-28 23:30:22 MeCP2adult_S47ctrl1 7412129 pairs
+2026-12-28 23:30:22 MeCP2adult_S48mut1 reading fragments
+2026-12-28 23:30:32 MeCP2adult_S48mut1 6938189 pairs
+2026-12-28 23:30:32 MeCP2adult_S49ctrl2 reading fragments
+2026-12-28 23:30:44 MeCP2adult_S49ctrl2 8342382 pairs
+2026-12-28 23:30:44 MeCP2adult_S50mut2 reading fragments
+2026-12-28 23:30:56 MeCP2adult_S50mut2 7839322 pairs
+2026-12-28 23:30:56 MeCP2adult_S1ctrl1 reading fragments
+2026-12-28 23:30:59 H2AK119ubLateCtrl1 33116886 pairs
+2026-12-28 23:30:59 MeCP2adult_S2mut1 reading fragments
+2026-12-28 23:31:09 MeCP2adult_S1ctrl1 8423597 pairs
+2026-12-28 23:31:09 MeCP2adult_S3ctrl2 reading fragments
+2026-12-28 23:31:13 MeCP2adult_S2mut1 9062813 pairs
+2026-12-28 23:31:13 MeCP2adult_S4mut2 reading fragments
+2026-12-28 23:31:21 MeCP2adult_S3ctrl2 8503230 pairs
+2026-12-28 23:31:21 MeCP2adult_S5ctrl3 reading fragments
+2026-12-28 23:31:29 MeCP2adult_S4mut2 10340110 pairs
+2026-12-28 23:31:29 MeCP2adult_S6mut3 reading fragments
+2026-12-28 23:31:38 MeCP2adult_S5ctrl3 11780306 pairs
+2026-12-28 23:31:38 MeCP2adult_S7ctrl4 reading fragments
+2026-12-28 23:31:45 MeCP2adult_S6mut3 11583164 pairs
+2026-12-28 23:31:45 MeCP2adult_S8mut4 reading fragments
+2026-12-28 23:31:56 MeCP2adult_S7ctrl4 11788666 pairs
+2026-12-28 23:31:56 MeCP2adult_S9ctrl5 reading fragments
+2026-12-28 23:32:04 MeCP2adult_S8mut4 12541427 pairs
+2026-12-28 23:32:04 MeCP2adult_S10mut5 reading fragments
+2026-12-28 23:32:11 MeCP2adult_S9ctrl5 10633978 pairs
+2026-12-28 23:32:11 RING1B_260810_1_ctrl reading fragments
+2026-12-28 23:32:18 MeCP2adult_S10mut5 9596929 pairs
+2026-12-28 23:32:18 RING1B_260810_2_mut reading fragments
+2026-12-28 23:32:43 RING1B_260810_1_ctrl 21244497 pairs
+2026-12-28 23:32:43 RING1B_260810_3_ctrl reading fragments
+2026-12-28 23:32:49 RING1B_260810_2_mut 23390926 pairs
+2026-12-28 23:32:49 RING1B_260810_4_mut reading fragments
+2026-12-28 23:33:10 RING1B_260810_4_mut 15559235 pairs
+2026-12-28 23:33:10 RING1B_260810_5_ctrl reading fragments
+2026-12-28 23:33:11 RING1B_260810_3_ctrl 20533523 pairs
+2026-12-28 23:33:11 RING1B_260810_6_mut reading fragments
+2026-12-28 23:33:28 RING1B_260810_6_mut 11953055 pairs
+2026-12-28 23:33:28 RING1B_260430_9_ctrl reading fragments
+2026-12-28 23:33:35 RING1B_260430_9_ctrl 6907595 pairs
+2026-12-28 23:33:35 RING1B_260430_10_mut reading fragments
+2026-12-28 23:33:41 RING1B_260810_5_ctrl 25597144 pairs
+2026-12-28 23:33:41 P12ub_ctrl1 reading fragments
+2026-12-28 23:33:42 RING1B_260430_10_mut 7740653 pairs
+2026-12-28 23:33:42 P12ub_mut1 reading fragments
+2026-12-28 23:34:02 P12ub_ctrl1 14222856 pairs
+2026-12-28 23:34:02 P12ub_ctrl2 reading fragments
+2026-12-28 23:34:16 P12ub_mut1 23129141 pairs
+2026-12-28 23:34:16 P12ub_mut2 reading fragments
+2026-12-28 23:34:25 P12ub_ctrl2 15777135 pairs
+2026-12-28 23:34:26 P12ub_ctrl3 reading fragments
+2026-12-28 23:34:36 P12ub_mut2 13092781 pairs
+2026-12-28 23:34:36 P12ub_mut3 reading fragments
+2026-12-28 23:34:40 P12ub_ctrl3 9715861 pairs
+2026-12-28 23:34:40 P12ub_ctrl4 reading fragments
+2026-12-28 23:34:51 P12ub_mut3 9881957 pairs
+2026-12-28 23:34:51 P12ub_mut4 reading fragments
+2026-12-28 23:35:01 P12ub_mut4 6945148 pairs
+2026-12-28 23:35:04 P12ub_ctrl4 15990188 pairs
+                     lib n_pairs_autosomal frac_mapq_lt15 dup_frac_allmapq
+                  <char>             <int>          <num>            <num>
+ 1:          H3K4me3Mut3          24901317     0.02114201       0.18337476
+ 2:          H3K4me3Mut2          19781474     0.01911804       0.19213219
+ 3:          H3K4me3Mut1           7368427     0.01611334       0.27450296
+ 4:         H3K4me3Ctrl4          19820451     0.01905305       0.19531417
+ 5:         H3K4me3Ctrl3          18012315     0.01653757       0.21141946
+ 6:         H3K4me3Ctrl2           6454355     0.02087753       0.35464721
+ 7:         H3K4me3Ctrl1           3917378     0.01979181       0.14042862
+ 8:     H3K27me1LateMut4          12213635     0.07964107       0.18182130
+ 9:     H3K27me1LateMut3          13293040     0.07556706       0.19463403
+10:     H3K27me1LateMut2          16614142     0.10045550       0.18367178
+11:     H3K27me1LateMut1          13242718     0.10515455       0.21090844
+12:    H3K27me1LateCtrl4          11535760     0.08171104       0.19152652
+13:    H3K27me1LateCtrl3          11732384     0.07708595       0.18812715
+14:    H3K27me1LateCtrl2          17297005     0.10324371       0.23408792
+15:    H3K27me1LateCtrl1          12876683     0.10629849       0.25354247
+16:     H3K27me3LateMut4           8798860     0.03181992       0.05991310
+17:     H3K27me3LateMut3          13867885     0.02359235       0.08228090
+18:     H3K27me3LateMut2          10573389     0.02449092       0.41147621
+19:     H3K27me3LateMut1           6578026     0.02762941       0.12015292
+20:    H3K27me3LateCtrl4           8828355     0.03406626       0.06528827
+21:    H3K27me3LateCtrl3          16317407     0.03102221       0.07437407
+22:    H3K27me3LateCtrl2          11423256     0.02543443       0.24854253
+23:    H3K27me3LateCtrl1           6300295     0.03153932       0.11946790
+24:      H3K27acLateMut5          15243655     0.02534950       0.09024942
+25:      H3K27acLateMut4          13127170     0.01976656       0.09357005
+26:      H3K27acLateMut3          13939731     0.05015821       0.18595158
+27:      H3K27acLateMut2          14141684     0.04180605       0.19031955
+28:      H3K27acLateMut1           9164407     0.01775761       0.09734694
+29:     H3K27acLateCtrl5          11925472     0.01744082       0.08243397
+30:     H3K27acLateCtrl4          13608513     0.02103661       0.08541705
+31:     H3K27acLateCtrl3          15371055     0.03780072       0.17866549
+32:     H3K27acLateCtrl2          11584530     0.03687608       0.28158639
+33:     H3K27acLateCtrl1           8795462     0.02345573       0.10536468
+34:    H2AK119ubLateMut6          13184932     0.03883820       0.12352396
+35:    H2AK119ubLateMut5          15805112     0.03874924       0.10443678
+36:    H2AK119ubLateMut4          26169346     0.03524612       0.20164482
+37:    H2AK119ubLateMut3          31623225     0.03591500       0.21581467
+38:    H2AK119ubLateMut2          17199874     0.04010268       0.09434877
+39:    H2AK119ubLateMut1          21375443     0.04343124       0.13185584
+40:   H2AK119ubLateCtrl6          15672806     0.04378712       0.13829815
+41:   H2AK119ubLateCtrl5          17229399     0.04801433       0.11436162
+42:   H2AK119ubLateCtrl4          21999180     0.03898273       0.19775123
+43:   H2AK119ubLateCtrl3          22849390     0.04488304       0.20302616
+44:   H2AK119ubLateCtrl2          21352632     0.04735992       0.15720914
+45:   H2AK119ubLateCtrl1          33116886     0.05071531       0.13538471
+46:  MeCP2adult_S47ctrl1           6658940     0.08826930       0.14222038
+47:   MeCP2adult_S48mut1           6296124     0.08077605       0.18220829
+48:  MeCP2adult_S49ctrl2           7274988     0.08143326       0.16330006
+49:   MeCP2adult_S50mut2           7060773     0.07875540       0.14265435
+50:   MeCP2adult_S1ctrl1           7702148     0.08705779       0.11966078
+51:    MeCP2adult_S2mut1           8142220     0.08484148       0.14111532
+52:   MeCP2adult_S3ctrl2           7778234     0.09191881       0.10745344
+53:    MeCP2adult_S4mut2           9393907     0.08587141       0.09319328
+54:   MeCP2adult_S5ctrl3          10717659     0.08756418       0.09560838
+55:    MeCP2adult_S6mut3          10454762     0.08474081       0.11190661
+56:   MeCP2adult_S7ctrl4          10862029     0.08225112       0.10216185
+57:    MeCP2adult_S8mut4          11423360     0.08491460       0.09089646
+58:   MeCP2adult_S9ctrl5           9785102     0.08281855       0.09113283
+59:   MeCP2adult_S10mut5           8658799     0.08730495       0.11058762
+60: RING1B_260810_1_ctrl          20543730     0.04701211       0.42207807
+61:  RING1B_260810_2_mut          22663832     0.04284373       0.77101361
+62: RING1B_260810_3_ctrl          19814255     0.03862250       0.66027600
+63:  RING1B_260810_4_mut          15006148     0.04227920       0.71748426
+64: RING1B_260810_5_ctrl          24526371     0.05204145       0.81146636
+65:  RING1B_260810_6_mut          11321095     0.07330333       0.58003577
+66: RING1B_260430_9_ctrl           6587891     0.07581106       0.53580030
+67: RING1B_260430_10_mut           7369465     0.08133955       0.59797272
+68:          P12ub_ctrl1          13686703     0.05219197       0.07782495
+69:           P12ub_mut1          22386715     0.04815606       0.08397766
+70:          P12ub_ctrl2          15140945     0.05779685       0.08340292
+71:           P12ub_mut2          12680979     0.04885782       0.08363613
+72:          P12ub_ctrl3           9395506     0.06336849       0.23335497
+73:           P12ub_mut3           9611153     0.04729537       0.23199391
+74:          P12ub_ctrl4          15369869     0.05981450       0.26011926
+75:           P12ub_mut4           6722356     0.05082534       0.24029061
+                     lib n_pairs_autosomal frac_mapq_lt15 dup_frac_allmapq
+Saved 75 library-level measurements in 92_provenance/tables/overlay/alignment/filters 
+	Command being timed: "Rscript 91_alignment/section_91c_fragment_filters.R"
+	User time (seconds): 1241.09
+	System time (seconds): 154.83
+	Percent of CPU this job got: 198%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 11:44.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3393692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 67936115
+	Voluntary context switches: 4471
+	Involuntary context switches: 2758
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 78616
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:35:04 UTC 2026

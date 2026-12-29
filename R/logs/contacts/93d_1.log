@@ -1,0 +1,91 @@
+Tue Dec 29 00:17:03 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93d_cortical_scores.R
+166ba003869cc4563d27df5747cba5f0d67f55fafbdef276d7beb881ea193d99  93_rechecks/section_93d_cortical_scores.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  gain11 complete shared_only both_paired     n
+1  FALSE    FALSE       FALSE       FALSE  5254
+2  FALSE     TRUE        TRUE        TRUE 42462
+3   TRUE    FALSE       FALSE       FALSE  9730
+4   TRUE     TRUE        TRUE        TRUE 74104
+      chrom    start n aligned shared ncwt_paired ncko_paired   ncwt_raw
+426.1  chr1 13314000 6       6      6           6           6 0.04117978
+      ncko_raw gain11 loss11 flag_both flag_neither flag_ac_loss complete
+426.1 0.219643   TRUE  FALSE      TRUE        FALSE        FALSE     TRUE
+      shared_only both_paired   change
+426.1        TRUE        TRUE 17.84632
+The two merged scores differ by 17.84632 points in this window.
+         group     rule complete nominated  control      cKO lower equal higher
+1  normal_gain complete    74104     83834 40.91759 39.29347 39453   186  34465
+2  normal_loss complete    14953     16318 45.93330 47.84519  6336    21   8596
+3 gain_KR_only complete     2649      3138 29.05618 26.41938  1512    23   1114
+4 gain_Ac_only complete     6341      7037 40.63589 39.35652  3336    21   2984
+5 gain_neither complete    49494     55818 42.55253 40.98813 26191    85  23218
+   estimate         se        lo         hi
+1 -1.624116 0.04832027 -1.725634 -1.5225994
+2  1.911892 0.05533166  1.795644  2.0281390
+3 -2.636804 0.23571986 -3.132033 -2.1415754
+4 -1.279369 0.21826156 -1.737920 -0.8208185
+5 -1.564407 0.06422671 -1.699342 -1.4294713
+         rule        first       second n_first n_second  estimate         se
+1    complete gain_KR_only gain_Ac_only    2649     6341 -1.357435 0.34421658
+2    complete  normal_gain  normal_loss   74104    14953 -3.536008 0.06640827
+3 shared_only gain_KR_only gain_Ac_only    2649     6341 -1.357435 0.34421658
+4 shared_only  normal_gain  normal_loss   74104    14953 -3.536008 0.06640827
+5 both_paired gain_KR_only gain_Ac_only    2649     6341 -1.357435 0.34421658
+6 both_paired  normal_gain  normal_loss   74104    14953 -3.536008 0.06640827
+         lo         hi
+1 -2.080608 -0.6342632
+2 -3.675527 -3.3964894
+3 -2.080608 -0.6342632
+4 -3.675527 -3.3964894
+5 -2.080608 -0.6342632
+6 -3.675527 -3.3964894
+Saved membership and cortical differences in 93_rechecks/tables/cortex 
+	Command being timed: "Rscript 93_rechecks/section_93d_cortical_scores.R"
+	User time (seconds): 2.97
+	System time (seconds): 0.16
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 236256
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 65144
+	Voluntary context switches: 28
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 9744
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:17:06 UTC 2026

@@ -1,0 +1,60 @@
+Tue Dec 29 04:34:02 UTC 2026
+Rscript 19_long_genes/section_19k2_reference_distributions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      target    name       refseq     effect    wt         mut   difference
+1 Dnmt3a_cKO    Xkr4 NM_001011874 0.55772397 1.249 1.187666667 -0.061333333
+2 Dnmt3a_cKO     Rp1    NM_011283 0.08250746 0.009 0.005666667 -0.003333333
+3 Dnmt3a_cKO  Npbwr1    NM_010342 0.12204450 0.010 0.003666667 -0.006333333
+4 Dnmt3a_cKO  Rb1cc1    NM_009826 1.30495700 3.907 3.861667000 -0.045333000
+5 Dnmt3a_cKO Fam150a NM_001195732 0.18247300 0.058 0.035666670 -0.022333330
+6 Dnmt3a_cKO   Sntg1 NM_001290390 0.20982340 0.171 0.139333300 -0.031666700
+  sign_agrees
+1       FALSE
+2       FALSE
+3       FALSE
+4       FALSE
+5       FALSE
+6       FALSE
+      target   name    refseq   effect wt mut difference sign_agrees
+1 Dnmt3a_cKO  Tunar NR_125773 0.519000 NA  NA         NA          NA
+2 Dnmt3a_cKO  Hipk1 NR_125731 1.586333 NA  NA         NA          NA
+3 Dnmt3a_cKO Gm2694 NR_125722 4.040333 NA  NA         NA          NA
+       target statistic        effect difference_rpkm
+1  MeCP2_null     count  3.116100e+04    3.116100e+04
+2  MeCP2_null      mean -2.953475e-02   -1.959637e-01
+3  MeCP2_null        sd  1.322276e+00    2.693815e+01
+4  MeCP2_null       min -3.350565e+01   -4.155713e+03
+5  MeCP2_null       q25 -5.531291e-01   -3.157500e-01
+6  MeCP2_null    median  0.000000e+00    0.000000e+00
+7  MeCP2_null       q75  5.000000e-01    2.255000e-01
+8  MeCP2_null       max  6.654300e+01    3.318967e+02
+9  Dnmt3a_cKO     count  3.116100e+04    3.115800e+04
+10 Dnmt3a_cKO      mean  4.986810e-01    2.011157e-01
+11 Dnmt3a_cKO        sd  6.908592e-01    1.465677e+01
+12 Dnmt3a_cKO       min  0.000000e+00   -7.667900e+01
+13 Dnmt3a_cKO       q25  1.491129e-01   -3.000000e-02
+14 Dnmt3a_cKO    median  3.733659e-01    6.333330e-03
+15 Dnmt3a_cKO       q75  6.589834e-01    1.176667e-01
+16 Dnmt3a_cKO       max  6.267859e+01    2.458134e+03
+                                         step    n
+1                   unique M10 after key join 2296
+2                         invalid CG sum rows    0
+3                conflicting released lengths  665
+4 one candidate per gene before length filter 2018
+5                         after length filter 1985
+6                      ambiguous best records    2
+7                                  one-to-one 1983
+                 gid    refseq    name
+1 ENSMUSG00000007440 NM_009960 Pcdha11
+2 ENSMUSG00000102206 NM_009960 Pcdha11
+                   gid       refseq minimum_overlap   jaccard
+261 ENSMUSG00000021458 NM_001289924       0.8519457 0.7971805
+# A tibble: 2 × 6
+  strand genes smallest   q01 median   q99
+  <chr>  <int>    <dbl> <dbl>  <dbl> <dbl>
+1 +       1015    0.797 0.841  1.000 1.000
+2 -        968    0.802 0.834  1.000 1    
+Saved raw directions, summary statistics and RefSeq support in 19_long_genes/tables 
+Tue Dec 29 04:34:04 UTC 2026

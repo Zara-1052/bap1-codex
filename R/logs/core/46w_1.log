@@ -1,0 +1,99 @@
+Sat Dec 26 14:13:56 UTC 2026
+Rscript 46_ring_dna/section_46w_writer_prediction.R
+c79e5a583e729983fe6504a37745652cb802e73ceea52c7499257f4025a0022c  46_ring_dna/section_46w_writer_prediction.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+$x
+ [1] "log_tss"                "log_coding"             "log_cgi"               
+ [4] "log_cpg"                "gc"                     "visible_200"           
+ [7] "visible_500"            "visible_2000"           "P20"                   
+[10] "P21"                    "P7"                     "P14"                   
+[13] "P10"                    "near_P12_ac_c"          "near_P12_me3_c"        
+[16] "near_P12_ub_c"          "core_P12_total_B1_c"    "core_P12_hmc_B1_c"     
+[19] "flank_P12_total_B1_c"   "flank_P12_hmc_B1_c"     "core_adult_total_B1_c" 
+[22] "core_adult_hmc_B1_c"    "flank_adult_total_B1_c" "flank_adult_hmc_B1_c"  
+[25] "near_adult_ac_c"        "near_adult_atac_c"      "near_adult_me3_c"      
+[28] "near_adult_k36me2_c"    "near_adult_z_c"        
+
+$marker
+[1] "near_adult_ub_d"    "q30_near_primary_d"
+
+$y
+[1] "core_adult_total_B2_d"  "core_adult_mc_B2_d"     "core_adult_hmc_B2_d"   
+[4] "flank_adult_total_B2_d" "flank_adult_mc_B2_d"    "flank_adult_hmc_B2_d"  
+[7] "core_P12_total_B2_d"   
+
+fold
+   0    1    2    3    4 
+2509 3822 3760 3168 3174 
+  chrom    center near_adult_ub_d q30_near_primary_d core_adult_total_B2_d
+1 chr13 104285938       1.2637574           3.853289             0.1851852
+2  chr4  13566243       0.3012086           2.605768           -11.6787529
+3  chr9  91405634       0.7126490           3.472501            -0.5207844
+4  chr3 148367623       0.2275724           2.827492            -4.9156170
+5 chr13  59181559       0.2708267           2.388500           -26.4442463
+6  chr4  20460420       1.2325520           2.401416             9.1074754
+tree RING baseline all test half 1 slopes 2.012108 -1.777563 
+tree RING baseline earlier test half 1 slopes 0.9192602 -0.3046335 
+tree RING baseline all test half 2 slopes 2.078097 -1.796501 
+tree RING baseline earlier test half 2 slopes 0.955991 -0.2840001 
+tree RING extended all test half 1 slopes 0.5697115 -0.8617117 
+tree RING extended earlier test half 1 slopes 0.2223916 -0.1548644 
+tree RING extended all test half 2 slopes 0.5390981 -1.047066 
+tree RING extended earlier test half 2 slopes 0.1062883 -0.1549587 
+tree H2A baseline all test half 1 slopes 2.779601 -1.536448 
+tree H2A baseline earlier test half 1 slopes 2.033415 -0.1678695 
+tree H2A baseline all test half 2 slopes 2.881172 -1.521917 
+tree H2A baseline earlier test half 2 slopes 2.134371 -0.137024 
+tree H2A extended earlier test half 1 slopes 1.064271 -0.07475047 
+tree H2A extended all test half 1 slopes 1.273749 -0.655255 
+tree H2A extended all test half 2 slopes 1.320257 -0.6507844 
+tree H2A extended earlier test half 2 slopes 1.103406 -0.03603046 
+tree H2A_gain_tested baseline earlier test half 1 slopes 3.690682 -0.5933202 
+tree H2A_gain_tested baseline all test half 1 slopes 5.39008 -3.112406 
+tree H2A_gain_tested baseline all test half 2 slopes 5.168549 -3.145801 
+tree H2A_gain_tested baseline earlier test half 2 slopes 3.408033 -0.503052 
+tree H2A_gain_tested extended earlier test half 1 slopes 1.540412 -0.3991946 
+tree H2A_gain_tested extended all test half 1 slopes 2.156493 -1.849899 
+tree H2A_gain_tested extended all test half 2 slopes 2.084331 -1.918086 
+tree H2A_gain_tested extended earlier test half 2 slopes 1.391322 -0.2792881 
+  covariate evaluate     n         b        lo        hi
+1        ub        2 16433  2.078097  1.443382  2.712813
+2      ring        2 16433 -1.796501 -2.089218 -1.503783
+3        ub        1 16433  2.012108  1.395974  2.628242
+4      ring        1 16433 -1.777563 -2.156703 -1.398423
+# A tibble: 6 × 6
+  panel           stage    state state_UR     gain_R    gain_U
+  <chr>           <chr>    <dbl>    <dbl>      <dbl>     <dbl>
+1 H2A             baseline 0.266    0.286  0.00999   0.0148   
+2 H2A             extended 0.375    0.376 -0.0000814 0.000516 
+3 H2A_gain_tested baseline 0.362    0.397  0.0216    0.0184   
+4 H2A_gain_tested extended 0.476    0.481  0.00281   0.000940 
+5 RING            baseline 0.326    0.363  0.0249    0.0189   
+6 RING            extended 0.431    0.432  0.000282  0.0000223
+336 slopes, 440136 residual rows in 46_ring_dna/tables 
+	Command being timed: "Rscript 46_ring_dna/section_46w_writer_prediction.R"
+	User time (seconds): 534.69
+	System time (seconds): 6.92
+	Percent of CPU this job got: 387%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:19.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 834800
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 78
+	Minor (reclaiming a frame) page faults: 1660964
+	Voluntary context switches: 10924
+	Involuntary context switches: 1423
+	Swaps: 0
+	File system inputs: 10704
+	File system outputs: 74144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 14:16:16 UTC 2026

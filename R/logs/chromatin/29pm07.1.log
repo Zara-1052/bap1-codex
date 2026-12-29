@@ -1,0 +1,187 @@
+Mon Dec 28 22:11:38 UTC 2026
+Rscript 29_parmar_method/section_29pm07_published_tests.R
+                       early late
+H2AK119ub_UbHis_early1     1    0
+H2AK119ub_UbHis_early2     1    0
+H2AK119ub_UbHis_early3     1    0
+H2AK119ub_UbHis_early4     1    0
+H2AK119ub_UbHis_late1      0    1
+H2AK119ub_UbHis_late2      0    1
+H2AK119ub_UbHis_late3      0    1
+H2AK119ub_UbHis_late4      0    1
+attr(,"assign")
+[1] 1 1
+attr(,"contrasts")
+attr(,"contrasts")$age
+[1] "contr.treatment"
+
+       Contrasts
+Levels  late - early
+  early           -1
+  late             1
+                         H2AK119ub_UbHis_early1 H2AK119ub_UbHis_early2
+chr14:41263711-41265757                5584.745                      0
+chr6:109832001-109832011                  0.000                      0
+                         H2AK119ub_UbHis_early3 H2AK119ub_UbHis_early4
+chr14:41263711-41265757                 9625.92               9128.035
+chr6:109832001-109832011                3660.73                  0.000
+                         H2AK119ub_UbHis_late1 H2AK119ub_UbHis_late2
+chr14:41263711-41265757               2505.365                700.75
+chr6:109832001-109832011                 0.000                  1.83
+                         H2AK119ub_UbHis_late3 H2AK119ub_UbHis_late4
+chr14:41263711-41265757                2470.37               5179.96
+chr6:109832001-109832011               1460.00                  0.00
+                  Coordinate     logFC  AveExpr        t      P.Value
+                      <char>     <num>    <num>    <num>        <num>
+1: chr13:107167905-107170621 1.1800765 15.16668 6.811661 7.847512e-06
+2:    chr8:20328257-20331654 2.1392767 14.40116 8.997318 3.049607e-07
+3:  chr1:126925041-126926167 0.3463425 15.50262 1.907322 7.691942e-02
+      adj.P.Val residual_df prior_df   s2_prior posterior_variance total_df
+          <num>       <num>    <num>      <num>              <num>    <num>
+1: 6.442713e-05           6 8.195432 0.06852092         0.06002667 14.19543
+2: 6.269960e-06           6 8.195432 0.06852092         0.11306749 14.19543
+3: 1.166722e-01           6 8.195432 0.06852092         0.06594676 14.19543
+          se    published
+       <num>        <num>
+1: 0.1732436 6.457242e-05
+2: 0.2377683 6.279759e-06
+3: 0.1815857 1.168437e-01
+Calls predicted and observed at adjusted P < 0.05 9024 9024 
+                       id    age column_sum       tmm
+                   <char> <char>      <num>     <num>
+1: H2AK119ub_UbHis_early1  early  178132462 1.0051527
+2: H2AK119ub_UbHis_early2  early  167818035 1.0137463
+3: H2AK119ub_UbHis_early3  early  163379321 1.0067606
+4: H2AK119ub_UbHis_early4  early  187724703 1.0192044
+5:  H2AK119ub_UbHis_late1   late  144538070 0.9806248
+6:  H2AK119ub_UbHis_late2   late  145723351 0.9971748
+7:  H2AK119ub_UbHis_late3   late  153789315 0.9876303
+8:  H2AK119ub_UbHis_late4   late  149438692 0.9903359
+                   candidate     n max_abs_adjP_diff cor_log10_adjP
+                      <char> <int>             <num>          <num>
+ 1:        log2(x), zeros NA 15790      0.0004521497      1.0000000
+ 2: log2(x), zeros NA, trend 15790      0.2339884397      0.9880633
+ 3:                log2(x+1) 15790      0.9044358703      0.9998355
+ 4:         log2(x+1), trend 15790      0.9097333888      0.9884122
+ 5:         cpm log, libsize 15790      0.9012184824      0.8860633
+ 6:  cpm log, libsize, trend 15790      0.9096672459      0.8697225
+ 7:             cpm log, TMM 15790      0.9032541577      0.8538604
+ 8:      cpm log, TMM, trend 15790      0.9378781883      0.8387273
+ 9:             voom libsize 15790      0.9122053254      0.8660768
+10:                 voom TMM 15790      0.9402883289      0.8340849
+    calls_agree_0.05 n_sig_candidate n_sig_published max_abs_logFC_vs_pub
+               <num>           <int>           <int>                <num>
+ 1:        1.0000000            9024            9024             4.821762
+ 2:        0.9671944            9102            9024             4.821762
+ 3:        0.9981634            9013            9024             2.544614
+ 4:        0.9677011            9096            9024             2.544614
+ 5:        0.8055731            9150            9024             2.511293
+ 6:        0.8044332            9236            9024             2.511293
+ 7:        0.7781507            9217            9024             2.538874
+ 8:        0.7759341            9234            9024             2.538874
+ 9:        0.8039265            9288            9024             2.963036
+10:        0.7747308            9295            9024             2.996824
+      median_abs
+           <num>
+ 1: 3.262862e-05
+ 2: 3.820962e-03
+ 3: 3.503361e-04
+ 4: 3.745072e-03
+ 5: 4.977393e-02
+ 6: 4.863843e-02
+ 7: 5.887147e-02
+ 8: 5.827002e-02
+ 9: 4.849591e-02
+10: 5.753510e-02
+   positive     n    max_error above
+     <lgcl> <int>        <num> <int>
+1:     TRUE 15788 4.521497e-04 12393
+2:    FALSE     2 3.831056e-05     2
+         50%          90%          99%         100% 
+3.262862e-05 3.202960e-04 4.000985e-04 4.521497e-04 
+                   Coordinate positive  published     fitted with_infinity
+                       <char>   <lgcl>      <num>      <num>         <num>
+ 1:   chr12:54201296-54206148     TRUE 0.05223137 0.05211874    0.05211874
+ 2:   chr14:69169849-69178037     TRUE 0.05123812 0.05111673    0.05111673
+ 3:    chrX:11549669-11552326     TRUE 0.05111257 0.05099996    0.05099996
+ 4:    chrX:57915770-57924275     TRUE 0.05036104 0.05023990    0.05023990
+ 5:    chr8:40861200-40866972     TRUE 0.05121924 0.05110486    0.05110486
+ 6:   chr17:51826137-51835293     TRUE 0.05106718 0.05095375    0.05095375
+ 7:  chr3:119387260-119389870     TRUE 0.04924528 0.04917731    0.04917731
+ 8:   chr15:88322277-88325918     TRUE 0.05051646 0.05041623    0.05041623
+ 9:   chr18:83519332-83526817     TRUE 0.05049274 0.05039210    0.05039210
+10:  chr1:118954479-118955531     TRUE 0.04881272 0.04874739    0.04874739
+11:   chr10:84761912-84763411     TRUE 0.04987143 0.04980780    0.04980780
+12:  chr2:131813647-131816020     TRUE 0.04950299 0.04944899    0.04944899
+13:  chr6:135980323-135982866     TRUE 0.04995221 0.04987542    0.04987542
+14:    chr8:11481660-11482627     TRUE 0.04855072 0.04848908    0.04848908
+15:    chr9:30178912-30181987     TRUE 0.04920464 0.04914300    0.04914300
+16:  chr1:118990452-118991928     TRUE 0.04882964 0.04875394    0.04875394
+17: chr12:106514690-106516488     TRUE 0.04989348 0.04982135    0.04982135
+18:   chr11:78791693-78794009     TRUE 0.04950229 0.04943012    0.04943012
+19:    chr1:77415812-77417481     TRUE 0.04910601 0.04904398    0.04904398
+20:  chr2:172791630-172793641     TRUE 0.04899547 0.04892431    0.04892431
+21:  chrX:101281037-101285424     TRUE 0.04996603 0.04991348    0.04991348
+                   Coordinate positive  published     fitted with_infinity
+    dropped_zero     absolute
+           <num>        <num>
+ 1:   0.04994206 1.126363e-04
+ 2:   0.04916330 1.213901e-04
+ 3:   0.04959211 1.126074e-04
+ 4:   0.04821252 1.211361e-04
+ 5:   0.04921329 1.143761e-04
+ 6:   0.04979767 1.134304e-04
+ 7:   0.05097819 6.796957e-05
+ 8:   0.04965044 1.002347e-04
+ 9:   0.04923431 1.006363e-04
+10:   0.05077123 6.533129e-05
+11:   0.05158626 6.363408e-05
+12:   0.05181119 5.400266e-05
+13:   0.05087607 7.679255e-05
+14:   0.05061026 6.163882e-05
+15:   0.05164686 6.163626e-05
+16:   0.05001834 7.569600e-05
+17:   0.05113110 7.212739e-05
+18:   0.05068517 7.217433e-05
+19:   0.05151427 6.202660e-05
+20:   0.05013744 7.115354e-05
+21:   0.05238599 5.254923e-05
+    dropped_zero     absolute
+   outside below above
+     <int> <int> <int>
+1:   14837     1 14836
+         fitted with_infinity dropped_zero   all_large        lower
+          <num>         <num>        <num>       <num>        <num>
+1: 0.0004521497  0.0004521497  0.007499847 0.001201455 0.0005618443
+          upper
+          <num>
+1: 0.0002366255
+Saved age-model inputs and decisions in 29_parmar_method/tables/S3 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8
+
+loaded via a namespace (and not attached):
+[1] edgeR_4.4.0     compiler_4.4.2  limma_3.62.1    tools_4.4.2    
+[5] splines_4.4.2   grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[9] statmod_1.5.0  
+Mon Dec 28 22:11:52 UTC 2026
+status=0

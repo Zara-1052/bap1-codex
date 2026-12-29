@@ -1,0 +1,116 @@
+Sat Dec 26 17:43:08 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=2 BAP1_BINS=/data2/bap1-r/work/core/signal_full;  Rscript 34_regional/section_34j1_recalibrated_heights.R
+9ed41ca4a1d483e1e6a1cf78132f7126306c85c8e7fb1b4c29e028c8d9937dce  34_regional/section_34j1_recalibrated_heights.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     version   mark                track different   max_delta
+      <char> <char>               <char>     <int>       <num>
+ 1: exchange    zac early_zac_ctrl_all_2  11293686   137.70996
+ 2: exchange    zac early_zac_ctrl_all_3  13834601   210.25000
+ 3: exchange    zac early_zac_ctrl_all_4  13307514   195.17969
+ 4: exchange    zac  early_zac_mut_all_1  11505409   153.54980
+ 5: exchange    zac  early_zub_mut_all_2  12470778  3431.06982
+ 6: exchange    zub  early_zac_mut_all_3  18588055 38003.16016
+ 7:  exclude    zac early_zac_ctrl_all_2   8462555    36.74023
+ 8:  exclude    zac early_zac_ctrl_all_3   5953671    49.04980
+ 9:  exclude    zac early_zac_ctrl_all_4  10067572    52.08008
+10:  exclude    zac  early_zac_mut_all_1  14546130    71.64990
+11:  exclude    zac  early_zac_mut_all_2  13167565    64.68994
+12:  exclude    zac  early_zac_mut_all_4   8256797    56.60986
+early_zac_ctrl_all_2 95394 bins and 2201 nuclear assay intervals checked
+early_zac_ctrl_all_3 95394 bins and 2201 nuclear assay intervals checked
+early_zac_ctrl_all_4 95394 bins and 2201 nuclear assay intervals checked
+early_zac_mut_all_1 95394 bins and 2201 nuclear assay intervals checked
+early_zub_mut_all_2 95394 bins and 2201 nuclear assay intervals checked
+early_zac_mut_all_3 95394 bins and 2201 nuclear assay intervals checked
+early_zac_mut_all_2 95394 bins and 2201 nuclear assay intervals checked
+early_zac_mut_all_4 95394 bins and 2201 nuclear assay intervals checked
+                   track    panel  version     n altered     max_abs
+                  <char>   <char>   <char> <int>   <num>       <num>
+ 1: early_zac_ctrl_all_2 regional recorded 95394       0   0.0000000
+ 2: early_zac_ctrl_all_2 regional exchange 95394   95122   2.4202638
+ 3: early_zac_ctrl_all_2 regional  exclude 95394   95043   0.6457010
+ 4: early_zac_ctrl_all_2  nuclear recorded  2201       0   0.0000000
+ 5: early_zac_ctrl_all_2  nuclear exchange  2201    2199   0.6874583
+ 6: early_zac_ctrl_all_2  nuclear  exclude  2201    2199   0.1841509
+ 7: early_zac_ctrl_all_3 regional recorded 95394       0   0.0000000
+ 8: early_zac_ctrl_all_3 regional exchange 95394   95214   3.8640805
+ 9: early_zac_ctrl_all_3 regional  exclude 95394   93895   0.9011564
+10: early_zac_ctrl_all_3  nuclear recorded  2201       0   0.0000000
+11: early_zac_ctrl_all_3  nuclear exchange  2201    2200   0.7626622
+12: early_zac_ctrl_all_3  nuclear  exclude  2201    2199   0.1782563
+13: early_zac_ctrl_all_4 regional recorded 95394       0   0.0000000
+14: early_zac_ctrl_all_4 regional exchange 95394   95197   3.5540126
+15: early_zac_ctrl_all_4 regional  exclude 95394   95154   0.9481647
+16: early_zac_ctrl_all_4  nuclear recorded  2201       0   0.0000000
+17: early_zac_ctrl_all_4  nuclear exchange  2201    2200   0.7101456
+18: early_zac_ctrl_all_4  nuclear  exclude  2201    2200   0.1897572
+19:  early_zac_mut_all_1 regional recorded 95394       0   0.0000000
+20:  early_zac_mut_all_1 regional exchange 95394   95207   2.8814594
+21:  early_zac_mut_all_1 regional  exclude 95394   95231   1.3448772
+22:  early_zac_mut_all_1  nuclear recorded  2201       0   0.0000000
+23:  early_zac_mut_all_1  nuclear exchange  2201    2200   0.6343650
+24:  early_zac_mut_all_1  nuclear  exclude  2201    2200   0.2953156
+25:  early_zub_mut_all_2 regional recorded 95394       0   0.0000000
+26:  early_zub_mut_all_2 regional exchange 95394   95220  63.0430834
+27:  early_zub_mut_all_2  nuclear recorded  2201       0   0.0000000
+28:  early_zub_mut_all_2  nuclear exchange  2201    2200  14.1360094
+29:  early_zac_mut_all_3 regional recorded 95394       0   0.0000000
+30:  early_zac_mut_all_3 regional exchange 95394   95292 628.5856856
+31:  early_zac_mut_all_3  nuclear recorded  2201       0   0.0000000
+32:  early_zac_mut_all_3  nuclear exchange  2201    2200  11.3617113
+33:  early_zac_mut_all_2 regional recorded 95394       0   0.0000000
+34:  early_zac_mut_all_2 regional  exclude 95394   95200   1.1359778
+35:  early_zac_mut_all_2  nuclear recorded  2201       0   0.0000000
+36:  early_zac_mut_all_2  nuclear  exclude  2201    2199   0.3090258
+37:  early_zac_mut_all_4 regional recorded 95394       0   0.0000000
+38:  early_zac_mut_all_4 regional  exclude 95394   94739   0.9703627
+39:  early_zac_mut_all_4  nuclear recorded  2201       0   0.0000000
+40:  early_zac_mut_all_4  nuclear  exclude  2201    2199   0.2965677
+                   track    panel  version     n altered     max_abs
+Saved the recalibrated 25 kb and nuclear-panel measurements under 34_regional/identity 
+	Command being timed: "Rscript 34_regional/section_34j1_recalibrated_heights.R"
+	User time (seconds): 77.33
+	System time (seconds): 8.25
+	Percent of CPU this job got: 191%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 897524
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3805667
+	Voluntary context switches: 14479
+	Involuntary context switches: 529
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 20336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:43:52 UTC 2026

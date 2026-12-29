@@ -1,0 +1,90 @@
+Mon Dec 28 23:18:02 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep PWD=/data2/bap1-r/work/contacts/sweep/as_read/project
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 22_ubiquitin/section_22q_outcome_filter.R
+d190e871e94de1d97008fc2c881f50cea6a25bf36f541c31545c194145ba8430  22_ubiquitin/section_22q_outcome_filter.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           cls      restriction distance territory_mb mean_over_dates
+        <char>           <char>   <char>        <num>           <num>
+1: quiet_inter          all_ovl   5-10kb     12.36845       0.4036969
+2: quiet_inter          all_ovl   >500kb    178.08510      -0.2604797
+3: quiet_inter        ovl0_only   5-10kb     12.02180       0.3639575
+4: quiet_inter        ovl0_only   >500kb    177.50635      -0.2847771
+5: quiet_inter ovl_nonzero_only   5-10kb      0.34665       0.9514828
+6: quiet_inter ovl_nonzero_only   >500kb      0.57875       0.8533247
+7: quiet_inter      ovl_up_only   5-10kb      0.30785       1.0626428
+8: quiet_inter      ovl_up_only   >500kb      0.51265       0.9810702
+   n_dates_negative
+              <int>
+1:                0
+2:                4
+3:                0
+4:                4
+5:                0
+6:                0
+7:                0
+8:                0
+                                       quantity mean_over_dates
+                                         <char>           <num>
+ 1:           filter q1_dedup: me3_only - quiet    0.0048347860
+ 2:            filter q30_all: me3_only - quiet   -0.0021020778
+ 3:          filter q30_dedup: me3_only - quiet   -0.0006051482
+ 4: filter q30_dedup_150to300: me3_only - quiet   -0.0398925582
+ 5:    filter q30_dedup_gt300: me3_only - quiet    0.0249061766
+ 6:    filter q30_dedup_lt150: me3_only - quiet    0.0143708448
+ 7:          filter q42_dedup: me3_only - quiet   -0.0039057908
+ 8:                flank 2 kb: me3_only - quiet   -0.0435452644
+ 9:               flank 20 kb: me3_only - quiet    0.0684691292
+10:                me3_only - quiet at 10-20 kb   -0.2051376805
+11:              me3_only - quiet at 100-200 kb    0.0187811405
+12:                me3_only - quiet at 20-50 kb   -0.1426503559
+13:              me3_only - quiet at 200-500 kb    0.0917186463
+14:                 me3_only - quiet at 5-10 kb   -0.2245113690
+15:               me3_only - quiet at 50-100 kb   -0.0819289096
+16:                 me3_only - quiet at >500 kb    0.2380834440
+17:          silent quiet gene bodies (tierN 2)   -0.3803766598
+Saved outcome restrictions and sensitivity recount in 22_ubiquitin/tables/sensitivity/audit 
+	Command being timed: "Rscript 22_ubiquitin/section_22q_outcome_filter.R"
+	User time (seconds): 27.00
+	System time (seconds): 0.73
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 758544
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 331416
+	Voluntary context switches: 29
+	Involuntary context switches: 35
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 27888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:18:30 UTC 2026

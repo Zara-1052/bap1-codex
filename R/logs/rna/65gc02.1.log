@@ -1,0 +1,118 @@
+Mon Dec 28 21:51:35 UTC 2026
+ Rscript 65_gst_runs/section_65gc02_age_evidence.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+    seqnames   start     end width exported_row adult_fold call            p
+24      chr1 3360479 3360879   401        10979  0.8616806    1 6.465035e-04
+49      chr1 3485653 3486053   401        10294 -1.0676156   -1 4.627570e-04
+83      chr1 3673392 3673792   401         7487  1.1671683    1 5.377729e-05
+126     chr1 4356668 4357068   401        12045 -1.0844097   -1 9.904202e-04
+130     chr1 4383462 4383862   401        11935 -0.7578925   -1 9.504061e-04
+272     chr1 6260384 6260784   401        13605 -0.8979405   -1 1.662403e-03
+              q
+24  0.023384968
+49  0.017854265
+83  0.002852753
+126 0.032657718
+130 0.031623735
+272 0.048528816
+   genotype                                                model n_regions
+M0     ctrl                           M0 ~age (lab reproduction)    397170
+M1     ctrl                 M1 ~run+age (age within 260404 only)    397170
+A      ctrl         A 250917 adult x5 vs 260404 P12 x2 (age+run)    397170
+B      ctrl     B 260226 P13 x5 vs 260404 P12 x2 (run, same age)    397170
+C      ctrl C 250917 adult x5 vs 250724 P90 x2 (run, both adult)    397170
+D      ctrl         D 250917 adult x5 vs 260226 P13 x5 (age+run)    397170
+   calls calls_pos calls_neg  median_lfc    sd_lfc r_with_lab_fold
+M0 13752     10930      2822 -0.26297658 0.6544643       0.9179637
+M1  3556      3362       194 -0.21217100 1.1067865       0.4518852
+A   5158      5042       116 -0.07286528 0.6695968       0.6641068
+B      0         0         0  0.18113242 0.6515517      -0.1725000
+C   6958       180      6778  0.23916361 1.0816897      -0.2873072
+D   6326      5184      1142 -0.25709943 0.7368214       0.7563184
+   sign_agree_at_lab_calls frac_lab_calls_called_same
+M0              1.00000000               1.0000000000
+M1              0.98087551               0.2422920303
+A               0.99876382               0.3611838278
+B               0.42033307               0.0000000000
+C               0.08136998               0.0001454334
+D               1.00000000               0.4232111693
+   among_new_agree_unthresholded
+M0                    1.00000000
+M1                    0.99718785
+A                     1.00000000
+B                            NaN
+C                     0.02342627
+D                     1.00000000
+   seqnames   start     end width exported_row adult_fold call            p
+6      chr1 3162271 3162671   401        17521 -1.2401352   -1 1.438956e-04
+26     chr1 3399333 3399733   401        13838  1.8490678    1 1.064896e-05
+51     chr1 3587286 3587686   401        26372 -0.9394333   -1 1.739010e-03
+70     chr1 3673476 3673876   401        17092  1.0384092    1 1.149206e-04
+84     chr1 3906737 3907137   401        31031 -0.8251377   -1 3.247914e-03
+88     chr1 4018755 4019155   401        31996 -0.8898777   -1 3.589413e-03
+              q
+6  0.0032498832
+26 0.0003045182
+51 0.0260938511
+70 0.0026606290
+84 0.0414178929
+88 0.0443922272
+   genotype                                                model n_regions
+M0      mut                           M0 ~age (lab reproduction)    395715
+M1      mut                 M1 ~run+age (age within 260404 only)    395715
+A       mut         A 250917 adult x5 vs 260404 P12 x2 (age+run)    395715
+B       mut     B 260226 P13 x5 vs 260404 P12 x2 (run, same age)    395715
+C       mut C 250917 adult x5 vs 250724 P90 x2 (run, both adult)    395715
+D       mut         D 250917 adult x5 vs 260226 P13 x5 (age+run)    395715
+   calls calls_pos calls_neg median_lfc    sd_lfc r_with_lab_fold
+M0 33767     23117     10650 -0.3709767 0.8318462       0.9703115
+M1 14203     14095       108 -0.4844498 1.3649945       0.6803382
+A  12044     12020        24 -0.1406878 0.8381635       0.7863735
+B      0         0         0  0.1655975 0.6326048      -0.1377871
+C   1033         3      1030  0.2088403 1.0817096      -0.2631560
+D  14749     12972      1777 -0.3194639 0.8436899       0.8848141
+   sign_agree_at_lab_calls frac_lab_calls_called_same
+M0               1.0000000                  1.0000000
+M1               0.9940467                  0.3975061
+A                0.9966531                  0.3507982
+B                0.4128677                  0.0000000
+C                0.1742002                  0.0000000
+D                1.0000000                  0.4247549
+   among_new_agree_unthresholded
+M0                   1.000000000
+M1                   0.999366331
+A                    0.999667884
+B                            NaN
+C                    0.001936108
+D                    1.000000000
+        genotype model      n calls   pos   neg different_vs_first
+ctrl M0     ctrl    M0 397170 13752 10930  2822                  0
+ctrl B      ctrl     B 397170     0     0     0                  0
+ctrl C      ctrl     C 397170  6958   180  6778                  0
+mut M0       mut    M0 395715 33767 23117 10650                  0
+mut B        mut     B 395715     0     0     0                  0
+mut C        mut     C 395715  1033     3  1030                  0
+        different_vs_lab negative_overlap_adult
+ctrl M0                0                     NA
+ctrl B                NA                     NA
+ctrl C                NA                   5152
+mut M0                 4                     NA
+mut B                 NA                     NA
+mut C                 NA                    982
+           genotype seqnames     start       end adult_fold call           p
+mut.181320      mut    chr18  58751760  58752160 -0.8244663    0 0.004267273
+mut.303650      mut     chr6  42424701  42425101 -0.8151151    0 0.004266740
+mut.332428      mut     chr7  84655179  84655579 -0.8248711    0 0.004266544
+mut.392848      mut     chrX 111659713 111660113 -0.8634211    0 0.004266923
+                    q       lfc refit_call     refit_p    refit_q
+mut.181320 0.05000477 -1.443531         -1 0.004266566 0.04999945
+mut.303650 0.05000363 -1.411424         -1 0.004265644 0.04999605
+mut.332428 0.05000363 -1.444872         -1 0.004265926 0.04999639
+mut.392848 0.05000363 -1.577656         -1 0.004266201 0.04999665
+           independent_call independent_q
+mut.181320               -1    0.04999983
+mut.303650               -1    0.04999643
+mut.332428               -1    0.04999677
+mut.392848               -1    0.04999703
+Saved age evidence and exception coordinates to 65_gst_runs/tables 
+Mon Dec 28 21:51:49 UTC 2026

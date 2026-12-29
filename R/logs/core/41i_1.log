@@ -1,0 +1,122 @@
+Sat Dec 26 11:24:04 UTC 2026
+Rscript 41_development/section_41i_signal_controls.R
+67412360dcf9e78b460423fe0b0645005a0786fed37c6b768056ef3fe6693692  41_development/section_41i_signal_controls.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                        central       outer local_enrichment
+P12_ac_ctrl_230815_1 -1.1316711 -0.07422305       -1.0574480
+P12_ac_ctrl_230815_2 -1.0908252 -0.04507753       -1.0457476
+P12_ac_ctrl_241206_1 -1.0436753 -0.03306946       -1.0106059
+P12_ac_ctrl_241206_2 -1.2667317 -0.13259026       -1.1341415
+P12_ac_mut_230815_1  -0.7134988  0.22585449       -0.9393533
+P12_ac_mut_230815_2  -0.7668353  0.14419803       -0.9110333
+P12_ac_mut_241206_1  -0.7227403  0.16424764       -0.8869879
+P12_ac_mut_241206_2  -0.9204714  0.08315971       -1.0036311
+adult_ac_ctrl_all_1   2.9968159  2.17470207        0.8221138
+adult_ac_ctrl_all_2   2.9395286  2.12853564        0.8109930
+adult_ac_ctrl_all_3   2.8114079  1.99117136        0.8202366
+adult_ac_ctrl_all_4   2.8252361  2.16532284        0.6599132
+adult_ac_ctrl_all_5   2.9325273  2.27947197        0.6530553
+adult_ac_mut_all_1    2.6861884  2.29583691        0.3903515
+adult_ac_mut_all_2    2.4131021  1.91438869        0.4987134
+adult_ac_mut_all_3    2.1645228  1.70052226        0.4640005
+adult_ac_mut_all_4    2.3733303  2.14435517        0.2289751
+adult_ac_mut_all_5    2.3265957  2.03502378        0.2915719
+                
+                 background_only inverse_normal local_enrichment log rank
+  AC                          18             18               18  18   18
+  AC_bothCulture              18             18               18  18   18
+  AC_bothDHS                  18             18               18  18   18
+  AC_noCTCF                   18             18               18  18   18
+  AC_noZic                    18             18               18  18   18
+  AC_sameDHS                  18             18               18  18   18
+  DHS                         18             18               18  18   18
+  Zic                         18             18               18  18   18
+  Zic_neitherAC               18             18               18  18   18
+                
+                 raw_ratio subtract_background winsor99
+  AC                    18                  18       18
+  AC_bothCulture        18                  18       18
+  AC_bothDHS            18                  18       18
+  AC_noCTCF             18                  18       18
+  AC_noZic              18                  18       18
+  AC_sameDHS            18                  18       18
+  DHS                   18                  18       18
+  Zic                   18                  18       18
+  Zic_neitherAC         18                  18       18
+                 method       stage      delta           lo          hi
+1             raw_ratio       adult -0.5083553  -0.73962719 -0.27708341
+2       background_only       adult -0.1298154  -0.40700073  0.14736989
+3      local_enrichment       adult -0.3785399  -0.52872655 -0.22835321
+4              winsor99       adult -0.5113764  -0.74229592 -0.28045686
+5   subtract_background       adult -0.8875949  -1.20415799 -0.57103172
+6                  rank       adult -4.8278733  -5.49073752 -4.16500914
+7                   log       adult -0.5252020  -0.79191901 -0.25848493
+8        inverse_normal       adult -0.1305909  -0.16286252 -0.09831927
+1.1           raw_ratio         P12  0.3523394   0.17538889  0.52928985
+2.1     background_only         P12  0.2256050   0.13390375  0.31730633
+3.1    local_enrichment         P12  0.1267343   0.02749847  0.22597018
+4.1            winsor99         P12  0.3524187   0.17618377  0.52865357
+5.1 subtract_background         P12  0.4140659   0.19258844  0.63554338
+6.1                rank         P12  5.0739154   2.46617225  7.68165856
+7.1                 log         P12  0.2760926   0.11410662  0.43807849
+8.1      inverse_normal         P12  0.1525959   0.06673655  0.23845530
+1.2           raw_ratio interaction -0.8606947  -1.11722313 -0.60416620
+2.2     background_only interaction -0.3554205  -0.63414992 -0.07669100
+3.2    local_enrichment interaction -0.5052742  -0.66947619 -0.34107223
+4.2            winsor99 interaction -0.8637951  -1.11958191 -0.60800821
+5.2 subtract_background interaction -1.3016608  -1.65337501 -0.94994652
+6.2                rank interaction -9.9017887 -12.50242110 -7.30115636
+7.2                 log interaction -0.8012945  -1.08677186 -0.51581719
+8.2      inverse_normal interaction -0.2831868  -0.36924037 -0.19713328
+         p_perm
+1   0.007936508
+2   0.309523810
+3   0.007936508
+4   0.007936508
+5   0.007936508
+6   0.007936508
+7   0.007936508
+8   0.007936508
+1.1 0.055555556
+2.1 0.055555556
+3.1 0.055555556
+4.1 0.055555556
+5.1 0.055555556
+6.1 0.055555556
+7.1 0.055555556
+8.1 0.055555556
+1.2          NA
+2.2          NA
+3.2          NA
+4.2          NA
+5.2          NA
+6.2          NA
+7.2          NA
+8.2          NA
+Saved signal control estimates and transforms in 41_development/tables 
+	Command being timed: "Rscript 41_development/section_41i_signal_controls.R"
+	User time (seconds): 12.47
+	System time (seconds): 0.38
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 567664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 151630
+	Voluntary context switches: 33
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 95608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 11:24:17 UTC 2026

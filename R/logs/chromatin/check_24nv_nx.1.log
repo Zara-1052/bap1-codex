@@ -1,0 +1,46 @@
+Sat Dec 26 18:01:03 UTC 2026
+Rscript verification/chromatin/check_24nv_nx.R
+   system      n changes  exact at_half retained100
+   <char>  <int>   <int>  <int>   <int>       <int>
+1:  adult 246285     172 159287    1726       16757
+2:    esc 246285       0 231395      65       23490
+         mark                   method        design     n    up  down changed
+       <char>                   <char>        <char> <int> <int> <int>   <int>
+ 1: H2AK119ub          M4a_tmm_bins10k unit_genotype 40768 24737  3522       2
+ 2: H2AK119ub M4b_tmm_bins10k_peakfree      genotype 40768 24523   438       1
+ 3: H2AK119ub  M5_median_ratio_bins10k unit_genotype 40768 24374  3651       1
+ 4: H2AK119ub      M8_bound_IgG1_q0.01      genotype 40768 31013   104       4
+ 5: H2AK119ub      M8_bound_IgG1_q0.01 unit_genotype 40768 33781   339      19
+ 6: H2AK119ub    M9a_invariant_heldout      genotype 40768 17099  4684      17
+ 7: H2AK119ub    M9a_invariant_heldout unit_genotype 40768 19792  7790      23
+ 8:   H3K27ac          M4a_tmm_bins10k      genotype 25110   763  5135       2
+ 9:   H3K27ac          M4a_tmm_bins10k unit_genotype 25110  2844  9204       5
+10:   H3K27ac M4b_tmm_bins10k_peakfree unit_genotype 25110  1709  7699       2
+11:   H3K27ac  M5_median_ratio_bins10k      genotype 25110   569  3854       1
+12:   H3K27ac  M5_median_ratio_bins10k unit_genotype 25110  2560  7628       1
+13:   H3K27ac      M8_bound_IgG1_q0.01 unit_genotype 25110   506  4432       6
+14:   H3K27ac    M9a_invariant_heldout      genotype 25110  4895  7720       4
+15:   H3K27ac    M9a_invariant_heldout unit_genotype 25110  6633  8906       3
+16:  H3K27me3           M2a_lab_tracks      genotype 18171  2888  1727     494
+17:  H3K27me3           M2a_lab_tracks unit_genotype 18171  4691  3795     485
+18:  H3K27me3          M4a_tmm_bins10k      genotype 18171  1457  3092       3
+19:  H3K27me3          M4a_tmm_bins10k unit_genotype 18171  1947  5103       1
+20:  H3K27me3      M8_bound_IgG1_q0.01      genotype 18171   561   619      51
+21:  H3K27me3      M8_bound_IgG1_q0.01 unit_genotype 18171   583   634      49
+22:  H3K27me3    M9a_invariant_heldout      genotype 18171  2221  2885       6
+         mark                   method        design     n    up  down changed
+        mark                    method     N
+      <char>                    <char> <int>
+1: H2AK119ub M8_bound_territory_q0.005     1
+2:  H3K27me3            M2a_lab_tracks     6
+   system      mark      suffix   bin       unit    S_before all_pass_before
+   <char>    <char>      <char> <int>     <char>       <num>          <lgcl>
+1:  adult H2AK119ub        <NA> 10000 2023-09-27  0.06837938            TRUE
+2:  adult H2AK119ub _ds1p45M_s1 10000 2023-09-27 -0.02480624            TRUE
+        S_exact all_pass_exact  difference changed_sign
+          <num>         <lgcl>       <num>       <lgcl>
+1: -0.044087005           TRUE -0.11246639         TRUE
+2:  0.005961939           TRUE  0.03076818         TRUE
+All revised model families and scale contributions confirmed
+Sat Dec 26 18:01:20 UTC 2026
+status=0

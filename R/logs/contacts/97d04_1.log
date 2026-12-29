@@ -1,0 +1,107 @@
+Tue Dec 29 03:08:07 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 97_contact_discussion/section_97d04_reference_adjustment.R
+ada893d231e23f1641fa9ba25beaedb6ad8f9b6d8e71a179190cd830e714d432  97_contact_discussion/section_97d04_reference_adjustment.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   complete  rows genes
+     <lgcl> <int> <int>
+1:     TRUE 28169   592
+2:    FALSE  2786   153
+    chrom center  same other focal partner   row distance_bp center_measured
+   <char>  <int> <int> <int> <int>   <int> <int>       <int>          <lgcl>
+1:   chr1  33227 33231 33223   479    1057   222       20000           FALSE
+2:   chr1  33228 33232 33224   479    1057   223       20000           FALSE
+3:   chr1  33227 33232 33222   479    1057   565       25000           FALSE
+4:   chr1  27087 27096 27078   962     961  2328       45000           FALSE
+5:   chr1  32605 32615 32595  1042    1041  2947       50000            TRUE
+6:   chr1  35588 35577 35599   553     554  3554       55000           FALSE
+   same_measured other_measured complete
+          <lgcl>         <lgcl>   <lgcl>
+1:         FALSE           TRUE    FALSE
+2:         FALSE           TRUE    FALSE
+3:         FALSE           TRUE    FALSE
+4:         FALSE           TRUE    FALSE
+5:          TRUE          FALSE    FALSE
+6:         FALSE           TRUE    FALSE
+$P12
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"        
+
+$granule
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "P7_gc"        "P14_gc"      
+[16] "adult_gc"     "P7_gc2"       "P14_gc2"      "adult_gc2"   
+
+$acetyl
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "ac10"         "ac14"        
+[16] "ac20"         "ac102"        "ac142"        "ac202"       
+
+$external
+ [1] "log_length"   "log_tss"      "position"     "log_end"      "log_n"       
+ [6] "strand"       "nref_log"     "common_ratio" "P_T"          "P_H"         
+[11] "P_T2"         "P_H2"         "P_TH"         "P7_gc"        "P14_gc"      
+[16] "adult_gc"     "P7_other"     "P14_other"    "adult_other"  "ac10"        
+[21] "ac14"         "ac20"         "P7_gc2"       "P14_gc2"      "adult_gc2"   
+[26] "P7_other2"    "P14_other2"   "adult_other2" "ac102"        "ac142"       
+[31] "ac202"       
+
+    value        lo        hi 
+0.2059180 0.1307013 0.2811346 
+           model target  rows genes      value           lo         hi
+          <char> <char> <int> <int>      <num>        <num>      <num>
+1:           raw    F-T 28169   592 0.31976921  0.221575646 0.41796277
+2:           P12    F-T 28169   592 0.24535721  0.151708161 0.33900625
+3:       granule    F-T 28169   592 0.10585116  0.009422547 0.20227978
+4:        acetyl    F-T 28169   592 0.11494637  0.047812689 0.18208005
+5:      external    F-T 28169   592 0.03650205 -0.018551964 0.09155607
+6: external_only    F-T 28169   592 0.05790741  0.007853036 0.10796178
+Saved the common-reference comparison in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d04_reference_adjustment.R"
+	User time (seconds): 2.32
+	System time (seconds): 0.25
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 361936
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 110915
+	Voluntary context switches: 39
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 95600
+	File system outputs: 640
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:08:09 UTC 2026

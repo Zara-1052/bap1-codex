@@ -1,0 +1,77 @@
+Tue Dec 29 01:11:25 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q25_peak_estimators.R
+2768b63b4bcf60a4cf32f287d40f348ea6ebb9d6714259de608c21778aa26509  94_claims/section_94q25_peak_estimators.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         public_name    total         up up_scaled       down down_scaled
+1 H2AK119ubLateCtrl3 43279607 0.08592180   3718662 0.04516927     1954908
+2 H2AK119ubLateCtrl4 38306796 0.09348785   3581220 0.05029552     1926660
+3  H2AK119ubLateMut3 36241955 0.14003586   5075173 0.03612942     1309401
+4  H2AK119ubLateMut4 36165301 0.14138276   5113150 0.03417907     1236096
+# A tibble: 4 × 10
+  definition date       controls mutants mean_log log_mean up_depth down_depth
+  <chr>      <chr>         <int>   <int>    <dbl>    <dbl>    <dbl>      <dbl>
+1 as_read    2023-09-27        1       1   -0.299   -0.299    0.718     -0.514
+2 as_read    2024-01-03        1       1   -0.435   -0.435    0.799     -0.550
+3 as_read    2024-07-25        2       2   -0.170   -0.172    0.651     -0.440
+4 as_read    2025-05-14        2       2   -0.200   -0.200    0.676     -0.544
+# ℹ 2 more variables: up_scaled <dbl>, down_scaled <dbl>
+# A tibble: 8 × 8
+  definition estimator         offset    up   down quoted_up quoted_down agrees
+  <chr>      <chr>              <dbl> <dbl>  <dbl> <lgl>     <lgl>       <lgl> 
+1 as_read    mean log total    -0.276 0.435 -0.788 TRUE      TRUE        TRUE  
+2 readable   mean log total    -0.276 0.435 -0.788 TRUE      TRUE        TRUE  
+3 workbook   mean log total    -0.276 0.435 -0.788 TRUE      TRUE        TRUE  
+4 as_read    log mean total    -0.276 0.435 -0.788 FALSE     TRUE        FALSE 
+5 readable   log mean total    -0.276 0.435 -0.788 FALSE     TRUE        FALSE 
+6 workbook   log mean total    -0.276 0.435 -0.788 FALSE     TRUE        FALSE 
+7 as_read    plotted track sum -0.276 0.445 -0.783 FALSE     FALSE       FALSE 
+8 workbook   plotted track sum -0.276 0.445 -0.783 FALSE     FALSE       FALSE 
+Saved alternative peak and track estimates in 94_claims/tables/numbers 
+	Command being timed: "Rscript 94_claims/section_94q25_peak_estimators.R"
+	User time (seconds): 0.70
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 116956
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35192
+	Voluntary context switches: 32
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 40
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:11:26 UTC 2026

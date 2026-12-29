@@ -1,0 +1,35 @@
+Tue Dec 29 04:17:25 UTC 2026
+Rscript 21_variant/section_21e2_first_failure.R
+        feature unweighted     weighted
+         <char>      <num>        <num>
+1:          zac  0.7761849  0.010185388
+2:     delta_ac -0.6523424 -0.007693353
+3:    delta_me3  0.6661473  0.007596139
+4:    delta_zac  0.1080730  0.005476446
+5:            z  0.7669573  0.004830474
+6: delta_k36me2  0.2262302  0.004682393
+Selected 32726 pairs, effective size 83.45673 largest residual 0.01018539 
+   panel  band selector chip_split       model dna_test        column   fit
+   <int> <int>   <char>     <char>      <char>   <char>        <char> <int>
+1:    45     5       ub          A other_marks        B other_marks_B     3
+   finite min_weight weight_sum    intercept n_selected      ESS  worst
+   <lgcl>      <num>      <num>        <num>      <int>    <num> <char>
+1:   TRUE          0          1 7.163585e-11      32726 83.45673    zac
+    imbalance  step first_rule
+        <num> <int>     <lgcl>
+1: 0.01018539   223      FALSE
+                       stage  fits pass_initial pass_later
+                      <char> <int>        <int>      <int>
+1:           completed panel   220          220        220
+2: passed before termination     2            2          2
+3:             first failure     1            0          0
+4:               not reached    17           16         14
+   chip_split dna_test    imbalance       ESS   ess_ratio first_rule
+       <char>   <char>        <num>     <num>       <num>     <lgcl>
+1:          A        B 0.0101853879  83.45673 0.002550166      FALSE
+2:          A        A 0.0093965868  87.41173 0.002671018      FALSE
+3:          B        B 0.0007755573 190.54353 0.005822390       TRUE
+4:          B        A 0.0007261030 202.87800 0.006199291       TRUE
+660 effects reached the console. 708 supported values under the later rule. Saved in 21_variant/tables/historical/first_attempt 
+Tue Dec 29 04:17:27 UTC 2026
+status=0

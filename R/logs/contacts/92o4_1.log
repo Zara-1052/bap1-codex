@@ -1,0 +1,107 @@
+Mon Dec 28 23:23:01 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92o4_overlay_effects.R
+f7bda3768135792f8ce1252887b6f85a33ca7af2a2ffebf60b057ccaf1151440  92_provenance/section_92o4_overlay_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   definition      library   assay  stage       date genotype version primary
+       <char>       <char>  <char> <char>     <char>   <char>  <char>  <lgcl>
+1:   readable H3K4me3Ctrl4 H3K4me3  adult 2025-05-14     ctrl    full    TRUE
+2:   readable H3K4me3Ctrl3 H3K4me3  adult 2025-05-14     ctrl    full    TRUE
+3:   readable  H3K4me3Mut2 H3K4me3  adult 2025-05-14      mut    full    TRUE
+4:   readable  H3K4me3Mut3 H3K4me3  adult 2025-05-14      mut    full    TRUE
+     overlay  before   after raw_before raw_after    depth raw_depth reassigned
+      <char>   <int>   <int>      <int>     <int>    <int>     <int>      <int>
+1: invariant 3319289 3319406    4197528   4197669 15562844  19345721        117
+2: invariant 2964536 2964639    3811973   3812103 13882761  17612175        103
+3: invariant 3518113 3518224    4435976   4436102 15584820  19294824        111
+4: invariant 4197322 4197460    5243910   5244077 19768403  24222369        138
+   raw_reassigned change_per_million
+            <int>              <num>
+1:            141           7.517906
+2:            130           7.419273
+3:            126           7.122315
+4:            167           6.980837
+   definition   overlay reassigned maximum
+       <char>    <char>      <int>   <int>
+1: historical        up       1894     105
+2: historical      down       1267      50
+3: historical invariant       3644     145
+4:   readable        up       1596     101
+5:   readable      down       1165      47
+6:   readable invariant       3272     138
+            mark definition      largest direction_changes
+          <char>     <char>        <num>             <int>
+1: H2AK119ubLate   readable 1.491487e-05                 0
+2:   H3K27acLate   readable 2.897711e-05                 0
+3:  H3K27me1Late   readable 7.346110e-05                 0
+4:       H3K4me3   readable 3.348766e-05                 0
+5: H2AK119ubLate historical 1.486266e-05                 0
+6:   H3K27acLate historical 2.897294e-05                 0
+7:  H3K27me1Late historical 7.339520e-05                 0
+8:       H3K4me3 historical 3.740852e-05                 0
+      variant      largest direction_changes
+       <char>        <num>             <int>
+1:       both 1.491487e-05                 0
+2:      exact 1.925892e-05                 0
+3: readable50 2.071806e-05                 0
+4:       snap 1.490226e-05                 0
+           assay definition  route  dedup unit_type            quantity     n
+          <char>     <char> <char> <char>    <char>              <char> <int>
+1: H2AK119ub_P12   readable  pairs unique      pair             ov_down     4
+2: H2AK119ub_P12   readable  pairs unique      pair ov_down_minus_quiet     4
+3:  H3K27me3_P12   readable  pairs unique      pair               ov_up     4
+4:  H3K27me3_P12   readable  pairs unique      pair   ov_up_minus_quiet     4
+        largest     earlier     updated direction_changes
+          <num>       <num>       <num>             <int>
+1: 3.124942e-05 -0.13582438 -0.13582939                 0
+2: 3.124942e-05 -0.07179828 -0.07180329                 0
+3: 2.676987e-05  0.31063211  0.31061477                 0
+4: 2.676987e-05  0.11413665  0.11411932                 0
+Key: <release, assay, unit_type, unit, variable>
+Empty data.table (0 rows and 8 cols): release,assay,unit_type,unit,variable,earlier...
+Saved all coordinate comparisons under 92_provenance/tables/overlay/consequences 
+	Command being timed: "Rscript 92_provenance/section_92o4_overlay_effects.R"
+	User time (seconds): 0.44
+	System time (seconds): 0.06
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 84740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 26525
+	Voluntary context switches: 33
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 456
+	File system outputs: 2416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:23:02 UTC 2026

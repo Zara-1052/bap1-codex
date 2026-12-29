@@ -1,0 +1,66 @@
+Sat Dec 26 18:26:12 UTC 2026
+Rscript 54_tissue/section_54n_controls_and_genome.R
+1ccbe60d434d11f9695f1ec3e2ed573b531fce3e05ddcf04659fab10c6566b6b  54_tissue/section_54n_controls_and_genome.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 8
+  material opportunities  kept fragments lambda_kept lambda_opportunities  dyads
+  <chr>            <int> <int>     <int>       <int>                <int>  <int>
+1 cortex            8069  7998       552         284               318704 370867
+2 neurons          44723 32663      2811        4506               528248 337209
+# ℹ 1 more variable: strong <int>
+# A tibble: 2 × 6
+  material pUC19_percent pUC19_slope   gap marginal_TM shifted_negative
+  <chr>            <dbl>       <dbl> <dbl>       <dbl>            <dbl>
+1 cortex            99.1       0.120 -1.09      -0.837           0.0679
+2 neurons           73.1      23.2   16.9       12.7             0.190 
+# A tibble: 16 × 5
+   rule          material   low   mean    high
+   <chr>         <chr>    <dbl>  <dbl>   <dbl>
+ 1 earlier       cortex   -1.56 -0.551  0.503 
+ 2 earlier       neurons  11.2  13.0   14.4   
+ 3 either        cortex   -1.57 -0.837 -0.606 
+ 4 either        neurons  10.8  12.7   13.8   
+ 5 later         cortex   -1.67 -0.699 -0.0825
+ 6 later         neurons   9.29 12.2   15.0   
+ 7 middle_length cortex   -1.61 -0.830 -0.1000
+ 8 middle_length neurons  10.8  12.4   13.7   
+ 9 no_dup_filter cortex   -1.58 -0.836 -0.609 
+10 no_dup_filter neurons  10.8  12.7   13.8   
+11 r1            cortex   -1.88 -0.642  0.699 
+12 r1            neurons   9.53 12.0   13.7   
+13 r2            cortex   -2.75 -0.490  0.576 
+14 r2            neurons  11.2  13.4   15.7   
+15 single        cortex   -1.52 -0.822 -0.537 
+16 single        neurons   9.36 11.4   12.8   
+# A tibble: 2 × 2
+  material percent
+  <chr>      <dbl>
+1 cortex      99.1
+2 neurons     73.6
+Saved paired assay and control figure in 54_tissue/figures 
+	Command being timed: "Rscript 54_tissue/section_54n_controls_and_genome.R"
+	User time (seconds): 3.12
+	System time (seconds): 0.14
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 228088
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 35
+	Minor (reclaiming a frame) page faults: 64069
+	Voluntary context switches: 115
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 4456
+	File system outputs: 8472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 18:26:15 UTC 2026

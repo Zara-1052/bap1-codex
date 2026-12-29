@@ -1,0 +1,89 @@
+Sat Dec 26 12:17:51 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 38_gene_contacts/section_38r2_limits.R
+c1fa05cd1b682ed4bde2b5fd56fbd24c3300c82c5ebcea2eb636563a1a3189a2  38_gene_contacts/section_38r2_limits.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       group genes  bins bins_per_tail         mean       median         lo
+      <char> <int> <int>         <int>        <num>        <num>      <num>
+1:       all  2922 62567         11342  0.352336609  0.171735875  0.2883368
+2:       top   584 13409          2441  1.792203178  1.491390867  1.6980722
+3: remaining  2338 49158          8901 -0.007322106 -0.009641826 -0.0751883
+           hi     pool_lo    pool_hi positive negative both_pos both_neg
+        <num>       <num>      <num>    <int>    <int>    <int>    <int>
+1: 0.41633645  0.30575346 0.39891976     1613     1309     1095      837
+2: 1.88633414  1.55419773 2.03020863      447      137      360       97
+3: 0.06054408 -0.03138166 0.01673745     1166     1172      735      740
+            F1          F2         M1          M2
+         <num>       <num>      <num>       <num>
+1:  0.39099322  0.35140522 0.34697011  0.31997789
+2:  1.96726393  1.86263218 1.69570641  1.64321019
+3: -0.00273736 -0.02607833 0.01007447 -0.01054721
+   reference offset     control    mutant     shift  shift_lo  shift_hi
+      <char>  <num>       <num>     <num>     <num>     <num>     <num>
+1:      ac20     NA  4.81122550 5.1635621 0.3523366 0.2883368 0.4163364
+2:  P21ratio  0.010 -0.02838329 0.2796881 0.3080714 0.2384103 0.3777325
+3:  P21ratio  0.001 -0.01242996 0.3009892 0.3134191 0.2453140 0.3815243
+4:  P21ratio  0.050 -0.01832673 0.2894068 0.3077335 0.2386498 0.3768173
+             low      high     excess   excess_lo excess_hi   min_omit
+           <num>     <num>      <num>       <num>     <num>      <num>
+1: -0.0008818806 4.8121074 0.35145473  0.28702766 0.4158818 0.32481335
+2: -0.2685935092 0.2402102 0.03947788 -0.11165683 0.1906126 0.01059528
+3: -0.2567217892 0.2442918 0.05669736 -0.08745602 0.2008507 0.02923572
+4: -0.2582021287 0.2398754 0.04953140 -0.09813395 0.1971967 0.01786953
+     max_omit variable_min variable_max variable_affine_max
+        <num>        <num>        <num>               <num>
+1: 0.35927727   -0.9787553     5.789981            5.653826
+2: 0.08007555   -2.2665511     2.238168            1.999469
+3: 0.09934630   -2.2598325     2.247403            2.008637
+4: 0.08829777   -2.2676412     2.249314            2.011018
+   reference min_positive_ratio min_negative_ratio required_shift_points
+      <char>              <num>              <num>                 <num>
+1:      ac20           14.17753           10.04472              4.128436
+2:  P21ratio           22.44710           10.45994              3.038864
+3:      both           14.17753           10.04472              4.128436
+Saved local and mixture compatibility calculations in 38_gene_contacts/scale_review 
+	Command being timed: "Rscript 38_gene_contacts/section_38r2_limits.R"
+	User time (seconds): 2.63
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 203676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 61415
+	Voluntary context switches: 25
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:17:54 UTC 2026

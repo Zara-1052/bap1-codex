@@ -1,0 +1,61 @@
+Sun Dec 27 10:57:10 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/replay_64_width_fit.py
+v2_reads_vs_fragments.py:27: FutureWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+reads: peaks used 69783; RMS residual 0.0538; median |resid| 0.0263; mean(s) 0.9660 (DiffBind: 1 if counts are the lab's)
+frags: peaks used 69783; RMS residual 0.0659; median |resid| 0.0304; mean(s) 0.5088 (DiffBind: 1 if counts are the lab's)
+fitted (reads, rescaled) vs rel_idxstats_mapped: max |log2 diff| 0.207; per-library [-0.107, 0.206, -0.178, 0.015, -0.011, 0.072, -0.207, 0.206, 0.054, 0.04, 0.01, -0.054]
+fitted (reads, rescaled) vs rel_q15_all: max |log2 diff| 0.185; per-library [-0.089, 0.158, -0.184, 0.04, 0.037, 0.063, -0.185, 0.164, 0.017, 0.065, 0.021, -0.036]
+fitted (reads, rescaled) vs rel_q15_proper: max |log2 diff| 0.195; per-library [-0.109, 0.134, -0.195, 0.059, 0.051, 0.066, -0.16, 0.14, -0.007, 0.071, 0.066, -0.016]
+fitted (reads, rescaled) vs rel_as_run_guess: max |log2 diff| 0.210; per-library [-0.114, 0.133, -0.209, 0.089, 0.082, 0.096, -0.21, 0.139, -0.008, 0.102, 0.096, 0.014]
+log2(s_fit_reads / s_fit_frags) per library: [0.938, 1.026, 0.922, 0.89, 0.816, 0.936, 0.861, 1.034, 1.074, 0.911, 0.724, 0.844]  mean 0.915
+      library  s_fit_reads  s_fit_frags  rel_idxstats_mapped  rel_q15_all  rel_q15_proper  rel_as_run_guess
+0   ATACctrl1       1.3327       0.6956               1.4860       1.4676          1.4883            1.4932
+1   ATACctrl2       1.8771       0.9218               1.6843       1.7420          1.7715            1.7723
+2   ATACctrl3       0.6274       0.3312               0.7347       0.7376          0.7437            0.7505
+3   ATACctrl4       0.7095       0.3830               0.7271       0.7145          0.7052            0.6906
+4   ATACctrl5       0.6633       0.3769               0.6919       0.6691          0.6626            0.6489
+5   ATACctrl6       0.7297       0.3813               0.7187       0.7230          0.7216            0.7067
+6    ATACmut1       1.7970       0.9893               2.1471       2.1146          2.0791            2.1515
+7    ATACmut2       1.1332       0.5535               1.0167       1.0468          1.0644            1.0650
+8    ATACmut3       0.6904       0.3279               0.6884       0.7062          0.7183            0.7185
+9    ATACmut4       0.7083       0.3766               0.7134       0.7008          0.6978            0.6833
+10   ATACmut5       0.6520       0.3948               0.6704       0.6652          0.6449            0.6315
+11   ATACmut6       0.6713       0.3739               0.7213       0.7125          0.7026            0.6880
+sampled regions per width bin: {Interval(0, 150, closed='left'): 150, Interval(150, 300, closed='left'): 150, Interval(300, 600, closed='left'): 150, Interval(600, 1200, closed='left'): 150, Interval(1200, 1000000000, closed='left'): 150}
+idxstats mapped reads: {'ATACctrl1': 61524375, 'ATACctrl2': 69734516, 'ATACctrl3': 30419104, 'ATACctrl4': 30103914, 'ATACctrl5': 28645610, 'ATACctrl6': 29754796, 'ATACmut1': 88893443, 'ATACmut2': 42093347, 'ATACmut3': 28501722, 'ATACmut4': 29535886, 'ATACmut5': 27755422, 'ATACmut6': 29862995}
+done ATACctrl1
+done ATACctrl2
+done ATACctrl3
+done ATACctrl4
+done ATACctrl5
+done ATACctrl6
+done ATACmut1
+done ATACmut2
+done ATACmut3
+done ATACmut4
+done ATACmut5
+done ATACmut6
+regions with finite offsets and lab Conc>3: 747 of 750
+
+Median lab Conc minus recomputed Conc, by width bin:
+                    off_reads  off_reads_pp  off_frags
+wbin                                                  
+[0, 150)                0.070         0.121      1.035
+[150, 300)              0.026         0.064      1.021
+[300, 600)              0.009         0.035      1.013
+[600, 1200)             0.005         0.034      1.023
+[1200, 1000000000)      0.004         0.051      1.041
+
+All sampled regions: median offsets {'off_reads': 0.01, 'off_reads_pp': 0.054, 'off_frags': 1.028}
+Pearson r(lab Conc, recomputed): {'reads': np.float64(0.9997), 'frags': np.float64(0.9996)}
+ctrl median offsets reads/frags: 0.01 1.028
+mut median offsets reads/frags: 0.008 1.03
+
+reads/fragments ratio by width bin (pooled libraries):
+wbin
+[0, 150)              1.938
+[150, 300)            1.980
+[300, 600)            1.999
+[600, 1200)           2.015
+[1200, 1000000000)    2.039
+Sun Dec 27 10:57:32 UTC 2026

@@ -1,0 +1,71 @@
+ [1] "{"                                                                                               
+ [2] "    zlib <- reticulate::import(\"zlib\", convert = FALSE)"                                       
+ [3] "    io <- reticulate::import(\"io\", convert = FALSE)"                                           
+ [4] "    tar <- reticulate::import(\"tarfile\", convert = FALSE)"                                     
+ [5] "    builtins <- reticulate::import_builtins(convert = FALSE)"                                    
+ [6] "    file <- builtins$open(path, \"rb\")"                                                         
+ [7] "    on.exit(file$close())"                                                                       
+ [8] "    raw <- zlib$decompressobj(31L)$decompress(file$read())"                                      
+ [9] "    stream <- io$BytesIO(raw)"                                                                   
+[10] "    archive <- tar$open(fileobj = stream, mode = \"r:\")"                                        
+[11] "    on.exit(archive$close(), add = TRUE)"                                                        
+[12] "    values <- list()"                                                                            
+[13] "    repeat {"                                                                                    
+[14] "        member <- archive$`next`()"                                                              
+[15] "        if (reticulate::py_is_null_xptr(member) || inherits(member, "                            
+[16] "            \"python.builtin.NoneType\")) "                                                      
+[17] "            break"                                                                               
+[18] "        if (!reticulate::py_to_r(member$isfile())) "                                             
+[19] "            next"                                                                                
+[20] "        name <- basename(reticulate::py_to_r(member$name))"                                      
+[21] "        stream$seek(member$offset_data)"                                                         
+[22] "        gzip <- zlib$decompressobj(31L)"                                                         
+[23] "        text <- reticulate::py_to_r(gzip$decompress(stream$read(member$size))$decode(\"utf-8\"))"
+[24] "        complete <- reticulate::py_to_r(gzip$eof)"                                               
+[25] "        print(list(name,complete,nchar(text))); if (!complete)"                                  
+[26] "            text <- sub(\"[^\\n]*$\", \"\", text)"                                               
+[27] "        values[[name]] <- list(text = text, complete = complete)"                                
+[28] "        print(list(name,complete,nchar(text))); if (!complete)"                                  
+[29] "            break"                                                                               
+[30] "    }"                                                                                           
+[31] "    values"                                                                                      
+[32] "}"                                                                                               
+[[1]]
+[1] "dipc-mouse-cerebellum-p007_cell0215.contacts_unisex.pairs.gz"
+
+[[2]]
+[1] TRUE
+
+[[3]]
+[1] 65280
+
+[[1]]
+[1] "dipc-mouse-cerebellum-p007_cell0215.contacts_unisex.pairs.gz"
+
+[[2]]
+[1] TRUE
+
+[[3]]
+[1] 65280
+
+[[1]]
+[1] "dipc-mouse-cerebellum-p385_cell0037.contacts_unisex.pairs.gz"
+
+[[2]]
+[1] TRUE
+
+[[3]]
+[1] 65280
+
+[[1]]
+[1] "dipc-mouse-cerebellum-p385_cell0037.contacts_unisex.pairs.gz"
+
+[[2]]
+[1] TRUE
+
+[[3]]
+[1] 65280
+
+Error in py_call_impl(callable, call_args$unnamed, call_args$named) : 
+  tarfile.ReadError: unexpected end of data
+Run `reticulate::py_last_error()` for details.

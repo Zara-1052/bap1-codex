@@ -1,0 +1,100 @@
+Mon Dec 28 22:51:24 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92h3_chromosome_identity.R
+ee7407359919cf0cca14deac6f7afbfa59a0e3800bfacae6c3b79c86d90c2ce7  92_provenance/section_92h3_chromosome_identity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+2026-12-28 22:51:24 H3K27me3ctrl1.bw 
+2026-12-28 22:51:50 H3K27me3ctrl2.bw 
+2026-12-28 22:52:13 H3K27me3ctrl3.bw 
+2026-12-28 22:52:36 H3K27me3ctrl4.bw 
+2026-12-28 22:52:58 H3K27me3mut1.bw 
+2026-12-28 22:53:21 H3K27me3mut2.bw 
+2026-12-28 22:53:44 H3K27me3mut3.bw 
+2026-12-28 22:54:07 H3K27me3mut4.bw 
+            plotted                         best    best_r
+             <char>                       <char>     <num>
+1:  H3K27me3mut4.bw  H3K27me3LateMut4|2025-04-01 0.9520600
+2: H3K27me3ctrl4.bw H3K27me3LateCtrl4|2025-04-01 0.9409722
+3:  H3K27me3mut2.bw  H3K27me3LateMut1|2024-01-03 0.9379207
+4:  H3K27me3mut1.bw  H3K27me3LateMut2|2024-07-25 0.9354339
+5: H3K27me3ctrl3.bw H3K27me3LateCtrl3|2025-04-01 0.9349669
+6: H3K27me3ctrl2.bw H3K27me3LateCtrl1|2024-01-03 0.9330078
+7:  H3K27me3mut3.bw  H3K27me3LateMut3|2025-04-01 0.9288940
+8: H3K27me3ctrl1.bw H3K27me3LateCtrl2|2024-07-25 0.9210899
+                         second  second_r
+                         <char>     <num>
+1:  H3K27me3LateMut3|2025-04-01 0.9369680
+2: H3K27me3LateCtrl3|2025-04-01 0.9273904
+3:  H3K27me3LateMut2|2024-07-25 0.9162475
+4:  H3K27me3LateMut3|2025-04-01 0.9124743
+5: H3K27me3LateCtrl2|2024-07-25 0.9326423
+6: H3K27me3LateCtrl2|2024-07-25 0.9257946
+7:  H3K27me3LateMut2|2024-07-25 0.9175916
+8: H3K27me3LateCtrl3|2025-04-01 0.8818005
+274312 of 453513 chr18 windows used
+              track        metric      best_library    best_r  best_date
+             <char>        <fctr>            <char>     <num>     <char>
+1: H3K27me3ctrl4.bw r_centred_log H3K27me3LateCtrl4 0.8393953 2025-04-01
+2:  H3K27me3mut4.bw r_centred_log  H3K27me3LateMut4 0.8305365 2025-04-01
+3: H3K27me3ctrl3.bw r_centred_log H3K27me3LateCtrl3 0.7959507 2025-04-01
+4:  H3K27me3mut2.bw r_centred_log  H3K27me3LateMut1 0.7943714 2024-01-03
+5: H3K27me3ctrl1.bw r_centred_log H3K27me3LateCtrl2 0.7785443 2024-07-25
+6: H3K27me3ctrl2.bw r_centred_log H3K27me3LateCtrl1 0.7672136 2024-01-03
+7:  H3K27me3mut3.bw r_centred_log  H3K27me3LateMut3 0.7495294 2025-04-01
+8:  H3K27me3mut1.bw r_centred_log  H3K27me3LateMut2 0.6829357 2024-07-25
+      second_library   second_r
+              <char>      <num>
+1:  H3K27me3LateMut4 0.07545426
+2: H3K27me3LateCtrl4 0.06561976
+3:  H3K27me3LateMut3 0.03774705
+4: H3K27me3LateCtrl2 0.05525479
+5:  H3K27me3LateMut1 0.07834099
+6:  H3K27me3LateMut1 0.02120566
+7: H3K27me3LateCtrl4 0.03538306
+8: H3K27me3LateCtrl2 0.04241464
+Saved the single-chromosome identity tests in 92_provenance/tables/identity 
+	Command being timed: "Rscript 92_provenance/section_92h3_chromosome_identity.R"
+	User time (seconds): 180.93
+	System time (seconds): 6.51
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:07.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 549964
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 355861
+	Voluntary context switches: 2341
+	Involuntary context switches: 458
+	Swaps: 0
+	File system inputs: 392
+	File system outputs: 9240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:54:31 UTC 2026

@@ -1,0 +1,112 @@
+Mon Dec 28 21:54:10 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 90_genotype/section_90l_cre_reads.R
+b91f763e044f55d8340b03d63c9fd7b7c4d750f7739cd532e368b39584df07b1  90_genotype/section_90l_cre_reads.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+           library  mate raw25 distinct25 raw22 distinct22  flowcell  lane
+            <char> <int> <int>      <int> <int>      <int>    <char> <int>
+1: RNAseqLateCtrl6     1    18         11    18         11 22N3YNLT3     7
+2: RNAseqLateCtrl6     2    22         17    22         17 22N3YNLT3     7
+3:  RNAseqLateMut4     2     1          1     2          2 22T7VGLT3     3
+                  spot  mate    ori orf_start orf_end
+                <char> <int> <char>     <int>   <int>
+1: SRR37101560.2527038     1      -         0      36
+2: SRR37101560.2527064     1      -         0      36
+3: SRR37101560.2711907     1      -       179     280
+4: SRR37101560.2724155     1      -       319     420
+5: SRR37101560.2815409     1      -       822     923
+Key: <library>
+            library   raw distinct reads spots distinct_frag
+             <char> <int>    <int> <int> <int>         <int>
+ 1: RNAseqLateCtrl1     0        0     0     0             0
+ 2: RNAseqLateCtrl2     0        0     0     0             0
+ 3: RNAseqLateCtrl3     0        0     0     0             0
+ 4: RNAseqLateCtrl4     0        0     0     0             0
+ 5: RNAseqLateCtrl5     0        0     0     0             0
+ 6: RNAseqLateCtrl6    40       28    40    22            17
+ 7: RNAseqLateCtrl7     0        0     0     0             0
+ 8:  RNAseqLateMut1     4        4     4     2             2
+ 9:  RNAseqLateMut2    10       10    10     6             6
+10:  RNAseqLateMut3     6        6     6     4             3
+11:  RNAseqLateMut4     1        1     2     2             2
+12:  RNAseqLateMut5     2        2     2     1             1
+13:  RNAseqLateMut6     8        6     8     6             4
+14:  RNAseqLateMut7    10        8    10     5             3
+    distinct_per_million ctrl6_relative
+                   <num>          <num>
+ 1:           0.00000000             NA
+ 2:           0.00000000             NA
+ 3:           0.00000000             NA
+ 4:           0.00000000             NA
+ 5:           0.00000000             NA
+ 6:           0.93166378       1.000000
+ 7:           0.00000000             NA
+ 8:           0.10716916       8.693394
+ 9:           0.24474838       3.806619
+10:           0.09027554      10.320224
+11:           0.10871136       8.570069
+12:           0.05539669      16.818040
+13:           0.18540299       5.025074
+14:           0.15699288       5.934433
+            library       side length mismatches_to_ctrl6
+             <char>     <char>  <int>               <int>
+ 1: RNAseqLateCtrl6   upstream     65                   0
+ 2: RNAseqLateCtrl6   upstream     64                   0
+ 3: RNAseqLateCtrl6   upstream     65                   0
+ 4: RNAseqLateCtrl6   upstream     64                   0
+ 5:  RNAseqLateMut2   upstream     44                   0
+ 6:  RNAseqLateMut2   upstream     39                   0
+ 7:  RNAseqLateMut2   upstream     65                   2
+ 8:  RNAseqLateMut2   upstream     41                   0
+ 9: RNAseqLateCtrl6 downstream      8                   0
+10: RNAseqLateCtrl6 downstream     51                   0
+11: RNAseqLateCtrl6 downstream     15                   0
+12: RNAseqLateCtrl6 downstream     56                   0
+13:  RNAseqLateMut4 downstream     63                   3
+14:  RNAseqLateMut6 downstream     51                   0
+Saved marker measurements and 6 shared records in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90l_cre_reads.R"
+	User time (seconds): 2.83
+	System time (seconds): 0.23
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 376372
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 100609
+	Voluntary context switches: 30
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:54:14 UTC 2026

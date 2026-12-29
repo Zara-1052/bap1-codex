@@ -1,0 +1,498 @@
+Sun Dec 27 17:03:45 UTC 2026
+Rscript verification/chromatin/replay_29md.R
+/data2/codex/research/investigations/polycomb/code/me1_variability.R 286d313c7191942a137ca5d6850c81b02ae66e89511656c5c34df70dcbefa352 
+          key age condition collection    sex rep             block
+1 SRR37101542 P63      ctrl 2024-08-12   male   1   2024-08-12 male
+2 SRR37101541 P63      ctrl 2024-08-12 female   2 2024-08-12 female
+3 SRR37101540 P78      ctrl 2024-10-25   male   3   2024-10-25 male
+4 SRR37101539 P78      ctrl 2024-10-25   male   4   2024-10-25 male
+5 SRR37101537 P63       mut 2024-08-12   male   1   2024-08-12 male
+6 SRR37101536 P63       mut 2024-08-12 female   2 2024-08-12 female
+7 SRR37101535 P78       mut 2024-10-25   male   3   2024-10-25 male
+8 SRR37101534 P78       mut 2024-10-25   male   4   2024-10-25 male
+                   
+                    ctrl mut
+  2024-08-12 female    1   1
+  2024-08-12 male      1   1
+  2024-10-25 male      2   2
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+coding_depth_main fit 17834 significant 5834 dispersion 0.004684187 
+coding_depth_group fit 17834 significant 185 dispersion 0.06881195 
+coding_depth_collection fit 17834 significant 3953 dispersion 0.01293449 
+coding_depth_interaction fit 17834 significant 266 dispersion 0.002724908 
+coding_depth_P63 fit 17814 significant 4562 dispersion 0.00370631 
+coding_depth_P78 fit 17303 significant 4823 dispersion 0.002192251 
+coding_depth_omit1 fit 17823 significant 4609 dispersion 0.004490265 
+coding_depth_omit2 fit 17810 significant 5346 dispersion 0.003904673 
+coding_depth_omit3 fit 17834 significant 5002 dispersion 0.004787081 
+coding_depth_omit4 fit 17831 significant 5434 dispersion 0.004723961 
+coding_depth_omit5 fit 17821 significant 4610 dispersion 0.004560207 
+coding_depth_omit6 fit 17810 significant 5352 dispersion 0.003898308 
+coding_depth_omit7 fit 17832 significant 4975 dispersion 0.005144658 
+coding_depth_omit8 fit 17830 significant 5281 dispersion 0.004948759 
+coding_TMM_main fit 17834 significant 5193 dispersion 0.006852085 
+coding_TMM_group fit 17834 significant 129 dispersion 0.07519523 
+coding_TMM_collection fit 17834 significant 3495 dispersion 0.01597505 
+coding_TMM_interaction fit 17834 significant 474 dispersion 0.003970029 
+coding_TMM_P63 fit 17814 significant 3228 dispersion 0.008312776 
+coding_TMM_P78 fit 17303 significant 4546 dispersion 0.002918967 
+coding_TMM_omit1 fit 17823 significant 4450 dispersion 0.004552989 
+coding_TMM_omit2 fit 17810 significant 5233 dispersion 0.004145326 
+coding_TMM_omit3 fit 17834 significant 4527 dispersion 0.005886641 
+coding_TMM_omit4 fit 17831 significant 4647 dispersion 0.0076038 
+coding_TMM_omit5 fit 17821 significant 4447 dispersion 0.004625445 
+coding_TMM_omit6 fit 17810 significant 4872 dispersion 0.005039666 
+coding_TMM_omit7 fit 17832 significant 4261 dispersion 0.007900827 
+coding_TMM_omit8 fit 17830 significant 4764 dispersion 0.007114978 
+Previous primary verified coding depth 17834 
+Previous primary verified coding TMM 17834 
+/data2/codex/research/investigations/polycomb/code/me1_variability.R 286d313c7191942a137ca5d6850c81b02ae66e89511656c5c34df70dcbefa352 
+          key age condition collection    sex rep             block
+1 SRR37101542 P63      ctrl 2024-08-12   male   1   2024-08-12 male
+2 SRR37101541 P63      ctrl 2024-08-12 female   2 2024-08-12 female
+3 SRR37101540 P78      ctrl 2024-10-25   male   3   2024-10-25 male
+4 SRR37101539 P78      ctrl 2024-10-25   male   4   2024-10-25 male
+5 SRR37101537 P63       mut 2024-08-12   male   1   2024-08-12 male
+6 SRR37101536 P63       mut 2024-08-12 female   2 2024-08-12 female
+7 SRR37101535 P78       mut 2024-10-25   male   3   2024-10-25 male
+8 SRR37101534 P78       mut 2024-10-25   male   4   2024-10-25 male
+                   
+                    ctrl mut
+  2024-08-12 female    1   1
+  2024-08-12 male      1   1
+  2024-10-25 male      2   2
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+ref_raw_depth_main fit 19295 significant 5623 dispersion 0.004540227 
+ref_raw_depth_group fit 19295 significant 129 dispersion 0.06891378 
+ref_raw_depth_collection fit 19295 significant 3761 dispersion 0.01275098 
+ref_raw_depth_interaction fit 19295 significant 254 dispersion 0.002636344 
+ref_raw_depth_P63 fit 19137 significant 4321 dispersion 0.003654104 
+ref_raw_depth_P78 fit 17673 significant 4571 dispersion 0.002154303 
+ref_raw_TMM_main fit 19295 significant 5001 dispersion 0.006880365 
+ref_raw_TMM_group fit 19295 significant 75 dispersion 0.08117863 
+ref_raw_TMM_collection fit 19295 significant 3226 dispersion 0.01744974 
+ref_raw_TMM_interaction fit 19295 significant 363 dispersion 0.003959023 
+ref_raw_TMM_P63 fit 19137 significant 2933 dispersion 0.008285358 
+ref_raw_TMM_P78 fit 17673 significant 4289 dispersion 0.002843827 
+Previous primary verified ref_raw depth 19295 
+/data2/codex/research/investigations/polycomb/code/me1_variability.R 286d313c7191942a137ca5d6850c81b02ae66e89511656c5c34df70dcbefa352 
+          key age condition collection    sex rep             block
+1 SRR37101542 P63      ctrl 2024-08-12   male   1   2024-08-12 male
+2 SRR37101541 P63      ctrl 2024-08-12 female   2 2024-08-12 female
+3 SRR37101540 P78      ctrl 2024-10-25   male   3   2024-10-25 male
+4 SRR37101539 P78      ctrl 2024-10-25   male   4   2024-10-25 male
+5 SRR37101537 P63       mut 2024-08-12   male   1   2024-08-12 male
+6 SRR37101536 P63       mut 2024-08-12 female   2 2024-08-12 female
+7 SRR37101535 P78       mut 2024-10-25   male   3   2024-10-25 male
+8 SRR37101534 P78       mut 2024-10-25   male   4   2024-10-25 male
+                   
+                    ctrl mut
+  2024-08-12 female    1   1
+  2024-08-12 male      1   1
+  2024-10-25 male      2   2
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+coding_depth_allocation1 fit 17834 significant 5834 dispersion 0.004684187 
+coding_depth_allocation2 fit 17834 significant 0 dispersion 0.03642619 
+coding_depth_allocation3 fit 17834 significant 0 dispersion 0.03171966 
+coding_depth_allocation4 fit 17834 significant 0 dispersion 0.04362681 
+coding_depth_allocation5 fit 17834 significant 0 dispersion 0.03465655 
+coding_depth_allocation6 fit 17834 significant 0 dispersion 0.04575484 
+coding_depth_allocation7 fit 17834 significant 0 dispersion 0.04498757 
+coding_depth_allocation8 fit 17834 significant 0 dispersion 0.03625367 
+coding_depth_allocation9 fit 17834 significant 0 dispersion 0.03432421 
+coding_depth_allocation10 fit 17834 significant 0 dispersion 0.0457077 
+coding_depth_allocation11 fit 17834 significant 0 dispersion 0.0450224 
+coding_depth_allocation12 fit 17834 significant 0 dispersion 0.03657333 
+coding_depth_allocation13 fit 17834 significant 0 dispersion 0.03657333 
+coding_depth_allocation14 fit 17834 significant 0 dispersion 0.0450224 
+coding_depth_allocation15 fit 17834 significant 0 dispersion 0.0457077 
+coding_depth_allocation16 fit 17834 significant 0 dispersion 0.0343242 
+coding_depth_allocation17 fit 17834 significant 0 dispersion 0.03625367 
+coding_depth_allocation18 fit 17834 significant 0 dispersion 0.04498757 
+coding_depth_allocation19 fit 17834 significant 0 dispersion 0.04575484 
+coding_depth_allocation20 fit 17834 significant 0 dispersion 0.03465655 
+coding_depth_allocation21 fit 17834 significant 0 dispersion 0.04362681 
+coding_depth_allocation22 fit 17834 significant 0 dispersion 0.03171966 
+coding_depth_allocation23 fit 17834 significant 0 dispersion 0.03642619 
+coding_depth_allocation24 fit 17834 significant 5834 dispersion 0.004684187 
+   assignment original true_mutants n_sig gain loss  dispersion
+1           1    FALSE            0  5834 1913 3921 0.004684187
+2           2    FALSE            1     0    0    0 0.036426190
+3           3    FALSE            1     0    0    0 0.031719660
+4           4    FALSE            2     0    0    0 0.043626805
+5           5    FALSE            1     0    0    0 0.034656546
+6           6    FALSE            2     0    0    0 0.045754838
+7           7    FALSE            2     0    0    0 0.044987566
+8           8    FALSE            3     0    0    0 0.036253674
+9           9    FALSE            1     0    0    0 0.034324205
+10         10    FALSE            2     0    0    0 0.045707702
+11         11    FALSE            2     0    0    0 0.045022400
+12         12    FALSE            3     0    0    0 0.036573329
+13         13    FALSE            1     0    0    0 0.036573329
+14         14    FALSE            2     0    0    0 0.045022400
+15         15    FALSE            2     0    0    0 0.045707705
+16         16    FALSE            3     0    0    0 0.034324204
+17         17    FALSE            1     0    0    0 0.036253674
+18         18    FALSE            2     0    0    0 0.044987566
+19         19    FALSE            2     0    0    0 0.045754839
+20         20    FALSE            3     0    0    0 0.034656546
+21         21    FALSE            2     0    0    0 0.043626805
+22         22    FALSE            3     0    0    0 0.031719660
+23         23    FALSE            3     0    0    0 0.036426191
+24         24     TRUE            4  5834 3921 1913 0.004684187
+/data2/codex/research/investigations/polycomb/code/me1_variability.R 286d313c7191942a137ca5d6850c81b02ae66e89511656c5c34df70dcbefa352 
+          key age condition collection    sex rep             block
+1 SRR37101542 P63      ctrl 2024-08-12   male   1   2024-08-12 male
+2 SRR37101541 P63      ctrl 2024-08-12 female   2 2024-08-12 female
+3 SRR37101540 P78      ctrl 2024-10-25   male   3   2024-10-25 male
+4 SRR37101539 P78      ctrl 2024-10-25   male   4   2024-10-25 male
+5 SRR37101537 P63       mut 2024-08-12   male   1   2024-08-12 male
+6 SRR37101536 P63       mut 2024-08-12 female   2 2024-08-12 female
+7 SRR37101535 P78       mut 2024-10-25   male   3   2024-10-25 male
+8 SRR37101534 P78       mut 2024-10-25   male   4   2024-10-25 male
+                   
+                    ctrl mut
+  2024-08-12 female    1   1
+  2024-08-12 male      1   1
+  2024-10-25 male      2   2
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2  grid_4.4.2      locfit_1.5-9.12 lattice_0.22-7 
+[5] statmod_1.5.0  
+coding_TMM_allocation1 fit 17834 significant 5193 dispersion 0.006852085 
+coding_TMM_allocation2 fit 17834 significant 0 dispersion 0.03756768 
+coding_TMM_allocation3 fit 17834 significant 0 dispersion 0.03102936 
+coding_TMM_allocation4 fit 17834 significant 0 dispersion 0.04370813 
+coding_TMM_allocation5 fit 17834 significant 0 dispersion 0.03623657 
+coding_TMM_allocation6 fit 17834 significant 0 dispersion 0.04701669 
+coding_TMM_allocation7 fit 17834 significant 0 dispersion 0.04534979 
+coding_TMM_allocation8 fit 17834 significant 0 dispersion 0.03802783 
+coding_TMM_allocation9 fit 17834 significant 0 dispersion 0.03607874 
+coding_TMM_allocation10 fit 17834 significant 0 dispersion 0.04696729 
+coding_TMM_allocation11 fit 17834 significant 0 dispersion 0.04577741 
+coding_TMM_allocation12 fit 17834 significant 0 dispersion 0.03856484 
+coding_TMM_allocation13 fit 17834 significant 0 dispersion 0.03856484 
+coding_TMM_allocation14 fit 17834 significant 0 dispersion 0.0457774 
+coding_TMM_allocation15 fit 17834 significant 0 dispersion 0.04696729 
+coding_TMM_allocation16 fit 17834 significant 0 dispersion 0.03607874 
+coding_TMM_allocation17 fit 17834 significant 0 dispersion 0.03802783 
+coding_TMM_allocation18 fit 17834 significant 0 dispersion 0.04534979 
+coding_TMM_allocation19 fit 17834 significant 0 dispersion 0.04701668 
+coding_TMM_allocation20 fit 17834 significant 0 dispersion 0.03623657 
+coding_TMM_allocation21 fit 17834 significant 0 dispersion 0.04370813 
+coding_TMM_allocation22 fit 17834 significant 0 dispersion 0.03102936 
+coding_TMM_allocation23 fit 17834 significant 0 dispersion 0.03756768 
+coding_TMM_allocation24 fit 17834 significant 5193 dispersion 0.006852085 
+   assignment original true_mutants n_sig gain loss  dispersion
+1           1    FALSE            0  5193 2581 2612 0.006852085
+2           2    FALSE            1     0    0    0 0.037567683
+3           3    FALSE            1     0    0    0 0.031029361
+4           4    FALSE            2     0    0    0 0.043708129
+5           5    FALSE            1     0    0    0 0.036236569
+6           6    FALSE            2     0    0    0 0.047016685
+7           7    FALSE            2     0    0    0 0.045349793
+8           8    FALSE            3     0    0    0 0.038027834
+9           9    FALSE            1     0    0    0 0.036078744
+10         10    FALSE            2     0    0    0 0.046967290
+11         11    FALSE            2     0    0    0 0.045777407
+12         12    FALSE            3     0    0    0 0.038564843
+13         13    FALSE            1     0    0    0 0.038564843
+14         14    FALSE            2     0    0    0 0.045777403
+15         15    FALSE            2     0    0    0 0.046967289
+16         16    FALSE            3     0    0    0 0.036078744
+17         17    FALSE            1     0    0    0 0.038027834
+18         18    FALSE            2     0    0    0 0.045349793
+19         19    FALSE            2     0    0    0 0.047016685
+20         20    FALSE            3     0    0    0 0.036236569
+21         21    FALSE            2     0    0    0 0.043708128
+22         22    FALSE            3     0    0    0 0.031029361
+23         23    FALSE            3     0    0    0 0.037567683
+24         24     TRUE            4  5193 2612 2581 0.006852085
+/data2/codex/research/investigations/polycomb/code/me1_independent.R f640f506e5645e643f5e957239c0bfcbe1c2953373638548f82cb2fac6a7f0e1 
+WARNING: ignoring environment value of R_HOME
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/joint_state/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] BiocParallel_1.40.0         DESeq2_1.46.0              
+ [3] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [5] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+ [7] GenomicRanges_1.58.0        GenomeInfoDb_1.42.0        
+ [9] IRanges_2.40.0              S4Vectors_0.44.0           
+[11] BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-3            gtable_0.3.6            jsonlite_2.0.0         
+ [4] dplyr_1.1.4             compiler_4.4.2          crayon_1.5.3           
+ [7] tidyselect_1.2.1        Rcpp_1.0.14             parallel_4.4.2         
+[10] scales_1.3.0            lattice_0.22-6          ggplot2_3.5.1          
+[13] R6_2.6.1                XVector_0.46.0          generics_0.1.3         
+[16] S4Arrays_1.6.0          tibble_3.2.1            DelayedArray_0.32.0    
+[19] munsell_0.5.1           GenomeInfoDbData_1.2.13 pillar_1.10.1          
+[22] rlang_1.1.5             SparseArray_1.6.0       cli_3.6.4              
+[25] magrittr_2.0.3          zlibbioc_1.52.0         locfit_1.5-9.12        
+[28] grid_4.4.2              lifecycle_1.0.4         vctrs_0.6.5            
+[31] glue_1.8.0              codetools_0.2-20        abind_1.4-5            
+[34] colorspace_2.1-1        httr_1.4.7              pkgconfig_2.0.3        
+[37] tools_4.4.2             UCSC.utils_1.2.0       
+               model adjustment     n tested   n_q undefined_p gain loss
+1 coding_depth_group   plain_bh 17936  17834 17834           0  331  233
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1              185  185       185    0.9985763 0.9983481 0.04317036  0.1091897
+               model  adjustment     n tested   n_q undefined_p gain loss
+1 coding_depth_group standard_bh 17936  17834 14030           0  362  267
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1              185  185       185    0.9985763 0.9983481 0.04317036  0.1091897
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+              model adjustment     n tested   n_q undefined_p gain loss
+1 coding_depth_main   plain_bh 17936  17834 17834           0 3432 1521
+  edge_depth_calls both both_same edge_pearson edge_rank    median dispersion
+1             5834 4950      4950    0.9829804 0.9817611 0.0692434 0.01844663
+              model  adjustment     n tested   n_q undefined_p gain loss
+1 coding_depth_main standard_bh 17936  17834 15413           0 3511 1574
+  edge_depth_calls both both_same edge_pearson edge_rank    median dispersion
+1             5834 5072      5072    0.9829804 0.9817611 0.0692434 0.01844663
+                model adjustment     n tested   n_q undefined_p gain loss
+1 coding_median_group   plain_bh 17936  17834 17834           0  181  188
+  edge_depth_calls both both_same edge_pearson edge_rank       median
+1              185  185       185    0.9980772 0.9977378 -0.008104854
+  dispersion
+1  0.1182389
+                model  adjustment     n tested   n_q undefined_p gain loss
+1 coding_median_group standard_bh 17936  17834 13339           0  204  217
+  edge_depth_calls both both_same edge_pearson edge_rank       median
+1              185  185       185    0.9980772 0.9977378 -0.008104854
+  dispersion
+1  0.1182389
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+               model adjustment     n tested   n_q undefined_p gain loss
+1 coding_median_main   plain_bh 17936  17834 17834           0 2863 1865
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1             5834 4592      4592    0.9835318  0.982303 0.01736592  0.0178617
+               model  adjustment     n tested   n_q undefined_p gain loss
+1 coding_median_main standard_bh 17936  17834 15068           0 2946 1937
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1             5834 4693      4693    0.9835318  0.982303 0.01736592  0.0178617
+/data2/codex/research/investigations/polycomb/code/me1_independent.R f640f506e5645e643f5e957239c0bfcbe1c2953373638548f82cb2fac6a7f0e1 
+WARNING: ignoring environment value of R_HOME
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/joint_state/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] BiocParallel_1.40.0         DESeq2_1.46.0              
+ [3] SummarizedExperiment_1.36.0 Biobase_2.66.0             
+ [5] MatrixGenerics_1.18.0       matrixStats_1.5.0          
+ [7] GenomicRanges_1.58.0        GenomeInfoDb_1.42.0        
+ [9] IRanges_2.40.0              S4Vectors_0.44.0           
+[11] BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-3            gtable_0.3.6            jsonlite_2.0.0         
+ [4] dplyr_1.1.4             compiler_4.4.2          crayon_1.5.3           
+ [7] tidyselect_1.2.1        Rcpp_1.0.14             parallel_4.4.2         
+[10] scales_1.3.0            lattice_0.22-6          ggplot2_3.5.1          
+[13] R6_2.6.1                XVector_0.46.0          generics_0.1.3         
+[16] S4Arrays_1.6.0          tibble_3.2.1            DelayedArray_0.32.0    
+[19] munsell_0.5.1           GenomeInfoDbData_1.2.13 pillar_1.10.1          
+[22] rlang_1.1.5             SparseArray_1.6.0       cli_3.6.4              
+[25] magrittr_2.0.3          zlibbioc_1.52.0         locfit_1.5-9.12        
+[28] grid_4.4.2              lifecycle_1.0.4         vctrs_0.6.5            
+[31] glue_1.8.0              codetools_0.2-20        abind_1.4-5            
+[34] colorspace_2.1-1        httr_1.4.7              pkgconfig_2.0.3        
+[37] tools_4.4.2             UCSC.utils_1.2.0       
+                model adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_depth_group   plain_bh 19633  19295 19295           0  306  220
+  edge_depth_calls both both_same edge_pearson edge_rank    median dispersion
+1              129  129       129    0.9979902 0.9980073 0.0356147  0.1235232
+                model  adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_depth_group standard_bh 19633  19295 12935           0  348  264
+  edge_depth_calls both both_same edge_pearson edge_rank    median dispersion
+1              129  129       129    0.9979902 0.9980073 0.0356147  0.1235232
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+               model adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_depth_main   plain_bh 19633  19295 19295           0 3247 1422
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1             5623 4666      4666    0.9690358 0.9719535 0.06232277 0.02426468
+               model  adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_depth_main standard_bh 19633  19295 15180           0 3379 1508
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1             5623 4870      4870    0.9690358 0.9719535 0.06232277 0.02426468
+                 model adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_median_group   plain_bh 19633  19295 19295           0  142  152
+  edge_depth_calls both both_same edge_pearson edge_rank       median
+1              129  129       129    0.9968377 0.9966987 -0.002622465
+  dispersion
+1  0.1331396
+                 model  adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_median_group standard_bh 19633  19295 14058           0  164  173
+  edge_depth_calls both both_same edge_pearson edge_rank       median
+1              129  129       129    0.9968377 0.9966987 -0.002622465
+  dispersion
+1  0.1331396
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+                model adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_median_main   plain_bh 19633  19295 19295           0 2825 1657
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1             5623 4427      4427    0.9689767 0.9722077 0.02396804 0.02358196
+                model  adjustment     n tested   n_q undefined_p gain loss
+1 ref_raw_median_main standard_bh 19633  19295 15180           0 2947 1749
+  edge_depth_calls both both_same edge_pearson edge_rank     median dispersion
+1             5623 4587      4587    0.9689767 0.9722077 0.02396804 0.02358196
+Captured all unrounded edgeR and DESeq2 model outputs.
+Sun Dec 27 17:08:18 UTC 2026
+status=0

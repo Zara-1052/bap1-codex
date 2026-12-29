@@ -1,0 +1,41 @@
+Tue Dec 29 02:39:32 UTC 2026
+ Rscript 97_rna_discussion/section_97r04_cac_prediction.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+[1] "CAC_delta"
+       group   used signal_ok complete_predictors      N
+      <char> <lgcl>    <lgcl>              <lgcl>  <int>
+1:        up   TRUE      TRUE                TRUE   7487
+2:      down   TRUE      TRUE                TRUE   1157
+3:        up  FALSE      TRUE               FALSE     31
+4:      down  FALSE      TRUE               FALSE     37
+5: invariant   TRUE      TRUE                TRUE 187997
+6: invariant  FALSE      TRUE               FALSE   2048
+7: invariant  FALSE     FALSE                TRUE      1
+        population   model      n predictors squared_error    total        R2
+old          clean     old 196641          9      24661.48 29787.68 0.1720915
+new          clean     new 196641         22      21419.15 29787.68 0.2809393
+new_CAC      clean new_CAC 196641         23      14264.41 29787.68 0.5211304
+new_CH       clean  new_CH 196641         26      12290.75 29787.68 0.5873883
+             rmse
+old     0.3541380
+new     0.3300381
+new_CAC 0.2693332
+new_CH  0.2500069
+             population   model      n predictors squared_error    total
+old     below_threshold     old 187997          9      4036.217 4261.925
+new     below_threshold     new 187997         22      3844.112 4261.925
+new_CAC below_threshold new_CAC 187997         23      3427.654 4261.925
+new_CH  below_threshold  new_CH 187997         26      3292.441 4261.925
+                R2      rmse
+old     0.05295905 0.1465250
+new     0.09803386 0.1429956
+new_CAC 0.19574972 0.1350278
+new_CH  0.22747558 0.1323377
+                     population      n    base_R2    CAC_R2   increase    ratio
+clean                     clean 196641 0.28093930 0.5211304 0.24019114 1.854957
+below_threshold below_threshold 187997 0.09803386 0.1957497 0.09771586 1.996756
+                relative_mse_gain
+clean                   0.3340346
+below_threshold         0.1083365
+Saved cross-chromosome predictions and denominators under 97_rna_discussion/tables 
+Tue Dec 29 02:39:49 UTC 2026

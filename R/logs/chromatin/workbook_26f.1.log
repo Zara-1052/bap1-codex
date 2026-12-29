@@ -1,0 +1,92 @@
+Mon Dec 28 23:34:40 UTC 2026
+BAP1_PEAK_START=workbook  Rscript 26_background/section_26f_pure_background.R
+Key: <library>
+               library       date genotype        s_D       s_U    b_pure
+                <char>     <char>   <char>      <num>     <num>     <num>
+ 1: H2AK119ubLateCtrl1 2023-09-27     ctrl 0.07720060 0.5168755 0.7399048
+ 2: H2AK119ubLateCtrl2 2024-01-03     ctrl 0.09751248 0.5153625 0.7377389
+ 3: H2AK119ubLateCtrl3 2024-07-25     ctrl 0.09231716 0.4841943 0.6931217
+ 4: H2AK119ubLateCtrl4 2024-07-25     ctrl 0.10107846 0.4552757 0.6517249
+ 5: H2AK119ubLateCtrl5 2025-05-14     ctrl 0.08384910 0.4889844 0.6999787
+ 6: H2AK119ubLateCtrl6 2025-05-14     ctrl 0.09373863 0.4699139 0.6726794
+ 7:  H2AK119ubLateMut1 2023-09-27      mut 0.07192594 0.4696850 0.6723517
+ 8:  H2AK119ubLateMut2 2024-01-03      mut 0.08226449 0.4475159 0.6406168
+ 9:  H2AK119ubLateMut3 2024-07-25      mut 0.08844756 0.4150780 0.5941821
+10:  H2AK119ubLateMut4 2024-07-25      mut 0.08438315 0.4170142 0.5969538
+11:  H2AK119ubLateMut5 2025-05-14      mut 0.07869096 0.4359557 0.6240685
+12:  H2AK119ubLateMut6 2025-05-14      mut 0.08116614 0.4343366 0.6217507
+13:  H3K27me3LateCtrl1 2024-01-03     ctrl 0.33365248 0.3728705 0.5337623
+14:  H3K27me3LateCtrl2 2024-07-25     ctrl 0.39813398 0.3069811 0.4394419
+15:  H3K27me3LateCtrl3 2025-04-01     ctrl 0.32658743 0.3689228 0.5281112
+16:  H3K27me3LateCtrl4 2025-04-01     ctrl 0.29878689 0.3928711 0.5623931
+17:   H3K27me3LateMut1 2024-01-03      mut 0.28001430 0.3833620 0.5487808
+18:   H3K27me3LateMut2 2024-07-25      mut 0.32467223 0.3435480 0.4917873
+19:   H3K27me3LateMut3 2025-04-01      mut 0.30760883 0.3496538 0.5005277
+20:   H3K27me3LateMut4 2025-04-01      mut 0.24002111 0.4192385 0.6001379
+               library       date genotype        s_D       s_U    b_pure
+            X          Y
+        <num>      <num>
+ 1: 0.1053677 0.07360673
+ 2: 0.1452189 0.10144565
+ 3: 0.1466689 0.10245856
+ 4: 0.1780234 0.12436190
+ 5: 0.1274836 0.08905623
+ 6: 0.1554880 0.10861928
+ 7: 0.1091441 0.07624481
+ 8: 0.1398323 0.09768266
+ 9: 0.1690941 0.11812414
+10: 0.1583583 0.11062440
+11: 0.1365097 0.09536162
+12: 0.1428813 0.09981267
+13: 0.8508289 0.59436383
+14: 1.2529407 0.87526719
+15: 0.8412535 0.58767476
+16: 0.7165289 0.50054584
+17: 0.6864249 0.47951612
+18: 0.9010639 0.62945650
+19: 0.8357600 0.58383717
+20: 0.5285243 0.36921142
+            X          Y
+                         pooling   cond        s_D       s_U          Y
+                          <char> <char>      <num>     <num>      <num>
+1:                 summed_counts   ctrl 0.08966821 0.4919429 0.09659910
+2:                 summed_counts    mut 0.08173590 0.4346899 0.10062222
+3:                   mean_shares   ctrl 0.09094940 0.4884344 0.09934614
+4:                   mean_shares    mut 0.08114637 0.4365976 0.09910500
+5: date_geomean_shares_then_mean   ctrl 0.08999192 0.4952762 0.09619873
+6: date_geomean_shares_then_mean    mut 0.08012521 0.4420978 0.09587611
+7:           mean_library_metric   ctrl         NA        NA 0.09992472
+8:           mean_library_metric    mut         NA        NA 0.09964172
+           b         X
+       <num>     <num>
+1: 0.7042138 0.1382811
+2: 0.6222564 0.1440402
+3: 0.6991914 0.1422135
+4: 0.6249873 0.1418683
+5: 0.7089854 0.1377080
+6: 0.6328608 0.1372462
+7: 0.6991914 0.1430417
+8: 0.6249873 0.1426366
+[1] -0.003506057
+In the equal-fraction IgG sweep, quiet change never exceeds domain change FALSE 
+    assay     n          mean         sd         se
+   <char> <int>         <num>      <num>      <num>
+1:     ub     4 -0.0007311247 0.04496054 0.02248027
+    assay     n      mean        sd         se
+   <char> <int>     <num>     <num>      <num>
+1:    me3     3 -0.334268 0.1308304 0.07553499
+        scheme    minimum    maximum
+        <char>      <num>      <num>
+1: mean_shares -0.2669681 -0.1216194
+          scheme    minimum     maximum
+          <char>      <num>       <num>
+1: summed_counts -0.2317483 -0.09319507
+    assay    minimum   maximum maximum_within_0.6
+   <char>      <num>     <num>              <num>
+1:     ub -0.3400787 0.3331416          0.1727462
+    assay     minimum    maximum maximum_within_0.6
+   <char>       <num>      <num>              <num>
+1:    me3 -0.07170532 0.05357167         0.03768186
+Saved conditional background estimates and sensitivity grids in 23_peak_coordinates/tables/26_background/pure 
+Mon Dec 28 23:34:42 UTC 2026
+status=0

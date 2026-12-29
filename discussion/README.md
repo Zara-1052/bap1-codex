@@ -5,6 +5,8 @@
 
 ## Where we left off
 
+[Launch the BAP1 R translation](r-translation/README.md) · Full folder transfer, dedicated CLI, Remote Control, private Slack reports and return instructions. Launch materials prepared locally. Execution belongs to the separate EC2 session.
+
 Keep the current question, any change in interpretation and the next
 figure to inspect here. Read this section when switching assistants.
 

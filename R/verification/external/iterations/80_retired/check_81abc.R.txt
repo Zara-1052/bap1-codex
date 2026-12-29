@@ -1,0 +1,29 @@
+# Rscript verification/external/check_81abc.R
+# Exact values and matching missingness for every single-precision
+# field, count and two-arm membership. Check the chromosome version
+# and the row-sorted zone version, independently of the new export.
+source("81_joint_sites/band_profiles.R")
+source("verification/core/compare.R")
+source("shared/geo_records.R")
+old <- "../investigations/discordance/results"
+profile <- file.path(Sys.getenv("BAP1_WORK","/data2/codex/work"),"retained/discordance/profile")
+ref <- read_tsv(file.path(old,"profile_files.tsv"))
+jobs <- c(autosomes,names(discord_zones))
+data.table::setDTthreads(1L)
+one <- function(key) {
+  path <- file.path(profile,paste0(key,".parquet"))
+  if (key %in% autosomes) {
+    i <- match(key,ref$chrom)
+    stopifnot(file.size(path)==ref$bytes[i],file_sha(path)==ref$sha256[i])
+    candidate <- read_joint_chromosome(key)
+  } else candidate <- readRDS(file.path(joint_root,"zones",paste0(key,".rds")))
+  target <- read_parquet(path)
+  checks <- compare_tables(candidate,target,key)
+  cat(key,nrow(target),"rows and",ncol(target),"fields,",sum(checks$failed),"disagreements\n")
+  checks
+}
+workers <- as.integer(Sys.getenv("BAP1_WORKERS","2"))
+parts <- parallel::mclapply(jobs,one,mc.cores=workers,mc.preschedule=FALSE)
+bad <- which(!vapply(parts,is.data.frame,TRUE))
+if (length(bad)) stop(jobs[bad[1]]," ",parts[[bad[1]]])
+save_comparison(do.call(rbind,parts),"verification/external/81abc.tsv")

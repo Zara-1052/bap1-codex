@@ -1,0 +1,76 @@
+Tue Dec 29 04:54:53 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 31_panels/historical/section_31o3_domain_replay.R
+a916178b8eeea130a5808bb2d61829a0ff9bb34b1ddce9afb4b6b02f70c3a9ad  31_panels/historical/section_31o3_domain_replay.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom    start      end
+   <char>    <int>    <int>
+1:  chr10 70097120 70193200
+    chrom    start      end
+   <char>    <int>    <int>
+1:  chr10 70092000 70172998
+120 RNA increases overlap a domain increase across 142 hits
+   version  input        target eligible   hit multiple
+    <char> <char>        <char>    <int> <int>    <int>
+1: earlier DEG_up        TAD_up      729   120       19
+2:   whole DEG_up        TAD_up      729   166       24
+3: earlier DEG_up      TAD_down      729    12        0
+4:   whole DEG_up      TAD_down      729    14        0
+5: earlier DEG_up TAD_invariant      729   320       54
+6:   whole DEG_up TAD_invariant      729   389       63
+Key: <group, QuerySet, TargetSet>
+                   group QuerySet     TargetSet domain observed_earlier
+                  <char>   <char>        <char> <lgcl>            <int>
+1: Fig1_DEG_in_structure   DEG_up TAD_invariant   TRUE              320
+   observed_whole log2OR_earlier log2OR_whole padj_earlier padj_whole
+            <int>          <num>        <num>        <num>      <num>
+1:            389     0.04167547   -0.0225076     0.819827  0.9656513
+   direction_change decision_change
+             <lgcl>          <lgcl>
+1:             TRUE           FALSE
+53 contrasts, 15 tested against domains, saved in 31_panels/historical/reconstructed 
+	Command being timed: "Rscript 31_panels/historical/section_31o3_domain_replay.R"
+	User time (seconds): 27.56
+	System time (seconds): 0.41
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 479020
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 12
+	Minor (reclaiming a frame) page faults: 204165
+	Voluntary context switches: 55
+	Involuntary context switches: 60
+	Swaps: 0
+	File system inputs: 2952
+	File system outputs: 4208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 04:55:21 UTC 2026

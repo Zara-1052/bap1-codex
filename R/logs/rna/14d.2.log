@@ -1,0 +1,90 @@
+Sat Dec 26 10:36:00 UTC 2026
+Rscript 14_perturbations/section_14d_library_scores.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+            expression_class
+length_class   0   1   2   3   4   5   6   7   8   9
+           0 476 352 276 186  90  61  39  17  18  12
+           1 239 251 253 201 214 133 100  75  43  18
+           2 161 189 209 202 231 176 141  94  67  57
+           3 145 147 166 211 203 192 200 128  75  60
+           4 115 132 153 183 165 215 190 183 122  69
+           5 107 103 117 144 162 212 213 190 156 123
+           6  94 112 101 122 131 164 189 229 235 150
+           7  68  83  70 100 112 147 169 266 289 223
+           8  55  73  84 103 101 111 153 186 285 376
+           9  67  85  98  75 118 116 133 159 237 439
+  stage                gid        symbol chrom     start       end length
+1 adult ENSMUSG00000057715 A830018L16Rik  chr1  11414104  11975901 561797
+2 adult ENSMUSG00000026109        Tmeff2  chr1  50900646  51187270 286624
+3 adult ENSMUSG00000026312          Cdh7  chr1 109982430 110140157 157727
+4 adult ENSMUSG00000026463        Atp2b4  chr1 133699456 133801041 101585
+5 adult ENSMUSG00000026452          Syt2  chr1 134646676 134762593 115917
+6 adult ENSMUSG00000035131        Brinp3  chr1 146494759 146902472 407713
+    block   baseline       bap1         se             q        biotype
+1  chr1:2   31.21929  0.5393704 0.21636939  1.078713e-01 protein_coding
+2 chr1:10  369.15094 -0.7758913 0.09811761  2.857491e-13 protein_coding
+3 chr1:22  751.28251 -1.1687166 0.09283367  1.780756e-33 protein_coding
+4 chr1:26  630.79348 -2.6457353 0.11006739 1.208037e-123 protein_coding
+5 chr1:26 1915.66611  0.4877639 0.07020777  2.799531e-10 protein_coding
+6 chr1:29  226.61935 -0.8915086 0.11244689  2.461008e-13 protein_coding
+  length_class expression_class
+1            9                2
+2            9                8
+3            9                9
+4            8                9
+5            8                9
+6            9                7
+  length_class expression_class n_selected n_background
+1            8                2          1           83
+2            8                5          1          110
+3            8                6          1          152
+4            8                7          1          185
+5            8                8          4          281
+6            8                9          3          373
+ RNAseqLateMut1  RNAseqLateMut2  RNAseqLateMut3  RNAseqLateMut4  RNAseqLateMut5 
+    -0.52360657     -0.46210820     -0.50592471     -0.46578214     -0.48101319 
+ RNAseqLateMut6  RNAseqLateMut7 RNAseqLateCtrl1 RNAseqLateCtrl2 RNAseqLateCtrl3 
+    -0.39568955     -0.50874209     -0.05801712     -0.12592115     -0.12706861 
+RNAseqLateCtrl4 RNAseqLateCtrl5 RNAseqLateCtrl6 RNAseqLateCtrl7 
+    -0.02445613     -0.02992100     -0.08870027     -0.04359212 
+  mut_minus_ctrl     ci_low    ci_high       pvalue residual_df control_mean
+1     -0.4064557 -0.4670351 -0.3458764 3.253539e-06           6  -0.07109663
+  mutant_mean
+1  -0.4775524
+  stage     panel direction            measure n_genes mut_minus_ctrl
+1 adult brd4_loss      loss matched_background      91     -0.4064557
+2   p12 brd4_loss      loss matched_background      90     -0.3363613
+      ci_low    ci_high       pvalue residual_df control_mean mutant_mean
+1 -0.4670351 -0.3458764 3.253539e-06           6  -0.07109663  -0.4775524
+2 -0.3824690 -0.2902536 1.986676e-06           6  -0.01237408  -0.3390561
+signature_library_models_verified.tsv 108 rows
+signature_library_scores_verified.tsv 864 rows
+signature_library_background_verified.tsv 1640 rows
+  stage     panel direction            measure n_genes mut_minus_ctrl
+1 adult brd4_loss      loss matched_background      92     -0.4002129
+2   p12 brd4_loss      loss matched_background      91     -0.3272170
+      ci_low    ci_high       pvalue residual_df control_mean mutant_mean
+1 -0.4594658 -0.3409600 3.128441e-06           6  -0.07160639  -0.4718193
+2 -0.3761881 -0.2782458 3.333574e-06           6  -0.01268839  -0.3300861
+signature_library_models_parent_id.tsv 108 rows
+signature_library_scores_parent_id.tsv 864 rows
+signature_library_background_parent_id.tsv 1640 rows
+  stage     panel direction            measure n_genes mut_minus_ctrl
+1 adult brd4_loss      loss matched_background      90     -0.3934338
+2   p12 brd4_loss      loss matched_background      89     -0.3217322
+      ci_low    ci_high       pvalue residual_df control_mean mutant_mean
+1 -0.4542694 -0.3325981 4.039356e-06           6  -0.07411934  -0.4675531
+2 -0.3737271 -0.2697373 5.235141e-06           6  -0.01490467  -0.3249926
+signature_library_models_strict.tsv 108 rows
+signature_library_scores_strict.tsv 864 rows
+signature_library_background_strict.tsv 1639 rows
+  stage     panel direction            measure n_genes mut_minus_ctrl
+1 adult brd4_loss      loss matched_background      92     -0.3961889
+2   p12 brd4_loss      loss matched_background      91     -0.3348105
+      ci_low    ci_high       pvalue residual_df control_mean mutant_mean
+1 -0.4582978 -0.3340799 4.378873e-06           6  -0.07766064  -0.4738495
+2 -0.3848869 -0.2847340 3.321383e-06           6  -0.01328760  -0.3340730
+signature_library_models.tsv 108 rows
+signature_library_scores.tsv 864 rows
+signature_library_background.tsv 1642 rows
+Sat Dec 26 10:36:09 UTC 2026

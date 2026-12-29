@@ -1,0 +1,46 @@
+Sun Dec 27 10:59:24 UTC 2026
+Rscript verification/chromatin/check_29e56.R
+      scope     test          reason_replayed comparisons
+     <char>   <char>                   <char>       <int>
+1:      all forecast       perfect separation           2
+2:  holdout   branch       perfect separation           1
+3:  holdout forecast       perfect separation          19
+4:  holdout forecast failed covariate balance           1
+5: training forecast       perfect separation           2
+    scope    score landmark      value      lower rounded_lower       upper
+   <char>   <char>   <char>      <num>      <num>         <num>       <num>
+1:    all k27me1_d  ub_3009 -0.8365558 -0.8365559    -0.8365558 -0.01921011
+   rounded_upper selected_source selected_double
+           <num>          <lgcl>          <lgcl>
+1:   -0.01921011            TRUE           FALSE
+   affected     maximum n_sign interval_change
+      <int>       <num>  <int>           <int>
+1:       30 0.001548071      0               0
+29e_extra_training_distal 150 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_holdout_distal 125 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_all_distal 150 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_training_promoter 145 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_holdout_promoter 65 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_all_promoter 150 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_training_aclost 150 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_holdout_aclost 110 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_all_aclost 150 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_training_external 150 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_holdout_external 120 rows, 4 fields, maximum error 2.220446e-16 beyond 0 threshold changes 0 
+29e_extra_all_external 150 rows, 4 fields, maximum error 1.665335e-16 beyond 0 threshold changes 0 
+       scope subgroup     n estimated unsupported  largest_smd
+      <char>   <char> <int>     <int>       <int>        <num>
+ 1: training   distal  2582        30           0 2.408664e-14
+ 2:  holdout   distal   570        25           5 3.721676e-14
+ 3:      all   distal  3152        30           0 1.287338e-14
+ 4: training promoter  1253        29           1 7.042283e-14
+ 5:  holdout promoter   256        13          17 9.214851e-15
+ 6:      all promoter  1509        30           0 9.768575e-14
+ 7: training   aclost  2404        30           0 1.757830e-13
+ 8:  holdout   aclost   520        22           8 5.374173e-14
+ 9:      all   aclost  2924        30           0 3.345761e-14
+10: training external  3378        30           0 9.452886e-14
+11:  holdout external   746        24           6 7.898467e-15
+12:      all external  4124        30           0 6.289234e-14
+Sun Dec 27 10:59:31 UTC 2026
+status=0

@@ -1,0 +1,109 @@
+Mon Dec 28 23:40:15 UTC 2026
+BAP1_PEAK_START=workbook  Rscript 24_normalization/section_24nx_consequences.R
+        mark       unit                    method          cls effect_before
+      <char>     <char>                    <char>       <char>         <num>
+1: H2AK119ub 2024-07-25 M8_bound_territory_q0.005       far100   0.005500913
+2:  H3K27me3 2024-01-03            M2a_lab_tracks     me3_only   0.125918095
+3:  H3K27me3 2024-01-03            M2a_lab_tracks      ov_down   0.154802955
+4:  H3K27me3 2024-01-03            M2a_lab_tracks ov_invariant   0.198800709
+5:  H3K27me3 2024-07-25            M2a_lab_tracks          hox  -0.063226939
+6:  H3K27me3 2024-07-25            M2a_lab_tracks     me3_only  -0.135474536
+7:  H3K27me3 2024-07-25            M2a_lab_tracks      ov_down  -0.042964440
+   effect_after
+          <num>
+1: -0.002605176
+2: -0.094050267
+3: -0.065165407
+4: -0.021167653
+5:  0.156741380
+6:  0.084493783
+7:  0.177003879
+      version   class background methods      lowest    highest n_negative
+       <char>  <char>     <lgcl>   <int>       <num>      <num>      <int>
+1: historical  active       TRUE      22  0.05381029 0.98295710          0
+2: historical ov_down       TRUE      22 -0.78755141 0.14159540         16
+3: historical     hox       TRUE      22 -0.89826262 0.03088419         21
+4:      exact  active       TRUE      22  0.05381032 0.98363904          0
+5:      exact ov_down       TRUE      22 -0.78755138 0.14227733         16
+6:      exact     hox       TRUE      22 -0.89826259 0.03156612         21
+   n_positive reversal_offset
+        <int>           <num>
+1:         22      -0.3295832
+2:          6       0.5117785
+3:          1       0.6224897
+4:         22      -0.3295832
+5:          6       0.5117785
+6:          1       0.6224897
+         mark                   method        design n_tested_before calls
+       <char>                   <char>        <char>           <int> <int>
+ 1: H2AK119ub          M4a_tmm_bins10k unit_genotype           40768     2
+ 2: H2AK119ub M4b_tmm_bins10k_peakfree      genotype           40768     1
+ 3: H2AK119ub M4b_tmm_bins10k_peakfree unit_genotype           40768     1
+ 4: H2AK119ub  M5_median_ratio_bins10k unit_genotype           40768     1
+ 5: H2AK119ub      M8_bound_IgG1_q0.01      genotype           40768     4
+ 6: H2AK119ub      M8_bound_IgG1_q0.01 unit_genotype           40768    20
+ 7: H2AK119ub    M9a_invariant_heldout      genotype           40768    17
+ 8: H2AK119ub    M9a_invariant_heldout unit_genotype           40768    22
+ 9:   H3K27ac          M4a_tmm_bins10k      genotype           25110     2
+10:   H3K27ac          M4a_tmm_bins10k unit_genotype           25110     8
+11:   H3K27ac M4b_tmm_bins10k_peakfree unit_genotype           25110     2
+12:   H3K27ac  M5_median_ratio_bins10k      genotype           25110     1
+13:   H3K27ac  M5_median_ratio_bins10k unit_genotype           25110     1
+14:   H3K27ac      M8_bound_IgG1_q0.01 unit_genotype           25110     5
+15:   H3K27ac    M9a_invariant_heldout      genotype           25110     4
+16:   H3K27ac    M9a_invariant_heldout unit_genotype           25110     2
+17:  H3K27me3           M2a_lab_tracks      genotype           18171   493
+18:  H3K27me3           M2a_lab_tracks unit_genotype           18171   486
+19:  H3K27me3          M4a_tmm_bins10k      genotype           18171     6
+20:  H3K27me3          M4a_tmm_bins10k unit_genotype           18171     1
+21:  H3K27me3      M8_bound_IgG1_q0.01      genotype           18171    51
+22:  H3K27me3      M8_bound_IgG1_q0.01 unit_genotype           18171    50
+23:  H3K27me3    M9a_invariant_heldout      genotype           18171     7
+24:  H3K27me3    M9a_invariant_heldout unit_genotype           18171     1
+         mark                   method        design n_tested_before calls
+    signs up_before up_after down_before down_after
+    <int>     <int>    <int>       <int>      <int>
+ 1:     0     24737    24737        3524       3522
+ 2:     0     24523    24522         438        438
+ 3:     0     28598    28597        1636       1636
+ 4:     0     24373    24374        3652       3652
+ 5:     3     31011    31015         104        104
+ 6:     3     33767    33785         339        339
+ 7:     5     17093    17102        4695       4687
+ 8:     7     19785    19796        7800       7789
+ 9:     0       763      763        5137       5135
+10:     0      2847     2844        9209       9204
+11:     2      1712     1711        7699       7698
+12:     0       569      569        3856       3855
+13:     0      2559     2559        7629       7628
+14:     6       504      506        4428       4431
+15:     5      4898     4895        7720       7721
+16:     1      6635     6633        8907       8907
+17:   209      2772     2888        1468       1727
+18:   174      4655     4691        4009       3795
+19:     0      1457     1456        3094       3089
+20:     0      1946     1946        5098       5097
+21:    47       564      561         667        619
+22:    51       584      583         683        634
+23:     0      2223     2223        2891       2886
+24:     3      3422     3422        5655       5654
+    signs up_before up_after down_before down_after
+   system      mark      suffix   bin       unit    S_before all_pass_before
+   <char>    <char>      <char> <int>     <char>       <num>          <lgcl>
+1:  adult H2AK119ub              5000 2024-07-25  0.07730229            TRUE
+2:  adult H2AK119ub _ds1p45M_s1  5000 2023-09-27 -0.18274019            TRUE
+3:  adult H2AK119ub             10000 2025-05-14  0.16551828            TRUE
+4:  adult H2AK119ub _ds1p45M_s1  5000 2025-05-14  0.37922229            TRUE
+5:  adult H2AK119ub             10000 2023-09-27  0.06837938            TRUE
+6:  adult H2AK119ub _ds1p45M_s1 10000 2024-07-25  0.42336835            TRUE
+       S_exact all_pass_exact difference changed_sign
+         <num>         <lgcl>      <num>       <lgcl>
+1:  0.35381254           TRUE  0.2765102        FALSE
+2: -0.44864103           TRUE -0.2659008        FALSE
+3:  0.31229252           TRUE  0.1467742        FALSE
+4:  0.23368888           TRUE -0.1455334        FALSE
+5: -0.04408701           TRUE -0.1124664         TRUE
+6:  0.31968760           TRUE -0.1036807        FALSE
+Saved side-by-side effects and direction changes in 23_peak_coordinates/tables/24_normalization/exact 
+Mon Dec 28 23:40:16 UTC 2026
+status=0

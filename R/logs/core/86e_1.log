@@ -1,0 +1,69 @@
+Sun Dec 27 16:14:33 UTC 2026
+Rscript 86_chemical_balance/section_86e_same_gene_bodies.R
+32b9b8371fbf208df389b8c6b6a4b515e101802e85ece1ec2a8a2890299e8aae  86_chemical_balance/section_86e_same_gene_bodies.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            sample_id stage batch    sex condition offset em_sample donors
+1    evoC-Bap1-ctrl-F adult     1 female   control      8   ctrl_F1      3
+2 evoC-Bap1-ctrl-F-B2 adult     2 female   control      9   ctrl_F2      3
+3    evoC-Bap1-ctrl-M adult     1   male   control     10   ctrl_M1      3
+4 evoC-Bap1-ctrl-M-B2 adult     2   male   control     11   ctrl_M2      3
+5     evoC-Bap1-mut-F adult     1 female    mutant     12    mut_F1      3
+6  evoC-Bap1-mut-F-B2 adult     2 female    mutant     13    mut_F2      3
+7     evoC-Bap1-mut-M adult     1   male    mutant     14    mut_M1      3
+8  evoC-Bap1-mut-M-B2 adult     2   male    mutant     15    mut_M2      3
+               gene_id em_sample offset CA_meth_reads CA_total_coverage
+1 ENSMUSG00000051951.5   ctrl_F1      8         30526           1371202
+2 ENSMUSG00000051951.5   ctrl_F2      9         31114           1352326
+3 ENSMUSG00000051951.5   ctrl_M1     10         21952            869691
+4 ENSMUSG00000051951.5   ctrl_M2     11         28328           1264050
+5 ENSMUSG00000051951.5    mut_F1     12         56403           2542037
+6 ENSMUSG00000051951.5    mut_F2     13         29404           1166021
+7 ENSMUSG00000051951.5    mut_M1     14         21112           1000914
+8 ENSMUSG00000051951.5    mut_M2     15         68281           2749149
+  protected_percent
+1          2.226222
+2          2.300777
+3          2.524115
+4          2.241051
+5          2.218811
+6          2.521738
+7          2.109272
+8          2.483714
+  reason    n
+1  no_CA  574
+2  no_CG 1868
+3 no_RNA 8805
+  reason chrom     start       end               gene_id
+1  no_CA  chr1  74278549  74279624  ENSMUSG00000064272.3
+2  no_CA  chr1  90953107  90954027  ENSMUSG00000090550.2
+3  no_CA  chr1  92906980  92908435  ENSMUSG00000047067.7
+4  no_CA  chr1 156366039 156366484  ENSMUSG00000078193.2
+5  no_CA  chr1 171225053 171226379 ENSMUSG00000005681.12
+6  no_CA  chr1 171503477 171504750  ENSMUSG00000060244.1
+17732 genes with CA and CG, 8927 with RNA in 86_chemical_balance/tables 
+	Command being timed: "Rscript 86_chemical_balance/section_86e_same_gene_bodies.R"
+	User time (seconds): 6.25
+	System time (seconds): 0.65
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.80
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 612668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 355336
+	Voluntary context switches: 1918
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 24616
+	File system outputs: 45712
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 16:14:40 UTC 2026

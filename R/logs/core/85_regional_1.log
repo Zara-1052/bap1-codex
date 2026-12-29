@@ -1,0 +1,37 @@
+Sun Dec 27 15:37:48 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_85_regional.py
+19a1b5059f8c96c48eeaf4137a35866e93af8137a77ec171180f7dcc7c6f873e  verification/external/replay_85_regional.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+{'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.18.1', 'h5py': '3.15.1', 'pyarrow': '20.0.0', 'pyBigWig': '0.3.30', 'scikit-learn': '1.10.0', 'pysam': '0.24.1', 'bioframe': '0.8.0'}
+research /data2/codex/research work /data2/codex/work output verification/external/iterations/85/regional
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_85_regional.py", line 49, in <module>
+    assert file_sha(f)+'  code/'+f.name in (study/'logs/disjoint.log').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_85_regional.py"
+	User time (seconds): 1.83
+	System time (seconds): 0.19
+	Percent of CPU this job got: 80%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 198820
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 31946
+	Voluntary context switches: 713
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 360768
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+Sun Dec 27 15:37:51 UTC 2026
+exit 1

@@ -1,0 +1,72 @@
+Sun Dec 27 09:42:24 UTC 2026
+Rscript verification/external/check_70b.R
+4ba029765f40b01d9073f19f2ec25d2b53abb9144de31246784c34f59465d692  verification/external/check_70b.R
+  chrom age mark       n outside      minimum maximum   first  first_value
+2  chr1  p0    h 2085576     429 -1.11022e-16       1 3406396 -5.55112e-17
+chr1 1477561 ordered dyads checked
+chr2 1521437 ordered dyads checked
+chr3 1191216 ordered dyads checked
+chr4 1332974 ordered dyads checked
+chr5 1352625 ordered dyads checked
+chr6 1165998 ordered dyads checked
+chr7 1224939 ordered dyads checked
+chr8 1133971 ordered dyads checked
+chr9 1070707 ordered dyads checked
+chr10 1106705 ordered dyads checked
+chr11 1163543 ordered dyads checked
+chr12 956515 ordered dyads checked
+chr13 983784 ordered dyads checked
+chr14 941369 ordered dyads checked
+chr15 870934 ordered dyads checked
+chr16 755291 ordered dyads checked
+chr17 854457 ordered dyads checked
+chr18 721541 ordered dyads checked
+chr19 558056 ordered dyads checked
+326137968 array observations, 0 failures
+             table changed failed
+1   autosomal body      12      0
+2             grid      98      0
+3 historical table      28     28
+                  table           field  rows missing changed failed
+lab.5  historical table           mc_wt 21403       0       6      6
+lab.6  historical table           mc_ko 21403       0       5      5
+lab.7  historical table          hmc_wt 21403       0       3      3
+lab.8  historical table          hmc_ko 21403       0       2      2
+lab.9  historical table        ratio_wt 21403       0       6      6
+lab.11 historical table delta_ratio_tet 21403       0       6      6
+            max_abs abs_limit rel_limit    at    actual  expected
+lab.5  1.734723e-18         0         0  7190  0.011508  0.011508
+lab.6  8.673617e-19         0         0  2943  0.005754  0.005754
+lab.7  4.336809e-19         0         0 17409  0.002877  0.002877
+lab.8  8.673617e-19         0         0 10099  0.005754  0.005754
+lab.9  1.110223e-16         0         0 18807  0.533387  0.533387
+lab.11 1.110223e-16         0         0 18807 -0.533387 -0.533387
+Error in save_comparison(do.call(rbind, checks), "verification/external/70b.tsv") : 
+  See verification/external/70b.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_70b.R"
+	User time (seconds): 42.44
+	System time (seconds): 5.35
+	Percent of CPU this job got: 90%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1062948
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2046393
+	Voluntary context switches: 7866
+	Involuntary context switches: 132
+	Swaps: 0
+	File system inputs: 2710344
+	File system outputs: 16840
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sun Dec 27 09:43:17 UTC 2026

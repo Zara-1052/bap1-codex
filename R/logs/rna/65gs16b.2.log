@@ -1,0 +1,40 @@
+Mon Dec 28 22:52:39 UTC 2026
+ Rscript 65_gst_scale/section_65gs16b_zero_weights.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                       
+                        FALSE  TRUE
+  Has DOWN peak(s) only     0   518
+  Has UP peak(s)            0  2052
+  No significant peaks      9 18616
+   gene mecp2_mean_fold n_peaks n_up n_down n_ns   mean_fold min_fdr
+1 Sf3b4     -0.12675442       1    0      0    1 -0.12675442       1
+2  Kng1      0.07051151       1    0      0    1  0.07051151       1
+  positive_weight      gene_peak_class      cached weighted fallback
+1               0 No significant peaks -0.12675442       NA     TRUE
+2               0 No significant peaks  0.07051151       NA     TRUE
+    recovered
+1 -0.12675442
+2  0.07051151
+# A tibble: 6 × 5
+  gene_peak_class       population              n  median fraction_negative
+  <chr>                 <chr>               <int>   <dbl>             <dbl>
+1 Has DOWN peak(s) only positive_weight       307 -0.128             0.997 
+2 Has UP peak(s)        positive_weight      1204  0.224             0.0515
+3 No significant peaks  positive_weight      8309 -0.0211            0.752 
+4 Has DOWN peak(s) only laboratory_fallback   307 -0.128             0.997 
+5 Has UP peak(s)        laboratory_fallback  1204  0.224             0.0515
+6 No significant peaks  laboratory_fallback  8311 -0.0211            0.752 
+           population             reference n_up n_reference       W
+1     positive_weight Has DOWN peak(s) only 1204         307  366000
+2     positive_weight  No significant peaks 1204        8309 9540484
+3 laboratory_fallback Has DOWN peak(s) only 1204         307  366000
+4 laboratory_fallback  No significant peaks 1204        8311 9542655
+              p
+1 2.605155e-155
+2  0.000000e+00
+3 2.605155e-155
+4  0.000000e+00
+Saved the two comparator definitions and recovered master values in 65_gst_scale/tables 
+Mon Dec 28 22:52:42 UTC 2026

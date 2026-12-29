@@ -1,0 +1,49 @@
+Sun Dec 27 12:11:15 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/chromatin/replay_29r01.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+source /data2/codex/research/code/core/common.py acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464
+source /data2/codex/research/code/core/measure.py 9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c
+source /data2/codex/research/code/core/regions.py 6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd
+source /data2/codex/research/code/core/track_catalog.py 77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e
+source /data2/codex/research/investigations/polycomb/code/helpers.py 1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7
+source /data2/codex/research/investigations/polycomb/code/anchors.py 1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76
+source /data2/codex/research/investigations/polycomb/code/neighborhood.py e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80
+source /data2/codex/research/investigations/polycomb/code/screen.py 44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08
+source /data2/codex/research/investigations/polycomb/code/models.py 844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910
+source /data2/codex/research/investigations/polycomb/code/branches.py dcea0bb855b89ea6b25ebd9eb8de90dfa10ba26cc5753fdc844b34ebbff9b997
+source /data2/codex/research/investigations/polycomb/code/forecast.py e871b4a4892c99e2de9c2fc7400bf1960d3f2a56fa0e6141a32a26456dee97b3
+source /data2/codex/research/investigations/polycomb/code/k36split.py e08ebc81329b1287e9e26e1d7d23b8c9d32d97ae8f97205b883fb00f6b6f2b4d
+source /data2/codex/research/investigations/polycomb/code/gene_units.py f80348944543b0a483b2c6d200f38a030bf886919d2d2775b0929a2d411ff8e8
+source /data2/codex/research/investigations/polycomb/code/genes_link.py de156c8288e11e1d425089775c56325e8a4873a8882745587c9e9898f3af684e
+source /data2/codex/research/investigations/polycomb/code/external_response.py ca0156991ed0e4b0f6e6c59238e68f573bf290cbf9d08447b33f02716153b344
+source /data2/codex/research/investigations/polycomb/code/joint.py 4bec552371675fb3587b855d80d2b8f4f420aa393fdfff7758cb2de4980fa636
+source /data2/codex/research/investigations/polycomb/code/events.py 7b534ab3a855ac88bd261829a759ea6240d00673adfa89cb3f9c7211f3d409ac
+source /data2/codex/research/investigations/polycomb/code/fragment_quant.py 526dcb3e72e2d80b497d4e1312502582fc33703ca7e6229a7c7e3b38296c3c42
+source /data2/codex/research/investigations/polycomb/code/raw_stats.py 6742aa278f6332a0ed135bc7f38c4ef3683fc2f2ac88735e97be46cc7067602d
+source /data2/codex/research/investigations/polycomb/code/ring.py ee4a3b2db5f488b3259bc5f93f9199f6d7e5cfa3c8afc4db047870fae69b2843
+source /data2/codex/research/investigations/polycomb/code/ring_rates.py 6841041ebbdb29c998714ea0902c10401006d08e8835c724d7b619c88922a586
+early assignment rows 199584 weight rows 85536
+           endpoint  events_case  n_case  events_other  n_other     rr  rr_lo  rr_hi
+       ring_touched           46      54          2958     4698  1.353  1.181  1.541
+          ring_gain           19      54            75     4698 22.040 14.210 31.458
+          ring_loss            0      54            72     4698  0.000  0.000  0.000
+   window_ring_gain           19      54            91     4698 18.165 11.695 26.411
+   window_ring_loss            0      54            82     4698  0.000  0.000  0.000
+         map30_plus           40      54          1935     4698  1.798  1.518  2.036
+        map30_minus           14      54          2763     4698  0.441  0.272  0.643
+ map30_earlier_gain           34      54          1661     4698  1.781  1.509  2.040
+map30_both_positive           32      54           838     4698  3.322  2.727  3.845
+map30_both_negative           12      54          1940     4698  0.538  0.286  0.831
+ map30_all_positive           18      54           231     4698  6.779  4.105  9.741
+ map30_all_negative            4      54           596     4698  0.584  0.000  1.286
+  map30_both_strict           17      54           119     4698 12.429  7.252 17.756
+        unique_plus           40      54          1669     4698  2.085  1.637  2.466
+unique_all_positive           17      54           166     4698  8.910  4.925 13.381
+ unique_both_strict           17      54           105     4698 14.086  8.002 20.606
+         short_plus           31      54          1280     4698  2.107  1.586  2.543
+          mono_plus           44      54          2498     4698  1.532  1.317  1.732
+          long_plus           37      54          1856     4698  1.734  1.455  1.999
+Initial and later unmasked directions and raw measurements identical 4752
+Sun Dec 27 12:11:30 UTC 2026
+status=0

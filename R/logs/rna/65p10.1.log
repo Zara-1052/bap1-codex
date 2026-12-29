@@ -1,0 +1,89 @@
+Sun Dec 27 17:34:38 UTC 2026
+ Rscript 65_methylation_panels/section_65p10_polycomb_gene_definitions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                 h3k27me3_overlap
+is_polycomb_broad FALSE  TRUE
+            FALSE 17110   358
+            TRUE      0  3447
+                        test n_universe n_polycomb n_dmr   a    b    c     d
+1 Chromatin State × mC hyper      20915       3447  7513 152 7361 3295 10107
+  odds_ratio  ci_lower   ci_upper p_value pct_polycomb_dmr pct_non_polycomb_dmr
+1 0.06332928 0.0533134 0.07476202       0         4.409632             42.13991
+                                  test n_universe n_polycomb n_dmr    a    b
+1           Chromatin State × mC hyper      20915       3447  7513  152 7361
+2            Chromatin State × mC hypo      20915       3447  3262 1694 1568
+3          Chromatin State × hmC hyper      20915       3447  1963 1190  773
+4           Chromatin State × hmC hypo      20915       3447  9521  430 9091
+5      Strict (no Bivalent) × mC hyper      20915       3297  7513   98 7415
+6       Strict (no Bivalent) × mC hypo      20915       3297  3262 1635 1627
+7     Strict (no Bivalent) × hmC hyper      20915       3297  1963 1152  811
+8      Strict (no Bivalent) × hmC hypo      20915       3297  9521  359 9162
+9          H3K27me3 overlap × mC hyper      20915       3805  7513  267 7246
+10          H3K27me3 overlap × mC hypo      20915       3805  3262 1808 1454
+11        H3K27me3 overlap × hmC hyper      20915       3805  1963 1278  685
+12         H3K27me3 overlap × hmC hypo      20915       3805  9521  602 8919
+13    State:Active_Promoter × mC hyper      20915       6356  7513 4562 2951
+14 State:Repressed_Promoter × mC hyper      20915       3241  7513   97 7416
+15  State:Bivalent_Promoter × mC hyper      20915        150  7513   54 7459
+16           State:Polycomb × mC hyper      20915         56  7513    1 7512
+17    State:Active_Enhancer × mC hyper      20915         49  7513   32 7481
+18    State:Poised_Enhancer × mC hyper      20915         92  7513   23 7490
+19              State:Other × mC hyper      20915      10971  7513 2744 4769
+      c     d  odds_ratio     ci_lower    ci_upper       p_value
+1  3295 10107  0.06332928 5.331340e-02  0.07476202  0.000000e+00
+2  1753 15900  9.79730592 8.995811e+00 10.67306151  0.000000e+00
+3  2257 16695 11.38508988 1.028256e+01 12.61206413  0.000000e+00
+4  3017  8377  0.13136744 1.179433e-01  0.14601232  0.000000e+00
+5  3199 10203  0.04215341 3.405092e-02  0.05167068  0.000000e+00
+6  1662 15991  9.66716799 8.871509e+00 10.53873001  0.000000e+00
+7  2145 16807 11.12779289 1.005024e+01 12.32358467  0.000000e+00
+8  2938  8456  0.11279807 1.003988e-01  0.12640325  0.000000e+00
+9  3538  9864  0.10274195 9.005727e-02  0.11681693  0.000000e+00
+10 1997 15656  9.74745556 8.960067e+00 10.60528760  0.000000e+00
+11 2527 16425 12.12174216 1.093937e+01 13.44252228  0.000000e+00
+12 3203  8191  0.17262105 1.571421e-01  0.18936045  0.000000e+00
+13 1794 11608 10.00103008 9.341260e+00 10.71513246  0.000000e+00
+14 3144 10258  0.04267631 3.440343e-02  0.05238765  0.000000e+00
+15   96 13306  1.00343560 7.043565e-01  1.41674578  1.000000e+00
+16   55 13347  0.03230692 8.078312e-04  0.18772804  9.664892e-10
+17   17 13385  3.36769905 1.813690e+00  6.47034654  3.516249e-05
+18   69 13333  0.59338282 3.528577e-01  0.96429734  2.930582e-02
+19 8227  5175  0.36194917 3.412239e-01  0.38387509 1.362277e-263
+   pct_polycomb_dmr pct_non_polycomb_dmr       q_value
+1          4.409632            42.139913  0.000000e+00
+2         49.144183             8.976414  0.000000e+00
+3         34.522773             4.425235  0.000000e+00
+4         12.474616            52.043737  0.000000e+00
+5          2.972399            42.087638  0.000000e+00
+6         49.590537             9.234873  0.000000e+00
+7         34.940855             4.603247  0.000000e+00
+8         10.888687            52.003633  0.000000e+00
+9          7.017083            42.349503  0.000000e+00
+10        47.516426             8.497954  0.000000e+00
+11        33.587385             4.003507  0.000000e+00
+12        15.821288            52.127411  0.000000e+00
+13        71.774701            20.269249  0.000000e+00
+14         2.992903            41.959941  0.000000e+00
+15        36.000000            35.921021  1.000000e+00
+16         1.785714            36.013232  1.147706e-09
+17        65.306122            35.852583  3.929925e-05
+18        25.000000            35.969841  3.093393e-02
+19        25.011394            47.958568 1.725551e-263
+  mark direction polycomb_n polycomb_median polycomb_mean non_polycomb_n
+1   MC     hyper        152      0.01886252    0.02577559           7361
+2   MC      hypo       1694      0.01627553    0.02246742           1568
+3  HMC     hyper       1190      0.01019641    0.01277523            773
+4  HMC      hypo        430      0.01192999    0.01563268           9091
+  non_polycomb_median non_polycomb_mean     wilcox_p wilcox_stat     wilcox_q
+1          0.02904243        0.03471081 8.644932e-11      387681 1.728986e-10
+2          0.01787293        0.02317011 2.140164e-02     1266261 2.140164e-02
+3          0.01206336        0.01569666 1.038471e-07      394660 1.384628e-07
+4          0.02171782        0.02324232 1.035301e-48     1137642 4.141205e-48
+          unique
+historical FALSE TRUE
+     FALSE     1    0
+     TRUE      0   18
+Saved 20915 eligible symbols and 20895 unambiguous symbols in 65_methylation_panels/tables 
+Sun Dec 27 17:34:41 UTC 2026

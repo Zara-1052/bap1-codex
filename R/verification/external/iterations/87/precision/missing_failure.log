@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_87_precision.py", line 101, in capture_support
+    source['peak_study']()
+  File "/data2/codex/research/investigations/discordance/logs/missing_row.py.txt", line 157, in peak_study
+    q=table(TAB/f'chromatin_{band}.parquet').set_index('row').loc[d.row]
+                                                                  ^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/generic.py", line 6321, in __getattr__
+    return object.__getattribute__(self, name)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataFrame' object has no attribute 'row'. Did you mean: 'pow'?

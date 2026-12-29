@@ -1,0 +1,48 @@
+Sat Dec 26 17:00:39 UTC 2026
+Rscript verification/rna/check_63i2.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+Of 154 originally consistent, 100 retain class with effective counts halved
+               library          class2                              verdict
+173  H2AK119ubLateMut2 flanks_disagree                    unresolved_sparse
+178 H2AK119ubLateCtrl3         between recorded_cre_positive_intact_control
+    library  class2               verdict
+7 ATAC_mut1 between MISMATCH_corroborated
+
+FALSE  TRUE 
+   10    91 
+                      table             field rows checked missing_disagreement
+markers.1  marker inclusion       atoh1_scope   12      12                    0
+markers.2  marker inclusion       atoh1_ratio   12      12                    0
+markers.3  marker inclusion        atoh1_call   12      12                    0
+markers.4  marker inclusion atoh1_ctrl_median   12      12                    0
+markers.5  marker inclusion  atoh1_mut_median   12      12                    0
+markers.6  marker inclusion         ins_scope   12      12                    0
+markers.7  marker inclusion         ins_ratio   12      12                    0
+markers.8  marker inclusion          ins_call   12      12                    0
+markers.9  marker inclusion   ins_ctrl_median   12      12                    0
+markers.10 marker inclusion    ins_mut_median   12      12                    0
+           outside decision     max_abs largest_key example_key
+markers.1        4        0          NA        <NA>           5
+markers.2       12        0 228.1760802          10           1
+markers.3       11        0          NA        <NA>           1
+markers.4       12        0  45.9153388          11           1
+markers.5       12        0 226.7427474           9           1
+markers.6        4        0          NA        <NA>           5
+markers.7       12        0   1.3966793          12           1
+markers.8       10        0          NA        <NA>           3
+markers.9       12        0   0.5911735           9           1
+markers.10      12        0   0.9805697          11           1
+                          current         reference  pass
+markers.1                   group             batch FALSE
+markers.2        31.1939429237041  1.71752238260552 FALSE
+markers.3                cre_like      cre_neg_like FALSE
+markers.4        18.3524707011853  1.38153350218743 FALSE
+markers.5        29.0385873119686  4.96658999044777 FALSE
+markers.6                   group             batch FALSE
+markers.7        1.53017281557018 0.856670428597675 FALSE
+markers.8  marker_not_informative      cre_neg_like FALSE
+markers.9        1.13119261956854 0.761610703717998 FALSE
+markers.10       1.63814220073326 0.679725308711705 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/63i2.tsv") : 
+  Inspect differences in verification/rna/63i2.tsv
+Execution halted

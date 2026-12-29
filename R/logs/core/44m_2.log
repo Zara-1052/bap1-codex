@@ -1,0 +1,85 @@
+Sat Dec 26 13:23:43 UTC 2026
+Rscript 44_valleys/section_44m_library_averages.R
+4159a4f747ba2c4855fb77370cab91426ba0b1fa323ac5be45e9fc76d3691fac  44_valleys/section_44m_library_averages.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    set          assay   gt included n
+1  base      ATAC_late ctrl     TRUE 6
+2  base      ATAC_late  mut     TRUE 6
+3  base  H3K27ac_early ctrl     TRUE 4
+4  base  H3K27ac_early  mut     TRUE 4
+5  base   H3K27ac_late ctrl     TRUE 5
+6  base   H3K27ac_late  mut     TRUE 5
+7  base H3K27me3_early ctrl     TRUE 4
+8  base H3K27me3_early  mut     TRUE 4
+9  base  H3K27me3_late ctrl     TRUE 4
+10 base  H3K27me3_late  mut     TRUE 4
+11 base   H3K4me3_late ctrl    FALSE 1
+12 base   H3K4me3_late ctrl     TRUE 3
+13 base   H3K4me3_late  mut     TRUE 3
+14 base           ring ctrl     TRUE 3
+15 base           ring  mut     TRUE 3
+16 base     ring_extra ctrl     TRUE 1
+17 base     ring_extra  mut     TRUE 1
+18  me1  H3K27me1_late ctrl     TRUE 4
+19  me1  H3K27me1_late  mut     TRUE 4
+20   ub H2AK119ub_late ctrl     TRUE 6
+21   ub H2AK119ub_late  mut     TRUE 6
+        sample   gt collection      value
+1  SRR37101552  mut 2025-04-01 -0.7877971
+2  SRR37101553  mut 2025-04-01 -0.8314275
+3  SRR37101554  mut 2024-08-12 -0.7078285
+4  SRR37101555  mut 2024-08-12 -0.8401103
+5  SRR37101556  mut 2024-01-03 -0.9924641
+6  SRR37101557 ctrl 2025-04-01 -1.4239641
+7  SRR37101558 ctrl 2025-04-01 -1.3918417
+8  SRR37101559 ctrl 2024-08-12 -1.3981587
+9  SRR37101561 ctrl 2024-08-12 -1.3057415
+10 SRR37101562 ctrl 2024-01-03 -1.3510627
+# A tibble: 8 × 7
+  assay          n_ctrl n_mut   delta     lo      hi  p_perm
+  <chr>           <int> <int>   <dbl>  <dbl>   <dbl>   <dbl>
+1 ATAC_late           6     6  0.543   0.393  0.692   0.005 
+2 H3K27ac_early       4     4 -0.0942 -0.173 -0.0159  0.0556
+3 H3K27ac_late        5     5  0.522   0.396  0.648   0.0278
+4 H3K27me3_early      4     4  0.391   0.308  0.474   0.0556
+5 H3K27me3_late       4     4  0.321   0.237  0.406   0.0833
+6 H3K4me3_late        3     3  0.747   0.459  1.04    0.167 
+7 ring                3     3  1.55    1.42   1.68    0.1   
+8 ring_extra          1     1  1.20   NA     NA      NA     
+base 4608 comparisons saved in 44_valleys/tables 
+# A tibble: 1 × 7
+  assay         n_ctrl n_mut  delta     lo     hi p_perm
+  <chr>          <int> <int>  <dbl>  <dbl>  <dbl>  <dbl>
+1 H3K27me1_late      4     4 -0.138 -0.373 0.0973  0.167
+me1 576 comparisons saved in 44_valleys/tables 
+# A tibble: 1 × 7
+  assay          n_ctrl n_mut delta    lo    hi p_perm
+  <chr>           <int> <int> <dbl> <dbl> <dbl>  <dbl>
+1 H2AK119ub_late      6     6 0.280 0.191 0.368 0.0139
+ub 576 comparisons saved in 44_valleys/tables 
+	Command being timed: "Rscript 44_valleys/section_44m_library_averages.R"
+	User time (seconds): 36.48
+	System time (seconds): 1.64
+	Percent of CPU this job got: 211%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 507732
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 575667
+	Voluntary context switches: 999
+	Involuntary context switches: 58
+	Swaps: 0
+	File system inputs: 152
+	File system outputs: 10024
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 13:24:01 UTC 2026

@@ -1,0 +1,85 @@
+Sat Dec 26 16:55:31 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/trace_66r1.R
+362fb7d2e2a314140f1cb13c5312cae125e180d2bd64355104a65b7525500077  verification/contacts/trace_66r1.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      Chr     Start       End               Fold        cg_mc_log2fc
+   <char>     <int>     <int>              <num>               <num>
+1:  chr16  49982211  49982611 3.7661533945827399 0.48990578088225417
+2:  chr12  39319033  39319433 4.9206917856691303 0.00000000000000000
+3:  chr14 122226883 122227283 3.3380689707967699 2.87456904577886707
+4:  chr16  41534752  41535152 2.1355901756475202 2.28382047271620525
+5:   chr2 105671937 105672337 1.5279575745128400 2.42970884509037388
+     archive_prediction   archive_residual             archive_gap
+                  <num>              <num>                   <num>
+1: 0.138582104300707998 3.6275712902832700 -1.2381207170619746e-12
+2: 0.045081570952814697 4.8756102147163096  6.2172489379008766e-15
+3: 0.593704896935298043 2.7443640738615098 -3.8191672047105385e-14
+4: 0.480958101916071024 1.6546320737314799 -3.0642155479654321e-14
+5: 0.508801497847582995 1.0191560766652901 -3.3084646133829665e-14
+                   QR               fitted            predicted
+                <num>                <num>                <num>
+1: 3.6275712902820301 0.138582104300709830 0.138582104300702724
+2: 4.8756102147162812 0.045081570952849148 0.045081570952814717
+3: 2.7443640738615005 0.593704896935269399 0.593704896935268511
+4: 1.6546320737314719 0.480958101916048264 0.480958101916048042
+5: 1.0191560766652821 0.508801497847557904 0.508801497847557793
+               analytic                QR_error          analytic_error
+                  <num>                   <num>                   <num>
+1: 0.138582104300702891 -1.2398970739013748e-12 -1.2327916465437738e-12
+2: 0.045081570952814821 -2.8421709430404007e-14  6.2172489379008766e-15
+3: 0.593704896935269066 -9.3258734068513149e-15 -8.8817841970012523e-15
+4: 0.480958101916048486 -7.9936057773011271e-15 -8.2156503822261584e-15
+5: 0.508801497847558237 -7.9936057773011271e-15 -8.2156503822261584e-15
+                              stage fields      largest failures
+                             <char>  <int>        <num>    <int>
+1:              all 57 measurements     13 4.996004e-16        0
+2:      new residual copied from 56      1 0.000000e+00        0
+3: original residual copied from 56      1 0.000000e+00        0
+All checked fields met the specified criteria. See verification/contacts/66r1_stage.tsv
+mariner max change from using predict() in 66q3 3.443079e-14 and max QR residual error 1.239897e-12 
+	Command being timed: "Rscript verification/contacts/trace_66r1.R"
+	User time (seconds): 2.97
+	System time (seconds): 0.34
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 488692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 136842
+	Voluntary context switches: 27
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:55:35 UTC 2026

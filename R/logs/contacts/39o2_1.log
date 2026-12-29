@@ -1,0 +1,122 @@
+Sun Dec 27 16:24:46 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_contact_reviews/section_39o2_contact_units.R
+0f81a57d730cae5deeac48c8d841dee7caf7baf34bd35c1cfd9b0ac64b3c20c1  39_contact_reviews/section_39o2_contact_units.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Index: <target>
+   condition  rows genes target   rho_same  rho_other    rho_gap     closer
+      <char> <int> <int> <char>      <num>      <num>      <num>      <num>
+1: other_1.5 14300   449      F 0.38218524 0.21880613  0.1633791 0.53259554
+2: other_1.5 14300   449      T 0.02648688 0.16199741 -0.1355105 0.47432960
+3: other_1.5 14300   449    F-T 0.35569836 0.05680871  0.2988896 0.05826594
+            lo          hi percent_closer
+         <num>       <num>          <num>
+1:  0.06891572  0.25784251      53.259554
+2: -0.21778872 -0.05323234      47.432960
+3:  0.19723791  0.40054138       5.826594
+      model  rows genes      value           lo         hi
+     <char> <int> <int>      <num>        <num>      <num>
+1:      P12 28169   592 0.24535721  0.151708161 0.33900625
+2:   acetyl 28169   592 0.11494637  0.047812689 0.18208005
+3: external 28169   592 0.03650205 -0.018551964 0.09155607
+4:  granule 28169   592 0.10585116  0.009422547 0.20227978
+5:      raw 28169   592 0.31976921  0.221575646 0.41796277
+     band n_pairs  observed conditional    ratio
+   <char>   <int>     <num>       <num>    <num>
+1:   long    4822  5656.728    2417.589 2.339822
+2: middle     210  2148.487    1061.887 2.023272
+3:  short     278 10459.736    8803.683 1.188109
+4:  trans   86751  2819.788    1116.477 2.525612
+     band comparison  control   mutant        pct     pct_lo      pct_hi
+   <char>     <char>    <num>    <num>      <num>      <num>       <num>
+1:   long        P13 5.233320 4.153035 -20.642435 -33.024654  -5.9710249
+2: middle        P13 2.682917 2.357846 -12.116313 -20.365873  -3.0121547
+3:  short        P13 1.463171 1.389674  -5.023190 -10.175680   0.4248559
+4:  trans        P13 4.350568 3.362487 -22.711536 -39.005420  -2.0649595
+5:   long      adult 2.399439 1.829608 -23.748479 -30.472806 -16.3738086
+6: middle      adult 2.060116 1.685328 -18.192561 -24.848440 -10.9471967
+7:  short      adult 1.189956 1.140879  -4.124265  -6.386374  -1.8074926
+8:  trans      adult 2.568002 1.924178 -25.071006 -33.077638 -16.1064566
+   two_sided_fraction completely_separated
+                <num>               <lgcl>
+1:                0.1                 TRUE
+2:                0.1                 TRUE
+3:                0.1                 TRUE
+4:                0.1                 TRUE
+5:                0.1                 TRUE
+6:                0.1                 TRUE
+7:                0.1                 TRUE
+8:                0.1                 TRUE
+   quantity        delta
+     <char>        <num>
+1:      top  0.118657364
+2:    other  0.122863879
+3:    value -0.004206515
+    control   mutant       pct    pct_lo    pct_hi two_sided_fraction
+      <num>    <num>     <num>     <num>     <num>              <num>
+1: 2.075267 1.612467 -22.30075 -30.58881 -13.02304                0.1
+   completely_separated
+                 <lgcl>
+1:                 TRUE
+   version eligible gained  both both_gained short_gains strong_fraction
+    <char>    <int>  <int> <int>       <int>       <int>           <num>
+1:     lab      463    231     9           7           7      0.03030303
+2:     bed      463    231     9           7           7      0.03030303
+   gain_fraction
+           <num>
+1:     0.7777778
+2:     0.7777778
+   version     metric       pct     pct_lo   pct_hi delta_log2
+    <char>     <char>     <num>      <num>    <num>      <num>
+1:     lab enrichment 15.480647  9.0233395 22.32041 0.20765110
+2:     lab    margins  9.954345  7.8585229 12.09089 0.13690461
+3:     lab preference  5.025997 -0.2540502 10.58554 0.07074648
+4:     bed enrichment 15.426016  9.0196101 22.20889 0.20696843
+5:     bed    margins  9.898244  7.7928060 12.04481 0.13616834
+6:     bed preference  5.029900 -0.2629924 10.60368 0.07080010
+Saved the distinct units of the contact comparisons in 39_contact_reviews/tables/synthesis 
+	Command being timed: "Rscript 39_contact_reviews/section_39o2_contact_units.R"
+	User time (seconds): 0.44
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.51
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 79772
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 25083
+	Voluntary context switches: 35
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 192
+	File system outputs: 1128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:24:47 UTC 2026

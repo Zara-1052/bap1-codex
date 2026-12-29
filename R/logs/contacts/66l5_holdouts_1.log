@@ -1,0 +1,97 @@
+Sat Dec 26 17:39:39 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66l5_combined_holdouts.R
+b1d21942ebd60d0606f23b95e9020e9709316db439f9bedda4d08fbc3f8250f4  66_noncg/section_66l5_combined_holdouts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        group fold5     N
+       <char> <int> <int>
+ 1:        up     0  1822
+ 2:      down     0   259
+ 3: invariant     0 43169
+ 4:        up     1  1426
+ 5:      down     1   286
+ 6: invariant     1 44827
+ 7:        up     2  1523
+ 8:      down     2   164
+ 9: invariant     2 35585
+10:        up     3  1466
+11:      down     3   267
+12: invariant     3 36222
+13:        up     4  1279
+14:      down     4   218
+15: invariant     4 30086
+   feature outcome         method    model      n        R2      rmse   pearson
+    <char>  <char>         <char>   <char>  <int>     <num>     <num>     <num>
+1:  GST401    Fold emseq_combined combined 198599 0.1716525 0.3538425 0.4143180
+2:  GST401    Fold emseq_combined with_CAC 198599 0.5021101 0.2743282 0.7085982
+3:  GST401    Fold emseq_combined  with_CA 198599 0.5172885 0.2701143 0.7192282
+4:  GST401    Fold emseq_combined  with_CC 198599 0.1743679 0.3532621 0.4175819
+5:  GST401    Fold emseq_combined with_CTC 198599 0.3753836 0.3072631 0.6126869
+6:  GST401    Fold emseq_combined      all 198599 0.5744606 0.2536143 0.7579322
+         rho
+       <num>
+1: 0.2561167
+2: 0.3490409
+3: 0.3418663
+4: 0.2569702
+5: 0.3059679
+6: 0.3580876
+Key: <model>
+                model      R2_true     R2_fixed    R2_change
+               <char>        <num>        <num>        <num>
+ 1:          CAC_dose 0.4415786322 0.4411906828 3.879494e-04
+ 2:           CA_dose 0.4970873843 0.4966238612 4.635231e-04
+ 3:      CAother_dose 0.4284882004 0.4280562529 4.319475e-04
+ 4:           CC_dose 0.0006186838 0.0006152446 3.439212e-06
+ 5:          CTC_dose 0.2056403489 0.2053331307 3.072182e-04
+ 6:     with_CAC_dose 0.4679190482 0.4675697394 3.493088e-04
+ 7:      with_CA_dose 0.5129867074 0.5125636237 4.230836e-04
+ 8: with_CAother_dose 0.4565114719 0.4561344491 3.770227e-04
+ 9:      with_CC_dose 0.1723124624 0.1723116709 7.915704e-07
+10:     with_CTC_dose 0.2932928001 0.2930740455 2.187547e-04
+Saved held-out results and the constant-width sensitivity
+	Command being timed: "Rscript 66_noncg/section_66l5_combined_holdouts.R"
+	User time (seconds): 12.32
+	System time (seconds): 1.53
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1346692
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 14
+	Minor (reclaiming a frame) page faults: 628895
+	Voluntary context switches: 1946
+	Involuntary context switches: 25
+	Swaps: 0
+	File system inputs: 1000
+	File system outputs: 4016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:39:53 UTC 2026

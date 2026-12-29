@@ -1,0 +1,81 @@
+Tue Dec 29 00:40:40 UTC 2026
+OMP_NUM_THREADS=2 OPENBLAS_NUM_THREADS=2 Rscript 94_chipseeker/section_94c09_width_adjustment.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     down invariant        up 
+   2634.5    2301.0    2298.0 
+  intercept          up        down          lw         lw2 
+-8.97438340 -0.32643127 -0.04310576  2.59012043 -0.09788541 
+  intercept          up       down         lw       lw2
+0 -28.56413   3.4025693 -1.1548104  -99.57833 -351.6101
+1 -33.83505   0.8818891  0.4526474 -108.77237 -351.1166
+2 -31.30115 -32.5762142 -4.7270759 -106.57191 -365.5868
+3 -69.69908 -38.5873188 -0.2426338 -243.28073 -854.2827
+4 -35.73564 -29.9737051 -5.1026308 -117.23338 -383.1989
+5 -20.09390  30.7737007 -5.6050353  -65.06346 -211.3961
+unadjusted.down   adjusted.down 
+      1.1029565       0.9578101 
+                                                            label    geometry
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.1 adult_H2AK119ub summit_1to1
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.2 adult_H2AK119ub summit_1to1
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.1 adult_H2AK119ub summit_1to1
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.2 adult_H2AK119ub summit_1to1
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.1    adult_H2AK119ub    fullpeak
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.2    adult_H2AK119ub    fullpeak
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.1    adult_H2AK119ub    fullpeak
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.2    adult_H2AK119ub    fullpeak
+                                                   tss      outcome
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.1 1000 promoter_any
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.2 1000 promoter_any
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.1 1000 promoter_any
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.2 1000 promoter_any
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.1    1000 promoter_any
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.2    1000 promoter_any
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.1    1000 promoter_any
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.2    1000 promoter_any
+                                                                                  model
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.1                 promoter_any ~ C(cls)
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.2                 promoter_any ~ C(cls)
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.1 promoter_any ~ C(cls) + lw + I(lw**2)
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.2 promoter_any ~ C(cls) + lw + I(lw**2)
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.1                    promoter_any ~ C(cls)
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.2                    promoter_any ~ C(cls)
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.1    promoter_any ~ C(cls) + lw + I(lw**2)
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.2    promoter_any ~ C(cls) + lw + I(lw**2)
+                                                            term       logOR
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.1   C(cls)[T.up] -0.32194174
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.2 C(cls)[T.down]  0.09799433
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.1   C(cls)[T.up] -0.32643127
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.2 C(cls)[T.down] -0.04310576
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.1      C(cls)[T.up] -0.38869540
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.2    C(cls)[T.down]  0.24362019
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.1      C(cls)[T.up] -0.40589664
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.2    C(cls)[T.down]  0.05243636
+                                                           lo          hi
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.1 -0.43506855 -0.20881493
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.2  0.01214622  0.18384244
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.1 -0.44324255 -0.20961999
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.2 -0.12788257  0.04167106
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.1    -0.50065920 -0.27673161
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.2     0.16429431  0.32294607
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.1    -0.52683370 -0.28495958
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.2    -0.03283818  0.13771089
+                                                       odds         se  rows
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.1 0.7247404 0.05771882 41353
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.2 1.1029565 0.04380086 41353
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.1 0.7214940 0.05959869 41353
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.2 0.9578101 0.04325427 41353
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.1    0.6779407 0.05712544 41353
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.2    1.2758597 0.04047313 41353
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.1    0.6663790 0.06170372 41353
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.2    1.0538355 0.04350822 41353
+                                                  clusters converged
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.1       20      TRUE
+adult_H2AK119ub/summit_1to1/1000/promoter_any/0.2       20      TRUE
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.1       20      TRUE
+adult_H2AK119ub/summit_1to1/1000/promoter_any/1.2       20      TRUE
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.1          20      TRUE
+adult_H2AK119ub/fullpeak/1000/promoter_any/0.2          20      TRUE
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.1          20      TRUE
+adult_H2AK119ub/fullpeak/1000/promoter_any/1.2          20      TRUE
+Saved 112 binomial fits and 224 class coefficients in 94_chipseeker/tables 
+Tue Dec 29 00:41:06 UTC 2026

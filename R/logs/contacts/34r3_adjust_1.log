@@ -1,0 +1,128 @@
+Sun Dec 27 09:36:56 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34r3_rna_adjustment.R
+a87303d5fc494301165975af18e4acb604b871b2c4cde43e100d10ddb5749969  34_regional/section_34r3_rna_adjustment.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+              model1        model2      delta_q2          p025          p975
+              <char>        <char>         <num>         <num>         <num>
+1:           RNA_all         RNA_P  4.608245e-02  3.554424e-02  5.659509e-02
+2:               PC1         RNA_P  4.067840e-01  3.841802e-01  4.287044e-01
+3:              base        base_P  5.000251e-02  4.053351e-02  6.088194e-02
+4:              base      base_RNA  1.707890e-01  1.509219e-01  1.951260e-01
+5:            base_P    base_RNA_P  1.297242e-01  1.159318e-01  1.447252e-01
+6:          base_RNA    base_RNA_P  8.937680e-03  6.837364e-03  1.107609e-02
+7:    base_RNA_P_noU    base_RNA_P  9.100784e-05 -6.092959e-05  2.275529e-04
+8:       history_RNA history_RNA_P  6.651192e-03  5.189447e-03  8.163064e-03
+9: history_RNA_P_noU history_RNA_P -2.923632e-05 -6.090687e-05 -5.519786e-06
+   chrom_better
+          <int>
+1:           19
+2:           19
+3:           19
+4:           19
+5:           19
+6:           19
+7:           13
+8:           19
+9:            6
+   adjustment            x  outcome     n   raw_rho residual_rho residual_r
+       <char>       <char>   <char> <int>     <num>        <num>      <num>
+1:        RNA adult_change fraction 87797 0.4365613    0.2987034  0.3229774
+2:    baseRNA adult_change fraction 87797 0.4365613    0.1799709  0.1781149
+3: historyRNA adult_change fraction 87797 0.4365613    0.1627931  0.1597052
+    chrom   start     end adult_fraction_response adult_change
+   <char>   <int>   <int>                   <num>        <num>
+1:   chr1 3000000 3025000               0.5390358   0.08087470
+2:   chr1 3025000 3050000               0.4667651   0.06777037
+3:   chr1 3050000 3075000               0.1765021   0.09258021
+unmeasured 21997 bins
+high_RNA 27047 bins
+no_coding 40777 bins
+no_gene 27405 bins
+gene_gap100 4408 bins
+unmeasured_gap 14320 bins
+no_ATAC 87788 bins
+no_ATAC_high_RNA 27040 bins
+no_ATAC_gene_gap100 4408 bins
+no_ATAC_unmeasured_gap 14320 bins
+no_ATAC_no_coding 40777 bins
+no_ATAC_remeasure_U 83730 bins
+marked_switches 1366 bins
+                    cohort     n    delta_q2          p025        p975
+                    <char> <int>       <num>         <num>       <num>
+ 1:                    all 87797 0.008937680  0.0068373639 0.011076090
+ 2:             unmeasured 21997 0.011457410  0.0062271815 0.016860728
+ 3:               high_RNA 27047 0.005528819  0.0030163533 0.008270486
+ 4:              no_coding 40777 0.018367876  0.0135675931 0.022469482
+ 5:                no_gene 27405 0.017731436  0.0118751107 0.023350533
+ 6:            gene_gap100  4408 0.010327890 -0.0018812367 0.021411028
+ 7:         unmeasured_gap 14320 0.009364614  0.0034391743 0.015229494
+ 8:                no_ATAC 87788 0.007866975  0.0059955647 0.009802857
+ 9:       no_ATAC_high_RNA 27040 0.004310907  0.0019565198 0.006826865
+10:    no_ATAC_gene_gap100  4408 0.012343202  0.0008422388 0.023119780
+11: no_ATAC_unmeasured_gap 14320 0.009513373  0.0038304466 0.015128038
+12:      no_ATAC_no_coding 40777 0.017598947  0.0134198828 0.021283519
+13:    no_ATAC_remeasure_U 83730 0.008669759  0.0065527599 0.010912678
+14:        marked_switches  1366 0.022409420  0.0078544403 0.034938076
+    chrom_better
+           <int>
+ 1:           19
+ 2:           16
+ 3:           16
+ 4:           18
+ 5:           18
+ 6:           15
+ 7:           16
+ 8:           18
+ 9:           14
+10:           15
+11:           16
+12:           18
+13:           18
+14:           14
+Saved held-chromosome scores and partial associations in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34r3_rna_adjustment.R"
+	User time (seconds): 49.85
+	System time (seconds): 3.80
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:53.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1726612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1910909
+	Voluntary context switches: 1928
+	Involuntary context switches: 117
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 86376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:37:50 UTC 2026

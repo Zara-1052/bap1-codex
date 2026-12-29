@@ -1,0 +1,74 @@
+Sat Dec 26 09:55:07 UTC 2026
+Rscript 03_regions/section_03a_genes_and_peaks.R
+aafef3e69992dcb0fc24d5cf5e0da70106abcf45ca573dbc22431dc8a4c4ffe8  03_regions/section_03a_genes_and_peaks.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom    start      end               gene_id    name strand      gene_type
+1  chr9 34485893 35036716 ENSMUSG00000032036.15 Kirrel3      + protein_coding
+2 chr10 69398772 70027438 ENSMUSG00000069601.14    Ank3      + protein_coding
+3 chr14 31251449 31259944 ENSMUSG00000021901.10    Bap1      + protein_coding
+       tss            ensembl   center ambiguous_symbol
+1 34485893 ENSMUSG00000032036 34761304            FALSE
+2 69398772 ENSMUSG00000069601 69713105            FALSE
+3 31251449 ENSMUSG00000021901 31255696            FALSE
+  end_difference     n
+1           -462     1
+2           -180     1
+3             -1 20593
+4            178     1
+5            460     1
+  in_evoC clean overlapping_gene     n
+1   FALSE FALSE            FALSE    18
+2   FALSE FALSE             TRUE     5
+3   FALSE  TRUE            FALSE    58
+4   FALSE  TRUE             TRUE    67
+5    TRUE FALSE            FALSE  1334
+6    TRUE FALSE             TRUE   337
+7    TRUE  TRUE            FALSE 14805
+8    TRUE  TRUE             TRUE  4117
+  direction valid_summit     n
+1      gain        FALSE     4
+2      gain         TRUE 16560
+3      loss        FALSE     2
+4      loss         TRUE  5007
+5     other        FALSE    19
+6     other         TRUE 19277
+  chrom     start       end center source_row
+1  chr5   4191070   4194397     -1       2430
+2  chr3 135686999 135694927     -1       7343
+3  chr1  15421155  15424459     -1      15857
+4  chr9  99476178  99480035     -1      17255
+5  chr8 116534035 116536303     -1      19100
+6 chr18  75820327  75820510     -1      20994
+atac 74435 peaks, 69836 valid centers
+me3 18201 peaks, 18194 valid centers
+ac 25150 peaks, 25146 valid centers
+ring 16862 peaks, 16861 valid centers
+P13 95425 bins. Largest discrepancy with recorded PC1 difference 3.333339e-10 
+adult 95460 bins. Largest discrepancy with recorded PC1 difference 3.333339e-10 
+Saved all region definitions and input hashes in 03_regions/tables 
+	Command being timed: "Rscript 03_regions/section_03a_genes_and_peaks.R"
+	User time (seconds): 29.73
+	System time (seconds): 0.86
+	Percent of CPU this job got: 108%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1003116
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 438
+	Minor (reclaiming a frame) page faults: 265536
+	Voluntary context switches: 756
+	Involuntary context switches: 289
+	Swaps: 0
+	File system inputs: 222560
+	File system outputs: 49048
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 09:55:35 UTC 2026

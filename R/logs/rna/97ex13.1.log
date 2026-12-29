@@ -1,0 +1,36 @@
+Tue Dec 29 03:21:42 UTC 2026
+ Rscript 97_explanations/section_97ex13_active_and_quiet.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+         public_name       date genotype active_share quiet_share  relative
+1 H2AK119ubLateCtrl1 2023-09-27     ctrl    0.1031598   0.5168755 -2.324936
+2 H2AK119ubLateCtrl2 2024-01-03     ctrl    0.0810316   0.5153625 -2.669031
+3 H2AK119ubLateCtrl3 2024-07-25     ctrl    0.1034242   0.4841943 -2.227012
+4 H2AK119ubLateCtrl4 2024-07-25     ctrl    0.1130972   0.4552757 -2.009177
+5 H2AK119ubLateCtrl5 2025-05-14     ctrl    0.1052396   0.4889844 -2.216110
+6 H2AK119ubLateCtrl6 2025-05-14     ctrl    0.1052307   0.4699139 -2.158841
+# A tibble: 4 × 8
+  date       controls mutants active  quiet response offset shifted
+  <chr>         <int>   <int>  <dbl>  <dbl>    <dbl>  <dbl>   <dbl>
+1 2023-09-27        1       1  0.153 -0.138    0.292 -0.299   0.292
+2 2024-01-03        1       1  0.515 -0.204    0.718 -0.435   0.718
+3 2024-07-25        2       2  0.368 -0.174    0.543 -0.170   0.543
+4 2025-05-14        2       2  0.282 -0.140    0.422 -0.200   0.422
+# A tibble: 1 × 8
+  dates positive minimum maximum active  quiet relative offset
+  <int>    <int>   <dbl>   <dbl>  <dbl>  <dbl>    <dbl>  <dbl>
+1     4        4   0.292   0.718  0.330 -0.164    0.494 -0.276
+   q splits     early   reserved         ub earlier_decile         step
+1  0      6 0.1227236 0.07618436 0.07618436             NA           NA
+2  1      6 0.1415455 0.15325507 0.15325507     0.07618436  0.077070712
+3  2      6 0.1436057 0.20268080 0.20268080     0.15325507  0.049425727
+4  3      6 0.1632768 0.24454594 0.24454594     0.20268080  0.041865139
+5  4      6 0.1873303 0.28694584 0.28694584     0.24454594  0.042399902
+6  5      6 0.1811264 0.28484938 0.28484938     0.28694584 -0.002096453
+7  6      6 0.1965968 0.31529091 0.31529091     0.28484938  0.030441524
+8  7      6 0.2049266 0.33440905 0.33440905     0.31529091  0.019118142
+9  8      6 0.2348088 0.39178476 0.39178476     0.33440905  0.057375705
+10 9      6 0.2708190 0.45603687 0.45603687     0.39178476  0.064252114
+Saved individual dates, log2 ratios and activity deciles in 97_explanations/tables 
+Tue Dec 29 03:21:43 UTC 2026

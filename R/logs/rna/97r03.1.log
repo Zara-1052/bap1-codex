@@ -1,0 +1,59 @@
+Tue Dec 29 02:38:35 UTC 2026
+ Rscript 97_rna_discussion/section_97r03_cac_directions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+           
+             FALSE   TRUE
+  down           2   1192
+  invariant    326 189720
+  up             3   7515
+           
+            decrease increase missing    tie
+  down          1099       95       0      0
+  invariant   107357    82599      60     30
+  up             123     7395       0      0
+     row  chr     start       end group width reference_cg sites    control
+1 105152 chr1  24226062  24226463    up   401            1    17  0.6151557
+2 106587 chr1 124148461 124148862    up   401            3    11  0.1797874
+3 106626 chr1  48533301  48533702    up   401            2    11  0.2125978
+4 107322 chr1 177365662 177366063    up   401            4     5  2.1719210
+5 108123 chr1 193252724 193253125    up   401            6    11  1.0048370
+6 108190 chr1 193296720 193297121    up   401            2    40 10.1609797
+     mutant     points direction      Fold         FDR core_cre signal_ok
+1 0.3981065 -1.2767598  decrease 0.9555220 0.002075779    FALSE      TRUE
+2 0.1070245 -0.6614809  decrease 0.8848367 0.010138212    FALSE      TRUE
+3 0.1524429 -0.5468631  decrease 1.0001596 0.010375472    FALSE      TRUE
+4 2.1087710 -1.2630001  decrease 0.9078967 0.017475398    FALSE      TRUE
+5 0.9308145 -0.6729317  decrease 0.9176396 0.027657793    FALSE      TRUE
+6 9.0462643 -2.7867886  decrease 0.9437106 0.028737128    FALSE      TRUE
+  group_new control_pct mutant_pct      delta     call no_reference_CG
+1        up    3.618563   2.341803 -1.2767598 decrease           FALSE
+2        up    1.634431   0.972950 -0.6614809 decrease           FALSE
+3        up    1.932707   1.385844 -0.5468631 decrease           FALSE
+4        up   43.438420  42.175420 -1.2630001 decrease           FALSE
+5        up    9.134882   8.461950 -0.6729317 decrease           FALSE
+6        up   25.402449  22.615661 -2.7867886 decrease           FALSE
+  within_axis
+1        TRUE
+2        TRUE
+3        TRUE
+4        TRUE
+5        TRUE
+6        TRUE
+  subset     group n_input n_with_sites missing n_increase n_decrease n_within
+1 noncre      down    1194         1194       0         95       1099        0
+2 noncre invariant  190046       189986      60      82599     107357       30
+3 noncre        up    7518         7518       0       7395        123        0
+4   noCG      down      25           25       0          0         25        0
+5   noCG invariant    5750         5723      27       2953       2768        2
+6   noCG        up     634          634       0        623         11        0
+  below_axis above_axis    pct_up   pct_down
+1         33          0  7.956449  92.043551
+2         15          5 43.476361  56.507848
+3          0         47 98.363927   1.636073
+4          2          0  0.000000 100.000000
+5          0          0 51.598812  48.366241
+6          0          9 98.264984   1.735016
+Saved 198698 observed intervals and 639 exceptions under 97_rna_discussion/tables 
+Tue Dec 29 02:38:45 UTC 2026

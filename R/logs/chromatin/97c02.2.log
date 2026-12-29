@@ -1,0 +1,47 @@
+Tue Dec 29 02:31:10 UTC 2026
+Rscript 97_chromatin_discussion/section_97c02_other_marks.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        batch               track condition     T_read
+1  2024-01-03 adult_ac_ctrl_all_1      ctrl 2855383646
+2  2024-08-12 adult_ac_ctrl_all_2      ctrl 3120912624
+3  2024-08-12 adult_ac_ctrl_all_3      ctrl 3140950532
+4  2025-04-01 adult_ac_ctrl_all_4      ctrl 2870837424
+5  2025-04-01 adult_ac_ctrl_all_5      ctrl 2795753062
+6  2024-01-03  adult_ac_mut_all_1       mut 2764838544
+7  2024-08-12  adult_ac_mut_all_2       mut 3587563006
+8  2024-08-12  adult_ac_mut_all_3       mut 4341534934
+9  2025-04-01  adult_ac_mut_all_4       mut 3107911028
+10 2025-04-01  adult_ac_mut_all_5       mut 3226415707
+           
+            ctrl mut
+  H2A.Z        5   5
+  H2A.Zub      6   6
+  H2AK119ub    6   6
+  H3K27ac      5   5
+  H3K27me3     4   4
+  H3K36me3     6   6
+  MeCP2-GST    8   8
+[1] -0.04648936
+  mark_name n_ctrl n_mut          method     offset   percent
+1 H2AK119ub      6     6 mean over dates -0.2764747 -17.43941
+2   H3K27ac      5     5 mean over dates  0.1515952  11.07970
+3  H3K27me3      4     4 mean over dates  0.2363664  17.80219
+4     H2A.Z      5     5          pooled -0.2208751 -14.19552
+5   H2A.Zub      6     6          pooled -0.2854157 -17.94949
+6  H3K36me3      6     6          pooled -0.1919052 -12.45512
+7 MeCP2-GST      8     8          pooled -0.2109801 -13.60499
+  mark_name     offset reported_direction moves_in_reported_direction
+1 H2AK119ub -0.2764747               loss                        TRUE
+2   H3K27ac  0.1515952               gain                        TRUE
+3  H3K27me3  0.2363664               loss                       FALSE
+     region control mutant rescaled_mutant initial_percent apparent_percent
+1 unchanged     100    100        83.33333               0        -16.66667
+2    gained     100    150       125.00000              50         25.00000
+3  depleted     100     80        66.66667             -20        -33.33333
+  genotype domain active ratio relative_percent
+1  control    100     10  10.0                0
+2   mutant    100     40   2.5              -75
+Saved mark totals and separate numerical illustrations in 97_chromatin_discussion/tables 
+Tue Dec 29 02:31:10 UTC 2026
+status=0

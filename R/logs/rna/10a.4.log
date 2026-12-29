@@ -1,0 +1,63 @@
+Tue Dec 29 03:47:03 UTC 2026
+Rscript 10_rna/section_10a_samples.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+10_rna/tables/public_original_fastqs.tsv   24 rows
+, , route = local_sra_fastq
+
+       group
+stage   ctrl mut
+  adult    7   7
+  p12      0   0
+
+, , route = public_original_fastq
+
+       group
+stage   ctrl mut
+  adult    0   0
+  p12      5   3
+
+, , route = public_sra_archive
+
+       group
+stage   ctrl mut
+  adult    0   0
+  p12      0   2
+
+10_rna/tables/public_rnaseq_samples.tsv   24 rows
+, , condition = ctrl
+
+        sex
+age_days female male
+     11       0    2
+     12       1    2
+     50       0    2
+     82       0    2
+     113      1    0
+     122      0    1
+     126      1    0
+
+, , condition = mut
+
+        sex
+age_days female male
+     11       1    1
+     12       2    1
+     50       0    2
+     82       0    2
+     113      1    0
+     122      0    1
+     126      1    0
+
+10_rna/tables/public_rnaseq_biology.tsv   24 rows
+Reading gene and transcript rows from /data2/rs_256/rnaseq/mouse/gencode.vM10.annotation.gtf 
+                gene_id gene_id_unversioned gene_symbol chrom    start      end
+1 ENSMUSG00000020661.15  ENSMUSG00000020661      Dnmt3a chr12  3806006  3914443
+2 ENSMUSG00000021901.10  ENSMUSG00000021901        Bap1 chr14 31251449 31259944
+3 ENSMUSG00000024002.16  ENSMUSG00000024002        Brd4 chr17 32196273 32284722
+  strand        biotype
+1      + protein_coding
+2      + protein_coding
+3      - protein_coding
+10_rna/tables/gencode_vM10_genes_bed_coordinates.tsv   48440 rows
+10_rna/tables/gencode_vM10_transcript_gene.tsv   117667 rows
+Tue Dec 29 03:47:21 UTC 2026

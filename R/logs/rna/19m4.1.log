@@ -1,0 +1,43 @@
+Tue Dec 29 04:35:29 UTC 2026
+Rscript 19_long_genes/section_19m4_initial_checks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+             field    n numeric_field failed         first_failure
+1  RNAseqLateCtrl1 1508          TRUE      0                  <NA>
+2  RNAseqLateCtrl2 1508          TRUE      0                  <NA>
+3  RNAseqLateCtrl3 1508          TRUE      0                  <NA>
+4  RNAseqLateCtrl4 1508          TRUE      0                  <NA>
+5  RNAseqLateCtrl5 1508          TRUE      0                  <NA>
+6  RNAseqLateCtrl6 1508          TRUE      0                  <NA>
+7  RNAseqLateCtrl7 1508          TRUE      0                  <NA>
+8   RNAseqLateMut1 1508          TRUE      0                  <NA>
+9   RNAseqLateMut2 1508          TRUE      0                  <NA>
+10  RNAseqLateMut3 1508          TRUE      0                  <NA>
+11  RNAseqLateMut4 1508          TRUE      0                  <NA>
+12  RNAseqLateMut5 1508          TRUE      0                  <NA>
+13  RNAseqLateMut6 1508          TRUE      0                  <NA>
+14  RNAseqLateMut7 1508          TRUE      0                  <NA>
+15     n_junctions 1508          TRUE      0                  <NA>
+16            rule 1508         FALSE   1508 ENSMUSG00000000085.16
+  genes_n pairs    direct   between    noise   earlier   revised     absolute
+1    1219     7 0.1658477 0.1715797 6.981551 0.1658524 0.1658477 4.702198e-06
+      relative failed corrected_gap
+1 2.835171e-05   TRUE             0
+# A tibble: 24 × 7
+   specification read_cut control       checks earlier_failures max_earlier_gap
+   <chr>            <int> <chr>          <int>            <int>           <dbl>
+ 1 main                10 abundance        120              120       0.0000457
+ 2 main                10 average_state    120              120       0.0000436
+ 3 main                10 none             120              120       0.0000515
+ 4 main                10 normal           120              120       0.0000442
+ 5 main                25 abundance        120              120       0.0000531
+ 6 main                25 average_state    120              120       0.0000510
+ 7 main                25 none             120              120       0.0000597
+ 8 main                25 normal           120              120       0.0000517
+ 9 main                50 abundance        120              120       0.0000634
+10 main                50 average_state    120              120       0.0000606
+# ℹ 14 more rows
+# ℹ 1 more variable: max_revised_gap <dbl>
+Saved the two earlier checks and their replacements in 19_long_genes/tables 
+Tue Dec 29 04:35:36 UTC 2026

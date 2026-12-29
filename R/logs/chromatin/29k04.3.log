@@ -1,0 +1,106 @@
+Sun Dec 27 11:04:39 UTC 2026
+Rscript 29_k36/section_29k04_peak_assignments.R
+     mark      n mean_width       sd   min median   max  wide   sig
+   <char>  <int>      <num>    <num> <int>  <num> <int> <int> <int>
+1:    me2 403123   401.3554 10.95241   401    401  1114   438  6626
+2:    me3  39636   401.0000  0.00000   401    401   401     0  1693
+   inconsistent
+          <int>
+1:            0
+2:            0
+   seqnames    start      end width     Conc Conc_ctrl Conc_mut       Fold
+     <char>    <int>    <int> <int>    <num>     <num>    <num>      <num>
+1:    chr18 82920377 82921175   799 3.987178  4.569379 2.995430 -1.1109317
+2:     chr6 21401399 21402117   719 3.429145  2.462465 4.002827  0.8671229
+3:     chr6 27030318 27031076   759 3.645596  2.833327 4.162129  0.7279611
+4:     chr7 92288707 92289454   748 3.997152  3.410266 4.413150  0.5998454
+5:    chr17 12714134 12714905   772 3.463720  3.963021 2.693851 -0.6023300
+6:     chr4 66016871 66017613   743 3.773701  3.236363 4.164323  0.4888081
+            FDR source_row
+          <num>      <int>
+1: 0.0001068043        462
+2: 0.0028643416       1516
+3: 0.0084850997       2385
+4: 0.0203750885       3777
+5: 0.0262320364       4459
+6: 0.0603789981       7523
+
+>> preparing features information...		 2026-12-27 11:04:55 
+>> identifying nearest features...		 2026-12-27 11:04:57 
+>> calculating distance from peak to TSS...	 2026-12-27 11:04:58 
+>> assigning genomic annotation...		 2026-12-27 11:04:58 
+>> adding gene annotation...			 2026-12-27 11:05:22 
+Loading required package: org.Mm.eg.db
+Loading required package: AnnotationDbi
+Loading required package: stats4
+Loading required package: BiocGenerics
+
+Attaching package: ‘BiocGenerics’
+
+The following objects are masked from ‘package:stats’:
+
+    IQR, mad, sd, var, xtabs
+
+The following objects are masked from ‘package:base’:
+
+    anyDuplicated, aperm, append, as.data.frame, basename, cbind,
+    colnames, dirname, do.call, duplicated, eval, evalq, Filter, Find,
+    get, grep, grepl, intersect, is.unsorted, lapply, Map, mapply,
+    match, mget, order, paste, pmax, pmax.int, pmin, pmin.int,
+    Position, rank, rbind, Reduce, rownames, sapply, saveRDS, setdiff,
+    table, tapply, union, unique, unsplit, which.max, which.min
+
+Loading required package: Biobase
+Welcome to Bioconductor
+
+    Vignettes contain introductory material; view with
+    'browseVignettes()'. To cite Bioconductor, see
+    'citation("Biobase")', and for packages 'citation("pkgname")'.
+
+Loading required package: IRanges
+Loading required package: S4Vectors
+
+Attaching package: ‘S4Vectors’
+
+The following objects are masked from ‘package:data.table’:
+
+    first, second
+
+The following object is masked from ‘package:utils’:
+
+    findMatches
+
+The following objects are masked from ‘package:base’:
+
+    expand.grid, I, unname
+
+
+Attaching package: ‘IRanges’
+
+The following object is masked from ‘package:data.table’:
+
+    shift
+
+
+'select()' returned 1:many mapping between keys and columns
+>> assigning chromosome lengths			 2026-12-27 11:05:22 
+>> done...					 2026-12-27 11:05:22 
+   source_row        SYMBOL distanceToTSS     Fold          FDR
+        <int>        <char>         <num>    <num>        <num>
+1:          1       Gm12409          5255 1.979312 1.276287e-20
+2:          2          Dsel      -1686401 2.140910 5.613479e-19
+3:          3          Cdk6         52864 1.825511 1.640567e-18
+4:          4 D730050B12Rik         90414 1.845772 7.189585e-18
+5:          5       Gm10578        -73650 2.064649 2.150119e-17
+6:          6        Nkain3        219306 2.233231 8.252841e-17
+Missing or unassigned me2 peaks 0 missing me2 symbols 2 missing me3 symbols 21 
+     mark genes  tied significant
+   <char> <int> <int>       <int>
+1:    me2  2909     0        2909
+2:    me3 11952   299         333
+TxDb.Mmusculus.UCSC.mm10.knownGene 3.10.0 
+org.Mm.eg.db 3.20.0 
+ChIPseeker 1.42.1 
+Saved all source records and gene nominations under 29_k36/tables/legacy 
+Sun Dec 27 11:05:23 UTC 2026
+status=0

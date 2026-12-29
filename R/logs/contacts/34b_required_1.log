@@ -1,0 +1,100 @@
+Sun Dec 27 10:20:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34b_normalize.R
+41e8b0ccba53f0ecf75c90a547dfbaffd21643493b915d9baebf09997eb108e7  34_regional/section_34b_normalize.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Using coordinates from 34_regional/tables/axis25_minimal.tsv.gz 
+Selected 87797 of 98520 autosomal bins
+             sample  stage age_days    sex n_empty median assigned_in_analysis
+             <char> <char>    <int> <char>   <num>  <int>                <num>
+ 1: RNAseqLateCtrl1  adult      122   male   38783      2              8769311
+ 2: RNAseqLateCtrl2  adult       82   male   37019      2             11982222
+ 3: RNAseqLateCtrl3  adult       82   male   38891      2              9646329
+ 4: RNAseqLateCtrl4  adult      126 female   39063      2              7515669
+ 5: RNAseqLateCtrl5  adult      113 female   38658      2              8752610
+ 6: RNAseqLateCtrl6  adult       50   male   38546      2             10068337
+ 7: RNAseqLateCtrl7  adult       50   male   38707      2              9812468
+ 8:  RNAseqLateMut1  adult      122   male   39438      1              8599530
+ 9:  RNAseqLateMut2  adult       82   male   36881      2             14292359
+10:  RNAseqLateMut3  adult       82   male   37057      3             15031662
+11:  RNAseqLateMut4  adult      126 female   39673      1              8640206
+12:  RNAseqLateMut5  adult      113 female   37615      2              9062768
+13:  RNAseqLateMut6  adult       50   male   37752      2             11563560
+14:  RNAseqLateMut7  adult       50   male   38485      2             10327333
+          TMM effective
+        <num>     <num>
+ 1: 1.0093812   8851578
+ 2: 0.9945561  11916992
+ 3: 1.0059095   9703334
+ 4: 1.0348834   7777841
+ 5: 1.0183198   8912956
+ 6: 0.9729637   9796127
+ 7: 0.9494292   9316244
+ 8: 1.0086862   8674227
+ 9: 1.0091130  14422605
+10: 0.9931995  14929440
+11: 1.0166799   8784324
+12: 1.0546904   9558414
+13: 0.9786723  11316936
+14: 0.9588328   9902185
+    chrom    start      end control   mutant      avg difference counts
+   <char>    <int>    <int>   <num>    <num>    <num>      <num>  <num>
+1:  chr17 88300000 88325000 3.97388 0.439025 2.206452  -3.534855   1131
+    variance RNAseqLateCtrl1 RNAseqLateCtrl2 RNAseqLateCtrl3 RNAseqLateCtrl4
+       <num>           <num>           <num>           <num>           <num>
+1: 0.3628519        4.217961        3.811512        4.204436        4.393898
+   RNAseqLateCtrl5 RNAseqLateCtrl6 RNAseqLateCtrl7 RNAseqLateMut1
+             <num>           <num>           <num>          <num>
+1:        3.621972        3.589289        3.978089    0.002331312
+   RNAseqLateMut2 RNAseqLateMut3 RNAseqLateMut4 RNAseqLateMut5 RNAseqLateMut6
+            <num>          <num>          <num>          <num>          <num>
+1:     -0.2886823      0.4857363      0.7437629      0.4280859       1.317345
+   RNAseqLateMut7
+            <num>
+1:      0.3845966
+Saved TMM factors and local RNA values in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34b_normalize.R"
+	User time (seconds): 6.13
+	System time (seconds): 0.17
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 202092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 66174
+	Voluntary context switches: 40
+	Involuntary context switches: 25
+	Swaps: 0
+	File system inputs: 48
+	File system outputs: 51504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 10:20:42 UTC 2026

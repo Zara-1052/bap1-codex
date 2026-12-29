@@ -1,0 +1,72 @@
+Mon Dec 28 21:16:26 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90h_rna_probes.R
+39988583c58c8d81253844f0a248975360c4da4c15506422c136fc8a12244926  90_genotype/section_90h_rna_probes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    exon  chrom   start0      end strand length
+   <int> <char>    <int>    <int> <char>  <int>
+1:     5  chr14 31253455 31253575      +    120
+2:     6  chr14 31254032 31254094      +     62
+3:    12  chr14 31256660 31256791      +    131
+4:    13  chr14 31257288 31257767      +    479
+                        kmer   feature
+                      <char>    <char>
+1: AAGGCTTCAGTCCTGAGATACAAGC junc_5_13
+2: AGGCTTCAGTCCTGAGATACAAGCG junc_5_13
+3: GGCTTCAGTCCTGAGATACAAGCGG junc_5_13
+4: GCTTCAGTCCTGAGATACAAGCGGA junc_5_13
+5: CTTCAGTCCTGAGATACAAGCGGAA junc_5_13
+6: TTCAGTCCTGAGATACAAGCGGAAG junc_5_13
+    multi in_genome   kept     N
+   <lgcl>    <lgcl> <lgcl> <int>
+1:  FALSE     FALSE   TRUE  6204
+Error in `[.data.table`(assigned, !kept) : 
+  'kept' is not found in calling scope, but it is a column of type logical. If you wish to select rows where that column contains TRUE, or perhaps that column contains row numbers of itself to select, try DT[(col)], DT[DT$col], or DT[col==TRUE] is particularly clear and is optimized. When the first argument inside DT[...] is a single symbol (e.g. DT[var]), data.table looks for var in calling scope.
+Calls: write_precise ... [ -> [.data.table -> stopf -> raise_condition -> signal
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 90_genotype/section_90h_rna_probes.R"
+	User time (seconds): 3.27
+	System time (seconds): 0.54
+	Percent of CPU this job got: 58%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.56
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 403180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 117120
+	Voluntary context switches: 5200
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 1554472
+	File system outputs: 520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Mon Dec 28 21:16:33 UTC 2026

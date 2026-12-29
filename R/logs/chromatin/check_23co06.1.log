@@ -1,0 +1,29 @@
+Mon Dec 28 23:44:22 UTC 2026
+Rscript verification/chromatin/check_23co06.R
+   before start_only   both changed signal readable quiet
+   <lgcl>     <lgcl> <lgcl>   <int>  <int>    <int> <int>
+1:  FALSE       TRUE   TRUE     276    192      162    20
+2:   TRUE       TRUE  FALSE     275    203      181    26
+                            table                 field changed      max_abs
+                           <char>                <char>   <int>        <num>
+1:          percentile_counts.tsv            gain_union      19 1.900000e+01
+2:         percentile_support.tsv            outside_up      12 1.620000e+02
+3:         percentile_support.tsv outside_up_and_active      12 2.800000e+01
+4:                  quiet_p99.tsv                     n      12 2.000000e+01
+5:             reference_sets.tsv                     n       3 1.620000e+02
+6:             reference_sets.tsv          bins_removed       3 1.620000e+02
+7: claim1_top1pct_composition.tsv               up_frac      12 1.806613e-05
+28_redteam 9 unchanged exports including date-level and mean offsets.
+                            table                 field changed      max_abs
+                           <char>                <char>   <int>        <num>
+1:          percentile_counts.tsv            gain_union      18 8.000000e+00
+2:         percentile_support.tsv            outside_up      12 1.900000e+01
+3:         percentile_support.tsv outside_up_and_active      12 1.100000e+01
+4:                  quiet_p99.tsv                     n      12 6.000000e+00
+5:             reference_sets.tsv                     n       3 1.900000e+01
+6:             reference_sets.tsv          bins_removed       3 1.900000e+01
+7: claim1_top1pct_composition.tsv               up_frac      11 1.091171e-05
+28_redteam_half_open 9 unchanged exports including date-level and mean offsets.
+Both histogram changes verified at every changed position and library.
+Mon Dec 28 23:44:35 UTC 2026
+status=0

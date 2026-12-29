@@ -1,0 +1,59 @@
+Sun Dec 27 14:45:02 UTC 2026
+ Rscript 29_marker/section_29m12_positional_density.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+           key condition collection    sex   used
+        <char>    <char>     <IDat> <char> <lgcl>
+1: SRR37101533      ctrl 2024-01-03 female  FALSE
+2: SRR37101532      ctrl 2024-07-25   male   TRUE
+3: SRR37101531      ctrl 2025-05-14 female   TRUE
+4: SRR37101530      ctrl 2025-05-14 female   TRUE
+5: SRR37101529       mut 2024-07-25   male   TRUE
+6: SRR37101528       mut 2025-05-14 female   TRUE
+7: SRR37101526       mut 2025-05-14 female   TRUE
+            2024-01-03 2024-08-12 2025-04-01 sex comparison
+SRR37101562          1          0          0   1          0
+SRR37101561          0          1          0   1          0
+SRR37101559          0          1          0   0          0
+SRR37101558          0          0          1   1          0
+SRR37101557          0          0          1   1          0
+SRR37101556          1          0          0   1          1
+SRR37101555          0          1          0   1          1
+SRR37101554          0          1          0   0          1
+SRR37101553          0          0          1   1          1
+SRR37101552          0          0          1   1          1
+            key  group collection level_first level_other   contrast     area
+         <char> <char>     <IDat>       <num>       <num>      <num>   <char>
+ 1: SRR37101556    mut 2024-01-03   1.1131572   1.7373544 -0.6422348 promoter
+ 2: SRR37101555    mut 2024-08-12   1.0159650   1.5212478 -0.5824045 promoter
+ 3: SRR37101554    mut 2024-08-12   0.9515750   1.3551999 -0.5101164 promoter
+ 4: SRR37101553    mut 2025-04-01   1.1676193   1.6256001 -0.4774024 promoter
+ 5: SRR37101552    mut 2025-04-01   1.1010890   1.5140196 -0.4594528 promoter
+ 6: SRR37101556    mut 2024-01-03   0.3037628   0.7530847 -1.3098668 interior
+ 7: SRR37101555    mut 2024-08-12   0.3605386   0.6878960 -0.9320368 interior
+ 8: SRR37101554    mut 2024-08-12   0.3920539   0.6630357 -0.7580346 interior
+ 9: SRR37101553    mut 2025-04-01   0.3651363   0.8058885 -1.1421449 interior
+10: SRR37101552    mut 2025-04-01   0.3637007   0.7665009 -1.0755359 interior
+                           area  group   estimate        low       high     n
+                         <char> <char>      <num>      <num>      <num> <int>
+1:                     promoter    mut -0.5343222 -0.6292673 -0.4393770     5
+2:                     interior    mut -1.0435238 -1.3036983 -0.7833493     5
+3:                        whole    mut -0.8219817 -0.9956635 -0.6482998     5
+4:      interior_minus_promoter    mut -0.5092016 -0.7531879 -0.2652153     5
+5: first_interior_over_promoter    mut -1.5845402 -1.8577068 -1.3113737     5
+6: other_interior_over_promoter    mut -1.0753386 -1.1940138 -0.9566634     5
+      chr_low   chr_high    minimum    maximum
+        <num>      <num>      <num>      <num>
+1: -0.7305903 -0.3218547 -0.6422348 -0.4594528
+2: -1.3270756 -0.6516659 -1.3098668 -0.7580346
+3: -1.0462013 -0.5047111 -1.0040844 -0.6358668
+4: -0.7516932 -0.1952945 -0.6676320 -0.2479183
+5: -1.8244354 -1.2796726 -1.8736402 -1.2792655
+6: -1.1526509 -1.0178376 -1.2060081 -0.9820245
+     mark   estimate         low        high      chr_low    chr_high
+   <char>      <num>       <num>       <num>        <num>       <num>
+1:    me1  0.1248464  0.08556445  0.16412834 -0.007355444  0.25063785
+2:     ac -0.5092016 -0.75318793 -0.26521534 -0.751693199 -0.19529454
+3:  adult -0.2435475 -0.50290159  0.01580665 -0.566225818  0.06287389
+4:     k4 -1.2855864 -1.47762438 -1.09354846 -1.735454565 -0.73977275
+Saved 1296 regional contrasts and the per-library measurements in 29_marker/tables 
+Sun Dec 27 14:45:07 UTC 2026

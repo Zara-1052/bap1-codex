@@ -1,0 +1,119 @@
+Tue Dec 29 02:47:38 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89f_sensitivity.R
+237651041201ae5048088491e4ef3548313498bdb0d2250aeb4cc000dc8843da  89_kinetics/section_89f_sensitivity.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                  U        M         H
+P12_ctrl   62.75606 29.13640  8.107534
+P12_mut    61.86068 30.05128  8.088031
+adult_ctrl 68.63727 16.46381 14.898912
+adult_mut  57.97116 24.05946 17.969386
+$status
+[1] "mutant total unreached"
+
+$total_normal
+[1] -5.881209
+
+$total_mutant
+[1] 3.889527
+
+$at74_sum_err
+[1] 8.022144
+
+# A tibble: 20 × 4
+   direction version            status                     n
+   <chr>     <chr>              <chr>                  <int>
+ 1 by_mean   all_unknown_h      fitted                     3
+ 2 by_mean   all_unknown_h      mutant total unreached     1
+ 3 by_mean   all_unknown_m      fitted                     3
+ 4 by_mean   all_unknown_m      mutant total unreached     1
+ 5 by_mean   error_control      fitted                     3
+ 6 by_mean   error_control      mutant total unreached     1
+ 7 by_mean   error_missing_to_m fitted                     3
+ 8 by_mean   error_missing_to_m mutant total unreached     1
+ 9 by_mean   raw                fitted                     3
+10 by_mean   raw                mutant total unreached     1
+11 gain      all_unknown_h      fitted                    13
+12 gain      all_unknown_m      fitted                    13
+13 gain      error_control      fitted                    13
+14 gain      error_missing_to_m fitted                    13
+15 gain      raw                fitted                    46
+16 loss      all_unknown_h      fitted                    13
+17 loss      all_unknown_m      fitted                    13
+18 loss      error_control      fitted                    13
+19 loss      error_missing_to_m fitted                    13
+20 loss      raw                fitted                    46
+# A tibble: 5 × 7
+  version            h_obs h_pred h_error h_resid_linear h_resid_share progress
+  <chr>              <dbl>  <dbl>   <dbl>          <dbl>         <dbl>    <dbl>
+1 all_unknown_h       22.4   21.7   0.764           4.76          2.71    0.740
+2 all_unknown_m       22.3   21.6   0.755           4.77          2.71    0.740
+3 error_control       22.6   21.8   0.758           4.95          2.83    0.742
+4 error_missing_to_m  22.6   21.9   0.716           4.94          2.78    0.744
+5 raw                 22.3   21.6   0.759           4.77          2.72    0.740
+# A tibble: 6 × 8
+  direction selection h_error h_error_lo h_error_hi progress within at74_sum_err
+  <chr>     <chr>       <dbl>      <dbl>      <dbl>    <dbl> <lgl>         <dbl>
+1 gain      ac_down    -9.22      -9.69    -8.74       1.31  FALSE      11.9    
+2 gain      ac_up       2.26       2.13     2.40       0.771 TRUE        0.785  
+3 gain      at_least…  -0.148     -0.292   -0.00399    0.918 TRUE        4.13   
+4 loss      ac_down     3.92       3.63     4.20       0.461 TRUE        9.22   
+5 loss      ac_up      -0.741     -0.936   -0.547      0.946 TRUE       -6.21   
+6 loss      at_least…   0.759      0.578    0.940      0.740 TRUE       -0.00118
+# A tibble: 6 × 3
+  sex   status                     n
+  <chr> <chr>                  <int>
+1 F     fitted                   580
+2 F     mutant total unreached    20
+3 M     fitted                   580
+4 M     mutant total unreached    20
+5 both  fitted                   580
+6 both  mutant total unreached    20
+216 models, 1824 omissions, 1800 split estimates in 89_kinetics/tables 
+	Command being timed: "Rscript 89_kinetics/section_89f_sensitivity.R"
+	User time (seconds): 10.75
+	System time (seconds): 0.15
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 204676
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 62363
+	Voluntary context switches: 30
+	Involuntary context switches: 16
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 43928
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:47:49 UTC 2026

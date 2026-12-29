@@ -1,0 +1,123 @@
+Sat Dec 26 10:28:36 UTC 2026
+Rscript 17_introns/section_17d_pair_diagnostic.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning messages:
+1: package ‘Rsamtools’ was built under R version 4.4.3 
+2: package ‘GenomicAlignments’ was built under R version 4.4.3 
+3: package ‘matrixStats’ was built under R version 4.4.3 
+4: package ‘dplyr’ was built under R version 4.4.3 
+                  gid   gene_symbol strand
+1  ENSMUSG00000041670         Rims1      -
+2  ENSMUSG00000040943          Tet2      -
+3  ENSMUSG00000034832          Tet3      -
+4  ENSMUSG00000004099         Dnmt1      -
+5  ENSMUSG00000047146          Tet1      -
+6  ENSMUSG00000035864          Syt1      -
+7  ENSMUSG00000025576        Rbfox3      -
+8  ENSMUSG00000021596         Mctp1      +
+9  ENSMUSG00000061080         Lsamp      +
+10 ENSMUSG00000022708        Zbtb20      +
+11 ENSMUSG00000002489         Tiam1      -
+12 ENSMUSG00000064138       Fam172a      +
+13 ENSMUSG00000026179          Pnkd      +
+14 ENSMUSG00000055320         Tead1      +
+15 ENSMUSG00000020042        Btbd11      +
+16 ENSMUSG00000032202        Rab27a      +
+17 ENSMUSG00000063434        Sorcs3      +
+18 ENSMUSG00000070345          Hsf5      +
+19 ENSMUSG00000056832         Ttc26      +
+20 ENSMUSG00000021277         Traf3      +
+21 ENSMUSG00000054509         Parp4      +
+22 ENSMUSG00000042641         Rgsl1      -
+23 ENSMUSG00000021196          Pfkp      -
+24 ENSMUSG00000032534         Cep63      -
+25 ENSMUSG00000038770         Kpna7      -
+26 ENSMUSG00000026637         Traf5      -
+27 ENSMUSG00000025220         Mgea5      -
+28 ENSMUSG00000021549         Rasa1      -
+29 ENSMUSG00000032985 5730522E02Rik      -
+30 ENSMUSG00000034761        Map4k5      -
+31 ENSMUSG00000055523        Gucy2g      -
+RNAseqLateCtrl2 cumulative comparisons 620 
+RNAseqLateCtrl6 cumulative comparisons 1240 
+RNAseqLateMut2 cumulative comparisons 1860 
+RNAseqLateMut6 cumulative comparisons 2480 
+featureCounts -p --countReadPairs -B -Q 30 -s 2 --nonSplitOnly --fracOverlap 1 -F SAF -a /data2/bap1-r/work/rna/rna_overlap_diagnostic/selected.saf --tmpDir /data2/bap1-r/work/rna/rna_overlap_diagnostic -T 1 -o /data2/bap1-r/work/rna/rna_overlap_diagnostic/counts.tsv -R CORE --Rpath /data2/bap1-r/work/rna/rna_overlap_diagnostic /data2/bap1-r/work/rna/rna_overlap_diagnostic/selected.bam 
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 1 BAM file                                       ||
+||                                                                            ||
+||                           selected.bam                                     ||
+||                                                                            ||
+||             Output file : counts.tsv                                       ||
+||                 Summary : counts.tsv.summary                               ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : selected.saf (SAF)                               ||
+||      Dir for temp files : /data2/bap1-r/work/rna/rna_overlap_diagnostic    ||
+||      Assignment details : <input_file>.featureCounts                       ||
+||     Details output path : /data2/bap1-r/work/rna/rna_overlap_diagnostic    ||
+||                                                                            ||
+||                                                                            ||
+||                 Threads : 1                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||        Split alignments : only exonic alignments                           ||
+||   Min overlapping bases : 1                                                ||
+||   Min overlapping frac. : 100.0% to reads                                  ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file selected.saf ...                                      ||
+||    Features : 137                                                          ||
+||    Meta-features : 40                                                      ||
+||    Chromosomes/contigs : 4                                                 ||
+||                                                                            ||
+|| Process BAM file selected.bam...                                           ||
+||    Strand specific : reversely stranded                                    ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 93918                                                ||
+||    Successfully assigned alignments : 8477 (9.0%)                          ||
+||    Running time : 0.00 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/data2/bap1-r/work/rna/  ||
+|| rna_overlap_diagnostic/counts.tsv.summary"                                 ||
+||                                                                            ||
+\\============================================================================//
+
+   overlaps clipped insertion deletion                        reason     n
+1     FALSE   FALSE     FALSE    FALSE                      Assigned  4192
+2     FALSE   FALSE     FALSE     TRUE                      Assigned    29
+3     FALSE   FALSE      TRUE    FALSE Unassigned_Overlapping_Length    43
+4     FALSE   FALSE      TRUE     TRUE Unassigned_Overlapping_Length     1
+5     FALSE    TRUE     FALSE    FALSE Unassigned_Overlapping_Length 43750
+6     FALSE    TRUE     FALSE     TRUE Unassigned_Overlapping_Length   354
+7     FALSE    TRUE      TRUE    FALSE Unassigned_Overlapping_Length   262
+8     FALSE    TRUE      TRUE     TRUE Unassigned_Overlapping_Length     1
+9      TRUE   FALSE     FALSE    FALSE                      Assigned  4138
+10     TRUE   FALSE     FALSE     TRUE                      Assigned    20
+11     TRUE   FALSE      TRUE    FALSE                      Assigned     1
+12     TRUE   FALSE      TRUE    FALSE Unassigned_Overlapping_Length    15
+13     TRUE    TRUE     FALSE    FALSE                      Assigned    85
+14     TRUE    TRUE     FALSE    FALSE Unassigned_Overlapping_Length 40555
+15     TRUE    TRUE     FALSE     TRUE                      Assigned     6
+16     TRUE    TRUE     FALSE     TRUE Unassigned_Overlapping_Length   260
+17     TRUE    TRUE      TRUE    FALSE                      Assigned     6
+18     TRUE    TRUE      TRUE    FALSE Unassigned_Overlapping_Length   197
+19     TRUE    TRUE      TRUE     TRUE Unassigned_Overlapping_Length     3
+Sat Dec 26 10:29:07 UTC 2026

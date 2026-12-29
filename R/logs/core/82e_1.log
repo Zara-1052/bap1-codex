@@ -1,0 +1,61 @@
+Sun Dec 27 14:37:12 UTC 2026
+Rscript 82_spatial_matches/section_82e_held_dates.R
+5c35b51d598ca49c64e19d5d6025db6affb863d43e451d70a05778a16e5fe989  82_spatial_matches/section_82e_held_dates.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 7
+  group       n   ess peak_weight max_mismatch full_ub_D full_ac_D
+  <chr>   <dbl> <dbl>       <dbl>        <dbl>     <dbl>     <dbl>
+1 A        411.  98.8      0.0376      0.00734    0.173    -0.872 
+2 U        723. 142.       0.0327      0.00734    0.565    -0.151 
+3 both    2232. 317.       0.0211      0.00734    0.684    -0.955 
+4 neither  695. 183.       0.0232      0.00734    0.0837   -0.0903
+      term     max_gap mask  spec   model rot fold
+1 logwidth 0.009534435 main group control  20    1
+2 logwidth 0.009211644 main group control  22    1
+3 outeraT2 0.009011519 main group control   9    1
+4 logwidth 0.008812625 main group control  20    0
+5 logwidth 0.008747002 main group control   6    1
+6 logwidth 0.008419982 main group control   6    0
+     mask     spec  model group rot fold   row            w
+1 windows original frozen    Ac   0    0 19122 3.731147e-05
+2 windows original frozen    KR   0    0 19171 6.269075e-04
+3 windows original frozen    KR   0    0 19212 1.495225e-04
+4 windows original frozen    KR   0    0 19232 5.390342e-05
+5 windows original frozen    Ac   0    0 19247 4.983789e-05
+6 windows original frozen    Ac   0    0 19304 2.509890e-04
+# A tibble: 6 × 5
+  spec     group   assignments  rows nonzero
+  <chr>    <chr>         <int> <int>   <int>
+1 original Ac                8 48002   48002
+2 original KR                8 23139   23139
+3 raw_U    Ac                8 12250   12250
+4 raw_U    KR                8  4488    4488
+5 ring     R_below           8  4194    4194
+6 ring     R_gain            8  1140    1140
+4608 group checks and 33408 term checks in 82_spatial_matches/tables 
+	Command being timed: "Rscript 82_spatial_matches/section_82e_held_dates.R"
+	User time (seconds): 2.16
+	System time (seconds): 0.14
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 169352
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 49262
+	Voluntary context switches: 27
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6168
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 14:37:14 UTC 2026

@@ -1,0 +1,90 @@
+Sun Dec 27 11:40:40 UTC 2026
+Rscript 73_prefix_comparisons/section_73d_response_tails.R
+9dfd8d7f1cea3364e39a0a91db5046e85e1df7665a710eeb999a4536c3a7eb41  73_prefix_comparisons/section_73d_response_tails.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+764 eligible of 1843 long genes. Excluded by expression or missing RNA
+  both_assayed active_gc active_pc   n
+1        FALSE     FALSE     FALSE  54
+2        FALSE     FALSE      TRUE   1
+3        FALSE      TRUE     FALSE  58
+4         TRUE     FALSE     FALSE 279
+5         TRUE     FALSE      TRUE  41
+6         TRUE      TRUE     FALSE 646
+    id    name chrom     start       end length    n      gc56       pc56
+1   34   Ncoa2  chr1  13139104  13374083 234979  729 146.60039   98.11699
+2   82 Col19a1  chr1  24261889  24587472 325583  588  64.28863   48.20921
+3 7281   Itpr1  chr6 108213095 108551109 338014 1341  71.05937 4181.15739
+   variable edge     boundary n_equal
+1      gc56    0 1.015012e+01       1
+2      gc56    1 6.888952e+01       0
+3      gc56    2 1.391704e+02       0
+4      gc56    3 2.627279e+02       0
+5      gc56    4 1.831697e+04       1
+6      pc56    0 1.003676e+01       1
+7      pc56    1 2.574227e+01       0
+8      pc56    2 5.094383e+01       0
+9      pc56    3 1.164608e+02       0
+10     pc56    4 4.245265e+03       1
+11   length    0 1.000550e+05       1
+12   length    1 1.308683e+05       0
+13   length    2 2.167620e+05       0
+14   length    3 1.612060e+06       1
+      id    name group rank_in_cell      train       test        tail
+1   3237  Med12l    32            1 -4.2761030 -2.4812183 strong_loss
+2  13526    Gas7    32            2 -3.6729426 -2.9551676 strong_loss
+3  19912     Dym    32            3 -3.0428989 -2.8970408 strong_loss
+4   8758   Igf1r    32            4 -3.0355216 -2.6319626 strong_loss
+5  14608   Ncoa1    32            5 -2.6719388 -0.8018041      middle
+6    617  Clasp1    32            6 -2.6206452 -1.1275449      middle
+7   1535 Ralgps1    32            7 -2.5561966 -1.8848517      middle
+8  13139    Eml6    32            8 -2.1329060 -1.8006276      middle
+9  15089   Unc79    32            9 -1.9004190 -0.5254847      middle
+10 19316  Fbxl17    32           10 -1.4486302 -0.4074153      middle
+11 20340    Gnaq    32           11 -1.3270359 -1.0056478      middle
+12  5172  Vps13d    32           12 -1.2706000 -0.2227272      middle
+13    34   Ncoa2    32           13 -1.2204110 -0.6413461      middle
+14 16004   Rab3c    32           14 -1.1395833 -2.0643979      middle
+15 19517    Cdh2    32           15 -0.7601215 -0.9650246      middle
+16 16280    Erc2    32           16 -0.2190476  0.1728886   weak_loss
+17  3735   Kcnd3    32           17  0.3132440 -0.7209003   weak_loss
+18  6753    Dgki    32           18  0.5886064  1.6455238   weak_loss
+19  3218   Dclk1    32           19  0.7930836  0.4200262   weak_loss
+         tail   n
+1      middle 420
+2 strong_loss 172
+3   weak_loss 172
+         tail genes   length     gc56      pc56      train      test train_pc
+1      middle   420 219578.0 225.6412 120.11923 -1.7263851 -1.348684 2.342877
+2 strong_loss   172 210718.9 370.0611  94.20977 -3.5010395 -2.551432 2.055139
+3   weak_loss   172 268689.3 245.4351  99.53995 -0.1181905 -0.200186 2.802266
+   test_pc  gc_base  pc_base
+1 2.616074 16.79308 24.95554
+2 1.478794 18.93265 25.90364
+3 2.838954 15.74105 24.55489
+Training and held-out values saved in 73_prefix_comparisons/tables 
+	Command being timed: "Rscript 73_prefix_comparisons/section_73d_response_tails.R"
+	User time (seconds): 1.05
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 160100
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 46105
+	Voluntary context switches: 31
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:40:41 UTC 2026

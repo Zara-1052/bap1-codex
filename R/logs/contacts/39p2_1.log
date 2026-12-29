@@ -1,0 +1,64 @@
+Sun Dec 27 12:45:16 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=4;  Rscript 39_trans/section_39p2_original_maps.R
+91b02b19da7fcef439f9f5a70c9791c086b5b435306cdce908b79f4869d89791  39_trans/section_39p2_original_maps.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+adult_mut autosomal trans 209416504 of 1359503593 contacts
+adult_ctrl autosomal trans 227688806 of 1464074450 contacts
+P13_mut autosomal trans 402582817 of 1814089850 contacts
+P13_ctrl autosomal trans 397638809 of 1731101552 contacts
+Key: <id>
+           id      total replicate_contacts inter_pairs inter_sum  intra_sum
+       <char>      <int>              <int>       <int>     <int>      <int>
+1:   P13_ctrl 1731101552         1731212462   173017819 397638809 1248711197
+2:    P13_mut 1814089850         1814205037   172306148 402582817 1338898643
+3: adult_ctrl 1464074450         1464383548   122820041 227688806 1192222403
+4:  adult_mut 1359503593         1359750716   115987609 209416504 1108597324
+Error: all(depth$total == depth$replicate_contacts) is not TRUE
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 39_trans/section_39p2_original_maps.R"
+	User time (seconds): 247.50
+	System time (seconds): 7.46
+	Percent of CPU this job got: 341%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 665084
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3003155
+	Voluntary context switches: 11183
+	Involuntary context switches: 811
+	Swaps: 0
+	File system inputs: 1586832
+	File system outputs: 64
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 12:46:31 UTC 2026

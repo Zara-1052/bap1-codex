@@ -1,0 +1,15 @@
+::rbindlist(keys)
+  coords <- c("chrom","start","end")
+  stopifnot(!anyDuplicated(coordinates,by=coords),!anyDuplicated(bed,by=coords))
+  index <- bed[coordinates,on=coords,which=TRUE]
+  if (anyNA(index)) {
+    print(head(coordinates[is.na(index)]))
+    stop("State matrix contains an unknown coordinate in ",spec$matrix)
+  }
+  stopifnot(all(coordinates$reported==bed$number[index]))
+  coordinates[,bed_row:=bed$row[index]]
+  profile <- profile/n
+  stopifnot(max(abs(colMeans(full)-colMeans(profile)))<1e-10,
+            max(abs(colMeans(centre)-colMeans(profile[451:550,])))<1e-10)
+  list(keys=coordinates,profile=profile,window=full,centre=centre,sequential=sequential)
+}

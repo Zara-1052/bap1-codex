@@ -1,0 +1,64 @@
+Sat Dec 26 13:42:02 UTC 2026
+Rscript 18_local_rna/section_18y3_held_out_dna.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                sample_id stage batch    sex condition offset
+1  evoC-Bap1-P12-ctrl-F-1   P12     3 female   control      0
+2  evoC-Bap1-P12-ctrl-F-2   P12     3 female   control      1
+3  evoC-Bap1-P12-ctrl-M-1   P12     3   male   control      2
+4  evoC-Bap1-P12-ctrl-M-2   P12     3   male   control      3
+5   evoC-Bap1-P12-mut-F-1   P12     3 female    mutant      4
+6   evoC-Bap1-P12-mut-F-2   P12     3 female    mutant      5
+7   evoC-Bap1-P12-mut-M-1   P12     3   male    mutant      6
+8   evoC-Bap1-P12-mut-M-2   P12     3   male    mutant      7
+9        evoC-Bap1-ctrl-F adult     1 female   control      8
+10    evoC-Bap1-ctrl-F-B2 adult     2 female   control      9
+11       evoC-Bap1-ctrl-M adult     1   male   control     10
+12    evoC-Bap1-ctrl-M-B2 adult     2   male   control     11
+13        evoC-Bap1-mut-F adult     1 female    mutant     12
+14     evoC-Bap1-mut-F-B2 adult     2 female    mutant     13
+15        evoC-Bap1-mut-M adult     1   male    mutant     14
+16     evoC-Bap1-mut-M-B2 adult     2   male    mutant     15
+chr1 8809 tiles, 66237 CpGs, maximum difference in means 5.781047e-09 pp
+chr2 10840 tiles, 83255 CpGs, maximum difference in means 6.142251e-09 pp
+chr3 5353 tiles, 40042 CpGs, maximum difference in means 6.046264e-09 pp
+chr4 10472 tiles, 83160 CpGs, maximum difference in means 5.963344e-09 pp
+chr5 9369 tiles, 74738 CpGs, maximum difference in means 6.192153e-09 pp
+chr6 7120 tiles, 52681 CpGs, maximum difference in means 6.277844e-09 pp
+chr7 7813 tiles, 60931 CpGs, maximum difference in means 6.437148e-09 pp
+chr8 7108 tiles, 57949 CpGs, maximum difference in means 6.140702e-09 pp
+chr9 8457 tiles, 63892 CpGs, maximum difference in means 5.855327e-09 pp
+chr10 6086 tiles, 47643 CpGs, maximum difference in means 5.360953e-09 pp
+chr11 11038 tiles, 88024 CpGs, maximum difference in means 5.548642e-09 pp
+chr12 5983 tiles, 45497 CpGs, maximum difference in means 4.685042e-09 pp
+chr13 4812 tiles, 36502 CpGs, maximum difference in means 4.96216e-09 pp
+chr14 4925 tiles, 36915 CpGs, maximum difference in means 4.645884e-09 pp
+chr15 5917 tiles, 46429 CpGs, maximum difference in means 3.086292e-09 pp
+chr16 4119 tiles, 30838 CpGs, maximum difference in means 2.866642e-09 pp
+chr17 5806 tiles, 46528 CpGs, maximum difference in means 2.910522e-09 pp
+chr18 4463 tiles, 33644 CpGs, maximum difference in means 3.031573e-09 pp
+chr19 3060 tiles, 24386 CpGs, maximum difference in means 2.739661e-09 pp
+# A tibble: 3 × 5
+  zero_4kb heldout_b2 selection_b1 all_adult P12_effect
+  <chr>         <dbl>        <dbl>     <dbl>      <dbl>
+1 False         -7.61        -8.95     -8.28      0.530
+2 True          -7.00        -9.31     -8.15     -0.335
+3 all_541       -7.42        -9.06     -8.24      0.258
+Maximum discrepancy with the stored 541 tile outcome 5.557392e-06 pp
+  n_tiles count_changes   max_b2_gap max_b1_gap max_screen_gap screen11_equal
+1  131550             0 7.402684e-06   99.16667   6.880239e-06              1
+  screen22_equal
+1      0.7247434
+   population   n held_out_b2 selecting_b1 all_pairs study_total_adult11
+1        edge 536   -7.454276    -9.108391 -8.281333           -7.454276
+2   edge_zero 168   -6.954912    -9.303817 -8.129364           -6.954912
+3      center 541   -7.418001    -9.062539 -8.240270           -7.418001
+4 center_zero 170   -7.000934    -9.305944 -8.153439           -7.000934
+  min_screen11
+1     20.01125
+2     20.05399
+3     20.01125
+4     20.05399
+Saved both measurement methods and both boundary conventions to 18_local_rna/audit 
+Sat Dec 26 13:43:54 UTC 2026

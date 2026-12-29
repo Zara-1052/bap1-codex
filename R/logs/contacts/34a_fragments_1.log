@@ -1,0 +1,236 @@
+Sat Dec 26 10:29:07 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34a_fragments.R
+1d36f3864dcffae52e2f2fa0bfb1533f7a94319bf8fd2652890f075ff0616080  34_regional/section_34a_fragments.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘Rsamtools’ was built under R version 4.4.3 
+          te_sample workbook_sample    sex age_days condition
+             <char>          <char> <char>    <int>    <char>
+ 1: RNAseqLateCtrl1           ctrl2   male      122      ctrl
+ 2: RNAseqLateCtrl2           ctrl3   male       82      ctrl
+ 3: RNAseqLateCtrl3           ctrl4   male       82      ctrl
+ 4: RNAseqLateCtrl4           ctrl5 female      126      ctrl
+ 5: RNAseqLateCtrl5           ctrl6 female      113      ctrl
+ 6: RNAseqLateCtrl6           ctrl9   male       50      ctrl
+ 7: RNAseqLateCtrl7          ctrl10   male       50      ctrl
+ 8:  RNAseqLateMut1            mut2   male      122       mut
+ 9:  RNAseqLateMut2            mut3   male       82       mut
+10:  RNAseqLateMut3            mut4   male       82       mut
+11:  RNAseqLateMut4            mut5 female      126       mut
+12:  RNAseqLateMut5            mut6 female      113       mut
+13:  RNAseqLateMut6            mut9   male       50       mut
+14:  RNAseqLateMut7           mut10   male       50       mut
+           GeneID    Chr     Start       End Strand
+           <char> <char>     <int>     <int> <char>
+1:         chr1_0   chr1         1     25000      +
+2:     chr1_25000   chr1     25001     50000      +
+3: chr1_195450000   chr1 195450001 195471971      +
+
+featureCounts v2.1.1
+
+/home/ubuntu/miniconda3/envs/cleave/bin/featureCounts -p --countReadPairs -B -Q 30 --largestOverlap -F SAF -a '/data2/bap1-r/work/contacts/Rtmp8lsr45/autosomes.saf' -s 0 --tmpDir '/data2/bap1-r/work/contacts/Rtmp8lsr45' -T 3 -o '/data2/bap1-r/work/contacts/Rtmp8lsr45/rna_bins.txt' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl1_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl2_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl3_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl4_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl5_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl6_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateCtrl7_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut1_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut2_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut3_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut4_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut5_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut6_Aligned.sortedByCoord.out.bam' '/data2/rs_256/rnaseq/mouse/aligned/RNAseqLateMut7_Aligned.sortedByCoord.out.bam' 
+
+        ==========     _____ _    _ ____  _____  ______          _____  
+        =====         / ____| |  | |  _ \|  __ \|  ____|   /\   |  __ \ 
+          =====      | (___ | |  | | |_) | |__) | |__     /  \  | |  | |
+            ====      \___ \| |  | |  _ <|  _  /|  __|   / /\ \ | |  | |
+              ====    ____) | |__| | |_) | | \ \| |____ / ____ \| |__| |
+        ==========   |_____/ \____/|____/|_|  \_\______/_/    \_\_____/
+	  v2.1.1
+
+//========================== featureCounts setting ===========================\\
+||                                                                            ||
+||             Input files : 14 BAM files                                     ||
+||                                                                            ||
+||                           RNAseqLateCtrl1_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateCtrl2_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateCtrl3_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateCtrl4_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateCtrl5_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateCtrl6_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateCtrl7_Aligned.sortedByCoord.out.bam    ||
+||                           RNAseqLateMut1_Aligned.sortedByCoord.out.bam     ||
+||                           RNAseqLateMut2_Aligned.sortedByCoord.out.bam     ||
+||                           RNAseqLateMut3_Aligned.sortedByCoord.out.bam     ||
+||                           RNAseqLateMut4_Aligned.sortedByCoord.out.bam     ||
+||                           RNAseqLateMut5_Aligned.sortedByCoord.out.bam     ||
+||                           RNAseqLateMut6_Aligned.sortedByCoord.out.bam     ||
+||                           RNAseqLateMut7_Aligned.sortedByCoord.out.bam     ||
+||                                                                            ||
+||             Output file : rna_bins.txt                                     ||
+||                 Summary : rna_bins.txt.summary                             ||
+||              Paired-end : yes                                              ||
+||        Count read pairs : yes                                              ||
+||              Annotation : autosomes.saf (SAF)                              ||
+||      Dir for temp files : /data2/bap1-r/work/contacts/Rtmp8lsr45           ||
+||                                                                            ||
+||                 Threads : 3                                                ||
+||                   Level : meta-feature level                               ||
+||      Multimapping reads : not counted                                      ||
+|| Multi-overlapping reads : not counted                                      ||
+||   Min overlapping bases : 1                                                ||
+||                                                                            ||
+\\============================================================================//
+
+//================================= Running ==================================\\
+||                                                                            ||
+|| Load annotation file autosomes.saf ...                                     ||
+||    Features : 98520                                                        ||
+||    Meta-features : 98520                                                   ||
+||    Chromosomes/contigs : 19                                                ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl1_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10812923                                             ||
+||    Successfully assigned alignments : 9271936 (85.7%)                      ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl2_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 14442923                                             ||
+||    Successfully assigned alignments : 12705133 (88.0%)                     ||
+||    Running time : 0.21 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl3_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 11561967                                             ||
+||    Successfully assigned alignments : 10198568 (88.2%)                     ||
+||    Running time : 0.17 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl4_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 9317629                                              ||
+||    Successfully assigned alignments : 7941545 (85.2%)                      ||
+||    Running time : 0.14 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl5_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10568183                                             ||
+||    Successfully assigned alignments : 9312575 (88.1%)                      ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl6_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12267791                                             ||
+||    Successfully assigned alignments : 10648826 (86.8%)                     ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateCtrl7_Aligned.sortedByCoord.out.bam...          ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12031007                                             ||
+||    Successfully assigned alignments : 10389391 (86.4%)                     ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut1_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10604282                                             ||
+||    Successfully assigned alignments : 9084596 (85.7%)                      ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut2_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 17053120                                             ||
+||    Successfully assigned alignments : 15170254 (89.0%)                     ||
+||    Running time : 0.25 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut3_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 18165445                                             ||
+||    Successfully assigned alignments : 15876952 (87.4%)                     ||
+||    Running time : 0.26 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut4_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10399288                                             ||
+||    Successfully assigned alignments : 9149267 (88.0%)                      ||
+||    Running time : 0.15 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut5_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 10972518                                             ||
+||    Successfully assigned alignments : 9609159 (87.6%)                      ||
+||    Running time : 0.16 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut6_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 14083394                                             ||
+||    Successfully assigned alignments : 12251094 (87.0%)                     ||
+||    Running time : 0.20 minutes                                             ||
+||                                                                            ||
+|| Process BAM file RNAseqLateMut7_Aligned.sortedByCoord.out.bam...           ||
+||    Paired-end reads are included.                                          ||
+||    Total alignments : 12667411                                             ||
+||    Successfully assigned alignments : 10929058 (86.3%)                     ||
+||    Running time : 0.18 minutes                                             ||
+||                                                                            ||
+|| Write the final count table.                                               ||
+|| Write the read assignment summary.                                         ||
+||                                                                            ||
+|| Summary of counting results can be found in file "/data2/bap1-r/work/cont  ||
+|| acts/Rtmp8lsr45/rna_bins.txt.summary"                                      ||
+||                                                                            ||
+\\============================================================================//
+
+                           Status RNAseqLateCtrl1 RNAseqLateMut1
+                           <char>           <int>          <int>
+ 1:                      Assigned         9271936        9084596
+ 2:           Unassigned_Unmapped               0              0
+ 3:          Unassigned_Read_Type               0              0
+ 4:          Unassigned_Singleton               0              0
+ 5:     Unassigned_MappingQuality               0              0
+ 6:            Unassigned_Chimera               0              0
+ 7:     Unassigned_FragmentLength               0              0
+ 8:          Unassigned_Duplicate               0              0
+ 9:       Unassigned_MultiMapping         1155551        1098906
+10:          Unassigned_Secondary               0              0
+11:           Unassigned_NonSplit               0              0
+12:         Unassigned_NoFeatures          359492         399932
+13: Unassigned_Overlapping_Length               0              0
+14:          Unassigned_Ambiguity           25944          20848
+Saved the complete 25 kb grid and every assignment category in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34a_fragments.R"
+	User time (seconds): 454.03
+	System time (seconds): 5.54
+	Percent of CPU this job got: 290%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:38.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 394332
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 383836
+	Voluntary context switches: 235
+	Involuntary context switches: 917
+	Swaps: 0
+	File system inputs: 8
+	File system outputs: 179504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 10:31:46 UTC 2026

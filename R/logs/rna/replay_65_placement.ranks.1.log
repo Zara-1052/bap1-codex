@@ -1,0 +1,10 @@
+Sun Dec 27 13:41:54 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/replay_65_placement.py ranks
+Exhaustive rank check passed. Seed 11472, independent placements, 512 replicates.
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/rna/replay_65_placement.py", line 33, in <module>
+    ns["main"]()
+  File "/data2/codex/research/reviews/final/histone/verify_placement.py", line 78, in main
+    archive = pd.read_table(HERE/"pair_expectations.tsv")
+                            ^^^^^
+UnboundLocalError: cannot access local variable 'study' where it is not associated with a value

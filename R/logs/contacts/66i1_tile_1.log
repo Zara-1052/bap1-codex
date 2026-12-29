@@ -1,0 +1,429 @@
+Sat Dec 26 16:28:13 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export NONCG_FEATURES=tile;  Rscript 66_noncg/section_66i1_linear_predictions.R
+7511617feac6e63d38749b0825e3ec987a7e75109c37a37a196984cba373653a  66_noncg/section_66i1_linear_predictions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+ [1] "GCpct"                "GC2"                  "cg_perkb"            
+ [4] "cg_saturation"        "cg_observed"          "gene_overlaps"       
+ [7] "logwidth"             "cg_ref_present"       "perkb_CAA"           
+[10] "perkb_CAC"            "perkb_CAG"            "perkb_CAT"           
+[13] "perkb_CCA"            "perkb_CCC"            "perkb_CCG"           
+[16] "perkb_CCT"            "perkb_CTA"            "perkb_CTC"           
+[19] "perkb_CTG"            "emseq_CA_assayed"     "emseq_CC_assayed"    
+[22] "adult_mCG_diff_perkb" "adult_hCG_diff_perkb" "adult_mCG_mid_perkb" 
+[25] "adult_hCG_mid_perkb"  "adult_ac_log"         "adult_me3_log"       
+[28] "adult_ub_log"         "adult_atac_log"       "adult_k4_log"        
+[31] "adult_k36me3_log"     "adult_k27me1_log"     "adult_ac_mid"        
+[34] "adult_me3_mid"        "adult_ub_mid"         "adult_atac_mid"      
+[37] "adult_k4_mid"         "adult_k36me3_mid"     "adult_k27me1_mid"    
+[40] "emseq_CA_diff"        "emseq_CA_mid"         "emseq_CA_diff_perkb" 
+[43] "emseq_CA_mid_perkb"  
+tile 246285 available windows before eligibility filtering
+      chr start   end  nref   ncg emseq_CA_min emseq_CA_diff adult_gst_log
+   <char> <int> <int> <int> <int>        <num>         <num>         <num>
+1:   chr1     0 10000     0     0            0           NaN             0
+   target
+    <num>
+1:      0
+   feature method     kind population outcome within_bp   model      n
+    <char> <char>   <char>     <char>  <char>     <int>  <char>  <int>
+1:    tile  emseq coverage        all  target         0    rich 213977
+2:    tile  emseq coverage        all  target         0 rich_CA 213977
+          R2
+       <num>
+1: 0.3397067
+2: 0.4187616
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary        all  target         0    rich 213977 0.3397067
+2:    tile  emseq primary        all  target         0 rich_CA 213977 0.4187616
+   feature method    kind  population outcome within_bp   model      n
+    <char> <char>  <char>      <char>  <char>     <int>  <char>  <int>
+1:    tile  emseq primary no_diff_GST  target         0    rich 207655
+2:    tile  emseq primary no_diff_GST  target         0 rich_CA 207655
+          R2
+       <num>
+1: 0.1926092
+2: 0.2204888
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary     no_GST  target         0    rich 106198 0.1060669
+2:    tile  emseq primary     no_GST  target         0 rich_CA 106198 0.1109868
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary      genic  target         0    rich 104046 0.2986398
+2:    tile  emseq primary      genic  target         0 rich_CA 104046 0.3777578
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary    outside  target         0    rich 109931 0.3957253
+2:    tile  emseq primary    outside  target         0 rich_CA 109931 0.4617911
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary      midGC  target         0    rich 155562 0.3558118
+2:    tile  emseq primary      midGC  target         0 rich_CA 155562 0.4364672
+   feature method    kind population outcome within_bp   model     n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char> <int>     <num>
+1:    tile  emseq primary      lowCG  target         0    rich 52235 0.3671353
+2:    tile  emseq primary      lowCG  target         0 rich_CA 52235 0.4413966
+   feature method    kind population outcome within_bp   model     n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char> <int>     <num>
+1:    tile  emseq primary     highCG  target         0    rich 60940 0.2770119
+2:    tile  emseq primary     highCG  target         0 rich_CA 60940 0.3414126
+   feature method    kind   population outcome within_bp   model     n
+    <char> <char>  <char>       <char>  <char>     <int>  <char> <int>
+1:    tile  emseq primary no_Ub_change  target         0    rich 27885
+2:    tile  emseq primary no_Ub_change  target         0 rich_CA 27885
+          R2
+       <num>
+1: 0.1313761
+2: 0.2167582
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary EMbalanced  target         0    rich 196045 0.3415382
+2:    tile  emseq primary EMbalanced  target         0 rich_CA 196045 0.4230764
+   feature method    kind population        outcome within_bp   model      n
+    <char> <char>  <char>     <char>         <char>     <int>  <char>  <int>
+1:    tile  emseq primary        all adult_gst_diff         0    rich 213977
+2:    tile  emseq primary        all adult_gst_diff         0 rich_CA 213977
+          R2
+       <num>
+1: 0.2203345
+2: 0.2936046
+   feature method    kind population              outcome within_bp   model
+    <char> <char>  <char>     <char>               <char>     <int>  <char>
+1:    tile  emseq primary        all adult_gst_250724_log         0    rich
+2:    tile  emseq primary        all adult_gst_250724_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 213977 0.2489960
+2: 213977 0.2956392
+   feature method    kind population              outcome within_bp   model
+    <char> <char>  <char>     <char>               <char>     <int>  <char>
+1:    tile  emseq primary        all adult_gst_250917_log         0    rich
+2:    tile  emseq primary        all adult_gst_250917_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 213977 0.2866126
+2: 213977 0.3702812
+   feature method    kind population              outcome within_bp   model
+    <char> <char>  <char>     <char>               <char>     <int>  <char>
+1:    tile  emseq primary        all adult_gst_260404_log         0    rich
+2:    tile  emseq primary        all adult_gst_260404_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 213977 0.4311233
+2: 213977 0.5073275
+   feature method    kind population     outcome within_bp   model      n
+    <char> <char>  <char>     <char>      <char>     <int>  <char>  <int>
+1:    tile  emseq primary        all P12_gst_log         0    rich 213977
+2:    tile  emseq primary        all P12_gst_log         0 rich_CA 213977
+          R2
+       <num>
+1: 0.2321369
+2: 0.2334270
+   feature method    kind population     outcome within_bp   model      n
+    <char> <char>  <char>     <char>      <char>     <int>  <char>  <int>
+1:    tile  emseq primary        all P13_gst_log         0    rich 213977
+2:    tile  emseq primary        all P13_gst_log         0 rich_CA 213977
+           R2
+        <num>
+1: 0.03030788
+2: 0.03084646
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary        all  target    100000    rich 213905 0.2094795
+2:    tile  emseq primary        all  target    100000 rich_CA 213905 0.2765693
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq primary        all  target   1000000    rich 213974 0.2869612
+2:    tile  emseq primary        all  target   1000000 rich_CA 213974 0.3651926
+   feature method   kind population outcome within_bp   model      n        R2
+    <char> <char> <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile  emseq motifs        all  target         0    rich 211148 0.3397186
+2:    tile  emseq motifs        all  target         0 rich_CA 211148 0.3954737
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile  emseq reverse        all emseq_CA_diff         0     rich 213977
+2:    tile  emseq reverse        all emseq_CA_diff         0 rich_GST 213977
+          R2
+       <num>
+1: 0.2363461
+2: 0.3006000
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile  emseq reverse     no_GST emseq_CA_diff         0     rich 106198
+2:    tile  emseq reverse     no_GST emseq_CA_diff         0 rich_GST 106198
+           R2
+        <num>
+1: 0.08815151
+2: 0.09076036
+   feature method    kind population        outcome within_bp    model      n
+    <char> <char>  <char>     <char>         <char>     <int>   <char>  <int>
+1:    tile  emseq reverse        all emseq_CAC_diff         0     rich 213977
+2:    tile  emseq reverse        all emseq_CAC_diff         0 rich_GST 213977
+          R2
+       <num>
+1: 0.2172627
+2: 0.2633639
+   feature method    kind population        outcome within_bp    model      n
+    <char> <char>  <char>     <char>         <char>     <int>   <char>  <int>
+1:    tile  emseq reverse     no_GST emseq_CAC_diff         0     rich 106198
+2:    tile  emseq reverse     no_GST emseq_CAC_diff         0 rich_GST 106198
+          R2
+       <num>
+1: 0.1004014
+2: 0.1028211
+   feature method    kind population        outcome within_bp    model      n
+    <char> <char>  <char>     <char>         <char>     <int>   <char>  <int>
+1:    tile  emseq reverse        all emseq_CTC_diff         0     rich 213977
+2:    tile  emseq reverse        all emseq_CTC_diff         0 rich_GST 213977
+          R2
+       <num>
+1: 0.1007602
+2: 0.1310608
+   feature method    kind population        outcome within_bp    model      n
+    <char> <char>  <char>     <char>         <char>     <int>   <char>  <int>
+1:    tile  emseq reverse     no_GST emseq_CTC_diff         0     rich 106198
+2:    tile  emseq reverse     no_GST emseq_CTC_diff         0 rich_GST 106198
+           R2
+        <num>
+1: 0.02610626
+2: 0.02697509
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile  emseq reverse        all emseq_CC_diff         0     rich 213977
+2:    tile  emseq reverse        all emseq_CC_diff         0 rich_GST 213977
+             R2
+          <num>
+1: 0.0005452006
+2: 0.0008773953
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile  emseq reverse     no_GST emseq_CC_diff         0     rich 106198
+2:    tile  emseq reverse     no_GST emseq_CC_diff         0 rich_GST 106198
+              R2
+           <num>
+1: -0.0004074693
+2: -0.0003861282
+   feature method     kind population outcome within_bp   model      n
+    <char> <char>   <char>     <char>  <char>     <int>  <char>  <int>
+1:    tile   wgbs coverage        all  target         0    rich 208160
+2:    tile   wgbs coverage        all  target         0 rich_CA 208160
+          R2
+       <num>
+1: 0.3425604
+2: 0.4017410
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile   wgbs primary        all  target         0    rich 208092 0.3425125
+2:    tile   wgbs primary        all  target         0 rich_CA 208092 0.4017694
+   feature method    kind  population outcome within_bp   model      n
+    <char> <char>  <char>      <char>  <char>     <int>  <char>  <int>
+1:    tile   wgbs primary no_diff_GST  target         0    rich 201891
+2:    tile   wgbs primary no_diff_GST  target         0 rich_CA 201891
+          R2
+       <num>
+1: 0.1942618
+2: 0.2153670
+   feature method    kind population outcome within_bp   model      n       R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>    <num>
+1:    tile   wgbs primary     no_GST  target         0    rich 103140 0.107817
+2:    tile   wgbs primary     no_GST  target         0 rich_CA 103140 0.112987
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile   wgbs primary      genic  target         0    rich 101180 0.3004746
+2:    tile   wgbs primary      genic  target         0 rich_CA 101180 0.3515228
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile   wgbs primary    outside  target         0    rich 106912 0.3996403
+2:    tile   wgbs primary    outside  target         0 rich_CA 106912 0.4565779
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile   wgbs primary      midGC  target         0    rich 151403 0.3591987
+2:    tile   wgbs primary      midGC  target         0 rich_CA 151403 0.4251466
+   feature method    kind population outcome within_bp   model     n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char> <int>     <num>
+1:    tile   wgbs primary      lowCG  target         0    rich 50454 0.3703653
+2:    tile   wgbs primary      lowCG  target         0 rich_CA 50454 0.4375213
+   feature method    kind population outcome within_bp   model     n       R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char> <int>    <num>
+1:    tile   wgbs primary     highCG  target         0    rich 59403 0.279237
+2:    tile   wgbs primary     highCG  target         0 rich_CA 59403 0.316251
+   feature method    kind   population outcome within_bp   model     n
+    <char> <char>  <char>       <char>  <char>     <int>  <char> <int>
+1:    tile   wgbs primary no_Ub_change  target         0    rich 27263
+2:    tile   wgbs primary no_Ub_change  target         0 rich_CA 27263
+          R2
+       <num>
+1: 0.1333381
+2: 0.1957688
+   feature method    kind population        outcome within_bp   model      n
+    <char> <char>  <char>     <char>         <char>     <int>  <char>  <int>
+1:    tile   wgbs primary        all adult_gst_diff         0    rich 208092
+2:    tile   wgbs primary        all adult_gst_diff         0 rich_CA 208092
+          R2
+       <num>
+1: 0.2212647
+2: 0.2769709
+   feature method    kind population              outcome within_bp   model
+    <char> <char>  <char>     <char>               <char>     <int>  <char>
+1:    tile   wgbs primary        all adult_gst_250724_log         0    rich
+2:    tile   wgbs primary        all adult_gst_250724_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 208092 0.2508408
+2: 208092 0.2884892
+   feature method    kind population              outcome within_bp   model
+    <char> <char>  <char>     <char>               <char>     <int>  <char>
+1:    tile   wgbs primary        all adult_gst_250917_log         0    rich
+2:    tile   wgbs primary        all adult_gst_250917_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 208092 0.2897682
+2: 208092 0.3536421
+   feature method    kind population              outcome within_bp   model
+    <char> <char>  <char>     <char>               <char>     <int>  <char>
+1:    tile   wgbs primary        all adult_gst_260404_log         0    rich
+2:    tile   wgbs primary        all adult_gst_260404_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 208092 0.4345070
+2: 208092 0.4948402
+   feature method    kind population     outcome within_bp   model      n
+    <char> <char>  <char>     <char>      <char>     <int>  <char>  <int>
+1:    tile   wgbs primary        all P12_gst_log         0    rich 208092
+2:    tile   wgbs primary        all P12_gst_log         0 rich_CA 208092
+          R2
+       <num>
+1: 0.2312739
+2: 0.2326691
+   feature method    kind population     outcome within_bp   model      n
+    <char> <char>  <char>     <char>      <char>     <int>  <char>  <int>
+1:    tile   wgbs primary        all P13_gst_log         0    rich 208092
+2:    tile   wgbs primary        all P13_gst_log         0 rich_CA 208092
+           R2
+        <num>
+1: 0.03032669
+2: 0.03115305
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile   wgbs primary        all  target    100000    rich 208013 0.2115970
+2:    tile   wgbs primary        all  target    100000 rich_CA 208013 0.2602055
+   feature method    kind population outcome within_bp   model      n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile   wgbs primary        all  target   1000000    rich 208091 0.2895840
+2:    tile   wgbs primary        all  target   1000000 rich_CA 208091 0.3473116
+   feature method   kind population outcome within_bp   model      n        R2
+    <char> <char> <char>     <char>  <char>     <int>  <char>  <int>     <num>
+1:    tile   wgbs motifs        all  target         0    rich 163172 0.3428560
+2:    tile   wgbs motifs        all  target         0 rich_CA 163172 0.3857265
+   feature method    kind population      outcome within_bp    model      n
+    <char> <char>  <char>     <char>       <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse        all wgbs_CA_diff         0     rich 208160
+2:    tile   wgbs reverse        all wgbs_CA_diff         0 rich_GST 208160
+          R2
+       <num>
+1: 0.1911507
+2: 0.2445382
+   feature method    kind population      outcome within_bp    model      n
+    <char> <char>  <char>     <char>       <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse     no_GST wgbs_CA_diff         0     rich 103177
+2:    tile   wgbs reverse     no_GST wgbs_CA_diff         0 rich_GST 103177
+           R2
+        <num>
+1: 0.09761382
+2: 0.10083647
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse        all wgbs_CAC_diff         0     rich 208160
+2:    tile   wgbs reverse        all wgbs_CAC_diff         0 rich_GST 208160
+          R2
+       <num>
+1: 0.1321637
+2: 0.1599394
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse     no_GST wgbs_CAC_diff         0     rich 103177
+2:    tile   wgbs reverse     no_GST wgbs_CAC_diff         0 rich_GST 103177
+           R2
+        <num>
+1: 0.06544496
+2: 0.06727079
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse        all wgbs_CTC_diff         0     rich 208092
+2:    tile   wgbs reverse        all wgbs_CTC_diff         0 rich_GST 208092
+           R2
+        <num>
+1: 0.07448499
+2: 0.09421352
+   feature method    kind population       outcome within_bp    model      n
+    <char> <char>  <char>     <char>        <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse     no_GST wgbs_CTC_diff         0     rich 103140
+2:    tile   wgbs reverse     no_GST wgbs_CTC_diff         0 rich_GST 103140
+           R2
+        <num>
+1: 0.02550768
+2: 0.02614752
+   feature method    kind population      outcome within_bp    model      n
+    <char> <char>  <char>     <char>       <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse        all wgbs_CC_diff         0     rich 208160
+2:    tile   wgbs reverse        all wgbs_CC_diff         0 rich_GST 208160
+           R2
+        <num>
+1: 0.06938928
+2: 0.06980967
+   feature method    kind population      outcome within_bp    model      n
+    <char> <char>  <char>     <char>       <char>     <int>   <char>  <int>
+1:    tile   wgbs reverse     no_GST wgbs_CC_diff         0     rich 103177
+2:    tile   wgbs reverse     no_GST wgbs_CC_diff         0 rich_GST 103177
+            R2
+         <num>
+1: 0.001399640
+2: 0.001424327
+Saved 1206 fits and 691 contrasts for tile 
+	Command being timed: "Rscript 66_noncg/section_66i1_linear_predictions.R"
+	User time (seconds): 282.93
+	System time (seconds): 53.60
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 5:36.38
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4220236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 22078796
+	Voluntary context switches: 2649
+	Involuntary context switches: 942
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 266552
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:33:49 UTC 2026

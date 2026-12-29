@@ -1,0 +1,59 @@
+Sat Dec 26 15:57:45 UTC 2026
+Rscript verification/chromatin/check_26tx.R
+26t_sex 14 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+26u_genotype 26 rows, 17 fields, maximum error 8.881784e-16 beyond 0 threshold changes 0 
+26u_beta_intervals 26 rows, 6 fields, maximum error 1.221245e-15 beyond 0 threshold changes 0 
+26u_profile 3120 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+26v_bap1 50 rows, 6 fields, maximum error 0 beyond 0 threshold changes 0 
+26v_profile 100 rows, 3 fields, maximum error 0 beyond 0 threshold changes 0 
+         release     n different_start_area      largest
+          <char> <int>                <int>        <num>
+1:         track    26                   18 0.0009467710
+2:    both_signs    24                    0 0.0005397599
+3: positive_tlen    24                    0 0.0014066471
+           assay boundary relative_both_signs relative_positive_tlen
+          <char>   <char>               <num>                  <num>
+1: P12_H2AK119ub verifier           0.1438277              0.2312500
+2:   P12_H3K27ac verifier           0.1590676              0.2225914
+3:  P12_H3K27me3 verifier           0.1562130              0.1693364
+   lower_both_signs lower_positive_tlen upper_both_signs upper_positive_tlen
+              <num>               <num>            <num>               <num>
+1:       0.05043712          0.06913850        0.3351591           0.6149980
+2:       0.05607919          0.05673147        0.3676682           0.6362638
+3:       0.04059449          0.01935172        0.4321293           0.6852986
+        change
+         <num>
+1: -0.08742233
+2: -0.06352379
+3: -0.01312337
+All core intervals, 12 primary tests, 9 follow-up probabilities and eight conditional comparisons verified.
+26x_active 2 rows, 8 fields, maximum error 4.618528e-13 beyond 0 threshold changes 0 
+26x_other_marks 14 rows, 7 fields, maximum error 2.273737e-13 beyond 0 threshold changes 0 
+Index: <rule>
+         rule       track n_peaks   median      q99     q999  maximum
+       <char>      <char>   <int>    <num>    <num>    <num>    <num>
+1: historical IgGnegCtrl1   28771 1.864707 5.642022 8.185183 67.78426
+2:  converted IgGnegCtrl1   28769 1.864713 5.633121 8.147420 38.61448
+3: historical IgGnegCtrl2   28771 1.738312 5.637158 8.218015 74.36554
+4:  converted IgGnegCtrl2   28769 1.738690 5.635862 8.067108 41.78769
+   atoh1_window n_peaks_ge_atoh1
+          <num>            <int>
+1:     36.16472                3
+2:     36.16472                2
+3:     40.52059                2
+4:     40.52059                1
+     row mid_historical IgGnegCtrl1_historical IgGnegCtrl2_historical
+   <int>          <int>                  <num>                  <num>
+1: 17075       93933218              67.784264              74.365536
+2: 21444      129456492               1.709418               1.968576
+   mid_converted IgGnegCtrl1_converted IgGnegCtrl2_converted mid_shift
+           <int>                 <num>                 <num>     <int>
+1:            NA                    NA                    NA        NA
+2:            NA                    NA                    NA        NA
+   IgGnegCtrl1_change IgGnegCtrl2_change
+                <num>              <num>
+1:                 NA                 NA
+2:                 NA                 NA
+All direct Atoh1 controls, published peak counts and changes verified.
+Sat Dec 26 15:57:46 UTC 2026
+status=0

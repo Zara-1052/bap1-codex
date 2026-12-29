@@ -1,0 +1,84 @@
+Sun Dec 27 13:46:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_trans/section_39v3_focal_window.R
+c4fc9ebef085b3f817c62d0d76e74ba0856962250a2fa3279444ab2b7ace8509  39_trans/section_39v3_focal_window.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        tp toppct n_anchors original_log2   focal_log2 surround_log2
+    <char>  <num>     <int>         <num>        <num>         <num>
+ 1:    P13    0.1        68  -0.369229579 -0.384542130  -0.087159594
+ 2:    P13    0.5       251  -0.234436245 -0.351383287  -0.042692079
+ 3:    P13    2.0       597  -0.069969553 -0.159716148   0.009558198
+ 4:    P13    5.0       956  -0.007898164 -0.054028604   0.019821066
+ 5:    P13   20.0      1458   0.013696471 -0.004881027   0.015214367
+ 6:  adult    0.1        70  -0.511300257 -0.567123650  -0.041509023
+ 7:  adult    0.5       267  -0.112325235 -0.233279739   0.052657427
+ 8:  adult    2.0       620   0.041177677 -0.012324487   0.072869050
+ 9:  adult    5.0       929   0.064169786  0.040386430   0.056910236
+10:  adult   20.0      1382   0.049731271  0.038017462   0.032274719
+Key: <tp, mark, toppct, n_anchors>
+       tp   mark toppct n_anchors focal_oe_ctrl focal_oe_mut original_oe_ctrl
+   <char> <char>  <num>     <int>         <num>        <num>            <num>
+1:    P13 K119ub     20      1458      1.280402     1.276077         1.149041
+2:  adult K119ub      2       620      1.994656     1.977688         1.633454
+3:  adult K27me3     20      1397      1.122987     1.124855         1.076228
+   original_oe_mut surround_oe_ctrl surround_oe_mut available_ctrl
+             <num>            <num>           <num>          <int>
+1:        1.160002         1.054524        1.065703         983928
+2:        1.680748         1.353461        1.423579         176411
+3:        1.072450         1.029227        1.039097         891146
+   available_mut   focal_log2 original_log2 surround_log2        delta
+           <int>        <num>         <num>         <num>        <num>
+1:        983928 -0.004881027    0.01369647    0.01521437 -0.018577498
+2:        176004 -0.012324487    0.04117768    0.07286905 -0.053502164
+3:        890337  0.002397504   -0.00507373    0.01376838  0.007471234
+   changed_sign
+         <lgcl>
+1:         TRUE
+2:         TRUE
+3:         TRUE
+Saved 39_trans/figures/focal_breadth.pdf 
+	Command being timed: "Rscript 39_trans/section_39v3_focal_window.R"
+	User time (seconds): 1.53
+	System time (seconds): 0.10
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 165968
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 46238
+	Voluntary context switches: 48
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 13:46:37 UTC 2026

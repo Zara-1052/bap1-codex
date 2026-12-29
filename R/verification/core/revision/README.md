@@ -1,0 +1,9 @@
+# Earlier release and local tests
+
+> [Mac reading edition](../../../MAC.md) · [View this page in the book](../../../index.html#read/verification/core/revision/README.md) · Run code on EC2. Laptop instructions assume the complete dataset.
+
+[The recorded revision test](../../../../verification/test_revision.py) exported commit `31e0af662ba32747b1d74fbb9b73b2102fbfedf1`. Its [original log](../../../../logs/revision_export.log) names 13,011 files. The [new read-only replay](../replay_revision.py) streams the full 4,622,082,610 bytes through SHA-256 and compares the names and sizes with the local Git tree. It writes only 634 files (334,930,483 bytes) to a private test directory. The [inventory](inventory.tsv) records which, as well as their relation to the later research folder. Nineteen files changed in the later release. The 12,992 unchanged paths include both numerical checks.
+
+- [The original numerical check](check.log) and [the original secondary report checks](reports.log) ran unmodified on this earlier release.
+- For the two presentation tests only, local existence checks use the full archive catalog. They open the actual archived Markdown, templates and images. The reader output was directed to another file. [The link test](local_links.py.log) covers 395 Markdown documents and 13,223 links. [The rendered HTML](reader.py.log) matches the archived 5,047,341 bytes exactly. [Run log](../../../logs/core/revision_replay_1.log)
+- This check uses the local Git record only to test historical versions. It is unnecessary for any R calculation. The [current paired-assay comparison](../../external/README.md#same-site-audit) and [R-only isolation test](../../external/check_79_portable.R) exercise the newly linked data. The scientific tests in the later report file are mapped individually in [coverage](../../coverage.tsv).

@@ -1,0 +1,358 @@
+Sat Dec 26 10:15:26 UTC 2026
+Rscript 21_variant/section_21g_third_split.R
+Key: <training, baseline, held>
+   training baseline  held
+      <int>    <int> <int>
+1:        0        1     2
+2:        0        2     1
+3:        1        0     2
+4:        1        2     0
+5:        2        0     1
+6:        2        1     0
+$z
+$z[[1]]
+[1] 1
+
+$z[[2]]
+[1] 2 3
+
+$z[[3]]
+[1] 4 5
+
+
+$ac
+$ac[[1]]
+[1] 1
+
+$ac[[2]]
+[1] 2 3
+
+$ac[[3]]
+[1] 4 5
+
+
+$ub
+$ub[[1]]
+[1] 1 2
+
+$ub[[2]]
+[1] 3 4
+
+$ub[[3]]
+[1] 5 6
+
+
+$atac
+$atac[[1]]
+[1] 1 4
+
+$atac[[2]]
+[1] 2 5
+
+$atac[[3]]
+[1] 3 6
+
+
+2026-12-26 10:15:30 band 2 mark z 
+      id  chrom  center selected     score   baseline        held
+   <num> <char>   <num>   <lgcl>     <num>      <num>       <num>
+1:     0   chr1 3120507     TRUE -1.767394 -0.9678636  0.08018463
+2:     7   chr1 3369802     TRUE  1.713487  1.0727635  1.26328530
+3:    27   chr1 3707186     TRUE -1.652955 -0.8064009 -0.53800767
+4:    31   chr1 4427011     TRUE  1.620029 -1.4539598 -0.51099929
+5:    40   chr1 5018078     TRUE  2.540934  6.8086716  0.60742746
+6:    62   chr1 6483749     TRUE  1.507470 -0.3185657 -0.37051997
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.75242903
+2: controls         hmc    12        12 -0.09462394
+3: controls         sum    12        12 -0.84705297
+4: controls held_signal    12        12  0.10767354
+5:  changes          mc    12        12 -0.47033487
+6:  changes         hmc    12        12 -0.04948514
+7:  changes         sum    12        12 -0.51982001
+8:  changes held_signal    12        12  0.07305974
+2026-12-26 10:15:57 band 2 mark atac 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.45191912
+2: controls         hmc    12        12 -0.14887237
+3: controls         sum    12        12 -0.60079149
+4: controls held_signal    12        12  0.08617960
+5:  changes          mc    12        12 -0.22563689
+6:  changes         hmc    12        12 -0.12532711
+7:  changes         sum    12        12 -0.35096400
+8:  changes held_signal    12        12  0.06409225
+2026-12-26 10:16:19 band 2 mark ub 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.13345092
+2: controls         hmc    12        12  0.18204318
+3: controls         sum    12        12  0.04859225
+4: controls held_signal    12        12  0.09479753
+5:  changes          mc    12        12 -0.06669507
+6:  changes         hmc    12        12  0.16128349
+7:  changes         sum    12        12  0.09458841
+8:  changes held_signal    12        12  0.08437570
+2026-12-26 10:16:53 band 2 mark ac 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.46580812
+2: controls         hmc    12        12 -0.06090304
+3: controls         sum    12        12 -0.52671116
+4: controls held_signal    12        12  0.08528496
+5:  changes          mc    12        12 -0.29399066
+6:  changes         hmc    12        12 -0.03664395
+7:  changes         sum    12        12 -0.33063460
+8:  changes held_signal    12        12  0.06626205
+2026-12-26 10:17:24 band 0 mark z 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.09975030
+2: controls         hmc    12        12 -0.07331811
+3: controls         sum    12        12 -0.17306840
+4: controls held_signal    12        12  0.02862776
+5:  changes          mc    12        12 -0.08980232
+6:  changes         hmc    12        12 -0.06707621
+7:  changes         sum    12        12 -0.15687852
+8:  changes held_signal    12        12  0.02740645
+2026-12-26 10:17:36 band 0 mark atac 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.07793311
+2: controls         hmc    12        12 -0.16202352
+3: controls         sum    12        12 -0.23995663
+4: controls held_signal    12        12  0.01918926
+5:  changes          mc    12        12 -0.06559262
+6:  changes         hmc    12        12 -0.15608906
+7:  changes         sum    12        12 -0.22168168
+8:  changes held_signal    12        12  0.01831963
+2026-12-26 10:17:48 band 0 mark ub 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.01700734
+2: controls         hmc    12        12  0.04502556
+3: controls         sum    12        12  0.02801822
+4: controls held_signal    12        12  0.03237136
+5:  changes          mc    12        12 -0.01719854
+6:  changes         hmc    12        12  0.04470522
+7:  changes         sum    12        12  0.02750668
+8:  changes held_signal    12        12  0.03091980
+2026-12-26 10:18:05 band 0 mark ac 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.07019919
+2: controls         hmc    12        12 -0.04278670
+3: controls         sum    12        12 -0.11298590
+4: controls held_signal    12        12  0.02151111
+5:  changes          mc    12        12 -0.05866550
+6:  changes         hmc    12        12 -0.03672324
+7:  changes         sum    12        12 -0.09538874
+8:  changes held_signal    12        12  0.01994820
+2026-12-26 10:18:24 band 3 mark z 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.76035513
+2: controls         hmc    12        12  0.02028149
+3: controls         sum    12        12 -0.74007364
+4: controls held_signal    12        12  0.13718585
+5:  changes          mc    12        12 -0.37028568
+6:  changes         hmc    12        12  0.01125807
+7:  changes         sum    12        12 -0.35902761
+8:  changes held_signal    12        12  0.07805409
+2026-12-26 10:18:52 band 3 mark atac 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.51705460
+2: controls         hmc    12        12 -0.05289387
+3: controls         sum    12        12 -0.56994847
+4: controls held_signal    12        12  0.10957147
+5:  changes          mc    12        12 -0.18215581
+6:  changes         hmc    12        12 -0.08066602
+7:  changes         sum    12        12 -0.26282183
+8:  changes held_signal    12        12  0.06677312
+2026-12-26 10:19:20 band 3 mark ub 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.20848833
+2: controls         hmc    12        12  0.36636519
+3: controls         sum    12        12  0.15787687
+4: controls held_signal    12        12  0.17302764
+5:  changes          mc    12        12 -0.06610836
+6:  changes         hmc    12        12  0.28251027
+7:  changes         sum    12        12  0.21640191
+8:  changes held_signal    12        12  0.13942204
+2026-12-26 10:19:52 band 3 mark ac 
+     adjust     outcome     n supported     observed
+     <char>      <char> <int>     <int>        <num>
+1: controls          mc    12        12 -0.648377992
+2: controls         hmc    12        12  0.007179474
+3: controls         sum    12        12 -0.641198518
+4: controls held_signal    12        12  0.147738151
+5:  changes          mc    12        12 -0.399357583
+6:  changes         hmc    12        12  0.014544503
+7:  changes         sum    12        12 -0.384813080
+8:  changes held_signal    12        12  0.107543431
+2026-12-26 10:20:24 band 4 mark z 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.68122768
+2: controls         hmc    12        12  0.01135423
+3: controls         sum    12        12 -0.66987345
+4: controls held_signal    12        12  0.21005209
+5:  changes          mc    12        12 -0.22586745
+6:  changes         hmc    12        12 -0.04401211
+7:  changes         sum    12        12 -0.26987957
+8:  changes held_signal    12        12  0.09557949
+2026-12-26 10:20:53 band 4 mark atac 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.52970968
+2: controls         hmc    12        12  0.05233397
+3: controls         sum    12        12 -0.47737572
+4: controls held_signal    12        12  0.15781661
+5:  changes          mc    12        12 -0.10420557
+6:  changes         hmc    12        12 -0.03258937
+7:  changes         sum    12        12 -0.13679494
+8:  changes held_signal    12        12  0.08042608
+2026-12-26 10:21:18 band 4 mark ub 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.01022722
+2: controls         hmc    12        12  0.51243462
+3: controls         sum    12        12  0.50220740
+4: controls held_signal    12        12  0.25234913
+5:  changes          mc    12        12  0.09301623
+6:  changes         hmc    12        12  0.35440683
+7:  changes         sum    12        12  0.44742306
+8:  changes held_signal    12        12  0.18496647
+2026-12-26 10:21:52 band 4 mark ac 
+     adjust     outcome     n supported   observed
+     <char>      <char> <int>     <int>      <num>
+1: controls          mc    12        12 -0.8409741
+2: controls         hmc    12        12  0.1182269
+3: controls         sum    12        12 -0.7227472
+4: controls held_signal    12        12  0.2319041
+5:  changes          mc    12        12 -0.4903588
+6:  changes         hmc    12        12  0.1120966
+7:  changes         sum    12        12 -0.3782622
+8:  changes held_signal    12        12  0.1518559
+2026-12-26 10:22:24 band 5 mark z 
+     adjust     outcome     n supported    observed
+     <char>      <char> <int>     <int>       <num>
+1: controls          mc    12        12 -0.30153573
+2: controls         hmc    12        12 -0.01808489
+3: controls         sum    12        12 -0.31962062
+4: controls held_signal    12        12  0.31643330
+5:  changes          mc    12        12 -0.05367927
+6:  changes         hmc    12        12 -0.19760339
+7:  changes         sum    12        12 -0.25128266
+8:  changes held_signal    12        12  0.15664117
+2026-12-26 10:22:50 band 5 mark atac 
+     adjust     outcome     n supported     observed
+     <char>      <char> <int>     <int>        <num>
+1: controls          mc    12        12 -0.729208551
+2: controls         hmc    12        12  0.342605404
+3: controls         sum    12        12 -0.386603147
+4: controls held_signal    12        12  0.227703230
+5:  changes          mc    12        12 -0.102704257
+6:  changes         hmc    12        12 -0.006298604
+7:  changes         sum    12        12 -0.109002861
+8:  changes held_signal    12        12  0.130977535
+2026-12-26 10:23:13 band 5 mark ub 
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        0        1     2 changes        B 32726 265.2244
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0004642434     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        0        1     2 changes        A 32726 282.7877
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0004402525     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        0        2     1 changes        B 32726 271.0822
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0004507866     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        0        2     1 changes        A 32726 289.5894
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0004322553     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        1        0     2 changes        B 32726 153.4705
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0009975527     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        1        0     2 changes        A 32726 141.7386
+   max_imbalance supported
+           <num>    <lgcl>
+1:   0.001356011     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        1        2     0 changes        B 32726 149.3786
+   max_imbalance supported
+           <num>    <lgcl>
+1:   0.001108257     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        1        2     0 changes        A 32726 140.0617
+   max_imbalance supported
+           <num>    <lgcl>
+1:   0.001510768     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        2        0     1 changes        B 32726 566.7421
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0001256894     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        2        0     1 changes        A 32726 569.8658
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0001247295     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        2        1     0 changes        B 32726 533.4028
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0001371777     FALSE
+     mark format  band training baseline  held  adjust dna_test     n      ess
+   <char> <char> <int>    <int>    <int> <int>  <char>   <char> <int>    <num>
+1:     ub tracks     5        2        1     0 changes        A 32726 538.9578
+   max_imbalance supported
+           <num>    <lgcl>
+1:  0.0001355816     FALSE
+     adjust     outcome     n supported  observed
+     <char>      <char> <int>     <int>     <num>
+1: controls          mc    12        12 0.7298091
+2: controls         hmc    12        12 0.3020585
+3: controls         sum    12        12 1.0318676
+4: controls held_signal    12        12 0.3742320
+5:  changes          mc    12         0       NaN
+6:  changes         hmc    12         0       NaN
+7:  changes         sum    12         0       NaN
+8:  changes held_signal    12         0       NaN
+2026-12-26 10:23:48 band 5 mark ac 
+     adjust     outcome     n supported   observed
+     <char>      <char> <int>     <int>      <num>
+1: controls          mc    12        12 -1.6384034
+2: controls         hmc    12        12  0.6087998
+3: controls         sum    12        12 -1.0296036
+4: controls held_signal    12        12  0.4682915
+5:  changes          mc    12        12 -0.9618553
+6:  changes         hmc    12        12  0.4536024
+7:  changes         sum    12        12 -0.5082529
+8:  changes held_signal    12        12  0.3135464
+Saved all rotating assignments and outcomes in 21_variant/tables 
+Sat Dec 26 10:24:19 UTC 2026
+status=0

@@ -1,0 +1,48 @@
+Sun Dec 27 11:07:08 UTC 2026
+Rscript 29_k36/section_29k07_gene_classification.R
+   observed  hyper     N
+     <lgcl> <lgcl> <int>
+1:    FALSE  FALSE 13146
+2:    FALSE   TRUE  7286
+3:     TRUE   TRUE   227
+4:     TRUE  FALSE   256
+     gene mc_sig me2_fold   me3_fold k119ub_fold
+   <char> <lgcl>    <num>      <num>       <num>
+1: Fndc10  FALSE      NaN  0.2683279   0.5532952
+2:  H2ac4  FALSE      NaN  0.8943706   1.3122210
+3: Fam89b  FALSE      NaN -0.1102261         NaN
+4:   H1f0   TRUE      NaN        NaN         NaN
+5:  Naa38  FALSE      NaN  0.5623066         NaN
+6:   Ier3  FALSE      NaN  0.0511068   0.2274715
+          term     n hyper    estimate  or_recalc archived_or     lower
+        <char> <int> <int>       <num>      <num>       <num>     <num>
+1:   atac_fold   483   227 -0.69641810  0.4983672   0.4983672 0.2045267
+2:  k27ac_fold   483   227 -0.81829374  0.4411838   0.4411838 0.2855448
+3: k27me3_fold   483   227  0.74490563  2.1062427   2.1062427 1.4527816
+4: k119ub_fold   483   227  2.33081857 10.2863582  10.2863581 5.0719209
+5:    me2_fold   483   227 -0.47745273  0.6203616   0.6203616 0.4121999
+6:    me3_fold   483   227 -0.00193281  0.9980691   0.9980691 0.4555737
+        upper
+        <num>
+1:  1.2143640
+2:  0.6816554
+3:  3.0536306
+4: 20.8617536
+5:  0.9336454
+6:  2.1865657
+   order_me3first order_me2first     N
+           <char>         <char> <int>
+1:           none           none  5498
+2:         K119ub         K119ub  1478
+3:     K119ub+me2     K119ub+me2   268
+4:     K119ub+me3     K119ub+me3    30
+5:            me2            me2   152
+6:            me3            me3    79
+7:            me3            me2     5
+8:     K119ub+me3     K119ub+me2     3
+   genes   me2   me3 changes
+   <int> <int> <int>   <int>
+1:  7513   991  5286       8
+Saved the association and two classification rules in 29_k36/tables/legacy 
+Sun Dec 27 11:07:08 UTC 2026
+status=0

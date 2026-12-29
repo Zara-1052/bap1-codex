@@ -1,0 +1,65 @@
+Sun Dec 27 17:44:10 UTC 2026
+ Rscript 65_methylation_panels/section_65p17b_scatter_statistics.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Warning messages:
+1: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+2: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+3: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+4: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+5: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+        panel             mark_category n_genes spearman_rho   spearman_p
+rho...1   68a       K27ac only (Active)    5929   0.18279716 1.024705e-45
+rho...2   68b K27me3 + K27ac (Bivalent)     477   0.46108285 0.000000e+00
+rho...3   68c    K27me3 only (Fac. Het)    3073   0.18903170 4.101750e-26
+rho...4   68d                   Neither    7430   0.07015666 1.414967e-09
+        n_Q1_hyper_mecp2up n_Q2_hypo_mecp2up n_Q3_hypo_mecp2down
+rho...1               1345               740                1859
+rho...2                119                91                 207
+rho...3                347               529                1702
+rho...4                903              1464                3364
+        n_Q4_hyper_mecp2down
+rho...1                 1985
+rho...2                   60
+rho...3                  495
+rho...4                 1699
+        panel             mark_category n_genes spearman_rho_5mC spearman_p_5mC
+rho...1   69a       K27ac only (Active)    5929      0.160367143   1.884536e-35
+rho...2   69b K27me3 + K27ac (Bivalent)     477      0.304615270   1.354326e-11
+rho...3   69c    K27me3 only (Fac. Het)    3073      0.143623264   1.244466e-15
+rho...4   69d                   Neither    7430     -0.009114356   4.321497e-01
+        spearman_rho_5hmC spearman_p_5hmC interaction_estimate interaction_p
+rho...1       -0.06029524    3.384629e-06           -2.0534347  7.275885e-38
+rho...2        0.03248754    4.788919e-01           -2.4871180  4.057291e-05
+rho...3        0.05681095    1.629589e-03           -0.1122684  4.930487e-01
+rho...4        0.08154507    1.929042e-12            0.5471857  1.770012e-06
+        interaction_significant fisher_z_rho_comparison   fisher_z_p
+rho...1                    TRUE               12.091409 1.172586e-33
+rho...2                    TRUE                4.342876 1.406293e-05
+rho...3                   FALSE                3.438004 5.860191e-04
+rho...4                    TRUE               -5.535723 3.099479e-08
+        panel             mark_category n_genes n_dots spearman_rho
+rho...1   70a       K27ac only (Active)    5354   9464   0.04423761
+rho...2   70b K27me3 + K27ac (Bivalent)     415    676   0.19067136
+rho...3   70c    K27me3 only (Fac. Het)    2133   3114   0.13869285
+rho...4   70d                   Neither    4579   6991   0.04126014
+          spearman_p n_both n_mc_only n_hmc_only n_neither
+rho...1 1.669025e-05   4110       527        717       575
+rho...2 5.908975e-07    261        63         91        62
+rho...3 7.604646e-15    981       682        470       940
+rho...4 5.591266e-04   2412       788       1379      2851
+# A tibble: 4 × 6
+  mark_category             rho_gap  lowest highest lowest_slope highest_slope
+  <chr>                       <dbl>   <dbl>   <dbl>        <dbl>         <dbl>
+1 K27ac only (Active)        0.224   0.216   0.242        -2.22        -1.86  
+2 K27me3 + K27ac (Bivalent)  0.325   0.271   0.359        -3.33        -2.09  
+3 K27me3 only (Fac. Het)     0.0926  0.0760  0.111        -0.316       -0.0277
+4 Neither                   -0.0867 -0.0992 -0.0781        0.410        0.615 
+Saved 12 historical scatter panels and paired omission checks in 65_methylation_panels/tables 
+Sun Dec 27 17:44:12 UTC 2026

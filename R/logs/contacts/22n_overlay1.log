@@ -1,0 +1,98 @@
+Mon Dec 28 23:16:22 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 22_ubiquitin/section_22n_exact_boundaries.R
+f104099fc7f513495d0e000f074ba4df6f77f7128cc40222e52e46163610ae6d  22_ubiquitin/section_22n_exact_boundaries.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+2026-12-28 23:16:23 Constructing chr1 
+2026-12-28 23:16:40 Constructing chr2 
+2026-12-28 23:16:52 Constructing chr3 
+2026-12-28 23:17:03 Constructing chr4 
+2026-12-28 23:17:13 Constructing chr5 
+2026-12-28 23:17:24 Constructing chr6 
+2026-12-28 23:17:35 Constructing chr7 
+2026-12-28 23:17:45 Constructing chr8 
+2026-12-28 23:17:55 Constructing chr9 
+2026-12-28 23:18:03 Constructing chr10 
+2026-12-28 23:18:12 Constructing chr11 
+2026-12-28 23:18:21 Constructing chr12 
+2026-12-28 23:18:30 Constructing chr13 
+2026-12-28 23:18:38 Constructing chr14 
+2026-12-28 23:18:47 Constructing chr15 
+2026-12-28 23:18:54 Constructing chr16 
+2026-12-28 23:19:00 Constructing chr17 
+2026-12-28 23:19:07 Constructing chr18 
+2026-12-28 23:19:13 Constructing chr19 
+         class bp_readable_class ub_up_bp ub_down_bp fraction_of_readable
+        <char>             <num>    <num>      <num>                <num>
+1: quiet_inter         542059779  2585892      92362           0.39618339
+2: quiet_genic         415469359  1751896     259866           0.30366035
+3:       flank         257803132  7459110     862901           0.18842446
+4:    ub_other          49526992 13718280    4470688           0.03619854
+5:      active          60096193 14754061    1780907           0.04392341
+6:    bivalent           1842560   255778     365419           0.00134670
+7:    me3_only          41406171  3355059    8957420           0.03026315
+8:    excluded        1094541187   939247     292094                   NA
+SRR37101563 13184932 12608061 11095099 raw, MAPQ30 and collapsed
+SRR37101564 15805112 15116537 13603840 raw, MAPQ30 and collapsed
+SRR37101565 26169346 25119656 20146909 raw, MAPQ30 and collapsed
+SRR37101566 31623225 30330057 23896058 raw, MAPQ30 and collapsed
+SRR37101567 17199874 16395882 14937770 raw, MAPQ30 and collapsed
+SRR37101568 21375443 20259011 17703158 raw, MAPQ30 and collapsed
+SRR37101569 15672806 14906929 12908821 raw, MAPQ30 and collapsed
+SRR37101570 17229399 16316954 14533092 raw, MAPQ30 and collapsed
+SRR37101572 21999180 21023692 16932039 raw, MAPQ30 and collapsed
+SRR37101573 22849390 21694456 17368201 raw, MAPQ30 and collapsed
+SRR37101574 21352632 20189865 17131517 raw, MAPQ30 and collapsed
+SRR37101575 33116886 31200634 27336093 raw, MAPQ30 and collapsed
+      variant domain_minus_quiet
+       <char>              <num>
+1:      exact      -0.0006865790
+2:       snap      -0.0004962103
+3: readable50      -0.0007877964
+4:       both      -0.0006051482
+Saved base-level partitions and paired estimates in 92_provenance/tables/overlay/geometry 
+	Command being timed: "Rscript 22_ubiquitin/section_22n_exact_boundaries.R"
+	User time (seconds): 235.85
+	System time (seconds): 38.14
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:35.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 5768740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 17845122
+	Voluntary context switches: 16802
+	Involuntary context switches: 558
+	Swaps: 0
+	File system inputs: 4909040
+	File system outputs: 1512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:20:57 UTC 2026

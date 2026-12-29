@@ -1,0 +1,143 @@
+Mon Dec 28 21:21:12 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90k_exon_depth.R
+4d12069434233c2e0e9eacac6785751452fd7d3f74136ee05cba1d8ca0a561f8  90_genotype/section_90k_exon_depth.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+samtools 1.22
+Using htslib 1.22
+Copyright (C) 2025 Genome Research Ltd.
+
+Samtools compilation details:
+    Features:       build=configure curses=yes 
+    CC:             /opt/conda/conda-bld/samtools_1748907671902/_build_env/bin/x86_64-conda-linux-gnu-cc
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/samtools_1748907671902/work=/usr/local/src/conda/samtools-1.22 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/data2/codex/work/environments/mariner_env/lib -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib -L/data2/codex/work/environments/mariner_env/lib
+    HTSDIR:         
+    LIBS:           
+    CURSES_LIB:     -ltinfow -lncursesw
+
+HTSlib compilation details:
+    Features:       build=configure libcurl=yes S3=yes GCS=yes libdeflate=yes lzma=yes bzip2=yes plugins=yes plugin-path=/data2/codex/work/environments/mariner_env/libexec/htslib htscodecs=1.6.3
+    CC:             /opt/conda/conda-bld/htslib_1748687561372/_build_env/bin/x86_64-conda-linux-gnu-cc
+    CPPFLAGS:       -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /data2/codex/work/environments/mariner_env/include
+    CFLAGS:         -Wall -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /data2/codex/work/environments/mariner_env/include -fdebug-prefix-map=/opt/conda/conda-bld/htslib_1748687561372/work=/usr/local/src/conda/htslib-1.22 -fdebug-prefix-map=/data2/codex/work/environments/mariner_env=/usr/local/src/conda-prefix -fvisibility=hidden
+    LDFLAGS:        -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/data2/codex/work/environments/mariner_env/lib -Wl,-rpath-link,/data2/codex/work/environments/mariner_env/lib -L/data2/codex/work/environments/mariner_env/lib -fvisibility=hidden -rdynamic
+
+HTSlib URL scheme handlers present:
+    built-in:	 file, preload, data
+    S3 Multipart Upload:	 s3w+https, s3w+http, s3w
+    Amazon S3:	 s3+https, s3, s3+http
+    libcurl:	 gophers, smtp, wss, smb, rtsp, tftp, pop3, smbs, imaps, pop3s, ws, ftps, https, ftp, gopher, sftp, imap, http, smtps, scp, dict, mqtt, telnet
+    Google Cloud Storage:	 gs+http, gs+https, gs
+    crypt4gh-needed:	 crypt4gh
+    mem:	 mem
+     chrom   start0      end  exon previous floxed
+    <char>    <int>    <int> <int>   <lgcl> <lgcl>
+ 1:  chr14 31251449 31251654     1    FALSE  FALSE
+ 2:  chr14 31251749 31251779     2    FALSE  FALSE
+ 3:  chr14 31251899 31251954     3    FALSE  FALSE
+ 4:  chr14 31252927 31253060     4    FALSE  FALSE
+ 5:  chr14 31253455 31253575     5    FALSE  FALSE
+ 6:  chr14 31254032 31254094     6    FALSE   TRUE
+ 7:  chr14 31254166 31254309     7    FALSE   TRUE
+ 8:  chr14 31254560 31254639     8    FALSE   TRUE
+ 9:  chr14 31255085 31255209     9    FALSE   TRUE
+10:  chr14 31255512 31255660    10    FALSE   TRUE
+11:  chr14 31256110 31256295    11    FALSE   TRUE
+12:  chr14 31256660 31256791    12    FALSE   TRUE
+13:  chr14 31257288 31257767    13    FALSE  FALSE
+14:  chr14 31257880 31258041    14    FALSE  FALSE
+15:  chr14 31258283 31258376    15    FALSE  FALSE
+16:  chr14 31258457 31258530    16    FALSE  FALSE
+17:  chr14 31258705 31259944    17    FALSE  FALSE
+     chrom   start0      end  exon bases         library length floxed previous
+    <char>    <int>    <int> <int> <int>          <char>  <int> <lgcl>   <lgcl>
+ 1:  chr14 31251449 31251654     1  3160 RNAseqLateCtrl6    205  FALSE    FALSE
+ 2:  chr14 31251749 31251779     2   643 RNAseqLateCtrl6     30  FALSE    FALSE
+ 3:  chr14 31251899 31251954     3   593 RNAseqLateCtrl6     55  FALSE    FALSE
+ 4:  chr14 31252927 31253060     4  1985 RNAseqLateCtrl6    133  FALSE    FALSE
+ 5:  chr14 31253455 31253575     5  1619 RNAseqLateCtrl6    120  FALSE    FALSE
+ 6:  chr14 31254032 31254094     6   672 RNAseqLateCtrl6     62   TRUE    FALSE
+ 7:  chr14 31254166 31254309     7  1959 RNAseqLateCtrl6    143   TRUE    FALSE
+ 8:  chr14 31254560 31254639     8   892 RNAseqLateCtrl6     79   TRUE    FALSE
+ 9:  chr14 31255085 31255209     9  2344 RNAseqLateCtrl6    124   TRUE    FALSE
+10:  chr14 31255512 31255660    10  1466 RNAseqLateCtrl6    148   TRUE    FALSE
+11:  chr14 31256110 31256295    11  2416 RNAseqLateCtrl6    185   TRUE    FALSE
+12:  chr14 31256660 31256791    12  1101 RNAseqLateCtrl6    131   TRUE    FALSE
+13:  chr14 31257288 31257767    13 10339 RNAseqLateCtrl6    479  FALSE    FALSE
+14:  chr14 31257880 31258041    14  3859 RNAseqLateCtrl6    161  FALSE    FALSE
+15:  chr14 31258283 31258376    15  2926 RNAseqLateCtrl6     93  FALSE    FALSE
+16:  chr14 31258457 31258530    16  1025 RNAseqLateCtrl6     73  FALSE    FALSE
+17:  chr14 31258705 31259944    17  9581 RNAseqLateCtrl6   1239  FALSE    FALSE
+            library depth_ratio     ratio retention
+             <char>       <num>     <num>     <num>
+ 1: RNAseqLateCtrl6   0.9012484 0.3036664 0.6730217
+ 2:  RNAseqLateMut3   0.3318246 0.1118049 0.2624713
+ 3:  RNAseqLateMut2   0.4764128 0.1605224 0.3768398
+ 4:  RNAseqLateMut1   0.4733410 0.1594874 0.3744100
+ 5: RNAseqLateCtrl7   1.6020109 0.5397811 1.3398786
+ 6: RNAseqLateCtrl5   1.2752469 0.4296813 1.0102102
+ 7: RNAseqLateCtrl4   1.0312765 0.3474780 0.7976777
+ 8: RNAseqLateCtrl3   1.5300167 0.5155234 1.2498564
+ 9:  RNAseqLateMut7   0.6445706 0.2171814 0.5098516
+10:  RNAseqLateMut6   0.3615752 0.1218290 0.2860039
+11:  RNAseqLateMut5   0.3177618 0.1070666 0.2513478
+12:  RNAseqLateMut4   0.3573257 0.1203972 0.2826425
+13: RNAseqLateCtrl2   1.3575781 0.4574220 1.0896324
+14: RNAseqLateCtrl1   1.0719491 0.3611822 0.8322175
+           library sj5_6_unique sj5_13_unique p_zero_if_het p_zero_if_mut
+            <char>        <int>         <int>         <num>         <num>
+1: RNAseqLateCtrl7           15             0    0.03228459  5.391396e-09
+2: RNAseqLateCtrl6            7             0    0.20146416  1.385034e-04
+3: RNAseqLateCtrl5           13             0    0.05102652  6.825603e-08
+4: RNAseqLateCtrl4            8             0    0.16024980  3.892608e-05
+5: RNAseqLateCtrl3            8             0    0.16024980  3.892608e-05
+6: RNAseqLateCtrl2            3             0    0.50326770  2.219935e-02
+7: RNAseqLateCtrl1            2             0    0.63270224  7.898783e-02
+Saved STAR counts, depth controls and junction probabilities in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90k_exon_depth.R"
+	User time (seconds): 5.70
+	System time (seconds): 0.25
+	Percent of CPU this job got: 89%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 135156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 707
+	Minor (reclaiming a frame) page faults: 83381
+	Voluntary context switches: 835
+	Involuntary context switches: 28
+	Swaps: 0
+	File system inputs: 140728
+	File system outputs: 176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:21:19 UTC 2026

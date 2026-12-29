@@ -1,0 +1,48 @@
+Sat Dec 26 12:07:43 UTC 2026
+Rscript verification/rna/check_19e.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+   15  1175 
+            table                field rows checked missing_disagreement
+lab100.85  lab100       early_PC1_diff 2594    2564                    0
+lab100.256 lab100        early_mc_diff 2594    2554                    0
+lab100.259 lab100       early_hmc_diff 2594    2554                    0
+lab100.262 lab100     early_total_diff 2594    2554                    0
+lab100.268 lab100        adult_mc_diff 2594    2554                    0
+lab100.271 lab100       adult_hmc_diff 2594    2554                    0
+lab100.274 lab100     adult_total_diff 2594    2554                    0
+lab25.85    lab25       early_PC1_diff 2594    2564                    0
+lab25.112   lab25 early_trans_cis_diff 2594    2562                    0
+lab25.256   lab25        early_mc_diff 2594    2554                    0
+lab25.259   lab25       early_hmc_diff 2594    2554                    0
+lab25.262   lab25     early_total_diff 2594    2554                    0
+           outside decision      max_abs        largest_key        example_key
+lab100.85        1        0 9.999994e-12 ENSMUSG00000034021 ENSMUSG00000034021
+lab100.256      23        0 1.000000e-09 ENSMUSG00000044647 ENSMUSG00000026620
+lab100.259     185        0 9.999999e-10 ENSMUSG00000075415 ENSMUSG00000025920
+lab100.262     211        0 1.000000e-09 ENSMUSG00000020271 ENSMUSG00000043760
+lab100.268     154        0 9.999999e-09 ENSMUSG00000021180 ENSMUSG00000033740
+lab100.271     246        0 1.000000e-08 ENSMUSG00000035864 ENSMUSG00000042501
+lab100.274     176        0 1.000000e-09 ENSMUSG00000026113 ENSMUSG00000026113
+lab25.85         1        0 9.999994e-12 ENSMUSG00000034021 ENSMUSG00000034021
+lab25.112        1        0 1.000000e-11 ENSMUSG00000071669 ENSMUSG00000071669
+lab25.256       23        0 1.000000e-09 ENSMUSG00000044647 ENSMUSG00000026620
+lab25.259      185        0 9.999999e-10 ENSMUSG00000075415 ENSMUSG00000025920
+lab25.262      211        0 1.000000e-09 ENSMUSG00000020271 ENSMUSG00000043760
+                 current      reference  pass
+lab100.85  0.05107424012  0.05107424013 FALSE
+lab100.256  -1.062775388   -1.062775387 FALSE
+lab100.259  0.2696151932   0.2696151933 FALSE
+lab100.262  0.2544794727   0.2544794728 FALSE
+lab100.268   3.519533562    3.519533563 FALSE
+lab100.271  0.2852103742   0.2852103743 FALSE
+lab100.274   2.111666687    2.111666688 FALSE
+lab25.85   0.05107424012  0.05107424013 FALSE
+lab25.112  -0.0923983103 -0.09239831031 FALSE
+lab25.256   -1.062775388   -1.062775387 FALSE
+lab25.259   0.2696151932   0.2696151933 FALSE
+lab25.262   0.2544794727   0.2544794728 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/19e.tsv") : 
+  Inspect differences in verification/rna/19e.tsv
+Execution halted

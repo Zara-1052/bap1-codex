@@ -1,0 +1,84 @@
+Sat Dec 26 17:55:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export NONCG_TRAINING=all NONCG_CHECK_SUFFIX=_all_1;  Rscript 66_noncg/section_66o2_density_prediction.R
+2bdf0705422f574d2631da2db39b0ec6d30bc1d770c545cad38203b7e811054a  66_noncg/section_66o2_density_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+scikit-learn 1.10.0 
+     core_ctrl core_mut flank_ctrl flank_mut
+[1,]  2.627699 4.410057  1.3926214  4.829866
+[2,]  2.641040 4.182287  1.5992757  3.926480
+[3,]  2.404670 4.205775  0.6866124  2.907899
+    
+fold  gain  loss other
+   0  1775   950 12981
+   1  1872   814 13171
+   2  1492   685  9574
+   3  1681   718 10712
+   4  1446   615  8926
+   training    model     n   observed  predicted   residual   locus_r2
+     <char>   <char> <int>      <num>      <num>      <num>      <num>
+1:      all monotone  3782 -0.6146246 -0.1711079 -0.4435167 0.02452044
+   training         model     n   observed  predicted   residual   locus_r2
+     <char>        <char> <int>      <num>      <num>      <num>      <num>
+1:      all two_densities  3782 -0.6146246 -0.3745574 -0.2400671 0.02905459
+   training     model     n   observed  predicted   residual  locus_r2
+     <char>    <char> <int>      <num>      <num>      <num>     <num>
+1:      all with_zone  3782 -0.6146246 -0.3405972 -0.2740274 0.1780097
+   training     model     n   observed  predicted   residual  locus_r2
+     <char>    <char> <int>      <num>      <num>      <num>     <num>
+1:      all chemistry  3782 -0.6146246 -0.4953593 -0.1192653 0.1281919
+   training     model     n   observed  predicted     residual   locus_r2
+     <char>    <char> <int>      <num>      <num>        <num>      <num>
+1:      all chem_ATAC  3782 -0.6146246 -0.6131414 -0.001483145 0.09148863
+   training     model     n   observed  predicted   residual  locus_r2
+     <char>    <char> <int>      <num>      <num>      <num>     <num>
+1:      all chem_hist  3782 -0.6146246 -0.4716104 -0.1430142 0.2655848
+   training    model     n   observed  predicted   residual locus_r2
+     <char>   <char> <int>      <num>      <num>      <num>    <num>
+1:      all chem_all  3782 -0.6146246 -0.4941075 -0.1205171 0.288762
+Saved all training summaries in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66o2_density_prediction.R"
+	User time (seconds): 61.99
+	System time (seconds): 1.81
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 767704
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 118
+	Minor (reclaiming a frame) page faults: 614544
+	Voluntary context switches: 2974
+	Involuntary context switches: 119
+	Swaps: 0
+	File system inputs: 55608
+	File system outputs: 21392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:56:25 UTC 2026

@@ -1,0 +1,66 @@
+Sun Dec 27 15:21:27 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29n05_contact_covariance.R
+eb1925150057ac9b996cef753dac6de00c1bbe4df6f8e2d85396f43ac82204ca  29_contacts/section_29n05_contact_covariance.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+         method   band category  signal  chrom     n n_pairs         y
+         <char> <char>   <char>  <char> <char> <int>   <int>     <num>
+1: P13_ice_ctrl    2_4      all A0_diff   chr1   116     207 20.522137
+2: P13_ice_ctrl    2_4      all A0_diff  chr10    95     158 23.954903
+3: P13_ice_ctrl    2_4      all A0_diff  chr11    25      44  1.233855
+           x       more      less    close      far   held
+       <num>      <num>     <num>    <num>    <num> <lgcl>
+1: 14.573422  8.1153540 1.8430088 71.33333 44.66667  FALSE
+2: 17.133739 11.5634952 1.9548523 46.83333 48.16667  FALSE
+3:  1.090036  0.5324385 0.2242333 12.33333 12.66667   TRUE
+Error in py_call_impl(callable, call_args$unnamed, call_args$named) : 
+  ValueError: pvals must have at least 1 dimension and the last dimension of pvals must be greater than 0.
+Run `reticulate::py_last_error()` for details.
+Calls: lapply ... is_py_object -> py_to_r_cpp -> <Anonymous> -> py_call_impl
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 29_contacts/section_29n05_contact_covariance.R"
+	User time (seconds): 4.62
+	System time (seconds): 0.52
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 375432
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 287856
+	Voluntary context switches: 1897
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1016
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 15:21:32 UTC 2026

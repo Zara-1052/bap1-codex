@@ -1,0 +1,34 @@
+Sat Dec 26 13:41:07 UTC 2026
+Rscript 27_esc/section_27h_reference_effects.R
+         subset         run      n new_N_at_midpoint new_N_anywhere_in_span
+         <char>      <char>  <int>             <int>                  <int>
+1:    both_same SRR14552224 544669             43305                  89819
+2:          new SRR14552224 821504            492461                 821491
+3: both_changed SRR14552224    129               127                    129
+                sample      group     n hard_empty full_empty       rho
+                <char>     <char> <int>      <int>      <int>     <num>
+1:    WT-plus-EV-input        all 42941        448        203 0.6760766
+2:    WT-plus-EV-input     active  8648         27          1 0.6007445
+3:    WT-plus-EV-input intergenic  9096        118         34 0.6182487
+4: WT-EV-H3K36me2-rep1        all 42941        851        209 0.7679871
+5: WT-EV-H3K36me2-rep1     active  8648         43          0 0.6475017
+6: WT-EV-H3K36me2-rep1 intergenic  9096        310         30 0.7378342
+      ref     mode retained in_peaks analytical_50kb active_50kb
+   <char>   <char>    <int>    <int>           <int>       <int>
+1:   hard      all   547636       59              30          12
+2:   hard distinct   504216       57              29          11
+3:   full      all  1366302     5244              52          21
+4:   full distinct  1257692     4647              50          19
+    chrom    start      end clean50 active50 hidden fraction hard_all
+   <char>    <int>    <int>  <lgcl>   <lgcl>  <num>    <num>    <int>
+1:   chr2 98666746 98667170   FALSE    FALSE    424        1        0
+2:  chr14 19417341 19418641   FALSE    FALSE   1300        1        0
+3:   chr9  3023508  3025867   FALSE    FALSE   2359        1        0
+   hard_distinct full_all full_distinct
+           <int>    <int>         <int>
+1:             0     4225          3691
+2:             0      208           197
+3:             0      101            95
+Saved reference, peak and mask comparisons in 27_esc/tables/reference 
+Sat Dec 26 13:41:15 UTC 2026
+status=0

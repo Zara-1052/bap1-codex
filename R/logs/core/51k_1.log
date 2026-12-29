@@ -1,0 +1,126 @@
+Sat Dec 26 15:44:46 UTC 2026
+Rscript 51_dyads/section_51k_match_across_elements.R
+fd41b04f357bc71eb456a06d521514e63c1d6e6725daab27c553edf935baab1d  51_dyads/section_51k_match_across_elements.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      weight chr zone    center      dyad train_S train_H ctrl_S ctrl_H ctrl_M
+1 0.50000000   1    0  48753476  48753369    7.15    2.25   9.85    7.7   2.15
+2 0.50000000   1    0  48753476  48753671   17.25    5.65  15.80   10.0   5.80
+3 0.07142857   1    0 133801098 133800915    0.00    0.00   0.00    0.0   0.00
+4 0.07142857   1    0 133801098 133801007    0.00    0.00   0.00    0.0   0.00
+5 0.07142857   1    0 133801098 133801063    0.00    0.00   0.00    0.0   0.00
+6 0.07142857   1    0 133801098 133801068    0.00    0.00   0.00    0.0   0.00
+      S     H     M bin
+1 50.55 25.15 25.40   7
+2 56.10 23.00 33.10  17
+3  0.00  0.00  0.00   0
+4  0.00  0.00  0.00   0
+5  7.15  0.00  7.15   0
+6  0.00  0.00  0.00   0
+  cells available core_occurrences core_in_support core_mass_kept core_dyad_ess
+1    99       101            21241           21233      0.9995568      6880.318
+  core_max_weight flank_occurrences flank_in_support flank_mass_kept
+1     0.001207727            119851           115175       0.9525695
+  flank_dyad_ess flank_max_weight
+1       40647.88     0.0002233162
+  cell core_n flank_n core_mass flank_mass keep core_multiplier
+1    0   6056    8903 818.88546  150.69414 TRUE    1.924298e-04
+2    1    140     114  32.71183    3.65750 TRUE    1.245112e-04
+3    2    688     469 147.87691   12.79045 TRUE    9.856387e-05
+4    3    735     512 144.79285   13.30148 TRUE    1.041701e-04
+5    4    655     503 130.64081   13.63080 TRUE    1.169768e-04
+6    5    835     658 168.03420   17.08246 TRUE    1.142522e-04
+  flank_multiplier       goal
+1      0.001045681 0.15757798
+2      0.001113599 0.00407299
+3      0.001139547 0.01457532
+4      0.001133941 0.01508308
+5      0.001121134 0.01528195
+6      0.001123858 0.01919827
+    metric        first       second         value            lo           hi
+1  train_S  38.73347328  38.74169275  -0.008219472 -1.423941e+00  1.407501898
+2  train_H  19.12288736  16.23808328   2.884804081  2.146846e+00  3.622761965
+3   ctrl_S  36.90109002  39.78099191  -2.879901882 -4.315756e+00 -1.444047742
+4   ctrl_H  18.12191675  16.82458273   1.297334018  5.283168e-01  2.066351268
+5   ctrl_M  18.77917327  22.95640917  -4.177235900 -5.068286e+00 -3.286185910
+6        S  13.46040843  12.13974436   1.320664075  6.843190e-01  1.957009103
+7        H   3.79949030   3.12897581   0.670514496  2.182963e-01  1.122732722
+8        M   9.66091813   9.01076855   0.650149579  2.092240e-01  1.091075155
+9       M2 171.82703957 199.73463868 -27.907599103 -5.254552e+01 -3.269677967
+10      H2 103.50792847 109.46034872  -5.952420245 -1.754260e+01  5.637760406
+11      S2 399.63502734 451.49213596 -51.857108626 -9.560536e+01 -8.108854879
+12      MH  62.15002965  71.14857428  -8.998544639 -2.238346e+01  4.386370934
+13   Sgain   0.21841947   0.21219779   0.006221679  5.961271e-04  0.011847232
+14   Sloss   0.08381539   0.09080035  -0.006984961 -1.072144e-02 -0.003248486
+15   Hgain   0.05574052   0.05393549   0.001805028 -8.661821e-04  0.004476239
+16   Hloss   0.07877362   0.07580181   0.002971814 -1.339329e-03  0.007282957
+17  log_SU   1.38181445   1.22463991   0.157174540  8.948554e-02  0.224863543
+18  log_HM  -0.49898615  -0.49099733  -0.007988818 -5.442852e-02  0.038450885
+        omit_min      omit_max
+1   -0.319245037   0.344353921
+2    2.695766549   3.062501372
+3   -3.315415969  -2.509731818
+4    1.072302093   1.453710503
+5   -4.387718062  -3.963442321
+6    1.207477522   1.486804070
+7    0.585017102   0.758463548
+8    0.555499917   0.730612988
+9  -31.656436571 -21.225729054
+10  -8.037965283  -3.570359050
+11 -58.131835283 -40.570931562
+12 -11.743111346  -6.077977273
+13   0.005219163   0.007614768
+14  -0.007648953  -0.006016244
+15   0.001075028   0.002500960
+16   0.001902257   0.003900622
+17   0.139869665   0.170760844
+18  -0.016526241  -0.000095738
+ring_gain 33612 occurrences, 64 comparisons
+atac_loss 141092 occurrences, 64 comparisons
+ac_loss 249473 occurrences, 64 comparisons
+frank_Late 210126 occurrences, 64 comparisons
+atac_gain 399320 occurrences, 64 comparisons
+frank_Early 193811 occurrences, 64 comparisons
+ub_gain 594311 occurrences, 64 comparisons
+# A tibble: 12 × 12
+   panel     rule  distribution minimum metric   core  flank       gap   min_gap
+   <chr>     <chr> <chr>          <dbl> <chr>   <dbl>  <dbl>     <dbl>     <dbl>
+ 1 atac_loss MH2.5 overlap           10 H        6.14   5.54   0.595     0.402  
+ 2 atac_loss MH2.5 overlap           10 MH      96.1  110.   -13.9     -18.3    
+ 3 atac_loss MH2.5 overlap           10 S       14.2   14.7   -0.505    -0.763  
+ 4 atac_loss MH2.5 overlap           10 train_S 21.3   21.3   -0.0177   -0.0306 
+ 5 atac_loss S1    overlap           10 H        3.67   3.10   0.573     0.378  
+ 6 atac_loss S1    overlap           10 MH      58.1   69.3  -11.2     -15.7    
+ 7 atac_loss S1    overlap           10 S       13.2   11.9    1.29      1.09   
+ 8 atac_loss S1    overlap           10 train_S 38.5   38.6   -0.00189  -0.00822
+ 9 atac_loss raw   overlap           10 H        5.15  -2.34   7.49      7.21   
+10 atac_loss raw   overlap           10 MH      77.4  -19.1   96.5      94.5    
+11 atac_loss raw   overlap           10 S       12.1    4.62   7.47      7.38   
+12 atac_loss raw   overlap           10 train_S 18.4   78.5  -60.1     -60.1    
+# ℹ 3 more variables: max_gap <dbl>, smallest_lo <dbl>, largest_hi <dbl>
+Matched support, multipliers and results in 51_dyads/tables 
+	Command being timed: "Rscript 51_dyads/section_51k_match_across_elements.R"
+	User time (seconds): 57.78
+	System time (seconds): 7.36
+	Percent of CPU this job got: 260%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 909656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3632261
+	Voluntary context switches: 1565
+	Involuntary context switches: 176
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 29504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 15:45:11 UTC 2026

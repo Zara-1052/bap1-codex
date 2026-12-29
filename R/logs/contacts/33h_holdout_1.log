@@ -1,0 +1,116 @@
+Sat Dec 26 15:10:57 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33h_trans_holdout.R
+c2075dfea61f01fd917a0b795a35c36845247dcac0184138b284ee44d5abb482  33_compartments/section_33h_trans_holdout.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+6872 marked, 534 without trans coverage
+    chrom  b100     n   early  adult mutant_PC1 higher   in_A   in_B
+   <char> <int> <int>   <num>  <num>      <num> <lgcl> <lgcl> <lgcl>
+1:  chr10    87     1 0.53050 0.1460    -0.4610  FALSE  FALSE   TRUE
+2:  chr10    88     1 0.49650 0.0185    -0.8475  FALSE  FALSE   TRUE
+3:  chr10    92     2 0.79325 0.0860    -0.9120  FALSE  FALSE   TRUE
+   higher_ticks in_A_ticks in_B_ticks
+         <lgcl>     <lgcl>     <lgcl>
+1:        FALSE      FALSE       TRUE
+2:        FALSE      FALSE       TRUE
+3:        FALSE      FALSE       TRUE
+              PC1 balanced_AoverB
+young_ctrl  0.480       0.5891746
+young_mut   1.012       0.7270582
+adult_ctrl -0.593      -0.1954454
+adult_mut  -0.518      -0.1730747
+0 threshold differences across rotations
+         subset              measure n_min n_max      early        adult
+         <char>               <char> <int> <int>      <num>        <num>
+ 1:         all                  PC1   707   754 0.20374032 0.1803785848
+ 2:         all      balanced_AoverB   707   754 0.15504048 0.2344235872
+ 3:         all rank_balanced_AoverB   707   754 0.02528812 0.0286220379
+ 4:      higher                  PC1   273   318 0.22803481 0.4297827435
+ 5:      higher      balanced_AoverB   273   318 0.18527810 0.4814980175
+ 6:      higher rank_balanced_AoverB   273   318 0.03242376 0.0701069696
+ 7:        rest                  PC1   419   457 0.18746312 0.0135382962
+ 8:        rest      balanced_AoverB   419   457 0.13472362 0.0694674552
+ 9:        rest rank_balanced_AoverB   419   457 0.02049939 0.0008745797
+10:        in_A                  PC1   194   228 0.20031138 0.4472556084
+11:        in_A      balanced_AoverB   194   228 0.17832622 0.4912581914
+12:        in_A rank_balanced_AoverB   194   228 0.03119161 0.0710560923
+13:        in_B                  PC1   507   529 0.20515455 0.0737782430
+14:        in_B      balanced_AoverB   507   529 0.14574278 0.1322337603
+15:        in_B rank_balanced_AoverB   507   529 0.02293170 0.0116827913
+16: higher_in_A                  PC1   171   200 0.20872822 0.4948290530
+17: higher_in_A      balanced_AoverB   171   200 0.18420950 0.5364750311
+18: higher_in_A rank_balanced_AoverB   171   200 0.03256751 0.0786723611
+     interaction min_interaction max_interaction
+           <num>           <num>           <num>
+ 1: -0.023361732    -0.100328988     0.023410391
+ 2:  0.079383107    -0.034585104     0.212095395
+ 3:  0.003333921    -0.004830693     0.010407647
+ 4:  0.201747935     0.103067035     0.273822039
+ 5:  0.296219921     0.135188329     0.447592528
+ 6:  0.037683207     0.026058784     0.045706694
+ 7: -0.173924827    -0.258313272    -0.120953297
+ 8: -0.065256166    -0.190630924     0.050533409
+ 9: -0.019624808    -0.028416569    -0.012941264
+10:  0.246944231     0.155907698     0.327371993
+11:  0.312931971     0.118737685     0.505504807
+12:  0.039864483     0.027599998     0.050486333
+13: -0.131376309    -0.214711759    -0.083525095
+14: -0.013509025    -0.140500978     0.106283569
+15: -0.011248908    -0.019495080    -0.004270628
+16:  0.286100831     0.190425687     0.365364826
+17:  0.352265529     0.160454118     0.539677821
+18:  0.046104850     0.034541025     0.055744451
+       outcome         measure      mean       min       max
+        <char>          <char>     <num>     <num>     <num>
+1:       adult             PC1 0.9599989 0.9400369 0.9726894
+2:       adult balanced_AoverB 0.8380179 0.7626935 0.8724491
+3:       early             PC1 0.8193843 0.7535949 0.8551963
+4:       early balanced_AoverB 0.5271990 0.4584466 0.6093567
+5: interaction             PC1 0.9143695 0.8680906 0.9394367
+6: interaction balanced_AoverB 0.7358658 0.6259087 0.7866563
+Saved all held-out trans and PC1 estimates in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33h_trans_holdout.R"
+	User time (seconds): 4.24
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 230092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 64844
+	Voluntary context switches: 28
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 7496
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:11:01 UTC 2026

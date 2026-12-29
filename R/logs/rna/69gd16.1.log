@@ -1,0 +1,78 @@
+Tue Dec 29 02:11:22 UTC 2026
+ Rscript 69_granule_dna/section_69gd16_shared_ages.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                sample_id stage batch    sex condition offset
+2  evoC-Bap1-P12-ctrl-F-2   P12     3 female   control      1
+4  evoC-Bap1-P12-ctrl-M-2   P12     3   male   control      3
+10    evoC-Bap1-ctrl-F-B2 adult     2 female   control      9
+12    evoC-Bap1-ctrl-M-B2 adult     2   male   control     11
+14     evoC-Bap1-mut-F-B2 adult     2 female    mutant     13
+16     evoC-Bap1-mut-M-B2 adult     2   male    mutant     15
+  chrom    pos0   start code shift tail background
+4  chr1 3400258 3400000 2410   850 TRUE      FALSE
+                         T          M           H untyped   M_minus_H
+Laas_P7         75.0000000 -20.000000   95.000000       0 -115.000000
+Laas_P21         6.6666667  16.666667  -10.000000       0   26.666667
+evoC_P12       -11.6666667 -11.666667    0.000000       0  -11.666667
+evoC_adult     -11.4285714   7.142857  -18.571429       0   25.714286
+Laas_age       -68.3333333  36.666667 -105.000000       0  141.666667
+evoC_age         0.2380952  18.809524  -18.571429       0   37.380952
+age_difference -68.5714286  17.857143  -86.428571       0  104.285714
+adult_mutant   -19.4444444 -11.363636   -8.080808       0   -3.282828
+adult_effect    -8.0158730 -18.506494   10.490620       0  -28.997114
+46994 common gain dyads including 1292 selected only by the background draw
+Screen 11 DNMT3A slope changes in points per SD
+                      T        M          H     untyped M_minus_H
+Laas_age       5.756487 4.242054  1.5144329  0.00000000  2.727621
+evoC_age       2.863830 0.788266  2.0799950 -0.00443058 -1.291729
+age_difference 2.892656 3.453788 -0.5655621  0.00443058  4.019350
+Screen 12 DNMT3A slope changes in points per SD
+                      T         M          H    untyped M_minus_H
+Laas_age       5.770909 4.2174731  1.5534363  0.0000000  2.664037
+evoC_age       2.780969 0.6571187  2.1394897 -0.0156394 -1.482371
+age_difference 2.989940 3.5603544 -0.5860534  0.0156394  4.146408
+Screen 21 DNMT3A slope changes in points per SD
+                      T         M          H      untyped M_minus_H
+Laas_age       5.745059 4.3607162  1.3843428  0.000000000  2.976373
+evoC_age       2.876162 0.7970779  2.0820885 -0.003004662 -1.285011
+age_difference 2.868897 3.5636382 -0.6977457  0.003004662  4.261384
+Screen 22 DNMT3A slope changes in points per SD
+                      T         M          H     untyped M_minus_H
+Laas_age       5.813297 4.2944226  1.5188746  0.00000000  2.775548
+evoC_age       2.803738 0.6928349  2.1264920 -0.01558851 -1.433657
+age_difference 3.009559 3.6015878 -0.6076175  0.01558851  4.209205
+   screen group minimum    rule   n eligible smallest
+16     11  loss       3   slope 207    FALSE      180
+17     11  loss       3  strong  47    FALSE       40
+18     11  loss       3 aligned  42    FALSE       35
+34     12  loss       3   slope 199    FALSE      174
+35     12  loss       3  strong  46    FALSE       39
+36     12  loss       3 aligned  39    FALSE       32
+52     21  loss       3   slope 196    FALSE      171
+53     21  loss       3  strong  43    FALSE       36
+54     21  loss       3 aligned  35    FALSE       30
+70     22  loss       3   slope 199    FALSE      177
+71     22  loss       3  strong  44    FALSE       36
+72     22  loss       3 aligned  37    FALSE       31
+    group minimum    rule         effect     field n_min n_max  estimate
+35   gain       1   slope age_difference M_minus_H 45258 47642  4.159087
+80   gain       1  strong age_difference M_minus_H 10465 11005 11.137960
+125  gain       1 aligned age_difference M_minus_H  8835  9269  8.704046
+170  gain       2   slope age_difference M_minus_H 10056 10623  4.052605
+215  gain       2  strong age_difference M_minus_H  2231  2357 11.452419
+260  gain       2 aligned age_difference M_minus_H  1999  2092 11.034742
+305  gain       3   slope age_difference M_minus_H  1171  1230  3.222045
+350  gain       3  strong age_difference M_minus_H   243   261  5.067296
+395  gain       3 aligned age_difference M_minus_H   230   240  6.529612
+            lo        hi       s11       s12       s21       s22
+35   3.5039050  4.814268  4.019350  4.146408  4.261384  4.209205
+80   8.2394419 14.036477 10.535680 10.838417 11.634199 11.543542
+125  6.1848537 11.223237  8.251798  8.352704  9.064393  9.147287
+170  2.8487109  5.256499  4.072012  3.664148  4.529065  3.945196
+215  8.0660872 14.838752 11.416477 11.795850 11.288673 11.308678
+260  7.3611097 14.708375 11.714433  9.449688 12.585722 10.389126
+305 -0.9494704  7.393561  3.585752  2.285738  4.094482  2.922208
+350 -6.1340902 16.268683  5.357326  5.609106  3.341529  5.961225
+395 -4.5208608 17.580084  5.773597  9.484110  5.991856  4.868884
+Saved 675 matched comparisons in 69_granule_dna/tables 
+Tue Dec 29 02:11:33 UTC 2026

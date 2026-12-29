@@ -1,0 +1,199 @@
+Sun Dec 27 13:08:34 UTC 2026
+Rscript 59_masking/section_59h_fixed_windows.R
+dee40759a6248ddc2d6d02954ab5cb099a4a05e0a223ebdf45d77db46b62a382  59_masking/section_59h_fixed_windows.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+              11    12    21    22
+gain       83834 80315 84860 81542
+loss       16318 15601 16400 15649
+KR          3138  3032  3173  3041
+Ac          7037  6988  7126  7115
+remaining  73538 70169 74439 71251
+KR_distal   1876  1809  1918  1826
+Ac_distal   4707  4660  4797  4761
+KR_balance   719   695   701   710
+Ac_balance  1386  1375  1371  1425
+      chrom    start SRR37101561 SRR37101562 SRR37101555 SRR37101556       ctrl
+145    chr1  6825000         144         164          93         131 19.8113528
+688    chr1 18639500          47          62          30          24  7.0210029
+983.1  chr1 23062000          17          13          11           3  1.9222874
+987    chr1 23146000           6           6           2           4  0.7709028
+1022   chr1 23490000          15          20           8           6  2.2546784
+1031   chr1 23574500           7           5           7           3  0.7684180
+             mut      logFC   mean_log coverage
+145   12.3725659 -0.6684137 -0.7329854      532
+688    2.8622168 -1.2242118 -1.2083722      163
+983.1  0.6908537 -1.2071728 -1.2883540       44
+987    0.3392114 -0.7929883 -0.8448732       18
+1022   0.7385250 -1.3412760 -1.3258273       49
+1031   0.5070873 -0.4277983 -0.4424653       22
+     before_cpm after_cpm  log_ratio   mean_log    increase  decrease
+full   2.982837  1.333897 -0.9312511 -0.9355207 0.001278954 0.8122780
+chr1   2.978945  1.328148 -0.9321291 -0.9361954 0.001358081 0.8124340
+chr2   2.995661  1.341349 -0.9305923 -0.9350561 0.001225115 0.8105666
+     at_least_3 screen_gain screen_loss aggregate
+full  0.9779736 0.001278954   0.7982095 -1.029322
+chr1  0.9779689 0.001358081   0.7980987 -1.032830
+chr2  0.9781011 0.001225115   0.7967841 -1.028261
+SRR37101561 131550 recounts agree
+SRR37101562 131550 recounts agree
+SRR37101555 131550 recounts agree
+SRR37101556 131550 recounts agree
+            index filter band                       group      term       value
+1             lab unique near                 KR_minus_Ac log_ratio  1.28839371
+2             lab unique near                 KR_minus_Ac  mean_log  1.30067331
+3             lab unique near                 KR_minus_Ac aggregate  1.45690378
+4             lab unique near KR_balance_minus_Ac_balance log_ratio  1.22894500
+5             lab unique near KR_balance_minus_Ac_balance  mean_log  1.23739699
+6             lab unique near KR_balance_minus_Ac_balance aggregate  1.27594284
+7            full unique near                 KR_minus_Ac log_ratio  1.19457335
+8            full unique near                 KR_minus_Ac  mean_log  1.20011500
+9            full unique near                 KR_minus_Ac aggregate  1.38554433
+10           full unique near KR_balance_minus_Ac_balance log_ratio  1.12649852
+11           full unique near KR_balance_minus_Ac_balance  mean_log  1.13064830
+12           full unique near KR_balance_minus_Ac_balance aggregate  1.21420631
+13 full_minus_lab unique near                 KR_minus_Ac log_ratio -0.09382036
+14 full_minus_lab unique near                 KR_minus_Ac  mean_log -0.10055831
+15 full_minus_lab unique near                 KR_minus_Ac aggregate -0.07135945
+16 full_minus_lab unique near KR_balance_minus_Ac_balance log_ratio -0.10244648
+17 full_minus_lab unique near KR_balance_minus_Ac_balance  mean_log -0.10674869
+18 full_minus_lab unique near KR_balance_minus_Ac_balance aggregate -0.06173653
+            lo          hi
+1   1.25181355  1.32497386
+2   1.26337175  1.33797487
+3   1.39468660  1.51912096
+4   1.09416955  1.36372045
+5   1.10338174  1.37141224
+6   1.06883684  1.48304885
+7   1.16075754  1.22838917
+8   1.16614582  1.23408419
+9   1.33218740  1.43890125
+10  0.99907602  1.25392102
+11  1.00211263  1.25918397
+12  1.02918390  1.39922873
+13 -0.10717341 -0.08046730
+14 -0.11349965 -0.08761696
+15 -0.08685200 -0.05586691
+16 -0.12324318 -0.08164978
+17 -0.12490542 -0.08859196
+18 -0.09024375 -0.03322931
+ac_2 1890 effects and intervals
+            index filter band                       group      term
+1             lab unique near                 KR_minus_Ac log_ratio
+2             lab unique near                 KR_minus_Ac  mean_log
+3             lab unique near                 KR_minus_Ac aggregate
+4             lab unique near KR_balance_minus_Ac_balance log_ratio
+5             lab unique near KR_balance_minus_Ac_balance  mean_log
+6             lab unique near KR_balance_minus_Ac_balance aggregate
+7            full unique near                 KR_minus_Ac log_ratio
+8            full unique near                 KR_minus_Ac  mean_log
+9            full unique near                 KR_minus_Ac aggregate
+10           full unique near KR_balance_minus_Ac_balance log_ratio
+11           full unique near KR_balance_minus_Ac_balance  mean_log
+12           full unique near KR_balance_minus_Ac_balance aggregate
+13 full_minus_lab unique near                 KR_minus_Ac log_ratio
+14 full_minus_lab unique near                 KR_minus_Ac  mean_log
+15 full_minus_lab unique near                 KR_minus_Ac aggregate
+16 full_minus_lab unique near KR_balance_minus_Ac_balance log_ratio
+17 full_minus_lab unique near KR_balance_minus_Ac_balance  mean_log
+18 full_minus_lab unique near KR_balance_minus_Ac_balance aggregate
+           value           lo           hi
+1  -0.1883880285 -0.231125755 -0.145650302
+2  -0.1893040692 -0.232079181 -0.146528957
+3  -0.1855701708 -0.229986163 -0.141154179
+4   0.0154346806 -0.016055959  0.046925320
+5   0.0170419266 -0.013822781  0.047906635
+6   0.0128285003 -0.021068430  0.046725430
+7  -0.1869066390 -0.226169823 -0.147643455
+8  -0.1880175799 -0.227157490 -0.148877670
+9  -0.1811979507 -0.220421246 -0.141974655
+10  0.0186986878 -0.014171495  0.051568870
+11  0.0196139637 -0.012341772  0.051569699
+12  0.0123388226 -0.022220278  0.046897923
+13  0.0014813894 -0.004635801  0.007598580
+14  0.0012864893 -0.005052007  0.007624986
+15  0.0043722201 -0.004199527  0.012943967
+16  0.0032640072 -0.003866517  0.010394532
+17  0.0025720371 -0.004852548  0.009996623
+18 -0.0004896777 -0.007471954  0.006492599
+ub_3 1890 effects and intervals
+  index filter band                       group      term         value
+1   lab unique near                 KR_minus_Ac log_ratio -0.1869165929
+2   lab unique near                 KR_minus_Ac  mean_log -0.1884330077
+3   lab unique near                 KR_minus_Ac aggregate -0.1849159055
+4   lab unique near KR_balance_minus_Ac_balance log_ratio -0.0005288131
+5   lab unique near KR_balance_minus_Ac_balance  mean_log  0.0017064375
+6   lab unique near KR_balance_minus_Ac_balance aggregate  0.0004545918
+           lo          hi
+1 -0.22310489 -0.15072829
+2 -0.22524619 -0.15161982
+3 -0.22251120 -0.14732061
+4 -0.03381873  0.03276110
+5 -0.03145715  0.03487002
+6 -0.03579166  0.03670085
+ub_6 630 effects and intervals
+            index filter band                       group      term       value
+1             lab unique near                 KR_minus_Ac log_ratio  0.11448765
+2             lab unique near                 KR_minus_Ac  mean_log  0.11718931
+3             lab unique near                 KR_minus_Ac aggregate -0.12357893
+4             lab unique near KR_balance_minus_Ac_balance log_ratio  0.04533103
+5             lab unique near KR_balance_minus_Ac_balance  mean_log  0.06055321
+6             lab unique near KR_balance_minus_Ac_balance aggregate -0.06897487
+7            full unique near                 KR_minus_Ac log_ratio  0.17694072
+8            full unique near                 KR_minus_Ac  mean_log  0.17721252
+9            full unique near                 KR_minus_Ac aggregate -0.08464109
+10           full unique near KR_balance_minus_Ac_balance log_ratio  0.01317038
+11           full unique near KR_balance_minus_Ac_balance  mean_log  0.01610154
+12           full unique near KR_balance_minus_Ac_balance aggregate -0.16005303
+13 full_minus_lab unique near                 KR_minus_Ac log_ratio  0.06245307
+14 full_minus_lab unique near                 KR_minus_Ac  mean_log  0.06002321
+15 full_minus_lab unique near                 KR_minus_Ac aggregate  0.03893784
+16 full_minus_lab unique near KR_balance_minus_Ac_balance log_ratio -0.03216065
+17 full_minus_lab unique near KR_balance_minus_Ac_balance  mean_log -0.04445166
+18 full_minus_lab unique near KR_balance_minus_Ac_balance aggregate -0.09107815
+            lo          hi
+1   0.04402027  0.18495503
+2   0.04229449  0.19208413
+3  -0.31385879  0.06670093
+4  -0.17136756  0.26202961
+5  -0.16292687  0.28403328
+6  -0.57092207  0.43297232
+7   0.10202824  0.25185321
+8   0.09987014  0.25455490
+9  -0.26224189  0.09295971
+10 -0.18227486  0.20861561
+11 -0.18031713  0.21252022
+12 -0.60379634  0.28369029
+13  0.04544464  0.07946150
+14  0.04224154  0.07780488
+15  0.01347979  0.06439589
+16 -0.07764218  0.01332089
+17 -0.09255875  0.00365542
+18 -0.15802024 -0.02413607
+normal 1890 effects and intervals
+Saved the fixed-window comparisons in 59_masking/tables 
+	Command being timed: "Rscript 59_masking/section_59h_fixed_windows.R"
+	User time (seconds): 27.22
+	System time (seconds): 1.32
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1633272
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 508755
+	Voluntary context switches: 139
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 112800
+	File system outputs: 53432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 13:09:02 UTC 2026

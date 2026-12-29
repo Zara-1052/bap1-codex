@@ -1,0 +1,82 @@
+Tue Dec 29 02:27:28 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q46a_comparison_groups.R
+98d5a80724937c501c36beeeccb46b3c22b1e262347c003a3793e3d625f3f17b  94_claims/section_94q46a_comparison_groups.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 8 × 8
+  version  pair            none      up     down invariant down_minus_none
+  <chr>    <chr>          <dbl>   <dbl>    <dbl>     <dbl>           <dbl>
+1 previous 2024-01-03_p1 -0.300 -0.172  -0.205     -0.264           0.0941
+2 previous 2024-07-25_p2 -0.397 -0.253  -0.216     -0.270           0.181 
+3 previous 2025-04-01_p3 -0.204 -0.0152 -0.00256   -0.0620          0.201 
+4 previous 2025-04-01_p4 -0.340 -0.174  -0.322     -0.316           0.0181
+5 workbook 2024-01-03_p1 -0.300 -0.172  -0.205     -0.264           0.0941
+6 workbook 2024-07-25_p2 -0.397 -0.253  -0.216     -0.270           0.181 
+7 workbook 2025-04-01_p3 -0.204 -0.0153 -0.00256   -0.0620          0.201 
+8 workbook 2025-04-01_p4 -0.340 -0.174  -0.322     -0.316           0.0181
+# ℹ 1 more variable: down_minus_invariant <dbl>
+# A tibble: 4 × 7
+    date  pair e_hox_ctrl e_hox_mut e_quiet_ctrl e_quiet_mut raw_hox
+   <int> <int>      <dbl>     <dbl>        <dbl>       <dbl>   <dbl>
+1 260810     1       39.3      37.5        0.494       0.475 -0.0663
+2 260810     2       60.8      37.6        0.388       0.445 -0.692 
+3 260810     3       40.2      16.5        0.513       0.711 -1.29  
+4 260430     4       22.0      14.7        0.755       0.829 -0.576 
+# A tibble: 4 × 8
+  classes  pair  group     share calibrated  fold all_reads  rank
+  <chr>    <chr> <chr>     <dbl>      <dbl> <dbl> <lgl>     <int>
+1 named    rep1  me3_only -0.480      0.954  1.94 FALSE         1
+2 named    rep2  me3_only -0.451      1.27   2.40 FALSE         1
+3 extended rep1  me3_only -0.480      0.954  1.94 FALSE         1
+4 extended rep2  bivalent -0.495      1.22   2.33 FALSE         1
+  pair    group share calibrated     fold all_reads
+1 rep1 readable     0   1.434022 2.701989      TRUE
+2 rep2 readable     0   1.716128 3.285534      TRUE
+Saved pair and class comparisons in 94_claims/tables/first 
+	Command being timed: "Rscript 94_claims/section_94q46a_comparison_groups.R"
+	User time (seconds): 0.81
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.88
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 120292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36078
+	Voluntary context switches: 27
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:27:29 UTC 2026

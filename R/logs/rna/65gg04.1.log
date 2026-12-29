@@ -1,0 +1,31 @@
+Mon Dec 28 23:17:09 UTC 2026
+ Rscript 65_gst_genes/section_65gg04_gene_profiles.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+              assigned
+legacy_missing FALSE  TRUE
+         FALSE     0  9822
+         TRUE   2815 10513
+860 GST symbols outside the H2AK119ub universe
+     gene nearest_fold nearest_fdr mecp2_mean_fold classes_any
+1   Plcb1   -1.4913604 0.002144041      0.12552760        both
+2   Syne1   -0.7907395 0.043130549      0.06778790        both
+3   Rbm24   -1.0256783 0.017886592      0.06528144        both
+4 Fam184a   -0.9307491 0.030823189      0.07226343        both
+                comparison    n  spearman sign_disagreement
+1     weighted_linear_fold 9820 0.9923151               193
+2 peak_aggregate_log_ratio 9820 0.9408572               571
+3                mean_fold 9820 0.9909761               254
+       definition         GST_class      mark n_group n_mark        mean
+1 classes_nearest   below_threshold gb_log2fc   20109  19216  0.01780633
+2 classes_nearest         down_only gb_log2fc      72     72 -0.01463524
+3 classes_nearest no_annotated_peak gb_log2fc    2815   2163 -0.10147457
+4 classes_nearest           up_only gb_log2fc     154    153  0.64492614
+     median positive_n negative_n
+1 -0.012709       9329       9887
+2 -0.005072         36         36
+3 -0.141008        805       1358
+4  0.570384        139         14
+Saved 120 mark profiles and 23150 gene labels in 65_gst_genes/tables 
+Mon Dec 28 23:17:13 UTC 2026

@@ -1,0 +1,57 @@
+Sat Dec 26 14:50:03 UTC 2026
+Rscript 47_progression/section_47m_normal_activity.R
+6a7932760a9e3954dee318a17b4b068c8af8ae12df46f72a1215f001556523c9  47_progression/section_47m_normal_activity.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        P12_both    P12_both_pool         P12_sign      other_signs 
+            1221              226             9536             8025 
+    not_selected              all       nonoverlap P12_common_large 
+           16187            17561              979             1755 
+# A tibble: 5 × 7
+  group     n switch persist common_switch adult_mc adult_hmc
+  <int> <int>  <int>   <int>         <int>    <dbl>     <dbl>
+1     1   245      0     185             1  -1.48      1.04  
+2     2   244      1     138             5  -1.33      0.636 
+3     3   244     19      79            40  -1.01      0.0785
+4     4   244     93      27           120   0.0102   -0.739 
+5     5   244    125      10           152   1.02     -1.18  
+  name       d14 group early late   panel
+1 Xkr4 -4.044283     3  M-H+ M-H+ persist
+        panel     n tested stage specification eligible lower higher
+1 other_early   544    382 adult           all      382   128    254
+2     persist   439    297 adult           all      297    81    216
+3   remaining 16340   9945 adult           all     9945  4654   5291
+4      switch   238    231 adult           all      231   113    118
+       outcome n_high n_low      high low     delta        lo        hi
+1 adult_switch    244   245 0.5122951   0 0.5122951 0.4345033 0.5900869
+   drop_min drop_max
+1 0.4956897  0.53125
+Error in data.frame(key, bind_rows(lapply(estimates, "[[", "values"))) : 
+  arguments imply differing number of rows: 1, 0
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 47_progression/section_47m_normal_activity.R"
+	User time (seconds): 4.32
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 187260
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 57480
+	Voluntary context switches: 28
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 14:50:08 UTC 2026

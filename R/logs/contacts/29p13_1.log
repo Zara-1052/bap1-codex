@@ -1,0 +1,158 @@
+Sun Dec 27 15:11:01 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p13_large_changes.R
+426f9b8ef178efc0161ce942cb13ec4bac1f0062b1f0463f2519daf851f860df  29_contacts/section_29p13_large_changes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+ac_below_minus_half
+FALSE  TRUE 
+  853   287 
+       cluster   low  high  low_score high_score   keep
+        <char> <int> <int>      <num>      <num> <lgcl>
+1: chr10_11940   553   552 -0.8227854 -0.7282381   TRUE
+2: chr10_15433   614   613 -0.6919833  0.2762060   TRUE
+3: chr10_15503   618   617 -0.6919833  0.2762060   TRUE
+4: chr10_15521   621   620 -0.6919833  0.2762060   TRUE
+     panel  score          subset     n n_chrom early_effect adult_effect
+    <char> <char>          <char> <int>   <int>        <num>        <num>
+ 1:     P7  me3_d             gt1   129      12  -0.02561391 -0.031326374
+ 2:     P7  me3_d     gt1_ac_loss    26       9  -0.05396615 -0.107647857
+ 3:     P7  me3_d     gt1_ub_gain    27       9  -0.14219275 -0.066581866
+ 4:     P7  me3_d        gt1_Ring    30      11  -0.01473273  0.005738354
+ 5:     P7   ac_d   lower_than_m1    96      13  -0.02944603 -0.134853769
+ 6:     P7   ac_d  lower_than_m05   287      13  -0.04437203 -0.096901121
+ 7:     P7   ub_d greater_than_05   167      13  -0.05672807 -0.072778414
+ 8:     ub  me3_d             gt1    31      10  -0.01834478  0.016278404
+ 9:     ub  me3_d     gt1_ac_loss    21       9  -0.05870785 -0.002181231
+10:     ub  me3_d     gt1_ub_gain    18       8  -0.04069297 -0.017154203
+11:     ub  me3_d        gt1_Ring     2       2  -0.15959574  0.152459011
+12:     ub   ac_d   lower_than_m1    69      13   0.02198392 -0.140080033
+13:     ub   ac_d  lower_than_m05   121      13   0.01259985 -0.065250404
+14:     ub   ub_d greater_than_05    98      13  -0.01429704 -0.065335954
+      adult_low   adult_high
+          <num>        <num>
+ 1: -0.08475065  0.022097897
+ 2: -0.25621649  0.040920774
+ 3: -0.19336751  0.060203779
+ 4: -0.11687407  0.128350775
+ 5: -0.29276688  0.023059343
+ 6: -0.17326256 -0.020539679
+ 7: -0.15046365  0.004906824
+ 8: -0.15881430  0.191371109
+ 9: -0.16428008  0.159917620
+10: -0.16453525  0.130226839
+11: -0.28369401  0.588612027
+12: -0.29949952  0.019339454
+13: -0.13730397  0.006803163
+14: -0.14456704  0.013895131
+Saved thresholded comparisons for training 
+     panel  score          subset     n n_chrom early_effect adult_effect
+    <char> <char>          <char> <int>   <int>        <num>        <num>
+ 1:     P7  me3_d             gt1    44       5   0.02375655  -0.03671320
+ 2:     P7  me3_d     gt1_ac_loss    15       5  -0.05620705  -0.11144010
+ 3:     P7  me3_d     gt1_ub_gain    11       5  -0.03468829   0.03497731
+ 4:     P7  me3_d        gt1_Ring     6       4   0.06993249   0.06182650
+ 5:     P7   ac_d   lower_than_m1    40       5  -0.04324378  -0.06855827
+ 6:     P7   ac_d  lower_than_m05   161       5  -0.03147394  -0.02749689
+ 7:     P7   ub_d greater_than_05    43       5  -0.01096134  -0.05080612
+ 8:     ub  me3_d             gt1    13       4  -0.10829718  -0.12277653
+ 9:     ub  me3_d     gt1_ac_loss    12       4  -0.08197586  -0.10605500
+10:     ub  me3_d     gt1_ub_gain     7       4  -0.03730261  -0.10232817
+11:     ub  me3_d        gt1_Ring     2       2   0.20479380   0.45857564
+12:     ub   ac_d   lower_than_m1    23       5  -0.00557680   0.03646331
+13:     ub   ac_d  lower_than_m05    38       5   0.01512998   0.02339399
+14:     ub   ub_d greater_than_05    24       5   0.05690063   0.13212986
+       adult_low   adult_high
+           <num>        <num>
+ 1: -0.169749150  0.096322749
+ 2: -0.336253670  0.113373479
+ 3: -0.108186575  0.178141199
+ 4: -0.444539904  0.568192911
+ 5: -0.190489642  0.053373108
+ 6: -0.102904440  0.047910651
+ 7: -0.092162651 -0.009449596
+ 8: -0.298087517  0.052534460
+ 9: -0.247598474  0.035488479
+10: -0.211592894  0.006936546
+11: -0.901658288  1.818809561
+12: -0.132046954  0.204973581
+13: -0.158594554  0.205382538
+14:  0.001725469  0.262534254
+Saved thresholded comparisons for holdout 
+     panel  score          subset     n n_chrom  early_effect adult_effect
+    <char> <char>          <char> <int>   <int>         <num>        <num>
+ 1:     P7  me3_d             gt1   173      17 -0.0108904709  -0.03387046
+ 2:     P7  me3_d     gt1_ac_loss    41      14 -0.0561239704  -0.11891227
+ 3:     P7  me3_d     gt1_ub_gain    38      14 -0.1077252216  -0.05955613
+ 4:     P7  me3_d        gt1_Ring    36      15  0.0241826789   0.04285278
+ 5:     P7   ac_d   lower_than_m1   136      18 -0.0348927019  -0.11713134
+ 6:     P7   ac_d  lower_than_m05   448      18 -0.0402705450  -0.07271688
+ 7:     P7   ub_d greater_than_05   210      18 -0.0470053462  -0.06822977
+ 8:     ub  me3_d             gt1    44      14 -0.0449729903  -0.03228711
+ 9:     ub  me3_d     gt1_ac_loss    33      13 -0.0659980111  -0.05105832
+10:     ub  me3_d     gt1_ub_gain    25      12 -0.0399280872  -0.05301263
+11:     ub  me3_d        gt1_Ring     4       4  0.0432145681   0.23850449
+12:     ub   ac_d   lower_than_m1    92      18  0.0151991838  -0.09644053
+13:     ub   ac_d  lower_than_m05   159      18  0.0135022638  -0.04597701
+14:     ub   ub_d greater_than_05   122      18 -0.0006721719  -0.02606285
+      adult_low   adult_high
+          <num>        <num>
+ 1: -0.09436612  0.026625203
+ 2: -0.27849930  0.040674765
+ 3: -0.18388813  0.064775869
+ 4: -0.11663479  0.202340359
+ 5: -0.25135349  0.017090796
+ 6: -0.13593690 -0.009496865
+ 7: -0.12913534 -0.007324200
+ 8: -0.15621043  0.091636203
+ 9: -0.17342732  0.071310683
+10: -0.16382033  0.057795078
+11: -0.22723983  0.704248808
+12: -0.19868398  0.005802920
+13: -0.13584521  0.043891188
+14: -0.08890088  0.036775176
+Saved thresholded comparisons for all 
+	Command being timed: "Rscript 29_contacts/section_29p13_large_changes.R"
+	User time (seconds): 4.97
+	System time (seconds): 0.48
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.32
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 384128
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 272989
+	Voluntary context switches: 1924
+	Involuntary context switches: 21
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:11:07 UTC 2026

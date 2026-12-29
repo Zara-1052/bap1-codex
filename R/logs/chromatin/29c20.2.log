@@ -1,0 +1,62 @@
+Sun Dec 27 10:06:10 UTC 2026
+Rscript 29_coding/section_29c20_legacy_comparison.R
+                     model         region n_historical n_excluded     n n_chr
+                    <char>         <char>        <int>      <int> <int> <int>
+1: coding_map30_depth_main at_least_80pct        13029         23 13006    19
+     pearson       low      high        r2       rho   rho_low  rho_high
+       <num>     <num>     <num>     <num>     <num>     <num>     <num>
+1: 0.8491967 0.8397511 0.8586423 0.7211351 0.9665096 0.9646131 0.9684061
+      x_median   y_median opposite  same      R2cv min_slope max_slope
+         <num>      <num>    <int> <int>     <num>     <num>     <num>
+1: 0.009557327 0.05547038      484 12522 0.7207661  1.670337  1.700636
+                     model         region n_historical n_excluded
+                    <char>         <char>        <int>      <int>
+1: coding_map30_depth_main at_least_80pct        13029         23
+2: coding_map30_depth_main at_least_80pct        13029         23
+3: coding_map30_depth_main at_least_80pct        13029         23
+4: coding_map30_depth_main at_least_80pct        13029         23
+        selection     n   neg   pos  down    up   old_median  new_median
+           <char> <int> <int> <int> <int> <int>        <num>       <num>
+1:            all 13006  5669  7337  1439  3001  0.009557327  0.05547038
+2:  archived_loss   264   264     0   264     0 -0.608220476 -0.84941236
+3:  archived_gain   369     0   369     0   369  0.657103289  0.90277256
+4: archived_other 12373  5405  6968  1175  2632  0.008710664  0.05203587
+                         model         region     n   pearson       rho
+                        <char>         <char> <int>     <num>     <num>
+ 1:    coding_map30_depth_main at_least_80pct 13006 0.8491967 0.9665096
+ 2:      coding_map30_TMM_main at_least_80pct 13006 0.8504181 0.9659509
+ 3:   coding_unique_depth_main at_least_80pct 12997 0.8549714 0.9557360
+ 4:     coding_mono_depth_main at_least_80pct 12940 0.7977529 0.9041731
+ 5:      coding_all_depth_main at_least_80pct 13026 0.8587677 0.9653545
+ 6: ref_clean_map30_depth_main            all 17964 0.8311257 0.9636229
+ 7: ref_clean_map30_depth_main        nr_only  2013 0.7173205 0.9427884
+ 8: ref_clean_map30_depth_main    with_coding 15951 0.8478418 0.9671673
+ 9:   ref_raw_map30_depth_main            all 19295 0.7876152 0.9508523
+10:   ref_raw_map30_depth_main        nr_only  2173 0.6919367 0.9296015
+11:   ref_raw_map30_depth_main    with_coding 17122 0.8021680 0.9537814
+12: ref_width_map30_depth_main            all 19295 0.7876181 0.9509041
+13: ref_width_map30_depth_main        nr_only  2173 0.6918455 0.9297574
+14: ref_width_map30_depth_main    with_coding 17122 0.8022451 0.9538680
+15:    coding_map30_depth_pair at_least_80pct 13006 0.8491401 0.9664628
+16:   coding_map30_depth_group at_least_80pct 13006 0.8510174 0.9675193
+         R2cv opposite
+        <num>    <int>
+ 1: 0.7207661      484
+ 2: 0.7228514     1254
+ 3: 0.7306628      873
+ 4: 0.6360859     1402
+ 5: 0.7370801      540
+ 6: 0.6905197      660
+ 7: 0.5118453      106
+ 8: 0.7184523      554
+ 9: 0.6199169      816
+10: 0.4762497      134
+11: 0.6428683      682
+12: 0.6199216      816
+13: 0.4761208      134
+14: 0.6429931      682
+15: 0.7206717      496
+16: 0.7238305      438
+Saved all paired historical and current estimates in 29_coding/tables 
+Sun Dec 27 10:06:18 UTC 2026
+status=0

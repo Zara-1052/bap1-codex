@@ -1,0 +1,48 @@
+Sun Dec 27 11:27:45 UTC 2026
+Rscript 29_joint/section_29j04_joint_prediction.R
+              all              core             begin         begin_two 
+              120                36                16                18 
+begin_two_product          core_two  core_two_product           all_two 
+               19                38                39               120 
+  all_two_product 
+              121 
+   landmark   e_me3_d   k36me2_d    product      me3_d
+     <char>     <num>      <num>      <num>      <num>
+1:     ub_0 0.8275958 -0.2985024 -0.2470394 2.11514616
+2:     ub_1 0.4610905  0.4729354  0.2180660 0.74969935
+3:     ub_2 0.3651503  0.3454027  0.1261239 0.04768554
+4:     ub_3 0.2303217  0.6569486  0.1513095 0.21885544
+5:     ub_5 0.1726293  0.6979648  0.1204892 0.66423571
+6:     ub_6 0.2539718  0.4225974  0.1073278 0.95730191
+     scope  version             model outcome     n    nf        q2       rho
+    <char>   <char>            <char>  <char> <int> <int>     <num>     <num>
+1: holdout recorded               all   me3_d   845   120 0.6665255 0.7791309
+2: holdout recorded              core   me3_d   845    36 0.4369266 0.6873903
+3: holdout recorded             begin   me3_d   845    16 0.3951419 0.6496364
+4: holdout recorded         begin_two   me3_d   845    18 0.5553864 0.6889455
+5: holdout recorded begin_two_product   me3_d   845    19 0.5670408 0.6825778
+6: holdout recorded          core_two   me3_d   845    38 0.5786137 0.7217579
+7: holdout recorded  core_two_product   me3_d   845    39 0.5907270 0.7165636
+8: holdout recorded           all_two   me3_d   845   120 0.6665255 0.7791309
+9: holdout recorded   all_two_product   me3_d   845   121 0.6702041 0.7784619
+         mae
+       <num>
+1: 0.2032714
+2: 0.2492496
+3: 0.2582656
+4: 0.2325151
+5: 0.2291033
+6: 0.2263561
+7: 0.2232708
+8: 0.2032714
+9: 0.2020328
+     scope           version outcome   initial with_product        gain
+    <char>            <char>  <char>     <num>        <num>       <num>
+1: holdout          recorded   me3_d 0.6665255    0.6702041 0.003678567
+2: holdout          exchange   me3_d 0.6672550    0.6708717 0.003616700
+3: holdout           exclude   me3_d 0.6670137    0.6706047 0.003591044
+4: holdout exchange_rescaled   me3_d 0.6673632    0.6709555 0.003592287
+5: holdout  exclude_rescaled   me3_d 0.6670137    0.6706044 0.003590690
+Saved original predictions and the product-term sensitivity under 29_joint/tables 
+Sun Dec 27 11:27:59 UTC 2026
+status=0

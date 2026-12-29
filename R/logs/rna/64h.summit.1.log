@@ -1,0 +1,96 @@
+Sun Dec 27 10:53:13 UTC 2026
+ATAC_UNIVERSE=summit Rscript 64_atac/section_64h_fragment_models.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+        
+         ctrl mut
+  250310    3   3
+  250731    3   3
+  ATACctrl1 ATACctrl2 ATACctrl3 ATACctrl4 ATACctrl5 ATACctrl6 ATACmut1 ATACmut2
+0        50        63        19        24        16        18      639      541
+2        38        66        27        26        21        31      357      334
+  ATACmut3 ATACmut4 ATACmut5 ATACmut6
+0      446      274      264      294
+2      231      191      163      195
+   diffbind_full_library full_library_minus_chrM autosomal_fragments
+1              1.6063081               1.6847454           1.7078063
+2              1.9065305               2.0039955           2.0460583
+3              0.8073396               0.8516836           0.8615417
+4              0.7820558               0.7454179           0.7365491
+5              0.7323184               0.6637396           0.6580463
+6              0.7912575               0.7893636           0.7899230
+7              2.3144176               2.3940599           2.3502533
+8              1.1456921               1.1930231           1.2171147
+9              0.7728943               0.8035220           0.8198852
+10             0.7670455               0.7251189           0.7222658
+11             0.7280869               0.7135255           0.6916457
+12             0.7797969               0.7499212           0.7405326
+   reads_in_peaks RLE_peaks TMM_peaks TMM_bins10k   library
+1       1.2504680 1.3401565 1.3310021   2.3658137 ATACctrl1
+2       2.3503543 2.4228701 2.4138184   1.6728520 ATACctrl2
+3       0.6251548 0.6649160 0.6664698   1.0724794 ATACctrl3
+4       0.8028846 0.7171999 0.7285403   0.6957228 ATACctrl4
+5       0.6995771 0.6341266 0.6414399   0.6291737 ATACctrl5
+6       0.8988141 0.8218010 0.8269623   0.6968104 ATACctrl6
+7       1.9959350 2.1899122 2.1635042   2.8062331  ATACmut1
+8       1.3708323 1.4203864 1.3993910   1.0374756  ATACmut2
+9       0.9153870 0.9665425 0.9637300   0.7415361  ATACmut3
+10      0.7915102 0.7630839 0.7654851   0.6836512  ATACmut4
+11      0.7067607 0.7108320 0.7119594   0.7057509  ATACmut5
+12      0.7694557 0.7599258 0.7599704   0.7415350  ATACmut6
+      0% 
+0.175232 
+   baseMean log2FoldChange     lfcSE      stat       pvalue         padj
+0 215.43099       3.859643 0.2097379  18.40222 1.260900e-75 9.905252e-71
+2 138.36820       2.934117 0.2018951  14.53288 7.500118e-48 2.945934e-43
+3 130.28638       2.762766 0.1947081  14.18927 1.067593e-45 2.795563e-41
+4  59.25271       3.966257 0.3010969  13.17269 1.260191e-39 1.979937e-35
+5 154.56758       2.457808 0.1862477  13.19644 9.197764e-40 1.806372e-35
+6 354.80323      -2.180587 0.1712370 -12.73432 3.811445e-37 4.990261e-33
+diffbind_full_library 6982 gains, 3616 losses
+diffbind_full_library+date 7739 gains, 3958 losses
+full_library_minus_chrM 7422 gains, 3741 losses
+full_library_minus_chrM+date 7971 gains, 3968 losses
+autosomal_fragments 8134 gains, 3712 losses
+autosomal_fragments+date 8747 gains, 3971 losses
+reads_in_peaks 8717 gains, 6655 losses
+reads_in_peaks+date 10702 gains, 8091 losses
+RLE_peaks 7153 gains, 8303 losses
+RLE_peaks+date 8304 gains, 9840 losses
+TMM_peaks 7463 gains, 7998 losses
+TMM_peaks+date 8683 gains, 9419 losses
+TMM_bins10k 3718 gains, 1434 losses
+TMM_bins10k+date 3696 gains, 1388 losses
+                                        size_factors         design  up_share
+diffbind_full_library          diffbind_full_library      ~genotype 0.6588035
+diffbind_full_library+date     diffbind_full_library ~date+genotype 0.6616226
+full_library_minus_chrM      full_library_minus_chrM      ~genotype 0.6648750
+full_library_minus_chrM+date full_library_minus_chrM ~date+genotype 0.6676439
+autosomal_fragments              autosomal_fragments      ~genotype 0.6866453
+autosomal_fragments+date         autosomal_fragments ~date+genotype 0.6877654
+reads_in_peaks                        reads_in_peaks      ~genotype 0.5670700
+reads_in_peaks+date                   reads_in_peaks ~date+genotype 0.5694674
+RLE_peaks                                  RLE_peaks      ~genotype 0.4627976
+RLE_peaks+date                             RLE_peaks ~date+genotype 0.4576720
+TMM_peaks                                  TMM_peaks      ~genotype 0.4826984
+TMM_peaks+date                             TMM_peaks ~date+genotype 0.4796708
+TMM_bins10k                              TMM_bins10k      ~genotype 0.7216615
+TMM_bins10k+date                         TMM_bins10k ~date+genotype 0.7269866
+                              median_lfc
+diffbind_full_library        0.139338287
+diffbind_full_library+date   0.139957592
+full_library_minus_chrM      0.140645837
+full_library_minus_chrM+date 0.143748757
+autosomal_fragments          0.152881920
+autosomal_fragments+date     0.156619349
+reads_in_peaks               0.067273142
+reads_in_peaks+date          0.067365097
+RLE_peaks                    0.002875096
+RLE_peaks+date               0.005315033
+TMM_peaks                    0.014942383
+TMM_peaks+date               0.016984114
+TMM_bins10k                  0.176905583
+TMM_bins10k+date             0.184345350
+     ctrl       mut  contrast 
+0.9998925 0.9998494 0.9994281 
+Saved 14 models with full precision and historical exports to 64_atac/models/summit 
+Sun Dec 27 11:01:32 UTC 2026

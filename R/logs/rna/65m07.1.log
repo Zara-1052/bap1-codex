@@ -1,0 +1,28 @@
+Sun Dec 27 16:48:28 UTC 2026
+ Rscript 65_methylation_context/section_65m07_offsets.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 12 × 9
+   context mark  source        target          n initial final changed largest_q
+   <chr>   <chr> <chr>         <chr>       <int>   <int> <int>   <int>     <dbl>
+ 1 cgi     hmc   library_sums  fixed_libr…  8724      53    52       1   2.56e-2
+ 2 cgi     mc    library_sums  fixed_libr…  8724     165   164       1   8.39e-3
+ 3 tss     hmc   library_sums  fixed_libr… 13581      19    19       0   1.46e-2
+ 4 tss     mc    library_sums  fixed_libr… 13581      95    95       0   3.31e-3
+ 5 cgi     hmc   fixed_library interleaved  8724      52    52       0   1.40e-3
+ 6 cgi     mc    fixed_library interleaved  8724     164   164       0   4.27e-9
+ 7 tss     hmc   fixed_library interleaved 13581      19    19       0   3.25e-5
+ 8 tss     mc    fixed_library interleaved 13581      95    95       0   2.85e-5
+ 9 cgi     hmc   interleaved   all_rows     8724      52    52       0   0      
+10 cgi     mc    interleaved   all_rows     8724     164   164       0   0      
+11 tss     hmc   interleaved   all_rows    13581      19    19       0   8.50e-3
+12 tss     mc    interleaved   all_rows    13581      95    95       0   2.49e-3
+  context mark chrom    start      end library_sums fixed_library interleaved
+1     cgi   mc    11 98386680 98386882   0.04997426    0.05014517  0.05014517
+2     cgi  hmc    13 53118692 53118926   0.04860227    0.05032437  0.05028530
+    all_rows
+1 0.05014517
+2 0.05028530
+Saved the library, coding and duplicate-row comparisons in 65_methylation_context/tables 
+Sun Dec 27 16:49:02 UTC 2026

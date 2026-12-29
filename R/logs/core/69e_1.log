@@ -1,0 +1,89 @@
+Sun Dec 27 09:36:46 UTC 2026
+Rscript 69_strand_index/section_69e_known_controls.R
+e8cd0e15828c5f6a86444f342da08208cce225adad48dd3a85d06292769c87aa  69_strand_index/section_69e_known_controls.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   sequence strand                                                     template
+1    SQ1hmC      + TACGATCACGGCGAATCCGATCGAATCACAGTGGCGCTTTACGAAGTGCGACAGCCTTAG
+2    SQ1hmC      - CTAAGGCTGTCGCACTTCGTAAAGCGCCACTGTGATTCGATCGGATTCGCCGTGATCGTA
+3    SQ3hmC      + TACGATCACGGCGAATCCGATCGAATCCTTGTAGCGCTTTACGAAGTGCGACAGCCTTAG
+4    SQ3hmC      - CTAAGGCTGTCGCACTTCGTAAAGCGCTACAAGGATTCGATCGGATTCGCCGTGATCGTA
+5    SQ6hmC      + TACGATCACGGCGAATCCGATCGAATCAGTCAAGCGCTTTACGAAGTGCGACAGCCTTAG
+6    SQ6hmC      - CTAAGGCTGTCGCACTTCGTAAAGCGCTTGACTGATTCGATCGGATTCGCCGTGATCGTA
+7       SQC      + TACGATCACGGCGAATCCGATCGAATCCAGATCGCGCTTTACGAAGTGCGACAGCCTTAG
+8       SQC      - CTAAGGCTGTCGCACTTCGTAAAGCGCGATCTGGATTCGATCGGATTCGCCGTGATCGTA
+9      SQmC      + TACGATCACGGCGAATCCGATCGAATCTAGCTTGCGCTTTACGAAGTGCGACAGCCTTAG
+10     SQmC      - CTAAGGCTGTCGCACTTCGTAAAGCGCAAGCTAGATTCGATCGGATTCGCCGTGATCGTA
+                        converted
+1  TTTGATTGAATTATAGTGGTGTTTTATGAA
+2  TTTGTAAAGTGTTATTGTGATTTGATTGGA
+3  TTTGATTGAATTTTTGTAGTGTTTTATGAA
+4  TTTGTAAAGTGTTATAAGGATTTGATTGGA
+5  TTTGATTGAATTAGTTAAGTGTTTTATGAA
+6  TTTGTAAAGTGTTTGATTGATTTGATTGGA
+7  TTTGATTGAATTTAGATTGTGTTTTATGAA
+8  TTTGTAAAGTGTGATTTGGATTTGATTGGA
+9  TTTGATTGAATTTAGTTTGTGTTTTATGAA
+10 TTTGTAAAGTGTAAGTTAGATTTGATTGGA
+  sequence_name base_position base_iupac base_modified short_description fasta
+1          SQfC            35          5             1              5mC+     C
+  disagrees
+1      TRUE
+  sequence strand offset state    cg
+1   SQ1hmC      +      2   5mC  TRUE
+2   SQ1hmC      +      6     C FALSE
+3   SQ1hmC      +      8   5mC  TRUE
+4   SQ1hmC      +     11     C  TRUE
+5   SQ1hmC      +     16   5mC FALSE
+6   SQ1hmC      +     17     C  TRUE
+SRR13665291 327 matched control reads, 4997 base calls
+SRR13665297 360 matched control reads, 5513 base calls
+# A tibble: 3 × 5
+  state     n     C n_high C_high
+  <chr> <int> <int>  <int>  <int>
+1 5hmC     90    89     43     42
+2 5mC     322   306    184    170
+3 C       792     6    707      2
+SRR13665300 5337 matched control reads, 83696 base calls
+SRR13665299 2342 matched control reads, 36905 base calls
+# A tibble: 12 × 6
+   run         state     n     C n_high C_high
+   <chr>       <chr> <int> <int>  <int>  <int>
+ 1 SRR13665299 5hmC   1962   118   1800     58
+ 2 SRR13665299 5mC   11422 11096   5514   5256
+ 3 SRR13665299 C     23521   391  20867    137
+ 4 SRR13665300 5hmC   8060  7844   3734   3528
+ 5 SRR13665300 5mC   29252 28252  13818  13016
+ 6 SRR13665300 C     46384   717  41671    261
+ 7 SRR13665291 5hmC    302    14    278     10
+ 8 SRR13665291 5mC    2441  2367   1919   1869
+ 9 SRR13665291 C      2254    13   2003     11
+10 SRR13665297 5hmC    471   438    404    376
+11 SRR13665297 5mC    2661  2571   2081   2001
+12 SRR13665297 C      2381    21   2130     16
+Saved R1 control measurements in 69_strand_index/controls 
+	Command being timed: "Rscript 69_strand_index/section_69e_known_controls.R"
+	User time (seconds): 418.70
+	System time (seconds): 1.07
+	Percent of CPU this job got: 389%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:47.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 293484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 357555
+	Voluntary context switches: 188
+	Involuntary context switches: 655
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 09:38:34 UTC 2026

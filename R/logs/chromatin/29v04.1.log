@@ -1,0 +1,24 @@
+Sun Dec 27 14:50:19 UTC 2026
+Rscript 29_visibility/section_29v04_same_mates.R
+'/data2/codex/work/environments/mariner_env/bin/bowtie2' '-p' '1' '--dovetail' '--phred33' '--seed' '1' '-s' '0' '-u' '5000' '-x' '/home/ubuntu/cutruntools/assemblies/chrom.mm10/mm10' '-1' '/data2/codex/work/scratch/polycomb/mask_pairs/pilot/mate1.fq' '-2' '/data2/codex/work/scratch/polycomb/mask_pairs/pilot/mate2.fq' 
+5000 reads; of these:
+  5000 (100.00%) were paired; of these:
+    2344 (46.88%) aligned concordantly 0 times
+    2532 (50.64%) aligned concordantly exactly 1 time
+    124 (2.48%) aligned concordantly >1 times
+    ----
+    2344 pairs aligned concordantly 0 times; of these:
+      52 (2.22%) aligned discordantly 1 time
+    ----
+    2292 pairs aligned 0 times concordantly or discordantly; of these:
+      4584 mates make up the pairs; of these:
+        3845 (83.88%) aligned 0 times
+        711 (15.51%) aligned exactly 1 time
+        28 (0.61%) aligned >1 times
+61.55% overall alignment rate
+Error in align_spots(mapper, mates, indices[reference == "hard", index_path],  : 
+  setequal(targets, contigs$chrom) is not TRUE
+Calls: align_spots -> stopifnot
+Execution halted
+Sun Dec 27 14:50:27 UTC 2026
+status=1

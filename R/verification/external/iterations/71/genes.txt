@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_71.py", line 37, in stop
+    call()
+  File "/data2/codex/research/R/verification/external/replay_71.py", line 79, in <lambda>
+    stop('genes',lambda: gs['summarize'](gene,state,gs['gene_groups'](gene),'primary'),
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "verification/external/iterations/71/genes.py", line 65, in summarize
+    samples=intervals(a.assign(chrom=g.chrom))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/tet_reference/code/spatial.py", line 29, in intervals
+    assert (den>0).all()
+           ^^^^^^^^^^^^^
+AssertionError

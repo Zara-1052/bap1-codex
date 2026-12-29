@@ -1,0 +1,14 @@
+Mon Dec 28 22:20:36 UTC 2026
+Rscript verification/chromatin/check_29pm13_15.R
+29pm15_headers 20 rows, 10 fields, maximum error 0 beyond 0 threshold changes 0 
+[1] "  File \"/data2/rs_256/hic/cool/mariner_hi-c/lab/cut-run-repo/scripts/count_features_ctrlmut.py\", line 85\n    \toutput_df = output_df[['Coordinate'] + [col for col in output_df.columns if col != 'Coordinate']]\n    ^\nTabError: inconsistent use of tabs and spaces in indentation\nRun `reticulate::py_last_error()` for details."
+[2] "ok"                                                                                                                                                                                                                                                                                                                                      
+29pm14_workbook 19550 rows, 3 fields, maximum error 2.139132e-09 beyond 0 threshold changes 0 
+       n changed zeroes max_change
+   <int>   <int>  <int>      <num>
+1: 19550    8331      8 0.07403375
+/home/ubuntu/miniconda3/envs/deeptools_env/bin/computeMatrix scale-regions -p 1 -R /data2/bap1-r/work/chromatin/RtmpSCaqhL/pm_strand_47606ff5a/selected.bed -S /data/rs_256/genomewide_plots/H2AK119ubCtrl1.bw /data/rs_256/genomewide_plots/H2AK119ubMut1.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl2.bw /data/rs_256/genomewide_plots/H2AK119ubMut2.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl3.bw /data/rs_256/genomewide_plots/H2AK119ubMut3.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl4.bw /data/rs_256/genomewide_plots/H2AK119ubMut4.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl5.bw /data/rs_256/genomewide_plots/H2AK119ubMut5.bw /data/rs_256/genomewide_plots/H2AK119ubCtrl6.bw /data/rs_256/genomewide_plots/H2AK119ubMut6.bw --upstream 0 --downstream 0 --regionBodyLength 20000 --binSize 10 --missingDataAsZero --skipZeros -o /data2/bap1-r/work/chromatin/RtmpSCaqhL/pm_strand_47606ff5a/matrix.gz --outFileNameMatrix /data2/bap1-r/work/chromatin/RtmpSCaqhL/pm_strand_47606ff5a/matrix.tab --outFileSortedRegions /data2/bap1-r/work/chromatin/RtmpSCaqhL/pm_strand_47606ff5a/sorted.bed 
+29pm13_strands_rounded 240 rows, 5 fields, maximum error 9.094947e-13 beyond 0 threshold changes 0 
+Confirmed the actual laboratory worksheet and both strand orientations on independent BED12 rows
+Mon Dec 28 22:21:00 UTC 2026
+status=0

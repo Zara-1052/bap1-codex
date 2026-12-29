@@ -1,0 +1,93 @@
+Tue Dec 29 03:32:11 UTC 2026
+Rscript 97_meeting/section_97mt07_fixed_developmental_sites.R
+2dda9b576b5143518deb77bb65f4bd19409ab98e5850bb9a1204f1ff90b7b862  97_meeting/section_97mt07_fixed_developmental_sites.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        query      target     n hit_peaks pairs archived_mean prefix_expected
+1      Dev_up GenoLate_up 12224      4550  4559       430.777        430.7057
+2      Dev_dn GenoLate_dn 12969       968  1003       117.844        117.6192
+3 GenoLate_up      Dev_up 16412      4257  4559       375.211        374.9840
+4 GenoLate_dn      Dev_dn  5002       948  1003       146.957        147.0060
+  legal_expected reversed
+1      2736.8756    FALSE
+2      3279.3387     TRUE
+3      6433.8039     TRUE
+4       844.1585    FALSE
+     variant       query      target pairs legal_expected reversed
+1 adult_full      Dev_up GenoLate_up  4559      2736.8996    FALSE
+2 adult_full      Dev_dn GenoLate_dn  1003      3279.3974     TRUE
+3 adult_full GenoLate_up      Dev_up  4559      6433.8877     TRUE
+4 adult_full GenoLate_dn      Dev_dn  1003       844.1928    FALSE
+5 ub_reports      Dev_up GenoLate_up  4559      2736.6677    FALSE
+6 ub_reports      Dev_dn GenoLate_dn  1003      3279.3243     TRUE
+7 ub_reports GenoLate_up      Dev_up  4559      6434.2848     TRUE
+8 ub_reports GenoLate_dn      Dev_dn  1003       844.2237    FALSE
+   region eligible developmental_loss adult_loss     n
+1    full    FALSE              FALSE      FALSE     7
+2    full    FALSE               TRUE      FALSE     6
+3    full     TRUE              FALSE      FALSE 21748
+4    full     TRUE              FALSE       TRUE  5559
+5    full     TRUE               TRUE      FALSE  8885
+6    full     TRUE               TRUE       TRUE  4078
+7  summit    FALSE              FALSE      FALSE     8
+8  summit    FALSE               TRUE      FALSE    37
+9  summit     TRUE              FALSE      FALSE 24997
+10 summit     TRUE              FALSE       TRUE  2286
+11 summit     TRUE               TRUE      FALSE 11863
+12 summit     TRUE               TRUE       TRUE  1057
+  dev_id region chrom     start       end width Conc_early Conc_late      Fold
+1  14299   full  chr4 124036009 124036222   213   4.422777 2.0144709 -1.637643
+2  15791   full chr17  59366928  59367101   173   3.118712 0.1625985 -1.680901
+3  16458   full  chr4   6007464   6007631   167   3.689456 1.2991881 -1.556599
+4  17747   full chr19  59707564  59707754   190   3.560457 1.2753928 -1.428738
+5  19888   full chr14 115508026 115508252   226   3.774242 2.0828313 -1.202239
+6  20036   full  chr4 111502630 111502907   277   3.096497 1.0237632 -1.298004
+           FDR group    state method eligible coefficient  p  q
+1 0.0003700273    dn me3_only   none    FALSE          NA NA NA
+2 0.0009147487    dn  neither   none    FALSE          NA NA NA
+3 0.0012857911    dn  neither   none    FALSE          NA NA NA
+4 0.0024945970    dn me3_only   none    FALSE          NA NA NA
+5 0.0065026755    dn me3_only   none    FALSE          NA NA NA
+6 0.0069396528    dn me3_only   none    FALSE          NA NA NA
+  developmental_loss adult_loss tested_width
+1               TRUE      FALSE          213
+2               TRUE      FALSE          173
+3               TRUE      FALSE          167
+4               TRUE      FALSE          190
+5               TRUE      FALSE          226
+6               TRUE      FALSE          277
+# A tibble: 4 × 9
+  region scope      hit     n others other_n   pct other_pct excess
+  <chr>  <chr>    <int> <int>  <int>   <int> <dbl>     <dbl>  <dbl>
+1 full   all       4078 12963   5559   27307 31.5      20.4  11.1  
+2 summit all       1057 12920   2286   27283  8.18      8.38 -0.198
+3 full   me3_only  2340  5759   2559    5850 40.6      43.7  -3.11 
+4 summit me3_only   679  5744   1132    5845 11.8      19.4  -7.55 
+  tested_width     n
+1          401 40248
+Saved pair and fixed-site populations separately in 97_meeting/tables 
+	Command being timed: "Rscript 97_meeting/section_97mt07_fixed_developmental_sites.R"
+	User time (seconds): 4.36
+	System time (seconds): 0.10
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.47
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 186516
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 56988
+	Voluntary context switches: 33
+	Involuntary context switches: 9
+	Swaps: 0
+	File system inputs: 18728
+	File system outputs: 14056
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 03:32:16 UTC 2026

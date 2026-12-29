@@ -1,0 +1,310 @@
+phase	line	statement	occurrence	action	version
+definitions	65	            activation mask_design mask_reads groups flat parmar me1 ub takei spatial	1	removed	2
+spatial	349	    pc_run takei_conditional.py	1	removed	2
+definitions	65	            activation mask_design mask_reads groups flat parmar me1 me1_design marker_context	1	added	2
+definitions	66	            within within_rna methyl_joint methyl_tri position_checks ub takei spatial	1	added	2
+flat	296	    pc_run plot_flat.py	1	added	2
+me1	315	    pc_run me1_fingerprint.py	1	added	2
+me1	319	    pc_run me1_size.py	1	added	2
+me1_design	321	me1_design)	1	added	2
+me1_design	322	    pc_run figure_shapes.py	1	added	2
+me1_design	323	    pc_run figure_points.py	1	added	2
+me1_design	324	"    for s in coding ref_raw; do pc_run me1_variability.R ""$s""; done"	1	added	2
+me1_design	325	    pc_run me1_pca.py	1	added	2
+me1_design	326	"    for s in coding ref_raw; do pc_run me1_check.py ""$s""; done"	1	added	2
+me1_design	327	    pc_run figure_match.py	1	added	2
+me1_design	328	    pc_run me1_proxy_contrasts.py	1	added	2
+me1_design	329	    pc_run me1_projection.R	1	added	2
+me1_design	330	"    for s in labels_depth labels_TMM; do pc_run me1_variability.R ""$s""; done"	1	added	2
+me1_design	331	"    for s in coding ref_raw; do pc_run me1_independent.R ""$s""; done"	1	added	2
+me1_design	332	    pc_run plot_me1_design.py	1	added	2
+me1_design	333	    pc_run figure_loci.py	1	added	2
+me1_design	334	    pc_run figure_signals.py	1	added	2
+me1_design	335	    pc_run figure_me3.py	1	added	2
+me1_design	336	    pc_run figure_me3_identity.py	1	added	2
+me1_design	337	    ;;	1	added	2
+marker_context	338	marker_context)	1	added	2
+marker_context	339	    pc_run marker_regions.py	1	added	2
+marker_context	340	    pc_run marker_consensus.py	1	added	2
+marker_context	341	    pc_run marker_filters.py	1	added	2
+marker_context	342	    pc_run marker_recovery.py	1	added	2
+marker_context	343	    pc_run marker_readouts.py calls	1	added	2
+marker_context	344	    pc_run marker_readouts.py initial	1	added	2
+marker_context	345	    pc_run marker_parts.py regions	1	added	2
+marker_context	346	"    for s in ac adult me1 k4; do pc_run marker_parts.py ""$s""; done"	1	added	2
+marker_context	347	    pc_run marker_part_tests.py initial	1	added	2
+marker_context	348	    pc_run marker_distribution.py initial	1	added	2
+marker_context	349	    pc_run condition_counts.py ac	1	added	2
+marker_context	350	    ;;	1	added	2
+within	351	within)	1	added	2
+within	352	    pc_run me1_blocks.py positions	1	added	2
+within	353	"    for s in me1 adult early ac; do pc_run me1_blocks.py ""$s""; done"	1	added	2
+within	354	    pc_run me1_within.py initial	1	added	2
+within	355	    pc_run me1_predictors.py basis	1	added	2
+within	356	    pc_run me1_predictors.py initial	1	added	2
+within	357	    pc_run me1_prediction.py initial	1	added	2
+within	358	    pc_run paper_profile.py initial	1	added	2
+within	359	    pc_run me1_verify.R initial	1	added	2
+within	360	    pc_run within_orientation.py initial	1	added	2
+within	361	    pc_run within_influence.py	1	added	2
+within	362	    pc_run within_contribution.py initial	1	added	2
+within	363	    pc_run within_mask.py adult	1	added	2
+within	364	    pc_run side_contribution.py	1	added	2
+within	365	    pc_run side_redistribution.py	1	added	2
+within	366	    pc_run within_labels.py	1	added	2
+within	367	    pc_run within_adjusted.py initial	1	added	2
+within	368	    pc_run plot_methyl.py	1	added	2
+within	369	    ;;	1	added	2
+within_rna	370	within_rna)	1	added	2
+within_rna	371	    # Require the primary long_genes/intron_pairs build and its full verification.	1	added	2
+within_rna	372	    pc_run within_rna_counts.py build	1	added	2
+within_rna	373	    pc_repeat within_rna_counts.py step	1	added	2
+within_rna	374	    pc_run within_rna_test.py	1	added	2
+within_rna	375	    pc_run within_rna_sensitivity.py	1	added	2
+within_rna	376	    ;;	1	added	2
+methyl_joint	377	methyl_joint)	1	added	2
+methyl_joint	378	    for s in median zero; do	1	added	2
+methyl_joint	379	"        pc_run methyl_groups.py ""$s"""	1	added	2
+methyl_joint	380	"        pc_run methyl_readouts.py ""$s"""	1	added	2
+methyl_joint	381	    done	1	added	2
+methyl_joint	382	    for s in main control_A control_B genes; do	1	added	2
+methyl_joint	383	"        pc_run methyl_disjoint.py ""$s"""	1	added	2
+methyl_joint	384	"        pc_run methyl_disjoint_test.py ""$s"""	1	added	2
+methyl_joint	385	    done	2	added	2
+methyl_joint	386	    pc_run methyl_keys.py	1	added	2
+methyl_joint	387	    pc_run methyl_age.py	1	added	2
+methyl_joint	388	    pc_run plot_methyl_groups.py	1	added	2
+methyl_joint	389	    pc_run methyl_export.py	1	added	2
+methyl_joint	390	    pc_run methyl_flanks.py	1	added	2
+methyl_joint	391	    pc_run methyl_flank_counts.py initial	1	added	2
+methyl_joint	392	    pc_run methyl_validate.R	1	added	2
+methyl_joint	393	    pc_run methyl_occurrence.py	1	added	2
+methyl_joint	394	    pc_run methyl_mask.py adult	1	added	2
+methyl_joint	395	    ;;	1	added	2
+methyl_tri	396	methyl_tri)	1	added	2
+methyl_tri	397	    for family in library public component; do	1	added	2
+methyl_tri	398	        for units in main genes; do	1	added	2
+methyl_tri	399	"            pc_run methyl_tri.py ""$units"" ""$family"" fit"	1	added	2
+methyl_tri	400	"            pc_run methyl_tri.py ""$units"" ""$family"" assess"	1	added	2
+methyl_tri	401	        done	1	added	2
+methyl_tri	402	    done	1	added	2
+methyl_tri	403	    pc_run methyl_tri_checks.py	1	added	2
+methyl_tri	404	    ;;	1	added	2
+position_checks	405	position_checks)	1	added	2
+position_checks	406	    pc_run plot_redistribution.py	1	added	2
+position_checks	407	    pc_run position_marks.py initial	1	added	2
+position_checks	408	    pc_run substrate.py me1	1	added	2
+position_checks	409	    pc_run tri_positions.py	1	added	2
+position_checks	410	    pc_run tri_within.py initial	1	added	2
+position_checks	411	    pc_run tri_prediction.py initial	1	added	2
+position_checks	412	    pc_run pair_shares.py initial	1	added	2
+position_checks	413	    pc_run pair_verify.R initial	1	added	2
+position_checks	414	    ;;	1	added	2
+spatial	447	    pc_run takei_thresholds.py	1	added	2
+spatial	448	    pc_run takei_selected_spots.py	1	added	2
+spatial	449	    pc_run takei_conditional.py assigned	1	added	2
+spatial	450	    pc_run takei_conditional.py all	1	added	2
+spatial	451	    pc_run takei_paircheck.py	1	added	2
+definitions	39	"        *.py) pc_record ""${item%.py}"" ""$PY"" -u ""$CODE/$item"" ""$@"" ;;"	1	removed	3
+definitions	66	            within within_rna methyl_joint methyl_tri position_checks ub takei spatial	1	removed	3
+conway_pilot	486	    pc_run conway_parallel_check.py	1	removed	3
+conway_reads	502	    pc_repeat conway_align.py --threads 4 --portion 350000	1	removed	3
+conway_test	509	    for s in first rescue all; do	1	removed	3
+conway_test	515	"    for s in 5 25 100; do pc_run conway_contrasts.py all ""$s"" all; done"	1	removed	3
+conway_test	516	"    for s in distinct half_A half_B; do pc_run conway_contrasts.py all 50 ""$s""; done"	1	removed	3
+definitions	38	    local prefix=()	1	added	3
+definitions	39	    if [[ $mode == conway_* && $item == *.py ]]; then	1	added	3
+definitions	40	"        prefix=(env ""CONWAY_REFERENCE=$CONWAY_REFERENCE"")"	1	added	3
+definitions	41	    elif [[ $item == mask_compare.py && ${1:-} == --indices ]]; then	1	added	3
+definitions	42	"        prefix=(env ""MM10_FULL_INDEX=$MM10_FULL_INDEX"")"	1	added	3
+definitions	43	    fi	2	added	3
+definitions	45	"        *.py) pc_record ""${item%.py}"" ""${prefix[@]}"" ""$PY"" -u ""$CODE/$item"" ""$@"" ;;"	1	added	3
+definitions	72	            within within_rna methyl_joint methyl_tri position_checks history ub complete takei spatial	1	added	3
+position_checks	420	    pc_run position_scales.py	1	added	3
+position_checks	421	    pc_run residue_states.py initial	1	added	3
+position_checks	422	    pc_run residue_check.R initial	1	added	3
+position_checks	423	    pc_run residue_genes.py initial	1	added	3
+position_checks	424	    pc_run k36_overlap.py	1	added	3
+position_checks	425	    pc_run k36_visibility.py	1	added	3
+position_checks	426	    pc_run position_components.py	1	added	3
+position_checks	427	    pc_run k36_metrics.py center	1	added	3
+position_checks	428	    pc_run k36_metrics.py flanks	1	added	3
+position_checks	429	    pc_run position_spacing.py	1	added	3
+position_checks	430	    pc_run within_mask.py all	1	added	3
+position_checks	431	    pc_run methyl_mask.py all	1	added	3
+position_checks	432	    pc_run mask_shares.py	1	added	3
+history	434	history)	1	added	3
+history	435	    pc_run me1_blocks.py normal	1	added	3
+history	436	    pc_run substrate.py normal	1	added	3
+history	437	    pc_run position_marks.py normal	1	added	3
+history	438	    pc_run normal_course.py	1	added	3
+history	439	    pc_run normal_matched.py	1	added	3
+history	440	    pc_run propensity.py normal	1	added	3
+history	441	    pc_run normal_verify.R	1	added	3
+history	442	    pc_run propensity_verify.R normal	1	added	3
+history	443	    pc_run plot_normal.py	1	added	3
+history	444	    ;;	1	added	3
+ub	447	    pc_run marker_readouts.py all	1	added	3
+ub	448	    pc_run marker_parts.py ub	1	added	3
+ub	449	    pc_run marker_part_tests.py all	1	added	3
+ub	450	    pc_run marker_distribution.py all	1	added	3
+ub	451	    pc_run me1_blocks.py ub	1	added	3
+ub	452	    pc_run methyl_flank_counts.py ub	1	added	3
+ub	453	    pc_run condition_counts.py dual	1	added	3
+ub	454	    pc_run condition_counts.py triple	1	added	3
+ub	455	    pc_run methyl_disjoint.py direct	1	added	3
+ub	456	    pc_run methyl_disjoint_test.py direct	1	added	3
+ub	457	    pc_run residue_states.py ub	1	added	3
+ub	458	    pc_run residue_check.R ub	1	added	3
+ub	459	    pc_run residue_genes.py ub	1	added	3
+ub	460	    pc_run propensity.py ub	1	added	3
+ub	461	    pc_run propensity_verify.R ub	1	added	3
+complete	463	complete)	1	added	3
+complete	464	    pc_run me1_within.py all	1	added	3
+complete	465	    pc_run me1_predictors.py all	1	added	3
+complete	466	    pc_run me1_prediction.py all	1	added	3
+complete	467	    pc_run me1_verify.R all	1	added	3
+complete	468	    pc_run within_orientation.py all	1	added	3
+complete	469	    pc_run within_contribution.py all	1	added	3
+complete	470	    pc_run within_adjusted.py all	1	added	3
+complete	471	    pc_run paper_profile.py all	1	added	3
+complete	472	    pc_run position_marks.py all	1	added	3
+complete	473	    pc_run tri_within.py all	1	added	3
+complete	474	    pc_run tri_prediction.py all	1	added	3
+complete	475	    pc_run pair_shares.py all	1	added	3
+complete	476	    pc_run pair_verify.R all	1	added	3
+complete	477	    ;;	1	added	3
+shipman_reads	534	    pc_run depletion_verify.py	1	added	3
+conway_pilot	547	    # The original parser tests requested multiple Bowtie layouts while	1	added	3
+conway_pilot	548	    # binding their validation process to one actual available CPU.	1	added	3
+conway_pilot	549	"    pin=$(""$PY"" -c 'import os; print(min(os.sched_getaffinity(0)))')"	1	added	3
+conway_pilot	550	"    pc_record conway_parallel_check env CONWAY_REFERENCE=hard taskset -c ""$pin"" ""$PY"" -u ""$CODE/conway_parallel_check.py"""	1	added	3
+conway_pilot	563	"    pc_record conway_parallel_full env CONWAY_REFERENCE=full taskset -c ""$pin"" ""$PY"" -u ""$CODE/conway_parallel_full.py"" 2 4 5 6 7"	1	added	3
+conway_pilot	564	"    pc_record conway_extra_threads env CONWAY_REFERENCE=full taskset -c ""$pin"" ""$PY"" -u ""$CODE/conway_parallel_full.py"" 3 8"	1	added	3
+conway_pilot	565	    pc_run conway_capacity.py	1	added	3
+conway_reads	569	    # Shorter alternatives stop before acquisition for a different genetic	1	added	3
+conway_reads	570	    # background. The endpoint accessions follow conway_libraries.tsv.	1	added	3
+conway_reads	571	    case ${CONWAY_COVERAGE:-61} in	1	added	3
+conway_reads	572	        29) last_run=SRR13204616 ;;	1	added	3
+conway_reads	573	        43) last_run=SRR14552182 ;;	1	added	3
+conway_reads	574	        49) last_run=SRR13204652 ;;	1	added	3
+conway_reads	575	        61) last_run=all ;;	1	added	3
+conway_reads	576	"        *) echo ""CONWAY_COVERAGE must be 29, 43, 49 or 61"" >&2; exit 2 ;;"	1	added	3
+conway_reads	577	    esac	1	added	3
+conway_reads	578	    if [[ $last_run == all ]]; then	1	added	3
+conway_reads	579	        pc_repeat conway_align.py --threads 4 --portion 350000	1	added	3
+conway_reads	580	    else	1	added	3
+conway_reads	581	        if [[ $plan == run ]]; then	1	added	3
+conway_reads	582	"            [[ $(awk -F'\t' -v n=""$CONWAY_COVERAGE"" 'NR==n+1 {print $15}' ""$PC/results/conway_libraries.tsv"") == ""$last_run"" ]]"	1	added	3
+conway_reads	583	        fi	1	added	3
+conway_reads	584	        while true; do	1	added	3
+conway_reads	585	            if [[ $plan == run && -s $PCWORK/conway/full/read_meta/${last_run}_complete.json ]]; then break; fi	1	added	3
+conway_reads	586	            pc_run conway_align.py --threads 4 --portion 350000	1	added	3
+conway_reads	587	"            if [[ $plan == plan ]]; then echo ""  Repeat through $last_run""; break; fi"	1	added	3
+conway_reads	588	        done	1	added	3
+conway_reads	589	    fi	1	added	3
+conway_test	596	    case ${CONWAY_COVERAGE:-61} in	1	added	3
+conway_test	597	        29) phases=(first); terminal=first ;;	1	added	3
+conway_test	598	        43) phases=(first rescue); terminal=rescue ;;	1	added	3
+conway_test	599	        49) phases=(first rescue); terminal=aj ;;	1	added	3
+conway_test	600	        61) phases=(first rescue all); terminal=all ;;	1	added	3
+conway_test	601	"        *) echo ""CONWAY_COVERAGE must be 29, 43, 49 or 61"" >&2; exit 2 ;;"	1	added	3
+conway_test	602	    esac	1	added	3
+conway_test	603	"    for s in ""${phases[@]}""; do"	1	added	3
+conway_test	608	"        pc_run conway_specificity.py ""$s"""	1	added	3
+conway_test	609	"        pc_run conway_trim.py ""$s"""	1	added	3
+conway_test	610	"        pc_run conway_arm_response.py ""$s"""	1	added	3
+conway_test	611	"        if [[ $s == first || $s == ""$terminal"" ]]; then"	1	added	3
+conway_test	612	"            pc_run conway_windows.py ""$s"""	1	added	3
+conway_test	613	"            pc_record conway_check env CONWAY_REFERENCE=full ""$MARINER/bin/Rscript"" --vanilla ""$CODE/conway_check.R"" ""$s"""	1	added	3
+conway_test	614	        fi	1	added	3
+conway_test	616	    if [[ $terminal == aj ]]; then	1	added	3
+conway_test	617	"        for s in counts matrix contrast rates specificity trim arm_response windows; do pc_run conway_aj.py ""$s""; done"	1	added	3
+conway_test	618	"        pc_record conway_check env CONWAY_REFERENCE=full ""$MARINER/bin/Rscript"" --vanilla ""$CODE/conway_check.R"" aj"	1	added	3
+conway_test	619	"        for s in 5 25 100; do pc_run conway_aj.py contrast --width ""$s""; done"	1	added	3
+conway_test	620	"        for s in distinct half_A half_B; do pc_run conway_aj.py contrast --mode ""$s""; done"	1	added	3
+conway_test	621	    else	1	added	3
+conway_test	622	"        for s in 5 25 100; do pc_run conway_contrasts.py ""$terminal"" ""$s"" all; done"	1	added	3
+conway_test	623	"        for s in distinct half_A half_B; do pc_run conway_contrasts.py ""$terminal"" 50 ""$s""; done"	1	added	3
+conway_test	624	    fi	1	added	3
+definitions	72	            within within_rna methyl_joint methyl_tri position_checks history ub complete takei spatial	1	removed	4
+mask_reads	281	    pc_repeat mask_compare.py --threads 2 --portion 600000	1	removed	4
+mask_reads	282	    for s in pilot adult all; do	1	removed	4
+parmar	315	    pc_run me1_forecast.py normal	1	removed	4
+parmar	316	    pc_run me1_condition.py normal	1	removed	4
+me1_design	337	"    for s in coding ref_raw; do pc_run me1_independent.R ""$s""; done"	1	removed	4
+position_checks	430	    pc_run within_mask.py all	1	removed	4
+position_checks	431	    pc_run methyl_mask.py all	1	removed	4
+position_checks	432	    pc_run mask_shares.py	1	removed	4
+history	436	    pc_run substrate.py normal	1	removed	4
+history	437	    pc_run position_marks.py normal	1	removed	4
+history	440	    pc_run propensity.py normal	1	removed	4
+history	442	    pc_run propensity_verify.R normal	1	removed	4
+shipman_reads	533	    pc_repeat shipman_full.py	1	removed	4
+shipman_reads	534	    pc_run depletion_verify.py	1	removed	4
+shipman_reads	535	    pc_run shipman_both.py	1	removed	4
+conway_reads	571	    case ${CONWAY_COVERAGE:-61} in	1	removed	4
+conway_reads	576	"        *) echo ""CONWAY_COVERAGE must be 29, 43, 49 or 61"" >&2; exit 2 ;;"	1	removed	4
+conway_test	596	    case ${CONWAY_COVERAGE:-61} in	1	removed	4
+conway_test	601	"        *) echo ""CONWAY_COVERAGE must be 29, 43, 49 or 61"" >&2; exit 2 ;;"	1	removed	4
+conway_test	616	    if [[ $terminal == aj ]]; then	1	removed	4
+definitions	72	            within within_rna methyl_joint methyl_tri position_checks history takei spatial	1	added	4
+mask_reads	281	    # Coverage in the closed study is 13 profiles, including an unpaired	1	added	4
+mask_reads	282	    # control used only for QC. Stop before requesting any later source.	1	added	4
+mask_reads	283	    while true; do	1	added	4
+mask_reads	284	        if [[ $plan == run && -s $PCWORK/mask_pairs/SRR37101506_complete.json ]]; then break; fi	1	added	4
+mask_reads	285	        pc_run mask_compare.py --threads 2 --portion 600000	1	added	4
+mask_reads	286	        if [[ $plan == plan ]]; then echo '  Repeat through SRR37101506'; break; fi	1	added	4
+mask_reads	288	    for s in pilot adult; do	1	added	4
+mask_reads	291	    done	2	added	4
+me1_design	341	"    for s in coding ref_raw; do pc_run dba_local.sh ""$CODE/me1_independent.R"" ""$s""; done"	1	added	4
+position_checks	428	    pc_run residue_gene_check.R initial	1	added	4
+position_checks	429	    pc_run residue_rotations.py	1	added	4
+position_checks	430	    pc_run residue_increment.py	1	added	4
+position_checks	431	    pc_run plot_residue.py	1	added	4
+position_checks	433	    pc_run k36_profile_counts.py	1	added	4
+position_checks	439	    pc_run mask_subset.py --profiles 13	1	added	4
+shipman_reads	536	    # Only the first three matched-reference selections were completed.	1	added	4
+shipman_reads	537	    while true; do	1	added	4
+shipman_reads	538	        if [[ $plan == run && -s $PCWORK/assay_controls/full/SRR26115383_pairs.json ]]; then break; fi	1	added	4
+shipman_reads	539	        pc_run shipman_full.py	1	added	4
+shipman_reads	540	        if [[ $plan == plan ]]; then echo '  Repeat through SRR26115383'; break; fi	1	added	4
+shipman_reads	541	    done	1	added	4
+shipman_reads	542	    pc_run shipman_subset.py	1	added	4
+conway_reads	578	    export CONWAY_COVERAGE=${CONWAY_COVERAGE:-14}	1	added	4
+conway_reads	579	"    case ""$CONWAY_COVERAGE"" in"	1	added	4
+conway_reads	580	        13) last_run=SRR13204632 ;;	1	added	4
+conway_reads	581	        14) last_run=SRR14552193 ;;	1	added	4
+conway_reads	586	"        *) echo ""CONWAY_COVERAGE must be 13, 14, 29, 43, 49 or 61"" >&2; exit 2 ;;"	1	added	4
+conway_test	606	    export CONWAY_COVERAGE=${CONWAY_COVERAGE:-14}	1	added	4
+conway_test	607	"    case ""$CONWAY_COVERAGE"" in"	1	added	4
+conway_test	608	        13|14) phases=(); terminal=ev ;;	1	added	4
+conway_test	613	"        *) echo ""CONWAY_COVERAGE must be 13, 14, 29, 43, 49 or 61"" >&2; exit 2 ;;"	1	added	4
+conway_test	628	    if [[ $terminal == ev ]]; then	1	added	4
+conway_test	629	        pc_run conway_prepare.py	1	added	4
+conway_test	630	"        pc_run conway_ev.py counts --profiles ""$CONWAY_COVERAGE"""	1	added	4
+conway_test	631	"        for s in calibration model arms windows; do pc_run conway_ev.py ""$s""; done"	1	added	4
+conway_test	632	"        pc_record conway_check env CONWAY_REFERENCE=full ""$MARINER/bin/Rscript"" --vanilla ""$CODE/conway_check.R"" ev"	1	added	4
+conway_test	633	        pc_run conway_ev.py trim	1	added	4
+conway_test	634	        pc_run conway_ev.py model --mode distinct	1	added	4
+conway_test	635	"        for width in 25 100; do pc_run conway_ev.py model --width ""$width""; done"	1	added	4
+conway_test	636	    elif [[ $terminal == aj ]]; then	1	added	4
+position_checks	431	    pc_run residue_sources.py	1	added	5
+position_checks	432	    pc_run residue_refit.R	1	added	5
+conway_test	638	        pc_run conway_ev_mask.py	1	added	5
+parmar	320	    pc_run source_audit.py normal	1	added	6
+conway_test	634	        pc_run source_audit.py ev	1	added	6
+me1_design	333	"    pc_run dba_local.sh ""$CODE/dba_sources.R"""	1	added	7
+me1_design	334	"    pc_run dba_local.sh ""$CODE/dba_selected.R"""	1	added	7
+position_checks	445	    pc_run endpoint_mask.py	1	added	8
+position_checks	446	    pc_run endpoint_review.R	1	added	9
+me1	330	    pc_run normal_thresholds.py	1	added	10
+me1	331	    pc_run normal_figure.R	1	added	11
+history	455	    pc_run normal_site_qc.py	1	added	12
+history	456	    pc_run normal_rows.py	1	added	13
+conway_test	645	"        pc_record conway_ev_compare env CONWAY_REFERENCE=full ""$MARINER/bin/Rscript"" --vanilla ""$CODE/conway_ev_compare.R"""	1	added	14
+conway_test	645	"        pc_record conway_ev_compare env CONWAY_REFERENCE=full ""$MARINER/bin/Rscript"" --vanilla ""$CODE/conway_ev_compare.R"""	1	removed	15
+conway_test	645	        if [[ $CONWAY_COVERAGE == 14 ]]; then	1	added	15
+conway_test	646	"            pc_record conway_ev_compare env CONWAY_REFERENCE=full ""$MARINER/bin/Rscript"" --vanilla ""$CODE/conway_ev_compare.R"""	1	added	15
+conway_test	647	        fi	2	added	15
+history	457	    pc_run plot_normal_source.py	1	added	16

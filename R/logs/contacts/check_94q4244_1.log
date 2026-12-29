@@ -1,0 +1,106 @@
+Tue Dec 29 02:16:29 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_94q4244.R
+6716d228b8a255ffec171af3a4a95853b139fdf5d3ec1707618f9220ff4479c1  verification/contacts/check_94q4244.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       q       rho
+   <int>     <num>
+1:     0 0.4986132
+       q       rho
+   <int>     <num>
+1:     0 0.4986167
+    group libraries
+   <char>     <int>
+1:   ctrl         5
+    group libraries
+   <char>     <int>
+1:   ctrl         4
+    group cre_low
+   <char>   <int>
+1:   ctrl       0
+    group cre_low
+   <char>   <int>
+1:   ctrl       1
+                                       stage fields      largest failures
+                                      <char>  <int>        <num>    <int>
+ 1:                   earlier date responses      5 4.440892e-16        0
+ 2:                        dated class means     10 1.332268e-15        0
+ 3:                            date interval      4 0.000000e+00        0
+ 4:                       other assay scales     12 5.551115e-17        0
+ 5:                    four decile estimates      4 7.771561e-16        0
+ 6:  earlier formula excluding the gene term      4 8.326673e-16        0
+ 7:             first two compartment strata      3 3.475183e-06        1
+ 8:                map with three covariates      2 1.387779e-16        0
+ 9:                        Hox all contrasts      8 0.000000e+00        0
+10:                   post-selection offsets      4 1.421085e-14        0
+11: fragment mass beyond the quiet reference      5 0.000000e+00        0
+12:               three sensitivity families      9 4.440892e-16        0
+13:                   blind date comparisons      6 4.718448e-16        0
+14:                         mouse to E. coli      2 8.881784e-16        0
+15:                        dose and interval      4 1.421085e-14        0
+16:            Ctrl3 transgene and phenotype      6          Inf        2
+17:                    early chr8 comparison      3 3.552714e-15        0
+18:             quiet share and alternatives      4 0.000000e+00        0
+19:                dilution as a restatement      4 0.000000e+00        0
+20:                  early class loss ratios      4 1.332268e-15        0
+21:                  assumed assay precision      6 6.679102e-13        0
+                                       stage fields      largest failures
+                           stage     field     n missing abs_tol rel_tol
+                          <char>    <char> <int>   <int>   <num>   <num>
+1:  first two compartment strata       rho     2       0   1e-10       0
+2: Ctrl3 transgene and phenotype libraries     3       0   0e+00       0
+3: Ctrl3 transgene and phenotype   cre_low     3       0   0e+00       0
+        max_abs different failures   row record
+          <num>     <int>    <int> <int> <char>
+1: 3.475183e-06         1        1     1      0
+2:          Inf         1        1     1   ctrl
+3:          Inf         1        1     1   ctrl
+Error in write_comparisons(checks, "94q4244.tsv") : 
+  Unresolved comparison in 94q4244.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_94q4244.R"
+	User time (seconds): 0.68
+	System time (seconds): 0.17
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 87304
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 21
+	Minor (reclaiming a frame) page faults: 113861
+	Voluntary context switches: 143
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 1808
+	File system outputs: 1432
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Tue Dec 29 02:16:30 UTC 2026

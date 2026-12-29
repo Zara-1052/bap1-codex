@@ -1,0 +1,139 @@
+Sat Dec 26 14:47:27 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33c1_fold_direction.R
+c044d91fdb7090b5fe058e2bc72ba522a0cd47123c6167395cd3a39919f0b6d2  33_compartments/section_33c1_fold_direction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+P12 Output 25872 rows before autosomal selection
+   positive significant     N
+     <lgcl>      <lgcl> <int>
+1:     TRUE        TRUE  3192
+2:    FALSE        TRUE  7144
+3:    FALSE       FALSE 10578
+4:     TRUE       FALSE  4958
+P12 Upregulated 3192 rows before autosomal selection
+P12 Downregulated 7144 rows before autosomal selection
+    chrom   start     end Peak_Start Peak_End Conc_mut Conc_ctrl     Fold
+   <char>   <num>   <num>      <num>    <num>    <num>     <num>    <num>
+1:   chr7 4789166 4789566    4788624  4790271  8.28408   4.82776 3.322424
+            FDR source_row     mid     b25 b25_bed    dconc significance
+          <num>      <int>   <num>   <num>   <num>    <num>       <char>
+1: 1.212376e-39          2 4789366 4775000 4775000 3.456321     FDR<0.05
+   timepoint  clean legacy_mask_clean
+      <char> <lgcl>            <lgcl>
+1:       P13   TRUE              TRUE
+adult Output 18321 rows before autosomal selection
+   positive significant     N
+     <lgcl>      <lgcl> <int>
+1:     TRUE        TRUE  2293
+2:    FALSE        TRUE  4810
+3:     TRUE       FALSE  3429
+4:    FALSE       FALSE  7789
+adult Upregulated 2293 rows before autosomal selection
+adult Downregulated 4810 rows before autosomal selection
+   timepoint     N
+      <char> <int>
+1:       P13   720
+2:     adult   519
+   timepoint  chrom Peak_Start Peak_End         FDR  clean legacy_mask_clean
+      <char> <char>      <num>    <num>       <num> <lgcl>            <lgcl>
+1:       P13  chr19   18749305 18750506 0.093613438   TRUE              TRUE
+2:       P13  chr13   95523418 95525915 0.483433130   TRUE              TRUE
+3:       P13  chr10   93933000 93933369 0.590689270  FALSE              TRUE
+4:       P13   chr1   57749196 57750842 0.750829578   TRUE              TRUE
+5:     adult  chr10   93933000 93933429 0.000124879  FALSE              TRUE
+6:     adult  chr18    4774523  4775782 0.000383951   TRUE              TRUE
+7:     adult  chr11   71272000 71272040 0.372166076  FALSE              TRUE
+        b25  b25_bed
+      <num>    <num>
+1: 18750000 18725000
+2: 95525000 95500000
+3: 93925000 93925000
+4: 57750000 57725000
+5: 93925000 93925000
+6:  4775000  4750000
+7: 71250000 71250000
+    timepoint         subset measure     n nonzero  spearman same_sign
+       <char>         <char>  <char> <int>   <int>     <num>     <int>
+ 1:     adult            all   dconc 18198   18198 0.9988937     18162
+ 2:     adult            all     dbw 18198   18198 0.6484969     13819
+ 3:     adult       FDR<0.05   dconc  7063    7063 0.9967275      7063
+ 4:     adult       FDR<0.05     dbw  7063    7063 0.7455081      6544
+ 5:     adult FDR<0.05,clean   dconc  7019    7019 0.9967179      7019
+ 6:     adult FDR<0.05,clean     dbw  7019    7019 0.7456591      6505
+ 7:       P13            all   dconc 25169   25169 0.9988637     25122
+ 8:       P13            all     dbw 25169   25169 0.7319086     19469
+ 9:       P13       FDR<0.05   dconc 10249   10249 0.9973329     10249
+10:       P13       FDR<0.05     dbw 10249   10249 0.7563892      9529
+11:       P13 FDR<0.05,clean   dconc 10190   10190 0.9973173     10190
+12:       P13 FDR<0.05,clean     dbw 10190   10190 0.7554542      9474
+    fraction_same_sign
+                 <num>
+ 1:          0.9980218
+ 2:          0.7593692
+ 3:          1.0000000
+ 4:          0.9265185
+ 5:          1.0000000
+ 6:          0.9267702
+ 7:          0.9981326
+ 8:          0.7735309
+ 9:          1.0000000
+10:          0.9297492
+11:          1.0000000
+12:          0.9297350
+     ctrl_error    mut_error
+          <num>        <num>
+1: 4.998089e-09 4.999837e-09
+   direction     n consistent
+      <char> <int>      <int>
+1:      gain  3182       3182
+2:      loss  7067       7067
+   direction     n all_16
+      <char> <int>  <int>
+1:      gain  3182   2430
+2:      loss  7067   4393
+Saved summit, mask and normalized sample checks in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33c1_fold_direction.R"
+	User time (seconds): 47.50
+	System time (seconds): 5.01
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:52.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1041236
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 31
+	Minor (reclaiming a frame) page faults: 2491922
+	Voluntary context switches: 2248
+	Involuntary context switches: 260
+	Swaps: 0
+	File system inputs: 441888
+	File system outputs: 16144
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:48:19 UTC 2026

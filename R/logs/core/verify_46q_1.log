@@ -1,0 +1,61 @@
+Sat Dec 26 12:59:53 UTC 2026
+Rscript verification/external/check_46q.R
+c17b8d58a93897f691f9aa95cc9cadf897bde2b3a0d00f61cd732284117f4cb5  verification/external/check_46q.R
+    table changed failed
+1 balance   27884      0
+2 effects  124197    474
+3 members  374103      0
+4 support    1019      4
+             table        field  rows missing changed failed      max_abs
+support.15 support optimizer_ok   224      32       3      3          Inf
+support.16 support     gradient   224      32     160      1 2.014682e-06
+effects.14 effects         ess1 13216       0   12036     59 1.291744e-06
+effects.15 effects         ess0 13216       0   12154    177 1.020177e-05
+effects.21 effects optimizer_ok 13216    1888     177    177          Inf
+effects.22 effects     gradient 13216    1888   11328     59 2.014682e-06
+effects.24 effects         sign 13216       0       2      2 2.000000e+00
+           abs_limit rel_limit                                      at
+support.15     0e+00   0.0e+00                  ring|absence|2|1|joint
+support.16     1e-06   1.0e-06                 ring|inactive|1|2|joint
+effects.14     1e-06   5.1e-10  ring|inactive|1|2|joint|core_P12_hmc_c
+effects.15     1e-06   5.1e-10  ring|inactive|1|2|joint|core_P12_hmc_c
+effects.21     0e+00   0.0e+00   ring|absence|2|1|joint|core_P12_hmc_c
+effects.22     1e-06   5.1e-10  ring|inactive|1|2|joint|core_P12_hmc_c
+effects.24     0e+00   0.0e+00 ring|inactive|1|2|joint|near_adult_ac_c
+                         actual             expected
+support.15                 TRUE                FALSE
+support.16 2.01468209704014e-06 1.30416089101529e-13
+effects.14     267.735357791744          267.7353565
+effects.15     446.301304501766          446.3012943
+effects.21                 TRUE                FALSE
+effects.22 2.01468209704014e-06      1.304160891e-13
+effects.24                   -1                    1
+Error in save_comparison(do.call(rbind, ev), "verification/external/46q.tsv") : 
+  See verification/external/46q.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_46q.R"
+	User time (seconds): 9.78
+	System time (seconds): 1.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.71
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1081668
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 461144
+	Voluntary context switches: 1947
+	Involuntary context switches: 86
+	Swaps: 0
+	File system inputs: 8568
+	File system outputs: 16832
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 13:00:03 UTC 2026

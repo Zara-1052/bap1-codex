@@ -1,0 +1,90 @@
+Tue Dec 29 02:43:03 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 89_kinetics/section_89b_endpoints.R
+1a0a512e8962b3e5145b5cb451ca58d8e7a33669a0092fd607dc9c1c1f340055  89_kinetics/section_89b_endpoints.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+2584 empty chromosome and pool entries, 0 unexpected entries
+  chrom    n      hmc mean_depth
+1  chr1  880 19790.94   14304.83
+2  chr2 1451 32558.31   21253.84
+3  chr3  642 15486.46   11263.90
+4  chr4 1227 27149.68   18376.49
+5  chr5 1156 25615.78   17617.88
+6  chr6  847 20182.50   13168.03
+Adult mutant 5hmCG for evoC-Bap1-mut-F-B2 
+      full omit_chr19 
+  22.87004   22.86619 
+# A tibble: 4 × 7
+  direction selection assignments n_min n_max omission_min status               
+  <chr>     <chr>           <int> <int> <int>        <int> <chr>                
+1 gain      adult_0             0     0     0            0 absent in all assign…
+2 gain      adult_10            0     0     0            0 absent in all assign…
+3 loss      adult_80            0     0     0            0 absent in all assign…
+4 loss      adult_90            0     0     0            0 absent in all assign…
+# A tibble: 4 × 4
+  direction selection normal_change path 
+  <chr>     <chr>             <dbl> <chr>
+1 by_mean   atac_gain          3.56 gain 
+2 by_mean   atac_loss         -5.93 loss 
+3 by_mean   ring_gain         13.6  gain 
+4 by_mean   ub_gain            8.38 gain 
+# A tibble: 8 × 12
+  direction path  selection   n_min n_max stage        mc   hmc total unresolved
+  <chr>     <chr> <chr>       <int> <int> <chr>     <dbl> <dbl> <dbl>      <dbl>
+1 gain      gain  at_least_20 80315 84860 P12_ctrl   32.6  7.98  40.7     0.146 
+2 gain      gain  at_least_20 80315 84860 P12_mut    32.6  8.21  40.9     0.145 
+3 gain      gain  at_least_20 80315 84860 adult_ct…  49.9 20.6   70.7     0.171 
+4 gain      gain  at_least_20 80315 84860 adult_mut  49.4 19.5   69.1     0.170 
+5 loss      loss  at_least_20 15601 16400 P12_ctrl   53.7 13.5   67.4     0.225 
+6 loss      loss  at_least_20 15601 16400 P12_mut    54.0 13.2   67.3     0.220 
+7 loss      loss  at_least_20 15601 16400 adult_ct…  17.3 19.5   36.9     0.1000
+8 loss      loss  at_least_20 15601 16400 adult_mut  22.6 22.3   45.0     0.121 
+# ℹ 2 more variables: mean_depth <dbl>, typed <dbl>
+384 endpoint rows saved under 89_kinetics/tables 
+	Command being timed: "Rscript 89_kinetics/section_89b_endpoints.R"
+	User time (seconds): 2.53
+	System time (seconds): 0.12
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 195172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 61577
+	Voluntary context switches: 27
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 24784
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 02:43:06 UTC 2026

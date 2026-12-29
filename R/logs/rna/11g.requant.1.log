@@ -1,0 +1,30 @@
+Sat Dec 26 11:59:03 UTC 2026
+RNA_ADULT_QUANT=10_rna/quantified RNA_MODEL_DIR=10_rna/requantified/models RNA_EQUAL_DIR=10_rna/requantified/equal_samples RNA_ISOFORM_DIR=10_rna/requantified/isoforms Rscript 11_workbooks/section_11g_age_figure.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+# A tibble: 6 × 11
+  family   cut       model early adult minimum median maximum adult_bigger  same
+  <chr>    <chr>     <chr> <int> <int>   <int>  <int>   <int>        <int> <int>
+1 common   q_and_1.… adju…   288   451     409    448     470           21     0
+2 common   q_only    adju…   766  1280     748    837     940           20     0
+3 common   test_1.5… adju…    47   148      84     99     114           21     0
+4 standard q_and_1.… adju…   567   775     567    614     653           20     1
+5 standard q_only    adju…  1099  1550     889    988    1091            0     0
+6 standard test_1.5… adju…    79   206     104    117     142           21     0
+# ℹ 1 more variable: smaller <int>
+call_summary   12 rows
+       model  scope     n tested called larger_in_adult larger_in_early
+1   adjusted    all 23654  17692    390             275             115
+2   adjusted common 10333  10333    300             213              87
+3 unadjusted    all 23654  18144    289             201              88
+4 unadjusted common 10333  10333    206             148              58
+  opposite
+1      206
+2      150
+3      166
+4      114
+interactions   4 rows
+age_figure_counts   138 rows
+age_figure_labels   18 rows
+age_figure_group_pairs   26 rows
+age_figure_intervals   4 rows
+Sat Dec 26 11:59:11 UTC 2026

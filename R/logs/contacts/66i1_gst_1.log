@@ -1,0 +1,285 @@
+Sat Dec 26 16:28:13 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export NONCG_FEATURES=GST401,GSTbroad;  Rscript 66_noncg/section_66i1_linear_predictions.R
+7511617feac6e63d38749b0825e3ec987a7e75109c37a37a196984cba373653a  66_noncg/section_66i1_linear_predictions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+ [1] "GCpct"                "GC2"                  "cg_perkb"            
+ [4] "cg_saturation"        "cg_observed"          "gene_overlaps"       
+ [7] "logwidth"             "cg_ref_present"       "perkb_CAA"           
+[10] "perkb_CAC"            "perkb_CAG"            "perkb_CAT"           
+[13] "perkb_CCA"            "perkb_CCC"            "perkb_CCG"           
+[16] "perkb_CCT"            "perkb_CTA"            "perkb_CTC"           
+[19] "perkb_CTG"            "emseq_CA_assayed"     "emseq_CC_assayed"    
+[22] "adult_mCG_diff_perkb" "adult_hCG_diff_perkb" "adult_mCG_mid_perkb" 
+[25] "adult_hCG_mid_perkb"  "adult_ac_log"         "adult_me3_log"       
+[28] "adult_ub_log"         "adult_atac_log"       "adult_k4_log"        
+[31] "adult_k36me3_log"     "adult_k27me1_log"     "adult_ac_mid"        
+[34] "adult_me3_mid"        "adult_ub_mid"         "adult_atac_mid"      
+[37] "adult_k4_mid"         "adult_k36me3_mid"     "adult_k27me1_mid"    
+[40] "emseq_CA_diff"        "emseq_CA_mid"         "emseq_CA_diff_perkb" 
+[43] "emseq_CA_mid_perkb"  
+GST401 199515 available windows before eligibility filtering
+      chr    start      end  nref   ncg emseq_CA_min emseq_CA_diff
+   <char>    <int>    <int> <int> <int>        <num>         <num>
+1:  chr12 39319032 39319433     0     0           14      24.15549
+   adult_gst_log   target
+           <num>    <num>
+1:      5.091562 4.920692
+   feature method     kind population outcome within_bp   model      n
+    <char> <char>   <char>     <char>  <char>     <int>  <char>  <int>
+1:  GST401  emseq coverage        all  target         0    rich 132000
+2:  GST401  emseq coverage        all  target         0 rich_CA 132000
+          R2
+       <num>
+1: 0.3060556
+2: 0.3326217
+   feature method    kind population outcome within_bp   model     n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char> <int>     <num>
+1:  GST401  emseq primary        all  target         0    rich 83218 0.2908671
+2:  GST401  emseq primary        all  target         0 rich_CA 83218 0.3217000
+   feature method     kind population       outcome within_bp   model      n
+    <char> <char>   <char>     <char>        <char>     <int>  <char>  <int>
+1:  GST401  emseq coverage        all adult_gst_log         0    rich 132000
+2:  GST401  emseq coverage        all adult_gst_log         0 rich_CA 132000
+          R2
+       <num>
+1: 0.2792028
+2: 0.2977079
+   feature method     kind population        outcome within_bp   model      n
+    <char> <char>   <char>     <char>         <char>     <int>  <char>  <int>
+1:  GST401  emseq coverage        all adult_gst_diff         0    rich 132000
+2:  GST401  emseq coverage        all adult_gst_diff         0 rich_CA 132000
+          R2
+       <num>
+1: 0.1813495
+2: 0.2015746
+   feature method     kind population              outcome within_bp   model
+    <char> <char>   <char>     <char>               <char>     <int>  <char>
+1:  GST401  emseq coverage        all adult_gst_250724_log         0    rich
+2:  GST401  emseq coverage        all adult_gst_250724_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 132000 0.1223714
+2: 132000 0.1291949
+   feature method     kind population              outcome within_bp   model
+    <char> <char>   <char>     <char>               <char>     <int>  <char>
+1:  GST401  emseq coverage        all adult_gst_250917_log         0    rich
+2:  GST401  emseq coverage        all adult_gst_250917_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 132000 0.2462281
+2: 132000 0.2681726
+   feature method     kind population              outcome within_bp   model
+    <char> <char>   <char>     <char>               <char>     <int>  <char>
+1:  GST401  emseq coverage        all adult_gst_260404_log         0    rich
+2:  GST401  emseq coverage        all adult_gst_260404_log         0 rich_CA
+        n        R2
+    <int>     <num>
+1: 132000 0.1985813
+2: 132000 0.2178848
+   feature method     kind population outcome within_bp   model     n        R2
+    <char> <char>   <char>     <char>  <char>     <int>  <char> <int>     <num>
+1:  GST401   wgbs coverage        all  target         0    rich 37937 0.3376095
+2:  GST401   wgbs coverage        all  target         0 rich_CA 37937 0.3571095
+   feature method    kind population outcome within_bp   model     n        R2
+    <char> <char>  <char>     <char>  <char>     <int>  <char> <int>     <num>
+1:  GST401   wgbs primary        all  target         0    rich 12341 0.3160628
+2:  GST401   wgbs primary        all  target         0 rich_CA 12341 0.3421223
+   feature method     kind population       outcome within_bp   model     n
+    <char> <char>   <char>     <char>        <char>     <int>  <char> <int>
+1:  GST401   wgbs coverage        all adult_gst_log         0    rich 37937
+2:  GST401   wgbs coverage        all adult_gst_log         0 rich_CA 37937
+          R2
+       <num>
+1: 0.3219973
+2: 0.3369258
+   feature method     kind population        outcome within_bp   model     n
+    <char> <char>   <char>     <char>         <char>     <int>  <char> <int>
+1:  GST401   wgbs coverage        all adult_gst_diff         0    rich 37937
+2:  GST401   wgbs coverage        all adult_gst_diff         0 rich_CA 37937
+          R2
+       <num>
+1: 0.1975873
+2: 0.2142961
+   feature method     kind population              outcome within_bp   model
+    <char> <char>   <char>     <char>               <char>     <int>  <char>
+1:  GST401   wgbs coverage        all adult_gst_250724_log         0    rich
+2:  GST401   wgbs coverage        all adult_gst_250724_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 37937 0.1523688
+2: 37937 0.1564385
+   feature method     kind population              outcome within_bp   model
+    <char> <char>   <char>     <char>               <char>     <int>  <char>
+1:  GST401   wgbs coverage        all adult_gst_250917_log         0    rich
+2:  GST401   wgbs coverage        all adult_gst_250917_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 37937 0.2834331
+2: 37937 0.3025343
+   feature method     kind population              outcome within_bp   model
+    <char> <char>   <char>     <char>               <char>     <int>  <char>
+1:  GST401   wgbs coverage        all adult_gst_260404_log         0    rich
+2:  GST401   wgbs coverage        all adult_gst_260404_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 37937 0.2241866
+2: 37937 0.2416638
+Saved 224 fits and 106 contrasts for GST401 
+GSTbroad 36413 available windows before eligibility filtering
+      chr     start       end  nref   ncg emseq_CA_min emseq_CA_diff
+   <char>     <int>     <int> <int> <int>        <num>         <num>
+1:   chr1 180459685 180460082     6     6           13     -2.623144
+   adult_gst_log     target
+           <num>      <num>
+1:    -0.3906863 -0.0569864
+    feature method     kind population outcome within_bp   model     n
+     <char> <char>   <char>     <char>  <char>     <int>  <char> <int>
+1: GSTbroad  emseq coverage        all  target         0    rich 34986
+2: GSTbroad  emseq coverage        all  target         0 rich_CA 34986
+          R2
+       <num>
+1: 0.6338057
+2: 0.6577601
+    feature method    kind population outcome within_bp   model     n        R2
+     <char> <char>  <char>     <char>  <char>     <int>  <char> <int>     <num>
+1: GSTbroad  emseq primary        all  target         0    rich 33764 0.6323085
+2: GSTbroad  emseq primary        all  target         0 rich_CA 33764 0.6583596
+    feature method     kind population       outcome within_bp   model     n
+     <char> <char>   <char>     <char>        <char>     <int>  <char> <int>
+1: GSTbroad  emseq coverage        all adult_gst_log         0    rich 34986
+2: GSTbroad  emseq coverage        all adult_gst_log         0 rich_CA 34986
+          R2
+       <num>
+1: 0.6666808
+2: 0.6897293
+    feature method     kind population        outcome within_bp   model     n
+     <char> <char>   <char>     <char>         <char>     <int>  <char> <int>
+1: GSTbroad  emseq coverage        all adult_gst_diff         0    rich 34986
+2: GSTbroad  emseq coverage        all adult_gst_diff         0 rich_CA 34986
+          R2
+       <num>
+1: 0.4016442
+2: 0.4316634
+    feature method     kind population              outcome within_bp   model
+     <char> <char>   <char>     <char>               <char>     <int>  <char>
+1: GSTbroad  emseq coverage        all adult_gst_250724_log         0    rich
+2: GSTbroad  emseq coverage        all adult_gst_250724_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 34986 0.5822812
+2: 34986 0.6059111
+    feature method     kind population              outcome within_bp   model
+     <char> <char>   <char>     <char>               <char>     <int>  <char>
+1: GSTbroad  emseq coverage        all adult_gst_250917_log         0    rich
+2: GSTbroad  emseq coverage        all adult_gst_250917_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 34986 0.6448785
+2: 34986 0.6693828
+    feature method     kind population              outcome within_bp   model
+     <char> <char>   <char>     <char>               <char>     <int>  <char>
+1: GSTbroad  emseq coverage        all adult_gst_260404_log         0    rich
+2: GSTbroad  emseq coverage        all adult_gst_260404_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 34986 0.5774929
+2: 34986 0.6039188
+    feature method     kind population outcome within_bp   model     n
+     <char> <char>   <char>     <char>  <char>     <int>  <char> <int>
+1: GSTbroad   wgbs coverage        all  target         0    rich 24442
+2: GSTbroad   wgbs coverage        all  target         0 rich_CA 24442
+          R2
+       <num>
+1: 0.6498117
+2: 0.6593854
+    feature method    kind population outcome within_bp   model     n        R2
+     <char> <char>  <char>     <char>  <char>     <int>  <char> <int>     <num>
+1: GSTbroad   wgbs primary        all  target         0    rich 18545 0.6442973
+2: GSTbroad   wgbs primary        all  target         0 rich_CA 18545 0.6561167
+    feature method     kind population       outcome within_bp   model     n
+     <char> <char>   <char>     <char>        <char>     <int>  <char> <int>
+1: GSTbroad   wgbs coverage        all adult_gst_log         0    rich 24442
+2: GSTbroad   wgbs coverage        all adult_gst_log         0 rich_CA 24442
+          R2
+       <num>
+1: 0.6814822
+2: 0.6912668
+    feature method     kind population        outcome within_bp   model     n
+     <char> <char>   <char>     <char>         <char>     <int>  <char> <int>
+1: GSTbroad   wgbs coverage        all adult_gst_diff         0    rich 24442
+2: GSTbroad   wgbs coverage        all adult_gst_diff         0 rich_CA 24442
+          R2
+       <num>
+1: 0.4100624
+2: 0.4222350
+    feature method     kind population              outcome within_bp   model
+     <char> <char>   <char>     <char>               <char>     <int>  <char>
+1: GSTbroad   wgbs coverage        all adult_gst_250724_log         0    rich
+2: GSTbroad   wgbs coverage        all adult_gst_250724_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 24442 0.6108641
+2: 24442 0.6215862
+    feature method     kind population              outcome within_bp   model
+     <char> <char>   <char>     <char>               <char>     <int>  <char>
+1: GSTbroad   wgbs coverage        all adult_gst_250917_log         0    rich
+2: GSTbroad   wgbs coverage        all adult_gst_250917_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 24442 0.6555791
+2: 24442 0.6666939
+    feature method     kind population              outcome within_bp   model
+     <char> <char>   <char>     <char>               <char>     <int>  <char>
+1: GSTbroad   wgbs coverage        all adult_gst_260404_log         0    rich
+2: GSTbroad   wgbs coverage        all adult_gst_260404_log         0 rich_CA
+       n        R2
+   <int>     <num>
+1: 24442 0.5971247
+2: 24442 0.6112015
+Saved 224 fits and 106 contrasts for GSTbroad 
+	Command being timed: "Rscript 66_noncg/section_66i1_linear_predictions.R"
+	User time (seconds): 63.35
+	System time (seconds): 7.95
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3225160
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3246115
+	Voluntary context switches: 1990
+	Involuntary context switches: 185
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 108480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:29:24 UTC 2026

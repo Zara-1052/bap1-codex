@@ -1,0 +1,47 @@
+Sun Dec 27 14:46:31 UTC 2026
+ Rscript 29_marker/section_29m13_short_regions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+   eligible     n median_bp no_interior short_interior short_promoter
+     <lgcl> <int>     <num>       <int>          <int>          <int>
+1:     TRUE   370   42740.5           0              0              0
+2:    FALSE    71    4786.0          55             71              1
+        all     missing    eligible less_hidden      coding 
+      19633        6889       12744       12744        8794 
+     mark     gt   tail     n eligible      full restricted  omitted
+   <char> <char> <char> <int>    <int>     <num>      <num>    <num>
+1:     ac    mut   gain   441      370 0.8577326  0.5146431 2.645664
+2:     ac    mut   loss   339      317 0.7379066  0.7127119 1.100939
+3:     ac    mut  other 18853    12057 0.9346599  0.7674617 1.231292
+   fraction_omitted rank_all rank_eligible rank_omitted
+              <num>    <num>         <num>        <num>
+1:       0.49659520 50.54865      46.02257     74.13528
+2:       0.09682438 59.71494      59.15435     67.79240
+3:       0.47487595 49.81248      48.50765     52.12741
+     tail n_first n_other  method    cap95    first    other       ratio
+   <char>   <int>   <int>  <char>    <num>    <num>    <num>       <num>
+1:   gain      71    6796 density 5.257621 2.645664 1.231292  1.10345732
+2:   gain      71    6796  capped 5.257621 2.103375 1.030782  1.02896619
+3:   loss      22    6796 density 5.257621 1.100939 1.231292 -0.16143835
+4:   loss      22    6796  capped 5.257621 1.100939 1.030782  0.09499417
+           lo        hi
+        <num>     <num>
+1:  0.6368191 1.4445163
+2:  0.6912531 1.3268424
+3: -0.8509764 0.3405361
+4: -0.5792881 0.5834937
+      mark  population n_first n_other      ratio         lo         hi
+    <char>      <char>   <int>   <int>      <num>      <num>      <num>
+ 1:    me1    eligible     370   12057  0.9525855  0.8096459  1.1002785
+ 2:    me1 less_hidden     370   12057  0.9525855  0.8096459  1.1002785
+ 3:    me1      coding     289    8278  0.9012254  0.7381372  1.0663231
+ 4:  adult    eligible     370   12057 -1.8694723 -2.1803925 -1.5617704
+ 5:  adult less_hidden     370   12057 -1.8694723 -2.1803925 -1.5617704
+ 6:  adult      coding     289    8278 -1.8464292 -2.2133846 -1.4713465
+ 7:     ac    eligible     370   12057 -0.7095407 -0.9811146 -0.3407604
+ 8:     ac less_hidden     370   12057 -0.7095407 -0.9811146 -0.3407604
+ 9:     ac      coding     289    8278 -0.7545735 -1.0406196 -0.3429972
+10:     k4    eligible     370   12057 -1.3317506 -1.7530054 -0.8704712
+11:     k4 less_hidden     370   12057 -1.3317506 -1.7530054 -0.8704712
+12:     k4      coding     289    8278 -1.3529129 -1.8377318 -0.8172568
+Saved 352 density contrasts and all 19633 regions in 29_marker/tables 
+Sun Dec 27 14:46:39 UTC 2026

@@ -1,0 +1,50 @@
+Sun Dec 27 13:37:11 UTC 2026
+ Rscript 65_histones/04_overlap/section_65t_tested_peaks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+        label
+autosome    dn other    up
+   FALSE    56   138   115
+   TRUE  13061 15175 12285
+     Summit_Chr Summit_Start Summit_End Peak_Chr Peak_Start Peak_End width
+2341       <NA>           NA         NA    chr13    8562886  8565550  2665
+6266       <NA>           NA         NA    chr11   47640739 47642056  1318
+     strand     Conc Conc_late Conc_early      Fold      p.value          FDR
+2341      * 7.030154  5.903498   7.654979 -1.645035 3.688927e-16 6.433956e-15
+6266      * 4.749619  3.237930   5.471472 -1.941263 3.604791e-09 2.348925e-08
+      row chrom    start      end autosome label        dc valid
+2341 2341 chr13  8562886  8565550     TRUE    dn -1.751481 FALSE
+6266 6266 chr11 47640739 47642056     TRUE    dn -2.233542 FALSE
+      assay autosomal valid missing_summit    up    dn other  fold_rho
+1       Dev     40521 40504             17 12285 13061 15175 0.9993761
+2 GenoEarly     38961 38942             19  2556   269 36136 0.9891070
+3  GenoLate     40869 40850             17 16564  5009 19296 0.9994649
+4     K27ac     25150 25148              2  5005  6620 13525 0.9995899
+5    K27me3     18201 18198              3  2287  4777 11137 0.9988912
+6      ATAC     74435 69997            190  9075  4086 61274 0.9899215
+          label
+exclusion     dn other    up
+  mask        92    84    62
+  retained 12969 15091 12223
+    chrom    start      end row label      Fold          FDR anchor eligible
+42   chr8 38231139 38236492  42    dn -2.749596 7.951110e-52   full     TRUE
+134  chr8 38260551 38264235 134    dn -2.446491 3.459698e-40   full     TRUE
+276  chr8 38023816 38026113 276    dn -2.681349 2.954549e-33   full     TRUE
+330  chr8 39947083 39949128 330    dn -2.406801 1.627490e-31   full     TRUE
+352  chr8 38581665 38583766 352    dn -2.401941 7.380174e-31   full     TRUE
+419  chr8 42196488 42198494 419    dn -2.581612 2.651993e-29   full     TRUE
+    masked exclusion
+42    TRUE      mask
+134   TRUE      mask
+276   TRUE      mask
+330   TRUE      mask
+352   TRUE      mask
+419   TRUE      mask
+           full   cap summit legacy_full legacy_cap
+Dev       40283 40282  40271       40286      40285
+GenoEarly 38757 38757  38746       38762      38762
+GenoLate  40648 40648  40640       40654      40654
+K27ac     25039 25040  25045       25042      25043
+K27me3    18112 18111  18116       18114      18113
+ATAC      74151 74151  69718       74152      74152
+Saved all report rows, tested populations and exclusions in 65_histones/04_overlap/tables 
+Sun Dec 27 13:37:26 UTC 2026

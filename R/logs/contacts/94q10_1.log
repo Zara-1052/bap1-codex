@@ -1,0 +1,102 @@
+Tue Dec 29 00:48:40 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q10_domain_references.R
+cf6c36669bf26870d2cf295acb790217b7f3ad0c11c6b8102658d7e4258f3ee5  94_claims/section_94q10_domain_references.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        date         all   intergenic       genic
+1 2023-09-27  0.03602344 -0.004367009  0.08703195
+2 2024-01-03 -0.04166832 -0.062431215 -0.01471646
+3 2024-07-25  0.01331110 -0.024863112  0.06014368
+4 2025-05-14 -0.01008681 -0.060608003  0.04981196
+           density                        comparison decile       diff
+1          per_bin          me3_all vs quiet_strict5      4 -0.3830406
+2          per_bin          me3_all vs quiet_strict5      5 -0.3957645
+3          per_bin          me3_all vs quiet_strict5      6 -0.4066313
+4  per_readable_bp          me3_all vs quiet_strict5      4 -0.3114959
+5  per_readable_bp          me3_all vs quiet_strict5      5 -0.3775515
+6  per_readable_bp          me3_all vs quiet_strict5      6 -0.3847205
+7  per_readable_bp          me3_all vs quiet_strict5      7 -0.3128561
+8          per_bin me3_all vs quiet_heldout_mutpeaks      4 -0.3765966
+9          per_bin me3_all vs quiet_heldout_mutpeaks      5 -0.3805921
+10         per_bin me3_all vs quiet_heldout_mutpeaks      6 -0.3798738
+11 per_readable_bp me3_all vs quiet_heldout_mutpeaks      4 -0.3042498
+12 per_readable_bp me3_all vs quiet_heldout_mutpeaks      5 -0.3658420
+13 per_readable_bp me3_all vs quiet_heldout_mutpeaks      6 -0.3664688
+14 per_readable_bp me3_all vs quiet_heldout_mutpeaks      7 -0.2795230
+   version        low      point       high
+1  initial -0.4259021 -0.3555199 -0.2360903
+2 workbook -0.4066313 -0.3455202 -0.2795230
+# A tibble: 6 × 4
+  track       variant                   low  high
+  <chr>       <chr>                   <dbl> <dbl>
+1 IgGnegCtrl1 all_readable            0.942  1.37
+2 IgGnegCtrl1 no_blacklist_cre        0.941  1.48
+3 IgGnegCtrl1 no_blacklist_cre_capped 0.942  1.48
+4 IgGnegCtrl2 all_readable            0.946  1.25
+5 IgGnegCtrl2 no_blacklist_cre        0.952  1.35
+6 IgGnegCtrl2 no_blacklist_cre_capped 0.952  1.35
+        class   control    mutant
+1 quiet_inter 0.6615617 0.6076509
+2 quiet_genic 0.7775700 0.6721612
+3       flank 1.2070336 1.3414149
+4    ub_other 2.3130900 2.6218909
+5      active 1.7966237 2.2506622
+6    bivalent 4.1849176 3.7747767
+7    me3_only 2.6888624 2.3990418
+          b    domains      quiet   difference intergenic_mutant genic_mutant
+1 0.0000000 -0.1645376 -0.1618606 -0.002676957      2.442084e-01   0.19238921
+2 0.5000000 -0.2049096 -0.6416871  0.436777533      8.652745e-02   0.09855359
+3 0.5500000 -0.2100658 -0.9196570  0.709591201      5.148724e-02   0.07770123
+4 0.6000000 -0.2154887 -1.6710777  1.455589031      7.686987e-03   0.05163578
+5 0.6050000 -0.2160465 -1.8298414  1.613794933      2.697085e-03   0.04866630
+6 0.6070000 -0.2162704 -1.9033866  1.687116176      6.655721e-04   0.04745735
+7 0.6076508 -0.2163434 -1.9288001  1.712456775      1.024315e-09   0.04706127
+8 0.6076509 -0.2163434 -1.9288002  1.712456814      0.000000e+00   0.04706127
+Saved 10 reference comparisons in 94_claims/tables/numbers 
+	Command being timed: "Rscript 94_claims/section_94q10_domain_references.R"
+	User time (seconds): 0.78
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.86
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 116468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35047
+	Voluntary context switches: 30
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:48:41 UTC 2026

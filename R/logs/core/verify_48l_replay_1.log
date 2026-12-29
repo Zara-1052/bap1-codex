@@ -1,0 +1,50 @@
+Sun Dec 27 09:29:55 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/external/replay_48l.py
+dc2af69d240d6b0f9848d5e1238ab669f504876d4434374257b44eccddac70c7  verification/external/replay_48l.py
+../investigations/nsd_check/compare.py e075e02f94c91785c024a5ac5f22bd6e94f67c73da8c2e12d2faea9f8fb37869
+../investigations/nsd_check/results/windows.parquet c9ea60183db551a5d6e3553e60547ec0129fa59f4f824d596e25ecc03558eb21
+../investigations/regulatory_dna/results/gain_quadratic_main_weights.parquet 0a0a5cfde8c8371adc635d4fa8041b98015a48b0b35ba3fe1fca87c8df398240
+finished 11
+finished 12
+finished 21
+finished 22
+finished unanimous
+left      right               model  left_windows  right_windows  left_change_raw  right_change_raw  change_raw     lo     hi  change_binary  adverse_low  adverse_high
+  KR         Ac          unweighted          2649           6341           -2.637            -1.279      -1.357 -2.081 -0.634         -1.372      -67.526        66.719
+  KR         Ac          trajectory          2648           6337           -2.642            -1.313      -1.329 -2.099 -0.559         -1.344      -71.450        70.605
+  KR         Ac trajectory_sequence          2213           4934           -2.445            -1.447      -0.997 -1.928 -0.066         -1.008      -68.950        68.353
+  KR background          unweighted          2649          49494           -2.637            -1.564      -1.072 -1.606 -0.539         -1.084      -66.551        65.971
+  KR background          trajectory          2649          49425           -2.637            -1.777      -0.859 -1.422 -0.297         -0.869      -72.544        71.975
+  KR background trajectory_sequence          2553          39006           -2.603            -2.062      -0.541 -1.193  0.111         -0.547      -72.675        72.315
+  Ac background          unweighted          6341          49494           -1.279            -1.564       0.285 -0.211  0.781          0.289      -56.354        56.581
+  Ac background          trajectory          6341          49449           -1.279            -1.586       0.307 -0.181  0.795          0.310      -57.864        58.070
+  Ac background trajectory_sequence          6269          45984           -1.261            -1.675       0.414 -0.062  0.890          0.419      -57.622        57.938
+  KR         Ac        calibrated_F          2563           5440           -2.169            -1.530      -0.639 -1.700  0.422         -0.646      -69.055        68.781
+  KR         Ac        calibrated_M          2540           5477           -2.153            -1.468      -0.685 -1.712  0.342         -0.693      -69.222        68.987
+gain       loss          unweighted         74104          14953           -1.624             1.912      -3.536 -3.676 -3.396         -3.577      -55.548        51.579
+116 sets of positive-weight windows on both sides
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B verification/external/replay_48l.py"
+	User time (seconds): 11.05
+	System time (seconds): 1.09
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 532912
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 395981
+	Voluntary context switches: 91
+	Involuntary context switches: 23
+	Swaps: 0
+	File system inputs: 7424
+	File system outputs: 20424
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 09:30:07 UTC 2026

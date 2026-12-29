@@ -1,0 +1,84 @@
+Mon Dec 28 22:07:48 UTC 2026
+Rscript 29_parmar_method/section_29pm03_length_scaled_signal.R
+     bin    left   right height
+   <int>   <num>   <num>  <num>
+1:     1 4488208 4488211   0.55
+2:     2 4488211 4488214   0.55
+3:     3 4488214 4488217   0.55
+4:     4 4488217 4488221   0.55
+5:     5 4488221 4488224   0.55
+6:     6 4488224 4488227   0.55
+   length_scaled_sum     mean mean_per_base
+               <num>    <num>         <num>
+1:          7723.576 3.861788      3.861666
+2026-12-28 22:08:45 Ctrl4 measured 36803 rows
+2026-12-28 22:08:46 Ctrl3 measured 36803 rows
+2026-12-28 22:08:46 Ctrl2 measured 36803 rows
+2026-12-28 22:08:50 Ctrl1 measured 36803 rows
+2026-12-28 22:09:25 Mut2 measured 36803 rows
+2026-12-28 22:09:26 Mut1 measured 36803 rows
+2026-12-28 22:09:39 Ctrl6 measured 36803 rows
+2026-12-28 22:09:40 Ctrl5 measured 36803 rows
+2026-12-28 22:10:13 Mut6 measured 36803 rows
+2026-12-28 22:10:15 Mut5 measured 36803 rows
+2026-12-28 22:10:21 Mut4 measured 36803 rows
+2026-12-28 22:10:25 Mut3 measured 36803 rows
+       set     location input  kept independent
+    <char>       <char> <int> <int>       <int>
+1: me3late     autosome 15378 15378       15378
+2: me3late other contig     6     6           6
+3: me3late         chrM     2     2           2
+4: me3late         chrX   416   416         416
+5: me3late         chrY     7     7           7
+6: pcgenes     autosome 19995 19994       19994
+7: pcgenes         chrX   900   900         900
+8: pcgenes         chrY    76    76          76
+9: pcgenes other contig  1626    23          23
+       set chunk input  kept
+    <char> <int> <int> <int>
+1: me3late     0  3953  3953
+2: me3late     1  3953  3953
+3: me3late     2  3953  3953
+4: me3late     3  3950  3950
+5: pcgenes     0  5650  5649
+6: pcgenes     1  5650  5650
+7: pcgenes     2  5650  5650
+8: pcgenes     3  5647  4044
+       set   row             chrom     start       end     identifier width
+    <char> <int>            <char>     <int>     <int>         <char> <int>
+1: pcgenes  1123              chr1 182257790 182266032 NM_001372438.1  8242
+2: pcgenes 20972 chr1_GL455991_alt    129183    138826    NM_031192.3  9643
+3: pcgenes 20973 chr1_GL455991_alt    216858    274286    NM_182930.2 57428
+4: pcgenes 20974 chr1_GL455991_alt     65134    106996    NM_011439.2 41862
+5: pcgenes 20975 chr1_GL455991_alt    109005    125667    NM_175443.5 16662
+6: pcgenes 20976 chr1_GL455991_alt    159747    169505    NM_031193.2  9758
+       location duplicate chunk presence   keep keep_mean        reason
+         <char>    <lgcl> <int>    <num> <lgcl>    <lgcl>        <char>
+1:     autosome     FALSE     0       12  FALSE     FALSE      all zero
+2: other contig     FALSE     3        0  FALSE     FALSE no chromosome
+3: other contig     FALSE     3        0  FALSE     FALSE no chromosome
+4: other contig     FALSE     3        0  FALSE     FALSE no chromosome
+5: other contig     FALSE     3        0  FALSE     FALSE no chromosome
+6: other contig     FALSE     3        0  FALSE     FALSE no chromosome
+Empty data.table (0 rows and 14 cols): set,row,chrom,start,end,identifier...
+        source    lib      T_all T_readable p99_nonzero
+        <char> <char>      <num>      <num>       <num>
+ 1: percentile  Ctrl1 2423895973 2386573407      9.0400
+ 2: percentile  Ctrl2 2365240187 2328143310      9.1700
+ 3: percentile  Ctrl3 2196771693 2163980370      9.3700
+ 4: percentile  Ctrl4 1944406436 1915339814      9.5900
+ 5: percentile  Ctrl5 2130765572 2098095183      9.5100
+ 6: rpkm_input  Ctrl5 3301159694 3250566639     14.7417
+ 7: percentile  Ctrl6 2018009651 1987487619      9.8000
+ 8: rpkm_input  Ctrl6 3531558478 3478198200     17.1461
+ 9: percentile   Mut1 1971602896 1940270382      9.4400
+10: percentile   Mut2 1749984298 1722384104      9.8000
+11: percentile   Mut3 1839095141 1812097765      9.1900
+12: percentile   Mut4 1835332097 1808265056      9.3400
+13: percentile   Mut5 1849148878 1821133009      9.7500
+14: rpkm_input   Mut5 3428446694 3376392473     18.0719
+15: percentile   Mut6 1761925303 1735004467      9.5100
+16: rpkm_input   Mut6 3570006461 3515485683     19.2791
+Saved scaled and per-base H2AK119ub measurements in 29_parmar_method/tables 
+Mon Dec 28 22:10:31 UTC 2026
+status=0

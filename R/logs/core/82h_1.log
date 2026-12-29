@@ -1,0 +1,127 @@
+Sun Dec 27 14:41:32 UTC 2026
+Rscript 82_spatial_matches/section_82h_condition_on_CAC.R
+dbd3ada2219a44b4187d6f18f5b4996450ff4e0b8b950114f6873a81e1adc038  82_spatial_matches/section_82h_condition_on_CAC.R
+Warning messages:
+1: package ‘Matrix’ was built under R version 4.4.3 
+2: package ‘dplyr’ was built under R version 4.4.3 
+$baseline
+[1] "core_base"   "core_base2"  "mid_base"    "mid_base2"   "outer_base" 
+[6] "outer_base2"
+
+$response
+ [1] "core_base"    "core_base2"   "core_delta"   "core_delta2"  "mid_base"    
+ [6] "mid_base2"    "mid_delta"    "mid_delta2"   "outer_base"   "outer_base2" 
+[11] "outer_delta"  "outer_delta2"
+
+  core_base core_base2 core_delta core_delta2 mid_base mid_base2   mid_delta
+1 4.2238498 17.8409069 -2.1470294   4.6097352 8.734309 76.288157 -0.71886158
+2 0.4960316  0.2460474  1.8833693   3.5470800 1.582531  2.504404  0.58749795
+3 2.1870179  4.7830474  1.1706271   1.3703678 6.239716 38.934056  2.89841413
+4 2.2458966  5.0440514  3.2195122  10.3652590 1.587149  2.519042  0.12123847
+5 3.0208375  9.1254595 -0.4452882   0.1982816 4.512241 20.360322 -0.27414799
+6 2.3228333  5.3955545 -1.9613655   3.8469547 1.641213  2.693581 -0.04928041
+   mid_delta2 outer_base outer_base2 outer_delta outer_delta2
+1 0.516761971   7.115611   50.631914 -0.63601923  0.404520461
+2 0.345153841   1.396213    1.949411 -0.29422438  0.086567987
+3 8.400804498   1.891678    3.578444 -0.07786846  0.006063497
+4 0.014698767   2.396564    5.743517 -0.45592356  0.207866290
+5 0.075157119   5.531479   30.597259 -1.54081678  2.374116362
+6 0.002428558   2.585771    6.686210 -0.73705506  0.543250166
+CAC calibration fold 0 rotation 2 
+CAC calibration fold 0 rotation 0 
+CAC calibration fold 0 rotation 3 
+CAC calibration fold 0 rotation 1 
+CAC calibration fold 0 rotation 4 
+CAC calibration fold 0 rotation 7 
+CAC calibration fold 0 rotation 5 
+CAC calibration fold 0 rotation 6 
+CAC calibration fold 0 rotation 8 
+CAC calibration fold 0 rotation 9 
+CAC calibration fold 0 rotation 12 
+CAC calibration fold 0 rotation 11 
+CAC calibration fold 0 rotation 13 
+CAC calibration fold 0 rotation 14 
+CAC calibration fold 0 rotation 10 
+CAC calibration fold 0 rotation 17 
+CAC calibration fold 0 rotation 18 
+CAC calibration fold 0 rotation 16 
+CAC calibration fold 0 rotation 19 
+CAC calibration fold 0 rotation 15 
+CAC calibration fold 0 rotation 22 
+CAC calibration fold 0 rotation 23 
+CAC calibration fold 1 rotation 0 
+CAC calibration fold 0 rotation 21 
+CAC calibration fold 0 rotation 20 
+CAC calibration fold 1 rotation 3 
+CAC calibration fold 1 rotation 5 
+CAC calibration fold 1 rotation 2 
+CAC calibration fold 1 rotation 4 
+CAC calibration fold 1 rotation 1 
+CAC calibration fold 1 rotation 7 
+CAC calibration fold 1 rotation 9 
+CAC calibration fold 1 rotation 8 
+CAC calibration fold 1 rotation 10 
+CAC calibration fold 1 rotation 6 
+CAC calibration fold 1 rotation 14 
+CAC calibration fold 1 rotation 12 
+CAC calibration fold 1 rotation 15 
+CAC calibration fold 1 rotation 13 
+CAC calibration fold 1 rotation 11 
+CAC calibration fold 1 rotation 19 
+CAC calibration fold 1 rotation 17 
+CAC calibration fold 1 rotation 20 
+CAC calibration fold 1 rotation 18 
+CAC calibration fold 1 rotation 16 
+CAC calibration fold 1 rotation 23 
+CAC calibration fold 1 rotation 22 
+CAC calibration fold 1 rotation 21 
+# A tibble: 8 × 5
+  model    group   effective least maximum_gap
+  <chr>    <chr>       <dbl> <dbl>       <dbl>
+1 baseline A            95.9  73.2      0.0100
+2 baseline U           132.   63.8      0.0100
+3 baseline both        297.  190.       0.0100
+4 baseline neither     175.  124.       0.0100
+5 response A            90.3  67.2      0.0169
+6 response U           127.   68.8      0.0169
+7 response both        149.  108.       0.0169
+8 response neither     135.   98.9      0.0169
+      model     outcome      effect   genome_lo  genome_hi
+1  baseline     adult_T  1.18132501  0.59153982  1.7711102
+2  baseline adult_share  0.60601747 -0.03936569  1.2514006
+3  baseline         CAC  2.01541194  1.45232434  2.5784995
+4  baseline    CAC_ctrl -0.01982842 -0.93929040  0.8996336
+5  response     adult_T  0.22317332 -0.30231197  0.7486586
+6  response adult_share  0.73687741  0.23059453  1.2431603
+7  response         CAC  0.05322649 -0.43483248  0.5412854
+8  response    CAC_ctrl -0.02252140 -1.27092116  1.2258784
+9   control     adult_T  1.16571548  0.59439614  1.7370348
+10  control adult_share  0.35527260 -0.25847444  0.9690196
+11  control         CAC  2.04121588  1.47491306  2.6075187
+12  control    CAC_ctrl -1.34219240 -2.37646125 -0.3079235
+4928 post hoc sensitivity results saved in 82_spatial_matches/tables 
+	Command being timed: "Rscript 82_spatial_matches/section_82h_condition_on_CAC.R"
+	User time (seconds): 104.12
+	System time (seconds): 3.55
+	Percent of CPU this job got: 377%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:28.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 618308
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1570497
+	Voluntary context switches: 10430
+	Involuntary context switches: 711
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 29352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 14:42:00 UTC 2026

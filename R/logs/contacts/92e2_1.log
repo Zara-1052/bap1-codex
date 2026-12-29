@@ -1,0 +1,76 @@
+Mon Dec 28 22:54:03 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92e2_matched_classes.R
+21d7a70079c95bdec50e2b1030a7125f77d178d9bb5cec3d0ac225bfe12cf96f  92_provenance/section_92e2_matched_classes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      focal   mark    age         unit   pcq      dist     w  difference
+     <char> <char> <char>       <char> <int>    <char> <int>       <num>
+1: me3_only ring1b  adult 260430_pair5     0 100-500kb 29116 -0.01699201
+2: me3_only ring1b  adult 260810_pair1     0 100-500kb 29116  0.51188276
+3: me3_only ring1b  adult 260810_pair2     0 100-500kb 29116 -0.02621884
+4: me3_only ring1b  adult 260810_pair3     0 100-500kb 29116 -0.64444293
+5: me3_only ring1b  adult 260430_pair5     0  20-100kb   444 -0.37758240
+      age   mark   max_delta reversals
+   <char> <char>       <num>     <int>
+1:    P12     ac 0.007498605         0
+2:  adult     ac 0.000000000         0
+3:    P12    me3 0.009493900         0
+4:  adult ring1b 0.014890202         0
+5:    P12     ub 0.006403061         0
+6:  adult     ub 0.000000000         0
+      age   mark   max_delta sign_count_changes
+   <char> <char>       <num>              <int>
+1:    P12    me3 0.007122109                  0
+2:  adult ring1b 0.017808895                  0
+3:    P12     ub 0.015531181                  0
+4:  adult     ub 0.005046776                  0
+     cre  quiet_mb   far_mb     B_mb
+   <int>     <num>    <num>    <num>
+1:     0 933.01335 226.1436 425.5700
+2:     1   7.45305   7.4446   4.0834
+Saved matched class and mask comparisons in 92_provenance/tables/compartment 
+	Command being timed: "Rscript 92_provenance/section_92e2_matched_classes.R"
+	User time (seconds): 1.53
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 115596
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36847
+	Voluntary context switches: 46
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 816
+	File system outputs: 10448
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:54:05 UTC 2026

@@ -1,0 +1,54 @@
+Tue Dec 29 03:10:35 UTC 2026
+ Rscript 97_explanations/section_97ex06_normal_profiles.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 11 × 7
+   source profile     KR    Ac    core outer     D
+   <chr>  <chr>    <dbl> <dbl>   <dbl> <dbl> <dbl>
+ 1 He     weeks79a  62.1  62.1 -0.0186 -5.14  5.12
+ 2 He     weeks79b  62.0  61.9 -0.0931 -5.02  4.93
+ 3 He     weeks7a   53.0  53.2  0.160  -5.38  5.54
+ 4 He     weeks7b   55.3  55.3 -0.0335 -5.35  5.32
+ 5 Laas   P21       33.1  32.6 -0.416  -6.90  6.48
+ 6 Laas   P7        27.1  26.5 -0.641  -6.70  6.06
+ 7 Liu    Granule   57.1  56.8 -0.232  -5.62  5.38
+ 8 lab    P12_C     29.8  29.4 -0.387  -7.60  7.21
+ 9 lab    P12_M     29.9  32.4  2.43   -6.79  9.22
+10 lab    adult_C   63.8  64.3  0.517  -5.15  5.67
+11 lab    adult_M   56.2  71.7 15.5    -3.49 19.0 
+# A tibble: 1 × 7
+  source profile    KR    Ac   core outer     D
+  <chr>  <chr>   <dbl> <dbl>  <dbl> <dbl> <dbl>
+1 Laas   P7       27.1  26.5 -0.641 -6.70  6.06
+# A tibble: 9 × 10
+  assignment profile     KR    Ac outer_KR outer_Ac    core outer     D source
+  <chr>      <chr>    <dbl> <dbl>    <dbl>    <dbl>   <dbl> <dbl> <dbl> <chr> 
+1 w11F       weeks79a  61.7  61.5     81.5     75.6 -0.198  -5.91  5.71 He    
+2 w11F       weeks79b  61.6  61.6     81.4     75.6 -0.0366 -5.78  5.74 He    
+3 w11F       weeks7a   53.0  52.6     78.2     72.0 -0.385  -6.15  5.77 He    
+4 w11F       weeks7b   55.1  54.9     79.3     73.2 -0.143  -6.11  5.97 He    
+5 w11F       Granule   57.0  56.5     80.8     74.3 -0.456  -6.46  6.00 Liu   
+6 w11F       P7        27.0  26.3     69.0     61.7 -0.675  -7.26  6.58 Laas  
+7 w11F       adult_C   62.9  63.7     82.9     77.0  0.798  -5.92  6.72 lab   
+8 w11F       P21       33.1  32.6     70.5     62.9 -0.532  -7.69  7.15 Laas  
+9 w11F       P12_C     29.2  28.5     75.2     66.8 -0.676  -8.43  7.75 lab   
+# A tibble: 8 × 14
+  assignment low      high  minimum maximum allowed mutant_gap control_gap
+  <chr>      <chr>    <chr>   <dbl>   <dbl>   <dbl>      <dbl>       <dbl>
+1 w11F       weeks79a P12_C    5.71    7.75    2.04       16.1       0.798
+2 w11M       weeks79b P12_C    5.23    7.44    2.21       15.2      -0.510
+3 w12F       Granule  P12_C    3.96    6.71    2.75       15.9       0.512
+4 w12M       weeks79b P12_C    4.71    7.01    2.30       15.2       0.914
+5 w21F       weeks79a P12_C    5.34    7.72    2.39       16.6       1.15 
+6 w21M       weeks79b P12_C    4.93    7.26    2.33       15.5       0.331
+7 w22F       weeks79b P12_C    4.33    7.02    2.70       15.4       0.455
+8 w22M       weeks79b P12_C    4.67    6.77    2.09       14.3       0.489
+# ℹ 6 more variables: center_change <dbl>, outer_change <dbl>, observed <dbl>,
+#   early <dbl>, interaction <dbl>, excess <dbl>
+  mutant_gap control_gap center_change outer_change observed    early
+1   15.53648   0.5174063      15.01907     1.655236 13.36384 2.011368
+  interaction  allowed   excess sources profiles max_external
+1    11.35247 2.349803 11.01403       3        7    0.6408007
+Saved the spatial contrast and restricted developmental comparison in 97_explanations/tables 
+Tue Dec 29 03:10:36 UTC 2026

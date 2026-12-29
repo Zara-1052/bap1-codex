@@ -1,0 +1,64 @@
+Sun Dec 27 09:29:01 UTC 2026
+Rscript 29_coding/section_29c04_omissions.R
+          scope           mask unions absent mask_n absent_mask absent_clean
+         <char>         <char>  <int>  <int>  <int>       <int>        <int>
+ 1: auto_coding            lab  18667   1431     27          14         1417
+ 2: auto_coding      encode_v2  18667   1431   1360        1360           71
+ 3: auto_coding         merged  18667   1431   1373        1360           71
+ 4: auto_coding       cre_mask  18667   1431     48           1         1430
+ 5: auto_coding            gap  18667   1431     59          18         1413
+ 6: auto_coding       lab_left  18667   1431     27          14         1417
+ 7: auto_coding encode_v2_left  18667   1431   1360        1360           71
+ 8: auto_coding    merged_left  18667   1431   1373        1360           71
+ 9: auto_coding  cre_mask_left  18667   1431     48           1         1430
+10: auto_coding       gap_left  18667   1431     59          18         1413
+11: auto_coding       any_mask  18667   1431   1419        1360           71
+12: auto_coding  lab_or_encode  18667   1431   1373        1360           71
+13: auto_coding   any_plus_gap  18667   1431   1460        1360           71
+    reported_mask reported_clean
+            <int>          <int>
+ 1:            13          17223
+ 2:             0          17236
+ 3:            13          17223
+ 4:            47          17189
+ 5:            41          17195
+ 6:            13          17223
+ 7:             0          17236
+ 8:            13          17223
+ 9:            47          17189
+10:            41          17195
+11:            59          17177
+12:            13          17223
+13:           100          17136
+             width_group all_unions reported median_length merged_mask
+                  <char>      <int>    <int>         <num>       <int>
+1:        [0.0, 10000.0)       6393     5997        3775.0         336
+2:    [10000.0, 50000.0)       7720     7315       22143.0         401
+3:   [50000.0, 100000.0)       2296     2113       68229.5         183
+4:  [100000.0, 200000.0)       1329     1167      131649.0         163
+5:  [200000.0, 500000.0)        726      533      281608.0         195
+6: [500000.0, 1000000.0)        156       91      635402.5          67
+7:      [1000000.0, inf)         47       20     1207260.0          28
+   encode_v2    up  down
+       <int> <int> <int>
+1:       335    65    17
+2:       397   211   104
+3:       181    92    47
+4:       162    46    68
+5:       193    21    55
+6:        65     1     7
+7:        27     1     5
+   symbol  chrom     start       end reported       Fold          FDR encode_v2
+   <char> <char>     <int>     <int>   <lgcl>      <num>        <num>    <lgcl>
+1:  Rims1   chr1  22285971  22806158    FALSE         NA           NA      TRUE
+2:   Syt1  chr10 108497649 109010975     TRUE -1.7594429 1.302666e-17     FALSE
+3: Elovl2  chr13  41182381  41220403     TRUE  1.6291990 1.647445e-14     FALSE
+4:  Mctp1  chr13  76384138  77033284    FALSE         NA           NA      TRUE
+5:  Lsamp  chr16  39984363  42181679    FALSE         NA           NA      TRUE
+6: Zbtb20  chr16  42884369  43619128    FALSE         NA           NA      TRUE
+7: Zbtb20  chr16  43640654  43640737     TRUE -0.4047181 1.000000e+00     FALSE
+8:   Reck   chr4  43875529  43944806     TRUE  1.4497863 1.526435e-13     FALSE
+9: Plxnb1   chr9 109093841 109119915     TRUE  1.4488529 4.526656e-08     FALSE
+Saved all 22440 unions and five source masks in 29_coding/tables 
+Sun Dec 27 09:29:04 UTC 2026
+status=0

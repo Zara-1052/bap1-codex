@@ -1,0 +1,72 @@
+Sun Dec 27 11:17:07 UTC 2026
+Rscript 80_discordance/section_80k_quiet_map.R
+468a6c37022c8a1c45c09f4d463fa35c254d782ef38649f20c189bcb7aed0320  80_discordance/section_80k_quiet_map.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 7
+  chrom    mb  bins ub_map adult_T adult_share all_CAC_diff
+  <chr> <dbl> <int>  <dbl>   <dbl>       <dbl>        <dbl>
+1 chr1      3    38  0.350  0.0167      1.93       -0.0704 
+2 chr1      4    40 -0.418 -0.144      -0.617      -0.0302 
+3 chr1      5    40 -0.521 -0.345      -0.370      -0.106  
+4 chr1      6    40  0.293  0.420      -1.67        0.521  
+5 chr1      7    40 -0.282 -0.309      -0.632      -0.117  
+6 chr1      8    36 -0.566 -0.388       0.0719      0.00143
+2270 megabases with 84410 contributing bins
+         unit    predictor      outcome     n         rho
+1        25kb adult_ub_raw      adult_T 86553  0.41287184
+2        25kb adult_ub_raw  adult_share 86553 -0.03681103
+3        25kb adult_ub_raw all_CAC_diff 86553  0.28308532
+4         1Mb       ub_map      adult_T  2270  0.57004992
+5         1Mb       ub_map  adult_share  2270 -0.10199944
+6         1Mb       ub_map all_CAC_diff  2270  0.45950441
+7         1Mb adult_ub_raw      adult_T  2270  0.53896516
+8         1Mb adult_ub_raw  adult_share  2270 -0.23103919
+9         1Mb adult_ub_raw all_CAC_diff  2270  0.34613002
+10 within_1Mb adult_ub_raw      adult_T 84410  0.42444162
+11 within_1Mb adult_ub_raw  adult_share 84410  0.02493036
+12 within_1Mb adult_ub_raw all_CAC_diff 84410  0.40992468
+  predictor fifth   field n_units         avg       median low1 high1 negative
+1    ub_map     1 adult_T     454 -0.38497614 -0.371814051   25     2      393
+2    ub_map     2 adult_T     454 -0.27275532 -0.292974188   21     6      348
+3    ub_map     3 adult_T     454 -0.11341028 -0.130826302   11    11      290
+4    ub_map     4 adult_T     454  0.06779843 -0.002516432    4    22      229
+5    ub_map     5 adult_T     454  0.62493720  0.515254135    0   111       68
+  positive
+1       61
+2      106
+3      164
+4      225
+5      386
+      panel    n   field         mean  genome_lo  genome_hi     median positive
+1       hub  427 adult_T  0.092112610 -0.3530968  0.5373220 -0.1553199      194
+2  ordinary 8122 adult_T -0.306991546 -0.3842843 -0.2296988 -0.2766859     3211
+3 early_hub  426 adult_T  0.005210467 -0.3157185  0.3261395 -0.1849731      176
+4  hub_ring  267 adult_T -0.588285703 -0.9277744 -0.2487970 -0.4052264       79
+5    ac_top  427 adult_T  4.981403524  4.3839238  5.5788832  4.3372074      399
+880 rank comparisons and 180 contact summaries in 80_discordance/tables 
+	Command being timed: "Rscript 80_discordance/section_80k_quiet_map.R"
+	User time (seconds): 23.38
+	System time (seconds): 1.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:24.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1041736
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 549190
+	Voluntary context switches: 1974
+	Involuntary context switches: 55
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2888
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:17:32 UTC 2026

@@ -1,0 +1,98 @@
+Sat Dec 26 14:56:36 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33d_earlier_controls.R
+66cb9c3c619a92e4dc923a0d62aa6962d5ecf159b4e6b10bfe86b093dabf5943  33_compartments/section_33d_earlier_controls.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom     start       end  p_c1  p_c2  p_c3  p_m1  p_m2  p_m3  a_c1  a_c2
+   <char>     <int>     <int> <num> <num> <num> <num> <num> <num> <num> <num>
+1:   chr9 119050000 119075000 1.006 0.932 0.953 1.087 1.087 1.137 -0.35 -0.28
+     a_c3  a_m1  a_m2  a_m3      wt_p     ko_p  dP13       wt_a       ko_a
+    <num> <num> <num> <num>     <num>    <num> <num>      <num>      <num>
+1: -0.283  0.09 0.137 0.054 0.9636667 1.103667  0.14 -0.3043333 0.09366667
+   dAdult   DiD A_at_P13 Bdepth_adult_indep dAdult_ho k27me3
+    <num> <num>   <lgcl>              <num>     <num> <lgcl>
+1:  0.398 0.258     TRUE             -0.315 0.3766667   TRUE
+                         cls n_loci    eff_P13  eff_adult         DiD
+                      <char>  <int>      <num>      <num>       <num>
+1:          all K27me3 peaks   9293 0.08198138 0.11887263  0.03689124
+2: A@P13 → B@adult switchers   1859 0.20836184 0.18967169 -0.01869016
+3:     deep-B@adult (K27me3)   2775 0.12234763 0.06384276 -0.05850486
+4:  shallow-B@adult (K27me3)    793 0.11803783 0.19439765  0.07635982
+5:         stable-A (K27me3)   3440 0.02209855 0.12124322  0.09914467
+            se          t       df            p       ci_low     ci_high
+         <num>      <num>    <num>        <num>        <num>       <num>
+1: 0.011245746  3.2804621 4.684786 0.0241507263  0.007388187 0.066394301
+2: 0.023869753 -0.7830058 4.221101 0.4752294869 -0.083616368 0.046236056
+3: 0.016237561 -3.6030574 2.198515 0.0599661806 -0.122659092 0.005649362
+4: 0.020625823  3.7021462 5.231308 0.0128778807  0.024036876 0.128682754
+5: 0.006652863 14.9025574 3.101838 0.0005462067  0.078360154 0.119929187
+   adult_held DiD_adult_held
+        <num>          <num>
+1: 0.12513569    0.043154310
+2: 0.20060427   -0.007757576
+3: 0.06224505   -0.060102583
+4: 0.20660950    0.088571669
+5: 0.12989167    0.107793120
+   early_id adult_id     n      ko_p      ko_a         did mean_interaction
+      <int>    <int> <int>     <num>     <num>       <num>            <num>
+1:        1        1  1938 0.1910000 0.1203333 -0.05266667     -0.037062436
+2:        1        2  1889 0.1940000 0.1510000 -0.02466667     -0.002025057
+3:        1        3  1868 0.1941667 0.1461667 -0.02233333     -0.004123840
+4:        2        1  1933 0.2100000 0.1193333 -0.08033333     -0.054139162
+5:        2        2  1883 0.2120000 0.1510000 -0.04433333     -0.018491591
+6:        2        3  1862 0.2121667 0.1465000 -0.05100000     -0.020683852
+7:        3        1  1920 0.1950000 0.1196667 -0.06566667     -0.039138368
+8:        3        2  1871 0.1966667 0.1516667 -0.03000000     -0.004013006
+9:        3        3  1850 0.1981667 0.1468333 -0.03883333     -0.005834054
+       scheme     n         did       ci_lo       ci_hi      ko_p      ko_a
+       <char> <int>       <num>       <num>       <num>     <num>     <num>
+1:      naive  1900 -0.04333333 -0.05633333 -0.02033333        NA        NA
+2: heldout_r1  1938 -0.05266667          NA          NA 0.1910000 0.1203333
+3: heldout_r2  1883 -0.04433333          NA          NA 0.2120000 0.1510000
+4: heldout_r3  1850 -0.03883333          NA          NA 0.1981667 0.1468333
+Saved original estimates and all separate-library comparisons in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33d_earlier_controls.R"
+	User time (seconds): 5.07
+	System time (seconds): 0.69
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 470444
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 295995
+	Voluntary context switches: 1858
+	Involuntary context switches: 32
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 11680
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:56:41 UTC 2026

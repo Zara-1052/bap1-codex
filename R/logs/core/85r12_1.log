@@ -1,0 +1,82 @@
+Sun Dec 27 16:00:47 UTC 2026
+Rscript 85_region_review/section_85r12_CAC_curvature.R
+c84e8fe365b8dc771687f35790defb827009927787b0e1547e03f23a1a3da232  85_region_review/section_85r12_CAC_curvature.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+[1] -5.96960488 -3.63246285 -1.30670459 -0.09795227  1.15206786  4.62505988
+[7]  9.20536061
+  outcome test_chrom      sst base_sse linear_sse curve_sse
+1     F_T       chr1 17169.23 17169.68   14184.73  13755.11
+2 F_share       chr1 25576.51 25625.51   25610.53  25497.62
+3     F_H       chr1 15149.63 15170.56   14834.85  14769.80
+4     F_M       chr1 30721.42 30736.40   29571.88  29093.70
+       exposure  above_1  above_5  above_25  above_50 above_75 above_95
+[1,]  0.1736111 6.143216 3.806074 1.4803157 0.2715634        0        0
+[2,] -0.3424658 5.627139 3.289997 0.9642388 0.0000000        0        0
+[3,] -0.5094726 5.460132 3.122990 0.7972320 0.0000000        0        0
+[4,]  0.1082250 6.077830 3.740688 1.4149296 0.2061773        0        0
+[5,]  0.9459037 6.915509 4.578367 2.2526083 1.0438560        0        0
+[6,] -0.3472222 5.622383 3.285241 0.9594824 0.0000000        0        0
+     above_99
+[1,]        0
+[2,]        0
+[3,]        0
+[4,]        0
+[5,]        0
+[6,]        0
+all_CAC_diffemseq_CAC  alonealone  correctedcorrected  FALSEFALSE  knots atknots at  11  55  2525  5050  7575  9595  9999  
+
+emseq_CAC chromatin_RNA_PC corrected TRUE knots at 1 5 25 50 75 95 99 
+all_CAC_diff chromatin_RNA_PC corrected FALSE knots at 1 5 25 50 75 95 99 
+all_CAC_diff chromatin_RNA_PC corrected TRUE knots at 1 5 25 50 75 95 99 
+emseq_CAC chromatin_RNA_PC corrected FALSE knots at 1 5 25 50 75 95 99 
+      exposure             base outcome addition  bins     Q2_before
+1    emseq_CAC            alone     F_T combined 85645 -0.0002792319
+2    emseq_CAC            alone F_share combined 85645 -0.0005693769
+3 all_CAC_diff            alone     F_T combined 85645 -0.0002792319
+4 all_CAC_diff            alone F_share combined 85645 -0.0005693769
+5    emseq_CAC chromatin_RNA_PC     F_T combined 85645  0.4429540788
+6    emseq_CAC chromatin_RNA_PC F_share combined 85645  0.6728381043
+7 all_CAC_diff chromatin_RNA_PC     F_T combined 85645  0.4429540788
+8 all_CAC_diff chromatin_RNA_PC F_share combined 85645  0.6728381043
+     Q2_after       delta    genome_lo   genome_hi wins
+1 0.182818438 0.183097670 0.1652028561 0.200992484   19
+2 0.007410068 0.007979445 0.0059364917 0.010022398   19
+3 0.357665857 0.357945089 0.3330623495 0.382827829   19
+4 0.040082554 0.040651931 0.0354422673 0.045861595   19
+5 0.463413736 0.020459657 0.0180790052 0.022840308   19
+6 0.673764518 0.000926414 0.0003421161 0.001510712   15
+7 0.536823142 0.093869063 0.0861957273 0.101542399   19
+8 0.676631559 0.003793454 0.0022200216 0.005366887   17
+       exposure             base outcome addition   original  corrected
+21 all_CAC_diff chromatin_RNA_PC     F_H combined 0.01970868 0.01970868
+           shift         lo         hi wins_changed sign_changed
+21 -3.330669e-16 0.01590929 0.02350808        FALSE        FALSE
+   interval_changed
+21            FALSE
+48 model contrasts and 304 test losses in 85_region_review/tables 
+	Command being timed: "Rscript 85_region_review/section_85r12_CAC_curvature.R"
+	User time (seconds): 235.47
+	System time (seconds): 53.98
+	Percent of CPU this job got: 369%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:18.34
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1364136
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 27013937
+	Voluntary context switches: 2182
+	Involuntary context switches: 575
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 16:02:05 UTC 2026

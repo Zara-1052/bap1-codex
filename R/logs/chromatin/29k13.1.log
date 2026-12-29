@@ -1,0 +1,130 @@
+Sun Dec 27 11:55:39 UTC 2026
+Rscript 29_k36/section_29k13_independent_replicates.R
+$select
+[1] 2 3
+
+$baseline
+[1] 1
+
+$validate
+[1] 4 5
+
+         [,1]     [,2]     [,3]     [,4]     [,5]
+[1,] 2.623791 2.633888 2.899774 3.017484 2.874692
+[2,] 2.631513 2.569995 2.384963 2.345251 2.625395
+$n
+[1] 3907
+
+$lower
+[1] -0.1874215
+
+$upper
+[1] 0.1882398
+
+   landmark      score baseline validation  rna_start   rna_test
+     <char>      <num>    <num>      <num>      <num>      <num>
+1:     ub_0 -0.2893522 2.623791 -0.4607653  2.5817026  0.1395672
+2:     ub_1  0.4567651 3.269349  0.6141555  0.4224347 -0.6766065
+3:     ub_2  0.3340089 2.634406  0.2787234  0.5881309 -0.4572486
+4:     ub_3  0.6009655 2.609044  0.7774328 -1.4366382 -0.7973637
+ [1] "Fold"              "Conc_ctrl"         "lnwidth"          
+ [4] "ub_c"              "ub_d"              "n_ub_d"           
+ [7] "n_ub_c"            "ac_c"              "ac_d"             
+[10] "n_ac_c"            "n_ac_d"            "gc"               
+[13] "lnref"             "depth"             "lntss"            
+[16] "protein_body"      "cgi"               "e_me3_c"          
+[19] "atac_c"            "Fold_sq"           "ub_c_sq"          
+[22] "ub_d_sq"           "ac_c_sq"           "ac_d_sq"          
+[25] "atac_c_sq"         "e_me3_c_sq"        "gc_sq"            
+[28] "lnref_sq"          "lntss_sq"          "ub_c_by_ub_d"     
+[31] "ac_c_by_ac_d"      "ub_d_by_ac_d"      "chr10"            
+[34] "chr12"             "chr13"             "chr14"            
+[37] "chr16"             "chr17"             "chr18"            
+[40] "chr2"              "chr4"              "chr5"             
+[43] "chr6"              "chr8"              "chr9"             
+[46] "baseline"          "baseline_sq"       "rna_start"        
+[49] "rna_start_sq"      "other_baseline"    "other_baseline_sq"
+[52] "e_ub_c"            "e_ac_c"            "f_ub_c"           
+[55] "f_ac_c"            "pc_c"              "k27me1_c"         
+[58] "z_c"               "z_c_sq"           
+training k36me2 loc 30 successful splits from 30 
+training k36me2 expression 30 successful splits from 30 
+training k36me2 region 30 successful splits from 30 
+training k36me3 loc 60 successful splits from 60 
+training k36me3 expression 60 successful splits from 60 
+training k36me3 region 60 successful splits from 60 
+      mark       mode    outcome   mean_diff
+    <char>     <char>     <char>       <num>
+ 1: k36me2        loc      me3_d -0.36415388
+ 2: k36me2        loc validation  0.45012698
+ 3: k36me2        loc   rna_test -0.18924266
+ 4: k36me2 expression      me3_d -0.23200214
+ 5: k36me2 expression validation  0.39944213
+ 6: k36me2 expression   rna_test -0.22951896
+ 7: k36me2     region      me3_d -0.18697653
+ 8: k36me2     region validation  0.27925967
+ 9: k36me2     region   rna_test -0.08885976
+10: k36me3        loc      me3_d  0.06878021
+11: k36me3        loc validation  0.14206033
+12: k36me3        loc   rna_test  0.11101810
+13: k36me3 expression      me3_d  0.06358962
+14: k36me3 expression validation  0.13420364
+15: k36me3 expression   rna_test  0.13440233
+16: k36me3     region      me3_d  0.06014569
+17: k36me3     region validation  0.09306298
+18: k36me3     region   rna_test  0.04716236
+holdout k36me2 loc 30 successful splits from 30 
+holdout k36me2 expression 30 successful splits from 30 
+holdout k36me2 region 30 successful splits from 30 
+holdout k36me3 loc 60 successful splits from 60 
+holdout k36me3 expression 60 successful splits from 60 
+holdout k36me3 region 60 successful splits from 60 
+      mark       mode    outcome   mean_diff
+    <char>     <char>     <char>       <num>
+ 1: k36me2        loc      me3_d -0.26299733
+ 2: k36me2        loc validation  0.40253887
+ 3: k36me2        loc   rna_test -0.25576551
+ 4: k36me2 expression      me3_d -0.17094276
+ 5: k36me2 expression validation  0.36889146
+ 6: k36me2 expression   rna_test -0.26246073
+ 7: k36me2     region      me3_d -0.15534977
+ 8: k36me2     region validation  0.28542638
+ 9: k36me2     region   rna_test -0.06307423
+10: k36me3        loc      me3_d  0.05617489
+11: k36me3        loc validation  0.08344176
+12: k36me3        loc   rna_test  0.07298662
+13: k36me3 expression      me3_d  0.05641722
+14: k36me3 expression validation  0.08198431
+15: k36me3 expression   rna_test  0.07767591
+16: k36me3     region      me3_d  0.05416268
+17: k36me3     region validation  0.07100427
+18: k36me3     region   rna_test  0.01856728
+all k36me2 loc 30 successful splits from 30 
+all k36me2 expression 30 successful splits from 30 
+all k36me2 region 30 successful splits from 30 
+all k36me3 loc 60 successful splits from 60 
+all k36me3 expression 60 successful splits from 60 
+all k36me3 region 60 successful splits from 60 
+      mark       mode    outcome   mean_diff
+    <char>     <char>     <char>       <num>
+ 1: k36me2        loc      me3_d -0.34950620
+ 2: k36me2        loc validation  0.44374387
+ 3: k36me2        loc   rna_test -0.20279319
+ 4: k36me2 expression      me3_d -0.22592887
+ 5: k36me2 expression validation  0.39863659
+ 6: k36me2 expression   rna_test -0.24100966
+ 7: k36me2     region      me3_d -0.18257584
+ 8: k36me2     region validation  0.28396813
+ 9: k36me2     region   rna_test -0.08818307
+10: k36me3        loc      me3_d  0.06652062
+11: k36me3        loc validation  0.13336388
+12: k36me3        loc   rna_test  0.10554328
+13: k36me3 expression      me3_d  0.06518971
+14: k36me3 expression validation  0.12772391
+15: k36me3 expression   rna_test  0.12683731
+16: k36me3     region      me3_d  0.06121667
+17: k36me3     region validation  0.09071608
+18: k36me3     region   rna_test  0.04284427
+Saved K36 assignments and effects under 29_k36/tables/splits 
+Sun Dec 27 11:55:54 UTC 2026
+status=0

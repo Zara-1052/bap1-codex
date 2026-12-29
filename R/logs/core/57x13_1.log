@@ -1,0 +1,71 @@
+Mon Dec 28 21:52:04 UTC 2026
+Rscript 57_alternatives/section_57x13_direct_recount.R
+637d71455dac2571414bb57bed1bdde68f826eaf890843242cfd1c6e927eeecb  57_alternatives/section_57x13_direct_recount.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    sample strand total_calls unique_c_calls
+1  ctrl_M1   plus     2965897        2063829
+2  ctrl_M1  minus     2956669        2056612
+3  ctrl_M2   plus     3424681        2430327
+4  ctrl_M2  minus     3407747        2415836
+5  ctrl_F1   plus     3638886        2570725
+6  ctrl_F1  minus     3625243        2558698
+7  ctrl_F2   plus     3995180        2809395
+8  ctrl_F2  minus     3980608        2798462
+9   mut_M1   plus     2863404        2002948
+10  mut_M1  minus     2850716        1993264
+11  mut_M2   plus     8883272        6187656
+12  mut_M2  minus     8851191        6162705
+13  mut_F1   plus     7352359        5144682
+14  mut_F1  minus     7323324        5120816
+15  mut_F2   plus     3518569        2456251
+16  mut_F2  minus     3501153        2445279
+  pair screen adjacent_pairs directions distinct_pairs  residual
+1   M1     12          38769      61920          33495 -29.48799
+2   M1     22          39448      62816          34001 -29.02655
+3   M2     11          40540      65660          35114 -31.81129
+4   M2     21          41077      66328          35477 -30.38285
+5   F1     12          38769      60889          33317 -27.07263
+6   F1     22          39448      61877          33815 -24.66839
+7   F2     11          40540      64213          34887 -35.39526
+8   F2     21          41077      64849          35223 -37.06903
+  covariance_floor_pp2 fraction_floor sites log2_cross
+1             527.3644      0.2450042 11694 -0.1657074
+2             520.8707      0.2419722 11884 -0.1708635
+3             550.6014      0.2571724 18525 -0.1756066
+4             556.4955      0.2594318 18709 -0.1886314
+5             545.7101      0.2576816 18382 -0.1888302
+6             542.0993      0.2556821 18627 -0.1777120
+7             549.1803      0.2598902 17697 -0.1648426
+8             552.6794      0.2621536 17832 -0.1728896
+# A tibble: 2 × 5
+  batch observed binomial residual ratio
+  <int>    <dbl>    <dbl>    <dbl> <dbl>
+1     1     813.     813.   -0.358 1.000
+2     2     698.     682.   15.5   1.02 
+96 dispersion estimates saved in 57_alternatives/tables 
+	Command being timed: "Rscript 57_alternatives/section_57x13_direct_recount.R"
+	User time (seconds): 21.32
+	System time (seconds): 0.25
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 431788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 123564
+	Voluntary context switches: 37
+	Involuntary context switches: 83
+	Swaps: 0
+	File system inputs: 5448
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Mon Dec 28 21:52:26 UTC 2026

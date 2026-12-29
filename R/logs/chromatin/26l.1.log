@@ -1,0 +1,46 @@
+Sat Dec 26 13:07:42 UTC 2026
+Rscript 26_background/section_26l_domain_support.R
+          assay  route files gap_exclusions at_50_percent
+         <char> <char> <int>          <int>         <num>
+1:      me3_p12   half     8             25          6299
+2:      me3_p12  read1     8             45         12535
+3:      me3_p12   full     8             45         12535
+4:    me1_adult common     8             30         10188
+5:    me3_adult common     8             28          9355
+6:     ub_adult common    12             98         35259
+7: ring1b_adult   half     8              7          2936
+8: ring1b_adult  read1     8             11          4833
+9: ring1b_adult   full     8             11          4833
+     minimum   maximum same_multiset
+       <num>     <num>         <int>
+1: 0.4972776 0.5021521             0
+           cls       n readable_total       share
+        <char>   <int>          <int>       <num>
+1:    me3_only 2105662       27275226 0.077200534
+2:    bivalent  199454       27275226 0.007312643
+3:      active 2813704       27275226 0.103159695
+4:    ub_other 2332851       27275226 0.085530034
+5:       flank 5725652       27275226 0.209921340
+6: quiet_genic 6340320       27275226 0.232457102
+7: quiet_inter 7757583       27275226 0.284418652
+           cls       mean
+        <char>      <num>
+1:    me3_only -0.1645525
+2:    bivalent -0.1544115
+3:      active  0.3295836
+4:    ub_other  0.1986594
+5:       flank  0.1614283
+6: quiet_genic -0.2101205
+7: quiet_inter -0.1264854
+8:       quiet -0.1639475
+       assay  pair      cls  route     mask log2_mut_ctrl
+      <char> <int>   <char> <char>   <char>         <num>
+1: me3_adult     4 me3_only common readable   -0.31595498
+2: me3_adult     3 me3_only common readable   -0.08637251
+3: me3_adult     2 me3_only common readable   -0.29426993
+4: me3_adult     1 me3_only common readable   -0.25284517
+Error in half[[k]] : subscript out of bounds
+Calls: [ -> [.data.table -> eval -> eval
+Execution halted
+Sat Dec 26 13:07:49 UTC 2026
+status=1

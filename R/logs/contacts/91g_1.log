@@ -1,0 +1,153 @@
+Mon Dec 28 21:54:53 UTC 2026
+PATH=/home/ubuntu/miniconda3/envs/diffbind/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 91_alignment/section_91g_overlap_mode.R
+63bee62d11b7b2b478bf033cc371782c0b6a7cbf38ed9e46a629b80dc6b8e0a8  91_alignment/section_91g_overlap_mode.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                test          run                 lib
+              <char>       <char>              <char>
+1:  S47ctrl1_pairs_0  mecp2_adult MeCP2adult_S47ctrl1
+2: S47ctrl1_pairs_15  mecp2_adult MeCP2adult_S47ctrl1
+3: S47ctrl1_pairs_30  mecp2_adult MeCP2adult_S47ctrl1
+4:  S48mut1_pairs_15  mecp2_adult  MeCP2adult_S48mut1
+5:      mut4_reads_0 p12ub_250823          P12ub_mut4
+6:     mut4_reads_15 p12ub_250823          P12ub_mut4
+7:     mut4_reads_30 p12ub_250823          P12ub_mut4
+8:     mut4_pairs_15 p12ub_250823          P12ub_mut4
+9:     mut3_reads_15  ring1b_3rep RING1B_260810_6_mut
+2026-12-28 21:55:02 S47ctrl1_pairs_0 
+    site  chrom   start     end     n normalized    ratio constant
+   <int> <char>   <int>   <int> <num>      <num>    <num>   <lgcl>
+1:     4   chr1 4524461 4526102     9   10.46936 1.163262    FALSE
+2:    11   chr1 6437554 6439097    14   17.01271 1.215193    FALSE
+               test paired records  size displayed_size sites positive
+             <char> <lgcl>   <int> <num>          <num> <int>    <int>
+1: S47ctrl1_pairs_0   TRUE       0     0              0 36804    36786
+   constant_all  median         cv constant_fraction correlation
+          <int>   <num>      <num>             <num>       <num>
+1:        35330 1.30867 0.03490048         0.9599304   0.9901291
+2026-12-28 21:55:59 S47ctrl1_pairs_15 
+                test paired records  size displayed_size sites positive
+              <char> <lgcl>   <int> <num>          <num> <int>    <int>
+1: S47ctrl1_pairs_15   TRUE       0     0              0 36804    36786
+   constant_all  median           cv constant_fraction correlation
+          <int>   <num>        <num>             <num>       <num>
+1:        36804 1.30867 1.495646e-15                 1           1
+2026-12-28 21:56:43 S47ctrl1_pairs_30 
+    site  chrom   start     end     n normalized    ratio constant
+   <int> <char>   <int>   <int> <num>      <num>    <num>   <lgcl>
+1:    10   chr1 6380388 6381882    19   27.48206 1.446424    FALSE
+2:    12   chr1 6439530 6441869    24   32.71674 1.363198    FALSE
+                test paired records  size displayed_size sites positive
+              <char> <lgcl>   <int> <num>          <num> <int>    <int>
+1: S47ctrl1_pairs_30   TRUE       0     0              0 36804    36785
+   constant_all  median         cv constant_fraction correlation
+          <int>   <num>      <num>             <num>       <num>
+1:        35077 1.30867 0.04482282         0.9530787   0.9994186
+2026-12-28 21:57:28 S48mut1_pairs_15 
+               test paired records  size displayed_size sites positive
+             <char> <lgcl>   <int> <num>          <num> <int>    <int>
+1: S48mut1_pairs_15   TRUE       0     0              0 36804    36796
+   constant_all   median           cv constant_fraction correlation
+          <int>    <num>        <num>             <num>       <num>
+1:        36804 1.212051 1.303874e-15                 1           1
+2026-12-28 21:58:40 mut4_reads_0 
+    site  chrom   start     end     n normalized ratio constant
+   <int> <char>   <int>   <int> <num>      <num> <num>   <lgcl>
+1:     0   chr1 3368957 3371240     0   62.41746    NA    FALSE
+2:     1   chr1 3512500 3514823     0  105.32947    NA    FALSE
+           test paired records  size displayed_size sites positive constant_all
+         <char> <lgcl>   <int> <int>          <num> <int>    <int>        <int>
+1: mut4_reads_0   TRUE       0     0              0 39338    36599        32893
+     median        cv constant_fraction correlation
+      <num>     <num>             <num>       <num>
+1: 1.950546 0.0498889         0.8986311   0.9138559
+2026-12-28 21:59:03 mut4_reads_15 
+    site  chrom   start     end     n normalized ratio constant
+   <int> <char>   <int>   <int> <num>      <num> <num>   <lgcl>
+1:     0   chr1 3368957 3371240     0   62.41746    NA    FALSE
+2:     1   chr1 3512500 3514823     0  105.32947    NA    FALSE
+            test paired records  size displayed_size sites positive
+          <char> <lgcl>   <int> <int>          <num> <int>    <int>
+1: mut4_reads_15   TRUE       0     0              0 39338    36594
+   constant_all   median         cv constant_fraction correlation
+          <int>    <num>      <num>             <num>       <num>
+1:        34179 1.950546 0.01341516          0.933787   0.9166046
+2026-12-28 21:59:26 mut4_reads_30 
+    site  chrom   start     end     n normalized ratio constant
+   <int> <char>   <int>   <int> <num>      <num> <num>   <lgcl>
+1:     0   chr1 3368957 3371240     0   62.41746    NA    FALSE
+2:     1   chr1 3512500 3514823     0  105.32947    NA    FALSE
+            test paired records  size displayed_size sites positive
+          <char> <lgcl>   <int> <int>          <num> <int>    <int>
+1: mut4_reads_30   TRUE       0     0              0 39338    36589
+   constant_all   median         cv constant_fraction correlation
+          <int>    <num>      <num>             <num>       <num>
+1:        32099 1.950546 0.02321837         0.8770669   0.9165328
+2026-12-28 21:59:51 mut4_pairs_15 
+    site  chrom   start     end     n normalized    ratio constant
+   <int> <char>   <int>   <int> <num>      <num>    <num>   <lgcl>
+1:     7   chr1 5022448 5025556    52   200.9062 3.863581    FALSE
+2:    10   chr1 6213728 6215498    32   120.9338 3.779182    FALSE
+            test paired records  size displayed_size sites positive
+          <char> <lgcl>   <int> <num>          <num> <int>    <int>
+1: mut4_pairs_15   TRUE       0     0              0 39338    39329
+   constant_all   median         cv constant_fraction correlation
+          <int>    <num>      <num>             <num>       <num>
+1:        33165 3.901091 0.01642852         0.8430675   0.9999097
+2026-12-28 22:00:39 mut3_reads_15 
+    site  chrom   start     end     n normalized ratio constant
+   <int> <char>   <int>   <int> <num>      <num> <num>   <lgcl>
+1:     0   chr1 3671647 3672991     0  200.91441    NA    FALSE
+2:     1   chr1 4488207 4489987     0   88.53855    NA    FALSE
+            test paired records  size displayed_size sites positive
+          <char> <lgcl>   <int> <int>          <num> <int>    <int>
+1: mut3_reads_15   TRUE       0     0              0 17176    16541
+   constant_all   median          cv constant_fraction correlation
+          <int>    <num>       <num>             <num>       <num>
+1:        15193 1.702665 0.009100711         0.9183846   0.9834182
+Saved 9 direct overlap tests in 91_alignment/tables/overlap 
+	Command being timed: "Rscript 91_alignment/section_91g_overlap_mode.R"
+	User time (seconds): 366.71
+	System time (seconds): 22.69
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 6:29.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2813484
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 36
+	Minor (reclaiming a frame) page faults: 10242961
+	Voluntary context switches: 280
+	Involuntary context switches: 1053
+	Swaps: 0
+	File system inputs: 1258832
+	File system outputs: 10264
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:01:23 UTC 2026

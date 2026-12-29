@@ -1,0 +1,1018 @@
+Sun Dec 27 18:04:53 UTC 2026
+ Rscript verification/rna/check_65pportable.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+[1] "  Sys.setenv(RETICULATE_PYTHON = \"/data2/codex/work/environments/astra/bin/python\")"
+[1] "repos <- Sys.getenv(\"BAP1_REPOS\",\"/data2/codex/repos\")"                             
+[2] "tabix <- Sys.getenv(\"TABIX\",\"/data2/codex/work/environments/mariner_env/bin/tabix\")"
+Measurement inputs 17 bytes 37497680 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p03_measured_universe.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+          CG_tested
+GST_tested FALSE  TRUE
+     FALSE  1312  1503
+     TRUE   3449 16886
+2815 missing GST, 4761 missing unambiguous DNA, 860 GST genes outside the K119ub table
+   gene entrez_id symbol K119ub_gene_chr K119ub_gene_start K119ub_gene_end
+1 Plcb1     18795  Plcb1            chr2         134786067       135475258
+   width gb_ctrl_signal gb_mut_signal gb_log2fc gb_signal_class pr_ctrl_signal
+1 689192       2.203205      2.864742  0.348203    quantifiable       8.641855
+  pr_mut_signal pr_log2fc pr_signal_class mecp2_n_peaks mecp2_n_up mecp2_n_down
+1      9.126309  0.076786    quantifiable            74          7            2
+  mecp2_mean_fold mecp2_weighted_fold mecp2_nearest_fold mecp2_nearest_fdr
+1       0.1013653           0.1854081           -1.49136       0.002144041
+  GST_peak_chr GST_peak_start GST_peak_end
+1         chr2      134787880    134788280
+                                       GST_annotation GST_distance_to_TSS
+1 Intron (ENSMUST00000131552.4/18795, intron 1 of 32)                1350
+  GST_nearest_direction GST_any_direction chrom     start       end   mc_ctrl
+1                  loss              both  chr2 134786066 135475257 0.7377525
+     mc_mut      mc_diff         mc_q  hmc_ctrl   hmc_mut   hmc_diff
+1 0.7315368 -0.006215734 7.860058e-09 0.1662564 0.1777959 0.01153944
+         hmc_q cg_coordination cg_reverse symbol_is_unique   chromatin_state
+1 5.446963e-40           FALSE       TRUE             TRUE Bivalent_Promoter
+  k27ac_fold   k27ac_fdr k27me3_fold k27me3_fdr k119ub_fold k119ub_fdr
+1  0.4573938 0.007889677   -0.249124   0.298293 -0.02984826  0.7704683
+  GST_tested CG_tested
+1       TRUE      TRUE
+             definition        GST_group    mark n_all n_measured         mean
+1 GST_nearest_direction  below_threshold mc_diff 20109      16731  0.009839623
+2 GST_nearest_direction             gain mc_diff   154         96  0.038479747
+3 GST_nearest_direction             loss mc_diff    72         59 -0.016166512
+4 GST_nearest_direction no_assigned_peak mc_diff  2815       1503  0.004773714
+5     GST_any_direction  below_threshold mc_diff 17854      14914  0.008867473
+6     GST_any_direction             both mc_diff   164        141  0.010125478
+7     GST_any_direction        gain_only mc_diff  1814       1418  0.026053631
+8     GST_any_direction        loss_only mc_diff   503        413 -0.007879588
+9     GST_any_direction no_assigned_peak mc_diff  2815       1503  0.004773714
+        median n_positive n_negative
+1  0.005835360      10086       6640
+2  0.026690805         80         16
+3 -0.008198878         20         39
+4  0.001485269        801        700
+5  0.005520079       8928       5981
+6  0.001339325         73         68
+7  0.016849743       1048        370
+8 -0.008198878        137        276
+9  0.001485269        801        700
+                                          population
+1 GST and CG measured, unique paired symbol interval
+                         comparison a_and_b a_only b_only neither     n
+1 GST nearest gain x CG coordinated      48     48   6014   10776 16886
+        OR    CI_lo    CI_hi     p_value
+1 1.791658 1.173991 2.734545 0.005272304
+                         comparison       OR     CI_lo    CI_hi      p_value
+1 GST nearest gain x CG coordinated 1.791658 1.1739908 2.734545 5.272304e-03
+2     Any GST gain x CG coordinated 1.959296 1.7619433 2.178710 6.759092e-36
+3         Neuronal x CG coordinated 1.036164 0.9613595 1.116497 3.529765e-01
+4       Neuronal x GST nearest gain 1.568900 0.9868545 2.446038 5.186752e-02
+Saved 16886 jointly measured genes and four comparisons in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p04b_inside_or_adjacent.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       inside
+no_gap  FALSE  TRUE
+  FALSE   788     0
+  TRUE   7959 12222
+# A tibble: 10 × 9
+   query                     n no_tss within_2kb no_gap contains adjacent
+   <chr>                 <int>  <int>      <int>  <int>    <int>    <int>
+ 1 gene_hmc laboratory   20969      0      20273  20183    12224     7959
+ 2 gene_hmc restored GTF 20969      0      20273  20183    20183        0
+ 3 gene_hmc tested BED   20969      0      20273  20183    12224     7959
+ 4 gene_mc laboratory    20969      0      20274  20181    12222     7959
+ 5 gene_mc restored GTF  20969      0      20274  20181    20181        0
+ 6 gene_mc tested BED    20969      0      20274  20181    12222     7959
+ 7 prom_hmc tested BED   20404      0      20397  20378    11822     8556
+ 8 prom_mc tested BED    20404      0      20397  20378    11822     8556
+ 9 tss_hmc tested BED    14153      0      14145  14138    14138        0
+10 tss_mc tested BED     14153      0      14145  14138    14138        0
+   immediately_before immediately_after
+                <int>             <int>
+ 1                  0              7959
+ 2                  0                 0
+ 3                  0              7959
+ 4                  0              7959
+ 5                  0                 0
+ 6                  0              7959
+ 7                  0              8556
+ 8                  0              8556
+ 9                  0                 0
+10                  0                 0
+# A tibble: 18 × 10
+   query      gene  chr    start    end   gap contains_tss adjacent before after
+   <chr>      <chr> <chr>  <int>  <int> <dbl> <lgl>        <lgl>    <lgl>  <lgl>
+ 1 gene_hmc … 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+ 2 gene_hmc … 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+ 3 gene_hmc … 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+ 4 gene_hmc … 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+ 5 gene_hmc … 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+ 6 gene_hmc … 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+ 7 gene_mc l… 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+ 8 gene_mc l… 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+ 9 gene_mc l… 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+10 gene_mc t… 0610… chr11 5.17e7 5.17e7     0 FALSE        TRUE     FALSE  TRUE 
+11 gene_mc t… 0610… chr11 2.36e7 2.36e7     0 FALSE        TRUE     FALSE  TRUE 
+12 gene_mc t… 0610… chr16 3.19e7 3.19e7     0 FALSE        TRUE     FALSE  TRUE 
+13 prom_hmc … Lypl… chr1  4.81e6 4.81e6     0 FALSE        TRUE     FALSE  TRUE 
+14 prom_hmc … Tcea1 chr1  4.86e6 4.86e6     0 FALSE        TRUE     FALSE  TRUE 
+15 prom_hmc … Oprk1 chr1  5.59e6 5.59e6     0 FALSE        TRUE     FALSE  TRUE 
+16 prom_mc t… Lypl… chr1  4.81e6 4.81e6     0 FALSE        TRUE     FALSE  TRUE 
+17 prom_mc t… Tcea1 chr1  4.86e6 4.86e6     0 FALSE        TRUE     FALSE  TRUE 
+18 prom_mc t… Oprk1 chr1  5.59e6 5.59e6     0 FALSE        TRUE     FALSE  TRUE 
+Saved containment and adjacency comparisons in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p08_state_denominators.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 7 × 7
+  chromatin_state    count_Hypermethylated count_Hypomethylated
+  <chr>                              <int>                <int>
+1 Active_Enhancer                       32                    3
+2 Active_Promoter                     4562                  344
+3 Bivalent_Promoter                     54                   59
+4 Poised_Enhancer                       23                   13
+5 Polycomb                               1                   14
+6 Repressed_Promoter                    97                 1621
+7 Unmarked                            2744                 1208
+  mean_mc_change_Hypermethylated mean_mc_change_Hypomethylated
+                           <dbl>                         <dbl>
+1                          3.55                          -1.91
+2                          3.59                          -2.18
+3                          3.30                          -3.00
+4                          4.21                          -3.99
+5                          0.736                         -1.84
+6                          2.19                          -2.22
+7                          3.26                          -2.34
+  median_mc_change_Hypermethylated median_mc_change_Hypomethylated
+                             <dbl>                           <dbl>
+1                            3.47                            -1.97
+2                            3.01                            -1.75
+3                            2.34                            -1.93
+4                            3.86                            -2.54
+5                            0.736                           -1.30
+6                            1.65                            -1.63
+7                            2.75                            -1.79
+                               unit mark    chromatin_state n_tested n_sig_up
+1 gene body (lab sections 10/22/30)  5mC    Active_Promoter     6388     4562
+2 gene body (lab sections 10/22/30)  5mC Repressed_Promoter     3244       97
+  n_sig_down n_not_sig pct_sig_up_of_tested pct_sig_down_of_tested
+1        344      1482            71.415153               5.385097
+2       1621      1526             2.990136              49.969174
+  pct_up_among_sig (lab metric) mean_diff_pp_all median_diff_pp_all
+1                      92.98818         2.540964          2.2210220
+2                       5.64610        -1.240042         -0.9271114
+  pct_positive_all median_ctrl_level_pct median_num_CpG median_width_bp
+1         86.83469              63.85734            278         31290.5
+2         17.13933              73.40981            253         25614.0
+                                                  unit mark    chromatin_state
+1 promoter, 1 kb upstream (state of promoter interval)  5mC    Active_Promoter
+2 promoter, 1 kb upstream (state of promoter interval)  5mC Repressed_Promoter
+  n_tested n_sig_up n_sig_down n_not_sig pct_sig_up_of_tested
+1     5471      474         84      4913            8.6638640
+2     2661       10        364      2287            0.3757986
+  pct_sig_down_of_tested pct_up_among_sig (lab metric) mean_diff_pp_all
+1               1.535368                     84.946237         1.217496
+2              13.679068                      2.673797        -2.480513
+  median_diff_pp_all pct_positive_all median_ctrl_level_pct median_num_CpG
+1          0.4464286         63.49845               10.7269             13
+2         -1.7876899         24.42691               39.2996             11
+  median_width_bp
+1            1000
+2            1000
+    region  chr    start      end num_contexts mean_coverage mean_mod_group1
+1  prom_mc chrX 10484157 10485157           13      18.34615       0.6146518
+2 prom_hmc chrX 10484157 10485157           13      18.34615       0.1859335
+  mean_mod_group2 mod_fold_change mod_difference test_statistic dmr_pvalue
+1       0.5969706       0.9712339    -0.01768115      0.7131629  0.3983958
+2       0.2206624       1.1867815     0.03472893      1.1750280  0.2783705
+  dmr_qvalue annotation   gene significant  CTCF H3K27ac H3K27me3 H3K4me1
+1  0.7430005   Promoter Tspan7       FALSE FALSE    TRUE    FALSE    TRUE
+2  0.7842429   Promoter Tspan7       FALSE FALSE    TRUE    FALSE    TRUE
+  H3K4me3 Bivalent distance_to_tss width_bp chromatin_state contains_tss
+1    TRUE    FALSE               0     1000 Active_Promoter        FALSE
+2    TRUE    FALSE               0     1000 Active_Promoter        FALSE
+  CTCF_bed H3K27ac_bed H3K27me3_bed H3K4me1_bed H3K4me3_bed Bivalent_bed
+1    FALSE       FALSE        FALSE        TRUE       FALSE        FALSE
+2    FALSE       FALSE        FALSE        TRUE       FALSE        FALSE
+  state_bed distance_bed duplicate
+1  Unmarked            0     FALSE
+2  Unmarked            0     FALSE
+[1]     1    44   115   232   503 51190
+# A tibble: 15 × 9
+   cpg_quintile chromatin_state    cpg_range     n pct_sig_up pct_sig_down
+   <chr>        <chr>              <chr>     <int>      <dbl>        <dbl>
+ 1 Q1           Active_Promoter    1-44        409      33.7          2.93
+ 2 Q1           Repressed_Promoter 1-44        384       2.34        27.9 
+ 3 Q1           Unmarked           1-44       3385       6.38         5.88
+ 4 Q2           Active_Promoter    45-115      958      60.5          4.07
+ 5 Q2           Repressed_Promoter 45-115      583       4.29        37.6 
+ 6 Q2           Unmarked           45-115     2552      24.1          9.05
+ 7 Q3           Active_Promoter    116-232    1394      70.7          3.30
+ 8 Q3           Repressed_Promoter 116-232     586       2.90        43.0 
+ 9 Q3           Unmarked           116-232    2159      33.4         10.2 
+10 Q4           Active_Promoter    233-503    1729      79.5          3.53
+11 Q4           Repressed_Promoter 233-503     650       1.85        49.4 
+12 Q4           Unmarked           233-502    1742      39.6         15.4 
+13 Q5           Active_Promoter    505-11469  1898      78.2          9.80
+14 Q5           Repressed_Promoter 504-11688  1041       3.27        69.4 
+15 Q5           Unmarked           504-51190  1149      43.9         25.2 
+   mean_diff_pp pct_positive median_ctrl_mC_pct
+          <dbl>        <dbl>              <dbl>
+ 1        2.41          75.8               27.6
+ 2       -2.22          26.6               49.4
+ 3       -0.129         46.0               76.1
+ 4        2.83          86.3               53.0
+ 5       -1.58          23.8               65.0
+ 6        0.684         54.7               72.6
+ 7        2.57          88.9               64.7
+ 8       -1.23          18.9               71.0
+ 9        0.811         60.0               73.6
+10        2.58          90.1               67.6
+11       -0.973         14.2               74.4
+12        0.813         60.3               75.1
+13        2.36          85.0               66.9
+14       -0.860         10.8               76.4
+15        0.685         54.7               75.1
+Saved the seven-state summaries and CpG groups in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p08b_own_promoter.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+13 duplicate positions and 20 further repeated symbols
+           gene   chr     start       end chromatin_state p_chr p_start p_end
+1 1700001F09Rik chr14  43342382  43347810        Unmarked  <NA>      NA    NA
+2 1700025G04Rik  chr1 151852402 152090124 Active_Promoter  <NA>      NA    NA
+3 2210017I01Rik  chr3  92604717  92607491        Unmarked  <NA>      NA    NA
+4 2610042L04Rik chr14   4334762   4354687        Unmarked  <NA>      NA    NA
+5 2700081O15Rik chr19   7417624   7425903 Active_Promoter  <NA>      NA    NA
+6 3110040M04Rik  chr1 151204120 151205064        Unmarked  <NA>      NA    NA
+  promoter_state promoter_bed
+1           <NA>         <NA>
+2           <NA>         <NA>
+3           <NA>         <NA>
+4           <NA>         <NA>
+5           <NA>         <NA>
+6           <NA>         <NA>
+            gene       old_state     promoter_state mismatch state_change
+1  5430401F13Rik            <NA>           Unmarked    FALSE         TRUE
+2     AL731706.1            <NA>    Active_Promoter    FALSE         TRUE
+3          Aldoa Active_Promoter           Unmarked     TRUE         TRUE
+4          Ddit3 Active_Promoter    Active_Promoter     TRUE        FALSE
+5          Dpep2        Unmarked           Unmarked     TRUE        FALSE
+6        Gm20708            <NA> Repressed_Promoter    FALSE         TRUE
+7        Gm42878            <NA>           Unmarked    FALSE         TRUE
+8        Gm44501            <NA>           Unmarked    FALSE         TRUE
+9        Gm49340            <NA>           Unmarked    FALSE         TRUE
+10       Gprasp1            <NA>    Active_Promoter    FALSE         TRUE
+11           Nnt Active_Promoter    Active_Promoter     TRUE        FALSE
+12         Pakap Active_Promoter           Unmarked     TRUE         TRUE
+13       Septin2 Active_Promoter    Active_Promoter     TRUE        FALSE
+14     Serpina3m            <NA>           Unmarked    FALSE         TRUE
+15        Tmigd3        Unmarked           Unmarked     TRUE        FALSE
+16        Trim17            <NA>    Active_Promoter    FALSE         TRUE
+17       Vmn1r43            <NA>           Unmarked    FALSE         TRUE
+18         Xlr5c            <NA>           Unmarked    FALSE         TRUE
+     gene_body_state Active_Promoter Bivalent_Promoter no promoter record
+1    Active_Promoter            5243                 2                147
+2 Repressed_Promoter              44                 0                 89
+  Poised_Enhancer Polycomb Repressed_Promoter Unmarked
+1               0        0                  4      992
+2               0        1               2412      698
+     gene_body_state Active_Promoter Bivalent_Promoter no promoter record
+1    Active_Promoter            5244                 2                145
+2 Repressed_Promoter              43                 0                 88
+  Poised_Enhancer Polycomb Repressed_Promoter Unmarked
+1               0        0                  4      993
+2               0        1               2413      699
+     gene_body_state Active_Promoter Bivalent_Promoter no promoter record
+1    Active_Promoter            5243                 2                145
+2 Repressed_Promoter              43                 0                 88
+  Poised_Enhancer Polycomb Repressed_Promoter Unmarked
+1               0        0                  4      994
+2               0        1               2413      699
+Saved 20969 links and 18 exceptions in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p08c_chromosome_contrasts.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+          unit mark                                                contrast
+mean gene body  5mC                       mean diff Active - Repressed (pp)
+gain gene body  5mC   sig-up rate Active - Repressed (pct points of tested)
+loss gene body  5mC sig-down rate Active - Repressed (pct points of tested)
+     n_active n_repressed   estimate chrom_boot_lo chrom_boot_hi n_boot
+mean     6231        3124   3.823635      3.652049      3.993517   2000
+gain     6231        3124  69.274605     67.183420     71.676630   2000
+loss     6231        3124 -44.911835    -46.831067    -42.814908   2000
+                  unit mark
+mean...1     gene body  5mC
+gain...2     gene body  5mC
+loss...3     gene body  5mC
+mean...4     gene body 5hmC
+gain...5     gene body 5hmC
+loss...6     gene body 5hmC
+mean...7  promoter 1kb  5mC
+gain...8  promoter 1kb  5mC
+loss...9  promoter 1kb  5mC
+mean...10 promoter 1kb 5hmC
+gain...11 promoter 1kb 5hmC
+loss...12 promoter 1kb 5hmC
+                                                         contrast n_active
+mean...1                        mean diff Active - Repressed (pp)     6231
+gain...2    sig-up rate Active - Repressed (pct points of tested)     6231
+loss...3  sig-down rate Active - Repressed (pct points of tested)     6231
+mean...4                        mean diff Active - Repressed (pp)     6231
+gain...5    sig-up rate Active - Repressed (pct points of tested)     6231
+loss...6  sig-down rate Active - Repressed (pct points of tested)     6231
+mean...7                        mean diff Active - Repressed (pp)     5338
+gain...8    sig-up rate Active - Repressed (pct points of tested)     5338
+loss...9  sig-down rate Active - Repressed (pct points of tested)     5338
+mean...10                       mean diff Active - Repressed (pp)     5338
+gain...11   sig-up rate Active - Repressed (pct points of tested)     5338
+loss...12 sig-down rate Active - Repressed (pct points of tested)     5338
+          n_repressed    estimate chrom_boot_lo chrom_boot_hi n_boot
+mean...1         3124   3.8236354     3.6520490     3.9935170   2000
+gain...2         3124  69.2746050    67.1834200    71.6766296   2000
+loss...3         3124 -44.9118354   -46.8310672   -42.8149083   2000
+mean...4         3123  -2.3699453    -2.4601587    -2.2789909   2000
+gain...5         3123 -33.0228563   -35.4345854   -30.6393759   2000
+loss...6         3123  69.9985400    67.8070212    72.4068127   2000
+mean...7         2580   3.7589682     3.5982908     3.9175398   2000
+gain...8         2580   8.4385175     7.7182098     9.1211955   2000
+loss...9         2580 -12.4961444   -13.7637234   -11.1911818   2000
+mean...10        2580  -0.3665416    -0.5038721    -0.2160102   2000
+gain...11        2580   0.5135477     0.1311719     0.9027412   2000
+loss...12        2580  -0.3016982    -0.9164751     0.3119188   2000
+Saved twelve contrasts with 2000 joint resamples each in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p10_polycomb_gene_definitions.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                 h3k27me3_overlap
+is_polycomb_broad FALSE  TRUE
+            FALSE 17110   358
+            TRUE      0  3447
+                        test n_universe n_polycomb n_dmr   a    b    c     d
+1 Chromatin State × mC hyper      20915       3447  7513 152 7361 3295 10107
+  odds_ratio  ci_lower   ci_upper p_value pct_polycomb_dmr pct_non_polycomb_dmr
+1 0.06332928 0.0533134 0.07476202       0         4.409632             42.13991
+                                  test n_universe n_polycomb n_dmr    a    b
+1           Chromatin State × mC hyper      20915       3447  7513  152 7361
+2            Chromatin State × mC hypo      20915       3447  3262 1694 1568
+3          Chromatin State × hmC hyper      20915       3447  1963 1190  773
+4           Chromatin State × hmC hypo      20915       3447  9521  430 9091
+5      Strict (no Bivalent) × mC hyper      20915       3297  7513   98 7415
+6       Strict (no Bivalent) × mC hypo      20915       3297  3262 1635 1627
+7     Strict (no Bivalent) × hmC hyper      20915       3297  1963 1152  811
+8      Strict (no Bivalent) × hmC hypo      20915       3297  9521  359 9162
+9          H3K27me3 overlap × mC hyper      20915       3805  7513  267 7246
+10          H3K27me3 overlap × mC hypo      20915       3805  3262 1808 1454
+11        H3K27me3 overlap × hmC hyper      20915       3805  1963 1278  685
+12         H3K27me3 overlap × hmC hypo      20915       3805  9521  602 8919
+13    State:Active_Promoter × mC hyper      20915       6356  7513 4562 2951
+14 State:Repressed_Promoter × mC hyper      20915       3241  7513   97 7416
+15  State:Bivalent_Promoter × mC hyper      20915        150  7513   54 7459
+16           State:Polycomb × mC hyper      20915         56  7513    1 7512
+17    State:Active_Enhancer × mC hyper      20915         49  7513   32 7481
+18    State:Poised_Enhancer × mC hyper      20915         92  7513   23 7490
+19              State:Other × mC hyper      20915      10971  7513 2744 4769
+      c     d  odds_ratio     ci_lower    ci_upper       p_value
+1  3295 10107  0.06332928 5.331340e-02  0.07476202  0.000000e+00
+2  1753 15900  9.79730592 8.995811e+00 10.67306151  0.000000e+00
+3  2257 16695 11.38508988 1.028256e+01 12.61206413  0.000000e+00
+4  3017  8377  0.13136744 1.179433e-01  0.14601232  0.000000e+00
+5  3199 10203  0.04215341 3.405092e-02  0.05167068  0.000000e+00
+6  1662 15991  9.66716799 8.871509e+00 10.53873001  0.000000e+00
+7  2145 16807 11.12779289 1.005024e+01 12.32358467  0.000000e+00
+8  2938  8456  0.11279807 1.003988e-01  0.12640325  0.000000e+00
+9  3538  9864  0.10274195 9.005727e-02  0.11681693  0.000000e+00
+10 1997 15656  9.74745556 8.960067e+00 10.60528760  0.000000e+00
+11 2527 16425 12.12174216 1.093937e+01 13.44252228  0.000000e+00
+12 3203  8191  0.17262105 1.571421e-01  0.18936045  0.000000e+00
+13 1794 11608 10.00103008 9.341260e+00 10.71513246  0.000000e+00
+14 3144 10258  0.04267631 3.440343e-02  0.05238765  0.000000e+00
+15   96 13306  1.00343560 7.043565e-01  1.41674578  1.000000e+00
+16   55 13347  0.03230692 8.078312e-04  0.18772804  9.664892e-10
+17   17 13385  3.36769905 1.813690e+00  6.47034654  3.516249e-05
+18   69 13333  0.59338282 3.528577e-01  0.96429734  2.930582e-02
+19 8227  5175  0.36194917 3.412239e-01  0.38387509 1.362277e-263
+   pct_polycomb_dmr pct_non_polycomb_dmr       q_value
+1          4.409632            42.139913  0.000000e+00
+2         49.144183             8.976414  0.000000e+00
+3         34.522773             4.425235  0.000000e+00
+4         12.474616            52.043737  0.000000e+00
+5          2.972399            42.087638  0.000000e+00
+6         49.590537             9.234873  0.000000e+00
+7         34.940855             4.603247  0.000000e+00
+8         10.888687            52.003633  0.000000e+00
+9          7.017083            42.349503  0.000000e+00
+10        47.516426             8.497954  0.000000e+00
+11        33.587385             4.003507  0.000000e+00
+12        15.821288            52.127411  0.000000e+00
+13        71.774701            20.269249  0.000000e+00
+14         2.992903            41.959941  0.000000e+00
+15        36.000000            35.921021  1.000000e+00
+16         1.785714            36.013232  1.147706e-09
+17        65.306122            35.852583  3.929925e-05
+18        25.000000            35.969841  3.093393e-02
+19        25.011394            47.958568 1.725551e-263
+  mark direction polycomb_n polycomb_median polycomb_mean non_polycomb_n
+1   MC     hyper        152      0.01886252    0.02577559           7361
+2   MC      hypo       1694      0.01627553    0.02246742           1568
+3  HMC     hyper       1190      0.01019641    0.01277523            773
+4  HMC      hypo        430      0.01192999    0.01563268           9091
+  non_polycomb_median non_polycomb_mean     wilcox_p wilcox_stat     wilcox_q
+1          0.02904243        0.03471081 8.644932e-11      387681 1.728986e-10
+2          0.01787293        0.02317011 2.140164e-02     1266261 2.140164e-02
+3          0.01206336        0.01569666 1.038471e-07      394660 1.384628e-07
+4          0.02171782        0.02324232 1.035301e-48     1137642 4.141205e-48
+          unique
+historical FALSE TRUE
+     FALSE     1    0
+     TRUE      0   18
+Saved 20915 eligible symbols and 20895 unambiguous symbols in 65_methylation_panels/tables 
+Isolated run /home/ubuntu/miniconda3/envs/cleave/bin/Rscript 65_methylation_panels/section_65p11b_heatmap_figures.R 
+WARNING: ignoring environment value of R_HOME
+Saved 65_methylation_panels/figures/gst_control.pdf 
+Saved 65_methylation_panels/figures/gst_change.pdf 
+Saved cluster profiles and composition in 65_methylation_panels/figures 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p12_peak_odds.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     a      b      c      d 
+   281    919  17265 176499 
+Sample OR 3.125838 and Fisher p 2.161671e-50 
+Share of losses in the broad set 0.2341667 
+Share of all broad peaks called losses 0.0158784 
+ [1] 0.000000 1.880384 2.103642 2.254265 2.381174 2.499461 2.624697 2.774667
+ [9] 2.991147 3.438710 9.045238
+   stratum   a   b    c     d  keep correction   numerator denominator
+1        1   0   0  692 19573 FALSE        0.5   0.4828909  0.01708442
+2        2   0   0  865 19400 FALSE        0.5   0.4786229  0.02135244
+3        3   2  29 1092 19035  TRUE        0.0   1.8885802  1.57098919
+4        4   3  26 1367 18718  TRUE        0.0   2.7917868  1.76702794
+5        5   3  37 1580 18476  TRUE        0.0   2.7581608  2.90903662
+6        6   5  45 1919 18054  TRUE        0.0   4.5083154  4.31279029
+7        7   6  49 2259 17611  TRUE        0.0   5.3031870  5.55538269
+8        8  11  63 2612 16941  TRUE        0.0   9.4946248  8.38416467
+9        9  31 149 2588 15931  TRUE        0.0  26.4110915 20.62206535
+10      10 220 521 2291 12760  TRUE        0.0 177.7608916 75.58327001
+Mantel–Haenszel OR 1.91307 
+                                           polycomb_definition       case
+a...1  Repressed_Promoter+Polycomb+Bivalent (section 30 broad) MeCP2 Down
+a...2  Repressed_Promoter+Polycomb+Bivalent (section 30 broad) MeCP2 Down
+a...3  Repressed_Promoter+Polycomb+Bivalent (section 30 broad)   MeCP2 Up
+a...4  Repressed_Promoter+Polycomb+Bivalent (section 30 broad)   MeCP2 Up
+a...5          Repressed_Promoter+Polycomb (section 30 strict) MeCP2 Down
+a...6          Repressed_Promoter+Polycomb (section 30 strict) MeCP2 Down
+a...7          Repressed_Promoter+Polycomb (section 30 strict)   MeCP2 Up
+a...8          Repressed_Promoter+Polycomb (section 30 strict)   MeCP2 Up
+a...9                                any H3K27me3 peak overlap MeCP2 Down
+a...10                               any H3K27me3 peak overlap MeCP2 Down
+a...11                               any H3K27me3 peak overlap   MeCP2 Up
+a...12                               any H3K27me3 peak overlap   MeCP2 Up
+                        comparator case_polycomb case_other comp_polycomb
+a...1  below threshold (FDR>=0.05)           281        919         17265
+a...2  strict invariant (FDR>=0.5)           281        919         15249
+a...3  below threshold (FDR>=0.05)           151       7535         17265
+a...4  strict invariant (FDR>=0.5)           151       7535         15249
+a...5  below threshold (FDR>=0.05)           275        925         17120
+a...6  strict invariant (FDR>=0.5)           275        925         15118
+a...7  below threshold (FDR>=0.05)           146       7540         17120
+a...8  strict invariant (FDR>=0.5)           146       7540         15118
+a...9  below threshold (FDR>=0.05)           280        920         17288
+a...10 strict invariant (FDR>=0.5)           280        920         15272
+a...11 below threshold (FDR>=0.05)           151       7535         17288
+a...12 strict invariant (FDR>=0.5)           151       7535         15272
+       comp_other pct_case_in_polycomb pct_comp_in_polycomb
+a...1      176499            23.416667             8.910324
+a...2      159213            23.416667             8.740585
+a...3      176499             1.964611             8.910324
+a...4      159213             1.964611             8.740585
+a...5      176644            22.916667             8.835491
+a...6      159344            22.916667             8.665497
+a...7      176644             1.899558             8.835491
+a...8      159344             1.899558             8.665497
+a...9      176476            23.333333             8.922194
+a...10     159190            23.333333             8.753769
+a...11     176476             1.964611             8.922194
+a...12     159190             1.964611             8.753769
+       pct_polycomb_peaks_that_are_case OR_fisher      p_fisher
+a...1                         1.6015046 3.1258381  2.161671e-50
+a...2                         1.8094012 3.1924784  6.184438e-52
+a...3                         0.8670188 0.2048657 2.094159e-139
+a...4                         0.9805195 0.2092333 3.672032e-134
+a...5                         1.5809141 3.0675107  3.911495e-48
+a...6                         1.7865263 3.1335190  1.155233e-49
+a...7                         0.8455925 0.1997913 1.266925e-140
+a...8                         0.9564990 0.2040905 1.581694e-135
+a...9                         1.5938069 3.1067843  1.284351e-49
+a...10                        1.8004115 3.1724156  2.599053e-51
+a...11                        0.8658753 0.2045665 1.015688e-139
+a...12                        0.9790573 0.2088880 1.218008e-134
+       OR_MH_conc_deciles OR_autosome_chrom_boot_lo OR_autosome_chrom_boot_hi
+a...1           1.9130704                 2.6202739                 3.7612373
+a...2           1.9387286                 2.6703986                 3.8390310
+a...3           0.1203000                 0.1563104                 0.2711780
+a...4           0.1207844                 0.1588764                 0.2776022
+a...5           1.8909665                 2.5736564                 3.6597647
+a...6           1.9187265                 2.6223241                 3.7420864
+a...7           0.1183512                 0.1498055                 0.2664248
+a...8           0.1189819                 0.1527094                 0.2720590
+a...9           1.8981162                 2.6126395                 3.7284171
+a...10          1.9216249                 2.6617002                 3.8034701
+a...11          0.1199162                 0.1560957                 0.2709635
+a...12          0.1202805                 0.1586545                 0.2772607
+       n_kept
+a...1    2000
+a...2    2000
+a...3    2000
+a...4    2000
+a...5    2000
+a...6    2000
+a...7    2000
+a...8    2000
+a...9    2000
+a...10   2000
+a...11   2000
+a...12   2000
+              label comparator losses marked_loss other_loss marked_control
+a...1         broad         NS   1200         281        919          17265
+a...2         broad         Up   1200         281        919            151
+a...3           me3         NS   1200         280        920          17288
+a...4           me3         Up   1200         280        920            151
+a...5     broad_bed         NS   1200         281        919          17264
+a...6     broad_bed         Up   1200         281        919            151
+a...7 shifted_query         NS   1200         281        919          17265
+a...8 shifted_query         Up   1200         281        919            151
+      other_control        OR             p marked_total pct_down_all
+a...1        176499  3.125838  2.161671e-50        17697     1.587840
+a...2          7535 15.257983 4.824933e-146        17697     1.587840
+a...3        176476  3.106784  1.284351e-49        17719     1.580225
+a...4          7535 15.187158 2.885230e-145        17719     1.580225
+a...5        176500  3.126037  2.138064e-50        17696     1.587929
+a...6          7535 15.257983 4.824933e-146        17696     1.587929
+a...7        176499  3.125838  2.161671e-50        17697     1.587840
+a...8          7535 15.257983 4.824933e-146        17697     1.587840
+      pct_down_in_comparison median_conc median_conc_NS
+a...1               1.601505    2.713178       2.700947
+a...2              65.046296    2.713178       2.700947
+a...3               1.593807    2.713551       2.701364
+a...4              64.965197    2.713551       2.701364
+a...5               1.601596    2.713190       2.700974
+a...6              65.046296    2.713190       2.700974
+a...7               1.601505    2.713178       2.700947
+a...8              65.046296    2.713178       2.700947
+      field population       OR   OR_bed n_strata median_down median_ns
+1      Conc comparison 1.942450 1.942450       10    3.725404  2.476183
+2      Conc        all 1.913070 1.913070       10    3.725404  2.476183
+3 Conc_ctrl comparison 1.665173 1.665173       10    4.253074  2.523073
+4 Conc_ctrl        all 1.667546 1.667546       10    4.253074  2.523073
+  median_pc_ns median_unmarked_ns
+1     2.700947           2.405228
+2     2.700947           2.405228
+3     2.766119           2.448683
+4     2.766119           2.448683
+Saved 12 comparisons for each coordinate convention in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p13_gene_odds.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+
+no 5mC representative     no GST assignment 
+                 4254                  4028 
+             nearest_same_chr
+unique_symbol FALSE  TRUE
+        FALSE     0    17
+        TRUE      5 16919
+                     GST_any_direction
+GST_nearest_direction below_threshold  both gain_only loss_only
+      below_threshold           14965   129      1329       363
+      gain                          0     3        93         0
+      loss                          0     9         0        50
+[1]   1   2   3   6  13 264
+
+   1    2    3    4    5 
+4926 1872 3650 3242 3251 
+    a     b     c     d 
+   28    31  3178 13608 
+  stratum  a  b    c    d keep correction numerator denominator
+1       1  1  4  414 4497 TRUE          0 0.9147681   0.3368592
+2       2  1  4  255 1606 TRUE          0 0.8606645   0.5466238
+3       3  8  4  636 2988 TRUE          0 6.5742574   0.6996700
+4       4  5  5  782 2425 TRUE          0 3.7690395   1.2154181
+5       5 13 14 1091 2092 TRUE          0 8.4722741   4.7582555
+                 polycomb_definition
+a...1 section 30 broad (Rep+Pol+Biv)
+a...2 section 30 broad (Rep+Pol+Biv)
+a...3 section 30 broad (Rep+Pol+Biv)
+a...4 section 30 broad (Rep+Pol+Biv)
+a...5 section 30 broad (Rep+Pol+Biv)
+                                                  outcome case_polycomb
+a...1        nearest peak loss vs nearest below threshold            28
+a...2        nearest peak gain vs nearest below threshold            11
+a...3                any loss only vs no significant peak           187
+a...4 any loss (loss_only or both) vs no significant peak           230
+a...5 any gain (gain_only or both) vs no significant peak           316
+      case_other comp_polycomb comp_other pct_case_polycomb pct_comp_polycomb
+a...1         31          3178      13608          47.45763          18.93244
+a...2         85          3178      13608          11.45833          18.93244
+a...3        226          2714      12251          45.27845          18.13565
+a...4        324          2714      12251          41.51625          18.13565
+a...5       1247          2714      12251          20.21753          18.13565
+      OR_fisher     p_fisher OR_MH_by_n_assigned_peaks
+a...1 3.8675572 6.700839e-07                 2.7248215
+a...2 0.5541332 6.670843e-02                 0.4122852
+a...3 3.7350366 1.513904e-35                 1.7100732
+a...4 3.2043838 9.010350e-36                 1.3865348
+a...5 1.1438849 4.627081e-02                 0.4873257
+                 polycomb_definition
+a...1 section 30 broad (Rep+Pol+Biv)
+a...2 section 30 broad (Rep+Pol+Biv)
+a...3 section 30 broad (Rep+Pol+Biv)
+a...4 section 30 broad (Rep+Pol+Biv)
+a...5 section 30 broad (Rep+Pol+Biv)
+                                                  outcome case_polycomb
+a...1        nearest peak loss vs nearest below threshold            28
+a...2        nearest peak gain vs nearest below threshold            11
+a...3                any loss only vs no significant peak           187
+a...4 any loss (loss_only or both) vs no significant peak           230
+a...5 any gain (gain_only or both) vs no significant peak           316
+      case_other comp_polycomb comp_other pct_case_polycomb pct_comp_polycomb
+a...1         31          3176      13593          47.45763          18.93971
+a...2         85          3176      13593          11.45833          18.93971
+a...3        226          2712      12237          45.27845          18.14168
+a...4        324          2712      12237          41.51625          18.14168
+a...5       1246          2712      12237          20.23047          18.14168
+      OR_fisher     p_fisher OR_MH_by_n_assigned_peaks
+a...1 3.8657268 6.755530e-07                  2.724550
+a...2 0.5538709 6.670580e-02                  0.412235
+a...3 3.7335197 1.579043e-35                  1.710689
+a...4 3.2030823 9.352934e-36                  1.387087
+a...5 1.1443380 4.622118e-02                  0.487902
+Saved 16941 joined symbols and 16924 single-locus symbols in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p16b_signal_gradient.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Control signal zeros 27783 of 202650 peaks, nondecreasing FDR in file order TRUE 
+     genomic
+input     1     2     3     4     5     6     7     8     9    10
+   1  14718  5547     0     0     0     0     0     0     0     0
+   2   5547 14718     0     0     0     0     0     0     0     0
+   3      0     0 20263     2     0     0     0     0     0     0
+   4      0     0     2 20063   200     0     0     0     0     0
+   5      0     0     0   200 20065     0     0     0     0     0
+   6      0     0     0     0     0 20265     0     0     0     0
+   7      0     0     0     0     0     0 20265     0     0     0
+   8      0     0     0     0     0     0     0 20265     0     0
+   9      0     0     0     0     0     0     0     0 20265     0
+   10     0     0     0     0     0     0     0     0     0 20265
+          window version decile ctrl_H3K27me3_decile     n k27me3_range n_down
+1  peak interval   input      1                   D1 20265          0-0     38
+2  peak interval   input      2                   D2 20265      0-0.184     29
+3  peak interval   input      3                   D3 20265  0.184-0.355     35
+4  peak interval   input      4                   D4 20265  0.355-0.636     52
+5  peak interval   input      5                   D5 20265   0.636-1.05     48
+6  peak interval   input      6                   D6 20265    1.05-1.66     88
+7  peak interval   input      7                   D7 20265    1.66-2.68    108
+8  peak interval   input      8                   D8 20265    2.68-4.63    169
+9  peak interval   input      9                   D9 20265    4.63-9.51    250
+10 peak interval   input     10                  D10 20265    9.51-69.8    383
+   n_up  pct_down   pct_up pct_overlapping_H3K27me3_peak pct_overlap_bed
+1  1251 0.1875154 6.173205                   0.000000000     0.000000000
+2   708 0.1431039 3.493708                   0.004934616     0.004934616
+3  1167 0.1727116 5.758697                   0.009869233     0.009869233
+4  1256 0.2566000 6.197878                   0.049346163     0.049346163
+5   993 0.2368616 4.900074                   0.128300025     0.123365408
+6   814 0.4342462 4.016778                   0.414507772     0.414507772
+7   528 0.5329386 2.605477                   1.041204046     1.041204046
+8   398 0.8339502 1.963977                   3.656550703     3.656550703
+9   297 1.2336541 1.465581                  16.970145571    16.970145571
+10  274 1.8899581 1.352085                  65.161608685    65.161608685
+   mean_log2_fold median_Conc share_of_down_pct  zero median_fdr
+1     0.105475035    2.578749          3.166667 20265  0.8633972
+2     0.061577221    2.146393          2.416667  7518  0.9993082
+3     0.097808310    2.488732          2.916667     0  0.9168847
+4     0.104616563    2.497530          4.333333     0  0.9122820
+5     0.076496091    2.472429          4.000000     0  0.9220358
+6     0.052011715    2.458925          7.333333     0  0.9211138
+7     0.021659364    2.453314          9.000000     0  0.9211138
+8     0.005151865    2.477976         14.083333     0  0.9142060
+9    -0.013480980    2.549822         20.833333     0  0.9032406
+10   -0.033729432    2.708432         31.916667     0  0.8831183
+             window version down_top down_rest below_top below_rest
+a...1 peak interval   input      383       817     19608     174156
+a...2 peak interval genomic      383       817     19608     174156
+a...3 peak interval unsplit      383       817     19608     174156
+a...4    peak +-2kb   input      407       793     19603     174161
+a...5    peak +-2kb genomic      407       793     19603     174161
+a...6    peak +-2kb unsplit      407       793     19603     174161
+      pct_down_in_top_decile pct_below_in_top_decile OR_fisher             p
+a...1               31.91667                10.11953  4.163723  6.882393e-94
+a...2               31.91667                10.11953  4.163723  6.882393e-94
+a...3               31.91667                10.11953  4.163723  6.882393e-94
+a...4               33.91667                10.11695  4.559840 4.004184e-109
+a...5               33.91667                10.11695  4.559840 4.004184e-109
+a...6               33.91667                10.11695  4.559840 4.004184e-109
+      OR_MH_conc_deciles OR_unsmoothed spearman_k27me3_vs_fold_all_peaks
+a...1           2.254839      2.230579                       -0.05757449
+a...2           2.254839      2.230579                       -0.05757449
+a...3           2.254839      2.230579                       -0.05757449
+a...4           2.414763      2.390722                       -0.04966539
+a...5           2.414763      2.390722                       -0.04966539
+a...6           2.414763      2.390722                       -0.04966539
+Saved both window sizes under three tie rules in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p17_gene_scatter.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+16909 joint measurements and 4006 excluded genes
+                           sig_category
+mark_category               5hmC only 5mC only Both 5mC + 5hmC Neither
+  K27ac only (Active)             717      527            4110     575
+  K27me3 + K27ac (Bivalent)        91       63             261      62
+  K27me3 only (Fac. Het)          470      682             981     940
+  Neither                        1379      788            2412    2851
+    gene               category modality            x           y    color
+1   H1f0    K27ac only (Active)      5mC  0.008029506 -0.04918819 5mC only
+2   Tlx2 K27me3 only (Fac. Het)      5mC -0.108391202 -0.01948892 5mC only
+3 Cited4    K27ac only (Active)      5mC  0.323698670  0.03591149 5mC only
+4  Frat1    K27ac only (Active)      5mC  0.103326641 -0.04957660 5mC only
+5  Gpr22    K27ac only (Active)      5mC  0.164985186  0.82430210 5mC only
+6 Zcchc3    K27ac only (Active)      5mC  0.191499133 -0.00553985 5mC only
+        mark_category   mark n_genes_all n_genes_sec70 n_dots rho_pooled
+1 K27ac only (Active) Active        5929          5354   9464 0.04423761
+  rho_mc_in_selection rho_hmc_in_selection rho_mc_dots_only rho_hmc_dots_only
+1           0.1727016           -0.0627471           0.1697       -0.07236937
+  rho_mc_all rho_hmc_all
+1  0.1603671 -0.06029524
+  universe             mark_category     mark n_genes_all n_genes_sec70 n_dots
+1      all       K27ac only (Active)   Active        5929          5354   9464
+2      all K27me3 + K27ac (Bivalent) Bivalent         477           415    676
+3      all    K27me3 only (Fac. Het)   FacHet        3073          2133   3114
+4      all                   Neither  Neither        7430          4579   6991
+5   unique       K27ac only (Active)   Active        5921          5347   9451
+6   unique K27me3 + K27ac (Bivalent) Bivalent         477           415    676
+7   unique    K27me3 only (Fac. Het)   FacHet        3071          2131   3111
+8   unique                   Neither  Neither        7423          4575   6984
+  rho_pooled rho_mc_in_selection rho_hmc_in_selection rho_mc_dots_only
+1 0.04423761          0.17270163          -0.06274710       0.16970003
+2 0.19067136          0.31955498           0.01605737       0.35554850
+3 0.13869285          0.18856838           0.08004300       0.18080104
+4 0.04126014         -0.01736867           0.09218511      -0.01301666
+5 0.04429597          0.17336140          -0.06331867       0.17016883
+6 0.19067136          0.31955498           0.01605737       0.35554850
+7 0.13868099          0.18911554           0.07958549       0.18110167
+8 0.04122012         -0.01738811           0.09208763      -0.01311509
+  rho_hmc_dots_only   rho_mc_all rho_hmc_all
+1       -0.07236937  0.160367143 -0.06029524
+2        0.01687858  0.304615270  0.03248754
+3        0.07370409  0.143623264  0.05681095
+4        0.09308966 -0.009114356  0.08154507
+5       -0.07303105  0.160883021 -0.06056524
+6        0.01687858  0.304615270  0.03248754
+7        0.07267447  0.143707709  0.05655813
+8        0.09283244 -0.009252637  0.08158904
+# A tibble: 4 × 4
+  mark_category             n_genes_all n_genes_sec70 n_dots
+  <chr>                           <int>         <int>  <int>
+1 K27ac only (Active)              5929             0      0
+2 K27me3 + K27ac (Bivalent)         477             0      0
+3 K27me3 only (Fac. Het)           3073             0      0
+4 Neither                          7430             0      0
+Saved pooled and separate gene correlations in 65_methylation_panels/tables 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p17b_scatter_statistics.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Warning messages:
+1: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+2: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+3: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+4: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+5: In cor.test.default(x, y, method = "spearman") :
+  Cannot compute exact p-value with ties
+        panel             mark_category n_genes spearman_rho   spearman_p
+rho...1   68a       K27ac only (Active)    5929   0.18279716 1.024705e-45
+rho...2   68b K27me3 + K27ac (Bivalent)     477   0.46108285 0.000000e+00
+rho...3   68c    K27me3 only (Fac. Het)    3073   0.18903170 4.101750e-26
+rho...4   68d                   Neither    7430   0.07015666 1.414967e-09
+        n_Q1_hyper_mecp2up n_Q2_hypo_mecp2up n_Q3_hypo_mecp2down
+rho...1               1345               740                1859
+rho...2                119                91                 207
+rho...3                347               529                1702
+rho...4                903              1464                3364
+        n_Q4_hyper_mecp2down
+rho...1                 1985
+rho...2                   60
+rho...3                  495
+rho...4                 1699
+        panel             mark_category n_genes spearman_rho_5mC spearman_p_5mC
+rho...1   69a       K27ac only (Active)    5929      0.160367143   1.884536e-35
+rho...2   69b K27me3 + K27ac (Bivalent)     477      0.304615270   1.354326e-11
+rho...3   69c    K27me3 only (Fac. Het)    3073      0.143623264   1.244466e-15
+rho...4   69d                   Neither    7430     -0.009114356   4.321497e-01
+        spearman_rho_5hmC spearman_p_5hmC interaction_estimate interaction_p
+rho...1       -0.06029524    3.384629e-06           -2.0534347  7.275885e-38
+rho...2        0.03248754    4.788919e-01           -2.4871180  4.057291e-05
+rho...3        0.05681095    1.629589e-03           -0.1122684  4.930487e-01
+rho...4        0.08154507    1.929042e-12            0.5471857  1.770012e-06
+        interaction_significant fisher_z_rho_comparison   fisher_z_p
+rho...1                    TRUE               12.091409 1.172586e-33
+rho...2                    TRUE                4.342876 1.406293e-05
+rho...3                   FALSE                3.438004 5.860191e-04
+rho...4                    TRUE               -5.535723 3.099479e-08
+        panel             mark_category n_genes n_dots spearman_rho
+rho...1   70a       K27ac only (Active)    5354   9464   0.04423761
+rho...2   70b K27me3 + K27ac (Bivalent)     415    676   0.19067136
+rho...3   70c    K27me3 only (Fac. Het)    2133   3114   0.13869285
+rho...4   70d                   Neither    4579   6991   0.04126014
+          spearman_p n_both n_mc_only n_hmc_only n_neither
+rho...1 1.669025e-05   4110       527        717       575
+rho...2 5.908975e-07    261        63         91        62
+rho...3 7.604646e-15    981       682        470       940
+rho...4 5.591266e-04   2412       788       1379      2851
+# A tibble: 4 × 6
+  mark_category             rho_gap  lowest highest lowest_slope highest_slope
+  <chr>                       <dbl>   <dbl>   <dbl>        <dbl>         <dbl>
+1 K27ac only (Active)        0.224   0.216   0.242        -2.22        -1.86  
+2 K27me3 + K27ac (Bivalent)  0.325   0.271   0.359        -3.33        -2.09  
+3 K27me3 only (Fac. Het)     0.0926  0.0760  0.111        -0.316       -0.0277
+4 Neither                   -0.0867 -0.0992 -0.0781        0.410        0.615 
+Saved 12 historical scatter panels and paired omission checks in 65_methylation_panels/tables 
+Isolated run /home/ubuntu/miniconda3/envs/cleave/bin/Rscript 65_methylation_panels/section_65p17c_scatter_figures.R 
+WARNING: ignoring environment value of R_HOME
+  panel       mark_category n_genes spearman_rho_5mC spearman_p_5mC
+1   69a K27ac only (Active)    5929        0.1603671   1.884536e-35
+  spearman_rho_5hmC spearman_p_5hmC interaction_estimate interaction_p
+1       -0.06029524    3.384629e-06            -2.053435  7.275885e-38
+  interaction_significant fisher_z_rho_comparison   fisher_z_p
+1                    TRUE                12.09141 1.172586e-33
+null device 
+          1 
+Saved the complete three-page scatter collection to 65_methylation_panels/figures/gst_scatter.pdf 
+Isolated run /home/ubuntu/miniconda3/envs/cleave/bin/Rscript 65_methylation_panels/section_65p18_summary_figure.R 
+WARNING: ignoring environment value of R_HOME
+  mark     subset     n    mean_pp positive_pct
+1  5mC All tested 20969  0.8395349     58.26697
+2  5mC   q < 0.05 10775  1.7172494     69.72622
+3 5hmC All tested 20969 -0.9784730     27.48343
+4 5hmC   q < 0.05 11484 -1.6604143     17.09335
+     version                         label direction    x width     height
+1 historical    Gene body\nActive\nn=6,388      Gain -0.2  0.38 71.4151534
+2 historical Gene body\nRepressed\nn=3,244      Gain  0.8  0.38  2.9901356
+3 historical     Promoter\nActive\nn=5,471      Gain  1.8  0.38  8.6638640
+4 historical  Promoter\nRepressed\nn=2,661      Gain  2.8  0.38  0.3757986
+5 historical    Gene body\nActive\nn=6,388      Loss  0.2  0.38  5.3850971
+6 historical Gene body\nRepressed\nn=3,244      Loss  1.2  0.38 49.9691739
+7 historical     Promoter\nActive\nn=5,471      Loss  2.2  0.38  1.5353683
+8 historical  Promoter\nRepressed\nn=2,661      Loss  3.2  0.38 13.6790680
+    display
+1 71.415200
+2  2.990140
+3  8.663860
+4  0.375799
+5  5.385100
+6 49.969200
+7  1.535370
+8 13.679100
+Saved original comparison and sensitivity figures in 65_methylation_panels/figures 
+Isolated run /data2/codex/work/environments/mariner_env/lib/R/bin/Rscript 65_methylation_panels/section_65p19_denominator_checks.R 
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                            quantity     n
+1                   tested intervals 20991
+2         ambiguous interval records    42
+3                        called both  8383
+4       coordinated called intervals  6597
+5           called reverse intervals  1259
+6          assigned genes with state 16941
+7  jointly mapped with finite ratios 16909
+8       omitted by ratio eligibility    32
+9                   other chromosome     5
+10                 promoter mismatch     7
+11        recovered missing promoter    11
+12          changed own-state record    13
+# A tibble: 2 × 3
+  kind     min_gap max_gap
+  <chr>      <dbl>   <dbl>
+1 genotype   25.4     33.6
+2 null       -8.35    13.9
+      mark rho_pooled rho_mc_dots_only rho_hmc_dots_only opposite
+1   Active 0.04423761       0.16970003       -0.07236937     TRUE
+2 Bivalent 0.19067136       0.35554850        0.01687858    FALSE
+3   FacHet 0.13869285       0.18080104        0.07370409    FALSE
+4  Neither 0.04126014      -0.01301666        0.09308966     TRUE
+                 group      n down   up  below   pct_down pct_among_losses
+1                  all 202650 1200 7686 193764  0.5921540      100.0000000
+2                broad  17697  281  151  17265  1.5878397       23.4166667
+3     broad_unselected  17265    0    0  17265  0.0000000        0.0000000
+4         broad_called    432  281  151      0 65.0462963       23.4166667
+5   broad_excluding_up  17546  281    0  17265  1.6015046       23.4166667
+6            broad_bed  17696  281  151  17264  1.5879295       23.4166667
+7      distal_polycomb  11780  205  117  11458  1.7402377       17.0833333
+8             unmarked 145557  735 5181 139641  0.5049568       61.2500000
+9  unmarked_unselected 139641    0    0 139641  0.0000000        0.0000000
+10     active_enhancer   7795   18  893   6884  0.2309173        1.5000000
+11               wider    333    2    3    328  0.6006006        0.1666667
+   median_conc mean_log2_fold
+1     2.499461    0.047758575
+2     2.713178   -0.039427077
+3     2.700947   -0.032895940
+4     4.057771   -0.300445771
+5     2.708968   -0.049414209
+6     2.713190   -0.039428071
+7     2.685958   -0.038269177
+8     2.425612    0.046215241
+9     2.405228   -0.007392775
+10    2.811346    0.217856783
+11    3.128015   -0.006185228
+                                                  unit mark chromatin_state
+1 promoter, 1 kb upstream (state of promoter interval)  5mC Active_Promoter
+2 promoter, 1 kb upstream (state of promoter interval)  5mC        Unmarked
+3 promoter, 1 kb upstream (state of promoter interval) 5hmC Active_Promoter
+4 promoter, 1 kb upstream (state of promoter interval) 5hmC        Unmarked
+  n_tested_old n_sig_up_old n_sig_down_old mean_diff_pp_all_old
+1         5471          474             84            1.2174960
+2        12186          481            262            0.1702985
+3         5471           75             77           -0.2631799
+4        12186           56            144           -0.3550843
+  pct_sig_up_of_tested_old pct_sig_down_of_tested_old n_tested_bed n_sig_up_bed
+1                8.6638640                   1.535368         5470          474
+2                3.9471525                   2.150008        12187          481
+3                1.3708646                   1.407421         5470           75
+4                0.4595437                   1.181684        12187           56
+  n_sig_down_bed mean_diff_pp_all_bed pct_sig_up_of_tested_bed
+1             84            1.2180418                 8.665448
+2            262            0.1701394                 3.946829
+3             77           -0.2638629                 1.371115
+4            144           -0.3547702                 0.459506
+  pct_sig_down_of_tested_bed
+1                   1.535649
+2                   2.149832
+3                   1.407678
+4                   1.181587
+# A tibble: 29 × 7
+   version decile     n pct_down pct_up down_falls up_rises
+   <chr>    <int> <int>    <dbl>  <dbl> <lgl>      <lgl>   
+ 1 genomic      1 20265    0.158   4.89 NA         NA      
+ 2 genomic      2 20265    0.173   4.78 FALSE      FALSE   
+ 3 genomic      3 20265    0.173   5.76 FALSE      TRUE    
+ 4 genomic      4 20265    0.252   6.10 FALSE      TRUE    
+ 5 genomic      5 20265    0.242   5.00 TRUE       FALSE   
+ 6 genomic      6 20265    0.434   4.02 FALSE      FALSE   
+ 7 genomic      7 20265    0.533   2.61 FALSE      FALSE   
+ 8 genomic      8 20265    0.834   1.96 FALSE      FALSE   
+ 9 genomic      9 20265    1.23    1.47 FALSE      FALSE   
+10 genomic     10 20265    1.89    1.35 FALSE      FALSE   
+# ℹ 19 more rows
+, , class = MeCP2 Down
+
+     genomic
+input    1    2    3    4    5
+    1    0    6    0    0    0
+    2    0    0    0    0    0
+    3    0    0    0    0    0
+    4    0    0    0    0    1
+    5    0    0    0    0    0
+
+, , class = MeCP2 Up
+
+     genomic
+input    1    2    3    4    5
+    1    0  261    0    0    0
+    2    0    0    0    0    0
+    3    0    0    0    0    0
+    4    0    0    0    0   20
+    5    0    0    0    0    0
+
+, , class = Not Significant
+
+     genomic
+input    1    2    3    4    5
+    1    0 5280    0    0    0
+    2 5547    0    0    0    0
+    3    0    0    0    2    0
+    4    0    0    2    0  179
+    5    0    0    0  200    0
+
+                                                  unit    chromatin_state
+1                    gene body (lab sections 10/22/30)    Active_Promoter
+2                    gene body (lab sections 10/22/30) Repressed_Promoter
+3 promoter, 1 kb upstream (state of promoter interval)    Active_Promoter
+4 promoter, 1 kb upstream (state of promoter interval) Repressed_Promoter
+5                   TSS region (state of TSS interval)    Active_Promoter
+6                   TSS region (state of TSS interval) Repressed_Promoter
+  contrast n_tested n_called n_direction pct_called pct_tested mean_diff_pp_all
+1     gain     6388     4906        4562   92.98818 71.4151534        2.5409641
+2     loss     3244     1718        1621   94.35390 49.9691739       -1.2400423
+3     gain     5471      558         474   84.94624  8.6638640        1.2174960
+4     loss     2661      374         364   97.32620 13.6790680       -2.4805130
+5     gain     3107       12           9   75.00000  0.2896685        0.1417738
+6     loss     1480       47          47  100.00000  3.1756757       -1.9534959
+Saved unit, location, selection and tie diagnostics in 65_methylation_panels/tables 
+       
+        TRUE
+  FALSE   62
+  TRUE     9
+[1] file     page     original isolated agree   
+<0 rows> (or 0-length row.names)
+Verified 69 isolated products in 15 sections
+Sun Dec 27 18:05:53 UTC 2026

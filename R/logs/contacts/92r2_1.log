@@ -1,0 +1,134 @@
+Mon Dec 28 23:53:50 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 92_provenance/section_92r2_report_denominators.R
+8fc8b6768306d1be097cd69d788525e8073c292a932e000d85be53962e472a3f  92_provenance/section_92r2_report_denominators.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+            id                                         panel
+        <char>                                        <char>
+ 1: report_030             MeCP2GST_adult_filtered_final_Aug
+ 2: report_031                              MeCP2GST_P12_2v2
+ 3: report_032                              MeCP2GST_P13_5v5
+ 4: report_033                  MeCP2GST_ctrl_adult_vs_young
+ 5: report_034                   MeCP2GST_mut_adult_vs_young
+ 6: report_069                            RING1B_adult_4pair
+ 7: report_070                            RING1B_adult_3pair
+ 8: report_071                            H2AK119ub_adult_v2
+ 9: report_072                            H2AK119ub_adult_v3
+10: report_073                                 H3K27ac_adult
+11: report_074                                H3K27me3_adult
+12: report_075                           H3K4me3_adult_250bp
+13: report_095                      H2AK119ub_adult_original
+14: report_099                         RING1B_adult_3pair_ap
+15: report_100 MeCP2GST_adult_annotated_Feb_used_by_biomodal
+           id     groups  rows   sig    up  down awk_sig awk_up missing
+       <char>     <char> <int> <int> <int> <int>   <int>  <int>   <int>
+1: report_071 HEADERLESS 40659 11700 10068  1632   11700  10068       0
+   duplicate_keys mean_width up_over_rows down_over_rows down_over_sig
+            <int>      <num>        <num>          <num>         <num>
+1:              0        401    0.2476205     0.04013871     0.1394872
+   down_excluding_chrM
+                 <int>
+1:                1632
+                                                             sha256
+                                                             <char>
+1: a58963f354bed9240888bd8176209c7cf52a639e9396f6ac461793aa4c491e0b
+2026-12-28 23:53:51 10 of 108 reports
+2026-12-28 23:53:53 20 of 108 reports
+2026-12-28 23:53:59 30 of 108 reports
+2026-12-28 23:54:04 40 of 108 reports
+2026-12-28 23:54:08 50 of 108 reports
+2026-12-28 23:54:09 60 of 108 reports
+2026-12-28 23:54:10 70 of 108 reports
+2026-12-28 23:54:10 80 of 108 reports
+2026-12-28 23:54:11 90 of 108 reports
+2026-12-28 23:54:14 100 of 108 reports
+                                            panel   rows   sig    up  down
+                                           <char>  <int> <int> <int> <int>
+ 1:             MeCP2GST_adult_filtered_final_Aug  36804  8248  6483  1765
+ 2:                              MeCP2GST_P12_2v2 164974     0     0     0
+ 3:                              MeCP2GST_P13_5v5  93156     0     0     0
+ 4:                  MeCP2GST_ctrl_adult_vs_young 397170 13752  2822 10930
+ 5:                   MeCP2GST_mut_adult_vs_young 395715 33763 10646 23117
+ 6:                            RING1B_adult_4pair  17528   154   112    42
+ 7:                            RING1B_adult_3pair  17175  1850   789  1061
+ 8:                            H2AK119ub_adult_v2  40659 11700 10068  1632
+ 9:                            H2AK119ub_adult_v3  33093  7414  6164  1250
+10:                                 H3K27ac_adult  25257  8736  3328  5408
+11:                                H3K27me3_adult  17609  2936  1373  1563
+12:                           H3K4me3_adult_250bp  12223   582   509    73
+13:                      H2AK119ub_adult_original  37228  7203  6726   477
+14:                         RING1B_adult_3pair_ap  17175  1850   789  1061
+15: MeCP2GST_adult_annotated_Feb_used_by_biomodal 202650  8886  7686  1200
+                   groups
+                   <char>
+ 1:    Conc_mut|Conc_ctrl
+ 2:    Conc_mut|Conc_ctrl
+ 3:    Conc_mut|Conc_ctrl
+ 4: Conc_young|Conc_adult
+ 5: Conc_young|Conc_adult
+ 6:    Conc_mut|Conc_ctrl
+ 7:    Conc_mut|Conc_ctrl
+ 8:            HEADERLESS
+ 9:            HEADERLESS
+10:            HEADERLESS
+11:            HEADERLESS
+12:            HEADERLESS
+13:            HEADERLESS
+14:    Conc_mut|Conc_ctrl
+15:    Conc_mut|Conc_ctrl
+Key: <id>
+Empty data.table (0 rows and 19 cols): id,path,family,panel,groups,rows...
+Key: <assay>
+          assay  down invariant    up loss_over_all loss_over_significant
+         <char> <int>     <int> <int>         <num>                 <num>
+1:       K119ub  5086     19558 16710     0.1229869             0.2333456
+2:        K27ac  6706     13865  5076     0.2614731             0.5691733
+3:       K27me3  4810     11217  2293     0.2625546             0.6771787
+4:  P12_H3K27ac  5013     22566  1703     0.1711973             0.7464264
+5: P12_H3K27me3  7144     15537  3192     0.2761180             0.6911765
+Saved 108 reports and 15 peak lists in 92_provenance/tables/read_scope 
+	Command being timed: "Rscript 92_provenance/section_92r2_report_denominators.R"
+	User time (seconds): 22.56
+	System time (seconds): 0.68
+	Percent of CPU this job got: 88%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:26.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 213760
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2633
+	Minor (reclaiming a frame) page faults: 76022
+	Voluntary context switches: 3957
+	Involuntary context switches: 61
+	Swaps: 0
+	File system inputs: 825336
+	File system outputs: 206728
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:54:17 UTC 2026

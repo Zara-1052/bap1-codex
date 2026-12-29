@@ -1,0 +1,94 @@
+Sun Dec 27 11:42:48 UTC 2026
+Rscript 73_prefix_comparisons/section_73f_quality_by_region.R
+249815bbfe4262b74c11ef5e8a61bad2db858fe011c62f6e20ff6e5967d5726e  73_prefix_comparisons/section_73f_quality_by_region.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       first_after_Q
+first    FALSE   TRUE
+  FALSE 147089  16334
+  TRUE  183577 700384
+      chr      pos strand y offset   read phred selected first first_q
+1847    2 98667148      0 1     25  11770    14    FALSE  TRUE   FALSE
+2510    2 98667148      0 1     25  15789    32     TRUE FALSE    TRUE
+19644   2 98667148      0 1     25 121126    32     TRUE FALSE   FALSE
+37035   2 98667148      0 1     25 222715    14    FALSE FALSE   FALSE
+37238   2 98667148      0 0     25 223972    14    FALSE FALSE   FALSE
+61543   2 98667148      0 1     25 366382    36     TRUE FALSE   FALSE
+  dedup   n_all  C_all  n_Q20  C_Q20   p_C_all   p_C_Q20  retain_C  retain_T
+1  none 1047384 443935 825636 250712 0.4238512 0.3036592 0.5647493 0.9527301
+2 first  883961 370420 716718 224109 0.4190456 0.3126878 0.6050132 0.9592399
+   shift_pp
+1 -12.01920
+2 -10.63578
+SRR13665299 tkOx 1047384 strict R1 events
+SRR13665300 tkBs 771924 strict R1 events
+SRR13665291 wtOx 898975 strict R1 events
+SRR13665297 wtBs 973227 strict R1 events
+SRR13665292 wt2Ox 1029943 strict R1 events
+SRR13665298 wt2Bs 1078642 strict R1 events
+          run label     group window dedup   n_all  C_all   n_Q20  C_Q20
+1 SRR13665299  tkOx autosomes    all  none 1047384 443935  825636 250712
+2 SRR13665300  tkBs autosomes    all  none  771924 600162  506582 342820
+3 SRR13665291  wtOx autosomes    all  none  898975 432856  866268 415915
+4 SRR13665297  wtBs autosomes    all  none  973227 698772  937246 670898
+5 SRR13665292 wt2Ox autosomes    all  none 1029943 547086 1024851 543897
+6 SRR13665298 wt2Bs autosomes    all  none 1078642 769086 1068734 761466
+    p_C_all   p_C_Q20  retain_C  retain_T     shift_pp
+1 0.4238512 0.3036592 0.5647493 0.9527301 -12.01919935
+2 0.7774885 0.6767315 0.5712124 0.9534239 -10.07569510
+3 0.4814995 0.4801228 0.9608623 0.9661760  -0.13767060
+4 0.7179949 0.7158185 0.9601100 0.9704615  -0.21764044
+5 0.5311809 0.5307084 0.9941709 0.9960589  -0.04724854
+6 0.7130132 0.7124935 0.9900921 0.9926088  -0.05197412
+           run label   group window dedup n_all C_all n_Q20 C_Q20   p_C_all
+1  SRR13665299  tkOx pc_late   core first 11030  3407  9366  2050 0.3088849
+2  SRR13665299  tkOx pc_late  flank first 56966 23610 46274 14256 0.4144577
+3  SRR13665300  tkBs pc_late   core first  9742  5545  7204  3216 0.5691850
+4  SRR13665300  tkBs pc_late  flank first 49055 37408 33070 21911 0.7625726
+5  SRR13665291  wtOx pc_late   core first 10725  2136 10394  2066 0.1991608
+6  SRR13665291  wtOx pc_late  flank first 57096 22019 55087 21171 0.3856487
+7  SRR13665297  wtBs pc_late   core first 12076  4852 11704  4661 0.4017887
+8  SRR13665297  wtBs pc_late  flank first 63891 43564 61535 41798 0.6818488
+9  SRR13665292 wt2Ox pc_late   core first 13628  3945 13561  3919 0.2894775
+10 SRR13665292 wt2Ox pc_late  flank first 67469 31141 67182 30981 0.4615601
+11 SRR13665298 wt2Bs pc_late   core first 14623  6771 14497  6709 0.4630377
+12 SRR13665298 wt2Bs pc_late  flank first 74175 51606 73502 51089 0.6957331
+     p_C_Q20  retain_C  retain_T     shift_pp
+1  0.2188768 0.6017024 0.9597271  -9.00080711
+2  0.3080780 0.6038119 0.9598873 -10.63797764
+3  0.4464187 0.5799820 0.9502025 -12.27663160
+4  0.6625643 0.5857303 0.9581008 -10.00083649
+5  0.1987685 0.9672285 0.9696123  -0.03923189
+6  0.3843193 0.9614878 0.9669014  -0.13293826
+7  0.3982399 0.9606348 0.9749446  -0.35487538
+8  0.6792557 0.9594619 0.9709746  -0.25930656
+9  0.2889905 0.9934094 0.9957658  -0.04870588
+10 0.4611503 0.9948621 0.9965041  -0.04098158
+11 0.4627854 0.9908433 0.9918492  -0.02522765
+12 0.6950695 0.9899818 0.9930879  -0.06635418
+156 regional and autosomal comparisons saved in 73_prefix_comparisons/tables 
+	Command being timed: "Rscript 73_prefix_comparisons/section_73f_quality_by_region.R"
+	User time (seconds): 22.58
+	System time (seconds): 0.55
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 607588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 234519
+	Voluntary context switches: 40
+	Involuntary context switches: 49
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 35752
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:43:11 UTC 2026

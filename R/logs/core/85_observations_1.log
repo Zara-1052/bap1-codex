@@ -1,0 +1,78 @@
+Sun Dec 27 15:38:03 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_85_observations.py
+5cb1b737dbb9790d6b02ab91de3177a773ba1dfa57d5d3cafb3e81b5b9bf1b63  verification/external/replay_85_observations.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+{'numpy': '2.3.5', 'pandas': '2.3.3', 'scipy': '1.18.1', 'h5py': '3.15.1', 'pyarrow': '20.0.0', 'pyBigWig': '0.3.30', 'scikit-learn': '1.10.0', 'pysam': '0.24.1', 'bioframe': '0.8.0'}
+research /data2/codex/research work /data2/codex/work output verification/external/iterations/85/regional
+direct CAC [{'field': 'emseq CAC directly from tracks', 'n': 95, 'missing': np.int64(0), 'max_abs_difference': np.float64(3.590641262096739e-08), 'threshold': 1e-05}, {'field': 'wgbs CAC directly from tracks', 'n': 95, 'missing': np.int64(50), 'max_abs_difference': np.float64(3.552713678800501e-15), 'threshold': 1e-05}, {'field': 'deep CAC directly from tracks', 'n': 95, 'missing': np.int64(0), 'max_abs_difference': np.float64(8.881784197001252e-16), 'threshold': 1e-05}]
+chr1 bins 7498 sample means 359904 peak error 2.2557316015081597e-09
+chr2 bins 6290 sample means 301920 peak error 1.9811636775557417e-09
+chr3 bins 5576 sample means 267648 peak error 1.4046861451788573e-09
+chr4 bins 5775 sample means 277200 peak error 2.6275017717125593e-09
+chr5 bins 5748 sample means 275904 peak error 1.440341179659299e-09
+chr6 bins 5468 sample means 262464 peak error 1.5153887034102809e-09
+chr7 bins 5038 sample means 241824 peak error 1.8323333961234312e-09
+chr8 bins 4415 sample means 211920 peak error 1.3067591453364003e-09
+chr9 bins 4369 sample means 209712 peak error 1.1661995813483372e-09
+chr10 bins 4543 sample means 218064 peak error 2.090985162794823e-09
+chr11 bins 4449 sample means 213552 peak error 1.382360892421275e-09
+chr12 bins 4239 sample means 203472 peak error 1.2927330317324959e-09
+chr13 bins 4470 sample means 214560 peak error 1.1748966244340409e-09
+chr14 bins 4232 sample means 203136 peak error 1.4916707868906087e-09
+chr15 bins 3516 sample means 168768 peak error 8.87666828930378e-10
+chr16 bins 3510 sample means 168480 peak error 1.8187904515798436e-09
+chr17 bins 3456 sample means 165888 peak error 1.5949837006701273e-09
+chr18 bins 3112 sample means 149376 peak error 1.1499565744088613e-09
+chr19 bins 2093 sample means 100464 peak error 5.576055173150962e-10
+pilot_omission.parquet (87797, 6)
+cac_recount.tsv (95, 11)
+external_checks.tsv (49, 5)
+source_files.tsv (71, 4)
+1 Mb ΔT lowest/highest -0.3849761442954759 0.6249372010894311
+tree groups reaggregated 62
+linear groups reaggregated 3018
+disjoint groups reaggregated 156
+correlations (322, 6)
+portable_checks (139, 5)
+populations (425391, 3)
+response_rank (189, 16)
+response_rank_chrom (3591, 10)
+signs (40, 15)
+                         n  smallest  largest       l       h      y1      y2
+exposure   response                                                          
+P13_change F_T       85645       856     4298 -0.5137  0.5309 -0.4801  0.3177
+           F_share   85645       856     4298 -4.8097  1.2063 -3.8027  1.0311
+emseq_CAC  F_T       85645       856     4283 -1.4981  4.3657 -1.4118  4.0563
+           F_share   85645       856     4283 -2.3788 -0.1986 -2.0328 -0.1862
+figure (88, 16)
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_85_observations.py", line 85, in <module>
+    assert file_sha(old)+'  code/plot.py' in (study_review/f'logs/plot_{log}.log').read_text()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Command exited with non-zero status 1
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_85_observations.py"
+	User time (seconds): 89.67
+	System time (seconds): 19.05
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:50.50
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3291048
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3828644
+	Voluntary context switches: 4180
+	Involuntary context switches: 357
+	Swaps: 0
+	File system inputs: 375400
+	File system outputs: 71648
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+Sun Dec 27 15:39:53 UTC 2026
+exit 1

@@ -1,0 +1,94 @@
+Sun Dec 27 17:17:41 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 31_panels/section_31a2_homer_models.R
+fde1b8bf700a1fa58f17351e91f01299a681a0b85716de6c259eb6dd03c2de79  31_panels/section_31a2_homer_models.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        (Intercept) genotypemut
+ctrl_M1           1           0
+ctrl_M2           1           0
+ctrl_M3           1           0
+mut_M1            1           1
+mut_M2            1           1
+mut_M3            1           1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+              id  chrom    start      end    gene ctrl_M1 ctrl_M2 ctrl_M3
+          <char> <char>    <int>    <int>  <char>   <num>   <num>   <num>
+1: chr4-64550000   chr4 64550000 64575000 Gm11217  -1.037  -1.035  -1.037
+   mut_M1 mut_M2 mut_M3 autosome
+    <num>  <num>  <num>   <lgcl>
+1: -0.861 -0.943 -0.847     TRUE
+   autosome  bins
+     <lgcl> <int>
+1:     TRUE 95425
+2:    FALSE  6260
+First P13 PC1 change 0.1526667 raw P 0.002483598 adjusted P 0.01295232 
+        significant
+autosome FALSE  TRUE
+   FALSE  3256  3004
+   TRUE  61945 33480
+Warning messages:
+1: Zero sample variances detected, have been offset away from zero 
+2: Zero sample variances detected, have been offset away from zero 
+3: Zero sample variances detected, have been offset away from zero 
+4: Zero sample variances detected, have been offset away from zero 
+   edition    age  assay   rows exact_ties called rounding_switches
+    <char> <char> <char>  <int>      <int>  <int>             <int>
+1:   paper    P13    PC1 101685        137  36484                 0
+2:   paper  adult    PC1 104071        165  49839                 0
+3: mariner  adult    PC1 104071        165  49839                 0
+4:   paper  adult     IR   5105         29   1176                 0
+5: mariner  adult     IR   4366         27    943                 0
+6: mariner    P13    PC1 101684        121  42211                 0
+7:   paper    P13     IR   5171         23      0                 0
+8: mariner    P13     IR   5074         23      0                 0
+Saved the complete fits and their separate variance estimates in 31_panels/tables/homer 
+	Command being timed: "Rscript 31_panels/section_31a2_homer_models.R"
+	User time (seconds): 10.24
+	System time (seconds): 0.20
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.44
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 245780
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 69396
+	Voluntary context switches: 27
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 71376
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:17:52 UTC 2026

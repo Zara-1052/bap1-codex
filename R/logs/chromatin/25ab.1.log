@@ -1,0 +1,47 @@
+Sun Dec 27 09:08:33 UTC 2026
+Rscript 25_ring1b/section_25ab_window_counts.R
+       id   prep   pair    depth
+   <char>  <int> <char>    <int>
+1:  ctrl1 260810     p1 11148149
+2:   mut1 260810     p1  4772270
+3:  ctrl2 260810     p2  6318009
+4:   mut2 260810     p2  3930232
+5:  ctrl3 260810     p3  4141128
+6:   mut3 260810     p3  4243275
+7:  ctrl4 260430     p4  2737662
+8:   mut4 260430     p4  2612373
+    chrom   start ctrl1  mut1 ctrl2  mut2 ctrl3  mut3 ctrl4  mut4
+   <char>   <int> <int> <int> <int> <int> <int> <int> <int> <int>
+1:   chr1 3400000     5     5     4     3     1     5     1     1
+2:   chr1 3515000     3     1     2     3     1     1     1     0
+3:   chr1 4331500     3     0     0     0     0     1     0     0
+4:   chr1 5017500    22     8     8     2     6     3     6     0
+   eligible above_threshold     N
+     <lgcl>          <lgcl> <int>
+1:     TRUE            TRUE 21670
+2:     TRUE           FALSE 79565
+3:    FALSE           FALSE 30315
+    chrom     start         d  pool   elig   flag
+   <char>     <int>     <num> <num> <lgcl> <lgcl>
+1:  chr16   6300000 0.4999821    27   TRUE  FALSE
+2:   chr1 161496000 0.5000397    16   TRUE   TRUE
+3:   chr5  25092500 0.5000397    16   TRUE   TRUE
+4:   chr5  64292500 0.5000397    16   TRUE   TRUE
+     p3p4      p1p2 
+0.1697795 0.4027068 
+               orig_p1p2p3               deleted_p3p4 
+                     21670                      13221 
+            undeleted_p1p2     deleted_both_pairs_pos 
+                     17703                       9892 
+  deleted_p3p4_rankmatched undeleted_p1p2_rankmatched 
+                     21672                      21670 
+              none_k4_only 
+                    131550 
+           d_p1       d_p2       d_p3       d_p4
+d_p1 1.00000000 0.11301865 0.04090286 0.03610393
+d_p2 0.11301865 1.00000000 0.05841409 0.04191220
+d_p3 0.04090286 0.05841409 1.00000000 0.04757697
+d_p4 0.03610393 0.04191220 0.04757697 1.00000000
+Saved counts and RING1B decision sets in 25_ring1b/tables/windows 
+Sun Dec 27 09:08:43 UTC 2026
+status=0

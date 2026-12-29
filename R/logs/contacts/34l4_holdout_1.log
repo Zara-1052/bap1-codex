@@ -1,0 +1,92 @@
+Sun Dec 27 09:18:07 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34l4_trans_prediction.R
+8093b7f8c1e28cf8f108757620b38ca0ecacbdcf33dd729130216bcd03682b01  34_regional/section_34l4_trans_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+19470 eligible 100 kb bins
+        model1     model2     n     delta_q2          p025        p975
+        <char>     <char> <int>        <num>         <num>       <num>
+1: early_trans       both 19470 0.0905702116  0.0780762792 0.102918939
+2: adult_trans       both 19470 0.0857898137  0.0761609112 0.097103958
+3:  early_base early_plus 19470 0.0077645041  0.0032891299 0.011955709
+4:        full     full_E 19470 0.0019935078  0.0001376849 0.003638889
+5:        full     full_A 19470 0.0151003804  0.0111649456 0.019223198
+6:        full  full_both 19470 0.0157075319  0.0111323376 0.020320851
+7:      full_E  full_both 19470 0.0137140241  0.0101265796 0.017322121
+8:      full_A  full_both 19470 0.0006071515 -0.0004264389 0.001492634
+   chrom_better chrom_total  outcome
+          <int>       <int>   <char>
+1:           19          19 fraction
+2:           19          19 fraction
+3:           12          19 fraction
+4:           14          19 fraction
+5:           19          19 fraction
+6:           19          19 fraction
+7:           19          19 fraction
+8:           12          19 fraction
+                        method model1    model2     n    delta_q2        p025
+                        <char> <char>    <char> <int>       <num>       <num>
+1:             balanced_AoverB   full full_both 19470 0.015707532 0.011132338
+2: balanced_activeoverdepleted   full full_both 19470 0.028611062 0.023572691
+3:           balanced_early_ac   full full_both 19470 0.027725212 0.022880867
+4:         balanced_coding_tss   full full_both 19470 0.005210640 0.002830459
+5:                raw_early_ac   full full_both 19470 0.028437640 0.023463842
+6:              raw_coding_tss   full full_both 19470 0.004803221 0.002546571
+7:                  raw_AoverB   full full_both 19470 0.016090706 0.011475079
+8:      raw_activeoverdepleted   full full_both 19470 0.029426289 0.024315908
+          p975 chrom_better chrom_total  outcome
+         <num>        <int>       <int>   <char>
+1: 0.020320851           19          19 fraction
+2: 0.033406797           19          19 fraction
+3: 0.032538160           19          19 fraction
+4: 0.007386520           17          19 fraction
+5: 0.033289240           19          19 fraction
+6: 0.006893209           17          19 fraction
+7: 0.020776367           19          19 fraction
+8: 0.034270376           19          19 fraction
+Saved all trans model scores, gains and errors by chromosome in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34l4_trans_prediction.R"
+	User time (seconds): 8.38
+	System time (seconds): 0.51
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.77
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 437632
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 299979
+	Voluntary context switches: 1905
+	Involuntary context switches: 55
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:18:15 UTC 2026

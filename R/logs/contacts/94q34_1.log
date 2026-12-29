@@ -1,0 +1,117 @@
+Tue Dec 29 01:40:59 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 94_claims/section_94q34_label_evidence.R
+757d88a94bba5dcd55f60046e62966e1c543df26f26d197d018ba07afb19af8a  94_claims/section_94q34_label_evidence.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 6
+  rechecked measurements consistent imprecise sparse discordant
+  <lgl>            <int>      <int>     <int>  <int>      <int>
+1 FALSE               18         14         0      4          0
+2 TRUE                50         47         3      0          0
+          assay stage        library   label n_mice                     call
+1   nuclear_RNA adult RNAseqLateMut1  mutant      1 consistent_low_precision
+2   nuclear_RNA adult RNAseqLateMut2  mutant      1 consistent_low_precision
+3   nuclear_RNA adult RNAseqLateMut7  mutant      1 consistent_low_precision
+4 pilot_WGBS_CG adult      ctrl_3139 control      1                   sparse
+5 pilot_WGBS_CG adult      ctrl_3200 control      1                   sparse
+6 pilot_WGBS_CG adult       mut_3201  mutant      1                   sparse
+7 pilot_WGBS_CG adult       mut_3391  mutant      1                   sparse
+  rechecked
+1      TRUE
+2      TRUE
+3      TRUE
+4     FALSE
+5     FALSE
+6     FALSE
+7     FALSE
+                      library      mark   stage label
+1                   ATAC_mut1      ATAC   adult   mut
+2          H2AK119ubLateCtrl3 H2AK119ub   adult  ctrl
+3           H2AK119ubLateMut2 H2AK119ub   adult   mut
+4 H3K27ac_260812_i18_Bap1_mut   H3K27ac unknown   mut
+                                       earlier
+1                        MISMATCH_corroborated
+2                        MISMATCH_corroborated
+3                                   consistent
+4 MISMATCH_bap1_cross_cohort_cre_uninformative
+                              recorded changed
+1                MISMATCH_corroborated   FALSE
+2 recorded_cre_positive_intact_control    TRUE
+3                    unresolved_sparse    TRUE
+4         intact_signal_tissue_unknown    TRUE
+                                        earlier
+1  MISMATCH_bap1_cross_cohort_cre_uninformative
+2                         MISMATCH_corroborated
+3                         MISMATCH_corroborated
+4    bap1_disagrees_cre_agrees_or_uninformative
+5                                    consistent
+6                                    consistent
+7                       consistent_cross_cohort
+8     cre_marker_opposite_label_bap1_unresolved
+9                          no_same_mark_control
+10                                 reference_wt
+11                      unresolved_cross_cohort
+12                            unresolved_sparse
+                                     recorded   n
+1                intact_signal_tissue_unknown   1
+2                       MISMATCH_corroborated   1
+3        recorded_cre_positive_intact_control   1
+4  bap1_disagrees_cre_agrees_or_uninformative   4
+5                                  consistent 153
+6                           unresolved_sparse   1
+7                     consistent_cross_cohort   1
+8   cre_marker_opposite_label_bap1_unresolved   3
+9                        no_same_mark_control   2
+10                               reference_wt   8
+11                    unresolved_cross_cohort   1
+12                          unresolved_sparse  72
+Error: sum(linked$genetic_match) == 1L is not TRUE
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 94_claims/section_94q34_label_evidence.R"
+	User time (seconds): 0.70
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.78
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 109128
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33284
+	Voluntary context switches: 33
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Tue Dec 29 01:41:00 UTC 2026

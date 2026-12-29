@@ -1,0 +1,79 @@
+Sun Dec 27 15:43:13 UTC 2026
+ Rscript 29_takei/section_29t14b_spatial_quarters.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+   landmark  chrom    center     bin_id Granule_H3K27me2 relative_new
+     <char> <char>     <int>     <char>            <num>       <lgcl>
+1:   ub_127   chr1 176929964  chr1-g884         0.685640        FALSE
+2:   ub_476   chr1 146496837  chr1-g732         0.367640        FALSE
+3:   ub_539   chr6  58964726  chr6-g294         0.645055        FALSE
+4:  ub_1132   chr1 109984426  chr1-g549         0.227815        FALSE
+5:    ub_26  chr13  83717553 chr13-g418         0.123280        FALSE
+  subset     endpoint events_case n_case events_other n_other  case_rate
+1 single relative_new           8    619            8     619 0.01292407
+  other_rate diff     diff_lo     diff_hi rr    rr_lo    rr_hi nchrom
+1 0.01292407    0 -0.01106468 0.008202766  1 0.443436 2.213592     19
+  eligible_boot nonzero_boot fraction_events_captured n_case_chr n_other_chr
+1         10000        10000                      0.5          8           7
+Median intensity cutoffs 0.3972625 0.6278388 for 2476 distinct regions
+   profile population       rule selected n_upper n_lower ess_upper ess_lower
+    <char>     <char>     <char>    <int>   <int>   <int>     <num>     <num>
+1:  median     single unweighted     1238     619     619  619.0000  619.0000
+2:  median     single      local     1238     619     619  212.3150  213.6524
+3:  median        all unweighted     2180    1105    1075 1105.0000 1075.0000
+4:  median        all      local     2180    1105    1075  376.2623  392.4217
+          me3_d
+          <num>
+1: -0.194818120
+2: -0.007200163
+3: -0.225327843
+4: -0.015596814
+    profile population         predictor    rule
+     <char>     <char>            <char>  <char>
+ 1:  median     single  Granule_H3K27me2 spatial
+ 2:  median     single  Granule_H3K27me3 spatial
+ 3:  median     single specific_H3K27me2 spatial
+ 4:  median     single  Granule_H4K20me3 spatial
+ 5:  median     single   Granule_H3K9me3 spatial
+ 6:  median        all  Granule_H3K27me2 spatial
+ 7:  median        all  Granule_H3K27me3 spatial
+ 8:  median        all specific_H3K27me2 spatial
+ 9:  median        all  Granule_H4K20me3 spatial
+10:  median        all   Granule_H3K9me3 spatial
+                                                                        reason
+                                                                        <char>
+ 1: Perfect separation or prediction detected, parameter may not be identified
+ 2: Perfect separation or prediction detected, parameter may not be identified
+ 3: Perfect separation or prediction detected, parameter may not be identified
+ 4: Perfect separation or prediction detected, parameter may not be identified
+ 5: Perfect separation or prediction detected, parameter may not be identified
+ 6: Perfect separation or prediction detected, parameter may not be identified
+ 7: Perfect separation or prediction detected, parameter may not be identified
+ 8: Perfect separation or prediction detected, parameter may not be identified
+ 9: Perfect separation or prediction detected, parameter may not be identified
+10: Perfect separation or prediction detected, parameter may not be identified
+Saved median 32 supported adjustments and 10 failures in 29_takei/tables/transfer 
+    profile population       rule selected n_upper n_lower ess_upper ess_lower
+     <char>     <char>     <char>    <int>   <int>   <int>     <num>     <num>
+1: fraction     single unweighted     1238     619     619  619.0000  619.0000
+2: fraction     single      local     1238     619     619  365.0755  379.4271
+3: fraction     single    spatial     1238     619     619  139.6016  122.2331
+4: fraction        all unweighted     2203    1000    1203 1000.0000 1203.0000
+5: fraction        all      local     2203    1000    1203  616.8855  698.0405
+6: fraction        all    spatial     2203    1000    1203  231.3561  209.0311
+          me3_d
+          <num>
+1:  0.009133953
+2: -0.003386747
+3: -0.037482338
+4:  0.007990142
+5: -0.006293424
+6: -0.030042663
+    profile population        predictor    rule                        reason
+     <char>     <char>           <char>  <char>                        <char>
+1: fraction     single Granule_H3K27me3 spatial logistic fit did not converge
+2: fraction     single  Granule_H3K9me3 spatial logistic fit did not converge
+3: fraction        all Granule_H3K27me3 spatial logistic fit did not converge
+4: fraction        all  Granule_H3K9me3 spatial logistic fit did not converge
+Saved fraction 38 supported adjustments and 4 failures in 29_takei/tables/transfer 
+There were 41 warnings (use warnings() to see them)
+Sun Dec 27 15:43:26 UTC 2026

@@ -1,0 +1,70 @@
+Sun Dec 27 12:41:57 UTC 2026
+Rscript 29_gene_links/section_29g01_gene_and_summit.R
+          te_sample workbook_sample genotype     role age_days    sex
+             <char>          <char>   <char>   <char>    <int> <char>
+ 1: RNAseqLateCtrl1           ctrl2     ctrl baseline      122   male
+ 2: RNAseqLateCtrl2           ctrl3     ctrl baseline       82   male
+ 3: RNAseqLateCtrl3           ctrl4     ctrl     test       82   male
+ 4: RNAseqLateCtrl4           ctrl5     ctrl baseline      126 female
+ 5: RNAseqLateCtrl5           ctrl6     ctrl     test      113 female
+ 6: RNAseqLateCtrl6           ctrl9     ctrl     test       50   male
+ 7: RNAseqLateCtrl7          ctrl10     ctrl     test       50   male
+ 8:  RNAseqLateMut1            mut2      mut   unused      122   male
+ 9:  RNAseqLateMut2            mut3      mut   unused       82   male
+10:  RNAseqLateMut3            mut4      mut     test       82   male
+11:  RNAseqLateMut4            mut5      mut   unused      126 female
+12:  RNAseqLateMut5            mut6      mut     test      113 female
+13:  RNAseqLateMut6            mut9      mut     test       50   male
+14:  RNAseqLateMut7           mut10      mut     test       50   male
+   workbook   exon multiple_workbook genes
+     <lgcl> <lgcl>            <lgcl> <int>
+1:     TRUE   TRUE             FALSE 12245
+2:    FALSE   TRUE             FALSE  6418
+3:    FALSE  FALSE             FALSE   306
+4:     TRUE  FALSE             FALSE    27
+                     reason     N
+                     <char> <int>
+1:                  outside  1792
+2: mask or ambiguous symbol   519
+3:                 assigned  2335
+4:           multiple genes   106
+   landmark   name            ensembl       pos strict_inside same_peak number
+     <char> <char>             <char>     <num>        <lgcl>    <lgcl>  <int>
+1:    ub_75 Col9a1 ENSMUSG00000026147 0.5920346          TRUE      TRUE      6
+2:    ub_99   Aim2 ENSMUSG00000037860 0.1609993         FALSE      TRUE      3
+3:   ub_117 Col9a1 ENSMUSG00000026147 0.7136064          TRUE      TRUE      6
+     wb_base  wb_test_d       te_d
+       <num>      <num>      <num>
+1:  18.41753 -1.0742527 -1.9274034
+2: 100.37211  0.3720389 -0.2223617
+3:  18.41753 -1.0742527 -1.9274034
+training 1946 linked sites in 1105 genes
+   definition     n
+       <char> <int>
+1:        all  1036
+2:     active   880
+3:     inside   569
+4:        one   564
+5:   isolated   736
+6:      early   880
+holdout 389 linked sites in 236 genes
+   definition     n
+       <char> <int>
+1:        all   220
+2:     active   188
+3:     inside   125
+4:        one   125
+5:   isolated   167
+6:      early   188
+all 2335 linked sites in 1341 genes
+   definition     n
+       <char> <int>
+1:        all  1256
+2:     active  1068
+3:     inside   694
+4:        one   689
+5:   isolated   903
+6:      early  1068
+Saved single-gene links and RNA assignments in 29_gene_links/tables 
+Sun Dec 27 12:42:05 UTC 2026
+status=0

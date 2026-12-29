@@ -1,0 +1,68 @@
+Sat Dec 26 10:52:55 UTC 2026
+Rscript 15_cell_identity/section_15h_eomes_reads.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+annotation 99 rows
+  version kind chrom     start       end strand    gene  tid ttype
+1     M10 gene  chr9 118478211 118486132      +   Eomes <NA>  <NA>
+2     M25 gene  chr9 118478211 118486132      +   Eomes <NA>  <NA>
+3     M25 gene  chr9 118485558 118489099      - Gm33460 <NA>  <NA>
+# A tibble: 3 × 3
+  tid                   coding_bp has_start_stop
+  <chr>                     <int> <lgl>         
+1 ENSMUST00000035020.14      2121 TRUE          
+2 ENSMUST00000111763.7       2064 TRUE          
+3 ENSMUST00000150633.1       1185 FALSE         
+# A tibble: 6 × 4
+  intron_start intron_end transcripts                               all_complete
+         <int>      <int> <chr>                                     <lgl>       
+1    118479546  118480466 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+2    118480621  118481264 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+3    118481386  118481988 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+4    118482147  118482232 ENSMUST00000035020.14,ENSMUST00000111763… FALSE       
+5    118482294  118484273 ENSMUST00000035020.14                     TRUE        
+6    118482294  118484330 ENSMUST00000111763.7                      TRUE        
+isoform_estimates 72 rows
+adult_features 14 rows
+adult_junctions 95 rows
+   stage               feature        ctrl        mut       delta        lo
+1  adult   Salmon_TPM_complete   74.570370  32.652008 -1.19640602 -1.635398
+2  adult Salmon_TPM_incomplete   35.834117   8.266651 -2.12373970 -3.920387
+3    p12   Salmon_TPM_complete   41.739534  17.800621 -1.13135022 -1.698727
+4    p12 Salmon_TPM_incomplete    9.477496   0.925508 -3.09919558 -4.729890
+5  adult                 sense 1276.000000 651.000000 -1.35375927 -1.790171
+6  adult             antisense   26.000000  27.000000 -0.05981414 -1.858327
+7  adult               spliced  392.000000 158.000000 -1.62961154 -2.089586
+8  adult                   CDS  745.000000 363.000000 -1.40944544 -1.887949
+9  adult            stop_codon   40.000000  19.000000 -1.42338912 -2.235477
+10 adult         last_junction   39.000000  17.000000 -1.40905969 -3.079749
+11 adult before_incomplete_TSS   44.000000  24.000000 -1.27842894 -2.495442
+12 adult      opposite_Gm33460  160.000000 100.000000 -0.91063234 -1.541560
+13 adult     outside_antisense 1157.000000 581.000000 -1.39841701 -1.844351
+14 adult terminal_overlap_only  119.000000  70.000000 -0.94575910 -1.808438
+15 adult                    J1  109.000000  47.000000 -1.52910800 -2.405787
+16 adult                    J2   55.000000  28.000000 -1.12502322 -2.531596
+17 adult                    J3  107.000000  38.000000 -2.13732752 -2.846560
+18 adult                    J4  197.000000  84.000000 -1.75765779 -2.368361
+19 adult                    J5   28.000000  15.000000 -0.94688858 -2.614983
+            hi
+1  -0.75741429
+2  -0.32709248
+3  -0.56397300
+4  -1.46850107
+5  -0.91734713
+6   1.73869829
+7  -1.16963746
+8  -0.93094207
+9  -0.61130102
+10  0.26162985
+11 -0.06141547
+12 -0.27970424
+13 -0.95248289
+14 -0.08308012
+15 -0.65242888
+16  0.28154987
+17 -1.42809463
+18 -1.14695502
+19  0.72120568
+feature_effects 19 rows
+Sat Dec 26 10:53:30 UTC 2026

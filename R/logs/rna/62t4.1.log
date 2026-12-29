@@ -1,0 +1,103 @@
+Sun Dec 27 16:23:45 UTC 2026
+ Rscript 62_mixture_critique/section_62t4_count_decisions.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    screen chrom     start    KR    Ac   fraction gain_changed bin_changed
+1  1_F2,M2  chr9  58527500 FALSE  TRUE 43607/1716        FALSE        TRUE
+2  2_F1,M1  chr1 132916000 FALSE FALSE         20         TRUE       FALSE
+3  2_F1,M1  chr8 120229500 FALSE FALSE         20         TRUE       FALSE
+4  1_M1,M2  chr4 152556500 FALSE  TRUE   7955/252        FALSE        TRUE
+5  1_M1,M2  chr9  58527500 FALSE  TRUE    1089/52        FALSE        TRUE
+6  2_M1,M2  chr4 152556500 FALSE  TRUE  26605/672        FALSE        TRUE
+7  1_F2,M1  chr9  58527500 FALSE  TRUE    1417/66        FALSE        TRUE
+8  1_F2,M1 chr15  72550000 FALSE  TRUE     343/12        FALSE        TRUE
+9  2_F2,M1  chr1 159718500 FALSE  TRUE         20         TRUE       FALSE
+10 2_F2,M1 chr15  72550000 FALSE  TRUE    1103/42        FALSE        TRUE
+11 1_F1,M2  chr9  58527500 FALSE  TRUE   3935/182        FALSE        TRUE
+12 1_F1,F2  chr9  58527500 FALSE  TRUE  20465/924        FALSE        TRUE
+13    1_M2  chr3 107366500 FALSE FALSE         20         TRUE       FALSE
+14    1_M2  chr9  58527500 FALSE  TRUE     647/26        FALSE        TRUE
+15    2_M2 chr12 102580000 FALSE FALSE         20         TRUE       FALSE
+16    1_F2  chr7  79526500 FALSE FALSE         20         TRUE       FALSE
+17    1_F2  chr9  58527500 FALSE  TRUE     856/33        FALSE        TRUE
+18    1_M1  chr9 108727000 FALSE FALSE         20         TRUE       FALSE
+19    2_M1  chr5 120548500 FALSE FALSE         20         TRUE       FALSE
+   covered
+1        4
+2        0
+3        5
+4        2
+5        4
+6        2
+7        4
+8        0
+9        1
+10       0
+11       4
+12       4
+13       0
+14       4
+15       1
+16       1
+17       4
+18       3
+19       3
+    screen original exact newly_eligible newly_excluded new_positive
+1  1_F2,M2    80315 80315              0              0         8702
+2  2_F2,M2    81542 81542              0              0         8848
+3  1_F1,M1    83834 83834              0              0         8945
+4  2_F1,M1    84860 84862              0              0         9130
+5  1_M1,M2    82847 82847              0              0         9212
+6  2_M1,M2    83840 83840              0              0         9285
+7  1_F2,M1    82427 82427              0              0         8957
+8  2_F2,M1    83525 83526              1              0         9043
+9  1_F1,M2    81807 81807              0              0         8906
+10 2_F1,M2    82982 82982              0              0         9034
+11 1_F1,F2    81399 81399              0              0         8807
+12 2_F1,F2    82691 82691              0              0         8946
+13    1_M2    83199 83200              0              0         9095
+14    2_M2    84645 84646              0              0         9154
+15    1_F2    83109 83110              0              0         8872
+16    2_F2    84218 84218              0              0         8854
+17    1_M1    88766 88767              0              0         9316
+18    2_M1    89656 89657              0              0         9508
+19    1_F1    86567 86567              0              0         9012
+20    2_F1    87725 87725              0              0         9101
+   old_positive changed_weights changed_support
+1          8701              36               1
+2          8848               0               0
+3          8945               0               0
+4          9130               0               0
+5          9211              26               1
+6          9285               7               0
+7          8957              98               0
+8          9043              30               0
+9          8905              23               1
+10         9034               0               0
+11         8806              21               1
+12         8946               0               0
+13         9094              42               1
+14         9154               0               0
+15         8872              41               0
+16         8854               0               0
+17         9316               0               0
+18         9508               0               0
+19         9012               0               0
+20         9101               0               0
+# A tibble: 23 × 3
+   field        largest direction
+   <chr>          <dbl>     <int>
+ 1 Ac_C_H       0.00327         0
+ 2 Ac_C_M       0.00504         0
+ 3 Ac_C_T       0.00605         0
+ 4 Ac_H         0.00399         0
+ 5 Ac_M         0.00404         0
+ 6 Ac_T         0.00475         0
+ 7 Ac_effective 0.849           0
+ 8 Ac_eligible  1               0
+ 9 Ac_kept      1               0
+10 KR_C_H       0.00245         0
+# ℹ 13 more rows
+Saved the count-based cutoff comparison for 40 assignments in 62_mixture_critique/tables 
+Sun Dec 27 16:24:13 UTC 2026

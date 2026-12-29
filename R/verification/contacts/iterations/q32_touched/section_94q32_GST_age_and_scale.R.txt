@@ -1,0 +1,82 @@
+# 94_claims/section_94q32_GST_age_and_scale.R
+# What does the young GST bound refer to, and how much of the gene-body change depends on scale?
+# Unit    One GST region set, library batch, or gene-profile summary
+# Inputs  65gy library contrasts, 65gs fixed-window and gene-body estimates
+# Outputs 94_claims/tables/final/ with explicit populations, upper bounds and pooling choices
+# From research/R run   Rscript 94_claims/section_94q32_GST_age_and_scale.R
+
+suppressPackageStartupMessages(library(dplyr))
+source("shared/precision.R")
+out <- "94_claims/tables/final"
+dir.create(out, recursive = TRUE, showWarnings = FALSE)
+young <- "65_gst_young/tables"
+scale <- "65_gst_scale/tables"
+effects <- read.delim(file.path(young, "effects_aggregate.tsv"))
+window <- read.delim(file.path(scale, "young_perm.tsv"))
+profiles <- read.delim(file.path(scale, "all_gene_estimates.tsv")) %>% filter(endpoint == "original")
+pooled <- read.delim(file.path(scale, "gene_stratified.tsv"))
+models <- read.delim(file.path(young, "lab_counts_run_term.tsv"))
+
+# 94q32.1  Divide the P13 upper endpoint by each named adult effect
+# The September reference used in selection, the separate April pair,
+# and the July held-out estimate have different roles. The historical
+# July calculation also crosses site sets. Retain a same-panel version.
+bound <- function(early, adult, assay_scale, run_name) {
+  p13 <- filter(effects, site_set == early, scale == assay_scale, run == "P13")
+  adults <- filter(effects, site_set == adult, scale == assay_scale, run == run_name)
+  stopifnot(nrow(p13) == 1L, nrow(adults) == 1L, adults$effect > 0)
+  data.frame(scale = assay_scale, P13_sites = early, n_P13 = p13$n_sites,
+    adult_sites = adult, n_adult = adults$n_sites, adult = run_name, P13_upper = p13$rep_hi,
+    adult_estimate = adults$effect, upper_fraction = p13$rep_hi / adults$effect)
+}
+bounds <- bind_rows(bound("lab_up", "lab_up", "lib", "a250917"),
+                    bound("lab_up", "lab_up", "lib", "a260404"),
+                    bound("lab_up", "ho_up", "lib", "a250724"),
+                    bound("ho_up", "ho_up", "lib", "a250724"),
+                    bound("lab_up", "lab_up", "rel", "a250917"))
+print(bounds)
+write_precise(bounds, file.path(out, "GST_bounds.tsv"))
+
+# 94q32.2  The two P12 estimates use different site sets and statistics
+# With two controls and two mutants, six distinct relabelings give
+# a minimum one-sided p of 1/6. The combined test permutes within batch.
+lab <- effects %>% filter(site_set == "lab_up", scale == "lib", run %in% c("P12", "P13")) %>%
+   transmute(run, n_sites, n_ctrl, n_mut, effect, rep_lo, rep_hi,
+             allocations = choose(n_ctrl + n_mut, n_ctrl), minimum_p = 1 / allocations)
+enrichment <- window %>% filter(grepl("^E_[A-D]_up$", statistic)) %>%
+   group_by(test) %>% summarise(sets = n(), low = min(observed), high = max(observed),
+       assignments = first(n_assignments), p_low = min(p_one_sided), p_high = max(p_one_sided),
+       .groups = "drop")
+stopifnot(prod(lab$allocations) == enrichment$assignments[enrichment$test == "young_P12xP13_stratified"])
+print(lab)
+print(enrichment)
+write_precise(lab, file.path(out, "GST_laboratory_sites.tsv"))
+write_precise(enrichment, file.path(out, "GST_held_windows.tsv"))
+print(models[1:2, c("model", "calls", "up", "down")])
+
+# 94q32.3  Quantify attenuation of the absolute median in the same units
+# The share-normalized profiles use reads in gene bodies. Report the
+# earlier plotted median separately, then change the normalization and the
+# number of libraries included. This is a descriptive contrast of medians.
+pooled_tracks <- filter(profiles, kind == "pooled_bigwig")
+compared <- filter(profiles, kind == "share_reads_bedcov", pool %in% c("8v8_all_adult", "7v7_diffbind14"))
+stopifnot(nrow(pooled_tracks) == 1L, nrow(compared) == 2L)
+rescaling <- compared %>% transmute(pool, n_genes, lab = pooled_tracks$median,
+  lab_percent_negative = 100 * pooled_tracks$frac_negative, read_share = median,
+  percent_attenuation = 100 * (1 - abs(read_share / lab)))
+# The text used −0.319, −0.117 and −0.100 in its explanation. Keep a
+# second row of arithmetic based on those displays, without replacing
+# the measurements in the first calculation.
+display <- data.frame(pool = c("8v8_all_adult", "7v7_diffbind14"), displayed_lab = -.319,
+                      displayed_share = c(-.117, -.100))
+rescaling <- left_join(rescaling, display, by = "pool", relationship = "one-to-one") %>%
+  mutate(displayed_attenuation = 100 * (1 - abs(displayed_share / displayed_lab)))
+print(rescaling)
+by_batch <- profiles %>% filter(pool %in% c("250724", "250917", "260404"),
+                                kind %in% c("share", "share_reads_bedcov", "bigwig_norm", "rnorm")) %>%
+  select(kind, pool, n_genes, median, frac_negative)
+print(by_batch)
+print(filter(pooled, endpoint == "original", statistic == "S_pool"))
+write_precise(rescaling, file.path(out, "GST_attenuation.tsv"))
+write_precise(by_batch, file.path(out, "GST_by_batch.tsv"))
+cat("Saved the GST age and scale comparisons in", out, "\n")

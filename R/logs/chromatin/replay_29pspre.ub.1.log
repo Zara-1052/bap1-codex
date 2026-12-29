@@ -1,0 +1,247 @@
+Mon Dec 28 21:37:12 UTC 2026
+astra/python -B verification/chromatin/replay_29pspre.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+source /data2/codex/research/code/core/common.py acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464
+source /data2/codex/research/code/core/measure.py 9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c
+source /data2/codex/research/code/core/regions.py 6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd
+source /data2/codex/research/code/core/track_catalog.py 77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e
+source /data2/codex/research/investigations/polycomb/code/helpers.py 1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7
+source /data2/codex/research/investigations/polycomb/code/anchors.py 1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76
+source /data2/codex/research/investigations/polycomb/code/neighborhood.py e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80
+source /data2/codex/research/investigations/polycomb/code/screen.py 44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08
+source /data2/codex/research/investigations/polycomb/code/models.py 844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910
+source /data2/codex/research/investigations/polycomb/code/branches.py dcea0bb855b89ea6b25ebd9eb8de90dfa10ba26cc5753fdc844b34ebbff9b997
+source /data2/codex/research/investigations/polycomb/code/forecast.py e871b4a4892c99e2de9c2fc7400bf1960d3f2a56fa0e6141a32a26456dee97b3
+source /data2/codex/research/investigations/polycomb/code/k36split.py e08ebc81329b1287e9e26e1d7d23b8c9d32d97ae8f97205b883fb00f6b6f2b4d
+source /data2/codex/research/investigations/polycomb/code/gene_units.py f80348944543b0a483b2c6d200f38a030bf886919d2d2775b0929a2d411ff8e8
+source /data2/codex/research/investigations/polycomb/code/genes_link.py de156c8288e11e1d425089775c56325e8a4873a8882745587c9e9898f3af684e
+source /data2/codex/research/investigations/polycomb/code/external_response.py ca0156991ed0e4b0f6e6c59238e68f573bf290cbf9d08447b33f02716153b344
+source /data2/codex/research/investigations/polycomb/code/joint.py 4bec552371675fb3587b855d80d2b8f4f420aa393fdfff7758cb2de4980fa636
+source /data2/codex/research/investigations/polycomb/code/regional_grid.py 63f857e9bce0edea73ea8d343bc6af6d67c9055b072a382d82ce9fb79b91eb03
+source /data2/codex/research/investigations/polycomb/code/regional_measures.py 3431dfa193df22bcda9d1349b10f197e97f3fa7a791710101dbbef8d2874bf5f
+source /data2/codex/research/investigations/polycomb/code/events.py 7b534ab3a855ac88bd261829a759ea6240d00673adfa89cb3f9c7211f3d409ac
+source /data2/codex/research/investigations/polycomb/code/fragment_quant.py 526dcb3e72e2d80b497d4e1312502582fc33703ca7e6229a7c7e3b38296c3c42
+source /data2/codex/research/investigations/polycomb/code/raw_stats.py 6742aa278f6332a0ed135bc7f38c4ef3683fc2f2ac88735e97be46cc7067602d
+source /data2/codex/research/investigations/polycomb/code/age_scores.py 8cfd68c62a4115979fbc4e13e78a084787a0ab5e4d86dc17667bda59a09c4081
+source /data2/codex/research/investigations/polycomb/code/age_interaction.py b21e00f1b3ef71123b49155166c1eb96856a520c6926d75a9a1b11ff46f49fd9
+source /data2/codex/research/investigations/polycomb/code/k36_six.py 8e810e50c47a024addf3dacf99ee6c75203c865dae99fb58d601d7eb360366f2
+source /data2/codex/research/investigations/polycomb/code/side_response.py e0d4aafabe078822cf1f014e40def59d863ee3755ca315c15770730cf4f6c100
+source /data2/codex/research/investigations/polycomb/code/side_evidence.py a1a966afae5e74c50ee6db2bfad635f43041a7e197295562e6354aba2a4b8c07
+source /data2/codex/research/investigations/polycomb/code/side_inference.py 182686ae2bcab5fb731dce96d782823ba8a3da524ca9df9bdef5e92f6c9d00b0
+source /data2/codex/research/investigations/polycomb/code/side_counts.py b56ff94355460352ef12bd4ef0e2efefa4b2486f80efb2a2ce53a0e96a1a8b74
+source /data2/codex/research/investigations/polycomb/code/coding_counts.py e3aa3bf700e5b8bd9b67e70d9e29e941c791bff6c919e37af9e7776b43e069ba
+source /data2/codex/research/investigations/polycomb/code/coding_contrasts.py 3fe2d5e06ba4bb339365db1afc9ee35b31cd7a94442ab8963a6ac03fe26319c6
+source /data2/codex/research/investigations/polycomb/code/me1_sides.py 18faf255d293da85737cfabc45db7b57898e05bfded6e722390403e95153e1b2
+source /data2/codex/research/investigations/polycomb/code/gene_sets_masks.py 412feb9eb31465dd571c378396bcf1da7b3e57b74dd3c51395010894fb37f086
+source /data2/codex/research/investigations/polycomb/code/me1_fingerprint.py a774e88757be3fee7d48892a8df22c78a255501477c0682aebceb916e6d890d9
+source /data2/codex/research/investigations/polycomb/code/me1_forecast.py 87bf789363d1cd1ab13f4b2cd5fe4570af83f8a1f154b4d29070b9570c4914d9
+source /data2/codex/research/investigations/polycomb/code/me1_condition.py cbda1a618bd41c544bec8688a2718b1365773b99c86d915a3a216f91486980ea
+source /data2/codex/research/investigations/polycomb/code/condition_counts.py 4f71e6478f1d100660690484e56081bbc8141068f141be51b1cb19eeb8a98ca9
+source /data2/codex/research/investigations/polycomb/code/me1_within.py 87a55ed7d2ebdd6a669f8e7699932a78e827abe3609270bb673e93f46440dc46
+source /data2/codex/research/investigations/polycomb/code/me1_blocks.py 0e30c4ac420c221a98a2f1d4041fb10294131c363d9b6c0367084394e6ce2028
+source /data2/codex/research/investigations/polycomb/code/window_rna.py e1b4331413de986c0bd16d138939888185a5cb04d5b863d90b520fd7f134dbd6
+source /data2/codex/research/investigations/polycomb/code/window_rna_test.py eb1d2636e109783f73fafdff1efdebcd2edb9109593d0acaa4fe4df5dfb68993
+source /data2/codex/research/investigations/polycomb/code/specificity_panel.py 28aa72d9b9c4ca8ef0b3c50ad03726d687e5449584642c1025964bccae04b706
+source /data2/codex/research/investigations/polycomb/code/gene_timing.py b3bb9e4af102074dbe6a8e7598814050a7fdda6407c094b8d30b540b87b2a445
+source /data2/codex/research/investigations/polycomb/code/coding_joint.py bda6e8f7f3a08cb359e5b7e88bcd98697d1d70210ec436f4e8e698ab799ee02c
+source /data2/codex/research/investigations/polycomb/code/me1_predictors.py eeccf389ba7a59d713272e126911f6e3f3ed1135c209228c90a1f227fd3a81d2
+source /data2/codex/research/investigations/polycomb/code/me1_prediction.py 40d5efb1e0529f77dd673128bcf0d3e5c5d2337ff014e7b185bbda28b5a5de1c
+source /data2/codex/research/investigations/polycomb/code/tri_positions.py 4f2969c84faf9c937b07f830ec55d90195fe04d720efe7adf07229e52b1617c0
+source /data2/codex/research/investigations/polycomb/code/tri_prediction.py d31cccd3d48e6ab6a9b0afb9aa048b7666a6c8fb1517cce0d1bb5d41bdd21578
+source /data2/codex/research/investigations/polycomb/code/tri_within.py 16eb763512e7e77144ae9300596a485edd4dfbfb76455388020e1976b6f6b4fc
+source /data2/codex/research/investigations/polycomb/code/within_orientation.py 804ae7625585f7297e91518e247457fe722aabd9cbafab9d1ce87644e1d3b753
+source /data2/codex/research/investigations/polycomb/code/within_influence.py e411173989edfc4eb6c1cdc34d8b04d0f9a6215028ab5550e44ba2f2b6e59908
+source /data2/codex/research/investigations/polycomb/code/within_mask.py acaa3ae8febc7a0fcb2c82ac7271402d7777701c33f74aad774e8d1d902ee256
+source /data2/codex/research/investigations/polycomb/code/within_contribution.py 6013aff7769c0f07115b6b6fe4cd4c22413ecb6993da76e93247b004418b3f11
+source /data2/codex/research/investigations/polycomb/code/side_contribution.py a4a3fe5eb65b033aab364252fa0b6126445e207b33e56f2bd65e96bb6ec6a471
+source /data2/codex/research/investigations/polycomb/code/within_adjusted.py 5e85b382eaed3c97d241b53e7184202255a4e86b4ac376ec203d609f0b256f62
+source /data2/codex/research/investigations/polycomb/code/pair_shares.py ff62eec0a2f69fc4f080cd586eaff50a75cfd5bd2f1ddb8aba1d42da70c26c18
+source /data2/codex/research/investigations/polycomb/code/position_marks.py 69db12d226600da011fdf45bd1bb176c8d8d4ec07ee865008820bf4e5a217337
+isolated me1_within_ub_data.tsv.gz (21223, 60)
+done map30 all 374 effects 0 unsupported
+done map30 internal 734 effects 0 unsupported
+done map30 whole 774 effects 0 unsupported
+done unique all 908 effects 0 unsupported
+done unique internal 1028 effects 0 unsupported
+isolated me1_within_ub_support.tsv (52, 68)
+isolated me1_within_ub_weights.tsv.gz (75782, 9)
+isolated me1_within_ub_effects.tsv (1028, 21)
+isolated me1_within_ub_samples.tsv.gz (7556, 14)
+isolated me1_within_ub_depth.tsv (184, 10)
+isolated me1_within_ub_unsupported.tsv (0, 6)
+    area     match baseline           readout  estimate     low    high  chr_low  chr_high
+     all     equal     none             adult   -0.0958 -0.1189 -0.0728  -0.1474   -0.0269
+     all     equal     none adult_minus_early   -0.0003 -0.0416  0.0410  -0.0543    0.0694
+     all  oriented     none             adult   -0.0996 -0.1178 -0.0814  -0.1495   -0.0320
+     all  oriented     none adult_minus_early   -0.0011 -0.0465  0.0442  -0.0542    0.0681
+     all  position     none             adult   -0.0871 -0.1063 -0.0679  -0.1451   -0.0192
+     all  position     none adult_minus_early    0.0100 -0.0324  0.0524  -0.0409    0.0727
+     all  baseline        A             adult   -0.0990 -0.1360 -0.0620  -0.1531   -0.0410
+     all  baseline        A adult_minus_early    0.0193 -0.0202  0.0587  -0.0476    0.0974
+     all chromatin        A             adult   -0.0331 -0.0755  0.0093  -0.0823    0.0229
+     all chromatin        A adult_minus_early    0.0485  0.0109  0.0861  -0.0269    0.1335
+     all ubiquitin        A             adult    0.0023 -0.0453  0.0499  -0.0426    0.0582
+     all ubiquitin        A adult_minus_early    0.0172 -0.0240  0.0584  -0.0662    0.1121
+     all  baseline        B             adult   -0.0827 -0.1460 -0.0194  -0.1541   -0.0001
+     all  baseline        B adult_minus_early   -0.0154 -0.0701  0.0392  -0.0773    0.0559
+     all chromatin        B             adult   -0.0237 -0.2806  0.2333  -0.0921    0.0541
+     all chromatin        B adult_minus_early    0.0183 -0.1163  0.1529  -0.0388    0.0802
+     all ubiquitin        B             adult    0.0065 -0.3273  0.3403  -0.0556    0.0790
+     all ubiquitin        B adult_minus_early    0.0396 -0.1792  0.2584  -0.0136    0.0970
+internal     equal     none             adult   -0.1019 -0.1267 -0.0771  -0.1479   -0.0520
+internal     equal     none adult_minus_early   -0.0152 -0.0504  0.0199  -0.0616    0.0369
+internal  oriented     none             adult   -0.1035 -0.1301 -0.0769  -0.1502   -0.0530
+internal  oriented     none adult_minus_early   -0.0146 -0.0510  0.0217  -0.0612    0.0376
+internal  position     none             adult   -0.0947 -0.1244 -0.0651  -0.1392   -0.0472
+internal  position     none adult_minus_early   -0.0059 -0.0425  0.0307  -0.0486    0.0421
+internal  baseline        A             adult   -0.0860 -0.1497 -0.0223  -0.1282   -0.0409
+internal  baseline        A adult_minus_early    0.0303 -0.0279  0.0885  -0.0264    0.0913
+internal chromatin        A             adult   -0.0216 -0.0972  0.0539  -0.0578    0.0171
+internal chromatin        A adult_minus_early    0.0485 -0.0269  0.1240  -0.0061    0.1071
+internal ubiquitin        A             adult    0.0063 -0.0735  0.0861  -0.0308    0.0445
+internal ubiquitin        A adult_minus_early    0.0329 -0.0469  0.1126  -0.0241    0.0958
+internal  baseline        B             adult   -0.0882 -0.2306  0.0543  -0.1444   -0.0268
+internal  baseline        B adult_minus_early   -0.0140 -0.0720  0.0439  -0.0595    0.0367
+internal chromatin        B             adult   -0.0166 -0.2595  0.2264  -0.0728    0.0454
+internal chromatin        B adult_minus_early    0.0277 -0.1254  0.1807  -0.0190    0.0767
+internal ubiquitin        B             adult    0.0122 -0.2730  0.2974  -0.0441    0.0725
+internal ubiquitin        B adult_minus_early    0.0494 -0.1468  0.2457   0.0022    0.0983
+   whole     equal     none             adult   -0.0969 -0.1228 -0.0710  -0.1529   -0.0209
+   whole     equal     none adult_minus_early   -0.0002 -0.0441  0.0438  -0.0596    0.0758
+ub map30 me1 internal support 24 missing 0 estimates 144
+ub map30 k36 internal support 576 missing 0 estimates 336
+ub map30 me1 all support 24 missing 0 estimates 480
+ub map30 k36 all support 576 missing 0 estimates 672
+ub unique me1 internal support 8 missing 0 estimates 720
+ub unique k36 internal support 288 missing 0 estimates 816
+isolated within_orientation_ub_support.tsv.gz (1496, 33)
+isolated within_orientation_ub_summary.tsv (68, 16)
+isolated within_orientation_ub_failures.tsv (0, 7)
+isolated within_orientation_ub_pairs.tsv.gz (52236, 17)
+isolated within_orientation_ub_weights.tsv.gz (335032, 10)
+isolated within_orientation_ub_effects.tsv (816, 22)
+isolated within_orientation_ub_samples.tsv.gz (5488, 15)
+ mode     area driver    match baseline  supported   min_ess  n_genes  maximum_smd  assignment   held  held_min  held_max  held_rate        gap  adult_lower_rate
+map30 internal    k36       ac        A         36 1106.0704     1451          0.0      0.2210 0.0965    0.0871    0.1061     0.7047 77888.0364            0.5493
+map30 internal    k36       ac        B         36 1106.8587     1451          0.0      0.2211 0.0967    0.0868    0.1068     0.7047 77895.8558            0.5502
+map30 internal    k36 activity        A         36  986.0304     1451          0.0      0.2085 0.0830    0.0733    0.0932     0.6850 71417.0675            0.5679
+map30 internal    k36 activity        B         36  990.9789     1451          0.0      0.2084 0.0829    0.0738    0.0933     0.6844 71418.9364            0.5692
+map30 internal    k36 baseline        A         36 1222.8829     1451          0.0      0.2314 0.1058    0.0948    0.1155     0.7235 83016.5571            0.5466
+map30 internal    k36 baseline        B         36 1222.3486     1451          0.0      0.2310 0.1054    0.0945    0.1144     0.7227 82704.4118            0.5475
+map30 internal    k36     both        A         36 1078.0701     1451          0.0      0.2175 0.0925    0.0840    0.1023     0.6986 76375.3086            0.5570
+map30 internal    k36     both        B         36 1070.8484     1451          0.0      0.2177 0.0927    0.0836    0.1026     0.6985 76509.1318            0.5588
+map30 internal    k36 combined        A         36  968.6118     1451          0.0      0.2053 0.0795    0.0702    0.0896     0.6802 69811.5006            0.5723
+map30 internal    k36 combined        B         36  973.5662     1451          0.0      0.2054 0.0797    0.0702    0.0897     0.6799 69998.1837            0.5744
+map30 internal    k36      me1        A         36 1200.3978     1451          0.0      0.2282 0.1030    0.0923    0.1102     0.7203 81443.6927            0.5514
+map30 internal    k36      me1        B         36 1201.6971     1451          0.0      0.2282 0.1030    0.0920    0.1103     0.7199 81434.4510            0.5533
+map30 internal    k36      raw     none         36 1451.0000     1451          0.0      0.2413 0.1164    0.1043    0.1264     0.7468 88632.3608            0.5349
+map30 internal    k36 sequence     none         36 1258.9688     1451          0.0      0.2339 0.1081    0.0969    0.1189     0.7267 83955.7766            0.5466
+map30 internal    k36       ub        A         36 1101.7445     1451          0.0      0.2187 0.0934    0.0830    0.1030     0.7090 76018.5458            0.5647
+map30 internal    k36       ub        B         36 1105.1242     1451          0.0      0.2185 0.0933    0.0831    0.1029     0.7084 75860.7894            0.5645
+map30 internal    me1       ac        A          2 1093.0977     1451          0.0      0.4940 0.2368    0.2175    0.2560     0.7581 73005.9500            0.5650
+map30 internal    me1       ac        B          2 1091.9076     1451          0.0      0.4932 0.2370    0.2184    0.2557     0.7581 73175.2908            0.5605
+map30 internal    me1 activity        A          2 1052.1097     1451          0.0      0.4871 0.2273    0.2104    0.2442     0.7488 71570.7179            0.5542
+map30 internal    me1 activity        B          2 1056.9898     1451          0.0      0.4867 0.2282    0.2116    0.2448     0.7498 71704.5001            0.5503
+map30 internal    me1     both        A          2 1029.9801     1451          0.0      0.4783 0.2176    0.2003    0.2349     0.7471 70993.8700            0.5626
+map30 internal    me1     both        B          2 1030.0146     1451          0.0      0.4779 0.2182    0.2021    0.2343     0.7475 71133.8253            0.5584
+map30 internal    me1 combined        A          2 1018.1355     1451          0.0      0.4776 0.2163    0.2004    0.2323     0.7439 70654.1585            0.5582
+map30 internal    me1 combined        B          2 1022.6918     1451          0.0      0.4774 0.2172    0.2021    0.2324     0.7448 70755.3489            0.5541
+map30 internal    me1      k36        A          2 1274.1926     1451          0.0      0.5285 0.2813    0.2601    0.3026     0.7821 79090.4323            0.5779
+map30 internal    me1      k36        B          2 1276.1671     1451          0.0      0.5280 0.2809    0.2599    0.3019     0.7815 79064.2272            0.5745
+map30 internal    me1       ub        A          2 1266.4955     1451          0.0      0.5287 0.2816    0.2611    0.3020     0.7809 77966.6206            0.5625
+map30 internal    me1       ub        B          2 1270.2512     1451          0.0      0.5285 0.2817    0.2611    0.3022     0.7810 78046.7209            0.5614
+driver    match baseline           readout  estimate     low    high  chr_low  chr_high
+   me1       ac        A             adult   -0.0310 -0.1375  0.0756  -0.0707    0.0125
+   me1       ac        A adult_minus_early    0.0570 -0.0394  0.1535   0.0021    0.1161
+   me1      k36        A             adult   -0.0475 -0.1124  0.0174  -0.0833   -0.0099
+   me1      k36        A adult_minus_early    0.0332 -0.0311  0.0975  -0.0280    0.0997
+   me1     both        A             adult   -0.0216 -0.0972  0.0539  -0.0578    0.0171
+   me1     both        A adult_minus_early    0.0485 -0.0269  0.1240  -0.0061    0.1071
+   me1       ub        A             adult    0.0001 -0.1122  0.1123  -0.0342    0.0357
+   me1       ub        A adult_minus_early    0.0390 -0.0731  0.1511  -0.0207    0.1075
+   me1 activity        A             adult    0.0224 -0.0918  0.1366  -0.0164    0.0624
+   me1 activity        A adult_minus_early    0.0403 -0.0714  0.1520  -0.0176    0.1042
+   me1 combined        A             adult    0.0063 -0.0735  0.0861  -0.0308    0.0445
+   me1 combined        A adult_minus_early    0.0329 -0.0469  0.1126  -0.0241    0.0958
+   me1       ac        B             adult   -0.0293 -0.3251  0.2665  -0.0880    0.0350
+   me1       ac        B adult_minus_early    0.0202 -0.1800  0.2205  -0.0276    0.0721
+   me1      k36        B             adult   -0.0445 -0.2218  0.1328  -0.0981    0.0131
+   me1      k36        B adult_minus_early    0.0086 -0.0641  0.0813  -0.0366    0.0578
+   me1     both        B             adult   -0.0166 -0.2595  0.2264  -0.0728    0.0454
+   me1     both        B adult_minus_early    0.0277 -0.1254  0.1807  -0.0190    0.0767
+   me1       ub        B             adult    0.0018 -0.3486  0.3523  -0.0472    0.0537
+   me1       ub        B adult_minus_early    0.0452 -0.1966  0.2870   0.0027    0.0916
+   me1 activity        B             adult    0.0256 -0.3586  0.4098  -0.0286    0.0842
+   me1 activity        B adult_minus_early    0.0615 -0.2489  0.3719   0.0161    0.1095
+   me1 combined        B             adult    0.0122 -0.2730  0.2974  -0.0441    0.0725
+   me1 combined        B adult_minus_early    0.0494 -0.1468  0.2457   0.0022    0.0983
+   k36      raw     none             adult   -0.4091 -0.4781 -0.3401  -0.4697   -0.3513
+   k36      raw     none adult_minus_early   -0.2411 -0.3333 -0.1489  -0.2979   -0.1960
+   k36 sequence     none             adult   -0.4056 -0.4838 -0.3273  -0.4613   -0.3519
+   k36 sequence     none adult_minus_early   -0.2332 -0.3345 -0.1320  -0.2857   -0.1866
+   k36 baseline        A             adult   -0.3123 -0.4860 -0.1387  -0.3564   -0.2703
+   k36 baseline        A adult_minus_early   -0.2331 -0.4052 -0.0609  -0.2801   -0.1910
+   k36       ac        A             adult   -0.3299 -0.5264 -0.1335  -0.3768   -0.2835
+   k36       ac        A adult_minus_early   -0.2605 -0.4558 -0.0651  -0.3133   -0.2097
+   k36      me1        A             adult   -0.3115 -0.4823 -0.1407  -0.3532   -0.2711
+   k36      me1        A adult_minus_early   -0.2324 -0.3994 -0.0654  -0.2771   -0.1901
+   k36     both        A             adult   -0.3222 -0.5047 -0.1397  -0.3652   -0.2790
+   k36     both        A adult_minus_early   -0.2516 -0.4314 -0.0717  -0.3041   -0.1995
+   k36       ub        A             adult   -0.3317 -0.5157 -0.1476  -0.3770   -0.2897
+   k36       ub        A adult_minus_early   -0.2434 -0.4251 -0.0616  -0.2968   -0.1973
+   k36 activity        A             adult   -0.3714 -0.5738 -0.1689  -0.4195   -0.3239
+   k36 activity        A adult_minus_early   -0.2843 -0.4856 -0.0831  -0.3483   -0.2269
+   k36 combined        A             adult   -0.3581 -0.5482 -0.1679  -0.3999   -0.3166
+   k36 combined        A adult_minus_early   -0.2760 -0.4630 -0.0891  -0.3364   -0.2199
+   k36 baseline        B             adult   -0.3639 -0.5858 -0.1420  -0.4230   -0.3003
+   k36 baseline        B adult_minus_early   -0.2833 -0.3813 -0.1852  -0.3278   -0.2417
+   k36       ac        B             adult   -0.3911 -0.6584 -0.1238  -0.4566   -0.3175
+   k36       ac        B adult_minus_early   -0.3109 -0.4332 -0.1885  -0.3615   -0.2584
+   k36      me1        B             adult   -0.3643 -0.5816 -0.1470  -0.4204   -0.3031
+   k36      me1        B adult_minus_early   -0.2823 -0.3728 -0.1917  -0.3248   -0.2388
+   k36     both        B             adult   -0.3837 -0.6272 -0.1402  -0.4418   -0.3151
+   k36     both        B adult_minus_early   -0.3014 -0.4029 -0.2000  -0.3496   -0.2496
+   k36       ub        B             adult   -0.3828 -0.6523 -0.1134  -0.4387   -0.3250
+   k36       ub        B adult_minus_early   -0.2967 -0.4332 -0.1602  -0.3401   -0.2566
+   k36 activity        B             adult   -0.4431 -0.6569 -0.2293  -0.5030   -0.3761
+   k36 activity        B adult_minus_early   -0.3523 -0.4361 -0.2686  -0.4003   -0.3008
+   k36 combined        B             adult   -0.4290 -0.6061 -0.2519  -0.4811   -0.3671
+   k36 combined        B adult_minus_early   -0.3381 -0.4055 -0.2707  -0.3835   -0.2869
+ub A {'summary': 36, 'library': 36} failed 0
+ub B {'summary': 36, 'library': 36} failed 0
+isolated within_adjusted_ub_support.tsv (144, 23)
+isolated within_adjusted_ub_failures.tsv (0, 4)
+isolated within_adjusted_ub_effects.tsv (36, 23)
+isolated within_adjusted_ub_samples.tsv.gz (184, 16)
+isolated within_adjusted_ub_imbalance.tsv.gz (9792, 5)
+isolated within_adjusted_ub_pairs.tsv.gz (208944, 18)
+isolated within_adjusted_ub_weights.tsv.gz (25964, 11)
+isolated within_adjusted_ub_decomposition.tsv (30, 13)
+                         ess  training  validation  count_imbalance
+baseline balance                                                   
+A        library   880.37109   0.19372     0.06503          0.00000
+         summary  1032.39475   0.20527     0.07954          0.04703
+B        library   878.24590   0.19354     0.06473          0.00000
+         summary  1030.07947   0.20543     0.07968          0.04725
+baseline balance           readout  estimate     low    high  chr_low  chr_high
+       A summary               me1   -0.0343 -0.0489 -0.0197  -0.0551   -0.0120
+       A summary             early   -0.0820 -0.1442 -0.0198  -0.1450   -0.0172
+       A summary             adult   -0.3581 -0.5482 -0.1679  -0.3999   -0.3166
+       A summary                ac   -0.0018 -0.0192  0.0157  -0.0300    0.0269
+       A summary                ub   -0.0110 -0.0194 -0.0027  -0.0277    0.0079
+       A summary adult_minus_early   -0.2760 -0.4630 -0.0891  -0.3364   -0.2199
+       A library             early   -0.0799 -0.1676  0.0078  -0.1420   -0.0183
+       A library             adult   -0.2697 -0.4949 -0.0445  -0.3154   -0.2275
+       A library adult_minus_early   -0.1898 -0.4098  0.0303  -0.2470   -0.1326
+       B summary               me1   -0.0343 -0.0484 -0.0203  -0.0544   -0.0124
+       B summary             early   -0.0909 -0.1505 -0.0312  -0.1164   -0.0655
+       B summary             adult   -0.4290 -0.6061 -0.2519  -0.4811   -0.3671
+       B summary                ac   -0.0020 -0.0194  0.0153  -0.0286    0.0248
+       B summary                ub   -0.0109 -0.0194 -0.0025  -0.0268    0.0074
+       B summary adult_minus_early   -0.3381 -0.4055 -0.2707  -0.3835   -0.2869
+       B library             early   -0.0711 -0.1317 -0.0104  -0.0977   -0.0462
+       B library             adult   -0.3043 -0.5200 -0.0885  -0.3665   -0.2390
+       B library adult_minus_early   -0.2332 -0.3171 -0.1494  -0.2842   -0.1796
+Mon Dec 28 21:38:44 UTC 2026
+status=0

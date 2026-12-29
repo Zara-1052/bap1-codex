@@ -1,0 +1,83 @@
+Sat Dec 26 12:15:42 UTC 2026
+Rscript verification/rna/check_19j.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+lab100_forecast_control_ridge_chromosome.tsv.gz 
+lab100_forecast_control_ridge_features.tsv.gz 
+lab100_forecast_control_ridge_gain.tsv.gz 
+lab100_forecast_control_ridge_prediction.tsv.gz 
+lab100_forecast_control_ridge_score.tsv.gz 
+lab100_forecast_DESeq2_ridge_chromosome.tsv.gz 
+lab100_forecast_DESeq2_ridge_features.tsv.gz 
+lab100_forecast_DESeq2_ridge_gain.tsv.gz 
+lab100_forecast_DESeq2_ridge_prediction.tsv.gz 
+lab100_forecast_DESeq2_ridge_score.tsv.gz 
+lab100_forecast_expressed_ridge_chromosome.tsv.gz 
+lab100_forecast_expressed_ridge_features.tsv.gz 
+lab100_forecast_expressed_ridge_gain.tsv.gz 
+lab100_forecast_expressed_ridge_prediction.tsv.gz 
+lab100_forecast_expressed_ridge_score.tsv.gz 
+lab100_forecast_independent_ridge_chromosome.tsv.gz 
+lab100_forecast_independent_ridge_features.tsv.gz 
+lab100_forecast_independent_ridge_gain.tsv.gz 
+lab100_forecast_independent_ridge_prediction.tsv.gz 
+lab100_forecast_independent_ridge_score.tsv.gz 
+lab100_forecast_mean_ridge_chromosome.tsv.gz 
+lab100_forecast_mean_ridge_features.tsv.gz 
+lab100_forecast_mean_ridge_gain.tsv.gz 
+lab100_forecast_mean_ridge_prediction.tsv.gz 
+lab100_forecast_mean_ridge_score.tsv.gz 
+lab100_forecast_mean_trees_chromosome.tsv.gz 
+lab100_forecast_mean_trees_features.tsv.gz 
+lab100_forecast_mean_trees_gain.tsv.gz 
+lab100_forecast_mean_trees_prediction.tsv.gz 
+lab100_forecast_mean_trees_score.tsv.gz 
+lab100_forecast_state_ridge_chromosome.tsv.gz 
+lab100_forecast_state_ridge_features.tsv.gz 
+lab100_forecast_state_ridge_gain.tsv.gz 
+lab100_forecast_state_ridge_prediction.tsv.gz 
+lab100_forecast_state_ridge_score.tsv.gz 
+
+FALSE  TRUE 
+   90   862 
+                                           table                  field rows
+691 lab100_forecast_mean_trees_chromosome.tsv.gz                   gain 1520
+692 lab100_forecast_mean_trees_chromosome.tsv.gz                omitted 1520
+708       lab100_forecast_mean_trees_gain.tsv.gz                q2_base   80
+709       lab100_forecast_mean_trees_gain.tsv.gz                q2_full   80
+710       lab100_forecast_mean_trees_gain.tsv.gz                   gain   80
+711       lab100_forecast_mean_trees_gain.tsv.gz                     lo   80
+712       lab100_forecast_mean_trees_gain.tsv.gz                     hi   80
+720 lab100_forecast_mean_trees_prediction.tsv.gz reference_states_share 1511
+721 lab100_forecast_mean_trees_prediction.tsv.gz reference_states_total 1511
+722 lab100_forecast_mean_trees_prediction.tsv.gz    reference_states_mc 1511
+723 lab100_forecast_mean_trees_prediction.tsv.gz   reference_states_hmc 1511
+724 lab100_forecast_mean_trees_prediction.tsv.gz          initial_share 1511
+    checked missing_disagreement outside decision      max_abs largest_key
+691    1520                    0     436        0 1.111887e-03         340
+692    1520                    0    1505        0 4.524768e-05         755
+708      80                    0      72        0 4.456358e-05          40
+709      80                    0      80        0 1.518943e-05          66
+710      80                    0      79        0 3.354038e-05          40
+711      80                    0      80        0 3.872257e-05          66
+712      80                    0      80        0 3.881124e-05          40
+720    1511                    0       4        0 1.041711e-02        1183
+721    1511                    0       4        0 6.089974e-03          34
+722    1511                    0       4        0 1.082476e-02        1183
+723    1511                    0       4        0 8.359290e-03        1183
+724    1511                    0       3        0 9.162837e-03          61
+    example_key            current     reference  pass
+691           3 0.0410788160846002 0.04112344571 FALSE
+692           1 0.0286744028324778 0.02868007483 FALSE
+708           1  0.627545650726461  0.6275423611 FALSE
+709           1  0.655078106424386  0.6550801473 FALSE
+710           1 0.0275324556979246  0.0275377862 FALSE
+711           1 0.0197850481071629 0.01978879285 FALSE
+712           1 0.0352798632886862 0.03528677956 FALSE
+720          34 -0.195493125126376 -0.1887330802 FALSE
+721          34 -0.521379108595397 -0.5152891344 FALSE
+722          34 -0.273243295948253 -0.2740431724 FALSE
+723          34 -0.248135812625614  -0.241245962 FALSE
+724          61  -2.18599315522428  -2.176830318 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/19j.tsv") : 
+  Inspect differences in verification/rna/19j.tsv
+Execution halted

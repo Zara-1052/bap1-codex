@@ -1,0 +1,117 @@
+Sun Dec 27 17:46:30 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_trans/section_39w3_zhao_enrichment.R
+4797c704b773d245c45c34716e6fe2efab321ed2a633acfbdf5f6e6e2b2ad964  39_trans/section_39w3_zhao_enrichment.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    partner contacts observed   uniform conditional
+     <char>    <num>    <num>     <num>       <num>
+ 1:    chr1        0   0.0000  0.000000     0.00000
+ 2:    chr2   347319 191.2600 19.328873    76.15116
+ 3:    chr3   251595 111.4050  9.717154    38.84890
+ 4:    chr4   382593 188.6825 21.785807    81.17383
+ 5:    chr5   452681 190.3625 22.141404    70.13244
+ 6:    chr6   330879 181.8650 18.874476    70.48713
+ 7:    chr7   320072 115.3150 15.110939    46.51192
+ 8:    chr8   303739 142.5325 16.732968    54.27302
+ 9:    chr9   315697 204.6975 30.487769    98.28499
+10:   chr10   244025 120.9500 15.308821    55.30579
+11:   chr11   331504 149.4300 24.463774    73.27311
+12:   chr12   274969 152.2575 16.155690    53.38172
+13:   chr13   267218  47.0150  5.940950    14.81136
+14:   chr14   284047 120.8725 10.730935    43.35529
+15:   chr15   217231  63.0900  7.865972    23.86533
+16:   chr16   258708  39.6350  5.777827    17.93105
+17:   chr17   283766  96.7475 13.770656    37.59946
+18:   chr18   182869 204.9325 20.113525    69.02110
+19:   chr19   152280  40.7775  6.019704    13.79432
+Adult control M1, enhancer preference 2.331681 
+                   library preference   supply  uniform   global valid_trans
+                    <char>      <num>    <num>    <num>    <num>       <num>
+ 1:            P13_ctrl_M1   1.622341 1.619415 2.627244 1.753322    2540.856
+ 2:            P13_ctrl_M2   1.558824 1.597713 2.490552 1.681990    2643.878
+ 3:            P13_ctrl_M3   1.529803 1.583922 2.423088 1.648418    2726.739
+ 4:             P13_mut_M1   1.436808 1.552845 2.231141 1.544806    2717.028
+ 5:             P13_mut_M2   1.476625 1.570571 2.319145 1.590104    2456.860
+ 6:             P13_mut_M3   1.494326 1.594998 2.383446 1.608989    2577.710
+ 7:          adult_ctrl_M1   2.456832 2.617999 6.431985 2.738595    1850.880
+ 8:          adult_ctrl_M2   2.373883 2.635745 6.256950 2.632488    1971.777
+ 9:          adult_ctrl_M3   2.444955 2.555365 6.247752 2.718173    1927.453
+10:           adult_mut_M1   2.279244 2.558527 5.831507 2.514909    1932.904
+11:           adult_mut_M2   2.244247 2.472285 5.548418 2.468845    1945.255
+12:           adult_mut_M3   2.269623 2.515404 5.709020 2.495479    1941.221
+13: adult_ctrl_M2_ds_to_M1   2.372652 2.634105 6.249814 2.631079    1972.264
+14: adult_ctrl_M3_ds_to_M1   2.444192 2.555886 6.247076 2.717715    1927.502
+          library tf_masked_over_total tf_all_autosomal chrY_per_million
+           <char>                <num>            <num>            <num>
+ 1:   P13_ctrl_M1            0.1515479        0.2223691         48.04770
+ 2:   P13_ctrl_M2            0.1684109        0.2423133         50.51721
+ 3:   P13_ctrl_M3            0.1807668        0.2593496         50.09339
+ 4:    P13_mut_M1            0.1728791        0.2480831         26.64761
+ 5:    P13_mut_M2            0.1447399        0.2079624         44.77006
+ 6:    P13_mut_M3            0.1682345        0.2372923        847.96744
+ 7: adult_ctrl_M1            0.1030580        0.1477959       1130.46639
+ 8: adult_ctrl_M2            0.1195179        0.1699633       1048.14239
+ 9: adult_ctrl_M3            0.1117925        0.1594755        987.37475
+10:  adult_mut_M1            0.1098055        0.1566529       1063.78833
+11:  adult_mut_M2            0.1131765        0.1607401       1073.06998
+12:  adult_mut_M3            0.1125133        0.1592837        994.98817
+    X_over_autosome_median
+                     <num>
+ 1:              0.7001152
+ 2:              0.6007836
+ 3:              0.5847692
+ 4:              0.5743201
+ 5:              0.6046700
+ 6:              0.3341956
+ 7:              0.4107667
+ 8:              0.3864960
+ 9:              0.3873593
+10:              0.4139292
+11:              0.3911724
+12:              0.3848289
+Saved the complete ordered comparisons and support in 39_trans/tables/zhao 
+	Command being timed: "Rscript 39_trans/section_39w3_zhao_enrichment.R"
+	User time (seconds): 14.66
+	System time (seconds): 0.31
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 345188
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 129196
+	Voluntary context switches: 26
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 13976
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:46:45 UTC 2026

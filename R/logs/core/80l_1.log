@@ -1,0 +1,102 @@
+Sun Dec 27 11:15:38 UTC 2026
+Rscript 80_discordance/section_80l_collection_precision.R
+8dd80e0ffe7080b46d4195bed121fff18086edc7ff75c591ffcb429f9bb87e4f  80_discordance/section_80l_collection_precision.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+        arm date_id collection   gt n
+1    P12_ub       0 2023-08-15 ctrl 2
+2    P12_ub       0 2023-08-15  mut 2
+3    P12_ub       1 2024-12-06 ctrl 2
+4    P12_ub       1 2024-12-06  mut 2
+5  adult_ub       0 2023-09-27 ctrl 1
+6  adult_ub       0 2023-09-27  mut 1
+7  adult_ub       1 2024-01-03 ctrl 1
+8  adult_ub       1 2024-01-03  mut 1
+9  adult_ub       2 2024-07-25 ctrl 2
+10 adult_ub       2 2024-07-25  mut 2
+11 adult_ub       3 2025-05-14 ctrl 2
+12 adult_ub       3 2025-05-14  mut 2
+$measured
+[1] 0.04741678
+
+$adjusted
+[1] 0.01902968
+
+$reliability_single
+[1] 0.2510383
+
+$reliability_mean
+[1] 0.401328
+
+$measured
+[1] 0.05323817
+
+$adjusted
+[1] 0.03926312
+
+$reliability_single
+[1] 0.4125868
+
+$reliability_mean
+[1] 0.7374995
+
+   target   method     n early_rel_1 adult_rel_1 early_rel_mean adult_rel_mean
+1 adult_T measured 86553   0.2510383   0.4125868       0.401328      0.7374995
+2 adult_T adjusted 86553   0.2510383   0.4125868       0.401328      0.7374995
+  valid  early_var  adult_var     shared     age_r   early_sd  adult_sd
+1  TRUE 0.04741678 0.05323817 0.01433462 0.2853045 0.06508621 0.2463190
+2  TRUE 0.01902968 0.03926312 0.01433462 0.5244186 0.07160980 0.2708945
+          r2   early_add  adult_add extra_adult
+1 0.05443380 0.002860265 0.04096604  0.03810577
+2 0.07266286 0.002732595 0.03910486  0.03637227
+ub model all 62 estimated terms, 24 comparisons
+ub model local 62 estimated terms, 24 comparisons
+ub omit_levels all 60 estimated terms, 24 comparisons
+ub omit_levels local 60 estimated terms, 24 comparisons
+ub RNA_PC_sequence all 40 estimated terms, 24 comparisons
+ub RNA_PC_sequence local 40 estimated terms, 24 comparisons
+ac model all 62 estimated terms, 23 comparisons
+ac model local 62 estimated terms, 23 comparisons
+ac omit_levels all 60 estimated terms, 23 comparisons
+ac omit_levels local 60 estimated terms, 23 comparisons
+ac RNA_PC_sequence all 40 estimated terms, 23 comparisons
+ac RNA_PC_sequence local 40 estimated terms, 23 comparisons
+  mark       target    early_add    adult_add   extra_adult
+1   ub      adult_T 2.732595e-03 0.0391048641  0.0363722694
+2   ub  adult_share 5.260689e-03 0.0017781465 -0.0034825421
+3   ub all_CAC_diff 9.873029e-04 0.1235425308  0.1225552279
+4   ub  all_CC_diff 2.749848e-05 0.0007171829  0.0006896844
+5   ac      adult_T 1.957456e-03 0.0993250743  0.0973676181
+6   ac  adult_share 1.763294e-02 0.0376355421  0.0200026051
+7   ac all_CAC_diff 3.188167e-03 0.0833960388  0.0802078716
+8   ac  all_CC_diff 1.895545e-06 0.0003782600  0.0003763644
+          
+           TRUE
+  adjusted 1128
+  measured 1128
+Saved 2256 variance comparisons in 80_discordance/tables 
+	Command being timed: "Rscript 80_discordance/section_80l_collection_precision.R"
+	User time (seconds): 27.68
+	System time (seconds): 1.94
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:29.48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1541468
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 958281
+	Voluntary context switches: 1922
+	Involuntary context switches: 99
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 15120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:16:07 UTC 2026

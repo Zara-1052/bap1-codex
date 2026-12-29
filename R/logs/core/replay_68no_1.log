@@ -1,0 +1,90 @@
+Tue Dec 29 00:29:05 UTC 2026
+
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_68no.py
+ccf3279aa1c03e78a4cf3c0c754e5e458f8e9aad6262cfef5b3b807984d0bb3d  verification/external/replay_68no.py
+match_orientation True 0      2.456    -4.160        7.300     -0.645           -8.334
+                unmatched   72044.25  39.118  19.113        39.118        19.113         0.411         -3.884        -0.253         -3.839  -3.458      3.345    -5.077        6.350     -1.190           -9.031
+
+nested True 1 /data2/bap1-r/work/core/nano_ai5zr7to/nested.py", line 107, in main
+    for c,w,y in by_context(source,j,key):
+                 ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/bap1-r/work/core/nano_ai5zr7to/nested.py", line 30, in by_context
+    a=measurements(d['mouse'][sel][take])
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/bap1-r/work/core/nano_ai5zr7to/design.py", line 77, in measurements
+    h,m,c,deleted,fail,diff,nocall=count.astype('i4',copy=False).transpose(2,0,1)
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: axes don't match array
+ 
+odds_validation True 1 ne 125, in validate
+    fast=pd.DataFrame(crossed(common,num,sums,cs,[-1,2]))
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 847, in __init__
+    data = list(data)
+           ^^^^^^^^^^
+  File "/data2/bap1-r/work/core/nano_nhv7kmw9/odds_validation.py", line 92, in crossed
+    if not use.any():raise ValueError(('no cross-chromosome support',omit,tag))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: ('no cross-chromosome support', -1, 'TM')
+ 
+odds True 1 ine 91, in __init__
+    self._value = self._resolve_name()
+                  ^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/computation/ops.py", line 115, in _resolve_name
+    res = self.env.resolve(local_name, is_local=is_local)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/computation/scope.py", line 244, in resolve
+    raise UndefinedVariableError(key, is_local) from err
+pandas.errors.UndefinedVariableError: name 'omit' is not defined
+ 
+odds False 0  all direct enumerations agree 144 tests
+
+figures True 0  
+composition equal underlying values
+orientation equal underlying values
+verify True 1 ck (most recent call last):
+  File "/data2/bap1-r/work/core/nano_hzb2d_to/verify.py", line 104, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/data2/bap1-r/work/core/nano_hzb2d_to/verify.py", line 101, in main
+    if mode=='all':references()
+                   ^^^^^^^^^^^^
+  File "/data2/bap1-r/work/core/nano_hzb2d_to/verify.py", line 23, in references
+    assert (raw.calls==raw.reported_calls).all() and (raw.median==raw.reported_median).all()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+  126007 tested reported slopes, components and per-mouse means
+specificity 125705 tested reported slopes, components and per-mouse means
+independent chromosomal means, missingness bounds and directional counts agree
+published downloads passed byte length and SHA-256 42
+
+verify False 0  lopes, components and per-mouse means
+independent chromosomal means, missingness bounds and directional counts agree
+published downloads passed byte length and SHA-256 42
+archive totals match paper; max absolute discrepancy of displayed percentages 0.053852677540843885
+
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_68no.py"
+	User time (seconds): 39.13
+	System time (seconds): 3.56
+	Percent of CPU this job got: 83%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:51.21
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 693964
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 17
+	Minor (reclaiming a frame) page faults: 427690
+	Voluntary context switches: 12321
+	Involuntary context switches: 98
+	Swaps: 0
+	File system inputs: 6228136
+	File system outputs: 198904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 00:29:57 UTC 2026

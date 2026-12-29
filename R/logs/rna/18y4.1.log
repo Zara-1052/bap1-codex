@@ -1,0 +1,26 @@
+Sat Dec 26 13:44:15 UTC 2026
+Rscript 18_local_rna/section_18y4_selection_or_batch.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+Maximum absolute difference from stored total_adult22 7.177186e-06 pp
+  split                        subset     n selecting_batch held_batch
+1    11                      all_gain 83834       -2.954279  -1.393101
+2    11 gain_distal_outside_ring_dual  1517       -9.151270  -7.529113
+3    11                      all_loss 16318        9.181952   8.249877
+4    22                      all_gain 81542       -2.070297  -1.907594
+5    22 gain_distal_outside_ring_dual  1466       -8.120204  -8.535556
+6    22                      all_loss 15649        9.209095   7.912409
+     batch1    batch2 selecting_minus_held
+1 -2.954279 -1.393101           -1.5611779
+2 -9.151270 -7.529113           -1.6221567
+3  9.181952  8.249877            0.9320750
+4 -1.907594 -2.070297           -0.1627030
+5 -8.535556 -8.120204            0.4153522
+6  7.912409  9.209095            1.2966863
+# A tibble: 3 × 5
+  subset                      gap_11 gap_22 shared_selection batch1_minus_batch2
+  <chr>                        <dbl>  <dbl>            <dbl>               <dbl>
+1 all_gain                    -1.56  -0.163           -0.862              -0.699
+2 all_loss                     0.932  1.30             1.11               -0.182
+3 gain_distal_outside_ring_d… -1.62   0.415           -0.603              -1.02 
+Saved both selection directions and the additive illustration to 18_local_rna/audit 
+Sat Dec 26 13:44:22 UTC 2026

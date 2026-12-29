@@ -1,0 +1,43 @@
+Sun Dec 27 15:08:44 UTC 2026
+Rscript 29_visibility/section_29v16_rank_summits.R
+   landmark     plot    usual percentile pure_log
+     <char>    <num>    <num>      <num>    <num>
+1:     ub_0 5.163674 2.623791  0.6097433 2.368398
+2:     ub_1 8.642110 3.269349  0.9070918 3.111384
+3:     ub_2 5.209193 2.634406  0.6171086 2.381060
+4:     ub_3 5.100995 2.609044  0.6030093 2.350779
+5:     ub_5 7.661310 3.114585  0.8527988 2.937591
+6:     ub_6 6.294039 2.866718  0.7498948 2.653986
+   region population driver baseline split selected control verified total
+   <char>     <char> <char>   <char> <int>   <char>  <char>   <char> <int>
+1: center        all   rank     rank     0      1,4     2,5      3,6  4752
+   eligible n_upper n_lower ess_high  ess_low       lower      upper
+      <int>   <int>   <int>    <num>    <num>       <num>      <num>
+1:     4752    1189    1189  650.454 647.1314 -0.06670875 0.06502525
+        max_smd chosen_gap check_gap positive_mass selected_usual control_usual
+          <num>      <num>     <num>         <num>          <num>         <num>
+1: 5.863365e-16  0.2625882 0.1508665     0.7835893      0.6679851   -0.01062206
+   held_usual selected_rank control_rank held_rank selected_pure_log
+        <num>         <num>        <num>     <num>             <num>
+1:  0.3957974     0.2625882  8.76912e-18 0.1508665         0.8321183
+   control_pure_log held_pure_log
+              <num>         <num>
+1:      -0.01651771     0.4804725
+   landmark  upper         high         low
+     <char> <lgcl>        <num>       <num>
+1:     ub_0  FALSE 0.000000e+00 0.001704347
+2:     ub_2   TRUE 3.652344e-05 0.000000000
+3:     ub_3   TRUE 3.184718e-05 0.000000000
+4:     ub_5   TRUE 1.320424e-04 0.000000000
+5:     ub_6  FALSE 0.000000e+00 0.003047443
+6:     ub_7   TRUE 2.789482e-04 0.000000000
+   region population   driver baseline accepted eligible   checked
+   <char>     <char>   <char>   <char>    <int>    <int>     <num>
+1: center        all    usual    usual       36     4752 0.4551775
+2: center        all     rank     rank       36     4752 0.1468797
+3: center        all     rank    usual       36     4752 0.1467511
+4: center        all pure_log pure_log       36     4752 0.5445260
+5: center        all pure_log    usual       36     4752 0.5443558
+Saved 180 accepted and 0 unsupported fits in 29_visibility/tables 
+Sun Dec 27 15:08:55 UTC 2026
+status=0

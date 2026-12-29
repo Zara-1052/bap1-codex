@@ -1,0 +1,45 @@
+Tue Dec 29 00:18:47 UTC 2026
+ Rscript 65_gst_runs/section_65gd05_local_assignments.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+      seqnames     start       end width     Conc        Fold       FDR SYMBOL
+84928     chr7 126695784 126696184   401 3.211751 -0.03425463 0.8746877  Slx1b
+      annotation geneId distanceToTSS         transcriptId source_row gene_row
+84928   Promoter  75764             0 ENSMUST00000144897.1      84928     7147
+      masked touches keep  gain
+84928  FALSE    TRUE TRUE FALSE
+, , gain = FALSE
+
+       masked
+touches FALSE  TRUE
+  FALSE 57602     3
+  TRUE  83296     0
+
+, , gain = TRUE
+
+       masked
+touches FALSE  TRUE
+  FALSE  2859     0
+  TRUE   1579     0
+
+feb_lab 14563 local genes, 574 with a gain
+aug 7508 local genes, 588 with a gain
+feb_reannot 14563 local genes, 574 with a gain
+Same genes across definitions 7406 
+  Feb local gain Aug local gain    n
+1          FALSE          FALSE 6737
+2           TRUE          FALSE   86
+3          FALSE           TRUE  115
+4           TRUE           TRUE  468
+                 population    n joint feb_gain feb_gain_joint aug_gain
+August only     August only  102    30        0              0        5
+both                   both 7406  2668      554            288      583
+February only February only 7157  2027       20             10        0
+neither             neither  683    58        0              0        0
+              aug_gain_joint feb_other_joint feb_other
+August only                1               0         0
+both                     289            2380      6852
+February only              0            2017      7137
+neither                    0               0         0
+0 changed local assignments after February reannotation
+Saved all tested genes and both assignment choices in 65_gst_runs/tables/gene_releases 
+Tue Dec 29 00:19:00 UTC 2026

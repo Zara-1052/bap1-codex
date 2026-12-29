@@ -1,0 +1,87 @@
+Mon Dec 28 22:42:45 UTC 2026
+Rscript 29_chromhmm/section_29ch12_track_contrasts.R
+                track genotype       date seg_sum readable_total      share
+               <char>   <char>     <char>   <num>          <num>      <num>
+ 1: H2AK119ubCtrl1.bw     ctrl 2023-09-27 1367433       47731468 0.02864846
+ 2: H2AK119ubCtrl2.bw     ctrl 2024-01-03 1409156       46562866 0.03026351
+ 3: H2AK119ubCtrl3.bw     ctrl 2024-07-25 1355527       43279607 0.03132023
+ 4: H2AK119ubCtrl4.bw     ctrl 2024-07-25 1344202       38306796 0.03509043
+ 5: H2AK119ubCtrl5.bw     ctrl 2025-05-14 1284790       41961904 0.03061800
+ 6: H2AK119ubCtrl6.bw     ctrl 2025-05-14 1316708       39749752 0.03312493
+ 7:  H2AK119ubMut1.bw      mut 2023-09-27 1101440       38805408 0.02838368
+ 8:  H2AK119ubMut2.bw      mut 2024-01-03 1098802       34447682 0.03189771
+ 9:  H2AK119ubMut3.bw      mut 2024-07-25 1251264       36241955 0.03452528
+10:  H2AK119ubMut4.bw      mut 2024-07-25 1188176       36165301 0.03285404
+11:  H2AK119ubMut5.bw      mut 2025-05-14 1174156       36422660 0.03223697
+12:  H2AK119ubMut6.bw      mut 2025-05-14 1110277       34700089 0.03199636
+Bivalent segment effect on lab and equal-total scales -0.2223354 0.02142333 
+     panel            region lab_pooled depth_pooled depth_dates_negative
+    <char>            <char>      <num>        <num>                <int>
+ 1:     1I deeptools_windows  0.1717331   0.41704230                    0
+ 2:     1I          segments  0.1706744   0.41509375                    0
+ 3:     1L deeptools_windows -0.2172202   0.02852159                    0
+ 4:     1L          segments -0.2223354   0.02142333                    1
+ 5:     2C deeptools_windows -0.1805650  -0.35668891                    3
+ 6:     2C          segments -0.2640636  -0.43259066                    3
+ 7:     4J deeptools_windows  0.4940846   0.29032286                    0
+ 8:     4J          segments  0.6182413   0.43207546                    0
+ 9:     4E deeptools_windows  1.0684289   0.85443240                    0
+10:     4E          segments  1.0244962   0.81328010                    0
+11:     4F deeptools_windows  0.9153334   0.70093737                    0
+12:     4F          segments  0.9266994   0.71195779                    0
+    n_dates
+      <int>
+ 1:       4
+ 2:       4
+ 3:       4
+ 4:       4
+ 5:       3
+ 6:       3
+ 7:       3
+ 8:       3
+ 9:       3
+10:       3
+11:       3
+12:       3
+Key: <mark, state, panel, region, date>
+       mark                             state  panel            region
+     <char>                            <char> <char>            <char>
+1: H3K27me3               S12_active_enhancer     4E deeptools_windows
+2: H3K27me3               S12_active_enhancer     4E deeptools_windows
+3: H3K27me3               S12_active_enhancer     4E          segments
+4: H3K27me3               S12_active_enhancer     4E          segments
+5: H3K27me3 S14_active_promoter(file_says_12)     4F deeptools_windows
+6: H3K27me3 S14_active_promoter(file_says_12)     4F deeptools_windows
+         date n_ctrl_number n_mut_number lab_number depth_number
+       <char>         <int>        <int>      <num>        <num>
+1: 2024-01-03             1            1  1.2760043    0.8972405
+2: 2024-07-25             1            1  1.0938409    0.9350454
+3: 2024-01-03             1            1  1.3902014    1.0114376
+4: 2024-07-25             1            1  1.0051556    0.8463601
+5: 2024-01-03             1            1  1.2022781    0.8235143
+6: 2024-07-25             1            1  0.8166229    0.6578275
+   n_ctrl_identity n_mut_identity lab_identity depth_identity  difference
+             <int>          <int>        <num>          <num>       <num>
+1:               1              1    1.0938409      0.9350454  0.03780489
+2:               1              1    1.2760043      0.8972405 -0.03780489
+3:               1              1    1.0051556      0.8463601 -0.16507748
+4:               1              1    1.3902014      1.0114376  0.16507748
+5:               1              1    0.8166229      0.6578275 -0.16568686
+6:               1              1    1.2022781      0.8235143  0.16568686
+Key: <mark, state, panel, region>
+        mark       state  panel            region n_ctrl n_mut lab_pooled
+      <char>      <char> <char>            <char>  <int> <int>      <num>
+1: H2AK119ub S3_bivalent     1L deeptools_windows      4     4 -0.2384017
+2: H2AK119ub S3_bivalent     1L          segments      4     4 -0.2391801
+   depth_pooled offset_pooled n_dates  lab_dated depth_dated depth_dated_min
+          <num>         <num>   <int>      <num>       <num>           <num>
+1:   0.02916504    -0.2675668       3 -0.2618508  0.03861004     0.005082364
+2:   0.02666771    -0.2658478       3 -0.2724142  0.02778967    -0.013395779
+   depth_dated_max depth_dates_negative
+             <num>                <int>
+1:      0.06567099                    0
+2:      0.07587378                    1
+Largest 4 v 4 shift from rounded signals 2.12112e-06 
+Saved pooled, date and earlier estimates in 29_chromhmm/tables/tracks 
+Mon Dec 28 22:42:45 UTC 2026
+status=0

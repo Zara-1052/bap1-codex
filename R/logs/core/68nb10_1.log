@@ -1,0 +1,104 @@
+Tue Dec 29 01:09:28 UTC 2026
+Rscript 68_response/section_68nb10_read_the_models.R
+cdd149fa5b6de9b296e15309d1e7b7d61afde0918bcbd3ff25c9dc9dfbdbeacf  68_response/section_68nb10_read_the_models.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 8 × 5
+  group     variable  sex   adult_held   value
+  <chr>     <chr>     <chr>      <int>   <dbl>
+1 gain_both A_align   F              1  0.409 
+2 gain_both A_align   F              2  0.443 
+3 gain_both A_align   M              1  0.590 
+4 gain_both A_align   M              2  0.544 
+5 gain_both TET_align F              1 -0.0627
+6 gain_both TET_align F              2  0.114 
+7 gain_both TET_align M              1 -0.0427
+8 gain_both TET_align M              2  0.183 
+# A tibble: 4 × 8
+  group     variable    mean   shift    CBM2 opposite_CBM2    CBM3 opposite_CBM3
+  <chr>     <chr>      <dbl>   <dbl>   <dbl>         <dbl>   <dbl>         <dbl>
+1 gain_both A_align   0.496  NA       0.372         0.288   0.420        0.336  
+2 gain_both TET_ali…  0.0478 NA       0.0661        0.0526  0.0144       0.00277
+3 gain_both shift_A  NA       0.0718 NA            NA      NA           NA      
+4 gain_both shift_T… NA       0.0197 NA            NA      NA           NA      
+# A tibble: 16 × 8
+   group        variable   none sequence screen chemistry quality include_H
+   <chr>        <chr>     <dbl>    <dbl>  <dbl>     <dbl>   <dbl>     <dbl>
+ 1 gain         A_align   0.709    0.657  0.649     0.638   0.612     0.611
+ 2 gain         TET_align 0.688    0.639  0.639     0.638   0.622     0.573
+ 3 loss         A_align   0.576    0.549  0.548     0.543   0.469     0.462
+ 4 loss         TET_align 0.557    0.524  0.518     0.513   0.471     0.280
+ 5 gain_both    A_align   0.685    0.638  0.633     0.623   0.589     0.587
+ 6 gain_both    TET_align 0.662    0.618  0.617     0.616   0.594     0.525
+ 7 gain_neither A_align   0.709    0.656  0.647     0.637   0.611     0.610
+ 8 gain_neither TET_align 0.690    0.639  0.639     0.638   0.623     0.577
+ 9 gain_ac_loss A_align   0.666    0.628  0.623     0.613   0.584     0.582
+10 gain_ac_loss TET_align 0.643    0.599  0.598     0.598   0.582     0.499
+11 gain_ac      A_align   0.712    0.661  0.653     0.643   0.615     0.613
+12 gain_ac      TET_align 0.687    0.639  0.639     0.638   0.620     0.564
+13 loss_ac      A_align   0.585    0.559  0.558     0.552   0.484     0.476
+14 loss_ac      TET_align 0.558    0.520  0.514     0.512   0.473     0.285
+15 loss_ac_loss A_align   0.524    0.501  0.501     0.496   0.427     0.420
+16 loss_ac_loss TET_align 0.531    0.503  0.497     0.493   0.450     0.288
+         group       model        value          lo         hi     split_lo
+1    gain_both     quality  0.270350372  0.14054173 0.40015901  0.265234253
+2    gain_both      screen  0.183102472  0.07721187 0.28899307  0.143625496
+3 loss_ac_loss     quality -0.011066144 -0.03950069 0.01736840 -0.029117933
+4 loss_ac_loss      screen  0.028817558 -0.01401023 0.07164535 -0.020466259
+5    gain_both   magnitude  0.057589826 -0.01366409 0.12884374  0.033901194
+6    gain_both specificity  0.019797155 -0.04157787 0.08117218 -0.007933868
+7 loss_ac_loss   magnitude -0.007932477 -0.03772443 0.02185947 -0.014353295
+8 loss_ac_loss specificity -0.006357054 -0.03862292 0.02590881 -0.023367423
+      split_hi
+1  0.278491724
+2  0.226295242
+3  0.008487882
+4  0.087227175
+5  0.087524825
+6  0.052967803
+7 -0.003127586
+8  0.012363452
+      group   spec      metric      value         lo         hi   split_lo
+1 gain_both    T10       ont_T -0.0741593 -0.5128318  0.3645132 -0.1281919
+2 gain_both    T10 orient_fail 11.6240932  9.4037110 13.8444755 10.6396143
+3 gain_both    T10  ctrl_adult  3.0683173  1.7333052  4.4033294  2.8975368
+4 gain_both    T10       adult  2.3534068  1.0241802  3.6826334  1.9759582
+5 gain_both within       ont_T -2.8101911 -4.4396697 -1.1807125 -3.0446849
+6 gain_both within orient_fail 11.6602282 10.1804287 13.1400277 11.1750416
+7 gain_both within  ctrl_adult  2.0522054  0.3275344  3.7768764  1.7859986
+8 gain_both within       adult  1.6449321  0.7433354  2.5465289  1.4841067
+     split_hi
+1 -0.03065875
+2 12.40293069
+3  3.31064926
+4  2.64902673
+5 -2.44044774
+6 12.04245798
+7  2.28863051
+8  1.86674872
+Saved adult effects, negative controls, residual agreement and prediction panels in 68_response/tables 
+	Command being timed: "Rscript 68_response/section_68nb10_read_the_models.R"
+	User time (seconds): 1.14
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.22
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 124628
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 39802
+	Voluntary context switches: 28
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 01:09:29 UTC 2026

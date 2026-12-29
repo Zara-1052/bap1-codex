@@ -1,0 +1,54 @@
+Sat Dec 26 09:57:04 UTC 2026
+Rscript 11_workbooks/section_11f_shared_changes.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+# A tibble: 9 × 9
+  stage group     used  control mutant age_days sex   birth_date collection_date
+  <chr> <chr>     <lgl> <chr>   <chr>     <int> <chr> <chr>      <chr>          
+1 p12   P11_fema… FALSE ""      SRR37…       11 fema… 2025-08-2… 2025-09-06     
+2 p12   P11_male  TRUE  "SRR37… SRR37…       11 male  2025-08-2… 2025-09-06     
+3 p12   P12_fema… TRUE  "SRR37… SRR37…       12 fema… 2025-08-1… 2025-08-30     
+4 p12   P12_male  TRUE  "SRR37… SRR37…       12 male  2025-08-1… 2025-08-30     
+5 adult P50_male  TRUE  "SRR37… SRR37…       50 male  2024-06-0… 2024-07-25     
+6 adult P82_male  TRUE  "SRR37… SRR37…       82 male  2024-10-1… 2025-01-07     
+7 adult P113_fem… TRUE  "SRR37… SRR37…      113 fema… 2024-09-1… 2025-01-07     
+8 adult P122_male TRUE  "SRR37… SRR37…      122 male  2024-09-0… 2025-01-07     
+9 adult P126_fem… TRUE  "SRR37… SRR37…      126 fema… 2024-09-0… 2025-01-07     
+strata   9 rows
+cross_product_panels   47403 rows
+       P11_male  P12_female   P12_male  P50_male  P82_male  P113_female
+610  0.31215390  0.52327364  0.1873054  0.261132 0.3587415 -0.005167839
+2960 0.06950145 -0.04443448 -0.3325342 -0.520057 0.2010389  0.175488046
+      P122_male P126_female
+610   0.6393844   0.3297995
+2960 -0.3374106   0.1044350
+        p12_square          p12_cross       adult_square        adult_cross 
+        0.13997992         0.02986122         0.19527993         0.06847215 
+            shared               diff interaction_energy 
+        0.03919529         0.03861093         0.01994277 
+stratum_changes_DESeq   47403 rows
+stratum_changes_TPM   47403 rows
+stratum_changes_workbook   47403 rows
+                  source   panel     n scale      metric        mean
+p12_cross...1      DESeq genes50 10333   raw   p12_cross 0.029861216
+adult_cross...2    DESeq genes50 10333   raw adult_cross 0.068472147
+diff...3           DESeq genes50 10333   raw        diff 0.038610931
+p12_cross...4        TPM genes50 10333   raw   p12_cross 0.008460366
+adult_cross...5      TPM genes50 10333   raw adult_cross 0.054323376
+diff...6             TPM genes50 10333   raw        diff 0.045863010
+p12_cross...7   workbook genes50  8768   raw   p12_cross 0.040247305
+adult_cross...8 workbook genes50  8768   raw adult_cross 0.078623046
+diff...9        workbook genes50  8768   raw        diff 0.038375740
+                   genome_lo  genome_hi
+p12_cross...1    0.016437861 0.04328457
+adult_cross...2  0.058160493 0.07878380
+diff...3         0.024843895 0.05237797
+p12_cross...4   -0.006192278 0.02311301
+adult_cross...5  0.045983348 0.06266340
+diff...6         0.029254736 0.06247128
+p12_cross...7    0.031002282 0.04949233
+adult_cross...8  0.068123446 0.08912265
+diff...9         0.032901807 0.04384967
+cross_products   441 rows
+cross_strata   168 rows
+stratum_influence   48 rows
+Sat Dec 26 09:57:22 UTC 2026

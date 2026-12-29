@@ -1,0 +1,27 @@
+Sat Dec 26 14:32:52 UTC 2026
+Rscript verification/rna/check_19e.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+    5  1185 
+            table                     field rows checked missing_disagreement
+lab100.62  lab100            d14_enh_supply 2594    2591                    0
+lab100.91  lab100     early_enh_supply_diff 2594    2524                    0
+lab100.163 lab100       adult_enh_gene_diff 2594    2524                    0
+lab25.62    lab25            d14_enh_supply 2594    2591                    0
+lab25.118   lab25 early_raw_enh_supply_diff 2594    2562                    0
+           outside decision max_abs        largest_key        example_key
+lab100.62        2        0   1e-10 ENSMUSG00000023999 ENSMUSG00000042284
+lab100.91        1        0   1e-11 ENSMUSG00000022321 ENSMUSG00000022321
+lab100.163       1        0   1e-11 ENSMUSG00000038860 ENSMUSG00000038860
+lab25.62         2        0   1e-10 ENSMUSG00000023999 ENSMUSG00000042284
+lab25.118        1        0   1e-11 ENSMUSG00000032418 ENSMUSG00000032418
+                  current      reference  pass
+lab100.62   0.05462132601  0.05462132602 FALSE
+lab100.91  -0.09254318951  -0.0925431895 FALSE
+lab100.163  0.01161062937  0.01161062936 FALSE
+lab25.62    0.05462132601  0.05462132602 FALSE
+lab25.118  -0.03738187264 -0.03738187263 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/19e.tsv") : 
+  Inspect differences in verification/rna/19e.tsv
+Execution halted

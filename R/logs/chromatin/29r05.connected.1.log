@@ -1,0 +1,87 @@
+Sun Dec 27 14:26:59 UTC 2026
+Rscript 29_raw/section_29r05_ring_frequencies.R
+, , repeated = FALSE
+
+        called
+acquired FALSE TRUE
+   FALSE  4545   34
+   TRUE     35    2
+
+, , repeated = TRUE
+
+        called
+acquired FALSE TRUE
+   FALSE    78   41
+   TRUE      0   17
+
+         subset         endpoint events_case events_other    rr initial_low
+         <char>           <char>       <num>        <num> <num>       <num>
+1:      primary        ring_loss           0           72     0           0
+2:      primary window_ring_loss           0           82     0           0
+3: touched_only        ring_loss           0           72     0           0
+   initial_high revised_low revised_high
+          <num>       <num>        <num>
+1:            0          NA           NA
+2:            0          NA           NA
+3:            0          NA           NA
+               endpoint events_case n_case events_other n_other         rr
+                 <char>       <num>  <num>        <num>   <num>      <num>
+ 1:        ring_touched          46     54         2958    4698  1.3529412
+ 2:           ring_gain          19     54           75    4698 22.0400000
+ 3:           ring_loss           0     54           72    4698  0.0000000
+ 4:    window_ring_gain          19     54           91    4698 18.1648352
+ 5:    window_ring_loss           0     54           82    4698  0.0000000
+ 6:          map30_plus          40     54         1935    4698  1.7984496
+ 7:         map30_minus          14     54         2763    4698  0.4408252
+ 8:  map30_earlier_gain          34     54         1661    4698  1.7808549
+ 9: map30_both_positive          32     54          838    4698  3.3221957
+10: map30_both_negative          12     54         1940    4698  0.5381443
+11:  map30_all_positive          18     54          231    4698  6.7792208
+12:  map30_all_negative           4     54          596    4698  0.5838926
+13:   map30_both_strict          17     54          119    4698 12.4285714
+14:         unique_plus          40     54         1669    4698  2.0850809
+15: unique_all_positive          17     54          166    4698  8.9096386
+16:  unique_both_strict          17     54          105    4698 14.0857143
+17:          short_plus          31     54         1280    4698  2.1070312
+18:           mono_plus          44     54         2498    4698  1.5324259
+19:           long_plus          37     54         1856    4698  1.7343750
+         rr_lo      rr_hi
+         <num>      <num>
+ 1:  1.1809507  1.5414021
+ 2: 14.2100725 31.4575139
+ 3:         NA         NA
+ 4: 11.6946721 26.4109101
+ 5:         NA         NA
+ 6:  1.5175101  2.0361681
+ 7:  0.2717830  0.6434324
+ 8:  1.5085283  2.0399825
+ 9:  2.7271134  3.8453304
+10:  0.2856563  0.8306577
+11:  4.1045177  9.7411333
+12:  0.0000000  1.2856378
+13:  7.2518030 17.7555245
+14:  1.6367747  2.4660177
+15:  4.9253731 13.3807811
+16:  8.0022799 20.6063995
+17:  1.5859691  2.5428260
+18:  1.3174942  1.7324581
+19:  1.4553711  1.9991131
+   landmark  chrom    center nearest_name map30_LFC   ctrl_frac   mut_frac
+     <char> <char>     <int>       <char>     <num>       <num>      <num>
+1:  ub_1912   chr9  91405758      Gm29478  3.429195 0.028823145 0.13676847
+2: ub_15167   chr9 118477065        Eomes  1.764597 0.105392658 0.15575705
+3:  ub_2858   chr9  91409943      Gm29478  3.073103 0.008030705 0.02855893
+4:  ub_7308  chr18  82912280       Zfp516  1.632476 0.039494041 0.05297846
+5:  ub_1314  chr15  42675499      Gm17473  1.704379 0.028448001 0.04113806
+6:   ub_192  chr10 109010283         Syt1  1.872342 0.017355634 0.02785359
+   weighted_signal drop_effect  influence
+             <num>       <num>      <num>
+1:       278.91770   0.9800164 0.17004041
+2:       377.43853   1.0665985 0.08345830
+3:        62.83919   1.1198703 0.03018654
+4:       132.55609   1.1296588 0.02039802
+5:        98.96327   1.1310806 0.01897619
+6:        66.28956   1.1345607 0.01549608
+Full relative change 1.150057 log2. Saved RING1B frequencies and contributions under 29_raw/tables 
+Sun Dec 27 14:27:04 UTC 2026
+status=0

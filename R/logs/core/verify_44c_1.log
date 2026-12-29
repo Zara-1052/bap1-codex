@@ -1,0 +1,43 @@
+Sat Dec 26 11:45:50 UTC 2026
+Rscript verification/external/check_44c.R
+0c20abebf7503315a2c121641eac141e5a5c045d4c2db5daf78fc4c53165299b  verification/external/check_44c.R
+              table changed failed
+1   long_low.tsv.gz   24258      0
+2 region_counts.tsv       0      0
+3  segment_file_md5       0      0
+4         segmented   28780  10707
+       table     field   rows missing changed failed      max_abs abs_limit
+8  segmented     pmeth 469030       0    7328   2554 9.898766e-17         0
+10 segmented site_mean 469030       0   21452   8153 9.898766e-17         0
+   rel_limit     at               actual           expected
+8      1e-14 140921 0.000947867298578199 0.0009478672985781
+10     1e-14 127013 0.000830564784633299 0.0008305647846332
+Error in save_comparison(do.call(rbind, ev), "verification/external/44c.tsv") : 
+  See verification/external/44c.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_44c.R"
+	User time (seconds): 8.09
+	System time (seconds): 0.77
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.81
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 728144
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 371254
+	Voluntary context switches: 1889
+	Involuntary context switches: 58
+	Swaps: 0
+	File system inputs: 33440
+	File system outputs: 9104
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 11:45:59 UTC 2026

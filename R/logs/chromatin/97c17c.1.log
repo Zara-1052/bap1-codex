@@ -1,0 +1,36 @@
+Tue Dec 29 03:06:50 UTC 2026
+Rscript 97_chromatin_discussion/section_97c17c_peak_discovery.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                                                                                peak_file
+1 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+2 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+3 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+4 230927_i_3_BAP1_P56_ctrl_H2AK119ub_S5_aligned_reads_treat.stringent.sort_subtracted.bed
+          run     variant   n exact median_ratio    sd_log2
+1 SRR37101575     all_dup 500   421     1.000000 0.03916737
+2 SRR37101575   all_dedup 500    30     1.200000 0.19090540
+3 SRR37101575   lt120_dup 500     0     2.666667 0.90668277
+4 SRR37101575 lt120_dedup 500     0     3.571429 0.88456780
+# A tibble: 3 × 3
+  mark      verdict     n
+  <chr>     <chr>   <int>
+1 H2AK119ub all_dup    12
+2 H3K27ac   all_dup    10
+3 H3K27me3  all_dup     8
+# A tibble: 2 × 5
+  track       old_name                  md5                         bytes copies
+  <chr>       <chr>                     <chr>                       <int>  <int>
+1 IgGnegCtrl1 IgG_aligned_reads_ctrl.bw a803d4e2b49b59c43e864af04… 4.76e7      2
+2 IgGnegCtrl2 IgG_aligned_reads_mut.bw  84c59a53b55cc07c278adf44f… 3.58e7      1
+# A tibble: 5 × 5
+  group     tracks     lo median    hi
+  <chr>      <int>  <dbl>  <dbl> <dbl>
+1 ATAC_ctrl      6 0.228  0.426  0.765
+2 ATAC_mut       6 0.0179 0.0632 0.231
+3 IgG            2 1.52   2.04   2.56 
+4 ub_ctrl        6 0.329  0.648  0.953
+5 ub_mut         6 0.0258 0.0904 0.216
+Saved adult peak assignments and separate IgG evidence in 97_chromatin_discussion/tables 
+Tue Dec 29 03:06:51 UTC 2026
+status=0

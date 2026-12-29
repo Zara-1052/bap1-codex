@@ -1,0 +1,32 @@
+Tue Dec 29 04:25:44 UTC 2026
+Rscript 63_chromatin_identity/section_63w4_zero_counts.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 8
+  group  flank n_labels n_libraries residual_df sum_squares dispersion discussed
+  <chr>  <chr>    <int>       <int>       <int>       <dbl>      <dbl> <lgl>    
+1 ATAC|… B            2          12          10       25.5        2.55 TRUE     
+2 H2AZ|… B            2           9           7       12.9        1.84 TRUE     
+3 H3K27… B            2           8           6        9.38       1.56 TRUE     
+4 H3K36… B            2          12          10       34.2        3.42 TRUE     
+  retention core flank reference_core reference_flank given_library_total
+1       1.0    0    33             28             168         0.006176692
+2       0.5    0    33             28             168         0.071260767
+  given_flank_depth given_both_margins
+1       0.004086771        0.009450563
+2       0.063927861        0.081559661
+                                     compared
+count_source                          FALSE TRUE
+  bam_fragments_collapsed                 0   66
+  bigwig_units/21.28 (approx.)            0   13
+  bigwig_units/7.24 (approx.)             0   17
+  fastq_realigned_fragments_collapsed     2    0
+  parquet_fragments_collapsed             0   23
+                scope libraries library_total flank_depth both_margins
+1  approximate_report        80     0.4941354   0.3269417    0.7560450
+2            bam_only        66     0.4076617   0.2697269    0.6237371
+3 all_fragment_counts        89     0.5497256   0.3637227    0.8411001
+4    including_tracks       119     0.7350263   0.4863258    1.1246170
+Saved conditional zero probabilities, control membership and pooled scatter in 63_chromatin_identity/tables 
+Tue Dec 29 04:25:45 UTC 2026

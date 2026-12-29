@@ -1,0 +1,14 @@
+Sun Dec 27 17:56:32 UTC 2026
+astra/python -B verification/chromatin/replay_29kc_refit.py
+../investigations/polycomb/code/propensity_verify.R d0ada4a29f29e5e2618f5ee2c58be84e4d3aba2cd79641006a9f804f2eb85e4e
+Error in error(score, recorded) : 
+  Maximum absolute difference 7.25362734877e-08 across 4752 entries
+Execution halted
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/chromatin/replay_29kc_refit.py", line 21, in <module>
+    subprocess.run(["Rscript",script,stage],check=True)
+  File "/data2/codex/work/environments/astra/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['Rscript', PosixPath('/data2/bap1-r/work/chromatin/key_context/propensity_verify.R'), 'normal']' returned non-zero exit status 1.
+Sun Dec 27 17:56:35 UTC 2026
+status=1

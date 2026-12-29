@@ -1,0 +1,118 @@
+Sat Dec 26 16:48:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66s4_regressions_by_state.R
+54ab418add286a42d89a654a7092c84991ee079bc22a3c3b9ed26820bf43d35e  66_noncg/section_66s4_regressions_by_state.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chrX_GL456233_random, chr4_JH584292_random, chr4_JH584294_random
+  - in 'y': chrM
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chr4_JH584292_random, chr1_GL456221_random
+  - in 'y': chr4_GL456350_random, chr4_JH584293_random, chrUn_GL456359, chrUn_GL456378
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chrX_GL456233_random, chr4_JH584292_random, chr4_JH584294_random
+  - in 'y': chrM
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chr4_JH584292_random, chr1_GL456221_random
+  - in 'y': chr4_GL456350_random, chr4_JH584293_random, chrUn_GL456359, chrUn_GL456378
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+      chromatin_state    all measured shifted
+               <char>  <int>    <int>   <int>
+1:    Active_Enhancer   7795     7795       2
+2:    Poised_Enhancer  24958    24954      12
+3:           Unmarked 145557   145488       0
+4:    Active_Promoter   6643     6643       0
+5:           Polycomb  11780    11777       0
+6: Repressed_Promoter   5761     5761       1
+7:  Bivalent_Promoter    156      156       0
+    coordinates    chromatin_state      n   r2_cg_only     r2_full     r2_gain
+         <char>             <char>  <int>        <num>       <num>       <num>
+ 1:  laboratory    Active_Enhancer   7795 0.0109302780 0.387364633 0.376434355
+ 2:  laboratory    Active_Promoter   6643 0.0319789353 0.191163290 0.159184355
+ 3:  laboratory  Bivalent_Promoter    156 0.0417251427 0.225148031 0.183422889
+ 4:  laboratory    Poised_Enhancer  24954 0.0132285138 0.223651229 0.210422715
+ 5:  laboratory           Polycomb  11777 0.0011648732 0.028420516 0.027255642
+ 6:  laboratory Repressed_Promoter   5761 0.0005122075 0.008433355 0.007921147
+ 7:  laboratory           Unmarked 145488 0.0079569179 0.160377007 0.152420089
+ 8:         bed    Active_Enhancer   7793 0.0109531836 0.387325787 0.376372603
+ 9:         bed    Active_Promoter   6643 0.0319789353 0.191163290 0.159184355
+10:         bed  Bivalent_Promoter    156 0.0417251427 0.225148031 0.183422889
+11:         bed    Poised_Enhancer  24943 0.0132206432 0.223652680 0.210432037
+12:         bed           Polycomb  11777 0.0011648732 0.028420516 0.027255642
+13:         bed Repressed_Promoter   5760 0.0005117582 0.008432777 0.007921019
+14:         bed           Unmarked 145502 0.0079574812 0.160397033 0.152439552
+     r2_both_CG r2_gain_over_both
+          <num>             <num>
+ 1: 0.017387287       0.369977346
+ 2: 0.032176712       0.158986578
+ 3: 0.044633260       0.180514771
+ 4: 0.013717551       0.209933677
+ 5: 0.007289931       0.021130585
+ 6: 0.001864818       0.006568537
+ 7: 0.008885634       0.151491373
+ 8: 0.017424119       0.369901668
+ 9: 0.032176712       0.158986578
+10: 0.044633260       0.180514771
+11: 0.013708162       0.209944518
+12: 0.007289931       0.021130585
+13: 0.001864206       0.006568572
+14: 0.008887258       0.151509776
+Saved both chromatin assignments and separate state fits under 66_noncg/tables/legacy62 
+	Command being timed: "Rscript 66_noncg/section_66s4_regressions_by_state.R"
+	User time (seconds): 18.91
+	System time (seconds): 0.70
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 987516
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 261322
+	Voluntary context switches: 177
+	Involuntary context switches: 62
+	Swaps: 0
+	File system inputs: 14904
+	File system outputs: 6224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:49:04 UTC 2026

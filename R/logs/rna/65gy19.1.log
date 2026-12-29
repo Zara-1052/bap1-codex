@@ -1,0 +1,65 @@
+Mon Dec 28 22:11:10 UTC 2026
+ Rscript 65_gst_young/section_65gy19_pooled_early_calls.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+0 union regions omitted from the pooled model
+        lfc lfc_P13_5v5 lfc_P12_2v2 lfc_a250917_5v5 lfc_a250724_2v2 lfc_adult14
+down     47          47          47              36              44          39
+missing   0           0           0               0               0           0
+            rid               gene_id  nearest_gene nearest_gene_type
+3    union_7739 ENSMUSG00000034088.15         Hdlbp    protein_coding
+4    union_7739 ENSMUSG00000026276.20       Septin2    protein_coding
+5    union_7739  ENSMUSG00000116048.1       Septin2    protein_coding
+22  union_83315  ENSMUSG00000097613.1       Gm17597         antisense
+23  union_83315 ENSMUSG00000022389.15           Tef    protein_coding
+24  union_86619  ENSMUSG00000052414.9       Gm28047    protein_coding
+25  union_86619  ENSMUSG00000099083.7          Atf7    protein_coding
+27  union_97952 ENSMUSG00000037326.10        Capn15    protein_coding
+28  union_97952  ENSMUSG00000097523.2 1700022N22Rik         antisense
+34 union_123337  ENSMUSG00000026851.9      BC005624    protein_coding
+35 union_123337 ENSMUSG00000026854.16         Usp20    protein_coding
+49 union_195801 ENSMUSG00000030304.11        Ergic2    protein_coding
+50 union_195801  ENSMUSG00000107402.1 4732416N19Rik               TEC
+55 union_213469 ENSMUSG00000031555.15         Adam9    protein_coding
+56 union_213469  ENSMUSG00000031556.6         Tm2d2    protein_coding
+   dist_to_tss overlaps ties source_order first
+3            0     TRUE    3         1680  TRUE
+4            0     TRUE    3         1682 FALSE
+5            0     TRUE    3         1683 FALSE
+22           0     TRUE    2        43798  TRUE
+23           0     TRUE    2        43799 FALSE
+24           0     TRUE    2        44390  TRUE
+25           0     TRUE    2        44391 FALSE
+27           0     TRUE    2        46700  TRUE
+28           0     TRUE    2        46701 FALSE
+34           0     TRUE    2         4174  TRUE
+35           0     TRUE    2         4175 FALSE
+49           0     TRUE    2        19321  TRUE
+50           0     TRUE    2        19322 FALSE
+55           0     TRUE    2        24612  TRUE
+56           0     TRUE    2        24613 FALSE
+           rid        lfc         padj nearest_gene dist_to_tss
+1 union_174263 -1.0493372 0.0002270257      Gm16227       46352
+2 union_174255 -0.9742692 0.0021838580      Gm16227       18939
+3  union_46247 -1.0299538 0.0027431215         Hbp1       36279
+4 union_201189 -1.0630807 0.0027431215         Tjp1       19351
+5 union_172635 -1.4118630 0.0031765543          Kdr       11521
+6  union_74721 -1.0156202 0.0043518594      Gm49018       15953
+         feature young_calls_with young_calls other_with  other odds_ratio
+1 adult_sig_down                7          48       1749 237667  23.029550
+2   adult_sig_up                2          48       6412 237667   1.568086
+3       in_adult               33          48      36346 237667  12.185831
+      fisher_p
+1 6.704839e-08
+2 3.728835e-01
+3 1.219501e-16
+                                 test calls_with calls bg_with     bg
+1 adult_sig_down_within_adult_regions          7    33    1749  36346
+2      tss_in_region_all_tested_union         11    48   12494 237667
+  rate_calls    rate_bg rate_bg_basemean_matched odds_ratio     fisher_p
+1  0.2121212 0.04812084               0.04458039   5.325659 8.520408e-04
+2  0.2291667 0.05256935               0.19472525   5.358038 3.130147e-05
+Median normalized count, called 28.21496 tested 8.120448 median percentile 0.9379635 
+Saved 48 selected peaks, nearest candidates and background memberships in 65_gst_young/tables 
+Mon Dec 28 22:11:21 UTC 2026

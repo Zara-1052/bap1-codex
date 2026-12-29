@@ -1,0 +1,81 @@
+Sun Dec 27 11:11:55 UTC 2026
+Rscript 80_discordance/section_80h_ridge_forecasts.R
+23345c1b3587a9def3e4c4ee87234bdbc61aa56f94fe3cc1432584b101d678ed  80_discordance/section_80h_ridge_forecasts.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom   start     adult_T    without     with_ub        gain
+2  chr1 3025000  0.01665707 -0.6801984 -0.37743954  0.33029538
+3  chr1 3050000 -0.02281828  0.2081187 -0.02399898  0.05333052
+4  chr1 3075000  1.55010156 -1.2248085 -0.97059474  1.34621616
+5  chr1 3125000 -0.25808221 -0.5241220 -0.28896693  0.06982333
+6  chr1 3150000  0.21312427  0.1646071  0.49119971 -0.07497203
+7  chr1 3175000 -0.33498641 -0.3682749 -0.46246371 -0.01514234
+Difference in test squared error on chr1: 557.1404 
+raw_all_CAC 86553 bins and 3 models
+raw_all_main 86553 bins and 38 models
+raw_local_main 86000 bins and 38 models
+raw_local_CAC 86000 bins and 3 models
+raw_without_genes_main 14062 bins and 38 models
+raw_marked_main 1362 bins and 38 models
+raw_within100_main 83923 bins and 38 models
+raw_far_main 86542 bins and 38 models
+raw_deep_main 77738 bins and 38 models
+rank_all_CAC 86553 bins and 3 models
+rank_all_main 86553 bins and 38 models
+rank_local_CAC 86000 bins and 3 models
+rank_local_main 86000 bins and 38 models
+rank_without_genes_main 14062 bins and 38 models
+rank_marked_main 1362 bins and 38 models
+rank_within100_main 83923 bins and 38 models
+rank_far_main 86542 bins and 38 models
+rank_deep_main 77738 bins and 38 models
+rank_outside_main 82525 bins and 38 models
+rank_outside_CAC 82525 bins and 3 models
+         outcome      comparison     n     before      after        delta
+1        adult_T added_histone_U 86553 0.42667565 0.45657773 0.0299020735
+2    adult_share added_histone_U 86553 0.70160501 0.70359810 0.0019930846
+3   all_CAC_diff added_histone_U 86553 0.45761409 0.53012273 0.0725086373
+4    all_CC_diff added_histone_U 86553 0.02119082 0.02202948 0.0008386611
+5        adult_M added_histone_U 86553 0.63524886 0.64038099 0.0051321356
+6        adult_H added_histone_U 86553 0.64137069 0.64871395 0.0073432579
+7      adult_T_1 added_histone_U 86553 0.37664829 0.40471075 0.0280624586
+8      adult_T_2 added_histone_U 86553 0.40773513 0.43443815 0.0267030242
+9  adult_share_1 added_histone_U 86553 0.66851472 0.67036937 0.0018546526
+10 adult_share_2 added_histone_U 86553 0.66182166 0.66373866 0.0019170027
+      genome_lo   genome_hi better mode cohort method
+1  0.0256351662 0.034168981     19  raw    all linear
+2  0.0009778655 0.003008304     17  raw    all linear
+3  0.0633856083 0.081631666     18  raw    all linear
+4  0.0003259780 0.001351344     13  raw    all linear
+5  0.0033699887 0.006894283     18  raw    all linear
+6  0.0045564485 0.010130067     18  raw    all linear
+7  0.0239557285 0.032169189     19  raw    all linear
+8  0.0228086629 0.030597385     19  raw    all linear
+9  0.0008081743 0.002901131     16  raw    all linear
+10 0.0010215175 0.002812488     16  raw    all linear
+3018 comparisons in 80_discordance/tables 
+	Command being timed: "Rscript 80_discordance/section_80h_ridge_forecasts.R"
+	User time (seconds): 130.12
+	System time (seconds): 31.52
+	Percent of CPU this job got: 271%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:59.55
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1588196
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 15241046
+	Voluntary context switches: 2257
+	Involuntary context switches: 350
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 61544
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:12:55 UTC 2026

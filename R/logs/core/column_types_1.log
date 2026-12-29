@@ -1,0 +1,22 @@
++ date -u
+Tue Dec 29 05:10:00 UTC 2026
++ /data2/codex/work/environments/astra/bin/python -B verification/core/history/column_types.py
+verify_regions pos0 12974 Series.equals false for int64 vs int32 All six location and membership fields identical
+acquisition_fragments_part1 gt 61 Attribute lookup fails All genotype labels valid by column name
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/core/history/column_types.py", line 52, in <module>
+    columns["down5"]=columns.DNA.lt(-5)
+    ~~~~~~~^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4312, in __setitem__
+    self._set_item_frame_value(key, value)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/pandas/core/frame.py", line 4440, in _set_item_frame_value
+    raise ValueError("Columns must be same length as key")
+ValueError: Columns must be same length as key
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/core/history/column_types.py", line 54, in <module>
+    assert str(problem) in (logs/"acq_summits.log").read_text(),problem
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Columns must be same length as key

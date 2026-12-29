@@ -1,0 +1,44 @@
+Sat Dec 26 17:34:02 UTC 2026
+BAP1_RING_FLANK=continuous BAP1_RING_OUTPUT=verification/rna/iterations/63k_continuous Rscript 63_chromatin_identity/section_63k_ring_pairs.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                pair                  ctrl                   mut a  b c   d
+107  p1 260810 i1/i2 RING1B_260810_i1_ctrl  RING1B_260810_i2_mut 4 51 7 155
+109  p2 260810 i3/i4 RING1B_260810_i3_ctrl  RING1B_260810_i4_mut 2 35 7  79
+111  p3 260810 i5/i6 RING1B_260810_i5_ctrl  RING1B_260810_i6_mut 2 65 4  37
+104 p4 260430 i9/i10 RING1B_260430_i9_ctrl RING1B_260430_i10_mut 1 34 4  31
+estimate       lo       hi 
+1.736695 0.356933 7.143745 
+               pair          convention flank mut_core mut_flank ctrl_core
+5   p1 260810 i1/i2 fragments_collapsed     A        4        51         7
+6   p1 260810 i1/i2 fragments_collapsed     B        4        12         7
+11  p2 260810 i3/i4 fragments_collapsed     A        2        35         7
+12  p2 260810 i3/i4 fragments_collapsed     B        2         9         7
+17  p3 260810 i5/i6 fragments_collapsed     A        2        65         4
+18  p3 260810 i5/i6 fragments_collapsed     B        2        33         4
+23 p4 260430 i9/i10 fragments_collapsed     A        1        34         4
+24 p4 260430 i9/i10 fragments_collapsed     B        1        24         4
+   ctrl_flank odds_ratio          lo       hi      state
+5         155  1.7366947 0.356933027 7.143745 unresolved
+6          42  2.0000000 0.362089490 9.469876 unresolved
+11         79  0.6448980 0.062569653 3.633294 unresolved
+12         16  0.5079365 0.043538398 3.590977 unresolved
+17         37  0.2846154 0.024936321 2.119927 unresolved
+18         14  0.2121212 0.017880926 1.729992 unresolved
+23         31  0.2279412 0.004498920 2.514237 unresolved
+24         18  0.1875000 0.003658354 2.178681 unresolved
+                  convention flank i2i4_core i2i4_flank i6i10_core i6i10_flank
+1        fragments_collapsed     A         6         86          3          99
+2        fragments_collapsed     B         6         21          3          57
+3              fragments_raw     A        17        334          6         249
+4              fragments_raw     B        17         69          6         145
+5 reads_both_mates_with_dups     A        34        668         12         502
+6 reads_both_mates_with_dups     B        34        138         12         298
+  or_i2i4_vs_i6i10        lo        hi
+1         2.302326 0.4726985 14.590905
+2         5.428571 1.0241546 35.765344
+3         2.112275 0.7795737  6.632495
+4         5.954106 2.1064790 19.127015
+5         2.129242 1.0619231  4.561019
+6         6.118357 2.9688855 13.339289
+Saved 24 pair, 12 pooled and 6 direct comparisons to verification/rna/iterations/63k_continuous 
+Sat Dec 26 17:34:02 UTC 2026

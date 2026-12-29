@@ -1,0 +1,97 @@
+Sun Dec 27 15:18:45 UTC 2026
+Rscript 84_spatial_recount/section_84k_repeated_centers.R
+77d2528b36544849fe2c47db51ba16bbbb9057dc53b82c4d3e0049720739fb80  84_spatial_recount/section_84k_repeated_centers.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 4 × 2
+  groups     n
+   <int> <int>
+1      1  8019
+2      2  1077
+3      3    18
+4      4    10
+# A tibble: 4 × 3
+  group   entries unique_rows
+  <chr>     <int>       <int>
+1 A         19716        1469
+2 U         34688        2263
+3 both     107116        3398
+4 neither   33372        3137
+   row   group rot fold            w
+1  345 neither   0    0 2.963349e-03
+2  345 neither   1    0 3.335295e-03
+3  345 neither   2    0 2.945725e-03
+4  345 neither   3    0 3.333626e-03
+5  345       A   5    0 3.060270e-02
+6  345       A   7    0 2.474388e-02
+7  345       A   9    0 3.300229e-02
+8  345       A  11    0 3.068885e-02
+9  345       U  12    0 1.116529e-04
+10 345       U  13    0 9.902309e-05
+11 345       U  14    0 8.275850e-05
+12 345       U  15    0 6.513609e-05
+13 345       U  16    0 3.802222e-05
+14 345       U  17    0 3.676035e-05
+15 345       U  18    0 4.566112e-05
+16 345       U  19    0 4.205036e-05
+17 345    both  21    0 1.534945e-03
+18 345    both  23    0 1.898917e-03
+   contrast stage zone   refitted   observed           gap
+4 both_vs_A adult core -0.2636222 -0.2636209 -1.335932e-06
+# A tibble: 7 × 3
+  variant                   ess largest
+  <chr>                   <dbl>   <dbl>
+1 original                 67.6  0.0575
+2 plot_multipliers         52.8  0.0569
+3 rank                    213.   0.0289
+4 rank_per_library        216.   0.0295
+5 rank_plot_multipliers   215.   0.0289
+6 shared_controls_removed  68.5  0.0617
+7 spatially_disjoint       47.1  0.0727
+# A tibble: 6 × 5
+  contrast     step            min_ess largest max_gap
+  <chr>        <chr>             <dbl>   <dbl>   <dbl>
+1 U_vs_neither cal_Ac            166.   0.0312 0.00434
+2 U_vs_neither cal_Ac_ATAC_K36   154.   0.0320 0.00476
+3 U_vs_neither control           166.   0.0312 0.00441
+4 both_vs_A    cal_Ac             82.3  0.0602 0.00516
+5 both_vs_A    cal_Ac_ATAC_K36    76.0  0.0655 0.00620
+6 both_vs_A    control            83.0  0.0670 0.00555
+  screen   n cross reverse joint joint_reverse both both_reverse
+1    w11 673   353      32   203             5  253            9
+2    w12 637   335      26   191             4  221            9
+3    w21 679   364      33   210             6  255           11
+4    w22 648   341      26   199             5  224           10
+# A tibble: 2 × 11
+  contrast     mid_ac_low mid_ac_high mid_ub_low mid_ub_high core_adult_low
+  <chr>             <dbl>       <dbl>      <dbl>       <dbl>          <dbl>
+1 U_vs_neither     -0.244      0.0789      0.347       0.558         -1.38 
+2 both_vs_A        -0.202      0.0216      0.438       0.626         -0.867
+# ℹ 5 more variables: core_adult_high <dbl>, mid_adult_low <dbl>,
+#   mid_adult_high <dbl>, outer_adult_low <dbl>, outer_adult_high <dbl>
+9124 distinct centers and 45 solver comparisons in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84k_repeated_centers.R"
+	User time (seconds): 2.03
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 182436
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 57913
+	Voluntary context switches: 30
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:18:47 UTC 2026

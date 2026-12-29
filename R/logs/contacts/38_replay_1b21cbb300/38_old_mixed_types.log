@@ -1,0 +1,42 @@
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+feature                                         T    ac20
+screen        group                 genes                
+all           ac20                  2922   1.7184  0.6759
+              ac20_minus_RNA        2880   2.0098  0.6495
+              ac20_minus_ac10       2922   0.3691  0.1664
+              ac20_minus_ac14       2922   0.1324  0.1146
+              ac20_minus_c_adult_ac 2922   0.3120  0.1492
+close_screen1 change                1079   0.3919  0.0757
+              full                  2922   1.7467  0.6759
+              matched               1079   0.3399  0.2846
+              same_genes            1079   0.7318  0.3604
+close_screen2 change                1083   0.2853  0.0782
+              full                  2922   1.6901  0.6759
+              matched               1083   0.4193  0.2807
+              same_genes            1083   0.7046  0.3589
+tight_screen1 change                468    0.4460  0.0591
+              full                  2922   1.7467  0.6759
+              matched               468    0.0185  0.2319
+              same_genes            468    0.4645  0.2911
+tight_screen2 change                490    0.2654  0.0622
+              full                  2922   1.6901  0.6759
+              matched               490    0.1037  0.2253
+              same_genes            490    0.3691  0.2875
+Traceback (most recent call last):
+  File "/data2/bap1-r/work/contacts/RtmpvCWB8A/prior/research/investigations/gene_contacts/code/old_types.py", line 108, in <module>
+    direct()
+  File "/data2/bap1-r/work/contacts/RtmpvCWB8A/prior/research/investigations/gene_contacts/code/old_types.py", line 71, in direct
+    np.testing.assert_allclose(a.loc[k,['estimate','lo','hi']],t.loc[k,['estimate','lo','hi']].astype(float),atol=1e-7)
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 850, in assert_array_compare
+    val = comparison(x, y)
+          ^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 1706, in compare
+    return np._core.numeric.isclose(x, y, rtol=rtol, atol=atol,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/numeric.py", line 2500, in isclose
+    result |= isnan(x) & isnan(y)
+              ^^^^^^^^
+TypeError: ufunc 'isnan' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''

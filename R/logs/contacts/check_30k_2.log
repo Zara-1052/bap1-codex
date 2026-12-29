@@ -1,0 +1,78 @@
+Sun Dec 27 15:54:51 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_30k.R
+85f282dc653edf849e9714c75df1cfebe5c689eb25f62ed9ca05936d09a12df3  verification/contacts/check_30k.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    rows unequal different_components
+   <int>   <int>                <int>
+1: 39344   39336                39339
+      age resolution     old_id cluster historical     old_q    PValue
+   <char>      <int>     <char>   <int>     <lgcl>     <num>     <num>
+1:  adult       5000  loop_9817    9601       TRUE 0.1238853 0.4552351
+2:  adult      25000 loop_11602    9854       TRUE 0.2638240 0.2863751
+         FDR       logFC first_mask second_mask chosen   weak tested
+       <num>       <num>     <lgcl>      <lgcl> <lgcl> <lgcl> <lgcl>
+1: 0.6919149 -0.07313469      FALSE        TRUE   TRUE  FALSE  FALSE
+2: 0.4516315 -0.06248068       TRUE       FALSE   TRUE  FALSE  FALSE
+      age resolution     old_id cluster historical      old_q      PValue
+   <char>      <int>     <char>   <int>     <lgcl>      <num>       <num>
+1:    P13      10000 loop_12623    9530       TRUE 0.94658822 0.965665426
+2:    P13      25000 loop_12094    9393       TRUE 0.86662657 0.771051205
+3:    P13      25000  loop_1856   18518       TRUE 0.08232621 0.008842113
+         FDR        logFC first_mask second_mask chosen   weak tested
+       <num>        <num>     <lgcl>      <lgcl> <lgcl> <lgcl> <lgcl>
+1: 0.9925997 -0.003660224      FALSE        TRUE   TRUE  FALSE  FALSE
+2: 0.9188195 -0.021636226       TRUE       FALSE   TRUE  FALSE  FALSE
+3: 0.1522979 -0.302242746       TRUE       FALSE   TRUE  FALSE  FALSE
+                         stage fields      largest failures
+                        <char>  <int>        <num>    <int>
+1:     initial matched classes     19 2.273737e-13        0
+2:      final reported classes     12 8.881784e-16        0
+3:         undefined log ratio      5 0.000000e+00        0
+4: first positional comparison      4 0.000000e+00        0
+All checked fields met the specified criteria. See verification/contacts/30k.tsv
+	Command being timed: "Rscript verification/contacts/check_30k.R"
+	User time (seconds): 0.80
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.89
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 142808
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 48805
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 2696
+	File system outputs: 31608
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:54:52 UTC 2026

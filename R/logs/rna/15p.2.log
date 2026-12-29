@@ -1,0 +1,59 @@
+Tue Dec 29 04:46:51 UTC 2026
+Rscript 15_cell_identity/historical/section_15p_unassigned_reference.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+             stage     donor group sample n_nuclei n_counts unassigned earlier
+1               P0 061217 F3   nan    s18       73    76664       TRUE   FALSE
+2               P0 061217 M2   nan    s40       76    72813       TRUE   FALSE
+3              P14 200515 F5   nan    s59       72   103244       TRUE   FALSE
+4              P14 200515 M6   nan    s75       94   101046       TRUE   FALSE
+5               P4 080618 F4   nan    s91       68    58688       TRUE   FALSE
+6               P4 080618 M2   nan   s112      121   118570       TRUE   FALSE
+7               P4 080618 M3   nan   s128       79    63403       TRUE   FALSE
+8               P7 060218 F1   nan   s147       37    30634       TRUE   FALSE
+9               P7 060218 M2   nan   s168       53    51026       TRUE   FALSE
+10 adult (9 weeks) 150119 F1   nan   s180       67    68704       TRUE   FALSE
+11 adult (9 weeks) 260319 M2   nan   s192       90   434773       TRUE   FALSE
+   corrected
+1       TRUE
+2       TRUE
+3       TRUE
+4       TRUE
+5       TRUE
+6       TRUE
+7       TRUE
+8       TRUE
+9       TRUE
+10      TRUE
+11      TRUE
+830 unassigned nuclei and 1179565 UMIs in the corrected totals
+            stage                gid symbol earlier corrected unassigned
+1              P0 ENSMUSG00000032446  Eomes     401       409          8
+2             P14 ENSMUSG00000032446  Eomes     143       146          3
+3              P4 ENSMUSG00000032446  Eomes      47        48          1
+4              P7 ENSMUSG00000032446  Eomes      70        71          1
+5 adult (9 weeks) ENSMUSG00000032446  Eomes     110       114          4
+  granule ubc ubc_percent_earlier ubc_percent_corrected
+1     131 190           47.381546             46.454768
+2     128   4            2.797203              2.739726
+3      35   9           19.148936             18.750000
+4      48  11           15.714286             15.492958
+5      85  23           20.909091             20.175439
+      gene numerator denominator_earlier denominator_corrected rank_earlier
+1 Cdkn2aip         9                 617                   625           23
+2   R3hcc1         4                 267                   278           20
+  rank_corrected
+1             20
+2             22
+# A tibble: 8 × 7
+  panel                   genes eligible_genes dropped added rank_shift retained
+  <chr>                   <int>          <int>   <int> <int>      <int>    <int>
+1 Sepp_later_UBC          20287           7378       0     0          4       20
+2 Sepp_later_UBC_Hcrtr2   20287           2391       0     0          2       20
+3 Sepp_later_UBC_Trpc3    20287           6159       1     1          5       19
+4 Sepp_later_UBC_diff     20287           1685       0     0          7       20
+5 Sepp_postnatal_UBC      20287           9665       1     1          5       19
+6 Sepp_postnatal_UBC_Hcr… 20287           4849       1     1          2       19
+7 Sepp_postnatal_UBC_Trp… 20287           8736       1     1          0       19
+8 Sepp_postnatal_UBC_diff 20287           7985       1     1          4       19
+Saved earlier and corrected denominator choices in 15_cell_identity/historical 
+Tue Dec 29 04:46:56 UTC 2026

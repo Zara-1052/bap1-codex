@@ -1,0 +1,88 @@
+Sat Dec 26 10:46:56 UTC 2026
+Rscript 40_spatial/section_40a_nested_windows.R
+3bb5bee1fca77b469c520ef1f7812a94471de3f6b3a01c085be8a26fe720a278  40_spatial/section_40a_nested_windows.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  assay window group mark     n n_all n_clean p12_ctrl  p12_mut adult_ctrl
+1  atac   core  gain  hmc  8285  8583    8546 4.558631 4.462805   7.823077
+2  atac   core  loss  hmc  3790  3925    3909 6.939644 6.982310   8.606562
+3  atac   core other  hmc 55505 57328   57108 4.416180 4.360170   7.888534
+  adult_mut         p12      adult interaction wt_maturation mut_maturation
+1  6.973348 -0.09582511 -0.8497282  -0.7539031      3.264446       2.510543
+2 13.757625  0.04266615  5.1510631   5.1083970      1.666918       6.775315
+3  8.167474 -0.05601038  0.2789409   0.3349513      3.472353       3.807305
+   row chrom   center ncg      Fold          FDR
+12  11 chr17 48598882   7 -2.068247 3.731606e-34
+                  library    center     flank
+1  evoC-Bap1-P12-ctrl-F-1  8.985715 11.604545
+2  evoC-Bap1-P12-ctrl-F-2  6.285714  8.222727
+3  evoC-Bap1-P12-ctrl-M-1 10.742857 10.631818
+4  evoC-Bap1-P12-ctrl-M-2  6.742857 10.740909
+5   evoC-Bap1-P12-mut-F-1  7.742857  8.672727
+6   evoC-Bap1-P12-mut-F-2  3.771429  9.704545
+7   evoC-Bap1-P12-mut-M-1  8.128572 11.195455
+8   evoC-Bap1-P12-mut-M-2  7.500000  9.572727
+9        evoC-Bap1-ctrl-F  8.985714 31.781818
+10    evoC-Bap1-ctrl-F-B2  0.000000 30.468182
+11       evoC-Bap1-ctrl-M  4.900000 33.922727
+12    evoC-Bap1-ctrl-M-B2  0.000000 31.227273
+13        evoC-Bap1-mut-F  1.785714 31.922727
+14     evoC-Bap1-mut-F-B2  6.200000 29.340909
+15        evoC-Bap1-mut-M  0.000000 30.236364
+16     evoC-Bap1-mut-M-B2  6.842857 33.950000
+# A tibble: 3 × 9
+  group assay valid_summit clean_2k core_observed clean  ncore nflank selected
+  <chr> <chr>        <int>    <int>         <int> <int>  <int>  <int>    <int>
+1 gain  ac            5004     4993          4782  4997  37759 179644     4778
+2 loss  ac            6619     6573          6344  6584  43143 206330     6334
+3 other ac           13523    13432         13083 13463 171991 564221    13054
+# A tibble: 3 × 9
+  group assay valid_summit clean_2k core_observed clean  ncore  nflank selected
+  <chr> <chr>        <int>    <int>         <int> <int>  <int>   <int>    <int>
+1 gain  atac          8583     8526          8285  8546  79718  319602     8266
+2 loss  atac          3925     3901          3790  3909  21241  119851     3782
+3 other atac         57328    56964         55505 57108 554132 2127840    55364
+# A tibble: 3 × 9
+  group assay valid_summit clean_2k core_observed clean  ncore nflank selected
+  <chr> <chr>        <int>    <int>         <int> <int>  <int>  <int>    <int>
+1 gain  ub           16560    16384         15594 16412  97972 496339    15567
+2 loss  ub            5007     4998          4868  5002  39749 232375     4864
+3 other ub           19277    19198         18691 19221 145728 778708    18667
+# A tibble: 3 × 9
+  group assay valid_summit clean_2k core_observed clean ncore nflank selected
+  <chr> <chr>        <int>    <int>         <int> <int> <int>  <int>    <int>
+1 gain  me3           2287     2266          2175  2269 14338  73694     2172
+2 loss  me3           4775     4745          4566  4749 27888 161504     4562
+3 other me3          11132    11077         10742 11094 85052 422883    10726
+# A tibble: 3 × 9
+  group assay valid_summit clean_2k core_observed clean  ncore nflank selected
+  <chr> <chr>        <int>    <int>         <int> <int>  <int>  <int>    <int>
+1 gain  ring           784      781           756   781   6686  26926      756
+2 loss  ring          1038     1031          1011  1034  16078  49844     1008
+3 other ring         15039    14926         14701 14959 222299 689072    14669
+Saved measurements in 40_spatial/panels and screening tables in 40_spatial/tables 
+	Command being timed: "Rscript 40_spatial/section_40a_nested_windows.R"
+	User time (seconds): 61.31
+	System time (seconds): 3.15
+	Percent of CPU this job got: 183%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:35.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2048488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 1196681
+	Voluntary context switches: 301
+	Involuntary context switches: 179
+	Swaps: 0
+	File system inputs: 1324896
+	File system outputs: 422592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 10:47:31 UTC 2026

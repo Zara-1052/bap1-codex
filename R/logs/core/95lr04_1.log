@@ -1,0 +1,61 @@
+Tue Dec 29 02:06:34 UTC 2026
+Rscript 95_lab_review/section_95lr04_rna_claims.R
+45cbf977b6cd359a41803078300c952cb14488af76c4b62e70f8db7e3645b762  95_lab_review/section_95lr04_rna_claims.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  gene_symbol log2FoldChange      padj
+1        Tet1    0.146072704 0.1502219
+2        Tet2    0.052794050 0.7927567
+3        Tet3    0.005156195 0.9857399
+# A tibble: 3 × 6
+  criterion      early minimum maximum larger subsets
+  <chr>          <int>   <int>   <int>  <int>   <int>
+1 q_and_1.5_fold   567     565     650     20      21
+2 q_only          1099     884    1091      0      21
+3 test_1.5_fold     79     104     142     21      21
+398 significant interactions among 17692 adjusted tests
+  larger_early opposite_signs   n
+1        FALSE          FALSE 146
+2        FALSE           TRUE 133
+3         TRUE          FALSE  40
+4         TRUE           TRUE  79
+                gene_id gene_symbol interaction         padj      young
+1 ENSMUSG00000038349.10       Plcl1   0.8948845 0.0042124608 -0.8453336
+2 ENSMUSG00000025969.15        Nrp2   0.7686794 0.0148437404 -0.8429921
+3 ENSMUSG00000055567.16       Unc80   0.3916489 0.0321797418 -0.3762037
+4 ENSMUSG00000038608.15      Dock10   0.8954241 0.0004990477 -0.7659512
+5  ENSMUSG00000104140.1     Gm37140   2.0152109 0.0273582523 -1.2463798
+6  ENSMUSG00000042429.8      Adora1  -0.4028038 0.0286153334  0.5032851
+        adult larger_early opposite_signs
+1  0.04955082         TRUE           TRUE
+2 -0.07431278         TRUE          FALSE
+3  0.01544526         TRUE           TRUE
+4  0.12947291         TRUE           TRUE
+5  0.76883106         TRUE           TRUE
+6  0.10048127         TRUE          FALSE
+Saved the three RNA comparisons in 95_lab_review/tables 
+	Command being timed: "Rscript 95_lab_review/section_95lr04_rna_claims.R"
+	User time (seconds): 3.22
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.35
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 211856
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4
+	Minor (reclaiming a frame) page faults: 58982
+	Voluntary context switches: 34
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 200
+	File system outputs: 120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:06:38 UTC 2026

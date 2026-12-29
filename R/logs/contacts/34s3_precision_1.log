@@ -1,0 +1,143 @@
+Sun Dec 27 09:43:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34s3_rna_precision.R
+745749b80007f6aade0f59929b6fe275ddb02dd33a58e0976ce7b2c30d3cdcaf  34_regional/section_34s3_rna_precision.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+87797 7 12 bins, sample pairs and terms
+          RNA min_eigen variance_x variance_y covariance partial_r    slope
+       <char>     <num>      <num>      <num>      <num>     <num>    <num>
+1: before_RNA        NA 0.01845114   1.815942 0.05892596 0.3219171 3.193621
+   reason
+   <char>
+1:  valid
+          RNA min_eigen variance_x variance_y covariance partial_r    slope
+       <char>     <num>      <num>      <num>      <num>     <num>    <num>
+1:   measured 0.2019640 0.01518782   1.257305 0.02441513 0.1766814 1.607546
+2: cross_pair 0.1355138 0.01504375   1.213866 0.02257107 0.1670278 1.500362
+   reason
+   <char>
+1:  valid
+2:  valid
+          RNA min_eigen variance_x variance_y covariance partial_r    slope
+       <char>     <num>      <num>      <num>      <num>     <num>    <num>
+1:   measured 0.2846169 0.01806980   1.726094 0.05651388 0.3199973 3.127533
+2: cross_pair 0.2831303 0.01806941   1.725764 0.05650728 0.3199939 3.127234
+   reason
+   <char>
+1:  valid
+2:  valid
+recorded adult_change fraction 
+recorded adult_ub_response total 
+    predictor  outcome        design        RNA partial_r      slope
+       <char>   <char>        <char>     <char>     <num>      <num>
+ 1:       PC1 fraction          none before_RNA 0.3219171 3.19362113
+ 2:       PC1 fraction spatial_level   measured 0.3199973 3.12753251
+ 3:       PC1 fraction spatial_level cross_pair 0.3199939 3.12723367
+ 4:       PC1 fraction       spatial   measured 0.1766814 1.60754639
+ 5:       PC1 fraction       spatial cross_pair 0.1670278 1.50036173
+ 6:        ub    total          none before_RNA 0.2440723 0.06181359
+ 7:        ub    total spatial_level   measured 0.2463973 0.06234370
+ 8:        ub    total spatial_level cross_pair 0.2464373 0.06235265
+ 9:        ub    total       spatial   measured 0.2423006 0.06061621
+10:        ub    total       spatial cross_pair 0.2416245 0.06024538
+   predictor  outcome  design        RNA observed_attenuation valid_of_128
+      <char>   <char>  <char>     <char>                <num>        <int>
+1:       PC1 fraction   local   measured          0.131697999          128
+2:       PC1 fraction   local cross_pair          0.147956658           28
+3:       PC1 fraction spatial   measured          0.145235656          128
+4:       PC1 fraction spatial cross_pair          0.154889314           28
+5:        ub    total   local   measured         -0.002311624          128
+6:        ub    total   local cross_pair         -0.001168419           44
+7:        ub    total spatial   measured          0.001771749          128
+8:        ub    total spatial cross_pair          0.002447871           40
+   ge_observed      minimum        median     maximum
+         <int>        <num>         <num>       <num>
+1:           2  0.007709418  0.0378477504 0.131697999
+2:          22  0.085986607  0.1786597520 0.268885242
+3:           8  0.013607829  0.0797361233 0.152910370
+4:          18 -0.237076124  0.1765933752 0.228616599
+5:          40 -0.007720471 -0.0039177277 0.003393558
+6:          22 -0.046004735 -0.0017483186 0.083983794
+7:          34 -0.004935783 -0.0006146933 0.007345932
+8:          24 -0.010985647  0.0041082696 0.076528612
+Saved all precision results and invalid cases in 34_regional/tables 
+zero_floor adult_change fraction 
+zero_floor adult_ub_response total 
+    predictor  outcome        design        RNA partial_r      slope
+       <char>   <char>        <char>     <char>     <num>      <num>
+ 1:       PC1 fraction          none before_RNA 0.3219171 3.19362113
+ 2:       PC1 fraction spatial_level   measured 0.3199973 3.12753251
+ 3:       PC1 fraction spatial_level cross_pair 0.3199939 3.12723367
+ 4:       PC1 fraction       spatial   measured 0.1766814 1.60754639
+ 5:       PC1 fraction       spatial cross_pair 0.1670278 1.50036173
+ 6:        ub    total          none before_RNA 0.2440723 0.06181359
+ 7:        ub    total spatial_level   measured 0.2463973 0.06234370
+ 8:        ub    total spatial_level cross_pair 0.2464373 0.06235265
+ 9:        ub    total       spatial   measured 0.2423006 0.06061621
+10:        ub    total       spatial cross_pair 0.2416245 0.06024538
+   predictor  outcome  design        RNA observed_attenuation valid_of_128
+      <char>   <char>  <char>     <char>                <num>        <int>
+1:       PC1 fraction   local   measured          0.131697999          128
+2:       PC1 fraction   local cross_pair          0.147956658           28
+3:       PC1 fraction spatial   measured          0.145235656          128
+4:       PC1 fraction spatial cross_pair          0.154889314           28
+5:        ub    total   local   measured         -0.002311624          128
+6:        ub    total   local cross_pair         -0.001168419           44
+7:        ub    total spatial   measured          0.001771749          128
+8:        ub    total spatial cross_pair          0.002447871           40
+   ge_observed      minimum        median     maximum
+         <int>        <num>         <num>       <num>
+1:           2  0.007709418  0.0378477504 0.131697999
+2:          22  0.085986607  0.1786597520 0.268885242
+3:           8  0.013607829  0.0797361233 0.152910370
+4:          18 -0.237076124  0.1765933752 0.228616599
+5:          40 -0.007720471 -0.0039177277 0.003393558
+6:          22 -0.046004735 -0.0017483186 0.083983794
+7:          34 -0.004935783 -0.0006146933 0.007345932
+8:          24 -0.010985647  0.0041082696 0.076528612
+Saved all precision results and invalid cases in 34_regional/tables/zero_floor 
+	Command being timed: "Rscript 34_regional/section_34s3_rna_precision.R"
+	User time (seconds): 49.64
+	System time (seconds): 5.87
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:55.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1584908
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3161529
+	Voluntary context switches: 2029
+	Involuntary context switches: 121
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:44:41 UTC 2026

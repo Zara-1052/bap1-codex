@@ -1,0 +1,100 @@
+Tue Dec 29 01:40:59 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 94_claims/section_94q35_linked_interval.R
+e98855298ca5e33ff1baa2e5980c87144ec98e1a8afe4cab4ecc81677457dfa8  94_claims/section_94q35_linked_interval.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  chrom  n
+1  chr8 28
+        genotype carrier  n
+1           ctrl    TRUE 25
+2            mut    TRUE 25
+3 wt_development    TRUE  4
+   mb tested called mut_carriers n_mut ctrl_carriers n_ctrl included_bp
+1  44  FALSE  FALSE           NA    NA            NA     NA           0
+2  45  FALSE  FALSE            1     1             0      0           0
+3  46  FALSE  FALSE           NA    NA            NA     NA           0
+4  47  FALSE  FALSE           NA    NA            NA     NA           0
+5  48  FALSE  FALSE           NA    NA            NA     NA           0
+6  49  FALSE  FALSE            0     0             0      1      175000
+7  51  FALSE  FALSE            3     7             0      8           0
+8  52  FALSE  FALSE           NA    NA            NA     NA           0
+9  53  FALSE  FALSE           NA    NA            NA     NA           0
+10 55  FALSE  FALSE            2     6             0      7           0
+11 69   TRUE   TRUE           24    25            11     25           0
+12 70   TRUE   TRUE           25    25            11     25           0
+13 71   TRUE   TRUE           25    25            11     25           0
+Error in `select()`:
+! Can't select columns that don't exist.
+✖ Column `lo` doesn't exist.
+Backtrace:
+     ▆
+  1. ├─base::print(...)
+  2. ├─... %>% ...
+  3. ├─dplyr::select(...)
+  4. ├─dplyr:::select.data.frame(., rule, lo, hi, inside, hits, odds, p, holm_four, already_flagged)
+  5. │ └─tidyselect::eval_select(expr(c(...)), data = .data, error_call = error_call)
+  6. │   └─tidyselect:::eval_select_impl(...)
+  7. │     ├─tidyselect:::with_subscript_errors(...)
+  8. │     │ └─base::withCallingHandlers(...)
+  9. │     └─tidyselect:::vars_select_eval(...)
+ 10. │       └─tidyselect:::walk_data_tree(expr, data_mask, context_mask)
+ 11. │         └─tidyselect:::eval_c(expr, data_mask, context_mask)
+ 12. │           └─tidyselect:::reduce_sels(node, data_mask, context_mask, init = init)
+ 13. │             └─tidyselect:::walk_data_tree(new, data_mask, context_mask)
+ 14. │               └─tidyselect:::as_indices_sel_impl(...)
+ 15. │                 └─tidyselect:::as_indices_impl(...)
+ 16. │                   └─tidyselect:::chr_as_locations(x, vars, call = call, arg = arg)
+ 17. │                     └─vctrs::vec_as_location(...)
+ 18. └─vctrs (local) `<fn>`()
+ 19.   └─vctrs:::stop_subscript_oob(...)
+ 20.     └─vctrs:::stop_subscript(...)
+ 21.       └─rlang::abort(...)
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 94_claims/section_94q35_linked_interval.R"
+	User time (seconds): 0.77
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 117620
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35370
+	Voluntary context switches: 34
+	Involuntary context switches: 12
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 16
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Tue Dec 29 01:41:00 UTC 2026

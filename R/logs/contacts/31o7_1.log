@@ -1,0 +1,76 @@
+Tue Dec 29 05:17:26 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 31_panels/historical/section_31o7_july_heatmaps.R
+8c9ef4cd60f83f2254f21ea8495d2c5d7f4cbc477d19336f6990eff24bbb9bde  31_panels/historical/section_31o7_july_heatmaps.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       version                   group    QuerySet     TargetSet observed
+        <char>                  <char>      <char>        <char>    <int>
+1:     earlier Fig1_K119ub_in_cmpt_tad K119ub_down TAD_invariant      556
+2: replacement Fig1_K119ub_in_cmpt_tad K119ub_down TAD_invariant      639
+           padj    odds  stars     text   limit    fill     x     y  page
+          <num>   <num> <char>   <char>   <num>   <num> <int> <int> <int>
+1: 7.713182e-01  0.0271           +0.03 1.61592  0.0271     6     1     3
+2: 2.309998e-05 -0.3778    *** -0.38*** 1.66470 -0.3778     6     1     3
+       ink
+    <char>
+1: #172b3b
+2: #172b3b
+            QuerySet     TargetSet text_earlier text_replacement
+              <char>        <char>       <char>           <char>
+ 1:           DEG_up      TAD_down       -0.91*          -1.07**
+ 2:      K119ub_down TAD_invariant        +0.03         -0.38***
+ 3: K119ub_invariant        TAD_up     +0.21***          +0.14**
+ 4:        K119ub_up TAD_invariant        -0.04          +0.13**
+ 5:  K27ac_invariant TAD_invariant        -0.04          -0.12**
+ 6: K27me3_invariant TAD_invariant      -0.20**         -0.23***
+ 7:         TAD_down        A_cmpt      +0.86**         +0.91***
+ 8:       loops_down TAD_invariant     -0.99***          -0.63**
+ 9:       loops_down        TAD_up      -1.37**           -0.79*
+10:         loops_up      TAD_down       -1.17*          -1.24**
+Saved 11 pages in 31_panels/historical/july_maps/earlier.pdf 
+Saved 7 pages in 31_panels/historical/july_maps/replacement.pdf 
+	Command being timed: "Rscript 31_panels/historical/section_31o7_july_heatmaps.R"
+	User time (seconds): 5.63
+	System time (seconds): 0.10
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 214240
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 59372
+	Voluntary context switches: 51
+	Involuntary context switches: 11
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 05:17:32 UTC 2026

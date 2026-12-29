@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_87_precision.py", line 100, in capture_support
+    source['region_study']()
+  File "/data2/codex/research/investigations/discordance/logs/initial_sensitivity.py.txt", line 142, in region_study
+    analyze(label,obs,{k:a[ix] for k,a in b.items()},y.loc[ix].reset_index(drop=True),z,keys,
+  File "/data2/codex/research/R/verification/external/replay_87_precision.py", line 97, in observe
+    return analyze(label,d,records,y,z,terms,atac,*a,**kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/discordance/logs/initial_sensitivity.py.txt", line 66, in analyze
+    err,groups=within_day(t,v,keys_o)
+               ^^^^^^^^^^^^^^^^^^^^^^
+  File "/data2/codex/research/investigations/discordance/logs/initial_sensitivity.py.txt", line 35, in within_day
+    a=v[k][:,ix]
+      ~~~~^^^^^^
+IndexError: index 8 is out of bounds for axis 1 with size 2

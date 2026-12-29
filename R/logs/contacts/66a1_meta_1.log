@@ -1,0 +1,77 @@
+Sat Dec 26 15:27:51 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 66_noncg/section_66a1_assay_controls.R
+3bf5c1a6d9c7f0c8e53ae6bebdf5bb54162ad9e8a7f8de3620bd2fc2e9572487  66_noncg/section_66a1_assay_controls.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   sample_id genotype    sex    Y_over_X lambda_ch_rate lambda_ca_rate
+      <char>   <char> <char>       <num>          <num>          <num>
+1:   ctrl_M1     ctrl      M 0.530124617     0.01326470    0.010631736
+2:   ctrl_M2     ctrl      M 0.516328418     0.00992853    0.007868544
+3:   ctrl_F1     ctrl      F 0.008735031     0.01019237    0.007900387
+4:   ctrl_F2     ctrl      F 0.010909443     0.01118056    0.008668880
+5:    mut_M1      mut      M 0.567302660     0.00866961    0.006545781
+6:    mut_M2      mut      M 0.503990609     0.01623241    0.012507255
+7:    mut_F1      mut      F 0.008978936     0.01175116    0.009231191
+8:    mut_F2      mut      F 0.010851789     0.01814481    0.012953963
+   lambda_cy_rate puc19_cpg_rate
+            <num>          <num>
+1:     0.01507516         0.9857
+2:     0.01136696         0.9869
+3:     0.01178092         0.9814
+4:     0.01290286         0.9874
+5:     0.01012538         0.9018
+6:     0.01877849         0.7959
+7:     0.01349423         0.8636
+8:     0.02172522         0.8489
+   sample_id  Y_over_X autosomes_CHG autosomes_CHH autosomes_CpG
+      <char>     <num>         <num>         <num>         <num>
+1: ctrl_3139 0.5407202    0.01109188    0.01488185     0.7837747
+2:  mut_3391 0.5554666    0.01136778    0.01470208     0.7772954
+3: ctrl_3200 0.5133981    0.01082135    0.01389834     0.7819591
+4:  mut_3201 0.5138149    0.01118404    0.01417309     0.7839365
+Saved deep and pilot controls in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66a1_assay_controls.R"
+	User time (seconds): 0.57
+	System time (seconds): 0.07
+	Percent of CPU this job got: 93%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 101348
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 16
+	Minor (reclaiming a frame) page faults: 30534
+	Voluntary context switches: 93
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 8272
+	File system outputs: 48
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:27:52 UTC 2026

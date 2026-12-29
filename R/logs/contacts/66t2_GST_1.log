@@ -1,0 +1,133 @@
+Sat Dec 26 17:06:56 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66t2_gene_assignments.R
+cd61aacc263dca9a75306a27764d850ed662c73fc9504df9687fc069a6d76ae1  66_noncg/section_66t2_gene_assignments.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     gene mecp2_n_peaks measured_conc nearest nearest_ties mecp2_nearest_fold
+   <char>         <int>         <int>   <int>        <int>              <num>
+1:  Grip2            16            16    3077            1           1.307996
+   mecp2_nearest_fdr       simple    weighted any_sig any_gain any_loss
+               <num>        <num>       <num>  <lgcl>   <lgcl>   <lgcl>
+1:      0.0001323499 -0.002904888 0.002312588    TRUE     TRUE     TRUE
+    input_row    Chr    Start      End     Conc         Fold          FDR
+        <int> <char>    <int>    <int>    <num>        <num>        <num>
+ 1:      3077   chr6 91806195 91806595 5.540580  1.307996176 0.0001323499
+ 2:      5720   chr6 91785409 91785809 5.494875 -0.972901709 0.0067809459
+ 3:     18324   chr6 91778828 91779228 3.354198 -0.253814556 0.3065926029
+ 4:     36900   chr6 91817980 91818380 6.082858 -0.101633418 0.6146562879
+ 5:     41312   chr6 91793612 91794012 3.053707  0.086283584 0.6574989411
+ 6:     42958   chr6 91810633 91811033 4.903187  0.082626123 0.6706333932
+ 7:     57960   chr6 91792194 91792594 3.730639 -0.060888575 0.7706094916
+ 8:     58444   chr6 91800997 91801397 5.730717 -0.052033040 0.7738155068
+ 9:     67989   chr6 91816025 91816425 5.012112 -0.043833393 0.8159101254
+10:     86330   chr6 91829657 91830057 4.593049 -0.031673833 0.8783572838
+11:     94385   chr6 91780269 91780669 3.916312 -0.021669034 0.8990158521
+12:     95389   chr6 91813591 91813991 4.007174 -0.027826926 0.9013445637
+13:    110346   chr6 91840889 91841289 5.777553  0.018205256 0.9330394432
+14:    139063   chr6 91777262 91777662 3.489510 -0.006564944 0.9773953519
+15:    143281   chr6 91791289 91791689 3.671097  0.005650347 0.9823334137
+16:    187821   chr6 91847449 91847849 1.795805  0.025599736 1.0000000000
+    distanceToTSS
+            <int>
+ 1:           723
+ 2:         10435
+ 3:         17016
+ 4:          8870
+ 5:          2232
+ 6:         -3177
+ 7:          3650
+ 8:         -4753
+ 9:         -8569
+10:         -2407
+11:         15575
+12:         -6135
+13:        -13639
+14:         18582
+15:          4555
+16:        -20199
+108 unassigned peaks, 21195 symbols and 1583 nearest ties
+       
+        FALSE TRUE
+  FALSE  6758  359
+  TRUE   8620 1204
+                                  category     n n_in_tested pct_of_tested
+                                    <char> <int>       <int>         <num>
+ 1:                     Gene bodies tested 20969       20969    100.000000
+ 2:        Significant 5mC change (q<0.05) 10775       10775     51.385378
+ 3:       5mC Hypermethylated (mut > ctrl)  7513        7513     35.829081
+ 4:        5mC Hypomethylated (mut < ctrl)  3262        3262     15.556297
+ 5:         Coordinated (mC up / hmC down)  6589        6589     31.422576
+ 6:              Genes with any MeCP2 peak 21195       16941    101.077781
+ 7: Genes with sig MeCP2 change (FDR<0.05)  2570        1976     12.256188
+ 8:                Genes with sig MeCP2 Up  2052        1563      9.785874
+ 9:              mC Hyper + any MeCP2 peak  6862        6862     32.724498
+10:                mC Hyper + sig MeCP2 Up   947         947      4.516191
+    pct_within_tested
+                <num>
+ 1:        100.000000
+ 2:         51.385378
+ 3:         35.829081
+ 4:         15.556297
+ 5:         31.422576
+ 6:         80.790691
+ 7:          9.423435
+ 8:          7.453860
+ 9:         32.724498
+10:          4.516191
+     gene       simple    weighted gb_log2fc simple_status weighted_status
+   <char>        <num>       <num>     <num>        <char>          <char>
+1:  Grip2 -0.002904888 0.002312588 -0.043689    MeCP2 Down        MeCP2 Up
+   weighted_status     full_status available     N
+            <char>          <char>    <lgcl> <int>
+1: Not Significant Not Significant      TRUE 19679
+2: Not Significant Not Significant     FALSE  2479
+3: Not Significant        MeCP2 Up      TRUE    80
+4: Not Significant      MeCP2 Down      TRUE    32
+5:      MeCP2 Down      MeCP2 Down      TRUE    34
+6:        MeCP2 Up        MeCP2 Up      TRUE    79
+Saved all GST assignments and the two historical populations under 66_noncg/tables/legacy86 
+	Command being timed: "Rscript 66_noncg/section_66t2_gene_assignments.R"
+	User time (seconds): 4.13
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.26
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 247588
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 70691
+	Voluntary context switches: 29
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 17872
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:07:01 UTC 2026

@@ -1,0 +1,49 @@
+Mon Dec 28 23:45:23 UTC 2026
+ Rscript 65_gst_genes/section_65gg23_gst_sampling.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr1_GL456211_random, chr5_JH584299_random, chr4_GL456216_random, chrX_GL456233_random, chr4_JH584292_random, chr4_JH584294_random
+  - in 'y': chrM, chrUn_GL456370
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+   autosome cre_hit artifact_hit      N
+     <lgcl>  <lgcl>       <lgcl>  <int>
+1:     TRUE   FALSE        FALSE 198758
+2:    FALSE   FALSE        FALSE   3135
+3:     TRUE    TRUE        FALSE    757
+       group   loss equal  gain
+      <char>  <int> <int> <int>
+1:        up      0     0  7518
+2:      down   1194     0     0
+3: invariant 110401    50 79595
+       group subset      n observed increase decrease gain5 loss5    mean_pp
+      <char> <char>  <int>    <int>    <int>    <int> <int> <int>      <num>
+1:      down    all   1194     1194       95     1099     4   749 -7.0366390
+2:      down  clean   1194     1194       95     1099     4   749 -7.0366390
+3:      down   noCG     25       25        0       25     0    21 -9.4389154
+4: invariant    all 190046   189986    82599   107357  8667  6824 -0.1341755
+5: invariant  clean 190046   189986    82599   107357  8667  6824 -0.1341755
+6: invariant   noCG   5750     5723     2953     2768   696   250  0.8671135
+7:        up    all   7518     7518     7395      123  6406     6 12.1554657
+8:        up  clean   7518     7518     7395      123  6406     6 12.1554657
+9:        up   noCG    634      634      623       11   585     2 14.9079205
+     median_pp gain5_tolerant loss5_tolerant
+         <num>          <int>          <int>
+1: -6.70360058              4            749
+2: -6.70360058              4            749
+3: -8.54270824              0             21
+4: -0.25722175           8666           6822
+5: -0.25722175           8666           6822
+6:  0.07890759            696            250
+7: 11.00600751           6406              6
+8: 11.00600751           6406              6
+9: 13.87352231            585              2
+       group     N
+      <char> <int>
+1:        up  7518
+2:      down  1194
+3: invariant  1200
+Saved 9912 independent verification windows in 65_gst_genes/tables 
+Mon Dec 28 23:45:35 UTC 2026

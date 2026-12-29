@@ -1,0 +1,100 @@
+Sun Dec 27 12:52:31 UTC 2026
+Rscript 59_masking/section_59a_visible_sequence.R
+4b010472ead7c3b36cf903b2b0d5724b72f185a8452acf3156838f4f26d0e104  59_masking/section_59a_visible_sequence.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    source selected      n
+1       ac    FALSE    980
+2       ac     TRUE  24166
+3     atac    FALSE   2424
+4     atac     TRUE  67412
+5    frank    FALSE  26818
+6    frank     TRUE  84977
+7  lineage    FALSE  74482
+8  lineage     TRUE 183570
+9      me3    FALSE    734
+10     me3     TRUE  17460
+11    ring    FALSE    428
+12    ring     TRUE  16433
+13      ub    FALSE   1746
+14      ub     TRUE  39098
+  chrom    center row selected direction n_core n_flank source  i ub_direction
+1  chr6  51851679   0     TRUE      gain      5      46     ub  0         gain
+2 chr16  41675067  10     TRUE      gain      2      24     ub 10         gain
+3  chr2 141816959  37     TRUE      gain      2      23     ub 37         gain
+4  chr5  39325283  43     TRUE      gain      3      14     ub 43         gain
+5 chr12  89554330  53     TRUE      gain      3      19     ub 53         gain
+6 chr16  41745234  64     TRUE      gain      4      22     ub 64         gain
+  ring_direction ac_direction me3_direction atac_direction
+1           gain         loss          gain           none
+2           gain         loss          none           none
+3           gain         loss          none           none
+4           gain         loss          none           none
+5           gain         loss          none           none
+6           gain         loss          none           loss
+chr3 1097188 observed dyads, 670380 visible in both bases
+chr4 1191131 observed dyads, 752502 visible in both bases
+chr2 1407369 observed dyads, 929544 visible in both bases
+       pos  all unmasked flanks75 masked
+17 3006781 TRUE     TRUE    FALSE  FALSE
+18 3006880 TRUE     TRUE    FALSE  FALSE
+34 3011549 TRUE     TRUE    FALSE  FALSE
+43 3013931 TRUE     TRUE    FALSE  FALSE
+98 3021011 TRUE     TRUE    FALSE  FALSE
+99 3021024 TRUE     TRUE    FALSE  FALSE
+  summit_unmasked bases75 bases200 bases500 bases2000 bases5000
+1               1     151      401      791      3366      9127
+2               1     151      401      718      2921      7029
+3               1     151      401      712      2257      4671
+4               1     151      401     1001      3015      5856
+5               1     151      401     1001      2442      6387
+6               1     151      401     1001      3091      7077
+chr1 1362577 observed dyads, 841563 visible in both bases
+chr6 1079085 observed dyads, 674676 visible in both bases
+chr5 1236917 observed dyads, 801515 visible in both bases
+chr8 1050189 observed dyads, 699906 visible in both bases
+chr7 1088826 observed dyads, 679121 visible in both bases
+chr9 1002083 observed dyads, 650646 visible in both bases
+chr10 1021824 observed dyads, 658291 visible in both bases
+chr12 874406 observed dyads, 553474 visible in both bases
+chr11 1083033 observed dyads, 735910 visible in both bases
+chr15 800356 observed dyads, 522414 visible in both bases
+chr16 696644 observed dyads, 441274 visible in both bases
+chr13 912924 observed dyads, 579252 visible in both bases
+chr14 841883 observed dyads, 528675 visible in both bases
+chr19 511697 observed dyads, 344407 visible in both bases
+chr18 667246 observed dyads, 430971 visible in both bases
+chr17 773350 observed dyads, 502303 visible in both bases
+# A tibble: 4 × 3
+  grid        dyads summits
+  <chr>       <dbl>   <int>
+1 all      18698728  433116
+2 flanks75  9446470  433116
+3 masked    6701904  433116
+4 unmasked 11996824  433116
+433116 anchors with sequence support under 59_masking 
+	Command being timed: "Rscript 59_masking/section_59a_visible_sequence.R"
+	User time (seconds): 119.30
+	System time (seconds): 23.92
+	Percent of CPU this job got: 325%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:43.98
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2259528
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 11054807
+	Voluntary context switches: 3874
+	Involuntary context switches: 378
+	Swaps: 0
+	File system inputs: 1070896
+	File system outputs: 122976
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 12:53:15 UTC 2026

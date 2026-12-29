@@ -1,0 +1,27 @@
+Tue Dec 29 04:40:44 UTC 2026
+Rscript 65_gst_runs/section_65ga07b_mapped_depth.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 2 × 6
+  table  column   percent_from_reference lowest_other highest_other within_range
+  <chr>  <chr>                     <dbl>        <dbl>         <dbl> <lgl>       
+1 aug    S48mut1                   -1.41       -1.15          1.33  FALSE       
+2 agemut P90_mut1                  -1.24       -0.980         0.687 FALSE       
+# A tibble: 6 × 7
+  table   definition  columns mean_product population_cv_pct sample_cv_pct
+  <chr>   <chr>         <int>        <dbl>             <dbl>         <dbl>
+1 agectrl without_S48      15    24432699.             0.783         0.810
+2 agemut  without_S48      14    24291901.             0.488         0.507
+3 aug     without_S48      13    19409848.             0.715         0.744
+4 agectrl all              15    24432699.             0.783         0.810
+5 agemut  all              15    24271863.             0.564         0.584
+6 aug     all              14    19390328.             0.779         0.808
+# ℹ 1 more variable: q15_cv_pct <dbl>
+# A tibble: 2 × 7
+  index library          assigned mapped_reads multiplier product difference_pct
+  <int> <chr>            <lgl>           <int>      <dbl>   <dbl>          <dbl>
+1    21 260404_index_21… TRUE         38185648      0.649  2.48e7           1.42
+2    17 260404_index_17… FALSE        46970594      0.649  3.05e7          24.8 
+Saved library denominators and both S48 definitions in 65_gst_runs/tables 
+Tue Dec 29 04:40:45 UTC 2026

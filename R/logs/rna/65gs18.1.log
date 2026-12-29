@@ -1,0 +1,36 @@
+Mon Dec 28 22:53:15 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst  Rscript 65_gst_scale/section_65gs18_scale_figure.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  endpoint  kind           pool n_genes      median frac_negative
+1 restored rnorm  8v8_all_adult   20083 -0.31878555     0.9612110
+2 restored rnorm 7v7_diffbind14   20083 -0.22779794     0.9278494
+3 restored  norm  8v8_all_adult   20083 -0.12270592     0.8346363
+4 restored  norm 7v7_diffbind14   20083 -0.10061806     0.7847931
+5 restored share  8v8_all_adult   20061 -0.11098637     0.8214446
+6 restored share 7v7_diffbind14   20054 -0.09409636     0.7781490
+     measurement        collection
+1     Percentile     All 16 adults
+2     Percentile 14 primary adults
+3           RPKM     All 16 adults
+4           RPKM 14 primary adults
+5 Fragment share     All 16 adults
+6 Fragment share 14 primary adults
+# A tibble: 12 × 6
+   scale         n_windows call      n measurement     signed
+   <chr>             <int> <chr> <int> <fct>            <int>
+ 1 diffbind_full    199515 up     7375 Full library      7375
+ 2 diffbind_full    199515 down   1318 Full library     -1318
+ 3 share_q30u       199515 up     7413 Unique pairs      7413
+ 4 share_q30u       199515 down   1034 Unique pairs     -1034
+ 5 aut_q15          199515 up     7400 Autosomal pairs   7400
+ 6 aut_q15          199515 down   1021 Autosomal pairs  -1021
+ 7 percentile       199515 up     6725 Percentile        6725
+ 8 percentile       199515 down   2032 Percentile       -2032
+ 9 rle_peaks        199515 up     7478 Median ratios     7478
+10 rle_peaks        199515 down   1029 Median ratios    -1029
+11 outside          199515 up     7458 Outside peaks     7458
+12 outside          199515 down   1010 Outside peaks    -1010
+Saved the plotting tables and 65_gst_scale/figures/reference_scale.pdf 
+Mon Dec 28 22:53:17 UTC 2026

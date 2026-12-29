@@ -1,0 +1,72 @@
+Sat Dec 26 12:32:10 UTC 2026
+Rscript 17_introns/section_17h_external_gradients.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+Loading required package: edgeR
+Loading required package: limma
+                 gid bp_first bp_last mean_first  mean_last intronic_ratio
+1 ENSMUSG00000000001    11302    7856  92.833333  71.416667    -0.24530478
+2 ENSMUSG00000000028     7449    7882   2.166667   3.916667     1.76813666
+3 ENSMUSG00000000049    20637    8195   3.833333   0.000000    -0.05196946
+4 ENSMUSG00000000085    37195   31752 201.416667 219.500000     0.18044694
+5 ENSMUSG00000000125    12843    9566   2.166667   2.833333     1.90311710
+6 ENSMUSG00000000127    69281   71322 254.750000 365.000000     0.04475499
+  measured
+1     TRUE
+2    FALSE
+3    FALSE
+4     TRUE
+5    FALSE
+6     TRUE
+  contrast ends prior threshold threshold_basis       group metric n_genes
+1     etv1 main   0.5        10     all_samples parent_main  ratio    1380
+2     etv1 main   0.5        10     all_samples parent_main  first    1380
+3     etv1 main   0.5        10     all_samples parent_main   last    1380
+4     etv1 main   0.5        10     all_samples parent_main  total    1380
+       effect      ci_low    ci_high welch_df n_control n_perturbed
+1 0.008275442 -0.03187484 0.04842573 9.126537         6           6
+2 0.055501674 -0.07411041 0.18511375 8.002888         6           6
+3 0.063777116 -0.06306360 0.19061784 8.585761         6           6
+4 0.057751564 -0.05711536 0.17261849 8.091294         6           6
+implementation_check sense etv1_provisional 6022 genes
+16_external_rna/stages/implementation_check/raw_fans_gene_gradients.tsv.gz 6022 rows
+16_external_rna/stages/implementation_check/raw_fans_library_gradients.tsv 396 rows
+16_external_rna/stages/implementation_check/raw_fans_individual_gradients.tsv.gz 1584 rows
+fans_provisional sense etv1_provisional 6022 genes
+16_external_rna/stages/fans_provisional/raw_fans_gene_gradients.tsv.gz 6022 rows
+16_external_rna/stages/fans_provisional/raw_fans_library_gradients.tsv 396 rows
+16_external_rna/stages/fans_provisional/raw_fans_individual_gradients.tsv.gz 4752 rows
+fans_confirmed sense etv1 6022 genes
+fans_confirmed sense etv1_all12 6022 genes
+fans_confirmed sense fans_top_ctrl_minus_etv1_ctrl 6022 genes
+fans_confirmed sense slc8a1_all12 6022 genes
+fans_confirmed sense top1_2b 6022 genes
+fans_confirmed sense top1_2b_all12 6022 genes
+fans_confirmed sense top1_2b_alt_fingerprint 6022 genes
+fans_confirmed sense top1_2b_metadata_last6 6022 genes
+16_external_rna/stages/fans_confirmed/raw_fans_gene_gradients.tsv.gz 48176 rows
+16_external_rna/stages/fans_confirmed/raw_fans_library_gradients.tsv 2636 rows
+16_external_rna/stages/fans_confirmed/raw_fans_individual_gradients.tsv.gz 34712 rows
+16_external_rna/stages/fans_confirmed/raw_fans_gradient_direct.tsv 1 rows
+implementation_check noclip etv1_provisional 6022 genes
+16_external_rna/stages/implementation_check/raw_fans_gene_gradients_noclip.tsv.gz 6022 rows
+16_external_rna/stages/implementation_check/raw_fans_library_gradients_noclip.tsv 72 rows
+16_external_rna/stages/implementation_check/raw_fans_individual_gradients_noclip.tsv.gz 288 rows
+fans_provisional noclip etv1_provisional 6022 genes
+16_external_rna/stages/fans_provisional/raw_fans_gene_gradients_noclip.tsv.gz 6022 rows
+16_external_rna/stages/fans_provisional/raw_fans_library_gradients_noclip.tsv 72 rows
+16_external_rna/stages/fans_provisional/raw_fans_individual_gradients_noclip.tsv.gz 864 rows
+fans_confirmed noclip etv1 6022 genes
+fans_confirmed noclip etv1_all12 6022 genes
+fans_confirmed noclip fans_top_ctrl_minus_etv1_ctrl 6022 genes
+fans_confirmed noclip slc8a1_all12 6022 genes
+fans_confirmed noclip top1_2b 6022 genes
+fans_confirmed noclip top1_2b_all12 6022 genes
+fans_confirmed noclip top1_2b_alt_fingerprint 6022 genes
+fans_confirmed noclip top1_2b_metadata_last6 6022 genes
+16_external_rna/stages/fans_confirmed/raw_fans_gene_gradients_noclip.tsv.gz 48176 rows
+16_external_rna/stages/fans_confirmed/raw_fans_library_gradients_noclip.tsv 480 rows
+16_external_rna/stages/fans_confirmed/raw_fans_individual_gradients_noclip.tsv.gz 6320 rows
+16_external_rna/stages/fans_confirmed/raw_fans_gradient_direct_noclip.tsv 1 rows
+Sat Dec 26 12:32:35 UTC 2026

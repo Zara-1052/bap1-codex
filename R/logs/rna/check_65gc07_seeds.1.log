@@ -1,0 +1,50 @@
+Mon Dec 28 22:12:22 UTC 2026
+ Rscript verification/rna/check_65gc07_seeds.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+ashr 2.2.63 mixsqp 0.3.54 
+function (X, tol) 
+{
+    r <- min(dim(X))
+    k <- 2
+    while (TRUE) {
+        out <- tryCatch(irlba(X, k, tol = 1, svtol = 0.01 * tol), 
+            error = function(e) NULL, warning = function(e) NULL)
+        if (is.null(out)) 
+            return(NULL)
+        else if (k == r) 
+            break
+        else if (min(out$d) < tol) 
+            break
+        else k <- min(2 * k, r)
+    }
+    i <- which(out$d > tol)
+    if (length(i) < 2) 
+        i <- 1:2
+    d <- out$d[i]
+    U <- out$u[, i]
+    V <- out$v[, i]
+    U <- scale.cols(U, sqrt(d))
+    V <- scale.cols(V, sqrt(d))
+    return(list(U = U, V = V))
+}
+<bytecode: 0x56107f8baba8>
+<environment: namespace:mixsqp>
+1 truncated SVD permitted TRUE random state changed TRUE 
+2 truncated SVD permitted TRUE random state changed TRUE 
+3 truncated SVD permitted TRUE random state changed TRUE 
+1 truncated SVD permitted FALSE random state changed FALSE 
+           trial      n outside      max_abs first                    worst
+1 first unseeded 397170  334353 5.978738e-06     3 chr1:105449102-105449502
+2 fixed 20261219 397170  334353 5.978738e-06     3 chr1:105449102-105449502
+3         seed 1 397170  334353 5.978738e-06     3 chr1:105449102-105449502
+4         seed 2 397170  334353 5.978738e-06     3 chr1:105449102-105449502
+5         seed 3 397170  334353 5.978738e-06     3 chr1:105449102-105449502
+6   SVD disabled 397170  334353 5.978738e-06     3 chr1:105449102-105449502
+  reference   current changed_sign changed_call changed_gt1
+1 -2.084997 -2.085003            0            0           0
+2 -2.084997 -2.085003            0            0           0
+3 -2.084997 -2.085003            0            0           0
+4 -2.084997 -2.085003            0            0           0
+5 -2.084997 -2.085003            0            0           0
+6 -2.084997 -2.085003            0            0           0
+Mon Dec 28 22:14:21 UTC 2026

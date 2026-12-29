@@ -1,0 +1,43 @@
+Sun Dec 27 13:43:29 UTC 2026
+Rscript 29_sides/section_29s24_timing_figure.R
+Error in `scale_colour_manual()`:
+! Continuous value supplied to a discrete scale.
+ℹ Example values: 0.39.
+Backtrace:
+     ▆
+  1. └─ggplot2::ggsave(...)
+  2.   └─base::lapply(plot, grid.draw)
+  3.     ├─grid (local) FUN(X[[i]], ...)
+  4.     └─ggplot2 (local) `grid.draw.ggplot2::ggplot`(X[[i]], ...)
+  5.       ├─base::print(x)
+  6.       └─patchwork:::print.patchwork(x)
+  7.         └─patchwork:::build_patchwork(plot, plot$layout$guides %||% "auto")
+  8.           └─base::lapply(x$plots, plot_table, guides = guides)
+  9.             ├─patchwork (local) FUN(X[[i]], ...)
+ 10.             └─patchwork:::plot_table.patchwork(X[[i]], ...)
+ 11.               └─patchwork:::build_patchwork(get_patches(x), guides)
+ 12.                 └─base::lapply(x$plots, plot_table, guides = guides)
+ 13.                   ├─patchwork (local) FUN(X[[i]], ...)
+ 14.                   └─patchwork:::plot_table.ggplot(X[[i]], ...)
+ 15.                     └─ggplot2::ggplotGrob(x)
+ 16.                       ├─ggplot2::ggplot_gtable(ggplot_build(x))
+ 17.                       │ └─ggplot2:::attach_plot_env(data@plot@plot_env)
+ 18.                       │   └─base::options(ggplot2_plot_env = env)
+ 19.                       ├─ggplot2::ggplot_build(x)
+ 20.                       └─ggplot2 (local) `ggplot_build.ggplot2::ggplot`(x)
+ 21.                         └─base::lapply(data, npscales$train_df)
+ 22.                           └─ggplot2 (local) FUN(X[[i]], ...)
+ 23.                             └─ggplot2 (local) train_df(..., self = self)
+ 24.                               └─base::lapply(self$scales, function(scale) scale$train_df(df = df))
+ 25.                                 └─ggplot2 (local) FUN(X[[i]], ...)
+ 26.                                   └─scale$train_df(df = df)
+ 27.                                     └─ggplot2 (local) train_df(..., self = self)
+ 28.                                       └─self$train(df[[aesthetic]])
+ 29.                                         └─ggplot2 (local) train(..., self = self)
+ 30.                                           └─self$range$train(...)
+ 31.                                             └─scales::train_discrete(...)
+ 32.                                               └─cli::cli_abort(...)
+ 33.                                                 └─rlang::abort(...)
+Execution halted
+Sun Dec 27 13:43:30 UTC 2026
+status=1

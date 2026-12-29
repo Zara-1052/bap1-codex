@@ -1,0 +1,105 @@
+Sun Dec 27 11:14:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 36_architecture/section_36e3_molecular_changes.R
+765af28272fa936b30b4ffa882487a7987339fe1077fbec2025d083c4c7bf3b8  36_architecture/section_36e3_molecular_changes.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      contrast    estimate          lo            hi       chr_lo      chr_hi
+        <char>       <num>       <num>         <num>        <num>       <num>
+1:  controlAge  0.13805779  0.12668217  0.1494334065  0.005950753  0.28420584
+2:      mutAge -0.01920690 -0.03811100 -0.0003027945 -0.135292157  0.10943383
+3:       early -0.03623649 -0.05496681 -0.0175061667 -0.043908579 -0.02839927
+4:       adult -0.19350118 -0.20832495 -0.1786774026 -0.226559270 -0.16279942
+5: interaction -0.15726469 -0.17693707 -0.1375923058 -0.188375764 -0.12905644
+6:    mean_age  0.05942544  0.04958925  0.0692616342 -0.065359603  0.19621774
+              r
+          <num>
+1:  0.043574685
+2: -0.007044724
+3: -0.255874662
+4: -0.233941491
+5: -0.207508219
+6:  0.020273139
+RNA_gene with 1359 windows and group sizes 5 5 7 7 
+RNA_sub with 1691 windows and group sizes 7 7 
+RNA_sum with 1691 windows and group sizes 7 7 
+ac with 1691 windows and group sizes 4 4 5 5 
+atac with 1691 windows and group sizes 6 6 
+fraction with 1690 windows and group sizes 4 4 4 4 
+hmc with 1690 windows and group sizes 4 4 4 4 
+k36me2 with 1691 windows and group sizes 5 5 
+k36me3 with 1691 windows and group sizes 6 6 
+mc with 1690 windows and group sizes 4 4 4 4 
+me3 with 1691 windows and group sizes 4 4 4 4 
+ring with 1691 windows and group sizes 3 3 
+total with 1690 windows and group sizes 4 4 4 4 
+ub with 1691 windows and group sizes 4 4 6 6 
+        mark  bins     estimate           lo           hi           r
+      <char> <int>        <num>        <num>        <num>       <num>
+ 1: RNA_gene  1359 -0.041348558 -0.067498213 -0.015198903 -0.13851073
+ 2:  RNA_sub  1691 -0.028707542 -0.048051827 -0.009363257 -0.14927633
+ 3:  RNA_sum  1691 -0.053494562 -0.087994482 -0.018994642 -0.15762362
+ 4:       ac  1691 -0.052658614 -0.097630330 -0.007686897 -0.17559538
+ 5:     atac  1691  0.010668464 -0.031768112  0.053105040  0.11341223
+ 6: fraction  1690 -0.251598458 -0.271194723 -0.232002193 -0.23965192
+ 7:      hmc  1690 -0.193501177 -0.208324952 -0.178677403 -0.23394149
+ 8:   k36me2  1691  0.019582623 -0.009056155  0.048221401  0.10846633
+ 9:   k36me3  1691  0.003971106 -0.015925902  0.023868115  0.02681366
+10:       mc  1690  0.278877532  0.242152662  0.315602402  0.25898134
+11:      me3  1691  0.108581675  0.017851936  0.199311414  0.22310931
+12:     ring  1691  0.024473534 -0.015448274  0.064395342  0.11117849
+13:    total  1690  0.085376355  0.058693163  0.112059546  0.12516530
+14:       ub  1691  0.070501703  0.011240281  0.129763124  0.23501585
+Excluded from this grid Pmepa1 Bend7 Svil Pced1b 
+     name   idx    mature      h_age       aged pc_interaction control_age
+   <char> <int>     <num>      <num>      <num>          <num>       <num>
+1: Adgrl2   528 -133.6524  -84.82939 -235.62640   -0.267907407   -1.570647
+2: Gabra6  1578  579.7490  -18.71614  -79.45863   -0.007905983          NA
+3:   Ntn1  1604 -171.5668 -213.79928  104.01789   -0.123418803   -1.214899
+4:  Clip4  2303 -299.3224 -355.27101  -40.79811    0.149308333   -1.279351
+5:  Pkdcc  2314 -262.6565 -391.96695  -55.52745    0.107427350   -1.188453
+Saved 594 contact and molecular associations in 36_architecture/tables 
+	Command being timed: "Rscript 36_architecture/section_36e3_molecular_changes.R"
+	User time (seconds): 9.59
+	System time (seconds): 0.67
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 511624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 331368
+	Voluntary context switches: 1872
+	Involuntary context switches: 69
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 11:14:45 UTC 2026

@@ -1,0 +1,80 @@
+Mon Dec 28 23:34:33 UTC 2026
+BAP1_PEAK_START=workbook export BAP1_MAP_GENES=10_rna/requantified/models/salmon_adult_adjusted_genes.tsv BAP1_MAP_TARGET=23_peak_coordinates/tables/26_background/rna/requantified;  Rscript 26_background/section_26i_rna.R
+          reason     N
+          <char> <int>
+1: outside model 23548
+2:      eligible 20672
+3:  nonautosomal  4220
+                 gene_id gene_symbol  chrom     start       end    mb
+                  <char>      <char> <char>     <int>     <int> <int>
+1: ENSMUSG00000042793.13        Lgr6   chr1 134983300 135105276   135
+2: ENSMUSG00000031506.11       Ptpn7   chr1 135132699 135145317   135
+3: ENSMUSG00000026426.10       Arl8a   chr1 135146823 135156269   135
+4:  ENSMUSG00000085311.1     Gm15445   chr1 135152962 135153806   135
+5:  ENSMUSG00000026424.8     Gpr37l1   chr1 135160233 135167681   135
+6:  ENSMUSG00000079139.4      Gm4204   chr1 135231994 135233225   135
+      baseMean log2FoldChange      padj    len   loglen     logbm
+         <num>          <num>     <num>  <int>    <num>     <num>
+1:  50.7194761    -0.01038204 0.9909075 121976 5.086274 5.6926358
+2:  15.1036580    -0.45667670 0.6482844  12618 4.100991 4.0093165
+3: 512.2405753     0.09572940 0.6503607   9446 3.975248 9.0034914
+4:  22.3057616    -0.00637246 0.9960504    844 2.926342 4.5426148
+5: 430.0793000    -0.07415121 0.8586768   7448 3.872040 8.7518095
+6:   0.8207983     0.08654996        NA   1231 3.090258 0.8645711
+   map_q     n     mean_lfc frac_significant median_len_kb         map
+   <int> <int>        <num>            <num>         <num>       <num>
+1:     0  3902  0.031779022       0.04331112       12.1835 -0.45596295
+2:     1  3886  0.021338424       0.05404014       14.7605 -0.30551616
+3:     2  3891 -0.007904095       0.07324595       18.1040 -0.18371391
+4:     3  3893 -0.028072246       0.06858464       18.0420 -0.04274737
+5:     4  3885 -0.108909198       0.12432432       18.4750  0.21530017
+    frac_down    frac_up n_missing_adj n_any n_down  n_up historical_overcount
+        <num>      <num>         <int> <int>  <int> <int>                <int>
+1: 0.01204511 0.03126602           684   169     47   122                  122
+2: 0.02470407 0.02933608           698   210     96   114                  114
+3: 0.03803649 0.03520946           656   285    148   137                  137
+4: 0.04289751 0.02568713           703   267    167   100                  100
+5: 0.09317889 0.03114543           656   483    362   121                  121
+   group stratum     n         rho
+   <num>  <char> <int>       <num>
+1:     3  expr_q  4864 -0.16688018
+2:     2  expr_q  4864 -0.11912863
+3:     1  expr_q  4864 -0.07652926
+4:     0  expr_q  4865 -0.06007135
+5:     3   len_q  4864 -0.14665669
+6:     0   len_q  4865 -0.10275489
+7:     1   len_q  4864 -0.05247372
+8:     2   len_q  4864 -0.08038325
+9:     0 overall 19457 -0.09148053
+Empty data.table (0 rows and 7 cols): gene_id,gene_symbol,chrom,start,end,own_reported...
+          term     n chromosomes     estimate          se  statistic
+        <char> <int>       <int>        <num>       <num>      <num>
+1: (Intercept) 19457          19 -0.160455198 0.024125774 -6.6507794
+2:      ub_map 19457          19 -0.220689058 0.024557503 -8.9866245
+3:      loglen 19457          19  0.027864599 0.006514981  4.2770039
+4:       logbm 19457          19 -0.001215886 0.002162858 -0.5621664
+              p           lo           hi
+          <num>        <num>        <num>
+1: 2.915451e-11 -0.207740845 -0.113169550
+2: 2.549399e-19 -0.268820880 -0.172557237
+3: 1.894255e-05  0.015095471  0.040633727
+4: 5.740027e-01 -0.005455011  0.003023238
+       map        model     n    estimate         se own_any_coef
+    <char>       <char> <int>       <num>      <num>        <num>
+ 1:    all        basic 19457 -0.22068906 0.02455750           NA
+ 2:    all neighborhood 19457 -0.15410105 0.04427290           NA
+ 3:    all  compartment 19457 -0.28238118 0.03755957           NA
+ 4:    all          own 19457 -0.27861878 0.03891628   -0.1377269
+ 5:    all         full 19457 -0.26406945 0.04191969   -0.1417267
+ 6:    all     no_local 14864 -0.25630731 0.05092340           NA
+ 7:  inter        basic  4947 -0.12760551 0.03263958           NA
+ 8:  inter       region  4947 -0.14753765 0.03760796           NA
+ 9:  inter         full  4947 -0.14613921 0.03603307   -0.1318047
+10:  inter     no_local  3316 -0.04536156 0.05181577           NA
+11:  genic        basic  9652 -0.28833629 0.03033219           NA
+12:  genic       region  9652 -0.33084270 0.04240214           NA
+13:  genic         full  9652 -0.32440123 0.04346379   -0.1185376
+14:  genic     no_local  7302 -0.34749684 0.05710882           NA
+Saved model membership, chromosome scores, intervals and estimates in 23_peak_coordinates/tables/26_background/rna/requantified 
+Mon Dec 28 23:34:36 UTC 2026
+status=0

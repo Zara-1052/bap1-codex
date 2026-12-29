@@ -1,0 +1,83 @@
+Sat Dec 26 15:29:42 UTC 2026
+Rscript 28_spike/section_28v_calendar_contrasts.R
+              library mouse_pairs_est ecoli_pairs_masked log2_mouse_over_ecoli
+               <char>           <num>              <int>                 <num>
+1: H2AK119ubLateCtrl3         3733540              99490              5.229849
+2: H2AK119ubLateCtrl4         3746435              63494              5.882754
+3:  H2AK119ubLateMut3         3760973              75087              5.646399
+4:  H2AK119ubLateMut4         3824362              48149              6.311569
+   count_se_log2
+           <num>
+1:   0.004573881
+2:   0.005725431
+3:   0.005264925
+4:   0.006574775
+July 2024 mutant minus control 0.4226827 log2, ratio 1.340418 
+        mark collection_date n_ctrl n_mut ctrl_mean  mut_mean
+      <char>          <char>  <int> <int>     <num>     <num>
+1: H2AK119ub      2023-09-27      1     1  8.544056  8.528085
+2: H2AK119ub      2024-01-03      1     1  6.995839  7.312749
+3: H2AK119ub      2024-07-25      2     2  5.556302  5.978984
+4: H2AK119ub      2025-05-14      2     2 12.156144 12.333226
+5:  H3K27me1      2024-08-12      2     2  9.581308  9.289240
+6:  H3K27me1      2024-10-25      2     2 11.914318 11.615940
+   diff_log2_mut_minus_ctrl     ratio
+                      <num>     <num>
+1:              -0.01597043 0.9889912
+2:               0.31691038 1.2456600
+3:               0.42268265 1.3404177
+4:               0.17708200 1.1305948
+5:              -0.29206736 0.8167309
+6:              -0.29837776 0.8131663
+Key: <mark, pair, collection_date>
+         mark  pair collection_date               ctrl               mut
+       <char> <int>          <char>             <char>            <char>
+ 1: H2AK119ub     1      2023-09-27 H2AK119ubLateCtrl1 H2AK119ubLateMut1
+ 2: H2AK119ub     2      2024-01-03 H2AK119ubLateCtrl2 H2AK119ubLateMut2
+ 3: H2AK119ub     3      2024-07-25 H2AK119ubLateCtrl3 H2AK119ubLateMut3
+ 4: H2AK119ub     4      2024-07-25 H2AK119ubLateCtrl4 H2AK119ubLateMut4
+ 5: H2AK119ub     5      2025-05-14 H2AK119ubLateCtrl5 H2AK119ubLateMut5
+ 6: H2AK119ub     6      2025-05-14 H2AK119ubLateCtrl6 H2AK119ubLateMut6
+ 7:  H3K27me1     1      2024-08-12  H3K27me1LateCtrl1  H3K27me1LateMut1
+ 8:  H3K27me1     2      2024-08-12  H3K27me1LateCtrl2  H3K27me1LateMut2
+ 9:  H3K27me1     3      2024-10-25  H3K27me1LateCtrl3  H3K27me1LateMut3
+10:  H3K27me1     4      2024-10-25  H3K27me1LateCtrl4  H3K27me1LateMut4
+    sex_ctrl sex_mut diff_log2_mut_minus_ctrl    count_se     ratio
+      <char>  <char>                    <num>       <num>     <num>
+ 1:   female  female              -0.01597043 0.020081322 0.9889912
+ 2:     male    male               0.31691038 0.012436797 1.2456600
+ 3:     male    male               0.41655019 0.006974225 1.3347321
+ 4:     male    male               0.42881511 0.008718270 1.3461275
+ 5:   female  female               0.44773650 0.075876236 1.3638987
+ 6:   female  female              -0.09357250 0.068547737 0.9371991
+ 7:     male    male              -0.30133656 0.026721726 0.8115002
+ 8:   female  female              -0.28279816 0.028334195 0.8219952
+ 9:     male    male              -0.34455055 0.064553687 0.7875533
+10:     male    male              -0.25220496 0.057936682 0.8396122
+        mark        unit     n       mean          sd           lo         hi
+      <char>      <char> <int>      <num>       <num>        <num>      <num>
+1: H2AK119ub        date     4  0.2251762 0.189638875 -0.076581618  0.5269339
+2: H2AK119ub suffix_pair     6  0.2500782 0.241691055 -0.003560997  0.5037174
+3:  H3K27me1        date     2 -0.2952226 0.004462125 -0.335313159 -0.2551320
+4:  H3K27me1 suffix_pair     4 -0.2952226 0.038624307 -0.356682449 -0.2337627
+       ratio  ratio_lo  ratio_hi            p
+       <num>     <num>     <num>        <num>
+1: 1.1689200 0.9483019 1.4408638 0.0980783977
+2: 1.1892716 0.9975347 1.4178623 0.0522431677
+3: 0.8149466 0.7926121 0.8379105 0.0068036315
+4: 0.8149466 0.7809584 0.8504140 0.0006079447
+                                            quantity weighted_mean weighted_lo
+                                              <char>         <num>       <num>
+1: spike H2AK119ub: date mut-ctrl log2(mouse/E.coli)     0.2500782  -0.0360372
+2:  spike H3K27me1: date mut-ctrl log2(mouse/E.coli)    -0.2952226  -0.3353132
+   weighted_hi signflip_p signflip_floor
+         <num>      <num>          <num>
+1:   0.5361936       0.25          0.125
+2:  -0.2551320       0.50          0.500
+        mark genotype_log2        se     ratio  ratio_lo  ratio_hi          p
+      <char>         <num>     <num>     <num>     <num>     <num>      <num>
+1: H2AK119ub     0.2500782 0.1766435 1.1892716 0.8903118 1.5886197 0.19977530
+2:  H3K27me1    -0.2952226 0.1143980 0.8149466 0.6646690 0.9992011 0.04939251
+Saved calendar, pairing and conditional comparisons in 28_spike/tables/expansion 
+Sat Dec 26 15:29:42 UTC 2026
+status=0

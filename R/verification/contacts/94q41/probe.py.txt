@@ -1,0 +1,7 @@
+import pyBigWig, numpy as np, time, sys
+for p in sys.argv[1:]:
+    t=time.time(); bw=pyBigWig.open(p)
+    ch=bw.chroms(); print(p.split('/')[-1], len(ch), list(ch.items())[:3], bw.header())
+    iv=bw.intervals('chr19'); a=np.array(iv)
+    s,e,v=a[:,0],a[:,1],a[:,2]
+    print(' n',len(iv),'aligned_start',np.mean(s%50==0),'aligned_end',np.mean((e%50==0)|(e==ch['chr19'])),'gaps',np.sum(s[1:]!=e[:-1]),'first',s[0],'last',e[-1],ch['chr19'],'min>0',v[v>0].min(),'zeros',np.mean(v==0), 'sec',round(time.time()-t,1))

@@ -1,0 +1,77 @@
+Tue Dec 29 03:14:43 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 97_contact_discussion/section_97d08_loop_and_bias_revisions.R
+ce949376f4a6a9caab597f43573d38829e65f1f617adf307a8e24e0d392ff710  97_contact_discussion/section_97d08_loop_and_bias_revisions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   resolution same_as_old     N
+        <int>      <lgcl> <int>
+1:       5000       FALSE  9694
+2:       5000        TRUE  7800
+3:      10000        TRUE  6952
+4:      10000       FALSE  1333
+5:      25000        TRUE 13565
+     chr1    start1    start2 resolution     old_q historical
+   <char>     <int>     <int>      <int>     <num>     <lgcl>
+1:   chr8 110885000 110930000       5000 0.1654742      FALSE
+2:   chr8 110880000 110930000      10000 0.1309323       TRUE
+         id    age  group   chr1     mid1   chr2      mid2 contactCount     q
+     <char> <char> <char> <char>    <int> <char>     <int>        <int> <num>
+1: P13_ctrl    P13   ctrl  chr11 96350000  chr15 102950000          229     0
+      bias1    bias2    pixels     depth  probability expected p_value direct
+      <num>    <num>     <int>     <int>        <num>    <num>   <num>  <num>
+1: 1.179332 1.061306 170237424 392611788 7.352274e-09 2.886589       0      0
+       log_p
+       <num>
+1: -779.0752
+      age  group pairs trans_after_mask nonzero_pixels underflow  min_log_p
+   <char> <char> <int>            <int>          <int>     <int>      <num>
+1:  adult   ctrl   441        206490074      115304436         0 -129.09175
+2:  adult    mut   260        206296838      114248918         0  -54.46482
+3:    P13   ctrl  4438        392611788      170237424         1 -779.07521
+4:    P13    mut  3049        392911323      168753244         1 -764.67962
+Saved representative loops and trans probabilities in 97_contact_discussion/tables 
+	Command being timed: "Rscript 97_contact_discussion/section_97d08_loop_and_bias_revisions.R"
+	User time (seconds): 3.57
+	System time (seconds): 0.41
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 323496
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 247539
+	Voluntary context switches: 1919
+	Involuntary context switches: 31
+	Swaps: 0
+	File system inputs: 18248
+	File system outputs: 44136
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:14:47 UTC 2026

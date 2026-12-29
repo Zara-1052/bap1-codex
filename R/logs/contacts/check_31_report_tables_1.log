@@ -1,0 +1,77 @@
+Sun Dec 27 14:06:48 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript verification/contacts/check_31_report_tables.R
+21d64adccded3a9d85be53f98bde652b06f8fe513a0da084360f95648262f7f7  verification/contacts/check_31_report_tables.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    panel     query target  hits     n other_hits others     log2OR
+   <char>    <char> <char> <int> <int>      <int>  <int>      <num>
+1:     1C K119ub_up A_cmpt 12582 16415      20017  24233 -0.5324594
+         rule     n n_hit
+       <char> <int> <int>
+1: historical 38053  8354
+2:     finest 38066  7055
+3:    cluster 38069  8204
+    match    assay      age_c      age_m     ratio    lib_lo    lib_hi
+   <char>   <char>      <num>      <num>     <num>     <num>     <num>
+1:    mid       pc  0.7478111  0.7995410 1.0691751 0.9437294 1.1991479
+2:    mid u10_near -0.3509693 -0.2715867 0.7738189 0.6193925 0.9507974
+3:    mid      hmc  2.4635120  1.7609542 0.7148145 0.6798981 0.7526406
+4:    mid       mc -2.8661066 -1.8248781 0.6367098 0.5775697 0.7007280
+      chr_lo    chr_hi sign_change  restored
+       <num>     <num>       <num>     <num>
+1: 1.0265726 1.1142185           0 1.0691751
+2: 0.6672898 0.8632390           0 0.7738189
+3: 0.6738013 0.7513338           0 0.7148145
+4: 0.5906565 0.6785824           0 0.6367098
+                         stage fields      largest failures
+                        <char>  <int>        <num>    <int>
+1: 110 complete overlap tables      8 7.549517e-15        0
+2:       three selection rules      3 0.000000e+00        0
+3:    age ratios and intervals      6 4.500023e-11        0
+4:    four rounded report rows      4 0.000000e+00        0
+All checked fields met the specified criteria. See verification/contacts/31_report_tables.tsv
+	Command being timed: "Rscript verification/contacts/check_31_report_tables.R"
+	User time (seconds): 1.07
+	System time (seconds): 0.11
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.19
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 141008
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 45293
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 5408
+	File system outputs: 51472
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:06:49 UTC 2026

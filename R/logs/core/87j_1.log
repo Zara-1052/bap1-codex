@@ -1,0 +1,97 @@
+Sun Dec 27 16:32:36 UTC 2026
+Rscript 87_activity_precision/section_87j_within_date_noise.R
+050b609c5daec3df505d8aaeb8fca58c90ab1d5784a6b18512c189e8e5d6ac23  87_activity_precision/section_87j_within_date_noise.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+$peak
+[1] "U" "A" "O"
+
+$plus_mid
+[1] "U"  "A"  "O"  "mA" "mO"
+
+$plus_outer
+[1] "U"  "A"  "O"  "eA" "eO"
+
+$local
+[1] "U"  "A"  "O"  "cA" "cO" "mA" "mO" "eA" "eO"
+
+$local_only
+[1] "U"  "cA" "cO" "mA" "mO" "eA" "eO"
+
+$also_U
+ [1] "U"  "A"  "O"  "cA" "cO" "mA" "mO" "eA" "eO" "cU" "mU" "eU"
+
+$separate
+[1] "cA" "cO" "mA" "mO" "eA" "eO" "cU" "mU" "eU"
+
+[1] "U"  "A"  "O"  "cA" "cO" "mA" "mO" "eA" "eO"
+       CAC_core    CC_core      T_core     CAC_mid     CC_mid      T_mid
+[1,] -2.1470294 -1.1317034  0.00000000 -0.71886158  0.5104009 -0.3635073
+[2,]  1.8833693  1.0540404 -0.03194901  0.58749795  0.2766343  0.5073166
+[3,]  1.1706271  0.7818310  0.00000000  2.89841413  0.9222680  2.1946411
+[4,]  3.2195122  3.0548811  0.00000000  0.12123847  0.1940056 -0.2110367
+[5,] -0.4452882 -0.6455387  0.00000000 -0.27414799  1.8551656 -4.4816914
+[6,] -1.9613655 -0.7343073  0.00000000 -0.04928041 -0.1266408  5.8750496
+grid  86553 observations, 1 ATAC positions
+neighbors  86230 observations, 2 ATAC positions
+extra  86553 observations, 1 ATAC positions
+within  86000 observations, 1 ATAC positions
+broad  86230 observations, 2 ATAC positions
+rich  28433 observations, 1 ATAC positions
+peak  13221 observations, 1 ATAC positions
+plus_outer  13221 observations, 2 ATAC positions
+plus_mid  13221 observations, 2 ATAC positions
+local  13221 observations, 4 ATAC positions
+local_only  13221 observations, 3 ATAC positions
+local_B1  13221 observations, 4 ATAC positions
+separate_B1  13221 observations, 3 ATAC positions
+also_U_B1  13221 observations, 4 ATAC positions
+also_U  13221 observations, 4 ATAC positions
+local_B2  13221 observations, 4 ATAC positions
+separate  13221 observations, 3 ATAC positions
+separate_B2  13221 observations, 3 ATAC positions
+also_U_B2  13221 observations, 4 ATAC positions
+  model term   observed    repeat within_date_noise date_signal   additional
+1  grid    O 0.06541173 0.0180823        0.04917988  0.01623186 -0.001850449
+2  grid  O_L 0.99989636 0.9831282        0.01229497  0.98760139  0.004473211
+3  peak    O 0.10556016 0.0939556        0.01008456  0.09547560  0.001520002
+4  peak  O_L 1.06880855 1.0545335        0.00252114  1.06628741  0.011753907
+   model method key   min_eigen   component without_key
+1   grid repeat   U -0.09415733 -0.33380191 -0.05819176
+2   grid repeat   u -0.09415733 -0.05593093 -0.09313649
+3   grid repeat   A -0.09415733 -0.61176923  0.01996602
+4   grid repeat   a -0.09415733  0.02568060 -0.09375575
+5   grid repeat   O -0.09415733  0.63034462  0.02004227
+6   grid repeat   R -0.09415733  0.02325575 -0.09373807
+7   grid repeat U_L -0.09415733 -0.09057039 -0.09214932
+8   grid repeat u_L -0.09415733  0.13470180 -0.08984661
+9   grid repeat A_L -0.09415733 -0.26650395 -0.07642298
+10  grid repeat a_L -0.09415733  0.05930020 -0.09314702
+11  grid repeat O_L -0.09415733 -0.08194774 -0.09191444
+12  grid repeat R_L -0.09415733  0.07104848 -0.09113973
+88320 band estimates and 924 diagnostics in 87_activity_precision/tables 
+	Command being timed: "Rscript 87_activity_precision/section_87j_within_date_noise.R"
+	User time (seconds): 46.34
+	System time (seconds): 3.84
+	Percent of CPU this job got: 339%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:14.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 720084
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1638164
+	Voluntary context switches: 1656
+	Involuntary context switches: 100
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 46800
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 16:32:51 UTC 2026

@@ -1,0 +1,21 @@
+Error in py_call_impl(callable, call_args$unnamed, call_args$named) : 
+  tarfile.ReadError: unexpected end of data
+Run `reticulate::py_last_error()` for details.
+
+── Python Exception Message ────────────────────────────────────────────────────
+Traceback (most recent call last):
+  File "/data2/codex/work/environments/astra/lib/python3.12/tarfile.py", line 2782, in next
+    raise ReadError("unexpected end of data")
+tarfile.ReadError: unexpected end of data
+
+── R Traceback ─────────────────────────────────────────────────────────────────
+    ▆
+ 1. ├─base::try(x <- read_pairs_prefix("/data2/codex/work/scratch/architecture/part"))
+ 2. │ └─base::tryCatch(...)
+ 3. │   └─base (local) tryCatchList(expr, classes, parentenv, handlers)
+ 4. │     └─base (local) tryCatchOne(expr, names, parentenv, handlers[[1L]])
+ 5. │       └─base (local) doTryCatch(return(expr), name, parentenv, handler)
+ 6. └─global read_pairs_prefix("/data2/codex/work/scratch/architecture/part")
+ 7.   └─archive$`next`()
+ 8.     └─reticulate:::py_call_impl(callable, call_args$unnamed, call_args$named)
+See `reticulate::py_last_error()$r_trace$full_call` for more details.

@@ -1,0 +1,51 @@
+table	field	rows	missing	changed	failed	max_abs	abs_limit	rel_limit	at	actual	expected
+2000	row	61044	0	0	0	0	0	0	""		
+2000_P12_2023-08-15	bin	61044	0	0	0	0	0	0	""		
+2000_P12_2024-12-06	bin	61044	0	0	0	0	0	0	""		
+2000_adult_2024-01-03	bin	61044	0	0	0	0	0	0	""		
+2000_adult_2024-08-12	bin	61044	0	0	0	0	0	0	""		
+2000_adult_2025-04-01	bin	61044	0	0	0	0	0	0	""		
+100000	row	16243	0	0	0	0	0	0	""		
+100000_P12_2023-08-15	bin	16243	0	0	0	0	0	0	""		
+100000_P12_2024-12-06	bin	16243	0	0	0	0	0	0	""		
+100000_adult_2024-01-03	bin	16243	0	0	0	0	0	0	""		
+100000_adult_2024-08-12	bin	16243	0	0	0	0	0	0	""		
+100000_adult_2025-04-01	bin	16243	0	0	0	0	0	0	""		
+training	age	80	0	0	0	0	0	0	""		
+training	date	80	0	0	0	0	0	0	""		
+training	n_train	80	0	0	0	0	0	0	""		
+training	clearance	80	0	0	0	0	0	0	""		
+training	n_lib	80	0	0	0	0	0	0	""		
+training	fit	80	0	0	0	0	0	0	""		
+training	curve	80	0	0	0	0	0	0	""		
+training	parameter	80	0	53	0	1.49498763368783e-08	5e-08	1e-11	P12|2023-08-15|power|2000|date	0.985463500237539	0.985463485287663
+training	train_rmse	80	0	76	0	2.4063918413475e-08	5e-08	1e-11	adult|2025-04-01|power|2000|other_age	0.173005732365607	0.173005708301688
+transfer	age	240	0	0	0	0	0	0	""		
+transfer	date	240	0	0	0	0	0	0	""		
+transfer	n_train	240	0	0	0	0	0	0	""		
+transfer	clearance	240	0	0	0	0	0	0	""		
+transfer	n_lib	240	0	0	0	0	0	0	""		
+transfer	fit	240	0	0	0	0	0	0	""		
+transfer	curve	240	0	0	0	0	0	0	""		
+transfer	parameter	240	0	159	0	1.49498763368783e-08	2e-07	1e-11	P12|2023-08-15|power|2000|date|Frank	0.985463500237539	0.985463485287663
+transfer	train_rmse	240	0	228	0	2.4063918413475e-08	2e-07	1e-11	adult|2025-04-01|power|2000|other_age|Frank	0.173005732365607	0.173005708301688
+transfer	target	240	0	0	0	0	0	0	""		
+transfer	ctrl	240	0	208	0	1.77635683940025e-15	2e-07	1e-11	adult|2024-08-12|constant_floor|2000|age|FrankPeaks	2.87696812388806	2.87696812388806
+transfer	mut	240	0	224	0	2.77555756156289e-15	2e-07	1e-11	P12|2024-12-06|constant_floor|2000|age|FrankPeaks	-0.84940405154676	-0.849404051546758
+transfer	pred	240	0	234	0	4.4873149640523e-08	2e-07	1e-11	adult|2024-01-03|power|1e+05|other_age|FrankPeaks	2.9321268667644	2.93212682189125
+transfer	pred_delta	240	0	240	0	4.48731483082554e-08	2e-07	1e-11	adult|2024-01-03|power|1e+05|other_age|FrankPeaks	-0.0695233988911368	-0.0695234437642851
+transfer	delta	240	0	224	0	2.66453525910038e-15	2e-07	1e-11	adult|2024-08-12|constant_floor|2000|age|FrankPeaks	-0.600074779488174	-0.600074779488176
+transfer	residual	240	0	240	0	4.48731483082554e-08	2e-07	1e-11	adult|2024-01-03|power|1e+05|other_age|FrankPeaks	-0.261415603503688	-0.26141555863054
+transfer_summary	age	96	0	0	0	0	0	0	""		
+transfer_summary	target	96	0	0	0	0	0	0	""		
+transfer_summary	curve	96	0	0	0	0	0	0	""		
+transfer_summary	clearance	96	0	0	0	0	0	0	""		
+transfer_summary	fit	96	0	0	0	0	0	0	""		
+transfer_summary	ctrl	96	0	96	0	1.11022302462516e-15	2e-07	1e-11	P12|constant_floor|2000|age|FrankPeaks	-1.16041418507134	-1.16041418507134
+transfer_summary	mut	96	0	96	0	1.33226762955019e-15	2e-07	1e-11	P12|constant_floor|2000|age|FrankPeaks	-0.805173858511279	-0.805173858511278
+transfer_summary	pred	96	0	96	0	4.28863775603361e-08	2e-07	1e-11	adult|power|1e+05|other_age|FrankPeaks	2.82686445094528	2.8268644080589
+transfer_summary	pred_delta	96	0	96	0	4.28863784485145e-08	2e-07	1e-11	adult|power|1e+05|other_age|FrankPeaks	-0.0664193045826511	-0.0664193474690295
+transfer_summary	delta	96	0	96	0	1.4432899320127e-15	2e-07	1e-11	adult|constant_floor|2000|age|FrankPeaks	-0.517540670799716	-0.517540670799717
+transfer_summary	residual	96	0	96	0	4.28863770052246e-08	2e-07	1e-11	adult|power|1e+05|other_age|FrankPeaks	-0.451121366217065	-0.451121323330687
+transfer_summary	min_date	96	0	96	0	4.42360743591053e-08	2e-07	1e-11	adult|power|1e+05|other_age|FrankPeaks	-0.531518436768626	-0.531518392532552
+transfer_summary	max_date	96	0	96	0	4.48731483082554e-08	2e-07	1e-11	adult|power|1e+05|other_age|FrankPeaks	-0.261415603503688	-0.26141555863054

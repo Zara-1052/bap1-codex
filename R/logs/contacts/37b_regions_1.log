@@ -1,0 +1,132 @@
+Sat Dec 26 12:47:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 37_nuclear/section_37b_reference_regions.R
+6f24d1d8509202626d064d6ce39fa4d0d9ffb337733458c793af3466a8ed23ee  37_nuclear/section_37b_reference_regions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    panel  stage finite             median
+   <char> <char>  <int>             <char>
+1:    enh     P6    195      1.94755944738
+2:    enh    P22    195      5.60671301635
+3:    enh     d2      0 2.1882020901099999
+4:    enh     d4    195      2.67842422834
+5:    enh     d8    195      3.81405246549
+6:    enh    d14    195        5.225961552
+7:    enh    d28    195      7.46339002518
+    panel  stage finite             median
+   <char> <char>  <int>             <char>
+1:   gene     P6    261       4.7190211692
+2:   gene    P22    261       6.6875899558
+3:   gene     d2      0 4.3297550088200003
+4:   gene     d4    261      5.82763758127
+5:   gene     d8    261      6.20012936159
+6:   gene    d14    261      6.43677407588
+7:   gene    d28    261      7.84148177854
+    chrom    start      end       P6      P22                  d2       d4
+   <char>    <int>    <int>    <num>    <num>              <char>    <num>
+1:   chr1 22635000 22740000 1.190007 5.879204 0.62010378623499995 1.476589
+         d8      d14      d28 source_row  locus  width   center autosomal
+      <num>    <num>    <num>      <int> <char>  <int>    <int>    <lgcl>
+1: 2.605345 4.513261 8.404963          4 enh001 105000 22687500      TRUE
+      cre artifact  clean
+   <lgcl>   <lgcl> <lgcl>
+1:  FALSE    FALSE   TRUE
+    locus source_row row5j       d8 d8_ctrl5j d8_error alternative_gap  group
+   <char>      <int> <int>    <num>     <num>    <num>           <num> <char>
+1: enh001          4    35 2.605345  2.605345  2.9e-10      0.01150484   weak
+    group     n         r         low        high
+   <char> <int>     <num>       <num>       <num>
+1:   weak   104 0.9448633 -0.19748196 -0.05094269
+2: strong    41 0.9438850 -0.44818662 -0.20310673
+3:     NC    50 0.9724680 -0.04961981  0.16575882
+   autosomal  clean direction     N
+      <lgcl> <lgcl>    <char> <int>
+1:      TRUE   TRUE      gain   496
+2:     FALSE   TRUE      gain     2
+3:      TRUE  FALSE      gain     5
+4:      TRUE   TRUE      loss   559
+5:      TRUE  FALSE      loss     3
+6:     FALSE   TRUE      loss     2
+    group etv_loss any_etv total
+   <char>    <int>   <int> <int>
+1:   weak       19      24   104
+2: strong       14      14    41
+3:     NC        6      14    50
+Warning messages:
+1: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr9
+  - in 'y': chrX
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+2: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr9
+  - in 'y': chrX
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+3: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr9
+  - in 'y': chrX
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+4: In .merge_two_Seqinfo_objects(x, y) :
+  Each of the 2 combined objects has sequence levels not in the other:
+  - in 'x': chr9
+  - in 'y': chrX
+  Make sure to always combine/compare objects based on the same reference
+  genome (use suppressWarnings() to suppress this warning).
+    panel     n passing n_merged unique_bp hits_lab   bp_lab
+   <char> <int>   <int>    <int>     <int>    <int>    <int>
+1:    enh   195     177      195  20475000       78  7142913
+2:   gene   261     238       66  26100000        2   135481
+3:     ac   191     179      191  16323954       77  6713402
+4: etv_ac  1063    1055     1063   4739051       76   561822
+5:    hgd   320     253      320  39995000        0        0
+6:    lab   171     161      171  24288407      171 24288407
+Saved six panels, their eligible merged spans and all overlaps in 37_nuclear/tables 
+	Command being timed: "Rscript 37_nuclear/section_37b_reference_regions.R"
+	User time (seconds): 9.18
+	System time (seconds): 0.20
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 385532
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 102370
+	Voluntary context switches: 43
+	Involuntary context switches: 17
+	Swaps: 0
+	File system inputs: 9648
+	File system outputs: 536
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:47:57 UTC 2026

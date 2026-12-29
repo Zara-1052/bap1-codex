@@ -1,0 +1,99 @@
+Sun Dec 27 17:46:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_trans/section_39w6_zhao_dilution.R
+15b6bf8af8e42696ab4dc5c0c3916ccd6f42d8b5812d273c3afadb5487b570e8  39_trans/section_39w6_zhao_dilution.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      age   geno trans_frac pref_enh pref_gene
+   <char> <char>      <num>    <num>     <num>
+1:    P13   ctrl  0.1669085 1.570323  2.783170
+2:    P13    mut  0.1619512 1.469253  3.002227
+3:  adult   ctrl  0.1114561 2.425223  2.683982
+4:  adult    mut  0.1118318 2.264371  2.764250
+    group     field        t0         t      p13     late     share adjusted
+   <char>    <char>     <num>     <num>    <num>    <num>     <num>    <num>
+1:   ctrl  pref_enh 0.1114561 0.1669085 1.569850 2.424945 0.3322323 1.853366
+2:   ctrl pref_gene 0.1114561 0.1669085 2.782444 2.683744 0.3322323 3.669258
+3:    mut  pref_enh 0.1118318 0.1619512 1.469055 2.264323 0.3094723 1.679270
+4:    mut pref_gene 0.1118318 0.1619512 3.000654 2.764104 0.3094723 3.897283
+    observed  scenario
+       <num>     <num>
+1: 54.469818  30.84004
+2: -3.547254 -26.85867
+3: 54.134657  34.83969
+4: -7.883286 -29.07613
+Key: <tf, s_version, panel>
+                     tf s_version        panel ctrl_s_mean mut_s_mean
+                 <char>    <char>       <char>       <num>      <num>
+1:     tf_all_autosomal      odds bal_enh_pref   0.4022366  0.3669255
+2:     tf_all_autosomal     share bal_enh_pref   0.3382495  0.3086239
+3:            tf_masked      odds bal_enh_pref   0.4032176  0.3653014
+4:            tf_masked     share bal_enh_pref   0.3420924  0.3097980
+5: tf_masked_over_total      odds bal_enh_pref   0.3699550  0.3436829
+6: tf_masked_over_total     share bal_enh_pref   0.3287213  0.3052482
+   ctrl_change_observed_pct mut_change_observed_pct ctrl_change_scenario_pct
+                      <num>                   <num>                    <num>
+1:                 54.46982                54.13466                 24.01861
+2:                 54.46982                54.13466                 30.25974
+3:                 54.46982                54.13466                 23.90540
+4:                 54.46982                54.13466                 29.89826
+5:                 54.46982                54.13466                 27.18042
+6:                 54.46982                54.13466                 31.08229
+   mut_change_scenario_pct
+                     <num>
+1:                29.73474
+2:                34.72481
+3:                29.85326
+4:                34.61182
+5:                31.74041
+6:                34.95840
+                     tf     slope          r     n residual_df
+                 <char>     <num>      <num> <int>       <int>
+1:     tf_all_autosomal -1.385956 -0.7398000     6           3
+2:            tf_masked -1.372647 -0.7292307     6           3
+3: tf_masked_over_total -1.788745 -0.7222564     6           3
+Saved the two dilution rules, three denominators and individual P13 values in 39_trans/tables/zhao 
+	Command being timed: "Rscript 39_trans/section_39w6_zhao_dilution.R"
+	User time (seconds): 0.43
+	System time (seconds): 0.02
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78768
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24718
+	Voluntary context switches: 29
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 72
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 17:46:47 UTC 2026

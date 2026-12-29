@@ -1,0 +1,129 @@
+Sun Dec 27 15:03:21 UTC 2026
+Rscript 84_spatial_recount/section_84a_omit_chromosomes.R
+f67f11d3e9de98fcf96ff32e292b1e80b8443e309915cda80050dd17c28fab5c  84_spatial_recount/section_84a_omit_chromosomes.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  column early_screen adult_screen sex            P12_control
+1   w11F            1            1   F evoC-Bap1-P12-ctrl-F-2
+2   w11M            1            1   M evoC-Bap1-P12-ctrl-M-2
+3   w12F            1            2   F evoC-Bap1-P12-ctrl-F-2
+4   w12M            1            2   M evoC-Bap1-P12-ctrl-M-2
+5   w21F            2            1   F evoC-Bap1-P12-ctrl-F-1
+6   w21M            2            1   M evoC-Bap1-P12-ctrl-M-1
+7   w22F            2            2   F evoC-Bap1-P12-ctrl-F-1
+8   w22M            2            2   M evoC-Bap1-P12-ctrl-M-1
+             P12_mutant       adult_control       adult_mutant early adult
+1 evoC-Bap1-P12-mut-F-2 evoC-Bap1-ctrl-F-B2 evoC-Bap1-mut-F-B2     1     9
+2 evoC-Bap1-P12-mut-M-2 evoC-Bap1-ctrl-M-B2 evoC-Bap1-mut-M-B2     3    11
+3 evoC-Bap1-P12-mut-F-2    evoC-Bap1-ctrl-F    evoC-Bap1-mut-F     1     8
+4 evoC-Bap1-P12-mut-M-2    evoC-Bap1-ctrl-M    evoC-Bap1-mut-M     3    10
+5 evoC-Bap1-P12-mut-F-1 evoC-Bap1-ctrl-F-B2 evoC-Bap1-mut-F-B2     0     9
+6 evoC-Bap1-P12-mut-M-1 evoC-Bap1-ctrl-M-B2 evoC-Bap1-mut-M-B2     2    11
+7 evoC-Bap1-P12-mut-F-1    evoC-Bap1-ctrl-F    evoC-Bap1-mut-F     0     8
+8 evoC-Bap1-P12-mut-M-1    evoC-Bap1-ctrl-M    evoC-Bap1-mut-M     2    10
+    row group assignment       weight ref chrom    start   old_weight
+1 19304    Ac       w11F 0.0012879334 199  chr1 23062000 0.0012879334
+2 19345    Ac       w11F 0.0011134104 240  chr1 24185000 0.0011134104
+3 19346    Ac       w11F 0.0002385200 241  chr1 24186500 0.0002385200
+4 19347    Ac       w11F 0.0020458662 242  chr1 24188500 0.0020458662
+5 19349    Ac       w11F 0.0004621530 244  chr1 24194500 0.0004621530
+6 19353    Ac       w11F 0.0005308283 248  chr1 24219000 0.0005308283
+# A tibble: 16 × 4
+   group assignment     n  mass
+   <chr> <chr>      <int> <dbl>
+ 1 Ac    w11F        1502 0.969
+ 2 Ac    w11M        1569 0.964
+ 3 Ac    w12F        1486 0.971
+ 4 Ac    w12M        1482 0.974
+ 5 Ac    w21F        1561 0.973
+ 6 Ac    w21M        1512 0.973
+ 7 Ac    w22F        1536 0.970
+ 8 Ac    w22M        1602 0.972
+ 9 KR    w11F         562 0.966
+10 KR    w11M         556 0.969
+11 KR    w12F         548 0.960
+12 KR    w12M         558 0.971
+13 KR    w21F         567 0.969
+14 KR    w21M         576 0.974
+15 KR    w22F         559 0.969
+16 KR    w22M         562 0.972
+   panel   group early adult  n
+1   main       A     0     8 24
+2   main       A     1     9 24
+3   main       A     2    10 24
+4   main       A     3    11 24
+5   main       U     0     8 24
+6   main       U     1     9 24
+7   main       U     2    10 24
+8   main       U     3    11 24
+9   main    both     0     8 24
+10  main    both     1     9 24
+11  main    both     2    10 24
+12  main    both     3    11 24
+13  main neither     0     8 24
+14  main neither     1     9 24
+15  main neither     2    10 24
+16  main neither     3    11 24
+17 raw_U      Ac     0     8  1
+18 raw_U      Ac     0     9  1
+19 raw_U      Ac     1     8  1
+20 raw_U      Ac     1     9  1
+21 raw_U      Ac     2    10  1
+22 raw_U      Ac     2    11  1
+23 raw_U      Ac     3    10  1
+24 raw_U      Ac     3    11  1
+25 raw_U      KR     0     8  1
+26 raw_U      KR     0     9  1
+27 raw_U      KR     1     8  1
+28 raw_U      KR     1     9  1
+29 raw_U      KR     2    10  1
+30 raw_U      KR     2    11  1
+31 raw_U      KR     3    10  1
+32 raw_U      KR     3    11  1
+    row nCG        T9       T13
+150 149  28  0.000000  0.000000
+168 167   5 22.864035 20.000000
+416 415   5  2.500000  7.833333
+557 556   4 32.918232 22.202381
+588 587  10  8.428572 12.051948
+668 667   8  4.303728 14.798223
+  zone panel group rot stage pair drop        T        M            H     share
+1 core  main     A   0   P12    1    0 1.675657 1.640092  0.063044793 -2.087377
+2 core  main     A   0   P12    1    1 1.257637 1.342217 -0.046753947 -2.119180
+3 core  main     A   0   P12    1    2 1.641130 1.666437  0.005896939 -2.370051
+4 core  main     A   0   P12    1    3 1.541346 1.597880 -0.027343804 -2.478917
+5 core  main     A   0   P12    1    4 2.012185 1.808264  0.183493963 -1.762596
+6 core  main     A   0   P12    1    5 1.712319 1.608900  0.133261610 -1.708902
+  CAC CC
+1  NA NA
+2  NA NA
+3  NA NA
+4  NA NA
+5  NA NA
+6  NA NA
+16738 old weights traced and 80000 pool comparisons saved in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84a_omit_chromosomes.R"
+	User time (seconds): 15.38
+	System time (seconds): 0.25
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:15.63
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 331756
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 104433
+	Voluntary context switches: 32
+	Involuntary context switches: 30
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5360
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:03:37 UTC 2026

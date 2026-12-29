@@ -1,0 +1,80 @@
+Sat Dec 26 12:13:23 UTC 2026
+Rscript 45_acquisition/section_45o_calibration.R
+3798701767b0bd97f07b7626cb33d4393790949a9f3c846c417868a41f694dc4  45_acquisition/section_45o_calibration.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                sample_id stage batch    sex condition offset
+1  evoC-Bap1-P12-ctrl-F-1   P12     3 female   control      0
+3  evoC-Bap1-P12-ctrl-M-1   P12     3   male   control      2
+9        evoC-Bap1-ctrl-F adult     1 female   control      8
+11       evoC-Bap1-ctrl-M adult     1   male   control     10
+                sample_id stage batch    sex condition offset
+2  evoC-Bap1-P12-ctrl-F-2   P12     3 female   control      1
+6   evoC-Bap1-P12-mut-F-2   P12     3 female    mutant      5
+10    evoC-Bap1-ctrl-F-B2 adult     2 female   control      9
+14     evoC-Bap1-mut-F-B2 adult     2 female    mutant     13
+                sample_id stage batch  sex condition offset
+4  evoC-Bap1-P12-ctrl-M-2   P12     3 male   control      3
+12    evoC-Bap1-ctrl-M-B2 adult     2 male   control     11
+          chrom   start n   total0   total2   total8  total10
+673...108  chr1 3400000 5 39.64103 36.20863 69.69131 65.97727
+1 1 F quadratic 100433 eligible tails, total error 36.27558 
+1 1 M quadratic 100433 eligible tails, total error 33.23403 
+1 1 F trees 100433 eligible tails, total error 36.3572 
+1 1 M trees 100433 eligible tails, total error 33.26981 
+1 2 F quadratic 96181 eligible tails, total error 36.84878 
+1 2 F trees 96181 eligible tails, total error 36.96397 
+1 2 M quadratic 96181 eligible tails, total error 39.75698 
+2 1 F quadratic 101542 eligible tails, total error 36.36238 
+1 2 M trees 96181 eligible tails, total error 39.8099 
+2 1 M quadratic 101542 eligible tails, total error 33.55744 
+2 2 F quadratic 97468 eligible tails, total error 37.05239 
+2 1 F trees 101542 eligible tails, total error 36.40259 
+2 1 M trees 101542 eligible tails, total error 33.6406 
+2 2 F trees 97468 eligible tails, total error 37.22 
+2 2 M quadratic 97468 eligible tails, total error 39.82484 
+2 2 M trees 97468 eligible tails, total error 39.89277 
+      model match             arm           measure        value           lo
+1 quadratic  fine loss_minus_gain  total_adult_ctrl  -0.16524533  -0.30092785
+2 quadratic  fine loss_minus_gain       total_adult   6.47514087   6.02303911
+3 quadratic  fine loss_minus_gain      total_normal -50.37260672 -50.78482654
+4 quadratic  fine loss_minus_gain total_interaction   6.75116709   6.36299292
+5     trees  fine loss_minus_gain  total_adult_ctrl   0.05605299  -0.06834211
+6     trees  fine loss_minus_gain       total_adult   6.40191125   5.92587425
+7     trees  fine loss_minus_gain      total_normal -50.10863711 -50.50138437
+8     trees  fine loss_minus_gain total_interaction   6.68875349   6.24016503
+           hi   min_split   max_split
+1  -0.0295628  -0.5037062   0.1283288
+2   6.9272426   5.8490171   6.7779531
+3 -49.9603869 -51.5811952 -49.3187052
+4   7.1393413   5.9052229   7.4207699
+5   0.1804481  -0.4358836   0.5125285
+6   6.8779483   5.8651645   6.7008465
+7 -49.7158898 -50.6081923 -49.4262000
+8   7.1373420   5.7638629   7.3103708
+Prediction checks and matched populations in 45_acquisition/tables 
+	Command being timed: "Rscript 45_acquisition/section_45o_calibration.R"
+	User time (seconds): 229.91
+	System time (seconds): 51.71
+	Percent of CPU this job got: 314%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:29.45
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4624928
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 36
+	Minor (reclaiming a frame) page faults: 21452601
+	Voluntary context switches: 15282
+	Involuntary context switches: 852
+	Swaps: 0
+	File system inputs: 7152
+	File system outputs: 105464
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 12:14:53 UTC 2026

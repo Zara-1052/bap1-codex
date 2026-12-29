@@ -1,0 +1,105 @@
+Sat Dec 26 09:34:39 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 30_loops/historical/section_30a_vc.R
+eadb09ac364d272a9a8a9d9488c5c0a64fdaf59503d7cadd14dc819c3e048d1d  30_loops/historical/section_30a_vc.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+        (Intercept) genotypemut
+ctrl_M1           1           0
+ctrl_M2           1           0
+ctrl_M3           1           0
+mut_M1            1           1
+mut_M2            1           1
+mut_M3            1           1
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$genotype
+[1] "contr.treatment"
+
+     chr1    start1      end1   chr2    start2      end2 resolution old_id
+   <char>     <int>     <int> <char>     <int>     <int>      <int> <char>
+1:   chr8 110885000 110890000   chr8 110930000 110935000       5000 loop_1
+      age
+   <char>
+1:  adult
+                ctrl_M1  ctrl_M2  ctrl_M3    mut_M1   mut_M2    mut_M3
+five_by_five   261.0638 322.4588 328.6681 278.46976 280.2704 224.65306
+three_by_three 112.6718 122.8576 132.5042  97.50434 101.1520  81.90098
+     chr1  start1    end1   chr2  start2    end2 resolution    old_id    age
+   <char>   <int>   <int> <char>   <int>   <int>      <int>    <char> <char>
+1:   chrY 1010000 1015000   chrY 1280000 1285000       5000 loop_3706  adult
+     chr1    start1      end1   chr2    start2      end2 resolution old_id
+   <char>     <int>     <int> <char>     <int>     <int>      <int> <char>
+1:   chr8 110885000 110890000   chr8 110930000 110935000       5000 loop_1
+      age     old_q      old_p     old_fc old_logCPM   old_F
+   <char>     <num>      <num>      <num>      <num>   <num>
+1:  adult 0.1654742 0.03404819 -0.1495178     6.3878 5.33575
+        group lib.size norm.factors
+ctrl_M1  ctrl  2864059     1.002110
+ctrl_M2  ctrl  3820723     1.006321
+ctrl_M3  ctrl  3720899     1.003204
+mut_M1    mut  3508584     1.000422
+mut_M2    mut  3439867     0.995593
+mut_M3    mut  3029051     0.992416
+      age    kb input_rows n_nan tested_rows noninteger_pixels noninteger_sums
+   <char> <int>      <int> <int>       <int>             <int>           <int>
+1:  adult     5      17983     0       17982           2644102          107892
+2:  adult    10      22639     0       22632           3376369          135791
+3:  adult    25      20421     0       20398           3051862          122388
+4:    P13     5      16350     0       16350           2424085           98100
+5:    P13    10      22129     0       22122           3309404          132732
+6:    P13    25      20997     0       20991           3139827          125946
+   n_fractional_rows
+               <int>
+1:             17982
+2:             22632
+3:             20398
+4:             16350
+5:             22122
+6:             20991
+Saved the 5 by 5 VC inputs, fitted statistics, normalizations and counts in 30_loops/historical 
+	Command being timed: "Rscript 30_loops/historical/section_30a_vc.R"
+	User time (seconds): 29.86
+	System time (seconds): 0.28
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:30.31
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 323600
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 19
+	Minor (reclaiming a frame) page faults: 146543
+	Voluntary context switches: 238
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 119824
+	File system outputs: 42480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 09:35:09 UTC 2026

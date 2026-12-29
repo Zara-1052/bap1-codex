@@ -1,0 +1,121 @@
+Sun Dec 27 09:51:26 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34t2_joint_mark_ranks.R
+9b2303448984e1322e0aa0e4cb65bbd360fa06020c6b4d3426a2e813dca5dc81  34_regional/section_34t2_joint_mark_ranks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                      track        role
+                     <char>      <char>
+1: adult_k36me2_ctrl_main_4 sensitivity
+2:  adult_k36me2_mut_main_4 sensitivity
+                                                                                              note
+                                                                                            <char>
+1:                                                                                                
+2: S8 labeled ctrl4 in filename, mut4 in normalized count matrix. Exclude pair 4 in main analysis.
+chr1 7550 control and mutant measurements
+chr10 4574 control and mutant measurements
+chr11 4479 control and mutant measurements
+chr12 4253 control and mutant measurements
+chr13 4474 control and mutant measurements
+chr14 4245 control and mutant measurements
+chr15 3562 control and mutant measurements
+chr16 3529 control and mutant measurements
+chr17 3543 control and mutant measurements
+chr18 3150 control and mutant measurements
+chr19 2129 control and mutant measurements
+chr2 6301 control and mutant measurements
+chr3 5599 control and mutant measurements
+chr4 5886 control and mutant measurements
+chr5 5813 control and mutant measurements
+chr6 5475 control and mutant measurements
+chr7 5083 control and mutant measurements
+chr8 4422 control and mutant measurements
+chr9 4381 control and mutant measurements
+     change
+level    1    2    3    4    5
+    1  925 3553 6932 4761 1389
+    2 3824 3596 2487 3494 4158
+    3 4937 3120 1938 2879 4685
+    4 5187 3263 1900 2608 4601
+    5 2687 4027 4302 3817 2727
+                K_feature                 outcome K_quintile U_quintile     n
+                   <char>                  <char>      <int>      <int> <int>
+ 1: adult_k36me2_meanrank adult_fraction_response          5          5  4928
+ 2: adult_k36me2_meanrank    adult_total_response          5          5  4928
+ 3: adult_k36me2_meanrank               emseq_CAC          5          5  4928
+ 4: adult_k36me2_meanrank                wgbs_CAC          5          5  4894
+ 5: adult_k36me2_meanrank          wgc_delta_pool          5          5  4928
+ 6: adult_k36me2_response adult_fraction_response          5          5  6592
+ 7: adult_k36me2_response    adult_total_response          5          5  6592
+ 8: adult_k36me2_response               emseq_CAC          5          5  6592
+ 9: adult_k36me2_response                wgbs_CAC          5          5  6548
+10: adult_k36me2_response          wgc_delta_pool          5          5  6592
+     K_level  U_delta   K_delta       mean     median n_increasing n_gain_1
+       <num>    <num>     <num>      <num>      <num>        <int>    <int>
+ 1: 89.87496 13.44573  1.410862 -1.4043913 -0.8573911         1605      848
+ 2: 89.87496 13.44573  1.410862  2.3414229  1.8257648         4468     3512
+ 3: 89.87496 13.44573  1.410862  3.7907173  3.0539286         3998     3542
+ 4: 89.87085 13.44260  1.413885  3.5460273  2.7919644         3482     3106
+ 5: 89.87496 13.44573  1.410862  2.3964324  2.3026316         3204     2939
+ 6: 56.08278 15.46425 11.390708 -0.2514472  0.3637576         4056     2080
+ 7: 56.08278 15.46425 11.390708  0.9498340  0.7036041         4897     2662
+ 8: 56.08278 15.46425 11.390708  1.7082789  1.1482031         4480     3419
+ 9: 56.09661 15.47323 11.400078  1.5113618  0.7688867         3904     3085
+10: 56.08278 15.46425 11.390708  1.3167361  1.2500000         3772     3419
+    n_loss_1
+       <int>
+ 1:     2318
+ 2:       87
+ 3:      565
+ 4:     1077
+ 5:     1333
+ 6:     1461
+ 7:      296
+ 8:     1191
+ 9:     1754
+10:     2301
+Saved per-library ranks, two classifications and the joint grid in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34t2_joint_mark_ranks.R"
+	User time (seconds): 30.43
+	System time (seconds): 1.68
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:32.00
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1435424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 711962
+	Voluntary context switches: 1938
+	Involuntary context switches: 68
+	Swaps: 0
+	File system inputs: 32
+	File system outputs: 34440
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:51:59 UTC 2026

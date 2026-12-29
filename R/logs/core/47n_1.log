@@ -1,0 +1,87 @@
+Sat Dec 26 14:53:31 UTC 2026
+Rscript 47_progression/section_47n_early_prediction.R
+fdb3ac58611d6c6c5ccbe4426c732e4ea0bb006659831b1d18c601b3236e237a  47_progression/section_47n_early_prediction.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                         [,1]        [,2]        [,3]        [,4]         [,5]
+log_length        -0.24492976  0.29660291  0.05167315 -0.02698588  0.139409446
+density           -0.01119953 -0.04937206 -0.06057159  0.01699132  0.012212097
+P12_mean_coverage  0.21244675 -0.12650509  0.08594166  0.05844852 -0.002968204
+P12_mc_mean        0.34578086 -0.24525387  0.10052699  0.05798657 -0.077865660
+P12_hmc_mean       0.03303690 -0.08374375 -0.05070686  0.06723315  0.015417651
+P12_mc_common      0.38685164 -0.07108635  0.31576530  0.05200795  0.003912781
+P12_hmc_common    -0.13193086  0.38677076  0.25483990 -0.02510148  0.080990125
+d14                1.12509122 -0.69398567  0.43110555  0.18861397 -0.218016139
+                         id   name       d14 adult_mc_common adult_hmc_common
+16584 ENSMUSG00000025892.16  Gria4 -3.302668      -2.5853217       1.05280727
+16616 ENSMUSG00000013076.17 Amotl1 -4.072039      -1.5166834       0.58936905
+16617 ENSMUSG00000036912.18 Piwil4 -4.146574      -0.9784818      -0.02595428
+16631 ENSMUSG00000058173.12  Smco4 -4.209723      -1.9652128       2.39700824
+16635  ENSMUSG00000074505.6   Fat3 -3.879089      -4.2781472       5.15053570
+16659 ENSMUSG00000060510.14 Zfp266 -3.259336       2.0957261      -2.54375041
+      adult_total_common adult_switch adult_persist predicted_adult_mc_common
+16584         -1.5325144        FALSE          TRUE                 1.1300744
+16616         -0.9273143        FALSE          TRUE                -1.3444852
+16617         -1.0044361        FALSE         FALSE                -0.6794239
+16631          0.4317954        FALSE          TRUE                -1.5769023
+16635          0.8723885        FALSE          TRUE                -0.4072492
+16659         -0.4480243         TRUE         FALSE                 0.8691059
+      predicted_adult_hmc_common predicted_adult_total_common
+16584                 -0.8906786                   0.23939581
+16616                  0.4546517                  -0.88983349
+16617                 -0.2481599                  -0.92758384
+16631                  0.2090404                  -1.36786191
+16635                  0.5045817                   0.09733251
+16659                 -0.6825411                   0.18656474
+      predicted_adult_switch predicted_adult_persist
+16584             0.50501169              0.22590312
+16616             0.02834182              0.48254530
+16617             0.12541333              0.29557166
+16631             0.14055266              0.51148250
+16635             0.22078116              0.61252770
+16659             0.39504496              0.09206632
+P12_both 1221 genes scored
+P12_both_pool 226 genes scored
+P12_sign 9536 genes scored
+other_signs 8025 genes scored
+not_selected 16187 genes scored
+all 17561 genes scored
+nonoverlap 979 genes scored
+P12_common_large 1755 genes scored
+      model    n            outcome         q2       rho       auc
+1     early 1221    adult_mc_common 0.10816209 0.3478450        NA
+2     early 1221   adult_hmc_common 0.16343677 0.4165348        NA
+3     early 1221 adult_total_common 0.02931195 0.2344870        NA
+4     early 1221       adult_switch 0.11020989 0.3356394 0.7445865
+5     early 1221      adult_persist 0.10168197 0.3409319 0.7050959
+6  early_ac 1221    adult_mc_common 0.37406498 0.6557734        NA
+7  early_ac 1221   adult_hmc_common 0.37355401 0.6851985        NA
+8  early_ac 1221 adult_total_common 0.08796484 0.3430594        NA
+9  early_ac 1221       adult_switch 0.26919813 0.5423771 0.8952401
+10 early_ac 1221      adult_persist 0.26454196 0.5698113 0.8427838
+Gene scores and per-chromosome fits in 47_progression/tables 
+	Command being timed: "Rscript 47_progression/section_47n_early_prediction.R"
+	User time (seconds): 6.19
+	System time (seconds): 0.20
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:06.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 244572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 66970
+	Voluntary context switches: 31
+	Involuntary context switches: 10
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 29008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 14:53:37 UTC 2026

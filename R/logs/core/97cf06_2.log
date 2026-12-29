@@ -1,0 +1,107 @@
+Tue Dec 29 02:48:34 UTC 2026
+Rscript 97_conference/section_97cf06_probe_and_age.R
+ac9f8db41c4b3414cc2977d030e2f79ec3e5f45b67e577e7965da5e0f86db3d7  97_conference/section_97cf06_probe_and_age.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  direction      n
+1     below 193764
+2      gain   7686
+3      loss   1200
+          SYMBOL     Fold          FDR
+1           Etv1 4.920692 2.073498e-31
+2          Nrxn3 4.889555 2.649542e-23
+3        Gm46545 4.877260 1.277601e-11
+4        Gm29686 4.827697 1.454182e-20
+5        Stxbp5l 4.748678 1.337109e-20
+6        Slc13a1 4.669923 2.068053e-26
+7          Lsamp 4.648397 1.479243e-24
+8         Fam81b 4.629658 1.172994e-23
+9  A130030D18Rik 4.607194 1.417863e-16
+10    Epb41l4aos 4.526842 6.566723e-18
+11       Gm20125 4.525937 2.204451e-20
+12          Dlg2 4.459346 1.652353e-15
+13      Arhgap26 3.935859 2.011000e-22
+14         Trpm3 3.156258 2.747718e-16
+15        Zbtb20 3.624762 5.316766e-16
+16       Cntnap2 3.324206 1.464365e-12
+17           Lpp 3.047144 4.114288e-10
+18         Epha3 2.628898 5.178432e-10
+19          Syt1 2.395995 9.013146e-08
+20          Cdh8 2.239214 3.266427e-07
+21        Dlgap1 1.509759 1.896402e-04
+  direction    up  down    n
+1     hyper FALSE FALSE 6880
+2     hyper FALSE  TRUE   95
+3     hyper  TRUE FALSE  491
+4     hyper  TRUE  TRUE   47
+5      hypo FALSE FALSE 2900
+6      hypo FALSE  TRUE  196
+7      hypo  TRUE FALSE  137
+8      hypo  TRUE  TRUE   29
+        name events both neither      odds        lo        hi            p
+1 historical   1071   76    9780 5.1262907 3.8726729 6.8091874 1.269630e-33
+2   any gain  10775    0       0 1.4385243 1.2000670 1.7314464 5.389315e-05
+3   any loss  10775    0       0 0.2600681 0.2083633 0.3237316 9.793154e-36
+  genotype direction      n
+1  Control     below 383418
+2  Control      gain  10930
+3  Control      loss   2822
+4   Mutant     below 361952
+5   Mutant      gain  23117
+6   Mutant      loss  10646
+Mutant to control ratio of age gains 2.115005 
+  version    definition universe_n mut_unique_aging_n coordinated_n
+1    v320    historical      20915               1284          6069
+2    v320       all DNA      20915               1284          6589
+3    v320 both assigned      16909               1277          6069
+4    v321    historical      20915               1282          6069
+5    v321       all DNA      20915               1282          6589
+6    v321 both assigned      16909               1275          6069
+7    v322    historical      20915               1282          6069
+8    v322       all DNA      20915               1282          6589
+9    v322 both assigned      16909               1275          6069
+  overlap_observed overlap_expected odds_ratio ci_lower ci_upper      p_value
+1              543         372.5841   1.870470 1.663957 2.101564 1.380366e-25
+2              545         404.5076   1.657844 1.475238 1.862076 1.842135e-17
+3              543         458.3425   1.352852 1.202741 1.521114 3.908217e-07
+4              543         372.0037   1.875797 1.668634 2.107481 8.988389e-26
+5              545         403.8775   1.662588 1.479351 1.867510 1.320314e-17
+6              543         457.6246   1.356816 1.206195 1.525666 3.253547e-07
+7              543         372.0037   1.875797 1.668634 2.107481 8.988389e-26
+8              545         403.8775   1.662588 1.479351 1.867510 1.320314e-17
+9              543         457.6246   1.356816 1.206195 1.525666 3.253547e-07
+# A tibble: 6 × 8
+  gene          typed assigned opposed version ctrl_age mut_age unique_age
+  <chr>         <lgl> <lgl>    <lgl>   <chr>   <lgl>    <lgl>   <lgl>     
+1 4930505A04Rik TRUE  TRUE     FALSE   v321    FALSE    FALSE   FALSE     
+2 Poteg         TRUE  TRUE     FALSE   v321    FALSE    FALSE   FALSE     
+3 4930505A04Rik TRUE  TRUE     FALSE   v320    FALSE    TRUE    TRUE      
+4 Poteg         TRUE  TRUE     FALSE   v320    FALSE    TRUE    TRUE      
+5 4930505A04Rik TRUE  TRUE     FALSE   v322    FALSE    FALSE   FALSE     
+6 Poteg         TRUE  TRUE     FALSE   v322    FALSE    FALSE   FALSE     
+Saved adult directional overlaps and the separate age comparison in 97_conference/tables 
+	Command being timed: "Rscript 97_conference/section_97cf06_probe_and_age.R"
+	User time (seconds): 5.58
+	System time (seconds): 0.41
+	Percent of CPU this job got: 111%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 328624
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 124477
+	Voluntary context switches: 46
+	Involuntary context switches: 16
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 292328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:48:39 UTC 2026

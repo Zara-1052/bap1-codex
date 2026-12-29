@@ -1,0 +1,322 @@
+Tue Dec 29 01:25:21 UTC 2026
+Rscript verification/chromatin/check_27x14.R
+38 files staged. Running the default EV analysis.
+Checking 27_esc/section_27i_calibration.R 
+     cell   rep autosomes mouse_only fly_only control_ratio cpm_factor
+   <char> <int>     <int>      <int>    <int>         <num>      <num>
+1: vec_wt     1   1479125    1512076    10707      42.77390  0.6760754
+2: vec_wt     2   1514214    1546746    11240      42.77390  0.6604086
+3: vec_ko     1   1541399    1574247     5118      34.55799  0.6487613
+4: vec_ko     2   1582784    1616008     4432      34.55799  0.6317981
+   rx_factor
+       <num>
+1:  2.183501
+2:  2.079959
+3:  5.653941
+4:  6.529077
+WT-active ub pair 1, calibrated ratio of means 1.84994 and mean log change 1.820206 
+   contrast   mark   rep      first     second   first_rx  second_rx
+     <char> <char> <int>     <char>     <char>      <num>      <num>
+1:       EV     ub     1 GSM4958827 GSM4958828  3.3016187  8.9007001
+2:       EV     ub     2 GSM5315894 GSM5315864  3.2171684 10.5510414
+3:       EV    tri     1 GSM4958831 GSM4958832  0.3255216  0.4463927
+4:       EV    tri     2 GSM5315895 GSM5315865  0.9296924  1.3889377
+5:       EV     di     1 GSM5315896 GSM5315866 10.2390342 10.8847285
+6:       EV     di     2 GSM5315897 GSM5315867 10.4920163  9.9623018
+7:       EV  input     1 GSM4958823 GSM4958824  1.0000000  1.0000000
+       log2_rx fly_change input_change fly_min
+         <num>      <num>        <num>   <int>
+1:  1.43074528  1.1230335   -0.3077118    5118
+2:  1.71352205  1.4058103   -0.3077118    4432
+3:  0.45556006  0.1478483   -0.3077118   31699
+4:  0.57915653  0.2714448   -0.3077118   31699
+5:  0.08822578 -0.2194860   -0.3077118    3203
+6: -0.07474093 -0.3824527   -0.3077118    3123
+7:  0.00000000 -0.3077118   -0.3077118   31699
+       type subject   mark       pop     n       rho
+     <char>  <char> <char>    <char> <int>     <num>
+1:    level  vec_wt     ub WT_active  8648 0.8230793
+2:    level  vec_ko     ub WT_active  8648 0.8830108
+3: response      EV     ub WT_active  8648 0.4050715
+4:    level  vec_wt    tri WT_active  8648 0.8730894
+5:    level  vec_ko    tri WT_active  8648 0.9353598
+6: response      EV    tri WT_active  8648 0.5384666
+7:    level  vec_wt     di WT_active  8648 0.7388589
+8:    level  vec_ko     di WT_active  8648 0.7212501
+9: response      EV     di WT_active  8648 0.1075915
+Saved unscaled and calibrated window comparisons in 27_esc/tables/calibration 
+Checking 27_esc/section_27j_select_changes.R 
+8648 active and 4285 at or above 0.3166823 log2 ub change
+     selected     n
+       <char> <int>
+1: ineligible 38656
+2:      lower  1072
+3:     higher  1074
+4:     middle  2139
+      feature unweighted_smd weighted_smd
+1     gc_prop    -0.25738486 4.346567e-16
+2      cg_log    -0.34588370 4.770490e-16
+3      island    -0.33314134 2.753874e-17
+4       genic    -0.17954277 2.861210e-16
+5      coding    -0.16693570 3.632077e-16
+6    promoter    -0.27215285 2.285498e-16
+7       wt_ac     0.00000000 0.000000e+00
+8      wt_me3     0.00000000 0.000000e+00
+9       wt_ub    -0.05931841 5.981272e-16
+10 gc_prop_sq    -0.24547106 3.966012e-16
+Selected H3K36me2 contrast 1.030771 independent second pair 0.08349053 
+    width   mode         selection split     n upper lower effective selected
+    <int> <char>            <char> <int> <int> <int> <int>     <num>    <num>
+ 1:    50    all      active_upper     1  4285  1074  1072       981 1.030771
+ 2:    50    all      active_upper     2  4285  1074  1076       992 1.026808
+ 3:    50    all  intergenic_upper     1  4525  1145  1137       938 1.273351
+ 4:    50    all  intergenic_upper     2  4525  1133  1138       925 1.262269
+ 5:    50    all        active_all     1  8648  2162  2163      2019 1.076781
+ 6:    50    all        active_all     2  8648  2165  2167      2031 1.070189
+ 7:    50    all active_calibrated     1  8586  2165  2148      2017 1.071361
+ 8:    50    all active_calibrated     2  8586  2149  2147      2015 1.070660
+ 9:    50    all         clean_all     1 42941 10755 10811      8062 1.223018
+10:    50    all         clean_all     2 42941 10737 10795      8057 1.222848
+11:    50    all    intergenic_all     1  9096  2282  2279      1938 1.336390
+12:    50    all    intergenic_all     2  9096  2276  2281      1922 1.325037
+       checked
+         <num>
+ 1: 0.08349053
+ 2: 0.11824470
+ 3: 0.13492660
+ 4: 0.13252377
+ 5: 0.07952503
+ 6: 0.09565691
+ 7: 0.07872476
+ 8: 0.09546608
+ 9: 0.12083814
+10: 0.12323131
+11: 0.12915665
+12: 0.12635517
+   width   mode        selection split     n upper lower effective selected
+   <int> <char>           <char> <int> <int> <int> <int>     <num>    <num>
+1:    25    all     active_upper     1  6809  1707  1711      1614 1.421087
+2:    25    all     active_upper     2  6809  1703  1717      1619 1.402798
+3:    25    all intergenic_upper     1 13303  3348  3331      2955 1.725532
+4:    25    all intergenic_upper     2 13303  3389  3335      2983 1.698548
+5:    25    all       active_all     1 13826  3458  3463      3340 1.507403
+6:    25    all       active_all     2 13826  3510  3470      3393 1.478930
+      checked
+        <num>
+1: 0.15708613
+2: 0.14726263
+3: 0.12100511
+4: 0.12575042
+5: 0.10479344
+6: 0.09988402
+   width   mode        selection split     n upper lower effective  selected
+   <int> <char>           <char> <int> <int> <int> <int>     <num>     <num>
+1:   100    all     active_upper     1  2285   572   572       455 0.7781094
+2:   100    all     active_upper     2  2285   572   572       482 0.7908119
+3:   100    all intergenic_upper     1  1253   315   314       228 0.9613803
+4:   100    all intergenic_upper     2  1253   314   315       235 0.9104577
+5:   100    all       active_all     1  4655  1164  1165       968 0.8041090
+6:   100    all       active_all     2  4655  1165  1164      1001 0.8002951
+     checked
+       <num>
+1: 0.1063395
+2: 0.1234310
+3: 0.1967521
+4: 0.1819811
+5: 0.1023062
+6: 0.1095804
+   width     mode        selection split     n upper lower effective  selected
+   <int>   <char>           <char> <int> <int> <int> <int>     <num>     <num>
+1:    50 distinct     active_upper     1  4265  1068  1070       968 0.9924939
+2:    50 distinct     active_upper     2  4265  1068  1069       993 1.0015023
+3:    50 distinct intergenic_upper     1  4539  1157  1140       933 1.2199378
+4:    50 distinct intergenic_upper     2  4539  1135  1138       923 1.2174685
+5:    50 distinct       active_all     1  8648  2171  2174      2012 1.0374310
+6:    50 distinct       active_all     2  8648  2168  2175      2040 1.0373481
+      checked
+        <num>
+1: 0.11696549
+2: 0.12774194
+3: 0.13209742
+4: 0.14924234
+5: 0.10131393
+6: 0.09508124
+Warning message:
+glm.fit: fitted probabilities numerically 0 or 1 occurred 
+Saved assignments and balance checks in 27_esc/tables/selection 
+Checking 27_esc/section_27k_h3k27me3_response.R 
+EV H3K27me3 pair 1 -0.01942596 log2 difference in weighted high/low ratio
+    width   mode         selection                model n_site n_upper n_lower
+    <int> <char>            <char>               <char>  <int>   <int>   <int>
+ 1:    50    all      active_upper                local   3195    1800    1826
+ 2:    50    all  intergenic_upper                local   3373    1846    1902
+ 3:    50    all        active_all                local   6413    3660    3695
+ 4:    50    all      active_upper                input   3195    1800    1826
+ 5:    50    all      active_upper              initial   3195    1800    1826
+ 6:    50    all      active_upper                  raw   3195    1800    1826
+ 7:    50    all  intergenic_upper                input   3373    1846    1902
+ 8:    50    all  intergenic_upper              initial   3373    1846    1902
+ 9:    50    all  intergenic_upper                  raw   3373    1846    1902
+10:    50    all        active_all                input   6413    3660    3695
+11:    50    all        active_all              initial   6413    3660    3695
+12:    50    all        active_all                  raw   6413    3660    3695
+13:    50    all        active_all                no_ub   6413    3660    3695
+14:    50    all      active_upper             exchange   3174    1790    1819
+15:    50    all      active_upper  baseline_replicates   2152    1079    1073
+16:    50    all      active_upper perturbed_replicates   2146    1073    1073
+17:    50    all active_calibrated                local   6368    3646    3665
+18:    50    all         clean_all                local  31888   17283   18063
+19:    50    all    intergenic_all                local   6758    3725    3816
+        estimate     chr_low    chr_high
+           <num>       <num>       <num>
+ 1: -0.005037785 -0.07173201  0.06165644
+ 2: -0.178876670 -0.25455506 -0.10319828
+ 3: -0.018949202 -0.10193059  0.06403219
+ 4: -0.007431531 -0.07141244  0.05654938
+ 5:  0.003664585 -0.05676649  0.06409566
+ 6: -0.013196874 -0.11470450  0.08831075
+ 7: -0.179716593 -0.25532265 -0.10411053
+ 8: -0.124524125 -0.19523347 -0.05381478
+ 9: -0.592259096 -0.66706342 -0.51745478
+10: -0.022111493 -0.10060197  0.05637899
+11: -0.012455398 -0.08716879  0.06225800
+12: -0.023965578 -0.12831511  0.08038396
+13:  0.001495588 -0.08658247  0.08957364
+14: -0.011613920 -0.09270972  0.06948188
+15: -0.061437291 -0.13563088  0.01275629
+16:  0.010074482 -0.05382419  0.07397316
+17: -0.020271765 -0.10156193  0.06101840
+18: -0.132827452 -0.24154044 -0.02411447
+19: -0.165976555 -0.25054107 -0.08141204
+   width   mode        selection  model n_site n_upper n_lower    estimate
+   <int> <char>           <char> <char>  <int>   <int>   <int>       <num>
+1:    25    all     active_upper  local   5050    2882    2884  0.02202419
+2:    25    all intergenic_upper  local   9883    5555    5660 -0.17657098
+3:    25    all       active_all  local  10314    5945    5935 -0.00258934
+       chr_low    chr_high
+         <num>       <num>
+1: -0.03619635  0.08024473
+2: -0.24422652 -0.10891543
+3: -0.05889307  0.05371439
+   width   mode        selection  model n_site n_upper n_lower    estimate
+   <int> <char>           <char> <char>  <int>   <int>   <int>       <num>
+1:   100    all     active_upper  local   1673     929     950 -0.03878992
+2:   100    all intergenic_upper  local    928     494     513 -0.22859011
+3:   100    all       active_all  local   3427    1910    1953 -0.08201351
+      chr_low    chr_high
+        <num>       <num>
+1: -0.1268192  0.04923931
+2: -0.3266212 -0.13055904
+3: -0.2079871  0.04396006
+   width     mode        selection  model n_site n_upper n_lower    estimate
+   <int>   <char>           <char> <char>  <int>   <int>   <int>       <num>
+1:    50 distinct     active_upper  local   3180    1771    1822 -0.01519529
+2:    50 distinct intergenic_upper  local   3384    1859    1894 -0.18634542
+3:    50 distinct       active_all  local   6432    3649    3707 -0.02625501
+       chr_low    chr_high
+         <num>       <num>
+1: -0.08443326  0.05404268
+2: -0.26499812 -0.10769272
+3: -0.11330939  0.06079937
+Saved paired responses and chromosome omissions in 27_esc/tables/effects 
+Checking 27_esc/section_27l_each_arm.R 
+           selection  scale  group    estimate      chr_low    chr_high
+              <char> <char> <char>       <num>        <num>       <num>
+ 1:     active_upper    cpm higher  1.15376601  1.068761138  1.23877088
+ 2:     active_upper    cpm  lower  1.15880380  1.110619784  1.20698781
+ 3:     active_upper     dm higher  1.36523143  1.280226553  1.45023630
+ 4:     active_upper     dm  lower  1.37026921  1.322085198  1.41845322
+ 5:     active_upper     rx higher  1.67294318  1.587938313  1.75794806
+ 6:     active_upper     rx  lower  1.67798097  1.629796958  1.72616498
+ 7: intergenic_upper    cpm higher -0.12312056 -0.213636551 -0.03260456
+ 8: intergenic_upper    cpm  lower  0.05575611  0.016642085  0.09487014
+ 9: intergenic_upper     dm higher  0.08834486 -0.002171136  0.17886085
+10: intergenic_upper     dm  lower  0.26722153  0.228107499  0.30633556
+11: intergenic_upper     rx higher  0.39605662  0.305540623  0.48657261
+12: intergenic_upper     rx  lower  0.57493329  0.535819259  0.61404732
+    high_minus_low
+             <num>
+ 1:   -0.005037785
+ 2:   -0.005037785
+ 3:   -0.005037785
+ 4:   -0.005037785
+ 5:   -0.005037785
+ 6:   -0.005037785
+ 7:   -0.178876670
+ 8:   -0.178876670
+ 9:   -0.178876670
+10:   -0.178876670
+11:   -0.178876670
+12:   -0.178876670
+          selection  scale n_high n_low overlap rate_high  rate_low
+             <char> <char>  <int> <int>   <int>     <num>     <num>
+1:     active_upper    cpm   1800  1826     431 0.9202805 0.9467697
+2:     active_upper     rx   1800  1826     431 0.9727379 0.9880291
+3: intergenic_upper    cpm   1846  1902     375 0.3606916 0.4681414
+4: intergenic_upper     rx   1846  1902     375 0.6288495 0.7156561
+Saved group and individual-site changes in 27_esc/tables/arms 
+Checking 27_esc/section_27m_telomeric_reads.R 
+   run_accession   mark   rep   cell repeat1 repeat2
+          <char> <char> <int> <char>  <lgcl>  <lgcl>
+1:   SRR13204627     ub     1 vec_wt   FALSE    TRUE
+2:   SRR14552222     ub     2 vec_wt   FALSE    TRUE
+3:   SRR13204628     ub     1 vec_ko   FALSE    TRUE
+4:   SRR14552192     ub     2 vec_ko   FALSE    TRUE
+chr1 84 double repeats in expanded windows
+chr2 82 double repeats in expanded windows
+chr3 58 double repeats in expanded windows
+chr4 62 double repeats in expanded windows
+chr5 143 double repeats in expanded windows
+chr6 80 double repeats in expanded windows
+chr7 61 double repeats in expanded windows
+chr8 91 double repeats in expanded windows
+chr9 60 double repeats in expanded windows
+chr10 55 double repeats in expanded windows
+chr11 64 double repeats in expanded windows
+chr12 52 double repeats in expanded windows
+chr13 102 double repeats in expanded windows
+chr14 60 double repeats in expanded windows
+chr15 35 double repeats in expanded windows
+chr16 52 double repeats in expanded windows
+chr17 61 double repeats in expanded windows
+chr18 31 double repeats in expanded windows
+chr19 68 double repeats in expanded windows
+   terminal retained     N
+     <lgcl>   <lgcl> <int>
+1:    FALSE     TRUE 41821
+2:    FALSE    FALSE   859
+3:     TRUE    FALSE   261
+           selection  model        area summary  assay outcome reference
+              <char> <char>      <char>  <char> <char>  <char>    <char>
+ 1:     active_upper  local         all   ratio    tri      EV      none
+ 2:     active_upper  local repeat_free   ratio    tri      EV      none
+ 3:     active_upper  local repeat_free   ratio    tri      EV       all
+ 4:       active_all  local         all   ratio    tri      EV      none
+ 5:       active_all  local repeat_free   ratio    tri      EV      none
+ 6:       active_all  local repeat_free   ratio    tri      EV       all
+ 7:       active_all  no_ub         all   ratio    tri      EV      none
+ 8:       active_all  no_ub repeat_free   ratio    tri      EV      none
+ 9:       active_all  no_ub repeat_free   ratio    tri      EV       all
+10: intergenic_upper  local         all   ratio    tri      EV      none
+11: intergenic_upper  local repeat_free   ratio    tri      EV      none
+12: intergenic_upper  local repeat_free   ratio    tri      EV       all
+         estimate          low         high   min_delete   max_delete
+            <num>        <num>        <num>        <num>        <num>
+ 1: -5.037785e-03 -0.071732009  0.061656438 -0.025817171  0.007470755
+ 2: -6.580954e-03 -0.071336494  0.058174585 -0.024433934  0.007068396
+ 3: -1.543169e-03 -0.009705519  0.006619181 -0.003030350  0.001383237
+ 4: -1.894920e-02 -0.101930591  0.064032188 -0.049908238 -0.006907559
+ 5: -1.885676e-02 -0.096453025  0.058739511 -0.047039815 -0.006579950
+ 6:  9.244471e-05 -0.008655249  0.008840139 -0.001230452  0.002868423
+ 7:  1.495588e-03 -0.086582469  0.089573644 -0.032108649  0.014112618
+ 8:  1.409266e-03 -0.081035108  0.083853639 -0.029418745  0.014268732
+ 9: -8.632182e-05 -0.009246859  0.009074216 -0.001390958  0.002689904
+10: -1.788767e-01 -0.254555058 -0.103198282 -0.204691397 -0.169266171
+11: -1.848316e-01 -0.255843372 -0.113819749 -0.207886866 -0.175565189
+12: -5.954890e-03 -0.014224948  0.002315167 -0.006938918 -0.003195469
+Saved the telomere sensitivity in 27_esc/tables/telomeres 
+    exact     N
+   <lgcl> <int>
+1:   TRUE    72
+Tue Dec 29 01:26:55 UTC 2026
+status=0

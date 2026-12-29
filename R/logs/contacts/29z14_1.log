@@ -1,0 +1,211 @@
+Sun Dec 27 14:45:45 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29z14_regional_effects.R
+32e278b133da33a959806ab7a2859e4c4d47f033f04c80fcee7648e747c831d8  29_contacts/section_29z14_regional_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                  track condition  batch    signal log_signal
+                 <char>    <char> <char>     <num>      <num>
+1: adult_me3_ctrl_all_1      ctrl    all 0.7577305  0.8137139
+2: adult_me3_ctrl_all_2      ctrl    all 0.2996751  0.3781510
+3: adult_me3_ctrl_all_3      ctrl    all 0.5281180  0.6117559
+4: adult_me3_ctrl_all_4      ctrl    all 0.0719820  0.1002807
+5:  adult_me3_mut_all_1       mut    all 6.7784653  2.9594855
+6:  adult_me3_mut_all_2       mut    all 7.8815145  3.1508057
+7:  adult_me3_mut_all_3       mut    all 5.8738041  2.7811087
+8:  adult_me3_mut_all_4       mut    all 5.3605499  2.6691515
+    region  stage   mark          units n_per_group strata   control    mutant
+    <char> <char> <char>         <char>       <int>  <int>     <num>     <num>
+1:  ub_295  adult    me3 log2(1+signal)           4      1 0.4759754 2.8901379
+2: ub_1912  adult    me3 log2(1+signal)           4      1 1.4277114 4.3524532
+3: ub_2858  adult    me3 log2(1+signal)           4      1 1.2359720 4.2706394
+4:  ub_223  adult    me3 log2(1+signal)           4      1 0.3109711 0.4925197
+      effect        low      high    lt    gt   ncg
+       <num>      <num>     <num> <int> <int> <int>
+1: 2.4141626  1.9435294 2.8847958     0    16    43
+2: 2.9247417  2.4404714 3.4090121     0    16    83
+3: 3.0346675  2.5303533 3.5389817     0    16    25
+4: 0.1815486 -0.5090954 0.8721926     7     9    13
+     stage        block condition     n
+    <char>       <char>    <char> <int>
+ 1:    P12       female      ctrl     2
+ 2:    P12         male      ctrl     2
+ 3:    P12       female       mut     2
+ 4:    P12         male       mut     2
+ 5:  adult female_False      ctrl     1
+ 6:  adult  female_True      ctrl     1
+ 7:  adult   male_False      ctrl     1
+ 8:  adult    male_True      ctrl     1
+ 9:  adult female_False       mut     1
+10:  adult  female_True       mut     1
+11:  adult   male_False       mut     1
+12:  adult    male_True       mut     1
+      region   mark          units n_per_group   control    mutant       effect
+      <char> <char>         <char>       <int>     <num>     <num>        <num>
+ 1: P7_90698     ac log2(1+signal)           5 5.3323897 3.9947701 -1.337619600
+ 2: P7_91957     ac log2(1+signal)           5 4.3409491 3.8726964 -0.468252645
+ 3: P7_90698   atac log2(1+signal)           6 1.5518317 1.1429144 -0.408917272
+ 4: P7_91957   atac log2(1+signal)           6 1.8244743 1.6856269 -0.138847355
+ 5: P7_90698    gst log2(1+signal)           7 1.0320752 3.0190186  1.986943390
+ 6: P7_91957    gst log2(1+signal)           7 0.7613453 1.1930347  0.431689439
+ 7: P7_90698 k36me2 log2(1+signal)           5 2.1312252 2.0336586 -0.097566632
+ 8: P7_91957 k36me2 log2(1+signal)           5 1.6771761 2.1412721  0.464095980
+ 9: P7_90698 k36me3 log2(1+signal)           6 1.0395906 1.1366399  0.097049251
+10: P7_91957 k36me3 log2(1+signal)           6 0.7221294 0.6817944 -0.040335035
+11: P7_90698    me3 log2(1+signal)           4 0.3604868 1.9978083  1.637321468
+12: P7_91957    me3 log2(1+signal)           4 0.1419747 0.3698176  0.227842963
+13: P7_90698   ring log2(1+signal)           3 3.4617615 5.0257890  1.564027560
+14: P7_91957   ring log2(1+signal)           3 2.2447590 2.8906604  0.645901355
+15: P7_90698     ub log2(1+signal)           6 1.0273719 1.7953953  0.768023441
+16: P7_91957     ub log2(1+signal)           6 0.6841419 1.3166243  0.632482371
+17: P7_90698      z log2(1+signal)           5 3.3045541 2.5267469 -0.777807212
+18: P7_91957      z log2(1+signal)           5 1.9035579 1.5376456 -0.365912277
+19: P7_90698    zac log2(1+signal)           6 4.8530060 4.0400412 -0.812964818
+20: P7_91957    zac log2(1+signal)           6 3.3319252 3.2213639 -0.110561296
+21: P7_90698    zub log2(1+signal)           6 1.5265646 1.8616239  0.335059251
+22: P7_91957    zub log2(1+signal)           6 1.1380218 1.2501166  0.112094812
+23: P7_90698     mc       fraction           4 0.2782090 0.5322873  0.254078358
+24: P7_91957     mc       fraction           4 0.5180550 0.5961415  0.078086466
+25: P7_90698    hmc       fraction           4 0.1412040 0.1574391  0.016235076
+26: P7_91957    hmc       fraction           4 0.2218302 0.2140865 -0.007743713
+27: P7_90698    sum       fraction           4 0.4194129 0.6897264  0.270313434
+28: P7_91957    sum       fraction           4 0.7398852 0.8102280  0.070342753
+      region   mark          units n_per_group   control    mutant       effect
+              low        high
+            <num>       <num>
+ 1: -1.8263416577 -0.84889754
+ 2: -0.9856462534  0.04914096
+ 3: -0.6863716594 -0.13146288
+ 4: -0.4250685412  0.14737383
+ 5:  1.5433170652  2.43056971
+ 6:  0.1927575420  0.67062134
+ 7: -0.2937671025  0.09863384
+ 8:  0.2904863554  0.63770560
+ 9: -0.0538393473  0.24793785
+10: -0.1543354680  0.07366540
+11:  1.3411830345  1.93345990
+12:  0.0679930811  0.38769285
+13:  0.0773119845  3.05074314
+14:  0.0529171116  1.23888560
+15:  0.5979515187  0.93809536
+16:  0.4707183980  0.79424634
+17: -1.2641602866 -0.29145414
+18: -0.8245595025  0.09273495
+19: -1.1841941567 -0.44173548
+20: -0.4939891772  0.27286658
+21: -0.0008089174  0.67092742
+22: -0.1740144685  0.39820409
+23:  0.2309950374  0.27716168
+24:  0.0598227307  0.09635020
+25:  0.0060525650  0.02641759
+26: -0.0333333960  0.01784597
+27:  0.2554327435  0.28519413
+28:  0.0612944149  0.07939109
+              low        high
+    region   mark          units n_per_group    control     mutant      effect
+    <char> <char>         <char>       <int>      <num>      <num>       <num>
+ 1: ub_295     ac log2(1+signal)           5 6.72342443 5.68932104 -1.03410339
+ 2: ub_223     ac log2(1+signal)           5 5.93099546 5.41920280 -0.51179266
+ 3: ub_295   atac log2(1+signal)           6 2.30872512 1.92681444 -0.38191068
+ 4: ub_223   atac log2(1+signal)           6 3.72608757 3.40037346 -0.32571411
+ 5: ub_295    gst log2(1+signal)           7 1.19293964 3.64498448  2.45204496
+ 6: ub_223    gst log2(1+signal)           7 1.01728559 1.78270400  0.76541841
+ 7: ub_295 k36me2 log2(1+signal)           5 2.25388885 2.31106400  0.05717516
+ 8: ub_223 k36me2 log2(1+signal)           5 2.48155522 2.90556860  0.42401338
+ 9: ub_295 k36me3 log2(1+signal)           6 1.40160811 1.85605764  0.45444953
+10: ub_223 k36me3 log2(1+signal)           6 1.12323534 1.00110495 -0.12213039
+11: ub_295    me3 log2(1+signal)           4 0.47597536 2.89013791  2.41416264
+12: ub_223    me3 log2(1+signal)           4 0.31097108 0.49251968  0.18154860
+13: ub_295   ring log2(1+signal)           3 4.09771013 6.92938566  2.83167553
+14: ub_223   ring log2(1+signal)           3 3.50369954 4.16516924  0.66146970
+15: ub_295     ub log2(1+signal)           6 1.23915136 2.23273945  0.99358809
+16: ub_223     ub log2(1+signal)           6 1.19315076 2.15324998  0.96009922
+17: ub_295      z log2(1+signal)           5 3.81791377 3.68392229 -0.13399148
+18: ub_223      z log2(1+signal)           5 2.68889308 2.35034657 -0.33854651
+19: ub_295    zac log2(1+signal)           6 5.67044258 5.42975950 -0.24068308
+20: ub_223    zac log2(1+signal)           6 4.76525831 4.59507132 -0.17018700
+21: ub_295    zub log2(1+signal)           6 1.89500773 2.86889625  0.97388852
+22: ub_223    zub log2(1+signal)           6 1.72741997 2.01289153  0.28547156
+23: ub_295     mc       fraction           4 0.04060465 0.31230232  0.27169767
+24: ub_223     mc       fraction           4 0.20025000 0.31392308  0.11367308
+25: ub_295    hmc       fraction           4 0.03236628 0.07290116  0.04053488
+26: ub_223    hmc       fraction           4 0.26544230 0.38261539  0.11717308
+27: ub_295    sum       fraction           4 0.07297093 0.38520348  0.31223255
+28: ub_223    sum       fraction           4 0.46569230 0.69653846  0.23084616
+    region   mark          units n_per_group    control     mutant      effect
+            low        high
+          <num>       <num>
+ 1: -1.55005748 -0.51814931
+ 2: -1.04166062  0.01807530
+ 3: -0.86627515  0.10245379
+ 4: -0.73889093  0.08746271
+ 5:  2.04913199  2.85495761
+ 6:  0.44450023  1.08633654
+ 7: -0.37184708  0.48619740
+ 8:  0.09388045  0.75414630
+ 9:  0.09943158  0.80946749
+10: -0.34583539  0.10157460
+11:  1.94352945  2.88479582
+12: -0.50909536  0.87219255
+13:  1.55889728  4.10445378
+14: -0.07285436  1.39579376
+15:  0.76774367  1.21943251
+16:  0.72534069  1.19485775
+17: -0.66139803  0.39341507
+18: -0.80436096  0.12726793
+19: -0.61140245  0.13003630
+20: -0.56799999  0.22762600
+21:  0.41560763  1.53216940
+22: -0.21228788  0.78323100
+23:  0.22604394  0.31735140
+24:  0.08057623  0.14676993
+25:  0.02178641  0.05928336
+26:  0.05303170  0.18131447
+27:  0.26191730  0.36254781
+28:  0.14592419  0.31576813
+            low        high
+Saved 1094 named-interval and 400 summit effects in 29_contacts/tables
+	Command being timed: "Rscript 29_contacts/section_29z14_regional_effects.R"
+	User time (seconds): 4.10
+	System time (seconds): 0.41
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 248360
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 226512
+	Voluntary context switches: 1920
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 272
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:45:50 UTC 2026

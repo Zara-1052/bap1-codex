@@ -1,0 +1,104 @@
+Sat Dec 26 16:08:14 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66f4_library_tests.R
+58ad085c11d9bdf2d9ea3b017a50beef04bfe5f2a3013ff3eb73a332aaaf97e2  66_noncg/section_66f4_library_tests.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    sample_id cohort    sex    Y_over_X confirmed_evoC_overlap
+       <char> <char> <char>       <num>                 <char>
+ 1:   ctrl_M1   deep      M 0.530124617                   <NA>
+ 2:   ctrl_M2   deep      M 0.516328418                   <NA>
+ 3:   ctrl_F1   deep      F 0.008735031                   <NA>
+ 4:   ctrl_F2   deep      F 0.010909443                   <NA>
+ 5:    mut_M1   deep      M 0.567302660                   <NA>
+ 6:    mut_M2   deep      M 0.503990609                   <NA>
+ 7:    mut_F1   deep      F 0.008978936                   <NA>
+ 8:    mut_F2   deep      F 0.010851789                   <NA>
+ 9: ctrl_3139  pilot   <NA> 0.540720219       evoC-Bap1-ctrl-M
+10:  mut_3391  pilot   <NA> 0.555466621        evoC-Bap1-mut-M
+11: ctrl_3200  pilot   <NA> 0.513398120                   <NA>
+12:  mut_3201  pilot   <NA> 0.513814941                   <NA>
+Key: <pilot>
+       pilot confirmed_evoC_overlap   tag condition    sex batch
+      <char>                 <char> <int>    <char> <char> <int>
+1: ctrl_3139       evoC-Bap1-ctrl-M  3139      ctrl      M     1
+2: ctrl_3200                   <NA>  3200      ctrl      M     2
+3:  mut_3201                   <NA>  3201       mut      M     2
+4:  mut_3391        evoC-Bap1-mut-M  3391       mut      M     1
+                sample em_sample
+                <char>    <char>
+1:    evoC-Bap1-ctrl-M   ctrl_M1
+2: evoC-Bap1-ctrl-M-B2   ctrl_M2
+3:  evoC-Bap1-mut-M-B2    mut_M2
+4:     evoC-Bap1-mut-M    mut_M1
+       all       long long_clean 
+     19600       4775       3245 
+    context subset n_gene                model n_library    df     beta_pp
+     <char> <char>  <int>               <char>     <int> <int>       <num>
+ 1:      CA    all  19600                  raw         8     5 -0.09409947
+ 2:      CA    all  19600      subtract_lambda         8     5 -0.24831553
+ 3:      CA    all  19600        adjust_lambda         8     4 -0.19615513
+ 4:      CA    all  19600 adjust_lambda_suffix         8     3 -0.20217093
+ 5:      CA    all  19600      adjust_puc19_CH         8     4 -0.09642579
+ 6:      CH    all  19600                  raw         8     5  0.03386454
+ 7:      CH    all  19600      subtract_lambda         8     5 -0.22193115
+ 8:      CH    all  19600        adjust_lambda         8     4 -0.16149054
+ 9:      CH    all  19600 adjust_lambda_suffix         8     3 -0.17030591
+10:      CH    all  19600      adjust_puc19_CH         8     4  0.02969244
+            se    ci95low    ci95high ctrl_mean_pp mut_mean_pp
+         <num>      <num>       <num>        <num>       <num>
+ 1: 0.11935528 -0.4009120  0.21271304     2.187288   2.0931889
+ 2: 0.06234621 -0.4085816 -0.08804950     1.310550   1.0622342
+ 3: 0.01794917 -0.2459900 -0.14632026     2.187288   2.0931889
+ 4: 0.01111099 -0.2375310 -0.16681081     2.187288   2.0931889
+ 5: 0.10146106 -0.3781269  0.18527527     2.187288   2.0931889
+ 6: 0.19053564 -0.4559229  0.52365199     1.775786   1.8096506
+ 7: 0.06469911 -0.3882455 -0.05561680     0.661632   0.4397009
+ 8: 0.03455308 -0.2574253 -0.06555581     1.775786   1.8096506
+ 9: 0.03592631 -0.2846395 -0.05597237     1.775786   1.8096506
+10: 0.14564845 -0.3746925  0.43407737     1.775786   1.8096506
+Saved library means, uncertainty and donor checks in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66f4_library_tests.R"
+	User time (seconds): 4.43
+	System time (seconds): 0.54
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 386756
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 279204
+	Voluntary context switches: 1917
+	Involuntary context switches: 20
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 43896
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:08:19 UTC 2026

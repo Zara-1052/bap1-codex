@@ -1,0 +1,88 @@
+Mon Dec 28 23:48:18 UTC 2026
+Rscript 59_cerebellar_dnmt/section_59dn19_filter_recovery.R
+31c977e2e1fd110d35150b9ea6ddfb6e21acc66c6eec600ebf60c703ade3b728  59_cerebellar_dnmt/section_59dn19_filter_recovery.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+     sample        run      source filter   pairs distinct fragments     cg
+1     flox1 SRR1930024 archived QC   none 1568287   116361    116361 293853
+2     flox1 SRR1930024 archived QC   run3 1568287   116361    115536 291641
+3     flox2 SRR1930025 archived QC   none 1755441    88677     88677 236024
+4     flox2 SRR1930025 archived QC   run3 1755441    88677     88154 234462
+5 deletion1 SRR1930026 archived QC   none 1363037    65857     65857 194999
+6 deletion1 SRR1930026 archived QC   run3 1363037    65857     65489 193780
+7 deletion2 SRR1930027 archived QC   none 1619868    88025     88025 255608
+8 deletion2 SRR1930027 archived QC   run3 1619868    88025     87318 253009
+     mcg      ch   mch   fraction
+1 189817 5474754 54137 0.07419624
+2 188146 5434783 41573 0.07367019
+3 150246 4190926 39598 0.05051551
+4 149113 4165526 31730 0.05021758
+5 101264 3157660 11618 0.04831637
+6 100441 3139233  5503 0.04804638
+7 134657 4264276 20274 0.05434085
+8 132956 4229012  7645 0.05390439
+      series starting_material combined_from_calls
+1 SRR1930024      summary_only               FALSE
+2 SRR1930025      summary_only               FALSE
+3 SRR1930026      summary_only               FALSE
+4 SRR1930027      summary_only               FALSE
+  call_level_intervals_recomputed
+1                           FALSE
+2                           FALSE
+3                           FALSE
+4                           FALSE
+# A tibble: 16 × 5
+   filter group screen conservative_shift libraries
+   <chr>  <chr>  <int>              <dbl>     <int>
+ 1 any1   gain      11              50.0          4
+ 2 any1   gain      12              51.2          4
+ 3 any1   gain      21              50.4          4
+ 4 any1   gain      22              50.3          4
+ 5 any3   gain      11               9.28         4
+ 6 any3   gain      12               9.35         4
+ 7 any3   gain      21               9.34         4
+ 8 any3   gain      22               9.38         4
+ 9 none   gain      11               0            4
+10 none   gain      12               0            4
+11 none   gain      21               0            4
+12 none   gain      22               0            4
+13 run3   gain      11               1.77         4
+14 run3   gain      12               1.78         4
+15 run3   gain      21               1.93         4
+16 run3   gain      22               1.88         4
+# A tibble: 7 × 6
+  filter          mode     group metric sample        value
+  <chr>           <chr>    <chr> <chr>  <chr>         <dbl>
+1 any1            observed gain  T      difference -30.4   
+2 any3            observed gain  T      difference -35.9   
+3 none            observed gain  T      difference -37.6   
+4 run3            observed gain  T      difference -37.7   
+5 any1_minus_none observed gain  T      difference   7.24  
+6 any3_minus_none observed gain  T      difference   1.74  
+7 run3_minus_none observed gain  T      difference  -0.0665
+540 contrasts from supplied library estimates saved in 59_cerebellar_dnmt/raw 
+	Command being timed: "Rscript 59_cerebellar_dnmt/section_59dn19_filter_recovery.R"
+	User time (seconds): 1.01
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 120868
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 36133
+	Voluntary context switches: 26
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Mon Dec 28 23:48:19 UTC 2026

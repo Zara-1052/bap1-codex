@@ -1,0 +1,77 @@
+Sun Dec 27 09:44:41 UTC 2026
+Rscript 29_coding/section_29c13_relative_abundance.R
+           key condition    age    sex collection    map30   unique
+        <char>    <char> <char> <char>     <IDat>    <int>    <int>
+1: SRR37101542      ctrl    P63   male 2024-08-12 11386708  8569637
+2: SRR37101541      ctrl    P63 female 2024-08-12 15343366 11823986
+3: SRR37101540      ctrl    P78   male 2024-10-25 10758985  8846142
+4: SRR37101539      ctrl    P78   male 2024-10-25 10519399  8594526
+5: SRR37101537       mut    P63   male 2024-08-12 11728303  9369037
+6: SRR37101536       mut    P63 female 2024-08-12 14796173 12199631
+7: SRR37101535       mut    P78   male 2024-10-25 12204423  9926721
+8: SRR37101534       mut    P78   male 2024-10-25 11164704  9233376
+            (Intercept) date2024-10-25 sexmale group
+SRR37101542           1              0       1     0
+SRR37101541           1              0       0     0
+SRR37101540           1              1       1     0
+SRR37101539           1              1       1     0
+SRR37101537           1              0       1     1
+SRR37101536           1              0       0     1
+SRR37101535           1              1       1     1
+SRR37101534           1              1       1     1
+attr(,"assign")
+[1] 0 1 2 3
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$sex
+[1] "contr.treatment"
+
+                   SRR37101542 SRR37101541 SRR37101540 SRR37101539 SRR37101537
+ENSMUSG00000051951        2924        3394        2622        2307        4063
+ENSMUSG00000025900         854        1368         305         348        1168
+ENSMUSG00000025902          40          73          14           7          34
+                   SRR37101536 SRR37101535 SRR37101534
+ENSMUSG00000051951        4339        4306        3766
+ENSMUSG00000025900        1415         577         668
+ENSMUSG00000025902          72          12          14
+me1 coding_map30_depth_main 17834 fitted, 3921 up, 1913 down
+me1 coding_map30_TMM_main 17834 fitted, 2612 up, 2581 down
+me1 coding_unique_depth_main 17822 fitted, 4008 up, 1944 down
+me1 coding_mono_depth_main 17735 fitted, 3761 up, 2126 down
+me1 coding_all_depth_main 17928 fitted, 4010 up, 1899 down
+me1 ref_clean_map30_depth_main 18809 fitted, 3924 up, 2086 down
+me1 ref_raw_map30_depth_main 19295 fitted, 3751 up, 1872 down
+me1 ref_width_map30_depth_main 19295 fitted, 3748 up, 1875 down
+me1 coding_map30_depth_pair 17834 fitted, 3736 up, 1770 down
+me1 coding_map30_depth_group 17834 fitted, 101 up, 84 down
+Saved fits and inputs for me1 in 29_coding/tables 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] data.table_1.17.8 edgeR_4.4.0       limma_3.62.1     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2    tools_4.4.2       R.methodsS3_1.8.2 grid_4.4.2       
+[5] locfit_1.5-9.12   R.utils_2.13.0    R.oo_1.27.1       lattice_0.22-7   
+[9] statmod_1.5.0    
+Sun Dec 27 09:45:03 UTC 2026
+status=0

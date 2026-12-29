@@ -1,0 +1,44 @@
+Tue Dec 29 01:01:55 UTC 2026
+Rscript verification/external/check_68nb01.R
+4a081c8a8a4ef4d4201b27e1721ad6f0e45fc43a67a1039d310b22f2b7ed1c15  verification/external/check_68nb01.R
+historical True exit 0 250 45 {'words': 243, 'components': 38, 'df_word': 205, 'orthogonality': np.float64(9.769962616701378e-15)} maximum crossproduct gap 5.456968210637214e-12
+250 45 {'words': 16, 'components': 1, 'df_word': 15, 'orthogonality': np.float64(3.064215547965432e-14)} maximum crossproduct gap 2.000888343900442e-11
+ /data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+/data2/bap1-r/work/core/nano_teseyzxh/phenotype.py:247: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  residual=np.column_stack([sm.WLS(col,design,weights=w).fit().resid for col in sample.T])
+/data2/bap1-r/work/core/nano_teseyzxh/phenotype.py:247: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters ar
+historical False exit 0 479 212 {'words': 96, 'components': 1, 'df_word': 95, 'orthogonality': np.float64(1.3145040611561853e-13)} maximum crossproduct gap 5.820766091346741e-11
+479 212 {'words': 15, 'components': 1, 'df_word': 14, 'orthogonality': np.float64(8.526512829121202e-14)} maximum crossproduct gap 1.1641532182693481e-10
+ /data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+
+Verified isolated modules ['data', 'design', 'fetch', 'moments', 'phenotype', 'regions', 'response_followup', 'response_summary', 'summarize', 'tails']
+Error: identical(ids, which(check$include[, k])) is not TRUE
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_68nb01.R"
+	User time (seconds): 17.34
+	System time (seconds): 1.87
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.15
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1892876
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9
+	Minor (reclaiming a frame) page faults: 693931
+	Voluntary context switches: 1978
+	Involuntary context switches: 62
+	Swaps: 0
+	File system inputs: 1976
+	File system outputs: 221520
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Tue Dec 29 01:02:14 UTC 2026

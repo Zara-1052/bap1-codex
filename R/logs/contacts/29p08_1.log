@@ -1,0 +1,114 @@
+Sun Dec 27 15:03:04 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p08_partner_contacts.R
+ab7d95014ac70aab6eb6f63bcba910a82e40ec58ec99eb9215920d293dab403d  29_contacts/section_29p08_partner_contacts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      scope     N
+     <char> <int>
+1: training  5628
+2:  holdout  2970
+              key  chrom  bait partner    scope
+           <char> <char> <int>   <int>   <char>
+1: chr1_1297_1345   chr1  1297    1345 training
+        oe  central   raw
+     <num>    <num> <int>
+1: 3.98622 2.765627    54
+training P13 chr1 509 pairs measured in all six libraries
+training P13 chr10 412 pairs measured in all six libraries
+training P13 chr12 402 pairs measured in all six libraries
+training P13 chr13 384 pairs measured in all six libraries
+training P13 chr14 327 pairs measured in all six libraries
+training P13 chr16 230 pairs measured in all six libraries
+training P13 chr17 390 pairs measured in all six libraries
+training P13 chr18 211 pairs measured in all six libraries
+training P13 chr2 664 pairs measured in all six libraries
+training P13 chr4 669 pairs measured in all six libraries
+training P13 chr5 502 pairs measured in all six libraries
+training P13 chr6 402 pairs measured in all six libraries
+training P13 chr8 526 pairs measured in all six libraries
+training adult chr1 509 pairs measured in all six libraries
+training adult chr10 412 pairs measured in all six libraries
+training adult chr12 402 pairs measured in all six libraries
+training adult chr13 384 pairs measured in all six libraries
+training adult chr14 327 pairs measured in all six libraries
+training adult chr16 230 pairs measured in all six libraries
+training adult chr17 390 pairs measured in all six libraries
+training adult chr18 211 pairs measured in all six libraries
+training adult chr2 664 pairs measured in all six libraries
+training adult chr4 669 pairs measured in all six libraries
+training adult chr5 502 pairs measured in all six libraries
+training adult chr6 402 pairs measured in all six libraries
+training adult chr8 526 pairs measured in all six libraries
+      age method     n empty
+   <char> <char> <int> <int>
+1:    P13    raw 33768     0
+2:    P13     vc 33768     0
+3:    P13    ice 33768     0
+4:  adult    raw 33768     4
+5:  adult     vc 33768     4
+6:  adult    ice 33768     4
+Saved paired focal and shifted contacts in 29_contacts/tables/pif_contacts_training.rds 
+holdout P13 chr11 819 pairs measured in all six libraries
+holdout P13 chr15 488 pairs measured in all six libraries
+holdout P13 chr19 313 pairs measured in all six libraries
+holdout P13 chr3 450 pairs measured in all six libraries
+holdout P13 chr7 900 pairs measured in all six libraries
+holdout adult chr11 819 pairs measured in all six libraries
+holdout adult chr15 488 pairs measured in all six libraries
+holdout adult chr19 313 pairs measured in all six libraries
+holdout adult chr3 450 pairs measured in all six libraries
+holdout adult chr7 900 pairs measured in all six libraries
+      age method     n empty
+   <char> <char> <int> <int>
+1:    P13    raw 17820     0
+2:    P13     vc 17820     0
+3:    P13    ice 17820     0
+4:  adult    raw 17820     4
+5:  adult     vc 17820     4
+6:  adult    ice 17820     4
+Saved paired focal and shifted contacts in 29_contacts/tables/pif_contacts_holdout.rds 
+	Command being timed: "Rscript 29_contacts/section_29p08_partner_contacts.R"
+	User time (seconds): 51.70
+	System time (seconds): 3.33
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:55.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1377032
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 1645345
+	Voluntary context switches: 2354
+	Involuntary context switches: 139
+	Swaps: 0
+	File system inputs: 8608
+	File system outputs: 63072
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:03:59 UTC 2026

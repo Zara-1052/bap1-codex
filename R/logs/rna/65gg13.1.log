@@ -1,0 +1,44 @@
+Mon Dec 28 23:28:07 UTC 2026
+ Rscript 65_gst_genes/section_65gg13_paired_totals.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+            sample_id condition    sex batch  5mC_pct  5hmC_pct modC_pct
+1    evoC-Bap1-ctrl-F   Control Female     1 72.09390 10.251570 82.51330
+2 evoC-Bap1-ctrl-F-B2   Control Female     2 72.20956 10.243043 82.60165
+3    evoC-Bap1-ctrl-M   Control   Male     1 72.42785 10.188803 82.77809
+4 evoC-Bap1-ctrl-M-B2   Control   Male     2 72.13383 10.082797 82.36715
+5     evoC-Bap1-mut-F    Mutant Female     1 72.62280  9.679515 82.46734
+6  evoC-Bap1-mut-F-B2    Mutant Female     2 72.48681  9.771170 82.40210
+7     evoC-Bap1-mut-M    Mutant   Male     1 72.51621  9.834221 82.51838
+8  evoC-Bap1-mut-M-B2    Mutant   Male     2 72.50832  9.903161 82.55827
+  unmethylated_pct untyped_pct recount_untyped_pct old_bar_sum restored_sum
+1         17.48670   0.1678229           0.1678245    99.83218          100
+2         17.39835   0.1490405           0.1490401    99.85096          100
+3         17.22191   0.1614392           0.1614389    99.83856          100
+4         17.63284   0.1505275           0.1505276    99.84947          100
+5         17.53266   0.1650243           0.1650287    99.83498          100
+6         17.59790   0.1441236           0.1441232    99.85588          100
+7         17.48162   0.1679413           0.1679402    99.83206          100
+8         17.44173   0.1467856           0.1467857    99.85321          100
+     sex batch   5mC_pct   5hmC_pct  modC_pct  untyped_pct unmethylated_pct
+1 Female     1 0.5288997 -0.5720550 -0.045954 -0.002798643       0.04595326
+2 Female     2 0.2772443 -0.4718733 -0.199546 -0.004916918       0.19954595
+3   Male     1 0.0883661 -0.3545822 -0.259714  0.006502084       0.25971415
+4   Male     2 0.3744936 -0.1796357  0.191116 -0.003741944      -0.19111602
+  legacy_plot_label correct_label
+1              F-B1          F-B1
+2              M-B1          F-B2
+3              F-B2          M-B1
+4              M-B2          M-B2
+  modality ctrl_mean    ctrl_sd  mut_mean     mut_sd delta_mean wilcox_p
+1      5mC  72.21629 0.14897452 72.533538 0.06079413  0.3172509    0.125
+2     5hmC  10.19155 0.07765051  9.797017 0.09508842 -0.3945366    0.125
+3     modC  82.56505 0.17182034 82.486523 0.06747155 -0.0785245    0.375
+  wilcox_V   ttest_p   cohens_d
+1        0 0.0412346  2.7884152
+2       10 0.0184295 -4.5449101
+3        8 0.4916587 -0.6015955
+  condition  5mC_pct  5hmC_pct modC_pct untyped_pct unmethylated_pct
+1   Control 72.21629 10.191553 82.56505   0.1572075         17.43495
+2    Mutant 72.53354  9.797017 82.48652   0.1559687         17.51348
+Saved the eight measurements and corrected paired figure in 65_gst_genes/tables and 65_gst_genes/figures 
+Mon Dec 28 23:28:09 UTC 2026

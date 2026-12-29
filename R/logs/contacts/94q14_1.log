@@ -1,0 +1,82 @@
+Tue Dec 29 00:52:41 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q14_hox_and_precision.R
+9159b13f242224958f39684e2fbc4e172c4eaebfc1a966f1aee0a503defa18a2  94_claims/section_94q14_hox_and_precision.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  in_model  n
+1    FALSE 37
+2     TRUE  2
+                gene_id gene_symbol chrom     start       end in_model baseMean
+1 ENSMUSG00000042499.13      Hoxd11  chr2  74679556  74687016     TRUE 7.335184
+2  ENSMUSG00000036139.6       Hoxc9 chr15 102976438 102985099     TRUE 8.017410
+  log2FoldChange     lfcSE      padj
+1     -0.1009913 0.5309611 0.9681988
+2     -0.2090547 0.5426102 0.9269219
+# A tibble: 8 × 5
+  version cluster dates    mean negative
+  <chr>   <chr>   <int>   <dbl>    <int>
+1 earlier HoxA        4 -0.288         4
+2 earlier HoxB        4 -0.180         3
+3 earlier HoxC        4 -0.0345        2
+4 earlier HoxD        4 -0.0611        3
+5 revised HoxA        4 -0.288         4
+6 revised HoxB        4 -0.180         3
+7 revised HoxC        4 -0.0345        2
+8 revised HoxD        4 -0.0611        3
+    log2    ratio
+1  0.160 1.117287
+2 -0.164 0.892547
+  target expected_change assumed_CV effect alpha        n per_group
+1    0.8            0.12        0.1    1.2  0.05 11.94226        12
+2    0.9            0.12        0.1    1.2  0.05 15.61967        16
+  previous_power  achieved
+1      0.7633408 0.8020788
+2      0.8871964 0.9071902
+Saved the measured Hox comparisons and assumed design calculation in 94_claims/tables/numbers 
+	Command being timed: "Rscript 94_claims/section_94q14_hox_and_precision.R"
+	User time (seconds): 1.18
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 170632
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 48747
+	Voluntary context switches: 30
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:52:42 UTC 2026

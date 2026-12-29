@@ -1,0 +1,112 @@
+Sun Dec 27 12:47:42 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export HIC_TRANS_MAPS=adult_ctrl,adult_mut BAP1_WORKERS=2;  Rscript verification/contacts/check_39pool.R
+b6836fdf0f60c6c5ddc24b9abb1feefe465f1f575185ad6e99f7b886413e48ec  verification/contacts/check_39pool.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+adult_mut chr10 cumulative contacts 78983942 
+adult_ctrl chr10 cumulative contacts 84885946 
+adult_mut chr11 cumulative contacts 168631755 
+adult_ctrl chr11 cumulative contacts 183073754 
+adult_mut chr12 cumulative contacts 239741195 
+adult_ctrl chr12 cumulative contacts 259502401 
+adult_mut chr13 cumulative contacts 307252869 
+adult_ctrl chr13 cumulative contacts 332077395 
+adult_mut chr14 cumulative contacts 373666421 
+adult_ctrl chr14 cumulative contacts 402983487 
+adult_mut chr15 cumulative contacts 435074409 
+adult_ctrl chr15 cumulative contacts 468871086 
+adult_mut chr16 cumulative contacts 490597854 
+adult_ctrl chr16 cumulative contacts 528816480 
+adult_mut chr17 cumulative contacts 545992179 
+adult_ctrl chr17 cumulative contacts 588514499 
+adult_mut chr18 cumulative contacts 595298959 
+adult_ctrl chr18 cumulative contacts 641342637 
+adult_mut chr19 cumulative contacts 629247894 
+adult_ctrl chr19 cumulative contacts 678632828 
+adult_mut chr1 cumulative contacts 733779471 
+adult_ctrl chr1 cumulative contacts 790232441 
+adult_mut chr2 cumulative contacts 833572236 
+adult_ctrl chr2 cumulative contacts 896985713 
+adult_mut chr3 cumulative contacts 911925563 
+adult_ctrl chr3 cumulative contacts 980134776 
+adult_mut chr4 cumulative contacts 992001028 
+adult_ctrl chr4 cumulative contacts 1065918837 
+adult_mut chr5 cumulative contacts 1067250742 
+adult_ctrl chr5 cumulative contacts 1146938820 
+adult_mut chr6 cumulative contacts 1140124164 
+adult_ctrl chr6 cumulative contacts 1225279566 
+adult_mut chr7 cumulative contacts 1208312483 
+adult_mut chr8 cumulative contacts 1265578993 
+adult_ctrl chr7 cumulative contacts 1300418408 
+adult_mut chr9 cumulative contacts 1329234976 
+adult_mut chrM cumulative contacts 1329437777 
+adult_ctrl chr8 cumulative contacts 1362787918 
+adult_mut chrX cumulative contacts 1359265680 
+adult_mut chrY cumulative contacts 1359750716 
+adult_ctrl chr9 cumulative contacts 1432013327 
+adult_ctrl chrM cumulative contacts 1432265361 
+adult_ctrl chrX cumulative contacts 1463863567 
+adult_ctrl chrY cumulative contacts 1464383548 
+          id replicate_contacts   chrM   nonzero     merged merged_nonzero
+      <char>              <num>  <num>     <num>      <int>          <int>
+1: adult_mut         1359750716 247123 141459224 1359503593      141459227
+   differing
+       <int>
+1:     45501
+           id replicate_contacts   chrM   nonzero     merged merged_nonzero
+       <char>              <num>  <num>     <num>      <int>          <int>
+1: adult_ctrl         1464383548 309098 148980221 1464074450      148980198
+   differing
+       <int>
+1:     49066
+Warning message:
+In parallel::mclapply(ids, pool_map, mc.cores = workers, mc.preschedule = FALSE) :
+  2 function calls resulted in an error
+Error: Mismatched map adult_ctrl Error in FUN(X[[i]], ...) : totals$differing == 0L is not TRUE
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_39pool.R"
+	User time (seconds): 268.43
+	System time (seconds): 6.55
+	Percent of CPU this job got: 196%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:20.07
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 4210980
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 2642592
+	Voluntary context switches: 4332
+	Involuntary context switches: 779
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 12:50:02 UTC 2026

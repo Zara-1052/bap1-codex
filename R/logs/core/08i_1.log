@@ -1,0 +1,65 @@
+Sat Dec 26 15:19:21 UTC 2026
+Rscript 08_pool_models/section_08i_early_rankings.R
+3e0cba30d41edd5182209bf7f522433c3b66edb83e58b9d375495d44936cfdbb  08_pool_models/section_08i_early_rankings.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  group   n
+1     1 245
+2     2 244
+3     3 244
+4     4 244
+5     5 244
+[1] id    group chrom start end   name 
+<0 rows> (or 0-length row.names)
+  name                   id source_idx group  mc_delta hmc_delta   mc_edgeR_q
+1 Xkr4 ENSMUSG00000051951.5        604     3 -3.359615  3.268469 1.336547e-13
+   hmc_edgeR_q
+1 3.451784e-69
+# A tibble: 5 × 4
+  group genes reverse retain
+  <int> <int>   <int>  <int>
+1     1   245       0    158
+2     2   244       0    110
+3     3   244      15     69
+4     4   244      79     17
+5     5   244     100      8
+# A tibble: 10 × 11
+   design    group method     n reverse retain point_reverse point_retain m_mean
+   <chr>     <int> <chr>  <int>   <int>  <int>         <int>        <int>  <dbl>
+ 1 sex_batch     1 edgeR    245       0    158             1          231  -1.49
+ 2 sex_batch     1 perce…   245       0    149             1          231  -1.49
+ 3 sex_batch     1 asin     245       0    160             1          231  -1.49
+ 4 sex_batch     1 fixed    245       0    185             1          231  -1.49
+ 5 sex_batch     1 scaled   245       0    162             1          231  -1.49
+ 6 sex_batch     5 edgeR    244     100      8           159           24   1.26
+ 7 sex_batch     5 perce…   244      98      6           159           24   1.26
+ 8 sex_batch     5 asin     244     103      8           159           24   1.26
+ 9 sex_batch     5 fixed    244     125     10           159           24   1.26
+10 sex_batch     5 scaled   244     104      7           159           24   1.26
+# ℹ 2 more variables: h_mean <dbl>, s_mean <dbl>
+Wrote all model and gene combinations to 08_pool_models/tables 
+	Command being timed: "Rscript 08_pool_models/section_08i_early_rankings.R"
+	User time (seconds): 1.51
+	System time (seconds): 0.13
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.64
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 159664
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 51224
+	Voluntary context switches: 30
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 39208
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 15:19:23 UTC 2026

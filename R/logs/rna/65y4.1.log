@@ -1,0 +1,119 @@
+Sun Dec 27 14:03:20 UTC 2026
+ Rscript 65_histones/06_development/section_65y4_adult_effects.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                (Intercept) factor(collection_date)2024-01-03
+SRR37101568_lab           1                                 0
+SRR37101575_lab           1                                 0
+SRR37101567_lab           1                                 1
+SRR37101574_lab           1                                 1
+SRR37101566_lab           1                                 0
+SRR37101573_lab           1                                 0
+SRR37101565_lab           1                                 0
+SRR37101572_lab           1                                 0
+SRR37101564_lab           1                                 0
+SRR37101570_lab           1                                 0
+SRR37101563_lab           1                                 0
+SRR37101569_lab           1                                 0
+                factor(collection_date)2024-07-25
+SRR37101568_lab                                 0
+SRR37101575_lab                                 0
+SRR37101567_lab                                 0
+SRR37101574_lab                                 0
+SRR37101566_lab                                 1
+SRR37101573_lab                                 1
+SRR37101565_lab                                 1
+SRR37101572_lab                                 1
+SRR37101564_lab                                 0
+SRR37101570_lab                                 0
+SRR37101563_lab                                 0
+SRR37101569_lab                                 0
+                factor(collection_date)2025-05-14 conditionmutant
+SRR37101568_lab                                 0               1
+SRR37101575_lab                                 0               0
+SRR37101567_lab                                 0               1
+SRR37101574_lab                                 0               0
+SRR37101566_lab                                 0               1
+SRR37101573_lab                                 0               0
+SRR37101565_lab                                 0               1
+SRR37101572_lab                                 0               0
+SRR37101564_lab                                 1               1
+SRR37101570_lab                                 1               0
+SRR37101563_lab                                 1               1
+SRR37101569_lab                                 1               0
+attr(,"assign")
+[1] 0 1 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$`factor(collection_date)`
+[1] "contr.treatment"
+
+attr(,"contrasts")$condition
+[1] "contr.treatment"
+
+           retained
+development FALSE  TRUE
+      dn        6 12963
+      other     7 15084
+      up        0 12223
+           retained
+development FALSE  TRUE
+      dn       37 12920
+      other     4 15071
+      up        4 12212
+           adult
+development   dn  low unresolved   up
+      dn    4078    6       5915 2970
+      other 3627    7       7153 4304
+      up    1932    0       5189 5102
+full none common dispersion 0.004337057 
+  region method dev_id eligible coefficient            p            q
+1   full   none      1     TRUE  0.08464717 4.070770e-01 4.936161e-01
+2   full   none      2     TRUE -0.80773047 1.158608e-14 2.447908e-13
+3   full   none      3     TRUE -0.51821962 3.726346e-07 2.237030e-06
+4   full   none      4     TRUE -0.16995221 1.505489e-01 2.149554e-01
+5   full   none      5     TRUE -0.88333439 7.402391e-27 9.584238e-25
+6   full   none      6     TRUE -0.37471741 4.719787e-04 1.407791e-03
+           adult
+development   dn  low unresolved   up
+      dn    4675    6       5606 2682
+      other 4422    7       6812 3850
+      up    2449    0       5145 4629
+full TMM common dispersion 0.003197871 
+           adult
+development    dn   low unresolved    up
+      dn     1057    37      10307  1556
+      other  1380     4      11599  2092
+      up      906     4       8851  2455
+summit none common dispersion 0.007206049 
+           adult
+development    dn   low unresolved    up
+      dn     1204    37      10256  1460
+      other  1658     4      11448  1965
+      up     1099     4       8779  2334
+summit TMM common dispersion 0.00543116 
+Saved four fits and full-resolution test probabilities in 65_histones/06_development/tables 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] edgeR_4.4.0  limma_3.62.1
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2    grid_4.4.2        locfit_1.5-9.12   data.table_1.17.8
+[5] lattice_0.22-7    statmod_1.5.0    
+Sun Dec 27 14:04:34 UTC 2026

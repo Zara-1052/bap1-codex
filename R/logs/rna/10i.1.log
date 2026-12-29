@@ -1,0 +1,124 @@
+Tue Dec 29 03:49:18 UTC 2026
+Rscript 10_rna/historical/section_10i_import_sensitivity.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+   stage   accession genes changed_counts changed_tpm changed_lengths
+1    p12 SRR37101589 47403              0           0           20410
+2    p12 SRR37101590 47403              0           0           20239
+3    p12 SRR37101591 47403              0           0           20417
+4    p12 SRR37101592 47403              0           0           18640
+5    p12 SRR37101594 47403              0           0           20189
+6    p12 SRR37101595 47403              0           0           19806
+7    p12 SRR37101596 47403              0           0           20093
+8    p12 SRR37101597 47403              0           0           20421
+9    p12 SRR37101598 47403              0           0           19777
+10   p12 SRR37101599 47403              0           0           20179
+11 adult SRR37101516 47403              0           0           21823
+12 adult SRR37101527 47403              0           0           21971
+13 adult SRR37101538 47403              0           0           23145
+14 adult SRR37101549 47403              0           0           22995
+15 adult SRR37101560 47403              0           0           23025
+16 adult SRR37101571 47403              0           0           22611
+17 adult SRR37101582 47403              0           0           23168
+18 adult SRR37101593 47403              0           0           22751
+19 adult SRR37101600 47403              0           0           23021
+20 adult SRR37101601 47403              0           0           22531
+21 adult SRR37101602 47403              0           0           22510
+22 adult SRR37101608 47403              0           0           22619
+23 adult SRR37101609 47403              0           0           22282
+24 adult SRR37101610 47403              0           0           22821
+   changed_at_positive max_length_bp
+1                    0     13035.916
+2                    0     13035.916
+3                    0     13035.916
+4                    0     13035.916
+5                    0     13035.916
+6                    0     13035.916
+7                    0     13035.916
+8                    0     13035.916
+9                    0     13035.916
+10                   0     13035.916
+11                   0      6720.056
+12                   0      6720.056
+13                   0      6720.056
+14                   0      6720.056
+15                   0      6720.056
+16                   0      6720.056
+17                   0      6720.056
+18                   0      6720.056
+19                   0      6720.056
+20                   0      6720.056
+21                   0      6720.056
+22                   0      6720.056
+23                   0      6720.056
+24                   0      6720.056
+  stage   accession               gene_id fragments tpm separate    joint
+1   p12 SRR37101589 ENSMUSG00000079620.13         0   0 3596.963 16632.88
+2   p12 SRR37101590 ENSMUSG00000079620.13         0   0 3596.963 16632.88
+3   p12 SRR37101591 ENSMUSG00000079620.13         0   0 3596.963 16632.88
+4   p12 SRR37101592 ENSMUSG00000079620.13         0   0 3596.963 16632.88
+5   p12 SRR37101594 ENSMUSG00000079620.13         0   0 3596.963 16632.88
+6   p12 SRR37101595 ENSMUSG00000079620.13         0   0 3596.963 16632.88
+  delta_count delta_tpm delta_length
+1           0         0    -13035.92
+2           0         0    -13035.92
+3           0         0    -13035.92
+4           0         0    -13035.92
+5           0         0    -13035.92
+6           0         0    -13035.92
+  stage     design genes tested eligibility_changes effect_missing q_missing
+1 adult   adjusted 48440  21398                   0              0        16
+2 adult unadjusted 48440  21398                   0              0        18
+3   p12   adjusted 48440  22196                   0              0         0
+4   p12 unadjusted 48440  22196                   0              0         6
+  effect_changes largest_log2  largest_q sign_changes hits_joint hits_separate
+1          21328    0.3860143 0.10262864            9       1543          1541
+2          21318    0.5958229 0.18280505           12       1355          1354
+3          22132   11.3490207 0.17044852            8       1099          1100
+4          22133    0.4301892 0.02469055            8        951           950
+  gained lost fold_call_changes
+1      2    4                 1
+2      2    3                 2
+3      1    0                 1
+4      0    1                 0
+  stage     design               gene_id    name tested_joint tested_separate
+1   p12   adjusted  ENSMUSG00000050621.6 Rps27rt         TRUE            TRUE
+2   p12 unadjusted ENSMUSG00000028246.13    Faxc         TRUE            TRUE
+3 adult   adjusted ENSMUSG00000017929.13 B4galt5         TRUE            TRUE
+4 adult   adjusted ENSMUSG00000042810.14   Krba1         TRUE            TRUE
+5 adult   adjusted  ENSMUSG00000033597.8 Caskin1         TRUE            TRUE
+6 adult   adjusted  ENSMUSG00000024045.5   Akap8         TRUE            TRUE
+  effect_joint effect_separate   se_joint se_separate     p_joint  p_separate
+1   -9.7611971      -9.8527537 3.31224449  3.31222888 0.003208693 0.002933137
+2    0.2086327       0.2086352 0.06921900  0.06928065 0.002577457 0.002600040
+3    0.3623187       0.3623219 0.12679913  0.12674847 0.004270972 0.004255280
+4   -0.1994440      -0.1994386 0.06973798  0.06987019 0.004237681 0.004311601
+5    0.2325529       0.2325639 0.08130943  0.08140528 0.004235100 0.004278480
+6    0.1958723       0.1958700 0.06840066  0.06853817 0.004188530 0.004265564
+     q_joint q_separate  delta_effect       delta_q hit_joint hit_separate
+1 0.05052000 0.04738062 -9.155669e-02 -3.139386e-03     FALSE         TRUE
+2 0.04982131 0.05006511  2.421426e-06  2.438066e-04      TRUE        FALSE
+3 0.05000966 0.04992292  3.279566e-06 -8.673993e-05     FALSE         TRUE
+4 0.04971644 0.05031363  5.395804e-06  5.971978e-04      TRUE        FALSE
+5 0.04971644 0.05009757  1.094039e-05  3.811325e-04      TRUE        FALSE
+6 0.04929977 0.05001111 -2.253533e-06  7.113448e-04      TRUE        FALSE
+  fold_joint fold_separate
+1      FALSE          TRUE
+2      FALSE         FALSE
+3      FALSE         FALSE
+4      FALSE         FALSE
+5      FALSE         FALSE
+6      FALSE         FALSE
+       stage   design               gene_id  name tested_joint tested_separate
+26589    p12 adjusted ENSMUSG00000004099.15 Dnmt1         TRUE            TRUE
+123469 adult adjusted ENSMUSG00000004099.15 Dnmt1         TRUE            TRUE
+       effect_joint effect_separate   se_joint se_separate      p_joint
+26589     0.3606661       0.3606670 0.09358199  0.09354633 0.0001161980
+123469    0.3158618       0.3158604 0.08487581  0.08495675 0.0001980754
+         p_separate     q_joint  q_separate  delta_effect       delta_q
+26589  0.0001154980 0.003821186 0.003798167  8.661619e-07 -2.301885e-05
+123469 0.0002008885 0.003879745 0.003930588 -1.408268e-06  5.084330e-05
+       hit_joint hit_separate fold_joint fold_separate
+26589       TRUE         TRUE      FALSE         FALSE
+123469      TRUE         TRUE      FALSE         FALSE
+Saved changes after importing only the tested age in 10_rna/historical 
+Tue Dec 29 03:49:37 UTC 2026

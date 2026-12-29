@@ -1,0 +1,94 @@
+Sun Dec 27 16:49:54 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 66_noncg/section_66a1d_pilot_comparison.R
+5eb1382f595f9d901cce53353e7cdba5d24ef3279de70bb51bd9b4148d5d5d02  66_noncg/section_66a1d_pilot_comparison.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <sample, method>
+      sample method unique_pairs retained_pct  coverage      CpG       CHG
+      <char> <char>        <int>        <num>     <num>    <num>     <num>
+1: ctrl_3139 EM-seq     12363107     83.49632 0.9001464 78.40993 1.1023564
+2: ctrl_3139   WGBS      9063573     54.09350 0.6451871 81.03721 1.2307767
+3: ctrl_3200 EM-seq     11872717     84.50341 0.8655982 78.22942 1.0750384
+4: ctrl_3200   WGBS      7444658     54.12609 0.5332963 81.31100 0.9029862
+5:  mut_3201 EM-seq     11299878     86.45763 0.8246724 78.42362 1.1115813
+6:  mut_3201   WGBS      2303072     53.08475 0.1597283 81.56403 1.0737156
+7:  mut_3391 EM-seq      9700154     86.26897 0.7058524 77.77400 1.1299884
+8:  mut_3391   WGBS      8312135     61.28367 0.5908092 79.25391 0.9847791
+        CHH       CH
+      <num>    <num>
+1: 1.475500 1.392715
+2: 1.374610 1.340864
+3: 1.377672 1.309950
+4: 1.111423 1.062334
+5: 1.405042 1.338840
+6: 1.301765 1.247372
+7: 1.457621 1.384136
+8: 1.183690 1.136321
+Key: <sample, method>
+      sample method q30_pct_earlier q30_pct_direct insert_bp_earlier
+      <char> <char>           <num>          <num>             <int>
+1: ctrl_3139   WGBS            95.1           95.0               207
+2:  mut_3201   WGBS            96.5           96.5               157
+   insert_bp_direct
+              <int>
+1:              207
+2:              158
+      sample paired_yield_points insert_gap_histogram_bp insert_gap_bp
+      <char>               <num>                   <int>         <int>
+1: ctrl_3139            29.40282                      46            46
+2: ctrl_3200            30.37732                      70            70
+3:  mut_3201            33.37288                      63            62
+4:  mut_3391            24.98530                      26            26
+Key: <sample, context>
+      sample context       EM     WGBS     change autosome_EM  adding_X_Y
+      <char>  <char>    <num>    <num>      <num>       <num>       <num>
+1: ctrl_3139      CH 1.392715 1.340864 0.05185161    1.403872 -0.01115666
+2: ctrl_3200      CH 1.309950 1.062334 0.24761635    1.320792 -0.01084203
+3:  mut_3201      CH 1.338840 1.247372 0.09146798    1.349698 -0.01085826
+4:  mut_3391      CH 1.384136 1.136321 0.24781509    1.395215 -0.01107958
+Saved 66_noncg/figures/pilot_quality.pdf and the reported and corrected summaries in 66_noncg/tables/pilot_quality 
+	Command being timed: "Rscript 66_noncg/section_66a1d_pilot_comparison.R"
+	User time (seconds): 1.85
+	System time (seconds): 0.09
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.94
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 163456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 45566
+	Voluntary context switches: 63
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:49:56 UTC 2026

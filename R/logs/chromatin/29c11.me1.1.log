@@ -1,0 +1,42 @@
+Sun Dec 27 09:40:42 UTC 2026
+Rscript 29_coding/section_29c11_direct_counts.R
+    assay         key   rep condition    age    sex   source expected extension
+   <char>      <char> <int>    <char> <char> <char>   <char>    <int>    <lgcl>
+1:    me1 SRR37101542     1      ctrl    P63   male retained 12876683     FALSE
+2:    me1 SRR37101541     2      ctrl    P63 female retained 17297005     FALSE
+3:    me1 SRR37101540     3      ctrl    P78   male retained 11732384     FALSE
+4:    me1 SRR37101539     4      ctrl    P78   male retained 11535760     FALSE
+5:    me1 SRR37101537     1       mut    P63   male retained 13242718     FALSE
+6:    me1 SRR37101536     2       mut    P63 female retained 16614142     FALSE
+7:    me1 SRR37101535     3       mut    P78   male retained 13293040     FALSE
+8:    me1 SRR37101534     4       mut    P78   male retained 12213635     FALSE
+   landmark  chrom     start       end    center wide_clean
+     <char> <char>     <int>     <int>     <int>     <lgcl>
+1:     ub_0   chr6  51839734  51855094  51851679       TRUE
+2:     ub_1   chr1  23443203  23448253  23446326       TRUE
+3:     ub_2   chr2 136673490 136676610 136674271       TRUE
+4:     ub_3   chr1  23005183  23007127  23005964       TRUE
+5:     ub_4  chr15  39729836  39739389  39735312       TRUE
+6:     ub_5  chr16  41934847  41942873  41940618       TRUE
+    chrom   start     end                 id  scope
+   <char>   <int>   <int>             <char> <char>
+1:   chr1 3205900 3671498 ENSMUSG00000051951 coding
+2:   chr1 3999556 4409241 ENSMUSG00000025900 coding
+3:   chr1 4490930 4497354 ENSMUSG00000025902 coding
+4:   chr1 4773205 4785739 ENSMUSG00000033845 coding
+5:   chr1 4807787 4807891 ENSMUSG00000025903 coding
+6:   chr1 4848410 4857813 ENSMUSG00000104217 coding
+    chrom   start     end block                 id    bp
+   <char>   <int>   <int> <int>             <char> <int>
+1:   chr1 3646498 3671498     0 ENSMUSG00000051951 25000
+2:   chr1 3621498 3646498     1 ENSMUSG00000051951 25000
+3:   chr1 3596498 3621498     2 ENSMUSG00000051951 25000
+4:   chr1 3571498 3596498     3 ENSMUSG00000051951 25000
+5:   chr1 3546498 3571498     4 ENSMUSG00000051951 25000
+6:   chr1 3521498 3546498     5 ENSMUSG00000051951 25000
+2026-12-27 09:40:43 SRR37101542 source retained 
+Error in .checkTypos(e, names_x) : 'from' must be of length 1
+Calls: count_regions ... <Anonymous> -> .checkTypos -> stopf -> raise_condition -> signal
+Execution halted
+Sun Dec 27 09:40:48 UTC 2026
+status=1

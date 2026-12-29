@@ -1,0 +1,88 @@
+Mon Dec 28 22:27:10 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 92_provenance/section_92a2_template_bias.R
+fb1495214c328c20d5b068410d11dc579c869f238cf9b1e8063da87b9abeb61c  92_provenance/section_92a2_template_bias.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <library, set>
+              library     set n_actual    delta_fwd     delta_q30
+               <char>  <char>    <int>        <num>         <num>
+ 1: H3K27acEarlyCtrl1 dropped  8761818 -0.015847738 -1.528222e-04
+ 2: H3K27acEarlyCtrl1    kept  8771522  0.015830206  1.526531e-04
+ 3: H3K27acEarlyCtrl2 dropped  9879955 -0.012069691 -2.477744e-04
+ 4: H3K27acEarlyCtrl2    kept  9870726  0.012080976  2.480061e-04
+ 5: H3K27acEarlyCtrl3 dropped  6045422 -0.008787972 -5.739881e-05
+ 6: H3K27acEarlyCtrl3    kept  6035819  0.008801954  5.749013e-05
+ 7: H3K27acEarlyCtrl4 dropped  6789592 -0.010223000 -5.965012e-05
+ 8: H3K27acEarlyCtrl4    kept  6781080  0.010235833  5.972500e-05
+ 9:  H3K27acEarlyMut1 dropped  6473034 -0.016993113 -1.364121e-04
+10:  H3K27acEarlyMut1    kept  6480652  0.016973138  1.362517e-04
+11:  H3K27acEarlyMut2 dropped  4769030 -0.032686941 -1.490869e-04
+12:  H3K27acEarlyMut2    kept  4760029  0.032748750  1.493688e-04
+13:  H3K27acEarlyMut3 dropped  5136609 -0.009985576 -6.716493e-05
+14:  H3K27acEarlyMut3    kept  5141395  0.009976281  6.710241e-05
+15:  H3K27acEarlyMut4 dropped  3838033 -0.009875371 -5.758158e-05
+16:  H3K27acEarlyMut4    kept  3834396  0.009884738  5.763620e-05
+   direction             library      n meanspan eqpos diffpos lt120
+      <char>              <char>  <int>    <num> <int>   <int> <int>
+1:       neg   H3K27acEarlyCtrl1 208136 151.0571  6086  202050 75751
+2:       pos   H3K27acEarlyCtrl1 208331 151.1609  5822  202509 75382
+3:       pos RING1B_260810_2_mut 318835 197.0892 67108  251727 28882
+4:       neg RING1B_260810_2_mut 318231 197.7728 66286  251945 28747
+   length120to250 gt250    q30 qlt30
+            <int> <int>  <int> <int>
+1:         111594 20791 203789  4347
+2:         112137 20812 203932  4399
+3:         231355 58598 312685  6150
+4:         230052 59432 312082  6149
+      ovl genotype unreadable    total    fraction
+   <char>   <char>      <int>    <int>       <num>
+1:     up      mut      25302 14315191 0.001767493
+2:   down      mut       6068  3193677 0.001900004
+3:     up     ctrl      15664  9234654 0.001696219
+4:   down     ctrl       8623  4586734 0.001879987
+Saved direct and inferred retention criteria in 92_provenance/tables 
+	Command being timed: "Rscript 92_provenance/section_92a2_template_bias.R"
+	User time (seconds): 7.01
+	System time (seconds): 3.48
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.39
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2303872
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 16
+	Minor (reclaiming a frame) page faults: 1496580
+	Voluntary context switches: 1851
+	Involuntary context switches: 86
+	Swaps: 0
+	File system inputs: 1168
+	File system outputs: 352
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:27:21 UTC 2026

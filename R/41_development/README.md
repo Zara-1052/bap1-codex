@@ -1,0 +1,40 @@
+# 41 · Does normal developmental history predict a Bap1 effect?
+
+> [Mac reading edition](../MAC.md) · [View this page in the book](../index.html#read/41_development/README.md) · Run code on EC2. Laptop instructions assume the complete dataset.
+
+[Open the figure](figures/time_specificity.pdf). The 4,986 early and 5,524 late sites differ by H3K27ac detection in normal cerebellum at P7 and P60. In lab P12 controls the early sites have more signal. Adult controls show the reverse. The mutant groups distinguish the two sets less strongly at each age.
+
+## Follow the first ratio
+
+Open [41g](section_41g_signal.R). The first P12 control has a mean of 9.698 over early sites and 4.426 over late sites. Its log₂(late / early) is −1.132. The ratio can change through either mean. In adults the early-site mean increases in mutants, so a lower ratio does not establish a fall at every late site.
+
+| Lab age | Control | Mutant | Mutant − control, 95% interval |
+| --- | ---: | ---: | ---: |
+| P12 | −1.133 | −0.781 | +0.352 [0.175, 0.529] |
+| Adult | +2.901 | +2.393 | −0.508 [−0.740, −0.277] |
+
+[Each library](tables/figure_ratios.tsv) supplies one value. The [age difference · plain TSV](../reading/tables/41_development/tables/frank_interactions.tsv) is −0.861 [−1.117, −0.604] log₂ units. The P12 permutation diagnostic is 2/36 even though the model interval excludes zero. There are only 36 balanced assignments across the two batches. [20's model functions](../20_fragments/library_contrasts.R) show the batch terms, Welch alternative and degrees of freedom.
+
+## Where the rows came from
+
+- [41a](section_41a_public_samples.R) reads [GEO labels](tables/GSE60731_samples.tsv), Minto workbooks and independent Purkinje records. The DIV3 archive names say 5d. Only DIV0 and DIV7 define culture endpoints. Follow [41b](section_41b_lab_to_mm9.R) and [41c](section_41c_detect_peaks.R) to query public calls **starting from lab sites**. [58 library files](tables/public_calls_sources.tsv) supply ranks and detections. Zero is absence of a peak call.
+- The principal analysis **starts from public sites**. [41d](section_41d_normal_dhs.R) pools P7 and P60 DNase summits symmetrically. Examine the [234,517 clusters · EC2 preview](../index.html#file/41_development/tables/dhs_clusters.rds), including the 32 supported chains wider than 500 bp. Two libraries at either age suffice. Of 111,861 consensus centers in mm9, 111,795 retain the central 401 bp geometry in mm10. The [mapping code](reciprocal.R) tracks failures and reversed orientation. The new endpoint classes differ from the original authors' differential tests.
+- [41e](section_41e_distal_sites.R) recovers 56,941 unique Zic peaks from 60,267 published rows. Seven lack a stage label. The signal directions of all 22,189 differential calls support the stage labels despite an ambiguous dictionary entry. The [Zic anchors · EC2 preview](../index.html#file/41_development/tables/zic/anchors.rds) and [Frank anchors · EC2 preview](../index.html#file/41_development/tables/frank/anchors.rds) carry their own overlap and distance flags. The exclusion uses **all gene starts**. A distal site can still be near an alternative promoter.
+- [41f](section_41f_lab_measurements.R) uses [01 CpGs](../01_measurements/README.md) and the [02 signal grid](../02_chromatin_signals/README.md). In the [near table · EC2 preview](../index.html#file/41_development/tables/frank/near.rds), filter by `index_anchor == 44` to follow the 45th row of the Frank anchors. This is the chr1 center at 6,526,609. Change geometry by choosing the corresponding core, local or regional file.
+- [41g](section_41g_signal.R) compares all [site sets](developmental_sets.R) at each width and tests rank and log transforms at ±500 bp. Read the [Frank · EC2 preview](../index.html#file/41_development/tables/frank_contrasts.tsv.gz) or [Zic · plain TSV](../reading/tables/41_development/tables/zic_contrasts.tsv) contrasts. The earlier [Zic screen](../../investigations/development/README.md) motivated testing H3K27ac directly. The two in vivo Zic references share the underlying experiment. This was exploratory even though the reference labels were independent of Bap1 measurements.
+- [41h](section_41h_spatial_dna.R) uses 4,896 early and 5,364 late sites with common CpGs in both regions. Adult center-minus-flank 5hmCG shifts by −1.22 points at early sites and +4.36 at late sites. The [difference within pools](tables/figure_profile.tsv) gives a genotype contrast of +5.58 [5.20, 5.96] points. P12 gives −0.09 [−0.44, 0.25]. Inspect all [Frank · EC2 preview](../index.html#file/41_development/tables/frank_CG.tsv.gz) and [Zic · plain TSV](../reading/tables/41_development/tables/zic_CG.tsv) comparisons, including the unpaired windows.
+  - The [earlier tables](../verification/core/history/development_versions.tsv) did not report the flank mean restricted to matched centers as a separate quantity. The [comparison of 58,884 earlier rows](../verification/core/history/development_fields.tsv) checks keys, supports, effects, signs and intervals. The later output adds 756 estimates and 2,688 individual library rows. The original center-minus-flank contrast was already paired.
+- [41i](section_41i_signal_controls.R) separates [regional background and signal scale](tables/ac_sensitivity.tsv). [41j](section_41j_held_out_controls.R) balances initial signal in two disjoint training controls. At 50 bins the four P12 contrasts range from +0.223 to +0.330 and the ten adult contrasts from −0.359 to −0.282. Inspect [common support](tables/ac_holdout_support.tsv), [weights · EC2 preview](../index.html#file/41_development/tables/ac_match_weights.tsv.gz) and [every split](tables/ac_holdout_all.tsv). These folds reuse the same samples.
+- [41k](section_41k_development_figure.R) draws the figure from the small saved tables. [41l](section_41l_rounding.R) repeats the paired estimates from integer thousandths after the [rounding issue in chapter 40](../40_spatial/README.md). Across [2,268 comparisons · EC2 preview](../index.html#file/41_development/tables/rounding_changes.tsv.gz) the maximum change was below 0.00000025 points, with no changes in direction, interval status or permutation probabilities.
+
+## Execution and evidence
+
+Run 41a–h in order. Sections i–j use g's sets. Sections k and l need g and h. Rebuilding from public archives, 03a, 01b and 02b requires the [EC2 inputs](../documentation/execution.md). The saved site tables support g–l on a Mac with the indicated packages. External sources, timing and original commands appear in the [study methods](../../investigations/development/methods.md). See the [comparison index](../verification/external/README.md). Next, [42](../42_lineage/README.md) separates cell differentiation from age.
+
+For the two uncertain early H2A.Z assays, [02e–g](../02_chromatin_signals/README.md#two-early-h2az-libraries) recompute all Frank and Zic contrasts and separate the effect of reassignment from the effect of recalibration. These identity choices leave the H3K27ac contrasts unchanged.
+
+## Which labels stopped the first analysis?
+
+[41m](historical/section_41m_first_labels.R) isolates [two DNase overlap lists](historical/rejected_labels.tsv). One associates a late observation with a missing call, the other associates two static observations with a missing call. The earlier parser stopped at the first of them. Both peaks stay in 41e with mixed DNase labels. Neither has a uniquely assigned DNase stage.
+
+For the Frank series, two program errors prevented exports. The round trip first compared GRanges objects with different chromosome orderings. A later call to `shift` selected a table operation on genomic ranges. The [current code](reciprocal.R) uses coordinate and strand fields and explicitly tracks shifted positions. [Among 111,861 candidate summits](historical/mapped_sites.tsv), 47 fail the reciprocal test and 19 more lose the inner flanks. An additional 54 lose the outer flanks. Read [the three historical errors and full reconstruction](../verification/external/README.md#developmental-inputs-after-archiving).

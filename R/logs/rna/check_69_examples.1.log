@@ -1,0 +1,91 @@
+Tue Dec 29 02:31:23 UTC 2026
+Rscript verification/rna/check_69_examples.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+> source("69_granule_dna/measurement_tables.R")
+
+> g <- readRDS("69_granule_dna/tables/sites.rds")
+
+> j <- which(g$id$chrom == 19)
+
+> z <- readRDS("69_granule_dna/panels/all/chr19.rds")["main", 
++     , , , ]
+
+> m <- granule_rates(z)
+
+> i <- which(g$masks[j, "gain_11"] & g$sign$aligned[j] == 
++     -1 & m$minimum$BS >= 1)[1]
+
+> g$id[j[i], ]
+       chrom     pos  window grid code shift
+994915    19 3326125 3326000 2085 1145  1061
+
+> g$design[j[i], ]
+ intercept          A          B         TM         D1     shiftA    shiftTM 
+ 1.0000000 -1.2732845 -1.6213035 -0.5923772  0.8502591  2.1210695 -0.1803248 
+
+> z[i, c("P7_BS", "P21_BS"), , ]
+, , T
+
+       plus minus
+P7_BS     2     3
+P21_BS    3     4
+
+, , C
+
+       plus minus
+P7_BS     0     0
+P21_BS    1     1
+
+
+> gap <- m$profile$T[i, , "minus"] - m$profile$T[i, 
++     , "plus"]
+
+> gap
+ P7 P21 
+  0  -5 
+
+> gap["P21"] - gap["P7"]
+P21 
+ -5 
+
+> root <- "69_age_transfer/tables"
+
+> panel <- readRDS("56_direction/tables/em_panel.rds")
+
+> coverage <- read.delim(file.path(root, "coverage.tsv"))
+
+> fits <- readRDS(file.path(root, "age_fit_details.rds"))
+
+> keep <- with(coverage, screen == 11 & method == "main" & 
++     rule == "slope" & minimum == 1)
+
+> full <- fits[[which(keep & coverage$selection == "combined")]]
+
+> tail_only <- fits[[which(keep & coverage$selection == 
++     "tail")]]
+
+> i <- setdiff(full$ids, tail_only$ids)[1]
+
+> panel[i, c("chrom", "pos0", "gain11", "tail", "background")]
+    chrom     pos0 gain11  tail background
+458  chr1 21075852   TRUE FALSE       TRUE
+
+> readRDS(file.path(root, "design.rds"))[i, ]
+ intercept          A          B         TM         D1    shift_A   shift_TM 
+ 1.0000000 -0.2162946 -0.2848230  0.0000000  0.0000000 -6.3157970 -0.8347418 
+
+> full$channels["full", ]
+     P7_BS    P7_OxBS     P21_BS   P21_OxBS      P12_T      P12_M      P12_H 
+-0.4414734 -0.3111220  5.3150131  3.9309316  1.1812654  0.8131380  0.3613873 
+   adult_T    adult_M    adult_H   mutant_T   mutant_M   mutant_H 
+ 4.0450958  1.6014040  2.4413822  2.4606602  0.5288751  1.9341364 
+
+> full$contrasts$age_difference["full", ]
+          T           M           H     untyped   M_minus_H 
+ 2.89265616  3.45378766 -0.56556208  0.00443058  4.01934975 
+
+> tail_only$contrasts$age_difference["full", ]
+           T            M            H      untyped    M_minus_H 
+ 2.824108942  3.459577774 -0.643266710  0.007797878  4.102844484 
+Tue Dec 29 02:31:25 UTC 2026

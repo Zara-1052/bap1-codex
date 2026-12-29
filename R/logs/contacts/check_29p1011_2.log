@@ -1,0 +1,71 @@
+Sun Dec 27 15:13:58 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript verification/contacts/check_29p1011.R
+3f551a31b05b49520acc216b0bf4a762bc023d2c975037397fd51dd1a9e56fa7  verification/contacts/check_29p1011.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                         stage fields      largest failures
+                        <char>  <int>        <num>    <int>
+ 1:  training partners printed     60 7.105427e-15        0
+ 2:  training assigned choices      7 0.000000e+00        0
+ 3: training feature contrasts     13 2.131628e-14        0
+ 4: training individual scores     13 1.332268e-14        0
+ 5:             pairs_training     26 7.639722e-15        0
+ 6:   pairs_training intervals     10 1.589701e-14        0
+ 7:   holdout partners printed     60 7.105427e-15        0
+ 8:   holdout assigned choices      7 0.000000e+00        0
+ 9:  holdout feature contrasts     13 0.000000e+00        0
+10:  holdout individual scores     13 7.993606e-15        0
+11:              pairs_holdout     26 6.303985e-15        0
+12:    pairs_holdout intervals     10 1.380406e-14        0
+13:       all partners printed     60 7.105427e-15        0
+14:       all assigned choices      7 0.000000e+00        0
+15:      all feature contrasts     13 8.673617e-19        0
+16:      all individual scores     13 1.421085e-14        0
+17:                  pairs_all     26 1.115080e-14        0
+18:        pairs_all intervals     10 1.884257e-14        0
+All checked fields met the specified criteria. See verification/contacts/29p1011.tsv
+	Command being timed: "Rscript verification/contacts/check_29p1011.R"
+	User time (seconds): 2.07
+	System time (seconds): 0.18
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.24
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 150636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 50094
+	Voluntary context switches: 29
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 71600
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:14:00 UTC 2026

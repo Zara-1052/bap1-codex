@@ -1,0 +1,37 @@
++ date -u
+Tue Dec 29 05:43:27 UTC 2026
++ v=verification/core/history
++ mkdir -p verification/core/iterations/versions_1
++ cp -n verification/core/history/locations.tsv verification/core/history/receipts.tsv.gz verification/core/history/program_history.tsv verification/core/history/versions.tsv verification/core/history/unavailable_versions.tsv verification/core/history/reviewed_versions.tsv verification/core/iterations/versions_1/
++ /data2/codex/work/environments/astra/bin/python -B verification/core/history/versions.py
+Reachable program versions 3201 no current bytestream 77
+Receipt lines 268806 {'hash only': 451, 'same path': 256735, 'replay copy': 41, 'same bytes in research': 11211, 'reachable Git blob': 368}
+Unique receipt hashes 1838 outside tree 257
+Earlier exact bytes by type Counter({'same path': 1338, 'same bytes in research': 262, 'hash only': 189, 'reachable Git blob': 42, 'replay copy': 32})
+No matching bytes 187 of which mentioned in the R project 187
+Distinct program blobs in git only, by study [('investigations/ub_composition', 23), ('reviews/opus_audit', 10), ('investigations/gene_contacts', 5), ('code/review', 5), ('synthesis/code', 4), ('investigations/contacts', 3), ('investigations/nuclear', 3), ('investigations/composition', 3), ('investigations/asymmetry', 3), ('investigations/spatial', 3), ('investigations/temporal_order', 2), ('investigations/counts', 2), ('investigations/rna', 2), ('investigations/fragments', 2), ('code/opus', 1), ('environments/paper.sh', 1), ('paper/record.py', 1), ('investigations/long_genes', 1), ('investigations/sequence', 1), ('investigations/assay_model', 1), ('investigations/development', 1)]
++ /data2/codex/work/environments/astra/bin/python -B verification/core/history/resolve.py
+Distinct digests by evidence. A digest may occur under several names.
+same bytes in research 251
+verified lab input 7
+verified reconstruction 17
+reachable Git blob 38
+different lab revision 1
+same path 1338
+hash only 162
+replay copy 32
+Missing exact identity 163
+Without a current source link 0
+Different lab revisions 1
+77 of 77 earlier program objects separately reviewed
++ cmp verification/core/history/program_history.tsv verification/core/iterations/versions_1/program_history.tsv
++ /data2/codex/work/environments/astra/bin/python -B verification/core/history/caches.py
+3.12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0]
+36 caches, 37 same-size candidates, 36 matches
+Current source by matching cache Counter({'True': 32, 'False': 4})
+Earlier investigations/temporal_order/code/temporal.py bdffb18e7401b6a651ae1a06ca1e2bf4769450c0
+Earlier investigations/ub_composition/code/compartment_axis.py 8d29e23268bf8592582cb1bdd6ceb3b13b7677bc
+Earlier investigations/ub_composition/other_assays/code/counts.py b221e9647ae5ade93b5a6cb623fc1624e26901f3
+Earlier reviews/opus_audit/norm_compare/verify/code/analyze_v.py a325a4fd02e2a9563a149e59f525246a5fc94330
++ date -u
+Tue Dec 29 05:43:59 UTC 2026

@@ -1,0 +1,54 @@
+Sat Dec 26 15:15:43 UTC 2026
+Rscript 61_state_mixture/section_61n_control_exchange.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+               base input_control       effect         se
+R_gain    0.3044673     0.2737537  0.627250906 0.05199878
+R_below   2.0177181     2.0190538 -0.001412569 0.07367009
+G_both    0.2977034     0.2514419  0.189000091 0.13064366
+G_neither 0.2956525     0.2570062 -0.189009381 0.15707294
+L_acloss  1.8626269     1.8011429 -0.451975913 0.08648981
+L_rest    1.4569833     1.3707399 -0.029069242 0.07267875
+G_all     0.2991651     0.2588955 -0.114894550 0.14901464
+L_all     1.5471375     1.4663969 -0.128726240 0.07157875
+sys:1: OptimizeWarning: Unrecognized options detected: {'threads': 1}. These will be passed to HiGHS verbatim.
+Reference selected in F evaluated in M bulk test all 
+Reference selected in F evaluated in M bulk test March 
+Reference selected in F evaluated in M bulk test July 
+Reference selected in M evaluated in F bulk test all 
+Reference selected in M evaluated in F bulk test March 
+Reference selected in M evaluated in F bulk test July 
+Reference selected in both evaluated in both bulk test all 
+Reference selected in both evaluated in both bulk test March 
+Reference selected in both evaluated in both bulk test July 
+                         a                      b     effect    q_point
+7   pair/P14diff_vs_P63mat pair/P63mat_vs_P14diff  0.5676590 0.03390973
+25   pair/P14mat_vs_P63mat  pair/P63mat_vs_P14mat  0.4649766 0.04803868
+43   pair/P07mat_vs_P63mat  pair/P63mat_vs_P07mat  0.5472395 0.03603952
+61   pair/P07pro_vs_P63mat  pair/P63mat_vs_P07pro  0.5089971 0.06161425
+79                  R_gain                R_below  0.7776174 0.16650866
+97                  G_both              G_neither  0.3848994 0.57875036
+115               L_acloss                 L_rest -0.4627665         NA
+133                  G_all                  L_all  0.1267187 0.04804952
+151                 G_both               L_acloss  0.7897197 0.23442757
+         q_min      q_max
+7   0.01629899 0.05459501
+25  0.02476659 0.07431943
+43  0.01464439 0.06168753
+61  0.03115803 0.09631189
+79  0.12313563 0.21626520
+97  0.41820829 0.80106244
+115         NA         NA
+133 0.00000000 0.14133450
+151 0.15473830 0.32046468
+    train reference bulk_test classes         rule slack    goal low      high
+8       F         M       all  states simultaneous     0 earlier   0 0.1594918
+44      F         M     March  states simultaneous     0 earlier   0 0.3196773
+80      F         M      July  states simultaneous     0 earlier   0 0.3401280
+116     M         F       all  states simultaneous     0 earlier   0 0.1558077
+152     M         F     March  states simultaneous     0 earlier   0 0.2603915
+188     M         F      July  states simultaneous     0 earlier   0 0.3366863
+224  both      both       all  states simultaneous     0 earlier   0 0.1432117
+260  both      both     March  states simultaneous     0 earlier   0 0.2870256
+296  both      both      July  states simultaneous     0 earlier   0 0.3476916
+Saved template tests in 61_state_mixture/tables 
+Sat Dec 26 15:15:58 UTC 2026

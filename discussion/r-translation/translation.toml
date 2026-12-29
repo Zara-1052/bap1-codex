@@ -1,0 +1,74 @@
+# discussion/r-translation/translation.toml
+# Dedicated default configuration for the translation CLI and its Remote Control server.
+model = "gpt-6.3-astra"
+model_context_window = 872000
+model_auto_compact_token_limit = 760000
+model_post_turn_compact_threshold_percent = 0
+project_doc_max_bytes = 131072
+cli_auth_credentials_store = "file"
+sqlite_home = "/home/ubuntu/bap1-r-codex"
+approval_policy = "never"
+default_permissions = "bap1-r"
+
+# As in Astra's production configuration, the tool approval is account-wide.
+# AGENTS.md restricts actual sends to Zara's verified private conversation.
+[apps.asdk_app_69a1d78e929881919bba0dbda1f6436d.tools."slack.slack_send_message"]
+approval_mode = "approve"
+
+[features]
+multi_agent_v2 = true
+
+[features.context_management]
+experimental_mode = false
+
+[features.token_budget]
+enabled = true
+use_history_notes_extension = false
+reminder_threshold_tokens = 100000
+reminder_message_template = """
+About {n_remaining} tokens remain. Update /data2/codex/research/R/HANDOFF.md
+and verification/coverage.tsv before transition. Record running jobs, delegated
+files, unchecked results, pending replies and the next justified step.
+"""
+guidance_message = """
+For the active R translation Goal, recover after each transition from the
+instructions in /data2/bap1-r/ and the handoff and coverage table under
+/data2/codex/research/R/. Check live work and recent replies before continuing.
+Never resume the original discovery assignment.
+"""
+auto_compact_fallback_buffer_tokens = 32768
+auto_compact_fallback_prompt = """
+Primary agent, preserve progress in /data2/codex/research/R/HANDOFF.md and
+verification/coverage.tsv. Include active jobs, output paths, scientific
+discrepancies, verification still needed, Zara's decisions and next steps.
+Delegates, report your evidence and outstanding work to the primary agent.
+"""
+
+[shell_environment_policy.set]
+TMPDIR = "/data2/bap1-r/work/scratch"
+XDG_CACHE_HOME = "/data2/bap1-r/work/cache"
+PIP_CACHE_DIR = "/data2/bap1-r/work/cache/pip"
+CONDA_PKGS_DIRS = "/data2/bap1-r/work/cache/conda"
+CONDA_ENVS_PATH = "/data2/bap1-r/work/environments:/data2/codex/work/environments:/home/ubuntu/miniconda3/envs"
+PYTHONNOUSERSITE = "1"
+PYTHONDONTWRITEBYTECODE = "1"
+
+[permissions.bap1-r.filesystem]
+":minimal" = "read"
+"/run/systemd/resolve" = "read"
+"/data" = "read"
+"/data2/rs_256" = "read"
+"/media/rs_256" = "read"
+"/data2/codex" = "read"
+"/data2/codex/research/R" = "write"
+"/data2/bap1-r" = "write"
+"/home/ubuntu" = "read"
+"/home/ubuntu/.ssh" = "deny"
+"/home/ubuntu/.aws" = "deny"
+"/home/ubuntu/.gnupg" = "deny"
+"/home/ubuntu/.codex/auth.json" = "deny"
+"/home/ubuntu/astra-codex/auth.json" = "deny"
+"/home/ubuntu/bap1-r-codex/auth.json" = "deny"
+
+[permissions.bap1-r.network]
+enabled = true

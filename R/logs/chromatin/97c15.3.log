@@ -1,0 +1,65 @@
+Tue Dec 29 03:01:25 UTC 2026
+Rscript 97_chromatin_discussion/section_97c15_distal_sites.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    age mark genotype libraries
+1   P12   ac     ctrl         4
+2   P12   ac      mut         4
+3   P12   ub     ctrl         4
+4   P12   ub      mut         4
+5 adult   ac     ctrl         5
+6 adult   ac      mut         5
+7 adult   ub     ctrl         6
+8 adult   ub      mut         6
+84977 external sites
+  age    ac_hold    role              sample       date mark genotype
+1 P12 2023-08-15 ranking   H3K27acEarlyCtrl3 2024-12-06   ac     ctrl
+2 P12 2023-08-15 ranking   H3K27acEarlyCtrl4 2024-12-06   ac     ctrl
+3 P12 2023-08-15 test_ub H2AK119ubEarlyCtrl1 2023-08-15   ub     ctrl
+4 P12 2023-08-15 test_ub H2AK119ubEarlyCtrl2 2023-08-15   ub     ctrl
+5 P12 2023-08-15 test_ub  H2AK119ubEarlyMut1 2023-08-15   ub      mut
+6 P12 2023-08-15 test_ub  H2AK119ubEarlyMut2 2023-08-15   ub      mut
+  age    ac_hold n_sites n_controls n_ctl_hold low high inner_exclusive
+1 P12 2023-08-15   84977          2          2   1   10            1000
+  outer_inclusive      ctrl      mut     delta
+1            3000 0.7031761 1.018423 0.3152472
+   age    ac_hold bin    n ctrl_cpm  mut_cpm   log_shift shift_centered
+1  P12 2023-08-15   1 8454 1.934102 2.000532 0.048719949    -0.07107072
+2  P12 2023-08-15   2 8373 2.578594 2.594445 0.008840971    -0.11094970
+3  P12 2023-08-15   3 8608 2.855053 2.897909 0.021494799    -0.09829587
+4  P12 2023-08-15   4 8553 2.986057 3.085734 0.047371924    -0.07241874
+5  P12 2023-08-15   5 8558 3.124358 3.273195 0.067140150    -0.05265052
+6  P12 2023-08-15   6 8452 3.178029 3.400933 0.097798313    -0.02199235
+7  P12 2023-08-15   7 8500 3.178105 3.484303 0.132703072     0.01291240
+8  P12 2023-08-15   8 8485 3.194902 3.599039 0.171840260     0.05204959
+9  P12 2023-08-15   9 8497 3.161947 3.735133 0.240346262     0.12055559
+10 P12 2023-08-15  10 8497 3.153934 4.052476 0.361650977     0.24186031
+# A tibble: 2 × 7
+  age   splits smallest largest mean_log_contrast plotted      gap
+  <chr>  <int>    <dbl>   <dbl>             <dbl>   <dbl>    <dbl>
+1 P12        2    0.315   0.363             0.339   0.338 -0.00103
+2 adult      3    0.561   0.611             0.593   0.591 -0.00143
+     age              sample times_used
+1    P12 H2AK119ubEarlyCtrl1          1
+2    P12 H2AK119ubEarlyCtrl2          1
+3    P12 H2AK119ubEarlyCtrl3          1
+4    P12 H2AK119ubEarlyCtrl4          1
+5    P12  H2AK119ubEarlyMut1          1
+6    P12  H2AK119ubEarlyMut2          1
+7    P12  H2AK119ubEarlyMut3          1
+8    P12  H2AK119ubEarlyMut4          1
+9  adult  H2AK119ubLateCtrl1          3
+10 adult  H2AK119ubLateCtrl2          1
+11 adult  H2AK119ubLateCtrl3          3
+12 adult  H2AK119ubLateCtrl4          3
+13 adult  H2AK119ubLateCtrl5          3
+14 adult  H2AK119ubLateCtrl6          3
+15 adult   H2AK119ubLateMut1          3
+16 adult   H2AK119ubLateMut2          1
+17 adult   H2AK119ubLateMut3          3
+18 adult   H2AK119ubLateMut4          3
+19 adult   H2AK119ubLateMut5          3
+20 adult   H2AK119ubLateMut6          3
+Saved the distal rank comparison, caption and plotted means in 97_chromatin_discussion/tables 
+Tue Dec 29 03:01:29 UTC 2026
+status=0

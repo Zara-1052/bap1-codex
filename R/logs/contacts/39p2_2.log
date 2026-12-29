@@ -1,0 +1,81 @@
+Sun Dec 27 12:46:46 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=4;  Rscript 39_trans/section_39p2_original_maps.R
+84d609c9394a5f1d238815770e3ab9090875be441091a6b2914228128f513c1a  39_trans/section_39p2_original_maps.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+adult_mut autosomal trans 209416504 of 1359503593 contacts
+adult_ctrl autosomal trans 227688806 of 1464074450 contacts
+P13_ctrl autosomal trans 397638809 of 1731101552 contacts
+P13_mut autosomal trans 402582817 of 1814089850 contacts
+Key: <id>
+           id      total replicate_contacts replicate_excess inter_pairs
+       <char>      <int>              <int>            <int>       <int>
+1:   P13_ctrl 1731101552         1731212462           110910   173017819
+2:    P13_mut 1814089850         1814205037           115187   172306148
+3: adult_ctrl 1464074450         1464383548           309098   122820041
+4:  adult_mut 1359503593         1359750716           247123   115987609
+   inter_sum  intra_sum
+       <int>      <int>
+1: 397638809 1248711197
+2: 402582817 1338898643
+3: 227688806 1192222403
+4: 209416504 1108597324
+Key: <id>
+           id    age  group     trans   minimum thin_frac
+       <char> <char> <char>     <int>     <int>     <num>
+1:   P13_ctrl    P13   ctrl 397638809 397638809 1.0000000
+2:    P13_mut    P13    mut 402582817 397638809 0.9877193
+3: adult_ctrl  adult   ctrl 227688806 209416504 0.9197488
+4:  adult_mut  adult    mut 209416504 209416504 1.0000000
+           id  full missing rejected_by_reader retained_after_scaling
+       <char> <int>   <int>              <int>                  <int>
+1: adult_ctrl 24639    1127              23512                  23502
+2:  adult_mut 24639    1178              23461                  23457
+3:   P13_ctrl 24639    1118              23521                  23460
+4:    P13_mut 24639    1112              23527                  23468
+Saved raw totals and both bias definitions in 39_trans/tables 
+	Command being timed: "Rscript 39_trans/section_39p2_original_maps.R"
+	User time (seconds): 259.37
+	System time (seconds): 7.86
+	Percent of CPU this job got: 319%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.70
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 665312
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3038364
+	Voluntary context switches: 7876
+	Involuntary context switches: 971
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 19704
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 12:48:10 UTC 2026

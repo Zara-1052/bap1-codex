@@ -1,0 +1,137 @@
+Sun Dec 27 17:49:17 UTC 2026
+ Rscript 65_methylation_panels/section_65p19_denominator_checks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                            quantity     n
+1                   tested intervals 20991
+2         ambiguous interval records    42
+3                        called both  8383
+4       coordinated called intervals  6597
+5           called reverse intervals  1259
+6          assigned genes with state 16941
+7  jointly mapped with finite ratios 16909
+8       omitted by ratio eligibility    32
+9                   other chromosome     5
+10                 promoter mismatch     7
+11        recovered missing promoter    11
+12          changed own-state record    13
+# A tibble: 2 × 3
+  kind     min_gap max_gap
+  <chr>      <dbl>   <dbl>
+1 genotype   25.4     33.6
+2 null       -8.35    13.9
+      mark rho_pooled rho_mc_dots_only rho_hmc_dots_only opposite
+1   Active 0.04423761       0.16970003       -0.07236937     TRUE
+2 Bivalent 0.19067136       0.35554850        0.01687858    FALSE
+3   FacHet 0.13869285       0.18080104        0.07370409    FALSE
+4  Neither 0.04126014      -0.01301666        0.09308966     TRUE
+                 group      n down   up  below   pct_down pct_among_losses
+1                  all 202650 1200 7686 193764  0.5921540      100.0000000
+2                broad  17697  281  151  17265  1.5878397       23.4166667
+3     broad_unselected  17265    0    0  17265  0.0000000        0.0000000
+4         broad_called    432  281  151      0 65.0462963       23.4166667
+5   broad_excluding_up  17546  281    0  17265  1.6015046       23.4166667
+6            broad_bed  17696  281  151  17264  1.5879295       23.4166667
+7      distal_polycomb  11780  205  117  11458  1.7402377       17.0833333
+8             unmarked 145557  735 5181 139641  0.5049568       61.2500000
+9  unmarked_unselected 139641    0    0 139641  0.0000000        0.0000000
+10     active_enhancer   7795   18  893   6884  0.2309173        1.5000000
+11               wider    333    2    3    328  0.6006006        0.1666667
+   median_conc mean_log2_fold
+1     2.499461    0.047758575
+2     2.713178   -0.039427077
+3     2.700947   -0.032895940
+4     4.057771   -0.300445771
+5     2.708968   -0.049414209
+6     2.713190   -0.039428071
+7     2.685958   -0.038269177
+8     2.425612    0.046215241
+9     2.405228   -0.007392775
+10    2.811346    0.217856783
+11    3.128015   -0.006185228
+                                                  unit mark chromatin_state
+1 promoter, 1 kb upstream (state of promoter interval)  5mC Active_Promoter
+2 promoter, 1 kb upstream (state of promoter interval)  5mC        Unmarked
+3 promoter, 1 kb upstream (state of promoter interval) 5hmC Active_Promoter
+4 promoter, 1 kb upstream (state of promoter interval) 5hmC        Unmarked
+  n_tested_old n_sig_up_old n_sig_down_old mean_diff_pp_all_old
+1         5471          474             84            1.2174960
+2        12186          481            262            0.1702985
+3         5471           75             77           -0.2631799
+4        12186           56            144           -0.3550843
+  pct_sig_up_of_tested_old pct_sig_down_of_tested_old n_tested_bed n_sig_up_bed
+1                8.6638640                   1.535368         5470          474
+2                3.9471525                   2.150008        12187          481
+3                1.3708646                   1.407421         5470           75
+4                0.4595437                   1.181684        12187           56
+  n_sig_down_bed mean_diff_pp_all_bed pct_sig_up_of_tested_bed
+1             84            1.2180418                 8.665448
+2            262            0.1701394                 3.946829
+3             77           -0.2638629                 1.371115
+4            144           -0.3547702                 0.459506
+  pct_sig_down_of_tested_bed
+1                   1.535649
+2                   2.149832
+3                   1.407678
+4                   1.181587
+# A tibble: 29 × 7
+   version decile     n pct_down pct_up down_falls up_rises
+   <chr>    <int> <int>    <dbl>  <dbl> <lgl>      <lgl>   
+ 1 genomic      1 20265    0.158   4.89 NA         NA      
+ 2 genomic      2 20265    0.173   4.78 FALSE      FALSE   
+ 3 genomic      3 20265    0.173   5.76 FALSE      TRUE    
+ 4 genomic      4 20265    0.252   6.10 FALSE      TRUE    
+ 5 genomic      5 20265    0.242   5.00 TRUE       FALSE   
+ 6 genomic      6 20265    0.434   4.02 FALSE      FALSE   
+ 7 genomic      7 20265    0.533   2.61 FALSE      FALSE   
+ 8 genomic      8 20265    0.834   1.96 FALSE      FALSE   
+ 9 genomic      9 20265    1.23    1.47 FALSE      FALSE   
+10 genomic     10 20265    1.89    1.35 FALSE      FALSE   
+# ℹ 19 more rows
+, , class = MeCP2 Down
+
+     genomic
+input    1    2    3    4    5
+    1    0    6    0    0    0
+    2    0    0    0    0    0
+    3    0    0    0    0    0
+    4    0    0    0    0    1
+    5    0    0    0    0    0
+
+, , class = MeCP2 Up
+
+     genomic
+input    1    2    3    4    5
+    1    0  261    0    0    0
+    2    0    0    0    0    0
+    3    0    0    0    0    0
+    4    0    0    0    0   20
+    5    0    0    0    0    0
+
+, , class = Not Significant
+
+     genomic
+input    1    2    3    4    5
+    1    0 5280    0    0    0
+    2 5547    0    0    0    0
+    3    0    0    0    2    0
+    4    0    0    2    0  179
+    5    0    0    0  200    0
+
+                                                  unit    chromatin_state
+1                    gene body (lab sections 10/22/30)    Active_Promoter
+2                    gene body (lab sections 10/22/30) Repressed_Promoter
+3 promoter, 1 kb upstream (state of promoter interval)    Active_Promoter
+4 promoter, 1 kb upstream (state of promoter interval) Repressed_Promoter
+5                   TSS region (state of TSS interval)    Active_Promoter
+6                   TSS region (state of TSS interval) Repressed_Promoter
+  contrast n_tested n_called n_direction pct_called pct_tested mean_diff_pp_all
+1     gain     6388     4906        4562   92.98818 71.4151534        2.5409641
+2     loss     3244     1718        1621   94.35390 49.9691739       -1.2400423
+3     gain     5471      558         474   84.94624  8.6638640        1.2174960
+4     loss     2661      374         364   97.32620 13.6790680       -2.4805130
+5     gain     3107       12           9   75.00000  0.2896685        0.1417738
+6     loss     1480       47          47  100.00000  3.1756757       -1.9534959
+Saved unit, location, selection and tie diagnostics in 65_methylation_panels/tables 
+Sun Dec 27 17:49:20 UTC 2026

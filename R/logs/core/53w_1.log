@@ -1,0 +1,131 @@
+Sat Dec 26 17:55:44 UTC 2026
+Rscript 53_sequence/section_53w_external_effects.R
+c3562ac891b6242343bb94ddd9f7ca583f5d5074f77299bd64ba23c87800c921  53_sequence/section_53w_external_effects.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  source version spec group tiles_min dyads_min cells_min tiles_max dyads_max
+1     li primary both   all   1468622  11449663   1468622   1468622  11449663
+  cells_max
+1   1468622
+                                        
+1.2272946 1.2738651 0.3845693 0.3836098 
+         effect outcome       value          lo          hi
+1       Li_WT39   total  1.25057982  1.23673581  1.26442384
+2       Li_KO39   total  0.38408952  0.36910129  0.39907774
+3          Li39   total -0.86649030 -0.88189302 -0.85108759
+4        Li_WT0   total  0.84038702  0.82054349  0.86023054
+5        Li_KO0   total  0.76284258  0.74263353  0.78305163
+6           Li0   total -0.07754444 -0.08250363 -0.07258524
+7        Li_age   total  0.41019280  0.39052579  0.42985981
+8 Li_difference   total -0.78894587 -0.80357802 -0.77431371
+10089 rows in 53_sequence/tables/published_support.tsv.gz 
+91719 rows in 53_sequence/tables/published_effects.tsv.gz 
+100792 rows in 53_sequence/tables/published_observed.tsv.gz 
+3 rows in 53_sequence/tables/published_unsupported.tsv 
+  source version      spec     group tiles_min dyads_min cells_min tiles_max
+1    pc6 primary r1_single ring_gain       194       710       194       194
+2    pc6 primary        r1 ring_gain       134       486       134       134
+3    pc6 primary        r1      loss       161       359       161       167
+  dyads_max cells_max
+1       710       194
+2       486       134
+3       377       167
+                                                            reason
+1 fewer than 200 cells, missing split or fewer than 40 on deletion
+2 fewer than 200 cells, missing split or fewer than 40 on deletion
+3 fewer than 200 cells, missing split or fewer than 40 on deletion
+   source     spec feature    effect outcome       value          lo
+1      he       d3       A       He7   total  1.99447957  1.95651185
+2      he       d3       A       He7       H  0.42096448  0.40003531
+3      he       d3      TM       He7   total -3.25464488 -3.29157908
+4      he       d3      TM       He7       H  0.65688835  0.63745431
+5      he       d5       A       He7   total  1.97863469  1.94618821
+6      he       d5       A       He7       H  0.42771904  0.40854666
+7      he       d5      TM       He7   total -3.26283221 -3.29351711
+8      he       d5      TM       He7       H  0.65998558  0.63955734
+9      gu observed       A     Gu_a1   total -0.98370063 -1.00704339
+10     gu observed      TM     Gu_a1   total -2.94191379 -3.00204644
+11     li     both       A      Li39   total -0.86649030 -0.88189302
+12     li     both      TM      Li39   total -1.89460166 -1.93198632
+13   li39    adult       A      Li39   total -0.86386398 -0.87945242
+14   li39    adult      TM      Li39   total -1.88917526 -1.92657199
+15   dnmt   common       A     Gu_a1   total -0.99393507 -1.01749581
+16   dnmt   common       A      Li39   total -0.88745845 -0.90388668
+17   dnmt   common      TM     Gu_a1   total -2.96946190 -3.02875686
+18   dnmt   common      TM      Li39   total -1.94281620 -1.97495226
+19    pc6 r1_or_r2       A PC_effect   total  0.52590321  0.40248295
+20    pc6 r1_or_r2       A PC_effect       H  0.20171711 -0.07286139
+21    pc6 r1_or_r2      TM PC_effect   total  0.61632062  0.47095957
+22    pc6 r1_or_r2      TM PC_effect       H  0.04526125 -0.27536529
+23    pc4      wt1       A PC_effect   total  0.56012385  0.44696625
+24    pc4      wt1       A PC_effect       H  0.11208533 -0.15242794
+25    pc4      wt1      TM PC_effect   total  0.47928692  0.35198451
+26    pc4      wt1      TM PC_effect       H -0.36166808 -0.66825314
+27    pc4      wt2       A PC_effect   total  0.49359049  0.34657621
+28    pc4      wt2       A PC_effect       H  0.22206639 -0.02542514
+            hi tiles_min
+1   2.03244730   1467393
+2   0.44189365   1467393
+3  -3.21771067   1467393
+4   0.67632239   1467393
+5   2.01108118   1392571
+6   0.44689142   1392571
+7  -3.23214732   1392571
+8   0.68041381   1392571
+9  -0.96035787   1213895
+10 -2.88178114   1213895
+11 -0.85108759   1468622
+12 -1.85721700   1468622
+13 -0.84827554   1474681
+14 -1.85177854   1474681
+15 -0.97037433   1196313
+16 -0.87103023   1196313
+17 -2.91016695   1196313
+18 -1.91068014   1196313
+19  0.64932347    143324
+20  0.47629561    143324
+21  0.76168167    143324
+22  0.36588778    143324
+23  0.67328146    209664
+24  0.37659860    209664
+25  0.60658932    209664
+26 -0.05508301    209664
+27  0.64060477    190083
+28  0.46955792    190083
+# A tibble: 8 × 5
+  source        n signs intervals largest
+  <chr>     <int> <int>     <int>   <dbl>
+1 dnmt       1204     0         0 0.00313
+2 dnmt_held  2064     0         0 0.00865
+3 gu         1548     0         0 0.00262
+4 he         4128     1         3 0.00315
+5 li         2064     0         1 0.00307
+6 li39        258     0         1 0.00280
+7 pc4        1548     0         0 0.0169 
+8 pc6        7310     9        10 0.0380 
+20124 comparisons and 0 unshared results in 53_sequence/tables 
+	Command being timed: "Rscript 53_sequence/section_53w_external_effects.R"
+	User time (seconds): 17.24
+	System time (seconds): 0.23
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:17.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 292992
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 82264
+	Voluntary context switches: 35
+	Involuntary context switches: 37
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 21560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 17:56:02 UTC 2026

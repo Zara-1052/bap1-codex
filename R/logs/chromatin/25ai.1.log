@@ -1,0 +1,44 @@
+Sun Dec 27 09:21:05 UTC 2026
+Rscript 25_ring1b/section_25ai_dna_support.R
+Empty data.table (0 rows and 2 cols): panel,N
+    panel     N
+   <char> <int>
+1:   ring 11227
+2:     ub 34195
+    panel summits untested
+   <char>   <int>    <int>
+1:   ring   16433        0
+2:     ub   39098    28778
+     row ring_source_row ctrl_ac total_adult   clfc_p3     clfc_p4 del_support
+   <int>           <int>  <lgcl>       <num>     <num>       <num>      <lgcl>
+1:     0            1091    TRUE   43.059759 1.3861940  1.44110843        TRUE
+2:    10            1784    TRUE   21.690588 0.7026807  1.05926595        TRUE
+3:    37            1002    TRUE   14.138666 1.6371433  0.05343926        TRUE
+4:    43             764    TRUE   14.235226 0.8011614 -0.07318863       FALSE
+5:    53            1577    TRUE    6.026307 1.1218683  0.27863856        TRUE
+6:    64             312    TRUE   -1.689498 1.6872468 -0.20645088       FALSE
+   del_support ctrl_ac     n peaks mean_change
+        <lgcl>  <lgcl> <int> <int>       <num>
+1:        TRUE    TRUE    83    82    7.905144
+2:       FALSE    TRUE    17    17    6.506312
+3:        TRUE   FALSE   291   291   -4.956360
+4:       FALSE   FALSE    93    93   -3.855341
+              frame                  set     n mean_total_adult n_ring_peaks
+             <char>               <char> <int>            <num>        <int>
+ 1: ub_gain_summits              all_484   484        -2.136598          482
+ 2: ub_gain_summits          del_support   374        -2.102069          372
+ 3: ub_gain_summits      not_del_support   110        -2.253995          110
+ 4: ub_gain_summits   del_support_strict   281        -1.991567          279
+ 5: ub_gain_summits   undel_support_only   107        -2.646559          107
+ 6: ub_gain_summits           p3_support   477        -2.143596          475
+ 7: ub_gain_summits    ring_below_cutoff  4419         2.544436           NA
+ 8:    ring_summits        ring_gain_756   756        -4.516179          756
+ 9:    ring_summits          del_support   571        -4.571413          571
+10:    ring_summits      not_del_support   185        -4.345700          185
+11:    ring_summits   del_support_strict   425        -4.872705          425
+12:    ring_summits       ring_loss_1008  1008         1.122159         1008
+13:    ring_summits     loss_del_support   680         1.162126          680
+14:    ring_summits loss_not_del_support   328         1.039302          328
+Saved site-level links and panel-specific estimates in 25_ring1b/tables/support 
+Sun Dec 27 09:21:09 UTC 2026
+status=0

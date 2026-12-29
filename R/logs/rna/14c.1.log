@@ -1,0 +1,94 @@
+Sat Dec 26 09:46:13 UTC 2026
+Rscript 14_perturbations/section_14c_directions.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+14_perturbations/tables/bap1_effects.tsv.gz   96880 rows
+               exclusion     n
+1               eligible 15270
+2 low or missing control  7937
+3       no finite effect 21013
+4      outside autosomes  4220
+14_perturbations/tables/brd4_adult_eligibility.tsv.gz   48440 rows
+        concordant
+selected FALSE TRUE
+   FALSE  8004 7175
+   TRUE     27   64
+             term estimate         se       low      high
+selected selected 0.421941 0.07275717 0.2793396 0.5645424
+     const selected length2 length3 length4 length5 length6 length7 length8
+[1,]     1        0       0       0       0       0       0       0       0
+[2,]     1        0       1       0       0       0       0       0       0
+[3,]     1        0       1       0       0       0       0       0       0
+[4,]     1        0       1       0       0       0       0       0       0
+[5,]     1        0       0       0       0       0       0       0       0
+[6,]     1        0       0       0       0       0       0       0       0
+     length9 length10 expression2 expression3 expression4 expression5
+[1,]       0        1           0           0           0           0
+[2,]       0        0           0           0           0           0
+[3,]       0        0           0           0           0           1
+[4,]       0        0           0           0           0           0
+[5,]       0        0           0           1           0           0
+[6,]       0        0           0           0           0           0
+     expression6 expression7 expression8 expression9 expression10
+[1,]           0           1           0           0            0
+[2,]           1           0           0           0            0
+[3,]           0           0           0           0            0
+[4,]           0           0           0           0            0
+[5,]           0           0           0           0            0
+[6,]           0           0           0           0            0
+         symbol                gid direction  baseline       bap1 exclusion
+1       Gm38112 ENSMUSG00000102938      <NA> 315.69320 -0.1690560  eligible
+2         Ralyl ENSMUSG00000039717      <NA> 151.23173  0.1461346  eligible
+3 RP23-253I14.4 ENSMUSG00000109804      <NA>  26.91621 -0.9667783  eligible
+4 A930011G23Rik ENSMUSG00000089809      loss  83.21231 -1.6588589  eligible
+  group  n   pearson  spearman
+1   all 56 0.3711717 0.2779221
+2  loss 56 0.3711717 0.2779221
+        population     n mean_signed median_signed n_concordant n_opposite
+1         selected    91  0.41482598    0.16976666           64         27
+2 other_not_listed 15179  0.03651433   -0.01313079         7175       8004
+  n_nearzero n_concordant_large n_opposite_large n_concordant_fdr05
+1         21                 45               10                 41
+2       5888               2469             1663                982
+  n_opposite_fdr05 median_gene_length median_baseline conditional_difference
+1                9             250093       366.74469               0.421941
+2              729              18662        86.83147               0.421941
+  conditional_ci_low conditional_ci_high clusters
+1          0.2793396           0.5645424      498
+2          0.2793396           0.5645424      498
+14_perturbations/tables/brd4_adult_design_verified.tsv.gz   15270 rows
+14_perturbations/tables/brd4_adult_design_parent_id.tsv.gz   15270 rows
+14_perturbations/tables/brd4_adult_design_strict.tsv.gz   15270 rows
+14_perturbations/tables/brd4_adult_design_historical.tsv.gz   15270 rows
+14_perturbations/tables/brd4_adult_membership.tsv.gz   61080 rows
+14_perturbations/tables/brd4_adult_changed_membership.tsv   16 rows
+     variant       population     n n_concordant mean_signed
+1   verified         selected    91           64  0.41482598
+2   verified other_not_listed 15179         7175  0.03651433
+3  parent_id         selected    92           64  0.40872859
+4  parent_id other_not_listed 15178         7175  0.03652637
+5     strict         selected    90           63  0.40100339
+6     strict other_not_listed 15180         7176  0.03662121
+7 historical         selected    92           65  0.40463195
+8 historical other_not_listed 15178         7174  0.03655120
+  conditional_difference
+1              0.4219410
+2              0.4219410
+3              0.4157209
+4              0.4157209
+5              0.4076299
+6              0.4076299
+7              0.4102691
+8              0.4102691
+14_perturbations/tables/brd4_adult_versions.tsv   8 rows
+14_perturbations/tables/brd4_adult_plot.tsv   4 rows
+14_perturbations/tables/selected_direction_metrics_verified.tsv   144 rows
+14_perturbations/tables/selected_correlations_verified.tsv   60 rows
+14_perturbations/tables/selected_direction_metrics_parent_id.tsv   144 rows
+14_perturbations/tables/selected_correlations_parent_id.tsv   60 rows
+14_perturbations/tables/selected_direction_metrics_strict.tsv   144 rows
+14_perturbations/tables/selected_correlations_strict.tsv   60 rows
+14_perturbations/tables/selected_direction_metrics.tsv   144 rows
+14_perturbations/tables/selected_correlations.tsv   60 rows
+14_perturbations/tables/published_gene_bap1_effects.tsv.gz   3100 rows
+14_perturbations/tables/candidate_selected_effects.tsv   98 rows
+Sat Dec 26 09:46:34 UTC 2026

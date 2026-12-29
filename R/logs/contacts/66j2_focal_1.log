@@ -1,0 +1,119 @@
+Sat Dec 26 17:05:17 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66j2_focal_contrasts.R
+f6316652c00745eb0f6593d6d7e2f5300eae6ae1ce933dc8b5c546750c77c69e  66_noncg/section_66j2_focal_contrasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   method    signal distance context  local contrast comparison    chr     sign
+   <char>    <char>    <int>  <char> <char>   <char>     <char> <char>   <char>
+1:  emseq adult_gst        0     CAC    all genotype         02   chr1 negative
+2:  emseq adult_gst        0     CAC    all genotype         02   chr1 positive
+       n     mass weighted_signal
+   <int>    <num>           <num>
+1: 22725 18787.48      -1194.2069
+2: 23668 19883.53        545.3836
+    measure method    signal       context  local contrast           est
+     <char> <char>    <char>        <char> <char>   <char>         <num>
+ 1:   focal  emseq adult_gst           CAA    all genotype  0.0125919655
+ 2:   focal  emseq adult_gst           CAC    all genotype  0.0157596015
+ 3:   focal  emseq adult_gst           CAG    all genotype  0.0120059279
+ 4:   focal  emseq adult_gst           CAT    all genotype  0.0175483638
+ 5:   focal  emseq adult_gst            CC    all genotype  0.0023830113
+ 6:   focal  emseq adult_gst           CTC    all genotype  0.0095973220
+ 7:   focal  emseq adult_gst       otherCT    all genotype  0.0062198452
+ 8:   focal   evoC adult_gst           hCG    all genotype -0.0025073962
+ 9:   focal   evoC adult_gst           mCG    all genotype  0.0057244966
+10:   focal   evoC adult_gst         modCG    all genotype  0.0047922371
+11:   focal   wgbs adult_gst           CAA    all genotype  0.0113147582
+12:   focal   wgbs adult_gst           CAC    all genotype  0.0143841398
+13:   focal   wgbs adult_gst           CAG    all genotype  0.0061810999
+14:   focal   wgbs adult_gst           CAT    all genotype  0.0179832793
+15:   focal   wgbs adult_gst            CC    all genotype -0.0003634381
+16:   focal   wgbs adult_gst           CTC    all genotype  0.0116173442
+17:   focal   wgbs adult_gst       otherCT    all genotype  0.0064820754
+18:   focal  emseq adult_gst CAC_minus_CTC    all genotype  0.0061622796
+19:   focal   wgbs adult_gst CAC_minus_CTC    all genotype  0.0027667955
+20:   focal  emseq adult_gst CAC_minus_CAT    all genotype -0.0017887623
+21:   focal   wgbs adult_gst CAC_minus_CAT    all genotype -0.0035991396
+22:   focal  emseq adult_gst CAC_minus_CAA    all genotype  0.0031676361
+23:   focal   wgbs adult_gst CAC_minus_CAA    all genotype  0.0030693815
+24:   focal  emseq adult_gst CAC_minus_CAG    all genotype  0.0037536736
+25:   focal   wgbs adult_gst CAC_minus_CAG    all genotype  0.0082030399
+26:   focal  emseq adult_gst  CAC_minus_CC    all genotype  0.0133765902
+27:   focal   wgbs adult_gst  CAC_minus_CC    all genotype  0.0147475778
+    measure method    signal       context  local contrast           est
+     jack_chr_se      jack_low    jack_high min_leave_chr max_leave_chr
+           <num>         <num>        <num>         <num>         <num>
+ 1: 0.0019400685  8.789431e-03  0.016394500  0.0115952194  0.0134540131
+ 2: 0.0013237311  1.316509e-02  0.018354114  0.0152068395  0.0164950640
+ 3: 0.0013179961  9.422656e-03  0.014589200  0.0113873058  0.0127394888
+ 4: 0.0014287412  1.474803e-02  0.020348697  0.0167581739  0.0182040510
+ 5: 0.0017353649 -1.018304e-03  0.005784326  0.0016727762  0.0032978958
+ 6: 0.0009768642  7.682668e-03  0.011511976  0.0091913088  0.0101356679
+ 7: 0.0017363592  2.816581e-03  0.009623109  0.0054015995  0.0069596083
+ 8: 0.0004500106 -3.389417e-03 -0.001625376 -0.0027267212 -0.0023143497
+ 9: 0.0004600081  4.822881e-03  0.006626113  0.0054618644  0.0059289321
+10: 0.0004912586  3.829370e-03  0.005755104  0.0046340128  0.0050290090
+11: 0.0027487106  5.927285e-03  0.016702231  0.0096672962  0.0126527643
+12: 0.0020428940  1.038007e-02  0.018388212  0.0135835138  0.0151081275
+13: 0.0031640143 -2.036821e-05  0.012382568  0.0050458768  0.0075910507
+14: 0.0045916642  8.983617e-03  0.026982941  0.0156856999  0.0201540350
+15: 0.0035781302 -7.376573e-03  0.006649697 -0.0020248360  0.0007746477
+16: 0.0035616859  4.636440e-03  0.018598249  0.0103546033  0.0134739604
+17: 0.0029118924  7.747662e-04  0.012189384  0.0051711509  0.0076559186
+18: 0.0014066510  3.405244e-03  0.008919315  0.0055684278  0.0070544146
+19: 0.0040349975 -5.141800e-03  0.010675391  0.0005365331  0.0042860349
+20: 0.0017986381 -5.314093e-03  0.001736568 -0.0024585938 -0.0010711059
+21: 0.0041693089 -1.177098e-02  0.004572706 -0.0055869235 -0.0020681607
+22: 0.0021462441 -1.039002e-03  0.007374275  0.0024263139  0.0040918486
+23: 0.0035893054 -3.965657e-03  0.010104420  0.0019491325  0.0050120265
+24: 0.0018605729  1.069508e-04  0.007400396  0.0030042872  0.0045858824
+25: 0.0038095033  7.364135e-04  0.015669666  0.0060597434  0.0098597767
+26: 0.0020890479  9.282056e-03  0.017471124  0.0124226200  0.0142755413
+27: 0.0040211933  6.866039e-03  0.022629117  0.0133693019  0.0169304895
+     jack_chr_se      jack_low    jack_high min_leave_chr max_leave_chr
+Saved 6822 profiles and 2556 center comparisons in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66j2_focal_contrasts.R"
+	User time (seconds): 4.73
+	System time (seconds): 0.34
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.08
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 620564
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 166524
+	Voluntary context switches: 32
+	Involuntary context switches: 8
+	Swaps: 0
+	File system inputs: 224
+	File system outputs: 14176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:05:22 UTC 2026

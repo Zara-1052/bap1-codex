@@ -1,0 +1,27 @@
+Sat Dec 26 13:12:38 UTC 2026
+Rscript 18_local_rna/section_18h_local_junctions.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+       M25
+M10     FALSE TRUE
+  FALSE   501   47
+  TRUE      0 2317
+Error in `filter()`:
+ℹ In argument: `site_id %in% distal$site_id`.
+Caused by error in `distal$site_id`:
+! $ operator is invalid for atomic vectors
+Backtrace:
+     ▆
+  1. ├─pooled %>% filter(site_id %in% distal$site_id, !known)
+  2. ├─dplyr::filter(., site_id %in% distal$site_id, !known)
+  3. ├─dplyr:::filter.data.frame(., site_id %in% distal$site_id, !known)
+  4. │ └─dplyr:::filter_impl(...)
+  5. │   └─dplyr:::filter_rows(...)
+  6. │     └─dplyr:::filter_eval(...)
+  7. │       ├─base::withCallingHandlers(...)
+  8. │       └─mask$eval_all_filter(dots_expanded, invert, env_filter)
+  9. │         └─dplyr (local) eval()
+ 10. ├─site_id %in% distal$site_id
+ 11. └─base::.handleSimpleError(...)
+ 12.   └─dplyr (local) h(simpleError(msg, call))
+ 13.     └─rlang::abort(message, class = error_class, parent = parent, call = error_call)
+Execution halted

@@ -1,0 +1,798 @@
+Sat Dec 26 09:36:11 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 30_loops/section_30c_pixels.R
+67555e3d47e47414e24a21fb7560b471016332327d729fff6418e4b07b92c703  30_loops/section_30c_pixels.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Key: <stage, library>
+     stage library                                                file
+    <char>  <char>                                              <char>
+ 1:    P13 ctrl_M1   /data2/rs_256/hic/GENOVA/hic/P13_reps/ctrl_M1.hic
+ 2:    P13 ctrl_M2   /data2/rs_256/hic/GENOVA/hic/P13_reps/ctrl_M2.hic
+ 3:    P13 ctrl_M3   /data2/rs_256/hic/GENOVA/hic/P13_reps/ctrl_M3.hic
+ 4:    P13  mut_M1    /data2/rs_256/hic/GENOVA/hic/P13_reps/mut_M1.hic
+ 5:    P13  mut_M2    /data2/rs_256/hic/GENOVA/hic/P13_reps/mut_M2.hic
+ 6:    P13  mut_M3    /data2/rs_256/hic/GENOVA/hic/P13_reps/mut_M3.hic
+ 7:  adult ctrl_M1 /data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M1.hic
+ 8:  adult ctrl_M2 /data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M2.hic
+ 9:  adult ctrl_M3 /data2/rs_256/hic/GENOVA/hic/adult_reps/ctrl_M3.hic
+10:  adult  mut_M1  /data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M1.hic
+11:  adult  mut_M2  /data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M2.hic
+12:  adult  mut_M3  /data2/rs_256/hic/GENOVA/hic/adult_reps/mut_M3.hic
+                                normalizations
+                                        <char>
+ 1: NONE,INTER_SCALE,VC,SCALE,GW_SCALE,VC_SQRT
+ 2: NONE,INTER_SCALE,VC,SCALE,GW_SCALE,VC_SQRT
+ 3: NONE,INTER_SCALE,VC,SCALE,GW_SCALE,VC_SQRT
+ 4: NONE,INTER_SCALE,VC,SCALE,GW_SCALE,VC_SQRT
+ 5: NONE,INTER_SCALE,VC,SCALE,GW_SCALE,VC_SQRT
+ 6: NONE,INTER_SCALE,VC,SCALE,GW_SCALE,VC_SQRT
+ 7:                                    NONE,KR
+ 8:                                    NONE,KR
+ 9:                                    NONE,KR
+10:                                    NONE,KR
+11:                                    NONE,KR
+12:                                    NONE,KR
+     chr1   start1     end1   chr2   start2     end2 resolution     old_q
+   <char>    <int>    <int> <char>    <int>    <int>      <int>     <num>
+1:   chr8 93800000 93825000   chr8 93900000 93925000      25000 0.6316659
+       old_p      old_fc old_id    age cluster     n historical finest
+       <num>       <num> <char> <char>   <int> <int>     <lgcl> <lgcl>
+1: 0.4561446 -0.04281618 loop_1  adult   24210     2      FALSE  FALSE
+     [,1] [,2] [,3]
+[1,]   94   76  179
+[2,]  348  397  387
+[3,]  543  549  383
+3 by 3 count for ctrl_M1 = 2956 
+NONE ctrl_M1.hic 25000 chr8 901 585496 
+NONE ctrl_M1.hic 25000 chr14 804 476612 
+NONE ctrl_M1.hic 25000 chr9 1087 746498 
+NONE ctrl_M1.hic 25000 chr11 1140 847340 
+NONE ctrl_M1.hic 25000 chr13 1027 537630 
+NONE ctrl_M1.hic 25000 chr12 846 542251 
+NONE ctrl_M1.hic 25000 chr15 834 534213 
+NONE ctrl_M1.hic 25000 chr16 803 476152 
+NONE ctrl_M1.hic 25000 chr17 746 482272 
+NONE ctrl_M1.hic 25000 chr1 1522 925114 
+NONE ctrl_M1.hic 25000 chr18 770 498216 
+NONE ctrl_M1.hic 25000 chr19 545 339928 
+NONE ctrl_M1.hic 25000 chr2 1610 1007671 
+NONE ctrl_M1.hic 25000 chr3 1251 644544 
+NONE ctrl_M1.hic 25000 chr4 1243 816391 
+NONE ctrl_M1.hic 25000 chr5 1140 758508 
+NONE ctrl_M1.hic 25000 chr6 1176 673328 
+NONE ctrl_M1.hic 25000 chr7 1177 774721 
+NONE ctrl_M1.hic 25000 chr10 1067 641023 
+NONE ctrl_M2.hic 25000 chr8 901 827516 
+NONE ctrl_M2.hic 25000 chr14 804 692404 
+NONE ctrl_M2.hic 25000 chr9 1087 1066558 
+NONE ctrl_M2.hic 25000 chr11 1140 1238810 
+NONE ctrl_M2.hic 25000 chr13 1027 774939 
+NONE ctrl_M2.hic 25000 chr12 846 778239 
+NONE ctrl_M2.hic 25000 chr15 834 782107 
+NONE ctrl_M2.hic 25000 chr16 803 688014 
+NONE ctrl_M2.hic 25000 chr17 746 702077 
+NONE ctrl_M2.hic 25000 chr1 1522 1335003 
+NONE ctrl_M2.hic 25000 chr18 770 722972 
+NONE ctrl_M2.hic 25000 chr19 545 494362 
+NONE ctrl_M2.hic 25000 chr2 1610 1474077 
+NONE ctrl_M2.hic 25000 chr3 1251 919875 
+NONE ctrl_M2.hic 25000 chr4 1243 1191493 
+NONE ctrl_M2.hic 25000 chr5 1140 1126310 
+NONE ctrl_M2.hic 25000 chr6 1176 981236 
+NONE ctrl_M2.hic 25000 chr7 1177 1162691 
+NONE ctrl_M2.hic 25000 chr10 1067 926133 
+NONE ctrl_M3.hic 25000 chr8 901 852317 
+NONE ctrl_M3.hic 25000 chr14 804 685717 
+NONE ctrl_M3.hic 25000 chr9 1087 1058560 
+NONE ctrl_M3.hic 25000 chr11 1140 1204345 
+NONE ctrl_M3.hic 25000 chr13 1027 772285 
+NONE ctrl_M3.hic 25000 chr12 846 776896 
+NONE ctrl_M3.hic 25000 chr15 834 775208 
+NONE ctrl_M3.hic 25000 chr16 803 678296 
+NONE ctrl_M3.hic 25000 chr17 746 688010 
+NONE ctrl_M3.hic 25000 chr1 1522 1327470 
+NONE ctrl_M3.hic 25000 chr18 770 725698 
+NONE ctrl_M3.hic 25000 chr19 545 491920 
+NONE ctrl_M3.hic 25000 chr2 1610 1451409 
+NONE ctrl_M3.hic 25000 chr3 1251 918947 
+NONE ctrl_M3.hic 25000 chr4 1243 1178320 
+NONE ctrl_M3.hic 25000 chr5 1140 1082988 
+NONE ctrl_M3.hic 25000 chr6 1176 970242 
+NONE ctrl_M3.hic 25000 chr7 1177 1093823 
+NONE ctrl_M3.hic 25000 chr10 1067 925638 
+NONE mut_M1.hic 25000 chr8 901 695627 
+NONE mut_M1.hic 25000 chr14 804 585939 
+NONE mut_M1.hic 25000 chr9 1087 884514 
+NONE mut_M1.hic 25000 chr11 1140 1002714 
+NONE mut_M1.hic 25000 chr13 1027 654162 
+NONE mut_M1.hic 25000 chr12 846 651259 
+NONE mut_M1.hic 25000 chr15 834 665714 
+NONE mut_M1.hic 25000 chr16 803 568748 
+NONE mut_M1.hic 25000 chr17 746 568799 
+NONE mut_M1.hic 25000 chr1 1522 1124971 
+NONE mut_M1.hic 25000 chr18 770 606942 
+NONE mut_M1.hic 25000 chr19 545 399161 
+NONE mut_M1.hic 25000 chr2 1610 1247398 
+NONE mut_M1.hic 25000 chr3 1251 791351 
+NONE mut_M1.hic 25000 chr4 1243 994533 
+NONE mut_M1.hic 25000 chr5 1140 924866 
+NONE mut_M1.hic 25000 chr6 1176 822736 
+NONE mut_M1.hic 25000 chr7 1177 881292 
+NONE mut_M1.hic 25000 chr10 1067 780027 
+NONE mut_M2.hic 25000 chr8 901 733387 
+NONE mut_M2.hic 25000 chr14 804 600934 
+NONE mut_M2.hic 25000 chr9 1087 931409 
+NONE mut_M2.hic 25000 chr11 1140 1070185 
+NONE mut_M2.hic 25000 chr13 1027 662590 
+NONE mut_M2.hic 25000 chr12 846 676621 
+NONE mut_M2.hic 25000 chr15 834 686573 
+NONE mut_M2.hic 25000 chr16 803 585767 
+NONE mut_M2.hic 25000 chr17 746 601115 
+NONE mut_M2.hic 25000 chr1 1522 1164332 
+NONE mut_M2.hic 25000 chr18 770 618622 
+NONE mut_M2.hic 25000 chr19 545 417059 
+NONE mut_M2.hic 25000 chr2 1610 1287420 
+NONE mut_M2.hic 25000 chr3 1251 797243 
+NONE mut_M2.hic 25000 chr4 1243 1038857 
+NONE mut_M2.hic 25000 chr5 1140 956349 
+NONE mut_M2.hic 25000 chr6 1176 847391 
+NONE mut_M2.hic 25000 chr7 1177 974702 
+NONE mut_M2.hic 25000 chr10 1067 796160 
+NONE mut_M3.hic 25000 chr8 901 661820 
+NONE mut_M3.hic 25000 chr14 804 554237 
+NONE mut_M3.hic 25000 chr9 1087 849898 
+NONE mut_M3.hic 25000 chr11 1140 977021 
+NONE mut_M3.hic 25000 chr13 1027 611824 
+NONE mut_M3.hic 25000 chr12 846 618444 
+NONE mut_M3.hic 25000 chr15 834 632955 
+NONE mut_M3.hic 25000 chr16 803 538370 
+NONE mut_M3.hic 25000 chr17 746 549085 
+NONE mut_M3.hic 25000 chr1 1522 1083794 
+NONE mut_M3.hic 25000 chr18 770 571452 
+NONE mut_M3.hic 25000 chr19 545 385841 
+NONE mut_M3.hic 25000 chr2 1610 1182865 
+NONE mut_M3.hic 25000 chr3 1251 737957 
+NONE mut_M3.hic 25000 chr4 1243 948394 
+NONE mut_M3.hic 25000 chr5 1140 903515 
+NONE mut_M3.hic 25000 chr6 1176 779677 
+NONE mut_M3.hic 25000 chr7 1177 925882 
+NONE mut_M3.hic 25000 chr10 1067 733024 
+Saved 30_loops/tables/adult_25kb with 19689 candidates
+NONE ctrl_M1.hic 10000 chr8 1138 301465 
+NONE ctrl_M1.hic 10000 chr14 807 199327 
+NONE ctrl_M1.hic 10000 chr9 1329 375278 
+NONE ctrl_M1.hic 10000 chr11 1471 449828 
+NONE ctrl_M1.hic 10000 chr13 1027 222730 
+NONE ctrl_M1.hic 10000 chr12 901 231825 
+NONE ctrl_M1.hic 10000 chr15 945 246608 
+NONE ctrl_M1.hic 10000 chr16 846 200202 
+NONE ctrl_M1.hic 10000 chr17 914 243764 
+NONE ctrl_M1.hic 10000 chr1 1634 396392 
+NONE ctrl_M1.hic 10000 chr18 831 204289 
+NONE ctrl_M1.hic 10000 chr19 574 162120 
+NONE ctrl_M1.hic 10000 chr2 1789 467913 
+NONE ctrl_M1.hic 10000 chr3 1235 275573 
+NONE ctrl_M1.hic 10000 chr4 1377 384948 
+NONE ctrl_M1.hic 10000 chr5 1470 381805 
+NONE ctrl_M1.hic 10000 chr6 1271 314773 
+NONE ctrl_M1.hic 10000 chr7 1348 392504 
+NONE ctrl_M1.hic 10000 chr10 1222 301394 
+NONE ctrl_M2.hic 10000 chr8 1138 410702 
+NONE ctrl_M2.hic 10000 chr14 807 278929 
+NONE ctrl_M2.hic 10000 chr9 1329 518646 
+NONE ctrl_M2.hic 10000 chr11 1471 636798 
+NONE ctrl_M2.hic 10000 chr13 1027 307313 
+NONE ctrl_M2.hic 10000 chr12 901 323492 
+NONE ctrl_M2.hic 10000 chr15 945 348306 
+NONE ctrl_M2.hic 10000 chr16 846 279656 
+NONE ctrl_M2.hic 10000 chr17 914 342766 
+NONE ctrl_M2.hic 10000 chr1 1634 552019 
+NONE ctrl_M2.hic 10000 chr18 831 286785 
+NONE ctrl_M2.hic 10000 chr19 574 227703 
+NONE ctrl_M2.hic 10000 chr2 1789 661021 
+NONE ctrl_M2.hic 10000 chr3 1235 378910 
+NONE ctrl_M2.hic 10000 chr4 1377 544496 
+NONE ctrl_M2.hic 10000 chr5 1470 550107 
+NONE ctrl_M2.hic 10000 chr6 1271 440553 
+NONE ctrl_M2.hic 10000 chr7 1348 569240 
+NONE ctrl_M2.hic 10000 chr10 1222 420721 
+NONE ctrl_M3.hic 10000 chr8 1138 443249 
+NONE ctrl_M3.hic 10000 chr14 807 291208 
+NONE ctrl_M3.hic 10000 chr9 1329 539180 
+NONE ctrl_M3.hic 10000 chr11 1471 650355 
+NONE ctrl_M3.hic 10000 chr13 1027 322324 
+NONE ctrl_M3.hic 10000 chr12 901 335495 
+NONE ctrl_M3.hic 10000 chr15 945 362050 
+NONE ctrl_M3.hic 10000 chr16 846 290342 
+NONE ctrl_M3.hic 10000 chr17 914 351135 
+NONE ctrl_M3.hic 10000 chr1 1634 574932 
+NONE ctrl_M3.hic 10000 chr18 831 299982 
+NONE ctrl_M3.hic 10000 chr19 574 238255 
+NONE ctrl_M3.hic 10000 chr2 1789 681802 
+NONE ctrl_M3.hic 10000 chr3 1235 397783 
+NONE ctrl_M3.hic 10000 chr4 1377 563815 
+NONE ctrl_M3.hic 10000 chr5 1470 551362 
+NONE ctrl_M3.hic 10000 chr6 1271 459315 
+NONE ctrl_M3.hic 10000 chr7 1348 564568 
+NONE ctrl_M3.hic 10000 chr10 1222 440116 
+NONE mut_M1.hic 10000 chr8 1138 350409 
+NONE mut_M1.hic 10000 chr14 807 239560 
+NONE mut_M1.hic 10000 chr9 1329 434107 
+NONE mut_M1.hic 10000 chr11 1471 521232 
+NONE mut_M1.hic 10000 chr13 1027 265594 
+NONE mut_M1.hic 10000 chr12 901 273124 
+NONE mut_M1.hic 10000 chr15 945 298891 
+NONE mut_M1.hic 10000 chr16 846 232859 
+NONE mut_M1.hic 10000 chr17 914 283145 
+NONE mut_M1.hic 10000 chr1 1634 470550 
+NONE mut_M1.hic 10000 chr18 831 245505 
+NONE mut_M1.hic 10000 chr19 574 185824 
+NONE mut_M1.hic 10000 chr2 1789 563414 
+NONE mut_M1.hic 10000 chr3 1235 328384 
+NONE mut_M1.hic 10000 chr4 1377 457528 
+NONE mut_M1.hic 10000 chr5 1470 457923 
+NONE mut_M1.hic 10000 chr6 1271 374261 
+NONE mut_M1.hic 10000 chr7 1348 441680 
+NONE mut_M1.hic 10000 chr10 1222 357611 
+NONE mut_M2.hic 10000 chr8 1138 374889 
+NONE mut_M2.hic 10000 chr14 807 248637 
+NONE mut_M2.hic 10000 chr9 1329 461163 
+NONE mut_M2.hic 10000 chr11 1471 560094 
+NONE mut_M2.hic 10000 chr13 1027 273330 
+NONE mut_M2.hic 10000 chr12 901 287074 
+NONE mut_M2.hic 10000 chr15 945 312834 
+NONE mut_M2.hic 10000 chr16 846 243682 
+NONE mut_M2.hic 10000 chr17 914 302715 
+NONE mut_M2.hic 10000 chr1 1634 493082 
+NONE mut_M2.hic 10000 chr18 831 252243 
+NONE mut_M2.hic 10000 chr19 574 196558 
+NONE mut_M2.hic 10000 chr2 1789 591724 
+NONE mut_M2.hic 10000 chr3 1235 338025 
+NONE mut_M2.hic 10000 chr4 1377 483801 
+NONE mut_M2.hic 10000 chr5 1470 477839 
+NONE mut_M2.hic 10000 chr6 1271 389932 
+NONE mut_M2.hic 10000 chr7 1348 491201 
+NONE mut_M2.hic 10000 chr10 1222 372450 
+NONE mut_M3.hic 10000 chr8 1138 342930 
+NONE mut_M3.hic 10000 chr14 807 233770 
+NONE mut_M3.hic 10000 chr9 1329 431913 
+NONE mut_M3.hic 10000 chr11 1471 521869 
+NONE mut_M3.hic 10000 chr13 1027 256014 
+NONE mut_M3.hic 10000 chr12 901 267228 
+NONE mut_M3.hic 10000 chr15 945 292928 
+NONE mut_M3.hic 10000 chr16 846 226908 
+NONE mut_M3.hic 10000 chr17 914 280351 
+NONE mut_M3.hic 10000 chr1 1634 464828 
+NONE mut_M3.hic 10000 chr18 831 238119 
+NONE mut_M3.hic 10000 chr19 574 185884 
+NONE mut_M3.hic 10000 chr2 1789 552857 
+NONE mut_M3.hic 10000 chr3 1235 316490 
+NONE mut_M3.hic 10000 chr4 1377 451115 
+NONE mut_M3.hic 10000 chr5 1470 457838 
+NONE mut_M3.hic 10000 chr6 1271 366410 
+NONE mut_M3.hic 10000 chr7 1348 472814 
+NONE mut_M3.hic 10000 chr10 1222 347334 
+Saved 30_loops/tables/adult_10kb with 22129 candidates
+NONE ctrl_M1.hic 5000 chr8 947 117613 
+NONE ctrl_M1.hic 5000 chr14 592 71182 
+NONE ctrl_M1.hic 5000 chr9 1124 149493 
+NONE ctrl_M1.hic 5000 chr11 1281 183819 
+NONE ctrl_M1.hic 5000 chr13 777 82677 
+NONE ctrl_M1.hic 5000 chr12 714 86548 
+NONE ctrl_M1.hic 5000 chr15 771 94277 
+NONE ctrl_M1.hic 5000 chr16 653 74191 
+NONE ctrl_M1.hic 5000 chr17 718 92102 
+NONE ctrl_M1.hic 5000 chr1 1256 147363 
+NONE ctrl_M1.hic 5000 chr18 654 76319 
+NONE ctrl_M1.hic 5000 chr19 468 63591 
+NONE ctrl_M1.hic 5000 chr2 1427 177824 
+NONE ctrl_M1.hic 5000 chr3 878 97983 
+NONE ctrl_M1.hic 5000 chr4 1154 149279 
+NONE ctrl_M1.hic 5000 chr5 1185 142640 
+NONE ctrl_M1.hic 5000 chr6 987 118710 
+NONE ctrl_M1.hic 5000 chr7 1147 155557 
+NONE ctrl_M1.hic 5000 chr10 945 114187 
+NONE ctrl_M2.hic 5000 chr8 947 150842 
+NONE ctrl_M2.hic 5000 chr14 592 93832 
+NONE ctrl_M2.hic 5000 chr9 1124 196642 
+NONE ctrl_M2.hic 5000 chr11 1281 247325 
+NONE ctrl_M2.hic 5000 chr13 777 107315 
+NONE ctrl_M2.hic 5000 chr12 714 114525 
+NONE ctrl_M2.hic 5000 chr15 771 126651 
+NONE ctrl_M2.hic 5000 chr16 653 97275 
+NONE ctrl_M2.hic 5000 chr17 718 122401 
+NONE ctrl_M2.hic 5000 chr1 1256 194795 
+NONE ctrl_M2.hic 5000 chr18 654 101515 
+NONE ctrl_M2.hic 5000 chr19 468 84803 
+NONE ctrl_M2.hic 5000 chr2 1427 237980 
+NONE ctrl_M2.hic 5000 chr3 878 126625 
+NONE ctrl_M2.hic 5000 chr4 1154 199523 
+NONE ctrl_M2.hic 5000 chr5 1185 193982 
+NONE ctrl_M2.hic 5000 chr6 987 156899 
+NONE ctrl_M2.hic 5000 chr7 1147 212706 
+NONE ctrl_M2.hic 5000 chr10 945 149635 
+NONE ctrl_M3.hic 5000 chr8 947 171937 
+NONE ctrl_M3.hic 5000 chr14 592 103825 
+NONE ctrl_M3.hic 5000 chr9 1124 215427 
+NONE ctrl_M3.hic 5000 chr11 1281 266127 
+NONE ctrl_M3.hic 5000 chr13 777 119236 
+NONE ctrl_M3.hic 5000 chr12 714 125110 
+NONE ctrl_M3.hic 5000 chr15 771 138446 
+NONE ctrl_M3.hic 5000 chr16 653 107905 
+NONE ctrl_M3.hic 5000 chr17 718 131851 
+NONE ctrl_M3.hic 5000 chr1 1256 213399 
+NONE ctrl_M3.hic 5000 chr18 654 112400 
+NONE ctrl_M3.hic 5000 chr19 468 93424 
+NONE ctrl_M3.hic 5000 chr2 1427 258465 
+NONE ctrl_M3.hic 5000 chr3 878 141079 
+NONE ctrl_M3.hic 5000 chr4 1154 217606 
+NONE ctrl_M3.hic 5000 chr5 1185 205861 
+NONE ctrl_M3.hic 5000 chr6 987 172405 
+NONE ctrl_M3.hic 5000 chr7 1147 222966 
+NONE ctrl_M3.hic 5000 chr10 945 165514 
+NONE mut_M1.hic 5000 chr8 947 131673 
+NONE mut_M1.hic 5000 chr14 592 82090 
+NONE mut_M1.hic 5000 chr9 1124 168395 
+NONE mut_M1.hic 5000 chr11 1281 208506 
+NONE mut_M1.hic 5000 chr13 777 94963 
+NONE mut_M1.hic 5000 chr12 714 99424 
+NONE mut_M1.hic 5000 chr15 771 110589 
+NONE mut_M1.hic 5000 chr16 653 83937 
+NONE mut_M1.hic 5000 chr17 718 103808 
+NONE mut_M1.hic 5000 chr1 1256 170148 
+NONE mut_M1.hic 5000 chr18 654 88679 
+NONE mut_M1.hic 5000 chr19 468 70939 
+NONE mut_M1.hic 5000 chr2 1427 208546 
+NONE mut_M1.hic 5000 chr3 878 112951 
+NONE mut_M1.hic 5000 chr4 1154 172048 
+NONE mut_M1.hic 5000 chr5 1185 167328 
+NONE mut_M1.hic 5000 chr6 987 136866 
+NONE mut_M1.hic 5000 chr7 1147 170975 
+NONE mut_M1.hic 5000 chr10 945 130812 
+NONE mut_M2.hic 5000 chr8 947 141735 
+NONE mut_M2.hic 5000 chr14 592 86285 
+NONE mut_M2.hic 5000 chr9 1124 180833 
+NONE mut_M2.hic 5000 chr11 1281 225220 
+NONE mut_M2.hic 5000 chr13 777 99616 
+NONE mut_M2.hic 5000 chr12 714 105950 
+NONE mut_M2.hic 5000 chr15 771 117065 
+NONE mut_M2.hic 5000 chr16 653 89251 
+NONE mut_M2.hic 5000 chr17 718 112536 
+NONE mut_M2.hic 5000 chr1 1256 181230 
+NONE mut_M2.hic 5000 chr18 654 92675 
+NONE mut_M2.hic 5000 chr19 468 75946 
+NONE mut_M2.hic 5000 chr2 1427 221787 
+NONE mut_M2.hic 5000 chr3 878 118100 
+NONE mut_M2.hic 5000 chr4 1154 183647 
+NONE mut_M2.hic 5000 chr5 1185 175525 
+NONE mut_M2.hic 5000 chr6 987 144418 
+NONE mut_M2.hic 5000 chr7 1147 191962 
+NONE mut_M2.hic 5000 chr10 945 137473 
+NONE mut_M3.hic 5000 chr8 947 132158 
+NONE mut_M3.hic 5000 chr14 592 82462 
+NONE mut_M3.hic 5000 chr9 1124 171560 
+NONE mut_M3.hic 5000 chr11 1281 212878 
+NONE mut_M3.hic 5000 chr13 777 94007 
+NONE mut_M3.hic 5000 chr12 714 99907 
+NONE mut_M3.hic 5000 chr15 771 111346 
+NONE mut_M3.hic 5000 chr16 653 83723 
+NONE mut_M3.hic 5000 chr17 718 105446 
+NONE mut_M3.hic 5000 chr1 1256 173228 
+NONE mut_M3.hic 5000 chr18 654 89235 
+NONE mut_M3.hic 5000 chr19 468 72501 
+NONE mut_M3.hic 5000 chr2 1427 210093 
+NONE mut_M3.hic 5000 chr3 878 112516 
+NONE mut_M3.hic 5000 chr4 1154 173518 
+NONE mut_M3.hic 5000 chr5 1185 170999 
+NONE mut_M3.hic 5000 chr6 987 137285 
+NONE mut_M3.hic 5000 chr7 1147 186776 
+NONE mut_M3.hic 5000 chr10 945 130983 
+Saved 30_loops/tables/adult_5kb with 17678 candidates
+NONE ctrl_M1.hic 25000 chr8 991 954486 
+NONE ctrl_M1.hic 25000 chr14 909 816789 
+NONE ctrl_M1.hic 25000 chr9 1070 1102842 
+NONE ctrl_M1.hic 25000 chr11 1202 1349287 
+NONE ctrl_M1.hic 25000 chr13 1116 950343 
+NONE ctrl_M1.hic 25000 chr12 924 867459 
+NONE ctrl_M1.hic 25000 chr15 889 857919 
+NONE ctrl_M1.hic 25000 chr16 799 699370 
+NONE ctrl_M1.hic 25000 chr17 736 733276 
+NONE ctrl_M1.hic 25000 chr1 1624 1491136 
+NONE ctrl_M1.hic 25000 chr18 879 811682 
+NONE ctrl_M1.hic 25000 chr19 548 550320 
+NONE ctrl_M1.hic 25000 chr2 1837 1752072 
+NONE ctrl_M1.hic 25000 chr3 1423 1136202 
+NONE ctrl_M1.hic 25000 chr4 1284 1263641 
+NONE ctrl_M1.hic 25000 chr5 1156 1151003 
+NONE ctrl_M1.hic 25000 chr6 1263 1163378 
+NONE ctrl_M1.hic 25000 chr7 1163 1101200 
+NONE ctrl_M1.hic 25000 chr10 1178 1094736 
+VC ctrl_M1.hic 25000 chr8 991 1762452 
+NONE ctrl_M2.hic 25000 chr8 991 931501 
+NONE ctrl_M2.hic 25000 chr14 909 792121 
+NONE ctrl_M2.hic 25000 chr9 1070 1105660 
+NONE ctrl_M2.hic 25000 chr11 1202 1393846 
+NONE ctrl_M2.hic 25000 chr13 1116 899130 
+NONE ctrl_M2.hic 25000 chr12 924 842815 
+NONE ctrl_M2.hic 25000 chr15 889 838595 
+NONE ctrl_M2.hic 25000 chr16 799 664705 
+NONE ctrl_M2.hic 25000 chr17 736 731736 
+NONE ctrl_M2.hic 25000 chr1 1624 1410436 
+NONE ctrl_M2.hic 25000 chr18 879 780397 
+NONE ctrl_M2.hic 25000 chr19 548 545049 
+NONE ctrl_M2.hic 25000 chr2 1837 1712931 
+NONE ctrl_M2.hic 25000 chr3 1423 1049680 
+NONE ctrl_M2.hic 25000 chr4 1284 1261566 
+NONE ctrl_M2.hic 25000 chr5 1156 1150366 
+NONE ctrl_M2.hic 25000 chr6 1263 1107876 
+NONE ctrl_M2.hic 25000 chr7 1163 1113504 
+NONE ctrl_M2.hic 25000 chr10 1178 1042498 
+VC ctrl_M2.hic 25000 chr8 991 1457074 
+NONE ctrl_M3.hic 25000 chr8 991 973435 
+NONE ctrl_M3.hic 25000 chr14 909 818041 
+NONE ctrl_M3.hic 25000 chr9 1070 1139189 
+NONE ctrl_M3.hic 25000 chr11 1202 1450783 
+NONE ctrl_M3.hic 25000 chr13 1116 931695 
+NONE ctrl_M3.hic 25000 chr12 924 873796 
+NONE ctrl_M3.hic 25000 chr15 889 871570 
+NONE ctrl_M3.hic 25000 chr16 799 686769 
+NONE ctrl_M3.hic 25000 chr17 736 763495 
+NONE ctrl_M3.hic 25000 chr1 1624 1494444 
+NONE ctrl_M3.hic 25000 chr18 879 811211 
+NONE ctrl_M3.hic 25000 chr19 548 566941 
+NONE ctrl_M3.hic 25000 chr2 1837 1784717 
+NONE ctrl_M3.hic 25000 chr3 1423 1083042 
+NONE ctrl_M3.hic 25000 chr4 1284 1316207 
+NONE ctrl_M3.hic 25000 chr5 1156 1186630 
+NONE ctrl_M3.hic 25000 chr6 1263 1146835 
+NONE ctrl_M3.hic 25000 chr7 1163 1200118 
+NONE ctrl_M3.hic 25000 chr10 1178 1079639 
+VC ctrl_M3.hic 25000 chr8 991 1506563 
+NONE mut_M1.hic 25000 chr8 991 1001132 
+NONE mut_M1.hic 25000 chr14 909 876676 
+NONE mut_M1.hic 25000 chr9 1070 1207374 
+NONE mut_M1.hic 25000 chr11 1202 1522257 
+NONE mut_M1.hic 25000 chr13 1116 992564 
+NONE mut_M1.hic 25000 chr12 924 931749 
+NONE mut_M1.hic 25000 chr15 889 935548 
+NONE mut_M1.hic 25000 chr16 799 731569 
+NONE mut_M1.hic 25000 chr17 736 806417 
+NONE mut_M1.hic 25000 chr1 1624 1609568 
+NONE mut_M1.hic 25000 chr18 879 867197 
+NONE mut_M1.hic 25000 chr19 548 600225 
+NONE mut_M1.hic 25000 chr2 1837 1896836 
+NONE mut_M1.hic 25000 chr3 1423 1169272 
+NONE mut_M1.hic 25000 chr4 1284 1385805 
+NONE mut_M1.hic 25000 chr5 1156 1270490 
+NONE mut_M1.hic 25000 chr6 1263 1225594 
+NONE mut_M1.hic 25000 chr7 1163 1276392 
+NONE mut_M1.hic 25000 chr10 1178 1146007 
+VC mut_M1.hic 25000 chr8 991 1580856 
+NONE mut_M2.hic 25000 chr8 991 1021927 
+NONE mut_M2.hic 25000 chr14 909 917198 
+NONE mut_M2.hic 25000 chr9 1070 1258587 
+NONE mut_M2.hic 25000 chr11 1202 1543184 
+NONE mut_M2.hic 25000 chr13 1116 1044459 
+NONE mut_M2.hic 25000 chr12 924 975621 
+NONE mut_M2.hic 25000 chr15 889 962634 
+NONE mut_M2.hic 25000 chr16 799 766994 
+NONE mut_M2.hic 25000 chr17 736 819996 
+NONE mut_M2.hic 25000 chr1 1624 1653653 
+NONE mut_M2.hic 25000 chr18 879 908958 
+NONE mut_M2.hic 25000 chr19 548 617545 
+NONE mut_M2.hic 25000 chr2 1837 1950778 
+NONE mut_M2.hic 25000 chr3 1423 1243993 
+NONE mut_M2.hic 25000 chr4 1284 1419326 
+NONE mut_M2.hic 25000 chr5 1156 1300830 
+NONE mut_M2.hic 25000 chr6 1263 1276443 
+NONE mut_M2.hic 25000 chr7 1163 1300452 
+NONE mut_M2.hic 25000 chr10 1178 1197252 
+VC mut_M2.hic 25000 chr8 991 1676193 
+NONE mut_M3.hic 25000 chr8 991 986991 
+NONE mut_M3.hic 25000 chr14 909 873450 
+NONE mut_M3.hic 25000 chr9 1070 1194247 
+NONE mut_M3.hic 25000 chr11 1202 1489592 
+NONE mut_M3.hic 25000 chr13 1116 994958 
+NONE mut_M3.hic 25000 chr12 924 926060 
+NONE mut_M3.hic 25000 chr15 889 925425 
+NONE mut_M3.hic 25000 chr16 799 733312 
+NONE mut_M3.hic 25000 chr17 736 795712 
+NONE mut_M3.hic 25000 chr1 1624 1579957 
+NONE mut_M3.hic 25000 chr18 879 865185 
+NONE mut_M3.hic 25000 chr19 548 596911 
+NONE mut_M3.hic 25000 chr2 1837 1883456 
+NONE mut_M3.hic 25000 chr3 1423 1183434 
+NONE mut_M3.hic 25000 chr4 1284 1367330 
+NONE mut_M3.hic 25000 chr5 1156 1244450 
+NONE mut_M3.hic 25000 chr6 1263 1222668 
+NONE mut_M3.hic 25000 chr7 1163 1252720 
+NONE mut_M3.hic 25000 chr10 1178 1149115 
+VC mut_M3.hic 25000 chr8 991 1648199 
+Saved 30_loops/tables/P13_25kb with 20991 candidates
+NONE ctrl_M1.hic 10000 chr8 1091 398140 
+NONE ctrl_M1.hic 10000 chr14 937 308908 
+NONE ctrl_M1.hic 10000 chr9 1273 479776 
+NONE ctrl_M1.hic 10000 chr11 1455 609705 
+NONE ctrl_M1.hic 10000 chr13 1101 337938 
+NONE ctrl_M1.hic 10000 chr12 931 319014 
+NONE ctrl_M1.hic 10000 chr15 965 342170 
+NONE ctrl_M1.hic 10000 chr16 808 258221 
+NONE ctrl_M1.hic 10000 chr17 824 298661 
+NONE ctrl_M1.hic 10000 chr1 1673 552235 
+NONE ctrl_M1.hic 10000 chr18 865 285957 
+NONE ctrl_M1.hic 10000 chr19 586 221835 
+NONE ctrl_M1.hic 10000 chr2 1853 663716 
+NONE ctrl_M1.hic 10000 chr3 1306 393980 
+NONE ctrl_M1.hic 10000 chr4 1356 504375 
+NONE ctrl_M1.hic 10000 chr5 1317 490062 
+NONE ctrl_M1.hic 10000 chr6 1309 453203 
+NONE ctrl_M1.hic 10000 chr7 1257 469355 
+NONE ctrl_M1.hic 10000 chr10 1215 406689 
+VC ctrl_M1.hic 10000 chr8 1091 683271.4 
+NONE ctrl_M2.hic 10000 chr8 1091 410234 
+NONE ctrl_M2.hic 10000 chr14 937 312420 
+NONE ctrl_M2.hic 10000 chr9 1273 503395 
+NONE ctrl_M2.hic 10000 chr11 1455 657558 
+NONE ctrl_M2.hic 10000 chr13 1101 334054 
+NONE ctrl_M2.hic 10000 chr12 931 324484 
+NONE ctrl_M2.hic 10000 chr15 965 356793 
+NONE ctrl_M2.hic 10000 chr16 808 258478 
+NONE ctrl_M2.hic 10000 chr17 824 312183 
+NONE ctrl_M2.hic 10000 chr1 1673 549533 
+NONE ctrl_M2.hic 10000 chr18 865 286884 
+NONE ctrl_M2.hic 10000 chr19 586 231255 
+NONE ctrl_M2.hic 10000 chr2 1853 680812 
+NONE ctrl_M2.hic 10000 chr3 1306 383874 
+NONE ctrl_M2.hic 10000 chr4 1356 530638 
+NONE ctrl_M2.hic 10000 chr5 1317 514785 
+NONE ctrl_M2.hic 10000 chr6 1309 456734 
+NONE ctrl_M2.hic 10000 chr7 1257 497376 
+NONE ctrl_M2.hic 10000 chr10 1215 408149 
+VC ctrl_M2.hic 10000 chr8 1091 542582 
+NONE ctrl_M3.hic 10000 chr8 1091 420518 
+NONE ctrl_M3.hic 10000 chr14 937 316071 
+NONE ctrl_M3.hic 10000 chr9 1273 509228 
+NONE ctrl_M3.hic 10000 chr11 1455 670955 
+NONE ctrl_M3.hic 10000 chr13 1101 336728 
+NONE ctrl_M3.hic 10000 chr12 931 327567 
+NONE ctrl_M3.hic 10000 chr15 965 362265 
+NONE ctrl_M3.hic 10000 chr16 808 261680 
+NONE ctrl_M3.hic 10000 chr17 824 318226 
+NONE ctrl_M3.hic 10000 chr1 1673 567391 
+NONE ctrl_M3.hic 10000 chr18 865 290697 
+NONE ctrl_M3.hic 10000 chr19 586 235510 
+NONE ctrl_M3.hic 10000 chr2 1853 693400 
+NONE ctrl_M3.hic 10000 chr3 1306 388590 
+NONE ctrl_M3.hic 10000 chr4 1356 541849 
+NONE ctrl_M3.hic 10000 chr5 1317 521278 
+NONE ctrl_M3.hic 10000 chr6 1309 461068 
+NONE ctrl_M3.hic 10000 chr7 1257 522689 
+NONE ctrl_M3.hic 10000 chr10 1215 415090 
+VC ctrl_M3.hic 10000 chr8 1091 551908.7 
+NONE mut_M1.hic 10000 chr8 1091 431846 
+NONE mut_M1.hic 10000 chr14 937 338755 
+NONE mut_M1.hic 10000 chr9 1273 539719 
+NONE mut_M1.hic 10000 chr11 1455 701027 
+NONE mut_M1.hic 10000 chr13 1101 360789 
+NONE mut_M1.hic 10000 chr12 931 351261 
+NONE mut_M1.hic 10000 chr15 965 386668 
+NONE mut_M1.hic 10000 chr16 808 278033 
+NONE mut_M1.hic 10000 chr17 824 335948 
+NONE mut_M1.hic 10000 chr1 1673 610340 
+NONE mut_M1.hic 10000 chr18 865 312192 
+NONE mut_M1.hic 10000 chr19 586 246898 
+NONE mut_M1.hic 10000 chr2 1853 736280 
+NONE mut_M1.hic 10000 chr3 1306 417605 
+NONE mut_M1.hic 10000 chr4 1356 569648 
+NONE mut_M1.hic 10000 chr5 1317 558135 
+NONE mut_M1.hic 10000 chr6 1309 492779 
+NONE mut_M1.hic 10000 chr7 1257 553582 
+NONE mut_M1.hic 10000 chr10 1215 438844 
+VC mut_M1.hic 10000 chr8 1091 588350.9 
+NONE mut_M2.hic 10000 chr8 1091 458436 
+NONE mut_M2.hic 10000 chr14 937 368920 
+NONE mut_M2.hic 10000 chr9 1273 584648 
+NONE mut_M2.hic 10000 chr11 1455 735737 
+NONE mut_M2.hic 10000 chr13 1101 398921 
+NONE mut_M2.hic 10000 chr12 931 382138 
+NONE mut_M2.hic 10000 chr15 965 411291 
+NONE mut_M2.hic 10000 chr16 808 303571 
+NONE mut_M2.hic 10000 chr17 824 354319 
+NONE mut_M2.hic 10000 chr1 1673 655168 
+NONE mut_M2.hic 10000 chr18 865 341771 
+NONE mut_M2.hic 10000 chr19 586 265070 
+NONE mut_M2.hic 10000 chr2 1853 786029 
+NONE mut_M2.hic 10000 chr3 1306 462862 
+NONE mut_M2.hic 10000 chr4 1356 605815 
+NONE mut_M2.hic 10000 chr5 1317 585540 
+NONE mut_M2.hic 10000 chr6 1309 535546 
+NONE mut_M2.hic 10000 chr7 1257 583420 
+NONE mut_M2.hic 10000 chr10 1215 474134 
+VC mut_M2.hic 10000 chr8 1091 642273.5 
+NONE mut_M3.hic 10000 chr8 1091 416228 
+NONE mut_M3.hic 10000 chr14 937 330902 
+NONE mut_M3.hic 10000 chr9 1273 520267 
+NONE mut_M3.hic 10000 chr11 1455 670821 
+NONE mut_M3.hic 10000 chr13 1101 353927 
+NONE mut_M3.hic 10000 chr12 931 340175 
+NONE mut_M3.hic 10000 chr15 965 372770 
+NONE mut_M3.hic 10000 chr16 808 272213 
+NONE mut_M3.hic 10000 chr17 824 324365 
+NONE mut_M3.hic 10000 chr1 1673 588108 
+NONE mut_M3.hic 10000 chr18 865 304451 
+NONE mut_M3.hic 10000 chr19 586 241091 
+NONE mut_M3.hic 10000 chr2 1853 713402 
+NONE mut_M3.hic 10000 chr3 1306 413251 
+NONE mut_M3.hic 10000 chr4 1356 548022 
+NONE mut_M3.hic 10000 chr5 1317 532013 
+NONE mut_M3.hic 10000 chr6 1309 481202 
+NONE mut_M3.hic 10000 chr7 1257 530856 
+NONE mut_M3.hic 10000 chr10 1215 430641 
+VC mut_M3.hic 10000 chr8 1091 613528.9 
+Saved 30_loops/tables/P13_10kb with 22122 candidates
+NONE ctrl_M1.hic 5000 chr8 818 126261 
+NONE ctrl_M1.hic 5000 chr14 623 89407 
+NONE ctrl_M1.hic 5000 chr9 980 156064 
+NONE ctrl_M1.hic 5000 chr11 1228 217019 
+NONE ctrl_M1.hic 5000 chr13 741 99419 
+NONE ctrl_M1.hic 5000 chr12 682 99230 
+NONE ctrl_M1.hic 5000 chr15 731 112547 
+NONE ctrl_M1.hic 5000 chr16 544 74981 
+NONE ctrl_M1.hic 5000 chr17 642 97575 
+NONE ctrl_M1.hic 5000 chr1 1165 168308 
+NONE ctrl_M1.hic 5000 chr18 580 83890 
+NONE ctrl_M1.hic 5000 chr19 484 75273 
+NONE ctrl_M1.hic 5000 chr2 1359 209811 
+NONE ctrl_M1.hic 5000 chr3 897 122391 
+NONE ctrl_M1.hic 5000 chr4 1009 160058 
+NONE ctrl_M1.hic 5000 chr5 1022 156314 
+NONE ctrl_M1.hic 5000 chr6 941 143242 
+NONE ctrl_M1.hic 5000 chr7 1015 159715 
+NONE ctrl_M1.hic 5000 chr10 889 130506 
+VC ctrl_M1.hic 5000 chr8 818 201316.6 
+NONE ctrl_M2.hic 5000 chr8 818 137141 
+NONE ctrl_M2.hic 5000 chr14 623 94450 
+NONE ctrl_M2.hic 5000 chr9 980 169965 
+NONE ctrl_M2.hic 5000 chr11 1228 242132 
+NONE ctrl_M2.hic 5000 chr13 741 102713 
+NONE ctrl_M2.hic 5000 chr12 682 104272 
+NONE ctrl_M2.hic 5000 chr15 731 122606 
+NONE ctrl_M2.hic 5000 chr16 544 77579 
+NONE ctrl_M2.hic 5000 chr17 642 106036 
+NONE ctrl_M2.hic 5000 chr1 1165 174554 
+NONE ctrl_M2.hic 5000 chr18 580 88052 
+NONE ctrl_M2.hic 5000 chr19 484 81639 
+NONE ctrl_M2.hic 5000 chr2 1359 225252 
+NONE ctrl_M2.hic 5000 chr3 897 124684 
+NONE ctrl_M2.hic 5000 chr4 1009 175068 
+NONE ctrl_M2.hic 5000 chr5 1022 170005 
+NONE ctrl_M2.hic 5000 chr6 941 149974 
+NONE ctrl_M2.hic 5000 chr7 1015 176038 
+NONE ctrl_M2.hic 5000 chr10 889 136800 
+VC ctrl_M2.hic 5000 chr8 818 157493.3 
+NONE ctrl_M3.hic 5000 chr8 818 136085 
+NONE ctrl_M3.hic 5000 chr14 623 93649 
+NONE ctrl_M3.hic 5000 chr9 980 167748 
+NONE ctrl_M3.hic 5000 chr11 1228 241431 
+NONE ctrl_M3.hic 5000 chr13 741 101008 
+NONE ctrl_M3.hic 5000 chr12 682 103482 
+NONE ctrl_M3.hic 5000 chr15 731 121848 
+NONE ctrl_M3.hic 5000 chr16 544 76816 
+NONE ctrl_M3.hic 5000 chr17 642 106379 
+NONE ctrl_M3.hic 5000 chr1 1165 174398 
+NONE ctrl_M3.hic 5000 chr18 580 87324 
+NONE ctrl_M3.hic 5000 chr19 484 80724 
+NONE ctrl_M3.hic 5000 chr2 1359 222436 
+NONE ctrl_M3.hic 5000 chr3 897 122945 
+NONE ctrl_M3.hic 5000 chr4 1009 174792 
+NONE ctrl_M3.hic 5000 chr5 1022 168385 
+NONE ctrl_M3.hic 5000 chr6 941 148057 
+NONE ctrl_M3.hic 5000 chr7 1015 180153 
+NONE ctrl_M3.hic 5000 chr10 889 135848 
+VC ctrl_M3.hic 5000 chr8 818 158678.1 
+NONE mut_M1.hic 5000 chr8 818 138997 
+NONE mut_M1.hic 5000 chr14 623 99270 
+NONE mut_M1.hic 5000 chr9 980 177445 
+NONE mut_M1.hic 5000 chr11 1228 252054 
+NONE mut_M1.hic 5000 chr13 741 107191 
+NONE mut_M1.hic 5000 chr12 682 109090 
+NONE mut_M1.hic 5000 chr15 731 129263 
+NONE mut_M1.hic 5000 chr16 544 81511 
+NONE mut_M1.hic 5000 chr17 642 110927 
+NONE mut_M1.hic 5000 chr1 1165 186564 
+NONE mut_M1.hic 5000 chr18 580 92115 
+NONE mut_M1.hic 5000 chr19 484 84763 
+NONE mut_M1.hic 5000 chr2 1359 235081 
+NONE mut_M1.hic 5000 chr3 897 131033 
+NONE mut_M1.hic 5000 chr4 1009 182349 
+NONE mut_M1.hic 5000 chr5 1022 179721 
+NONE mut_M1.hic 5000 chr6 941 157650 
+NONE mut_M1.hic 5000 chr7 1015 188567 
+NONE mut_M1.hic 5000 chr10 889 141862 
+VC mut_M1.hic 5000 chr8 818 168537.2 
+NONE mut_M2.hic 5000 chr8 818 156610 
+NONE mut_M2.hic 5000 chr14 623 114656 
+NONE mut_M2.hic 5000 chr9 980 203071 
+NONE mut_M2.hic 5000 chr11 1228 279133 
+NONE mut_M2.hic 5000 chr13 741 127405 
+NONE mut_M2.hic 5000 chr12 682 127054 
+NONE mut_M2.hic 5000 chr15 731 145881 
+NONE mut_M2.hic 5000 chr16 544 94450 
+NONE mut_M2.hic 5000 chr17 642 124534 
+NONE mut_M2.hic 5000 chr1 1165 213932 
+NONE mut_M2.hic 5000 chr18 580 107863 
+NONE mut_M2.hic 5000 chr19 484 96111 
+NONE mut_M2.hic 5000 chr2 1359 265883 
+NONE mut_M2.hic 5000 chr3 897 154624 
+NONE mut_M2.hic 5000 chr4 1009 205518 
+NONE mut_M2.hic 5000 chr5 1022 200865 
+NONE mut_M2.hic 5000 chr6 941 182340 
+NONE mut_M2.hic 5000 chr7 1015 211902 
+NONE mut_M2.hic 5000 chr10 889 161963 
+VC mut_M2.hic 5000 chr8 818 190278.5 
+NONE mut_M3.hic 5000 chr8 818 131951 
+NONE mut_M3.hic 5000 chr14 623 95825 
+NONE mut_M3.hic 5000 chr9 980 169509 
+NONE mut_M3.hic 5000 chr11 1228 238343 
+NONE mut_M3.hic 5000 chr13 741 104308 
+NONE mut_M3.hic 5000 chr12 682 105722 
+NONE mut_M3.hic 5000 chr15 731 122000 
+NONE mut_M3.hic 5000 chr16 544 78877 
+NONE mut_M3.hic 5000 chr17 642 105855 
+NONE mut_M3.hic 5000 chr1 1165 178655 
+NONE mut_M3.hic 5000 chr18 580 89096 
+NONE mut_M3.hic 5000 chr19 484 81564 
+NONE mut_M3.hic 5000 chr2 1359 225614 
+NONE mut_M3.hic 5000 chr3 897 128326 
+NONE mut_M3.hic 5000 chr4 1009 173659 
+NONE mut_M3.hic 5000 chr5 1022 169785 
+NONE mut_M3.hic 5000 chr6 941 152619 
+NONE mut_M3.hic 5000 chr7 1015 179536 
+NONE mut_M3.hic 5000 chr10 889 138585 
+VC mut_M3.hic 5000 chr8 818 176321.6 
+Saved 30_loops/tables/P13_5kb with 16350 candidates
+	Command being timed: "Rscript 30_loops/section_30c_pixels.R"
+	User time (seconds): 1093.58
+	System time (seconds): 146.07
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 21:09.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1538492
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 66286211
+	Voluntary context switches: 20890
+	Involuntary context switches: 6372
+	Swaps: 0
+	File system inputs: 17492776
+	File system outputs: 67904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 09:57:21 UTC 2026

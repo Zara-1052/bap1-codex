@@ -1,0 +1,103 @@
+Tue Dec 29 01:32:41 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 94_claims/section_94q33_methylation_denominators.R
+bd0cbda9211c593064801617009a6f87268e21327a07434d5ff69674d3bfab61  94_claims/section_94q33_methylation_denominators.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+    context eligible   fit   up down rows_auto sig_auto_reBH pool_calls
+1     genes    20109 20087 6270 2096     20109         10568       8366
+2 promoters    19614 19180  532  371     19614          1681        903
+3       tss    13591 10073   37   58     13591           187         95
+4   islands     8724  4825   32  132      8724           423        164
+5    shores    31668 31263 4291 1894     31668          9753       6185
+6   shelves    28246 28243 4573  758     28246          6875       5331
+  lab_percent pool_percent
+1   52.553583    41.603262
+2    8.570409     4.603854
+3    1.375911     0.698992
+4    4.848693     1.879872
+5   30.797651    19.530757
+6   24.339730    18.873469
+  context         model observed  expected observed_over_expected
+1     cgi          info      423  836.9426              0.5054110
+2  shores          info     9753 7926.4598              1.2304358
+3     tss          info      187  684.0460              0.2733734
+4     cgi info+baseline      423  418.5949              1.0105236
+5  shores info+baseline     9753 9790.2172              0.9961985
+6     tss info+baseline      187  442.8621              0.4222534
+# A tibble: 3 × 6
+  context  fits sex_low sex_high null_low null_high
+  <chr>   <int>   <int>    <int>    <int>     <int>
+1 genes       4       1        4        0         0
+2 islands    12      42       46        4        13
+3 tss        12       0       13        0         3
+     analysis entries mapped process_genes background terms calls
+1 lab_default    7117   7117          6898      28928  6485  2749
+2  lab_tested    7117   7117          6898      17213  6349   732
+Ratio of reported ontology term counts 3.755464 
+  mark all_tested significant selected_mean_pp all_mean_pp
+1  5mC      20969       10775         1.717249   0.8395349
+2 5hmC      20969       11484        -1.660414  -0.9784730
+                                                 population tested
+1                      co-significant (05, interval-paired)   8383
+2                                      all tested intervals  20991
+3                                       neither significant   7086
+4                                   exactly one significant   5522
+5 co-significant (05 lab: symbol join, independent q dedup)   8371
+  positive_mc_negative_hmc percentage
+1                     6597   78.69498
+2                    10895   51.90320
+3                     2021   28.52103
+4                     2277   41.23506
+5                     6589   78.71222
+    up down down_marked down_unmarked_or_other percent_outside OR_vs_below
+1 7686 1200         281                    919        76.58333    3.125838
+  OR_vs_up
+1 15.25798
+Saved the denominator comparisons in 94_claims/tables/final 
+	Command being timed: "Rscript 94_claims/section_94q33_methylation_denominators.R"
+	User time (seconds): 0.65
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.73
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 115404
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34845
+	Voluntary context switches: 29
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 80
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 01:32:42 UTC 2026

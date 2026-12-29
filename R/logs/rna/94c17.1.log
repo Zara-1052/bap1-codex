@@ -1,0 +1,126 @@
+Tue Dec 29 00:51:30 UTC 2026
+ Rscript 94_chipseeker/section_94c17_independent_contrasts.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+           
+            Promoter ExonUTR Intron Distal
+  up            2760    1035   6604   6311
+  down          1177     761   2042   1106
+  unchanged     4194    2062   7996   5305
+     loss_at_promoter promoter_among_losses 
+            0.1447546             0.2314196 
+            label                              quantity       est        lo
+1 adult_H2AK119ub logOR down at promoter (vs all other) 0.2384013 0.1469899
+         hi
+1 0.3298127
+                                      label       cls      cat     n     N
+adult_H2AK119ub up.1        adult_H2AK119ub        up Promoter  2760 16710
+adult_H2AK119ub down.1      adult_H2AK119ub      down Promoter  1177  5086
+adult_H2AK119ub unchanged.1 adult_H2AK119ub unchanged Promoter  4194 19557
+adult_H2AK119ub all.1       adult_H2AK119ub       all Promoter  8131 41353
+adult_ATAC up.1                  adult_ATAC        up Promoter  2232  9262
+adult_ATAC down.1                adult_ATAC      down Promoter   415  4159
+adult_ATAC unchanged.1           adult_ATAC unchanged Promoter 17991 62214
+adult_ATAC all.1                 adult_ATAC       all Promoter 20638 75635
+                                 pct
+adult_H2AK119ub up.1        16.51706
+adult_H2AK119ub down.1      23.14196
+adult_H2AK119ub unchanged.1 21.44501
+adult_H2AK119ub all.1       19.66242
+adult_ATAC up.1             24.09847
+adult_ATAC down.1            9.97836
+adult_ATAC unchanged.1      28.91793
+adult_ATAC all.1            27.28631
+                          label     n promoter promoter_down promoter_up other
+adult_H2AK119ub adult_H2AK119ub 41353     8131          1177        2760 33222
+adult_H3K27ac     adult_H3K27ac 25647     9076          1095        1132 16571
+adult_H3K27me3   adult_H3K27me3 18320     2875           576         317 15445
+adult_ATAC           adult_ATAC 75635    20638           415        2232 54997
+P12_H2AK119ub     P12_H2AK119ub 39292     8055            45         560 31237
+P12_H3K27ac         P12_H3K27ac 29263    10394           675         258 18869
+P12_H3K27me3       P12_H3K27me3 25857     4642           311         999 21215
+                other_down promoter_negative percent_negative
+adult_H2AK119ub       3909              3410         41.93826
+adult_H3K27ac         5611              3494         38.49714
+adult_H3K27me3        4234              1983         68.97391
+adult_ATAC            3744              4125         19.98740
+P12_H2AK119ub          224              2590         32.15394
+P12_H3K27ac           4337              6135         59.02444
+P12_H3K27me3          6833              2378         51.22792
+       label                            quantity         est          lo
+1 adult_ATAC         promoter up-unchanged (pts) -4.81946159 -6.51114367
+2 adult_ATAC              promoter up-down (pts) 14.12010667 12.39113445
+3 adult_ATAC logOR up at promoter (vs all other) -0.18945209 -0.27838793
+4 adult_ATAC           distal up-unchanged (pts)  5.94485045  4.54253761
+5 adult_ATAC               mean Fold at Promoter  0.14042243  0.13013413
+6 adult_ATAC                mean Fold at ExonUTR  0.09994145  0.08666521
+7 adult_ATAC                 mean Fold at Intron  0.09166770  0.07691727
+8 adult_ATAC                 mean Fold at Distal  0.12879941  0.11397505
+          hi
+1 -3.1277795
+2 15.8490789
+3 -0.1005162
+4  7.3471633
+5  0.1507107
+6  0.1132177
+7  0.1064181
+8  0.1436238
+                           label                              quantity
+1                adult_H2AK119ub logOR down at promoter (vs all other)
+2                adult_H2AK119ub         promoter down-unchanged (pts)
+3                adult_H2AK119ub           promoter up-unchanged (pts)
+4                adult_H2AK119ub                promoter down-up (pts)
+5                adult_H2AK119ub             distal up-unchanged (pts)
+6                adult_H2AK119ub          exonUTR down-unchanged (pts)
+7                adult_H2AK119ub                 mean Fold at promoter
+8                     adult_ATAC           promoter up-unchanged (pts)
+9                     adult_ATAC                promoter up-down (pts)
+10                    adult_ATAC   logOR up at promoter (vs all other)
+11                    adult_ATAC             distal up-unchanged (pts)
+12                    adult_ATAC                 mean Fold at Promoter
+13                    adult_ATAC                  mean Fold at ExonUTR
+14                    adult_ATAC                   mean Fold at Intron
+15                    adult_ATAC                   mean Fold at Distal
+16                 adult_H3K27ac           distal down-unchanged (pts)
+17                   P12_H3K27ac           distal down-unchanged (pts)
+18                   P12_H3K27ac                promoter up-down (pts)
+adult_H3K27me3.1  adult_H3K27me3         TV down vs unchanged (4 cats)
+adult_H3K27me3.2  adult_H3K27me3           TV up vs unchanged (4 cats)
+adult_H3K27me3.3  adult_H3K27me3           intron down-unchanged (pts)
+adult_H3K27me3.4  adult_H3K27me3         promoter down-unchanged (pts)
+adult_H3K27me3.5  adult_H3K27me3           promoter up-unchanged (pts)
+P12_H3K27me3.1      P12_H3K27me3         TV down vs unchanged (4 cats)
+P12_H3K27me3.2      P12_H3K27me3           TV up vs unchanged (4 cats)
+P12_H3K27me3.3      P12_H3K27me3           intron down-unchanged (pts)
+P12_H3K27me3.4      P12_H3K27me3         promoter down-unchanged (pts)
+P12_H3K27me3.5      P12_H3K27me3           promoter up-unchanged (pts)
+                          est           lo           hi
+1                  0.23840131   0.14698994   0.32981268
+2                  1.69695141   0.18296120   3.21094162
+3                 -4.92795125  -6.73650357  -3.11939893
+4                  6.62490266   4.39282247   8.85698285
+5                 10.64196641   8.17673549  13.10719734
+6                  4.41910315   2.79413784   6.04406846
+7                  0.13366395   0.07462976   0.19269815
+8                 -4.81946159  -6.51114367  -3.12777950
+9                 14.12010667  12.39113445  15.84907889
+10                -0.18945209  -0.27838793  -0.10051624
+11                 5.94485045   4.54253761   7.34716329
+12                 0.14042243   0.13013413   0.15071072
+13                 0.09994145   0.08666521   0.11321769
+14                 0.09166770   0.07691727   0.10641813
+15                 0.12879941   0.11397505   0.14362377
+16                18.86161657  17.17795298  20.54528016
+17                24.58863673  21.89252504  27.28474842
+18                 1.68205819  -1.21500572   4.57912209
+adult_H3K27me3.1   0.09197481   0.05313127   0.13081836
+adult_H3K27me3.2   0.04774332   0.02456463   0.07092202
+adult_H3K27me3.3   9.19748147   5.31312657  13.08183638
+adult_H3K27me3.4  -5.69455665  -7.60174944  -3.78736387
+adult_H3K27me3.5  -3.84492481  -5.68091906  -2.00893056
+P12_H3K27me3.1     0.20648508   0.18537471   0.22759546
+P12_H3K27me3.2     0.09829304   0.07297517   0.12361090
+P12_H3K27me3.3    14.81550247  10.24287129  19.38813365
+P12_H3K27me3.4   -17.11438547 -18.40923474 -15.81953619
+P12_H3K27me3.5     9.82930354   7.29751713  12.36108996
+Saved 28 effects with twenty chromosome omissions in 94_chipseeker/tables 
+Tue Dec 29 00:51:33 UTC 2026

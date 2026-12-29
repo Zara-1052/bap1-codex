@@ -1,0 +1,70 @@
+Sun Dec 27 15:14:00 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript verification/contacts/check_29p12.R
+32da44cfb2ba255526d8cad69590456e883ef1067098e8cf41306c67e281abb4  verification/contacts/check_29p12.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+training 12 models and 300 paired omission sets
+holdout 12 models and 300 paired omission sets
+all 12 models and 300 paired omission sets
+              field      n        worst failed
+             <char>  <int>        <num>  <int>
+1:      model input 978124 3.080869e-15      0
+2: all coefficients  53460 9.714451e-14      0
+3:     omitted fits 106920 8.515411e-14      0
+4: paired omissions  21600 7.355228e-15      0
+                            stage fields      largest failures
+                           <char>  <int>        <num>    <int>
+1:           regressions_training     26 4.191092e-15        0
+2: regressions_training intervals     10 9.547918e-15        0
+3:            regressions_holdout     26 3.419487e-14        0
+4:  regressions_holdout intervals     10 5.861978e-14        0
+5:                regressions_all     26 3.774758e-15        0
+6:      regressions_all intervals     10 7.438494e-15        0
+All checked fields met the specified criteria. See verification/contacts/29p12.tsv
+	Command being timed: "Rscript verification/contacts/check_29p12.R"
+	User time (seconds): 12.85
+	System time (seconds): 0.79
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.52
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 667740
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 349919
+	Voluntary context switches: 2162
+	Involuntary context switches: 59
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3328
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 15:14:14 UTC 2026

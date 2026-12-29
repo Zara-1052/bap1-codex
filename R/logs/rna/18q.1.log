@@ -1,0 +1,39 @@
+Sat Dec 26 13:31:14 UTC 2026
+Rscript 18_local_rna/section_18q_depth_matching.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       public_name condition size_factor unique_factor thinning_fraction
+1  RNAseqLateCtrl1      ctrl   0.8283114     0.8676081         0.8562199
+2   RNAseqLateMut1       mut   0.8170341     0.8496514         0.8743154
+3  RNAseqLateCtrl2      ctrl   1.1852783     1.1890299         0.6247642
+4   RNAseqLateMut2       mut   1.6106948     1.4198425         0.5232012
+5  RNAseqLateCtrl3      ctrl   0.9171034     0.9542113         0.7785103
+6   RNAseqLateMut3       mut   1.4623464     1.4858172         0.4999695
+7  RNAseqLateCtrl4      ctrl   0.7158098     0.7428633         1.0000000
+8   RNAseqLateMut4       mut   0.9707882     0.8576031         0.8662087
+9  RNAseqLateCtrl5      ctrl   0.9736382     0.8725403         0.8513800
+10  RNAseqLateMut5       mut   0.9412260     0.8996695         0.8257069
+11 RNAseqLateCtrl6      ctrl   1.0116231     0.9959994         0.7458471
+12  RNAseqLateMut6       mut   1.1782375     1.1458415         0.6483125
+13 RNAseqLateCtrl7      ctrl   0.9492361     0.9713258         0.7647931
+14  RNAseqLateMut7       mut   0.9538868     1.0223048         0.7266554
+# A tibble: 2 × 8
+  group             n metric      raw draw_mean draw_q025 draw_q975 draws
+  <chr>         <int> <chr>     <dbl>     <dbl>     <dbl>     <dbl> <int>
+1 R_gain_distal   100 ctrl_5in3    38      35.5        34        37    50
+2 R_gain_distal   100 mut_5in3     41      36.6        35        38    50
+# A tibble: 2 × 8
+  group                       n metric   raw draw_mean draw_q025 draw_q975 draws
+  <chr>                   <int> <chr>  <dbl>     <dbl>     <dbl>     <dbl> <int>
+1 gain11_both_distal_out…  1517 ctrl_…   780      751.      744.      759.    50
+2 gain11_both_distal_out…  1517 mut_5…   795      744.      733.      753     50
+# A tibble: 2 × 7
+  condition total_size_factor zero_read_poisson_upper95 pzero_rate_0.1
+  <chr>                 <dbl>                     <dbl>          <dbl>
+1 ctrl                   6.58                     0.455          0.518
+2 mut                    7.93                     0.378          0.452
+# ℹ 3 more variables: pzero_rate_0.25 <dbl>, pzero_rate_0.5 <dbl>,
+#   pzero_rate_1 <dbl>
+Saved 50 thinning trials per population and sampling calculations to 18_local_rna/tables 
+Sat Dec 26 13:31:35 UTC 2026

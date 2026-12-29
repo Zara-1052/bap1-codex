@@ -1,0 +1,86 @@
+Sun Dec 27 09:46:13 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34s4b_rna_matched_effects.R
+090534a1dee1be7d9e9cd9c828f1936d21c1ea5538b419b3b692cf6a4f28a130  34_regional/section_34s4b_rna_matched_effects.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+$stats
+   outcome  mean_high  mean_low  contrast        se       lo        hi
+    <char>      <num>     <num>     <num>     <num>    <num>     <num>
+1:     hmc 0.01021959 -0.479008 0.4892276 0.0238541 0.422998 0.5554572
+              p    df
+          <num> <int>
+1: 3.338161e-05     4
+
+$by_sample
+   outcome                  sample condition  batch    sex     high      low
+    <char>                  <char>    <char> <char> <char>    <num>    <num>
+1:     hmc    evoC-Bap1-ctrl-F_hmc      ctrl      1 female 9.761735 9.812010
+2:     hmc evoC-Bap1-ctrl-F-B2_hmc      ctrl      2 female 9.629483 9.644448
+3:     hmc    evoC-Bap1-ctrl-M_hmc      ctrl      1   male 9.754463 9.730469
+4:     hmc evoC-Bap1-ctrl-M-B2_hmc      ctrl      2   male 9.499198 9.454101
+5:     hmc     evoC-Bap1-mut-F_hmc       mut      1 female 9.583068 9.094597
+6:     hmc  evoC-Bap1-mut-F-B2_hmc       mut      2 female 9.576043 9.070354
+7:     hmc     evoC-Bap1-mut-M_hmc       mut      1   male 9.819220 9.320081
+8:     hmc  evoC-Bap1-mut-M-B2_hmc       mut      2   male 9.707426 9.239964
+
+              mode  contrast        lo        hi
+            <char>     <num>     <num>     <num>
+1:       rna_level 0.9600431 0.9095649 1.0105213
+2:             rna 0.4892276 0.4229980 0.5554572
+3: rna_markchanges 0.3530840 0.2883866 0.4177814
+4:      dna_batch1 0.5241883        NA        NA
+5:      dna_batch2 0.4872897        NA        NA
+Saved RNA-matched regional effects and sample summaries in 34_regional/tables 
+              mode  contrast        lo        hi
+            <char>     <num>     <num>     <num>
+1:       rna_level 0.9600431 0.9095649 1.0105213
+2:             rna 0.4892276 0.4229980 0.5554572
+3: rna_markchanges 0.3530840 0.2883866 0.4177814
+4:      dna_batch1 0.5241883        NA        NA
+5:      dna_batch2 0.4872897        NA        NA
+Saved RNA-matched regional effects and sample summaries in 34_regional/tables/stable_tail 
+	Command being timed: "Rscript 34_regional/section_34s4b_rna_matched_effects.R"
+	User time (seconds): 8.95
+	System time (seconds): 0.91
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 859644
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 466143
+	Voluntary context switches: 1930
+	Involuntary context switches: 36
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 368
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:46:23 UTC 2026

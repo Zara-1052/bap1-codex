@@ -1,0 +1,122 @@
+Sun Dec 27 12:48:10 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=4;  Rscript 39_trans/section_39p3_matched_maps.R
+39ef7147143a8de76e61ad203066df4efb1c13c96d809924f85999bb83796f32  39_trans/section_39p3_matched_maps.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom   start     end      weight  inverse normalized old_bias   kept
+   <char>   <int>   <int>       <num>    <num>      <num>    <num> <lgcl>
+1:   chr1 2800000 2900000         NaN       NA         NA        1  FALSE
+2:   chr1 2900000 3000000         NaN       NA         NA        1  FALSE
+3:   chr1 3000000 3100000 0.003989292 250.6710  0.8877212       -1   TRUE
+4:   chr1 3100000 3200000 0.004230318 236.3888  0.8371425       -1   TRUE
+5:   chr1 3200000 3300000 0.003606729 277.2595  0.9818810       -1   TRUE
+6:   chr1 3300000 3400000 0.003582396 279.1428  0.9885505       -1   TRUE
+   anchor
+   <lgcl>
+1:  FALSE
+2:  FALSE
+3:  FALSE
+4:  FALSE
+5:  FALSE
+6:  FALSE
+adult_mut block 20 of 71 
+P13_ctrl block 20 of 104 
+adult_ctrl block 20 of 75 
+P13_mut block 20 of 103 
+P13_ctrl block 40 of 104 
+adult_mut block 40 of 71 
+P13_mut block 40 of 103 
+adult_ctrl block 40 of 75 
+P13_ctrl block 60 of 104 
+adult_mut block 60 of 71 
+          id thin_frac raw_pairs raw_trans raw_count     pairs inter_pairs
+      <char>     <num>     <int>     <int>     <int>     <int>       <int>
+1: adult_mut         1 131550769 115987609 209416504 129269160   114248918
+   inter_sum  intra_sum
+       <int>      <int>
+1: 206296838 1098546976
+Saved adult_mut with 50595 observed candidate pairs in 39_trans/tables/prepared 
+P13_mut block 60 of 103 
+adult_ctrl block 60 of 75 
+P13_ctrl block 80 of 104 
+           id thin_frac raw_pairs raw_trans raw_count     pairs inter_pairs
+       <char>     <num>     <int>     <int>     <int>     <int>       <int>
+1: adult_ctrl 0.9197488 138455359 122820041 227688806 130398639   115304436
+   inter_sum  intra_sum
+       <int>      <int>
+1: 206490074 1087977760
+Saved adult_ctrl with 54175 observed candidate pairs in 39_trans/tables/prepared 
+P13_mut block 80 of 103 
+P13_ctrl block 100 of 104 
+         id thin_frac raw_pairs raw_trans raw_count     pairs inter_pairs
+     <char>     <num>     <int>     <int>     <int>     <int>       <int>
+1: P13_ctrl         1 188812395 173017819 397638809 185481192   170237424
+   inter_sum  intra_sum
+       <int>      <int>
+1: 392611788 1239066120
+Saved P13_ctrl with 76983 observed candidate pairs in 39_trans/tables/prepared 
+P13_mut block 100 of 103 
+        id thin_frac raw_pairs raw_trans raw_count     pairs inter_pairs
+    <char>     <num>     <int>     <int>     <int>     <int>       <int>
+1: P13_mut 0.9877193 188092233 172306148 402582817 183993907   168753244
+   inter_sum  intra_sum
+       <int>      <int>
+1: 392911323 1312940956
+Saved P13_mut with 75816 observed candidate pairs in 39_trans/tables/prepared 
+           id thin_frac raw_pairs raw_trans raw_count     pairs inter_pairs
+       <char>     <num>     <int>     <int>     <int>     <int>       <int>
+1: adult_ctrl 0.9197488 138455359 122820041 227688806 130398639   115304436
+2:  adult_mut 1.0000000 131550769 115987609 209416504 129269160   114248918
+3:   P13_ctrl 1.0000000 188812395 173017819 397638809 185481192   170237424
+4:    P13_mut 0.9877193 188092233 172306148 402582817 183993907   168753244
+   inter_sum  intra_sum
+       <int>      <int>
+1: 206490074 1087977760
+2: 206296838 1098546976
+3: 392611788 1239066120
+4: 392911323 1312940956
+	Command being timed: "Rscript 39_trans/section_39p3_matched_maps.R"
+	User time (seconds): 479.76
+	System time (seconds): 9.52
+	Percent of CPU this job got: 316%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:34.68
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 798612
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 3481556
+	Voluntary context switches: 7996
+	Involuntary context switches: 1221
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 10816
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 12:50:45 UTC 2026

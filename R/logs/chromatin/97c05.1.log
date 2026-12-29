@@ -1,0 +1,36 @@
+Tue Dec 29 02:37:58 UTC 2026
+Rscript 97_chromatin_discussion/section_97c05_chromhmm.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   id  rows upstream bin_bp
+1 S12 28110     5000     10
+2  S3 11901     5000     10
+3  S3 11901     5000     10
+Error in `left_join()`:
+! Each row in `x` must match at most 1 row in `y`.
+ℹ Row 2 of `x` matches multiple rows in `y`.
+Backtrace:
+     ▆
+  1. ├─dplyr::left_join(support, geometry, by = "id", relationship = "one-to-one")
+  2. ├─dplyr:::left_join.data.frame(support, geometry, by = "id", relationship = "one-to-one")
+  3. │ └─dplyr:::join_mutate(...)
+  4. │   └─dplyr:::join_rows(...)
+  5. │     └─dplyr:::dplyr_locate_matches(...)
+  6. │       ├─base::withCallingHandlers(...)
+  7. │       └─vctrs::vec_locate_matches(...)
+  8. ├─vctrs:::stop_matches_relationship_one_to_one(...)
+  9. │ └─vctrs:::stop_matches_relationship(...)
+ 10. │   └─vctrs:::stop_matches(...)
+ 11. │     └─vctrs:::stop_vctrs(...)
+ 12. │       └─rlang::abort(message, class = c(class, "vctrs_error"), ..., call = call)
+ 13. │         └─rlang:::signal_abort(cnd, .file)
+ 14. │           └─base::signalCondition(cnd)
+ 15. └─dplyr (local) `<fn>`(`<vc______>`)
+ 16.   └─dplyr:::rethrow_error_join_relationship_one_to_one(cnd, error_call)
+ 17.     └─dplyr:::stop_join_matches_multiple(...)
+ 18.       └─dplyr:::stop_join(...)
+ 19.         └─dplyr:::stop_dplyr(...)
+ 20.           └─rlang::abort(...)
+Execution halted
+Tue Dec 29 02:38:00 UTC 2026
+status=1

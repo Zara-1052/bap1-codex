@@ -1,0 +1,119 @@
+Sun Dec 27 13:19:21 UTC 2026
+Rscript 59_masking/section_59j_matched_ub.R
+3bb6db79a3b82cb4f9bbc0298d2c9e1657021604b0bbe9947f9ddcb36e2064ce  59_masking/section_59j_matched_ub.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+       Ac
+KR      FALSE  TRUE
+  FALSE 73538  7037
+  TRUE   3138   121
+       passes
+KR      FALSE TRUE
+  FALSE  4295 2742
+  TRUE   2444  694
+      site chrom    start  case lab_count  lab_logc lab_logFC total_adult
+145     17  chr1  6825000 FALSE       345 0.4012086 0.8798107   16.023190
+517    107  chr1 14757500  TRUE       454 0.7603825 0.9184301   13.885509
+590    127  chr1 16294000  TRUE       309 0.4175611 0.6766576   -8.823191
+688    142  chr1 18639500 FALSE       743 1.2102140 1.2233326   35.463268
+983.1  199  chr1 23062000 FALSE       371 0.4695341 0.9585432   -4.274761
+987    202  chr1 23146000 FALSE       316 0.3781580 0.8139415    5.671379
+ [1] "pred_p12"       "pred_adult"     "pred_p12h"      "pred_adulth"   
+ [5] "pred_p122"      "pred_adult2"    "pred_p12h2"     "pred_adulth2"  
+ [9] "t_pair"         "h_pair"         "p12_joint"      "adult_joint"   
+[13] "log_n"          "log_nref"       "gc"             "visible"       
+[17] "log_tss"        "log_cgi"        "exon_bp"        "coding_body_bp"
+[21] "repeats_bp"     "lab_logc"       "lab_logFC"      "lab_logc2"     
+[25] "lab_logFC2"     "lab_product"   
+  early adult test_sex direction  scenario eligible_KR eligible_Ac n_control
+1     1     1        F      gain read_only         694        2742      1559
+  n_case strata ess_control ess_case max_weight initial_mass overlap_mass
+1    579    175     503.801 341.4553 0.00693432          435     140.0899
+  stratum_error max_standardized     gradient variables updates    status
+1  4.205511e-15     9.567669e-06 1.623552e-12        26       6 supported
+       retained
+KR      FALSE TRUE
+  FALSE  1183 1559
+  TRUE    115  579
+         arm    n n_T_lower5 n_T_higher5    lab_logFC   lab_p50 total_adult
+1         Ac 1559        111         966 7.501763e-01 0.7064364    7.568687
+2         KR  579        356          57 7.501765e-01 0.6939532   -7.611467
+3 difference   NA         NA          NA 1.404054e-07        NA  -15.180154
+  early adult test_sex direction  scenario site  case cell weight
+1     1     1        F      gain read_only   17 FALSE  192      0
+2     1     1        F      gain read_only  107  TRUE  138      0
+3     1     1        F      gain read_only  142 FALSE   72      0
+4     1     1        F      gain read_only  202 FALSE  243      0
+5     1     1        F      gain read_only  209 FALSE  114      0
+6     1     1        F      gain read_only  250 FALSE  365      0
+ub_6 1 1 F 10175 candidates, 7 fits
+ub_6 1 1 M 10175 candidates, 7 fits
+ub_6 1 2 F 10020 candidates, 7 fits
+ub_6 1 2 M 10020 candidates, 7 fits
+ub_6 2 1 F 10299 candidates, 7 fits
+ub_6 2 1 M 10299 candidates, 7 fits
+ub_6 2 2 F 10156 candidates, 7 fits
+ub_6 2 2 M 10156 candidates, 7 fits
+      scenario    status n
+1        extra supported 8
+2         high supported 8
+3     original supported 8
+4     positive supported 8
+5    read_only supported 8
+6 select_older supported 8
+7 select_young supported 8
+      scenario     value        lo        hi
+1     original -14.89693 -16.20932 -13.58454
+2        extra -14.90500 -16.19824 -13.61175
+3     positive -14.90500 -16.19824 -13.61175
+4         high -15.55085 -17.09162 -14.01008
+5    read_only -14.81771 -16.05611 -13.57931
+6 select_young -14.53801 -15.84270 -13.23332
+7 select_older -15.32119 -16.39674 -14.24565
+78985 positive-weight window assignments saved under 59_masking/tables/rematch_ub_6_ 
+ub_3 1 1 F 10175 candidates, 5 fits
+ub_3 1 1 M 10175 candidates, 5 fits
+ub_3 1 2 F 10020 candidates, 5 fits
+ub_3 1 2 M 10020 candidates, 5 fits
+ub_3 2 1 F 10299 candidates, 5 fits
+ub_3 2 1 M 10299 candidates, 5 fits
+ub_3 2 2 F 10156 candidates, 5 fits
+ub_3 2 2 M 10156 candidates, 5 fits
+   scenario    status n
+1     extra supported 8
+2      high supported 8
+3  original supported 8
+4  positive supported 8
+5 read_only supported 8
+   scenario     value        lo        hi
+1  original -14.89693 -16.20932 -13.58454
+2     extra -14.88528 -16.28722 -13.48333
+3  positive -14.87690 -16.27339 -13.48041
+4      high -15.52364 -17.11385 -13.93343
+5 read_only -14.96120 -16.33757 -13.58484
+38910 positive-weight window assignments saved under 59_masking/tables/rematch_ub_3_ 
+	Command being timed: "Rscript 59_masking/section_59j_matched_ub.R"
+	User time (seconds): 26.34
+	System time (seconds): 1.43
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:27.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1464292
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 656644
+	Voluntary context switches: 1948
+	Involuntary context switches: 69
+	Swaps: 0
+	File system inputs: 856
+	File system outputs: 24592
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 13:19:49 UTC 2026

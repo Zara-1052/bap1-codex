@@ -1,0 +1,88 @@
+Sat Dec 26 10:02:36 UTC 2026
+Rscript 05_support/section_05a_patch_coverage.R
+b9638f679041daf95825285e0e0fdd506e27ab378ab426abbd40945acba2410a  05_support/section_05a_patch_coverage.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+fix 68 placements of 54 sequences
+  chrom     start       end                alt category matched mismatch blocks
+1  chr1  22159854  22877939  chr1_KV575234_fix      fix  684735        3      6
+2  chr1 178144750 178344759  chr1_KV575232_fix      fix  200008        0      2
+3  chr1 191793212 192106925  chr1_KV575233_fix      fix  263244       35     15
+4 chr10   7346540   7776389 chr10_KZ289071_fix      fix  354152       15     10
+5 chr10  58205865  58311233 chr10_KQ030491_fix      fix  105368        0      1
+6 chr10  67228313  67653670 chr10_KZ289072_fix      fix  417232       58     49
+  chrom    start      end               alt
+1  chr1 22159854 22424867 chr1_KV575234_fix
+2  chr1 22424967 22428026 chr1_KV575234_fix
+3  chr1 22428026 22428031 chr1_KV575234_fix
+4  chr1 22428032 22433265 chr1_KV575234_fix
+5  chr1 22466510 22466612 chr1_KV575234_fix
+6  chr1 22466613 22877939 chr1_KV575234_fix
+alternate 9 placements of 9 sequences
+strain 571 placements of 78 sequences
+chr2 17 stretches without depth 3
+chr1 5 stretches without depth 3
+chr3 7 stretches without depth 3
+chr4 24 stretches without depth 3
+chr5 12 stretches without depth 3
+chr6 4 stretches without depth 3
+chr7 39 stretches without depth 3
+chr8 1 stretches without depth 3
+chr9 3 stretches without depth 3
+chr10 6 stretches without depth 3
+chr11 6 stretches without depth 3
+chr12 8 stretches without depth 3
+chr13 2 stretches without depth 3
+chr14 13 stretches without depth 3
+chr15 10 stretches without depth 3
+chr16 3 stretches without depth 3
+chr17 5 stretches without depth 3
+chr18 4 stretches without depth 3
+chr19 5 stretches without depth 3
+# A tibble: 11 × 5
+   category            nref all_pools    seen3 pilot_measured
+   <chr>              <int>     <dbl>    <dbl>          <dbl>
+ 1 all             20383623  18698757 19312930       15384831
+ 2 alternate          10393      4067     4672           7743
+ 3 duplication       700923    439554   468776         382954
+ 4 fix               176886      2282     2423         129268
+ 5 fix_block         176280      2042     2148         128994
+ 6 long_fix_block    169093       127      184         123691
+ 7 neither         19052132  17821011 18387943       14526596
+ 8 no_patch        19697763  18232263 18826786       14876712
+ 9 other           20206737  18696475 19310507       15255563
+10 strain            523827    464869   484189         389096
+11 unplaced_or_alt   527607    466318   485862         391890
+# A tibble: 4 × 7
+  overlap_gap touch_fix     n dyads   fix  dups w_pilot
+  <lgl>       <lgl>     <int> <int> <dbl> <dbl>   <dbl>
+1 FALSE       FALSE        85 41095     0 39555    2720
+2 FALSE       TRUE         42 74724 74313  8094   54894
+3 TRUE        FALSE         9 15194     0 15182     879
+4 TRUE        TRUE         38 98723 98687  7967   71661
+Saved 196258 feature intervals and 809 library-level rows in 05_support/tables 
+	Command being timed: "Rscript 05_support/section_05a_patch_coverage.R"
+	User time (seconds): 196.94
+	System time (seconds): 28.73
+	Percent of CPU this job got: 184%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:02.58
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2409272
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 11940718
+	Voluntary context switches: 2818
+	Involuntary context switches: 1048
+	Swaps: 0
+	File system inputs: 2088576
+	File system outputs: 371784
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sat Dec 26 10:04:39 UTC 2026

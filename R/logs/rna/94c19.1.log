@@ -1,0 +1,45 @@
+Tue Dec 29 00:52:37 UTC 2026
+OMP_NUM_THREADS=3 OPENBLAS_NUM_THREADS=3 Rscript 94_chipseeker/section_94c19_workbook_width.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     intercept up down       lw      lw2
+[1,]         1  1    0 4.186391 17.52587
+[2,]         1  1    0 3.703291 13.71437
+[3,]         1  1    0 3.494155 12.20912
+[4,]         1  1    0 3.288696 10.81552
+[5,]         1  1    0 3.980140 15.84151
+[6,]         1  1    0 3.904499 15.24511
+                  up      down
+unadjusted 0.7247404 1.1029565
+adjusted   0.7214940 0.9578101
+           promoter
+            FALSE  TRUE
+  down       3909  1177
+  unchanged 15363  4194
+  up        13950  2760
+           label                                     quantity       est
+ adult_H2AK119ub                   OR cls[T.up] | prom1 ~ cls 0.7247404
+ adult_H2AK119ub                 OR cls[T.down] | prom1 ~ cls 1.1029565
+ adult_H2AK119ub   OR cls[T.up] | prom1 ~ cls + lw + I(lw**2) 0.7214940
+ adult_H2AK119ub OR cls[T.down] | prom1 ~ cls + lw + I(lw**2) 0.9578101
+      adult_ATAC                   OR cls[T.up] | prom1 ~ cls 0.7804261
+      adult_ATAC                 OR cls[T.down] | prom1 ~ cls 0.2724615
+      adult_ATAC   OR cls[T.up] | prom1 ~ cls + lw + I(lw**2) 0.7704848
+      adult_ATAC OR cls[T.down] | prom1 ~ cls + lw + I(lw**2) 0.2532614
+        lo        hi
+ 0.6472190 0.8115471
+ 1.0122187 1.2018283
+ 0.6419501 0.8108941
+ 0.8799553 1.0425531
+ 0.7148262 0.8520461
+ 0.2433765 0.3050224
+ 0.7032729 0.8441201
+ 0.2238487 0.2865388
+                                    label       cls     N    est median_bp
+adult_H2AK119ub unchanged adult_H2AK119ub unchanged 19557 2301.0    2301.0
+adult_H2AK119ub up        adult_H2AK119ub        up 16710 2298.0    2298.0
+adult_H2AK119ub down      adult_H2AK119ub      down  5086 2634.5    2634.5
+adult_ATAC unchanged           adult_ATAC unchanged 62214  255.0     255.0
+adult_ATAC up                  adult_ATAC        up  9262  274.0     274.0
+adult_ATAC down                adult_ATAC      down  4159  277.0     277.0
+Saved 4 workbook promoter models and two median conventions in 94_chipseeker/tables 
+Tue Dec 29 00:52:42 UTC 2026

@@ -1,0 +1,46 @@
+Sat Dec 26 09:42:19 UTC 2026
+Rscript 14_perturbations/section_14b_crosswalk.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+                  tx    name        panel_type     panel direction     effect
+1 ENSMUST00000155219 Slc4a10 supplement_table3      brd4      loss -0.7808169
+2 ENSMUST00000102735 Slc4a10 contact_long_gene brd4_loss      loss         NA
+3 ENSMUST00000112480 Slc4a10 contact_long_gene brd4_loss      loss         NA
+4 ENSMUST00000155219 Slc4a10 contact_long_gene brd4_loss      loss -0.7808169
+  source_row
+1        401
+2          5
+3          7
+4        110
+14_perturbations/tables/published_transcript_mapping.tsv.gz   3166 rows
+14_perturbations/tables/m11_repeated_ids.tsv   0 rows
+14_perturbations/tables/published_transcript_crosswalk.tsv.gz   3166 rows
+14_perturbations/tables/published_transcript_discrepancies.tsv   28 rows
+                  tx          name original_gene_symbol      m11_name
+1 ENSMUST00000193117         Ralyl              Gm38112         Ralyl
+2 ENSMUST00000209346 A930011G23Rik        RP23-253I14.4 A930011G23Rik
+            verified_reason m11_tx_in_verified_gene
+1         incongruent_locus               0.3316669
+2 M11_parent_gene_stable_ID               0.8439186
+         panel                 tx    name       verified_gid
+354       etv1 ENSMUST00000212526 Gm26953 ENSMUSG00000097986
+2236      brd4 ENSMUST00000193117   Ralyl ENSMUSG00000039717
+2608 brd4_loss ENSMUST00000193117   Ralyl ENSMUSG00000039717
+     m10_gene_in_m11_transcript
+354                   0.9964664
+2236                  0.9986647
+2608                  0.9986647
+14_perturbations/tables/published_transcript_crosswalk_parent_id.tsv.gz   3166 rows
+14_perturbations/tables/published_gene_sets.tsv   1550 rows
+14_perturbations/tables/published_gene_sets_verified.tsv   1549 rows
+14_perturbations/tables/published_gene_sets_strict.tsv   1545 rows
+14_perturbations/tables/published_gene_sets_parent_id.tsv   1551 rows
+# A tibble: 6 × 6
+  panel      rows original verified changed strict
+  <chr>     <int>    <int>    <int>   <int>  <int>
+1 brd4        656      654      655       3    652
+2 brd4_loss   165      165      164       2    163
+3 etv1       1662     1648     1656       8   1648
+4 etv1_gain   334      334      334       0    329
+5 etv1_loss   105      105      105       0    105
+6 top1_2b     244      241      241       0    241
+Sat Dec 26 09:42:42 UTC 2026

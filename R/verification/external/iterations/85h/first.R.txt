@@ -1,0 +1,42 @@
+# Rscript verification/external/check_53j2_85h.R
+# Two extensions of the recorded comparisons. The strict endpoint
+# decision is exact. Reconstructing a mean after a one-row exchange
+# allows 1e-12 point for summation of more than 1,000 responses.
+source("shared/precision.R")
+genes <- "53_sequence/tables"
+windows <- "85_window_prediction/tables"
+effects <- read.delim(file.path(genes,"gene_end_estimates.tsv.gz"))
+membership <- read.delim(file.path(genes,"gene_end_windows.tsv.gz"))
+reported <- read.delim(file.path(genes,"gene_end_summary.tsv.gz"))
+classify <- function(lo,hi) ifelse(hi<0,-1L,ifelse(lo>0,1L,0L))
+direction <- sign(effects$value_old)!=sign(effects$value_new)
+genomic <- with(effects,classify(lo_old,hi_old)!=classify(lo_new,hi_new))
+pairs <- with(effects,classify(pool_lo_old,pool_hi_old)!=classify(pool_lo_new,pool_hi_new))
+stopifnot(identical(direction,effects$sign_change),identical(genomic,effects$interval_change),
+          identical(pairs,effects$pool_change),sum(reported$estimates)==nrow(effects),
+          sum(reported$intervals)==sum(genomic),sum(reported$pairs)==sum(pairs),
+          sum(reported$signs)==sum(direction))
+print(data.frame(members_changed=nrow(membership),estimates=nrow(effects),direction=sum(direction),
+    chromosomes=sum(genomic),pools=sum(pairs),largest=max(abs(effects$value_old-effects$value_new))))
+
+# In every observed boundary tie, there are exactly two candidates
+# for one slot. Swap the chosen and excluded site and recompute the
+# mean and count differences without sorting the tied sites.
+bounds <- read.delim(file.path(windows,"tied_bounds.tsv"))
+ties <- read.delim(file.path(windows,"tied_windows.tsv"))
+key <- c("screen","test_sex","outcome","population","model","side")
+a <- merge(bounds,ties[ties$chosen,],by=key)
+b <- merge(bounds,ties[!ties$chosen,],by=key)
+stopifnot(nrow(a)==nrow(bounds),nrow(b)==nrow(a),identical(a[key],b[key]),
+    all(a$tied==2),all(a$take==1),all(a$site!=b$site))
+is_event <- function(x) ifelse(x$side=="low",x$response< -5,x$response>5)
+other <- a$original+(b$response-a$response)/a$tail_n
+alternative <- a$original_events-as.integer(is_event(a))+as.integer(is_event(b))
+errors <- c(pmin(a$original,other)-a$min_mean,pmax(a$original,other)-a$max_mean)
+print(data.frame(boundaries=nrow(a),changed=sum(alternative!=a$original_events),
+    largest=max(abs(a$original-other)),max_error=max(abs(errors))))
+stopifnot(all(pmin(a$original_events,alternative)==a$min_events),
+    all(pmax(a$original_events,alternative)==a$max_events),max(abs(errors))<=1e-12)
+write_precise(data.frame(a[key],chosen=a$site,other=b$site,estimate=a$original,
+    alternate=other,events=a$original_events,alternate_events=alternative),
+    "verification/external/85h_exchange.tsv")

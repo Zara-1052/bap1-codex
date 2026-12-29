@@ -1,0 +1,43 @@
+Sat Dec 26 10:49:54 UTC 2026
+Rscript 15_cell_identity/section_15f_rare_markers.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+           gene det_UBC  frac_UBC p12_baseMean adult_baseMean eligible
+1        Wnt10a     187 0.6260388           NA      0.7753845    FALSE
+2         Cbln4      83 0.5141243     3.948510             NA    FALSE
+3 4921511H03Rik      48 0.7164179           NA             NA    FALSE
+4         Lmod2     176 0.5199005           NA      1.0942816    FALSE
+5        Hs3st2    1393 0.6446038    10.321630      3.5233140    FALSE
+6           Sln     711 0.7057235     2.762333      2.3104281    FALSE
+7         Samd3    1111 0.8662123     6.698430      3.7168805    FALSE
+8           Grp     101 0.5111111     4.128837             NA    FALSE
+9        Ms4a15      55 0.8148148           NA             NA    FALSE
+[1] "Vwc2l"   "Lmx1a"   "Hs3st2"  "Sln"     "Samd3"   "Fam19a2"
+adult above_half excluded by the gene count filter Cbln4, 4921511H03Rik, Grp, Ms4a15 
+adult six excluded by the gene count filter  
+p12 above_half excluded by the gene count filter Wnt10a, 4921511H03Rik, Lmod2, Ms4a15 
+p12 six excluded by the gene count filter  
+strong_markers 30 rows
+strong_scores 96 rows
+strong_effects 16 rows
+  stage      panel n  metric       delta        se df          lo        hi
+1 adult        six 6 log_CPM  0.27527927 0.2669720  8 -0.34035926 0.8909178
+2 adult        six 6 log_TPM  0.74672625 0.3135491  8  0.02368064 1.4697719
+3 adult above_half 9 log_CPM  0.25171539 0.3341176  8 -0.51876107 1.0221918
+4 adult above_half 9 log_TPM  0.90285736 0.3681973  8  0.05379278 1.7519219
+5   p12        six 6 log_CPM  0.06756598 0.2428583  6 -0.52668699 0.6618189
+6   p12        six 6 log_TPM  0.01364871 0.2522480  6 -0.60357988 0.6308773
+7   p12 above_half 9 log_CPM -0.05363125 0.2696457  6 -0.71343056 0.6061681
+8   p12 above_half 9 log_TPM -0.24190854 0.2787776  6 -0.92405271 0.4402356
+           p    min_omit    max_omit
+1 0.33264858  0.13656427  0.41896069
+2 0.04443952  0.54040377  0.93180180
+3 0.47281191  0.12302360  0.47860019
+4 0.03980603  0.72444714  1.09634355
+5 0.79018895 -0.05720487  0.13757814
+6 0.95860551 -0.10277970  0.21742770
+7 0.84891332 -0.18170942  0.04776113
+8 0.41888090 -0.36110975 -0.12918802
+unfiltered_effects 8 rows
+unfiltered_scores 96 rows
+unfiltered_gene_totals 30 rows
+Sat Dec 26 10:50:00 UTC 2026

@@ -1,0 +1,107 @@
+Sun Dec 27 12:06:55 UTC 2026
+Rscript 75_shared_regions/section_75f_modified_pool.R
+d8f01a696bccb704e2f44d94b3f1bdc6a04e4b0181418243e3e3eedace6c392c  75_shared_regions/section_75f_modified_pool.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+          h0           h1           s0           s1           f0           f1 
+   16.275710    19.804044    38.816968    53.448245    41.929369    37.052749 
+    change_s     change_h change_share    from_pool   from_share 
+   14.631277     3.528334    -4.876621     5.778046    -2.249712 
+   control  support     group window    source    n       term    estimate
+1     both matched6 long_both   gene       raw  764   change_h  0.45370608
+2     both matched6 long_both   gene       raw  764  from_pool  1.71476260
+3     both matched6 long_both   gene       raw  764 from_share -1.26105652
+4     both matched6 long_both   gene published  764   change_h  2.54169142
+5     both matched6 long_both   gene published  764  from_pool  2.74017308
+6     both matched6 long_both   gene published  764 from_share -0.19848166
+7     both matched6 long_both   gene       lab  764   change_h -1.16836985
+8     both matched6 long_both   gene       lab  764  from_pool -0.07684760
+9     both matched6 long_both   gene       lab  764 from_share -1.09152225
+10    both matched6   pc_late   core       raw 4744   change_h  3.52833416
+11    both matched6   pc_late   core       raw 4744  from_pool  5.77804630
+12    both matched6   pc_late   core       raw 4744 from_share -2.24971214
+13    both matched6   pc_late   core published 4744   change_h  8.55681158
+14    both matched6   pc_late   core published 4744  from_pool  8.69865078
+15    both matched6   pc_late   core published 4744 from_share -0.14183920
+16    both matched6   pc_late   core       lab 4744   change_h -0.74865733
+17    both matched6   pc_late   core       lab 4744  from_pool  0.13418379
+18    both matched6   pc_late   core       lab 4744 from_share -0.88284113
+19    both matched6   pc_late  flank       raw 4744   change_h  1.40851874
+20    both matched6   pc_late  flank       raw 4744  from_pool  2.89818078
+21    both matched6   pc_late  flank       raw 4744 from_share -1.48966205
+22    both matched6   pc_late  flank published 4744   change_h  4.18010520
+23    both matched6   pc_late  flank published 4744  from_pool  4.23740259
+24    both matched6   pc_late  flank published 4744 from_share -0.05729739
+25    both matched6   pc_late  flank       lab 4744   change_h -0.75108676
+26    both matched6   pc_late  flank       lab 4744  from_pool  0.01222890
+27    both matched6   pc_late  flank       lab 4744 from_share -0.76331567
+            lo          hi
+1   0.02607572  0.83706751
+2   1.57788852  1.85428162
+3  -1.60430330 -0.93038534
+4   2.28249494  2.83819099
+5   2.59216198  2.89724489
+6  -0.45010368  0.08450382
+7  -1.26849663 -1.06050636
+8  -0.10668976 -0.04510262
+9  -1.19718787 -0.98574596
+10  1.40208498  5.49774517
+11  5.22465387  6.26239215
+12 -3.95348822 -0.62753427
+13  7.51040937  9.43814356
+14  8.36881929  9.08256232
+15 -1.11626026  0.65590883
+16 -1.00500300 -0.53924012
+17  0.06294681  0.21758557
+18 -1.12068777 -0.69808634
+19  0.04161549  2.85709955
+20  2.61410064  3.16667869
+21 -2.66308781 -0.20104293
+22  3.03279771  5.31408239
+23  3.87965205  4.58960024
+24 -1.02436319  0.84265379
+25 -0.89359902 -0.59927727
+26 -0.02958863  0.05166169
+27 -0.89063197 -0.63610068
+  control  support id   name  n negative valid  obsWT_s   obsTK_s   obsWT_h
+1     WT1 matched4  3 Mrpl15 18     TRUE FALSE  0.00000  2.777778 -2.777778
+2     WT1 matched4 12 Alkal1 22     TRUE  TRUE 12.12121 15.909091 -3.787879
+3     WT1 matched4 17 Adhfe1 24     TRUE  TRUE 40.27778 43.750000  8.541667
+     obsTK_h       aC_m       aC_h      aK_m      aK_h       tko       bap
+1   2.777778  0.8736111  0.9333333  1.531944 1.0333333        NA        NA
+2   2.272727 13.0000000  0.3681818 12.946591 0.8340909  45.53571  3.298445
+3 -10.416667 48.4854167 11.9968750 48.811458 9.4770833 -45.01642 -3.576438
+# A tibble: 3 × 15
+  control support  group   minimum n_selected     n negative_estimate median_tko
+  <chr>   <chr>    <chr>     <int>      <int> <int>             <int>      <dbl>
+1 both    matched6 long_b…       1        764   764                13      -2.80
+2 both    matched6 long_b…      25        668   668                 7      -2.95
+3 both    matched6 long_b…      50        403   403                 3      -3.80
+# ℹ 7 more variables: median_bap <dbl>, n_tko_loss <int>, n_bap_loss <int>,
+#   n_both_loss <int>, n_tko_gain <int>, n_bap_gain <int>, rho <dbl>
+2244 component estimates and 48 gene summaries in 75_shared_regions/tables 
+	Command being timed: "Rscript 75_shared_regions/section_75f_modified_pool.R"
+	User time (seconds): 11.64
+	System time (seconds): 0.66
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1069616
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 296925
+	Voluntary context switches: 33
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 44152
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 12:07:07 UTC 2026

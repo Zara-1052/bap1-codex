@@ -1,0 +1,127 @@
+Sun Dec 27 11:58:56 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript verification/contacts/check_36_unarchived.R
+24d54de7783702900fce1c6a6cfffd7ddee11e5252701dbc7470beb4a5cbe9b5  verification/contacts/check_36_unarchived.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+              background model    n  partial_r  baseline_Q2  Q2_with_Chd4     gain   chr_lo   chr_hi
+   sequence_age_identity ridge 1479    0.32631      0.28407       0.36125  0.07718  0.05845  0.09764
+   sequence_age_identity  tree 1479    0.32631      0.29445       0.37492  0.08047  0.05525  0.10964
+     normal_and_baseline ridge 1479    0.17788      0.47398       0.48928  0.01530  0.00780  0.02159
+     normal_and_baseline  tree 1479    0.17788      0.47535       0.50156  0.02621  0.00956  0.04291
+  normal_baseline_deltas ridge 1479    0.00444      0.78249       0.78179 -0.00071 -0.00124 -0.00021
+  normal_baseline_deltas  tree 1479    0.00444      0.74869       0.75281  0.00412  0.00112  0.00772
+normal_baseline_earlyDNA ridge 1479    0.14972      0.61067       0.61879  0.00813  0.00375  0.01241
+normal_baseline_earlyDNA  tree 1479    0.14972      0.59440       0.61132  0.01692  0.00968  0.02510
+                                            partial_r                   slope
+                                                 mean     min     max    mean
+background               adjust                                              
+normal_and_baseline      control_trajectory    0.1115  0.1055  0.1174  0.0806
+                         none                  0.1768  0.1724  0.1813  0.1393
+                         young_level           0.1776  0.1736  0.1819  0.1400
+normal_baseline_deltas   control_trajectory   -0.0722 -0.0822 -0.0621 -0.0343
+                         none                  0.0043 -0.0041  0.0129  0.0023
+                         young_level           0.0002 -0.0076  0.0081  0.0001
+normal_baseline_earlyDNA control_trajectory    0.0865  0.0795  0.0933  0.0548
+                         none                  0.1485  0.1438  0.1534  0.1023
+                         young_level           0.1485  0.1438  0.1534  0.1023
+sequence_age_identity    control_trajectory    0.0712  0.0650  0.0774  0.0535
+                         none                  0.3248  0.3169  0.3322  0.2554
+                         young_level           0.3289  0.3213  0.3361  0.2580
+target       background reference method before after    n     q2    gain      lo      hi  positive_chr
+ adult             none        B6  ridge   base   CpG 1690 0.0506  0.0538  0.0346  0.0700            17
+ adult             none        B6  ridge   base range 1690 0.1853  0.1885  0.1549  0.2185            19
+ adult             none        B6  ridge   base  both 1690 0.2201  0.2232  0.1892  0.2526            18
+ adult             none        B6  ridge    CpG range 1690 0.1853  0.1347  0.0966  0.1689            17
+ adult             none        B6  ridge    CpG  both 1690 0.2201  0.1695  0.1371  0.1981            19
+ adult             none        B6  ridge  range  both 1690 0.2201  0.0348  0.0208  0.0470            16
+ adult            state        B6  ridge   base   CpG 1690 0.2245  0.0963  0.0701  0.1213            17
+ adult            state        B6  ridge   base range 1690 0.2408  0.1126  0.0850  0.1439            18
+ adult            state        B6  ridge   base  both 1690 0.2837  0.1555  0.1255  0.1856            18
+ adult            state        B6  ridge    CpG range 1690 0.2408  0.0163 -0.0175  0.0527             9
+ adult            state        B6  ridge    CpG  both 1690 0.2837  0.0592  0.0353  0.0852            15
+ adult            state        B6  ridge  range  both 1690 0.2837  0.0429  0.0271  0.0583            17
+ adult      other_types        B6  ridge   base   CpG 1690 0.2791  0.0351  0.0207  0.0486            17
+ adult      other_types        B6  ridge   base range 1690 0.2784  0.0345  0.0181  0.0510            15
+ adult      other_types        B6  ridge   base  both 1690 0.2978  0.0538  0.0349  0.0714            16
+ adult      other_types        B6  ridge    CpG range 1690 0.2784 -0.0006 -0.0219  0.0197             9
+ adult      other_types        B6  ridge    CpG  both 1690 0.2978  0.0187  0.0045  0.0330            12
+ adult      other_types        B6  ridge  range  both 1690 0.2978  0.0194  0.0086  0.0305            16
+ adult        lab_early        B6  ridge   base   CpG 1690 0.6404  0.0151  0.0067  0.0227            14
+ adult        lab_early        B6  ridge   base range 1690 0.6273  0.0020 -0.0028  0.0063            10
+ adult        lab_early        B6  ridge   base  both 1690 0.6414  0.0161  0.0066  0.0250            15
+ adult        lab_early        B6  ridge    CpG range 1690 0.6273 -0.0131 -0.0199 -0.0056             4
+ adult        lab_early        B6  ridge    CpG  both 1690 0.6414  0.0011 -0.0023  0.0043            10
+ adult        lab_early        B6  ridge  range  both 1690 0.6414  0.0142  0.0070  0.0206            14
+ adult       lab_pooled        B6  ridge   base   CpG 1690 0.4983 -0.0001 -0.0017  0.0012            10
+ adult       lab_pooled        B6  ridge   base range 1690 0.5092  0.0107  0.0052  0.0151            13
+ adult       lab_pooled        B6  ridge   base  both 1690 0.5090  0.0106  0.0047  0.0152            13
+ adult       lab_pooled        B6  ridge    CpG range 1690 0.5092  0.0109  0.0054  0.0154            14
+ adult       lab_pooled        B6  ridge    CpG  both 1690 0.5090  0.0107  0.0052  0.0150            14
+ adult       lab_pooled        B6  ridge  range  both 1690 0.5090 -0.0002 -0.0016  0.0010            11
+ adult lab_plus_changes        B6  ridge   base   CpG 1690 0.7889  0.0001 -0.0004  0.0005            12
+ adult lab_plus_changes        B6  ridge   base range 1690 0.7887 -0.0001 -0.0007  0.0005             9
+ adult lab_plus_changes        B6  ridge   base  both 1690 0.7888  0.0000 -0.0008  0.0007            10
+ adult lab_plus_changes        B6  ridge    CpG range 1690 0.7887 -0.0002 -0.0009  0.0006             7
+ adult lab_plus_changes        B6  ridge    CpG  both 1690 0.7888 -0.0001 -0.0007  0.0005             9
+ adult lab_plus_changes        B6  ridge  range  both 1690 0.7888  0.0001 -0.0004  0.0005            13
+                                   stage fields      largest failures
+                                  <char>  <int>        <num>    <int>
+  1:  control_age__none__B6__ridge__base      1 1.776357e-15        0
+  2:   control_age__none__B6__ridge__CpG      1 2.664535e-15        0
+  3: control_age__none__B6__ridge__range      1 1.154632e-14        0
+  4:  control_age__none__B6__ridge__both      1 1.243450e-14        0
+  5:  control_age__none__F1__ridge__base      1 1.776357e-15        0
+ ---                                                                 
+197:                       all proposals      7 1.776357e-15        0
+198:           replayed chd4_explain.tsv      9 4.996892e-12        0
+199:             replayed chd4_split.tsv      6 4.936551e-12        0
+200:         replayed chd4_rotations.tsv      7 4.996892e-12        0
+201:       replayed reference_models.tsv     12 4.995115e-12        0
+All checked fields met the specified criteria. See verification/contacts/36_unarchived.tsv
+	Command being timed: "Rscript verification/contacts/check_36_unarchived.R"
+	User time (seconds): 63.07
+	System time (seconds): 1.40
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 489172
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 345195
+	Voluntary context switches: 1972
+	Involuntary context switches: 146
+	Swaps: 0
+	File system inputs: 360
+	File system outputs: 5904
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 12:00:00 UTC 2026

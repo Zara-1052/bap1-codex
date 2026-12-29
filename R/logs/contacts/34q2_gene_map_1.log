@@ -1,0 +1,89 @@
+Sun Dec 27 09:31:27 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34q2_rna_features.R
+12832e1fe80c041e0135f4b76c6e8d04c01c9bf1403554635ac2141ef605b6fc  34_regional/section_34q2_rna_features.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom    start      end cov_count  cov_change  te_n  te_den   te_exp
+   <char>    <num>    <num>     <num>       <num> <int>   <num>    <num>
+1:   chr9 34475000 34500000     28756 -0.04159387     1 0.56428 6.699439
+      te_delta    te_mass      te_raw     te_best te_distance  te_nearest
+         <num>      <num>       <num>       <num>       <num>       <num>
+1: -0.01952411 -0.1308006 -0.02000562 -0.01952411    7.382746 -0.01952411
+   te_nearExp te_weighted
+        <num>       <num>
+1:   6.699439 -0.01891614
+      name            ensembl      effect expression      change
+    <char>             <char>       <num>      <num>       <num>
+1: Kirrel3 ENSMUSG00000032036 -0.02000562   810.9503 -0.01952411
+      name            ensembl      tss
+    <char>             <char>    <int>
+1: Kirrel3 ENSMUSG00000032036 34485893
+te 59018 overlaps, 1 equal distances and 45 nearest duplicate starts
+wb 45594 overlaps, 1 equal distances and 3 nearest duplicate starts
+p12 44581 overlaps, 1 equal distances and 3 nearest duplicate starts
+dev 45567 overlaps, 1 equal distances and 3 nearest duplicate starts
+   universe padding_kb genes eligible excluded historical_eligible removed
+     <char>      <int> <int>    <int>    <int>               <num>   <num>
+1:      all          0 51169    27405    60392               40777   13372
+2:      all         25 51169    15235    72562               32748   17513
+3:      all         50 51169     9696    78101               28342   18646
+4:      all        100 51169     4408    83389               22801   18393
+5:   coding          0 20741    40777    47020               40777       0
+6:   coding         25 20741    32748    55049               32748       0
+7:   coding         50 20741    28342    59455               28342       0
+8:   coding        100 20741    22801    64996               22801       0
+24676 fully contained bins in 5657 coding genes
+   annotation count_threshold  bins rho_tmm_vs_fold rho_means_vs_shrunken
+       <char>           <int> <int>           <num>                 <num>
+1:         te               0 20868       0.6823506             0.7046003
+2:         te             100 16662       0.8036956             0.8110746
+3:         te             500 12857       0.8616589             0.8645490
+4:         wb               0 23470       0.7983151             0.7973515
+5:         wb             100 19357       0.8809252             0.8831038
+6:         wb             500 15367       0.9178489             0.9198429
+Saved RNA measurements, overlaps and positional eligibility in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34q2_rna_features.R"
+	User time (seconds): 9.71
+	System time (seconds): 0.69
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.29
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 640988
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 355060
+	Voluntary context switches: 1944
+	Involuntary context switches: 45
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 66288
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 09:31:37 UTC 2026

@@ -1,0 +1,76 @@
+Tue Dec 29 04:27:07 UTC 2026
+Rscript 63_chromatin_identity/section_63w3_retention_complement.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            policy                  group            library label core flank_B
+1       historical      ATAC|adult|counts          ATAC_mut1   mut   28     222
+2       historical H2AK119ub|adult|counts H2AK119ubLateCtrl3  ctrl   11     132
+3 recorded_control      ATAC|adult|counts          ATAC_mut1   mut   28     222
+  excluded_from_reference printed included
+1                    TRUE    TRUE    FALSE
+2                    TRUE    TRUE    FALSE
+3                    TRUE    TRUE    FALSE
+       policy             group    library label core flank_B
+1  historical ATAC|adult|counts ATAC_ctrl1  ctrl   38     213
+2  historical ATAC|adult|counts ATAC_ctrl2  ctrl   42     158
+3  historical ATAC|adult|counts ATAC_ctrl3  ctrl   43     193
+4  historical ATAC|adult|counts ATAC_ctrl4  ctrl   21      83
+5  historical ATAC|adult|counts ATAC_ctrl5  ctrl   17      57
+6  historical ATAC|adult|counts ATAC_ctrl6  ctrl    8      75
+7  historical ATAC|adult|counts  ATAC_mut2   mut    8      99
+8  historical ATAC|adult|counts  ATAC_mut3   mut    2      75
+9  historical ATAC|adult|counts  ATAC_mut4   mut    3      83
+10 historical ATAC|adult|counts  ATAC_mut5   mut    3      67
+11 historical ATAC|adult|counts  ATAC_mut6   mut    1      92
+   excluded_from_reference printed included
+1                    FALSE    TRUE     TRUE
+2                    FALSE    TRUE     TRUE
+3                    FALSE    TRUE     TRUE
+4                    FALSE    TRUE     TRUE
+5                    FALSE    TRUE     TRUE
+6                    FALSE    TRUE     TRUE
+7                    FALSE    TRUE     TRUE
+8                    FALSE    TRUE     TRUE
+9                    FALSE    TRUE     TRUE
+10                   FALSE    TRUE     TRUE
+11                   FALSE    TRUE     TRUE
+ATAC retention 0.1883677 and relative loss 0.8116323 
+                    group n_ctrl n_mut retention relative_loss   loss_lo
+1   H3K36me3|adult|bigwig      6     6 0.1947609     0.8052391 0.7433618
+2  GST-MeCP2|adult|counts      8     8 0.1797048     0.8202952 0.7285940
+3    GST-MeCP2|P13|counts      5     5 0.2213218     0.7786782 0.6473169
+4    GST-MeCP2|P12|counts      2     2 0.1462174     0.8537826 0.7392329
+5  H2AK119ub|adult|counts      5     6 0.1879523     0.8120477 0.6676821
+6    H2AK119ub|P12|counts      4     4 0.1541889     0.8458111 0.6324327
+7   H3K27me1|adult|counts      4     4 0.2190460     0.7809540 0.7097551
+8     H2AZub|adult|counts      6     6 0.1051693     0.8948307 0.7952949
+9       H2AZub|P12|counts      4     5 0.2358395     0.7641605 0.5965304
+10    H2AZac|adult|counts      6     6 0.3048643     0.6951357 0.5132801
+11      H2AZac|P12|counts      4     5 0.2441921     0.7558079 0.5676091
+12   H3K27ac|adult|counts      5     5 0.2893617     0.7106383 0.4327223
+13     H3K27ac|P12|counts      4     4 0.1439571     0.8560429 0.6608085
+14      ATAC|adult|counts      6     5 0.1883677     0.8116323 0.6836199
+     loss_hi
+1  0.8534255
+2  0.8844678
+3  0.8652969
+4  0.9235773
+5  0.9001746
+6  0.9466290
+7  0.8360311
+8  0.9515159
+9  0.8670334
+10 0.8142550
+11 0.8674534
+12 0.8591870
+13 0.9498000
+14 0.8942170
+# A tibble: 2 × 8
+  policy   groups lowest_retention highest_retention min_retention max_retention
+  <chr>     <int> <chr>            <chr>                     <dbl>         <dbl>
+1 histori…     14 H2AZub|adult|co… H2AZac|adult|cou…         0.105         0.305
+2 recorde…     14 H2AZub|adult|co… H2AZac|adult|cou…         0.105         0.305
+# ℹ 2 more variables: min_loss <dbl>, max_loss <dbl>
+Saved retained and missing signal separately in 63_chromatin_identity/corrected 
+Tue Dec 29 04:27:08 UTC 2026

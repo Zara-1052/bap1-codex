@@ -1,0 +1,101 @@
+Sun Dec 27 16:52:56 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts PATH=/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 66_noncg/section_66a1e_control_precision.R
+fa619e84ea07fa8e21d3b51d88307c9499d4af4151748ef7906bf05a2be83053  66_noncg/section_66a1e_control_precision.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    sample_id  spike printed_pct coverage observed integer_from_sheet
+       <char> <char>       <num>    <int>    <int>              <num>
+ 1:   ctrl_M1  pUC19        1.64    49243       NA                808
+ 2:   ctrl_M2  pUC19        1.33    42845       NA                570
+ 3:   ctrl_F1  pUC19        1.65    54598       NA                901
+ 4:   ctrl_F2  pUC19        1.99    32639       NA                650
+ 5:    mut_M1  pUC19        1.43    45836       NA                655
+ 6:    mut_M2  pUC19        1.65    87056       NA               1436
+ 7:    mut_F1  pUC19        1.40    80032       NA               1120
+ 8:    mut_F2  pUC19        2.16    36718       NA                793
+ 9:   ctrl_M1 lambda        1.33   505326     6703               6703
+10:   ctrl_M2 lambda        0.99   238001     2363               2363
+11:   ctrl_F1 lambda        1.02   475552     4847               4847
+12:   ctrl_F2 lambda        1.12   264298     2955               2955
+13:    mut_M1 lambda        0.87   279482     2423               2423
+14:    mut_M2 lambda        1.62   585680     9507               9507
+15:    mut_F1 lambda        1.18   820515     9642               9642
+16:    mut_F2 lambda        1.81   309014     5607               5607
+    nearest_from_display n_possible
+                   <num>      <num>
+ 1:                  808          5
+ 2:                  570          4
+ 3:                  901          5
+ 4:                  650          4
+ 5:                  655          4
+ 6:                 1436          8
+ 7:                 1120          8
+ 8:                  793          3
+ 9:                 6721         51
+10:                 2356         24
+11:                 4851         48
+12:                 2960         27
+13:                 2431         28
+14:                 9488         59
+15:                 9682         82
+16:                 5593         31
+   sample_id sites coverage weighted_pct rounded_count_pct sheet_pct
+      <char> <int>    <num>        <num>             <num>     <num>
+1:   ctrl_M1   346    17347     98.57049          98.57036     98.57
+2:   ctrl_M2   346    14353     98.69049          98.69017     98.69
+3:   ctrl_F1   346    18672     98.14134          98.14160     98.14
+4:   ctrl_F2   346    11028     98.73973          98.73957     98.74
+5:    mut_M1   346    16205     90.18203          90.18204     90.18
+6:    mut_M2   346    32504     79.59048          79.59020     79.59
+7:    mut_F1   346    28843     86.35704          86.35718     86.36
+8:    mut_F2   346    13727     84.89082          84.89109     84.89
+   available  spike     N
+      <lgcl> <char> <int>
+1:     FALSE  pUC19     8
+2:     FALSE lambda     8
+Saved the precision of external control rates and eligible recounts in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66a1e_control_precision.R"
+	User time (seconds): 0.31
+	System time (seconds): 0.05
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.37
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78472
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 8
+	Minor (reclaiming a frame) page faults: 24654
+	Voluntary context switches: 42
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 288
+	File system outputs: 32
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 16:52:56 UTC 2026

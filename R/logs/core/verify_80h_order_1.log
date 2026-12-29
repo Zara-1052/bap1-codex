@@ -1,0 +1,58 @@
+Sun Dec 27 11:28:49 UTC 2026
+Rscript verification/external/check_80h_order.R
+be4e131f35cca9634aed02d86441b055d39180b5ef3fecfe0ccd0ec446cfe758  verification/external/check_80h_order.R
+      mode        cohort     outcome              comparison chrom   native
+20499  raw without_genes adult_share  added_PC_after_P12_DNA chr17 161.1244
+20537  raw without_genes adult_share added_K27_after_P12_DNA chr17 163.0500
+47688 rank without_genes adult_share   added_U_after_P12_DNA chr17 153.2247
+47802 rank without_genes adult_share added_K36_after_P12_DNA chr17 168.4217
+        source   difference
+20499 161.1244 3.873168e-09
+20537 163.0500 4.178617e-09
+47688 153.2247 4.529085e-09
+47802 168.4217 4.095767e-09
+[1] 7.655543e-13
+                                 term  R_center old_center         R_SS
+cov_log_sq                 cov_log_sq 11.035206  11.035206 4.273733e-26
+cov_mean                     cov_mean -2.361199  -2.361199 2.671083e-27
+cov_mean_sq               cov_mean_sq  5.575263   5.575263 1.068433e-26
+cov_log                       cov_log -3.321928  -3.321928 2.671083e-27
+adult_z_meanrank     adult_z_meanrank 40.506634  40.506634 6.472541e+06
+adult_me3_meanrank adult_me3_meanrank 43.002709  43.002709 9.565235e+06
+                         old_SS
+cov_log_sq         3.087772e-20
+cov_mean           8.236381e-21
+cov_mean_sq        6.872205e-21
+cov_log            5.485040e-21
+adult_z_meanrank   6.472541e+06
+adult_me3_meanrank 9.565235e+06
+                         step   chr    start prediction   observed      sse
+1                      native chr17 16350000  -1.430526 0.04314196 153.2247
+2              source centers chr17 16350000  -1.430526 0.04314196 153.2247
+3        source crossproducts chr17 16350000  -1.430526 0.04314196 153.2247
+4 source solve and projection chr17 16350000  -1.430526 0.04314196 153.2247
+	Command being timed: "Rscript verification/external/check_80h_order.R"
+	User time (seconds): 4.99
+	System time (seconds): 0.78
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 821368
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 350033
+	Voluntary context switches: 1929
+	Involuntary context switches: 29
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 28416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 11:28:55 UTC 2026

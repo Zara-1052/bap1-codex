@@ -1,0 +1,92 @@
+Mon Dec 28 23:32:51 UTC 2026
+ Rscript 65_gst_genes/section_65gg18_predictor_models.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+Area under the curve: 0.7617
+intercept    wt_hmc 
+0.5061562 1.0699717 
+Before TSV export, 1027 distinct predictors. After, 735 with audit AUC 0.7617389 
+$`23`
+                          model     n n_positive       AUC
+baseline_hmc       baseline_hmc 18402      10909 0.7617389
+baseline_K119ub baseline_K119ub 18402      10909 0.5728339
+both                       both 18402      10909 0.7900283
+                              standardized_coefficients
+baseline_hmc                             wt_hmc=1.06997
+baseline_K119ub                gb_ctrl_signal=-0.335413
+both            wt_hmc=1.16794,gb_ctrl_signal=-0.596989
+
+$`24`
+                                                                    model     n
+baseline_K119ub_and_ATAC_and_density baseline_K119ub_and_ATAC_and_density 11937
+baseline_hmc_and_ATAC                               baseline_hmc_and_ATAC 11937
+baseline_K119ub_only                                 baseline_K119ub_only 11937
+full                                                                 full 11937
+                                     n_positive       AUC
+baseline_K119ub_and_ATAC_and_density       6192 0.6964466
+baseline_hmc_and_ATAC                      6192 0.7930601
+baseline_K119ub_only                       6192 0.6581118
+full                                       6192 0.8607973
+                                                                                                                                                                  standardized_coefficients
+baseline_K119ub_and_ATAC_and_density                                                                                             k119ub=-0.931687,atac_count=0.440346,cpg_density=0.0330099
+baseline_hmc_and_ATAC                                                                                                                              baseline_hmc=1.3187,atac_count=-0.196208
+baseline_K119ub_only                                                                                                                                                       k119ub=-0.754093
+full                                 k119ub=-1.04902,atac_count=-0.104614,cpg_density=0.0819866,baseline_mc=0.106819,baseline_hmc=1.25053,log_gene_length=-0.242061,log_expression=0.749133
+
+                                     section
+baseline_hmc                              23
+baseline_K119ub                           23
+both                                      23
+baseline_K119ub_and_ATAC_and_density      24
+baseline_hmc_and_ATAC                     24
+baseline_K119ub_only                      24
+full                                      24
+                                                                    model     n
+baseline_hmc                                                 baseline_hmc 18402
+baseline_K119ub                                           baseline_K119ub 18402
+both                                                                 both 18402
+baseline_K119ub_and_ATAC_and_density baseline_K119ub_and_ATAC_and_density 11937
+baseline_hmc_and_ATAC                               baseline_hmc_and_ATAC 11937
+baseline_K119ub_only                                 baseline_K119ub_only 11937
+full                                                                 full 11937
+                                     raw_combinations printed_combinations
+baseline_hmc                                     1027                  735
+baseline_K119ub                                 18297                18297
+both                                            18402                18402
+baseline_K119ub_and_ATAC_and_density            11937                11937
+baseline_hmc_and_ATAC                            4878                 4410
+baseline_K119ub_only                            11881                11881
+full                                            11937                11937
+                                     raw_scores printed_scores      aic
+baseline_hmc                                876            736 21378.64
+baseline_K119ub                           18297          18297 24471.56
+both                                      18402          18402 20667.46
+baseline_K119ub_and_ATAC_and_density      11937          11937 15217.84
+baseline_hmc_and_ATAC                      4749           4411 13406.24
+baseline_K119ub_only                      11881          11881 15601.55
+full                                      11937          11937 11372.98
+                                           auc auc_ci_lower auc_ci_upper
+baseline_hmc                         0.7617346    0.7545389    0.7689304
+baseline_K119ub                      0.5728339    0.5641967    0.5814710
+both                                 0.7900283    0.7832969    0.7967597
+baseline_K119ub_and_ATAC_and_density 0.6964466    0.6870788    0.7058144
+baseline_hmc_and_ATAC                0.7930584    0.7850380    0.8010787
+baseline_K119ub_only                 0.6581118    0.6483754    0.6678483
+full                                 0.8607973    0.8540770    0.8675175
+                                     mcfadden_r2 raw_logit_auc audit_auc
+baseline_hmc                          0.14064124     0.7617318 0.7617389
+baseline_K119ub                       0.01629155     0.5728339 0.5728339
+both                                  0.16931424     0.7900283 0.7900283
+baseline_K119ub_and_ATAC_and_density  0.07994559     0.6964466 0.6964466
+baseline_hmc_and_ATAC                 0.18940936     0.7930577 0.7930601
+baseline_K119ub_only                  0.05649252     0.6581118 0.6581118
+full                                  0.31300790     0.8607973 0.8607973
+                                       auc_change
+baseline_hmc                         4.318511e-06
+baseline_K119ub                      0.000000e+00
+both                                 0.000000e+00
+baseline_K119ub_and_ATAC_and_density 0.000000e+00
+baseline_hmc_and_ATAC                1.771004e-06
+baseline_K119ub_only                 0.000000e+00
+full                                 0.000000e+00
+Saved all seven input designs, scores and tie diagnostics in 65_gst_genes/tables 
+Mon Dec 28 23:32:54 UTC 2026

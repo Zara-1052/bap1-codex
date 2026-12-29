@@ -1,0 +1,61 @@
+Sat Dec 26 14:35:51 UTC 2026
+Rscript verification/rna/check_19g.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+
+FALSE  TRUE 
+   40   168 
+                                            table          field rows checked
+lab100_rotation_results.4 lab100_rotation_results           left  576     576
+lab100_rotation_results.5 lab100_rotation_results          right  576     576
+lab100_rotation_results.6 lab100_rotation_results         effect  576     576
+lab100_rotation_results.7 lab100_rotation_results baseline_train  576     576
+lab100_rotation_results.8 lab100_rotation_results  baseline_test  576     576
+lab100_rotation_summary.4 lab100_rotation_summary             sd   24      24
+lab100_rotation_summary.5 lab100_rotation_summary            low   24      24
+lab100_rotation_summary.7 lab100_rotation_summary          start   24      24
+lab100_rotation_summary.8 lab100_rotation_summary          check   24      24
+lab100_rotation_weights.8 lab100_rotation_weights     rotation_5 2594    2594
+lab25_rotation_results.4   lab25_rotation_results           left  576     576
+lab25_rotation_results.5   lab25_rotation_results          right  576     576
+                          missing_disagreement outside decision      max_abs
+lab100_rotation_results.4                    0       7        0 2.573301e-08
+lab100_rotation_results.5                    0       4        0 1.332890e-08
+lab100_rotation_results.6                    0       7        0 3.806190e-08
+lab100_rotation_results.7                    0      11        0 8.238277e-08
+lab100_rotation_results.8                    0      12        0 8.247634e-08
+lab100_rotation_summary.4                    0       1        0 1.116918e-09
+lab100_rotation_summary.5                    0       1        0 2.981583e-09
+lab100_rotation_summary.7                    0       3        0 3.393850e-09
+lab100_rotation_summary.8                    0       3        0 3.432038e-09
+lab100_rotation_weights.8                    0       2        0 1.379070e-09
+lab25_rotation_results.4                     0       7        0 1.053596e-08
+lab25_rotation_results.5                     0       3        0 8.586193e-09
+                          largest_key example_key               current
+lab100_rotation_results.4         138         130    -0.108784705929222
+lab100_rotation_results.5         138         138       2.1483988416711
+lab100_rotation_results.6         138         130    -0.206625917445754
+lab100_rotation_results.7         144         122 -3.38802865070768e-09
+lab100_rotation_results.8         144         122  -0.00923562351039963
+lab100_rotation_summary.4          18          18    0.0868595300730818
+lab100_rotation_summary.5          24          24    0.0146080749915827
+lab100_rotation_summary.7          20          16 -1.23456328444381e-08
+lab100_rotation_summary.8          20          16   -0.0121952279010203
+lab100_rotation_weights.8         806         661    0.0511067326598461
+lab25_rotation_results.4          210         202   -0.0817454799528154
+lab25_rotation_results.5          210         210      1.86461713858619
+                                 reference  pass
+lab100_rotation_results.4    -0.1087847036 FALSE
+lab100_rotation_results.5      2.148398855 FALSE
+lab100_rotation_results.6    -0.2066259144 FALSE
+lab100_rotation_results.7 -1.306318859e-08 FALSE
+lab100_rotation_results.8  -0.009235632548 FALSE
+lab100_rotation_summary.4    0.08685953119 FALSE
+lab100_rotation_summary.5    0.01460807201 FALSE
+lab100_rotation_summary.7  -1.49621699e-08 FALSE
+lab100_rotation_summary.8   -0.01219523052 FALSE
+lab100_rotation_weights.8    0.05110673398 FALSE
+lab25_rotation_results.4    -0.08174548234 FALSE
+lab25_rotation_results.5        1.86461713 FALSE
+Error in write_checks(do.call(rbind, checks), "verification/rna/19g.tsv") : 
+  Inspect differences in verification/rna/19g.tsv
+Execution halted

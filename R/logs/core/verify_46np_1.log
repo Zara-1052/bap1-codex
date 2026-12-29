@@ -1,0 +1,61 @@
+Sat Dec 26 12:50:06 UTC 2026
+Rscript verification/external/check_46np.R
+c635566406099cb9c4d50a13e5985be8141e0d046c0f74537313208ef68cc6af  verification/external/check_46np.R
+               table changed failed
+1 activity_contrasts  411085   9384
+2  activity_profiles   12914      0
+3     activity_risks  137713  23460
+4  group_interaction  143018      0
+5      group_summits   96533      0
+6     normal_effects  139968      0
+7    normal_features       1      0
+8     normal_overlap    1392      0
+                                  table   field  rows missing changed failed
+activity_contrasts.6 activity_contrasts   n_chr  9132    4692    4692   4692
+activity_contrasts.7 activity_contrasts centers  9132    4692    4692   4692
+activity_risks.6         activity_risks   n_chr 22830   11730   11730  11730
+activity_risks.7         activity_risks centers 22830   11730   11730  11730
+                     max_abs abs_limit rel_limit
+activity_contrasts.6     Inf         0         0
+activity_contrasts.7     Inf         0         0
+activity_risks.6         Inf         0         0
+activity_risks.7         Inf         0         0
+                                                                                          at
+activity_contrasts.6 ring|all_other|all|control_ac|activity|all_other|no_control_ac|core|hmc
+activity_contrasts.7 ring|all_other|all|control_ac|activity|all_other|no_control_ac|core|hmc
+activity_risks.6     ring|all_other|all|control_ac|activity|all_other|no_control_ac|hmc_down
+activity_risks.7     ring|all_other|all|control_ac|activity|all_other|no_control_ac|hmc_down
+                     actual expected
+activity_contrasts.6     19     <NA>
+activity_contrasts.7  40914     <NA>
+activity_risks.6         19     <NA>
+activity_risks.7      40914     <NA>
+Error in save_comparison(do.call(rbind, ev), "verification/external/46np.tsv") : 
+  See verification/external/46np.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/external/check_46np.R"
+	User time (seconds): 2.73
+	System time (seconds): 0.24
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.97
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 188744
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 80667
+	Voluntary context switches: 39
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 22744
+	File system outputs: 138784
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+exit 1
+Sat Dec 26 12:50:09 UTC 2026

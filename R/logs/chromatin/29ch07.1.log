@@ -1,0 +1,87 @@
+Mon Dec 28 22:32:47 UTC 2026
+Rscript 29_chromhmm/section_29ch07_mark_composition.R
+                                a                                 b shared_bins
+                           <char>                            <char>       <int>
+1: S2_facultative_heterochromatin                       S3_bivalent           0
+2: S2_facultative_heterochromatin               S12_active_enhancer           0
+3: S2_facultative_heterochromatin S14_active_promoter(file_says_12)           0
+4:                    S3_bivalent               S12_active_enhancer           0
+5:                    S3_bivalent S14_active_promoter(file_says_12)           0
+6:            S12_active_enhancer S14_active_promoter(file_says_12)           0
+State 3 coverage 0.1301568 genome 0.01058403 enrichment 12.29747 
+               peakset  chrom    start      end source_row included  first
+                <char> <char>    <int>    <int>      <int>   <lgcl>  <int>
+1: Bap1ad_ctrl_H3K4me3   chr1  9297085  9301018         11     TRUE  46486
+2: Bap1ad_ctrl_H3K4me3   chr1  9544701  9547274         12     TRUE  47724
+3: Bap1ad_ctrl_H3K4me3   chr1 11413156 11415762         18     TRUE  57066
+4: Bap1ad_ctrl_H3K4me3   chr1 12989822 12993341         19     TRUE  64950
+5: Bap1ad_ctrl_H3K4me3   chr1 21960350 21962886         31     TRUE 109802
+6: Bap1ad_ctrl_H3K4me3   chr1 32171941 32174438         46     TRUE 160860
+     last shared_with_state3
+    <int>              <int>
+1:  46506                 18
+2:  47737                  6
+3:  57079                  4
+4:  64967                 15
+5: 109815                 13
+6: 160873                  6
+[1] 88
+                 peakset                             state peaks_hit n_peaks
+                  <char>                            <char>     <int>   <int>
+ 1: Bap1ad_ctrl_H3K27me3    S2_facultative_heterochromatin     13941   15198
+ 2: Bap1ad_ctrl_H3K27me3                       S3_bivalent      3853   15198
+ 3: Bap1ad_ctrl_H3K27me3               S12_active_enhancer        34   15198
+ 4: Bap1ad_ctrl_H3K27me3 S14_active_promoter(file_says_12)        87   15198
+ 5:  Bap1ad_ctrl_H3K4me3    S2_facultative_heterochromatin       362    9605
+ 6:  Bap1ad_ctrl_H3K4me3                       S3_bivalent       645    9605
+ 7:  Bap1ad_ctrl_H3K4me3               S12_active_enhancer       452    9605
+ 8:  Bap1ad_ctrl_H3K4me3 S14_active_promoter(file_says_12)      8817    9605
+ 9:  WT_lateonly_H3K4me1    S2_facultative_heterochromatin       921   53251
+10:  WT_lateonly_H3K4me1                       S3_bivalent      1161   53251
+11:  WT_lateonly_H3K4me1               S12_active_enhancer      5865   53251
+12:  WT_lateonly_H3K4me1 S14_active_promoter(file_says_12)      3638   53251
+13: WT_earlyonly_H3K4me1    S2_facultative_heterochromatin      9241   32834
+14: WT_earlyonly_H3K4me1                       S3_bivalent       974   32834
+15: WT_earlyonly_H3K4me1               S12_active_enhancer       127   32834
+16: WT_earlyonly_H3K4me1 S14_active_promoter(file_says_12)      2352   32834
+        p_state        fold
+          <num>       <num>
+ 1: 0.291876226 16.14207817
+ 2: 0.497037217 27.48841080
+ 3: 0.001542925  0.08533074
+ 4: 0.003386292  0.18727729
+ 5: 0.001839990  0.17384588
+ 6: 0.130156831 12.29747104
+ 7: 0.016761176  1.58362860
+ 8: 0.705188919 66.62762326
+ 9: 0.003978815  0.21359772
+10: 0.064676524  3.47207879
+11: 0.163325860  8.76794580
+12: 0.084716706  4.54791104
+13: 0.058321493  5.69725278
+14: 0.042880909  4.18890820
+15: 0.002650666  0.25893566
+16: 0.065858709  6.43354100
+                      peakset                             state        fold
+                       <char>                            <char>       <num>
+1: WTonly_vs_Bap1ctrl_H3K27ac    S2_facultative_heterochromatin  0.09941344
+2: WTonly_vs_Bap1ctrl_H3K27ac                       S3_bivalent  8.51024050
+3: WTonly_vs_Bap1ctrl_H3K27ac               S12_active_enhancer 30.31822289
+4: WTonly_vs_Bap1ctrl_H3K27ac S14_active_promoter(file_says_12) 27.13528520
+5: Bap1ctrlonly_vs_WT_H3K27ac    S2_facultative_heterochromatin  0.02379756
+6: Bap1ctrlonly_vs_WT_H3K27ac                       S3_bivalent  1.55005265
+7: Bap1ctrlonly_vs_WT_H3K27ac               S12_active_enhancer 17.31657195
+8: Bap1ctrlonly_vs_WT_H3K27ac S14_active_promoter(file_says_12) 19.37459524
+   frac_peaks_hit
+            <num>
+1:    0.017841213
+2:    0.044603033
+3:    0.440677966
+4:    0.423728814
+5:    0.002592593
+6:    0.006666667
+7:    0.290185185
+8:    0.333518519
+Saved every peak assignment and covered bin in 29_chromhmm/tables/peaks 
+Mon Dec 28 22:33:04 UTC 2026
+status=0

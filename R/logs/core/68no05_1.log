@@ -1,0 +1,82 @@
+Tue Dec 29 00:32:53 UTC 2026
+Rscript 68_orientation/section_68no05_matched_rates.R
+2eb9f458f69bea8812e1ac64dc3153185acbf26fba861844d6f566ff2e9130f7  68_orientation/section_68no05_matched_rates.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+   pattern  arm channel minimum_sites maximum_sites preferred  partner
+1     both gain       T         21637         24491  45.94712 41.73781
+2     both gain       M         21637         24491  29.16358 28.61270
+3     both gain       H         21637         24491  16.78355 13.12511
+4     both loss       T          9809         10379  39.77777 42.72062
+5     both loss       M          9809         10379  21.53221 24.53112
+6     both loss       H          9809         10379  18.24556 18.18950
+7  opposed gain       T          9668         11234  45.13723 35.75267
+8  opposed gain       M          9668         11234  29.08453 23.09517
+9  opposed gain       H          9668         11234  16.05270 12.65750
+10 opposed loss       T          4934          5273  39.27715 36.28599
+11 opposed loss       M          4934          5273  21.48024 19.03992
+12 opposed loss       H          4934          5273  17.79692 17.24608
+    difference         lo         hi        CBM2       CBM3
+1   4.20930688  3.8772509  4.5413628  4.10607395  4.3125398
+2   0.55087200  0.2895672  0.8121768  0.47093941  0.6308046
+3   3.65843488  3.4242872  3.8925826  3.63513454  3.6817352
+4  -2.94285116 -3.1455432 -2.7401591 -3.04464266 -2.8410597
+5  -2.99890913 -3.2704772 -2.7273410 -2.95183534 -3.0459829
+6   0.05605796 -0.1968715  0.3089874 -0.09280732  0.2049232
+7   9.38455441  9.1095653  9.6595435  9.16334923  9.6057596
+8   5.98935599  5.7027993  6.2759127  5.74389400  6.2348180
+9   3.39519842  3.1197654  3.6706314  3.41945523  3.3709416
+10  2.99116061  2.5743077  3.4080135  2.96368047  3.0186407
+11  2.44032071  2.1889889  2.6916525  2.60231584  2.2783256
+12  0.55083990  0.1578645  0.9438153  0.36136463  0.7403152
+  pattern  arm         T        lo        hi      CBM2      CBM3         M
+1    both gain  4.209307  3.877251  4.541363  4.106074  4.312540  0.550872
+2    both loss -2.942851 -3.145543 -2.740159 -3.044643 -2.841060 -2.998909
+3 opposed gain  9.384554  9.109565  9.659544  9.163349  9.605760  5.989356
+4 opposed loss  2.991161  2.574308  3.408013  2.963680  3.018641  2.440321
+           H
+1 3.65843488
+2 0.05605796
+3 3.39519842
+4 0.55083990
+   subset  arm  base     n tiles motifs target_weight T_gt_n T_lt_n T_eq_n
+1    both gain 72281 23390 18283    724          8645  13785   8334   1271
+2    both loss 13836 10241  6578    724          8645   3997   5622    622
+3 opposed gain 33650 10387  9101    334          4289   7192   2758    437
+4 opposed loss  6646  5120  4002    334          4289   2922   1919    279
+# A tibble: 6 × 12
+  subset method  arm   target_weight avg_T avg_H other_T other_H T_gap  H_gap
+  <chr>  <chr>   <chr>         <dbl> <dbl> <dbl>   <dbl>   <dbl> <dbl>  <dbl>
+1 both   other10 gain          8681.  43.8  15.0    41.9    16.2  4.21 3.66  
+2 both   other10 loss          8681.  41.2  18.2    41.4    17.1 -2.94 0.0561
+3 both   self5   gain          5540.  39.4  14.5    41.4    13.6  3.90 3.50  
+4 both   self5   loss          5540.  39.2  14.8    39.3    16.3 -2.34 0.798 
+5 both   strict  gain          4130.  40.1  13.2    38.1    14.0  4.59 3.81  
+6 both   strict  loss          4130.  37.4  16.1    37.5    15.0 -1.46 0.823 
+# ℹ 2 more variables: M_gap <dbl>, fail_gap <dbl>
+Saved figure means and diagnostics in 68_orientation/figures and 68_orientation/tables 
+	Command being timed: "Rscript 68_orientation/section_68no05_matched_rates.R"
+	User time (seconds): 0.97
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.03
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 120852
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 37893
+	Voluntary context switches: 31
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6160
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 00:32:54 UTC 2026

@@ -1,0 +1,151 @@
+Mon Dec 28 21:16:51 UTC 2026
+TMPDIR=/data2/bap1-r/work/rna/gst GST_GENOTYPE=ctrl Rscript 65_gst_runs/section_65gc01_age_models.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+, , run = 250724
+
+        age
+genotype adult young
+    ctrl     2     0
+    mut      2     0
+
+, , run = 250917
+
+        age
+genotype adult young
+    ctrl     5     0
+    mut      5     0
+
+, , run = 260226
+
+        age
+genotype adult young
+    ctrl     0     5
+    mut      0     5
+
+, , run = 260404
+
+        age
+genotype adult young
+    ctrl     1     2
+    mut      1     2
+
+DESeq2 1.46.0 
+calls
+    -1      0      1 
+  2822 383418  10930 
+               run   age
+P90ctrl1    250724 adult
+P90ctrl2    250724 adult
+adult_ctrl1 250917 adult
+adult_ctrl2 250917 adult
+adult_ctrl3 250917 adult
+adult_ctrl4 250917 adult
+adult_ctrl5 250917 adult
+adult_ctrl6 260404 adult
+P13_ctrl1   260226 young
+P13_ctrl2   260226 young
+P13_ctrl3   260226 young
+P13_ctrl4   260226 young
+P13_ctrl5   260226 young
+P12_ctrl1   260404 young
+P12_ctrl2   260404 young
+            (Intercept) ageadult
+P90ctrl1              1        1
+P90ctrl2              1        1
+adult_ctrl1           1        1
+adult_ctrl2           1        1
+adult_ctrl3           1        1
+adult_ctrl4           1        1
+adult_ctrl5           1        1
+adult_ctrl6           1        1
+P13_ctrl1             1        0
+P13_ctrl2             1        0
+P13_ctrl3             1        0
+P13_ctrl4             1        0
+P13_ctrl5             1        0
+P12_ctrl1             1        0
+P12_ctrl2             1        0
+attr(,"assign")
+[1] 0 1
+attr(,"contrasts")
+attr(,"contrasts")$age
+[1] "contr.treatment"
+
+ctrl M0 calls 13752 with 0 label differences relative to the lab table
+            (Intercept) run250917 run260226 run260404 ageadult
+P90ctrl1              1         0         0         0        1
+P90ctrl2              1         0         0         0        1
+adult_ctrl1           1         1         0         0        1
+adult_ctrl2           1         1         0         0        1
+adult_ctrl3           1         1         0         0        1
+adult_ctrl4           1         1         0         0        1
+adult_ctrl5           1         1         0         0        1
+adult_ctrl6           1         0         0         1        1
+P13_ctrl1             1         0         1         0        0
+P13_ctrl2             1         0         1         0        0
+P13_ctrl3             1         0         1         0        0
+P13_ctrl4             1         0         1         0        0
+P13_ctrl5             1         0         1         0        0
+P12_ctrl1             1         0         0         1        0
+P12_ctrl2             1         0         0         1        0
+attr(,"assign")
+[1] 0 1 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$run
+[1] "contr.treatment"
+
+attr(,"contrasts")$age
+[1] "contr.treatment"
+
+ctrl M1 calls 3556 with 10644 label differences relative to the lab table
+ctrl A calls 5158 
+ctrl B calls 0 
+ctrl C calls 6958 
+ctrl D calls 6326 
+Independent ctrl M0 calls 13752 
+Independent ctrl B calls 0 
+Independent ctrl C calls 6958 
+Saved nine age and run fits to 65_gst_runs/tables/age_models/ctrl 
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/diffbind/lib/libopenblasp-r0.3.29.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] DESeq2_1.46.0               SummarizedExperiment_1.36.0
+ [3] Biobase_2.66.0              MatrixGenerics_1.18.0      
+ [5] matrixStats_1.5.0           GenomicRanges_1.58.0       
+ [7] GenomeInfoDb_1.42.0         IRanges_2.40.0             
+ [9] S4Vectors_0.44.0            BiocGenerics_0.52.0        
+
+loaded via a namespace (and not attached):
+ [1] Matrix_1.7-3            gtable_0.3.6            jsonlite_2.0.0         
+ [4] dplyr_1.1.4             compiler_4.4.2          crayon_1.5.3           
+ [7] tidyselect_1.2.1        Rcpp_1.0.14             parallel_4.4.2         
+[10] scales_1.3.0            BiocParallel_1.40.0     lattice_0.22-6         
+[13] ggplot2_3.5.1           R6_2.6.1                XVector_0.46.0         
+[16] generics_0.1.3          S4Arrays_1.6.0          tibble_3.2.1           
+[19] DelayedArray_0.32.0     munsell_0.5.1           GenomeInfoDbData_1.2.13
+[22] pillar_1.10.1           rlang_1.1.5             SparseArray_1.6.0      
+[25] cli_3.6.4               magrittr_2.0.3          zlibbioc_1.52.0        
+[28] locfit_1.5-9.12         grid_4.4.2              lifecycle_1.0.4        
+[31] vctrs_0.6.5             data.table_1.17.0       glue_1.8.0             
+[34] codetools_0.2-20        abind_1.4-5             colorspace_2.1-1       
+[37] httr_1.4.7              pkgconfig_2.0.3         tools_4.4.2            
+[40] UCSC.utils_1.2.0       
+Mon Dec 28 21:38:46 UTC 2026

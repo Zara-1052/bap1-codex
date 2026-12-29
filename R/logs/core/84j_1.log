@@ -1,0 +1,58 @@
+Sun Dec 27 15:16:54 UTC 2026
+Rscript 84_spatial_recount/section_84j_residual_intervals.R
+950aa432c80bf85798be5f7cba3596be0b0311375cee3971f6f918414395360b  84_spatial_recount/section_84j_residual_intervals.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 6 × 9
+  contrast     step            zone   omit    F1    F2    M1    M2   CAC
+  <chr>        <chr>           <chr> <int> <dbl> <dbl> <dbl> <dbl> <dbl>
+1 U_vs_neither cal_Ac          mid       0 0.755 0.857 0.842 0.880 1.07 
+2 U_vs_neither cal_Ac_ATAC_K36 mid       0 0.659 0.770 0.806 0.779 0.915
+3 U_vs_neither control         mid       0 1.10  1.19  1.27  1.22  1.32 
+4 both_vs_A    cal_Ac          mid       0 1.56  1.06  1.38  1.18  4.27 
+5 both_vs_A    cal_Ac_ATAC_K36 mid       0 1.06  0.535 0.841 0.821 3.45 
+6 both_vs_A    control         mid       0 1.79  1.25  1.58  1.35  4.48 
+      contrast            step           zone metric   estimate  genome_lo
+1    both_vs_A cal_Ac_ATAC_K36 core_minus_mid  adult -0.9940789 -4.1760066
+2    both_vs_A cal_Ac_ATAC_K36 core_minus_mid    CAC -3.0059371 -3.7718621
+3 U_vs_neither cal_Ac_ATAC_K36 core_minus_mid  adult -0.9678149 -1.5723247
+4 U_vs_neither cal_Ac_ATAC_K36 core_minus_mid    CAC -0.9796244 -1.3856973
+5    both_vs_A cal_Ac_ATAC_K36            mid  adult  0.8135459 -0.2343289
+6    both_vs_A cal_Ac_ATAC_K36            mid    CAC  3.4523167  2.8386235
+7 U_vs_neither cal_Ac_ATAC_K36            mid  adult  0.7534415  0.3123534
+8 U_vs_neither cal_Ac_ATAC_K36            mid    CAC  0.9146360  0.5764293
+   genome_hi    pool_lo     pool_hi         F1         F2         M1         M2
+1  2.1878488 -1.8932005 -0.09495728 -1.7916080 -0.4734948 -0.7767499 -0.9344627
+2 -2.2400121         NA          NA         NA         NA         NA         NA
+3 -0.3633051 -1.5819926 -0.35363723 -0.6919398 -0.5926008 -1.3884555 -1.1982637
+4 -0.5735515         NA          NA         NA         NA         NA         NA
+5  1.8614206  0.4734146  1.15367716  1.0560929  0.5353186  0.8413123  0.8214597
+6  4.0660099         NA          NA         NA         NA         NA         NA
+7  1.1945296  0.6507662  0.85611687  0.6593088  0.7704026  0.8055267  0.7785279
+8  1.2528427         NA          NA         NA         NA         NA         NA
+60 interval rows saved in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84j_residual_intervals.R"
+	User time (seconds): 0.81
+	System time (seconds): 0.06
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.87
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 120456
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35995
+	Voluntary context switches: 28
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 88
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:16:55 UTC 2026

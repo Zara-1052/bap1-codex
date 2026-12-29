@@ -1,0 +1,11 @@
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/external/replay_88_measurements.py", line 57, in <module>
+    run("logs/"+attempt+".py","cg")
+  File "/data2/codex/research/R/verification/external/replay_88_measurements.py", line 50, in run
+    exec(compile(body,str(path),"exec"),dict(__file__=str(model.BASE/"code"/path.name),__name__="__main__"))
+  File "/data2/codex/research/reviews/synthesis_maturation/logs/compare_cg_columns.py", line 185, in <module>
+    summarize(code)
+  File "/data2/codex/research/reviews/synthesis_maturation/logs/compare_cg_columns.py", line 119, in summarize
+    if y[...,0].min()<=0:raise ValueError(f'Bootstrap without arm {sc}, {tag}, {k}')
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: Bootstrap without arm w11F, c12_depth5, ring

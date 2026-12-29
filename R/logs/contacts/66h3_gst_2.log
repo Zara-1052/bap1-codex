@@ -1,0 +1,129 @@
+Sat Dec 26 16:14:08 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66h3_gst_libraries.R
+a3024e98e44d33b230bef5d2489eb35a1afce1a38a0b56a4b3139951e9adeb69  66_noncg/section_66h3_gst_libraries.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      chr   start   ncg  nref cg_coverage
+   <char>   <int> <int> <int>       <num>
+1:   chr1 3130000    35    50         0.7
+base
+ FALSE   TRUE   <NA> 
+ 31617 214668      0 
+                      track        role n_high n_low  log2ratio
+                     <char>      <char>  <int> <int>      <num>
+ 1: adult_gst_ctrl_250724_1     primary  21398 21398 -0.3091724
+ 2: adult_gst_ctrl_250724_2     primary  21398 21398 -0.3206685
+ 3: adult_gst_ctrl_250917_1     primary  21398 21398 -0.2209696
+ 4: adult_gst_ctrl_250917_2     primary  21398 21398 -0.1638439
+ 5: adult_gst_ctrl_250917_3     primary  21398 21398 -0.2733969
+ 6: adult_gst_ctrl_250917_4     primary  21398 21398 -0.2739667
+ 7: adult_gst_ctrl_250917_5     primary  21398 21398 -0.2927795
+ 8: adult_gst_ctrl_260404_1 sensitivity  21398 21398 -0.1146084
+ 9:  adult_gst_mut_250724_1     primary  21398 21398  0.7241370
+10:  adult_gst_mut_250724_2     primary  21398 21398  0.5688214
+11:  adult_gst_mut_250917_1     primary  21398 21398  0.5996692
+12:  adult_gst_mut_250917_2     primary  21398 21398  0.1475559
+13:  adult_gst_mut_250917_3     primary  21398 21398  0.2516755
+14:  adult_gst_mut_250917_4     primary  21398 21398  0.1288572
+15:  adult_gst_mut_250917_5     primary  21398 21398  0.2467167
+16:  adult_gst_mut_260404_1 sensitivity  21398 21398  0.6494950
+     stage selector context diff_log2ratio     ci95_low   ci95_high
+    <char>   <char>  <char>          <num>        <num>       <num>
+ 1:    P12    emseq      CA   0.0678013779 -0.054311772 0.189914528
+ 2:    P13    emseq      CA  -0.0003088238 -0.053254111 0.052636463
+ 3:  adult    emseq      CA   0.7016411641  0.489644871 0.913637458
+ 4:    P12    emseq     CAC   0.0637446644 -0.053312338 0.180801667
+ 5:    P13    emseq     CAC  -0.0011499856 -0.052528456 0.050228485
+ 6:  adult    emseq     CAC   0.6460329186  0.449550846 0.842514991
+ 7:    P12    emseq      CC   0.0032476305 -0.009893974 0.016389235
+ 8:    P13    emseq      CC  -0.0018060953 -0.005953141 0.002340951
+ 9:  adult    emseq      CC   0.0742530058  0.048222687 0.100283325
+10:    P12    emseq     CTC   0.0483572476 -0.042023373 0.138737868
+11:    P13    emseq     CTC   0.0014341842 -0.034790527 0.037658895
+12:  adult    emseq     CTC   0.5627686281  0.395325099 0.730212157
+13:    P12     wgbs      CA   0.0874389870 -0.034196671 0.209074645
+14:    P13     wgbs      CA   0.0021549133 -0.051904808 0.056214634
+15:  adult     wgbs      CA   0.5957235236  0.405306950 0.786140097
+16:    P12     wgbs     CAC   0.0622241556 -0.030891978 0.155340289
+17:    P13     wgbs     CAC   0.0031120981 -0.039629762 0.045853958
+18:  adult     wgbs     CAC   0.5002738426  0.339830919 0.660716766
+19:    P12     wgbs      CC   0.0591254644 -0.017545604 0.135796533
+20:    P13     wgbs      CC   0.0049807707 -0.024851761 0.034813302
+21:  adult     wgbs      CC   0.1235794215  0.056675591 0.190483252
+22:    P12     wgbs     CTC   0.0673761833 -0.025727733 0.160480100
+23:    P13     wgbs     CTC   0.0036576435 -0.035177940 0.042493227
+24:  adult     wgbs     CTC   0.4063203336  0.269060593 0.543580074
+     stage selector context diff_log2ratio     ci95_low   ci95_high
+    two_sided_batch_permutation
+                          <num>
+ 1:                 0.333333333
+ 2:                 0.992063492
+ 3:                 0.001322751
+ 4:                 0.333333333
+ 5:                 0.952380952
+ 6:                 0.001322751
+ 7:                 0.333333333
+ 8:                 0.349206349
+ 9:                 0.001322751
+10:                 0.333333333
+11:                 0.904761905
+12:                 0.001322751
+13:                 0.333333333
+14:                 0.920634921
+15:                 0.001322751
+16:                 0.333333333
+17:                 0.880952381
+18:                 0.001322751
+19:                 0.333333333
+20:                 0.682539683
+21:                 0.002645503
+22:                 0.333333333
+23:                 0.817460317
+24:                 0.001322751
+    two_sided_batch_permutation
+Saved per-library ratios, permutation fractions and model intervals in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66h3_gst_libraries.R"
+	User time (seconds): 22.76
+	System time (seconds): 1.15
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:23.79
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 778972
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 468261
+	Voluntary context switches: 1949
+	Involuntary context switches: 59
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 16:14:32 UTC 2026

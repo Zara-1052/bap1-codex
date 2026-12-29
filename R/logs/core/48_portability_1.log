@@ -1,0 +1,60 @@
++ date -u
+Tue Dec 29 04:57:20 UTC 2026
++ export BAP1_WORKERS=2
++ BAP1_WORKERS=2
++ Q=verification/external/iterations/48d
++ export BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups
++ BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups
++ for version in retained connected
++ folder=tables
++ '[' retained = connected ']'
++ export BAP1_FOUR_REGIONS=48_inside_genes/tables
++ BAP1_FOUR_REGIONS=48_inside_genes/tables
++ export BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/retained
++ BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/retained
++ export BAP1_FOUR_CHECKS=verification/external/iterations/48d/tables
++ BAP1_FOUR_CHECKS=verification/external/iterations/48d/tables
++ bash /data2/bap1-r/work/core/run.sh 48c2_retained_1 48_inside_genes/section_48c2_control_centers.R
++ LAB_2=/data2/bap1-r/work/core/absent
++ bash /data2/bap1-r/work/core/run.sh 48d_retained_portable_1 48_inside_genes/section_48d_four_histone_groups.R
++ bash /data2/bap1-r/work/core/run.sh verify_48d_retained_portable_1 verification/external/check_48d.R
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/tables/four_alternatives.tsv.gz 48_inside_genes/tables/four_alternatives.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/tables/four_disjoint.tsv.gz 48_inside_genes/tables/four_disjoint.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/tables/four_effects.tsv.gz 48_inside_genes/tables/four_effects.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/tables/four_eligibility.tsv.gz 48_inside_genes/tables/four_eligibility.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/tables/four_pools.tsv.gz 48_inside_genes/tables/four_pools.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/tables/four_support.tsv 48_inside_genes/tables/four_support.tsv
++ for version in retained connected
++ folder=tables
++ '[' connected = connected ']'
++ folder=connected_regions
++ export BAP1_FOUR_REGIONS=48_inside_genes/connected_regions
++ BAP1_FOUR_REGIONS=48_inside_genes/connected_regions
++ export BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/connected
++ BAP1_FOUR_GROUPS=29_polycomb/tables/four_groups/connected
++ export BAP1_FOUR_CHECKS=verification/external/iterations/48d/connected_regions
++ BAP1_FOUR_CHECKS=verification/external/iterations/48d/connected_regions
++ bash /data2/bap1-r/work/core/run.sh 48c2_connected_1 48_inside_genes/section_48c2_control_centers.R
++ LAB_2=/data2/bap1-r/work/core/absent
++ bash /data2/bap1-r/work/core/run.sh 48d_connected_portable_1 48_inside_genes/section_48d_four_histone_groups.R
++ bash /data2/bap1-r/work/core/run.sh verify_48d_connected_portable_1 verification/external/check_48d.R
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/connected_regions/four_alternatives.tsv.gz 48_inside_genes/connected_regions/four_alternatives.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/connected_regions/four_disjoint.tsv.gz 48_inside_genes/connected_regions/four_disjoint.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/connected_regions/four_effects.tsv.gz 48_inside_genes/connected_regions/four_effects.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/connected_regions/four_eligibility.tsv.gz 48_inside_genes/connected_regions/four_eligibility.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/connected_regions/four_pools.tsv.gz 48_inside_genes/connected_regions/four_pools.tsv.gz
++ for t in four_{alternatives,disjoint,effects,eligibility,pools}.tsv.gz four_support.tsv
++ cmp verification/external/iterations/48d/connected_regions/four_support.tsv 48_inside_genes/connected_regions/four_support.tsv
++ date -u
+Tue Dec 29 04:57:39 UTC 2026

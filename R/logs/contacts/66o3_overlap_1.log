@@ -1,0 +1,76 @@
+Sat Dec 26 17:56:33 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 66_noncg/section_66o3_overlap_regressions.R
+1eab85e8d3167c14fed69709931a9d5af64d610e561b4cb8ed3d6f0e6e75833a  66_noncg/section_66o3_overlap_regressions.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   direction     N
+      <char> <int>
+1:      loss  3782
+2:     other 55364
+two 8 terms, maximum standardized difference 1.357017e-08 
+two_sq 16 terms, maximum standardized difference 1.52133e-09 
+chemical 60 terms, maximum standardized difference 1.306764e-08 
+plus_baseline 76 terms, maximum standardized difference 1.951295e-08 
+plus_ATAC 84 terms, maximum standardized difference 4.838595e-08 
+           model eff_loss eff_other max_weight_loss max_weight_other
+          <char>    <num>     <num>           <num>            <num>
+1:           all 3782.000 55364.000    0.0002644104     1.806228e-05
+2:           two 3520.016 17078.566    0.0003364058     3.363331e-04
+3:        two_sq 3533.956 16446.254    0.0003397189     3.357464e-04
+4:      chemical 3429.195 13347.611    0.0003630826     3.626100e-04
+5: plus_baseline 3380.409 11882.251    0.0003778131     3.775334e-04
+6:     plus_ATAC 1142.246  1647.407    0.0015540075     1.554007e-03
+   diff_log2ratio    ci95_low   ci95_high
+            <num>       <num>       <num>
+1:    -0.43874117 -0.47811533 -0.39936700
+2:    -0.15586495 -0.19101683 -0.12071308
+3:    -0.14783595 -0.17804997 -0.11762193
+4:    -0.15485985 -0.19494716 -0.11477255
+5:    -0.14386783 -0.17425852 -0.11347714
+6:    -0.02652494 -0.07272286  0.01967299
+Saved every weighting decision and GST comparison in 66_noncg/tables 
+	Command being timed: "Rscript 66_noncg/section_66o3_overlap_regressions.R"
+	User time (seconds): 36.74
+	System time (seconds): 1.50
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:38.12
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1656224
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 663221
+	Voluntary context switches: 1968
+	Involuntary context switches: 56
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 5224
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:57:11 UTC 2026

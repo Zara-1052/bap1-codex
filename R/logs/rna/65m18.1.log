@@ -1,0 +1,19 @@
+Sun Dec 27 17:01:58 UTC 2026
+ Rscript 65_methylation_context/section_65m18_context_figure.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+  mark decile context    n logN_median  lab_pct pool_pct edgeR_pct
+1   mc      8 shelves 1974    3.733157 32.32016 18.74367  22.44174
+  absdelta_median       x angular  paired difference
+1        1.773729 3.73316 18.7437 22.4417      3.698
+Error in `scale_colour_manual()`:
+! `breaks` and `labels` must have the same length.
+Backtrace:
+    ▆
+ 1. └─global line_plot("angular", "Called by limma asin (%)")
+ 2.   └─ggplot2::scale_colour_manual(...)
+ 3.     └─ggplot2:::manual_scale(aesthetics, values, breaks, ..., na.value = na.value)
+ 4.       └─ggplot2::discrete_scale(...)
+ 5.         └─ggplot2:::check_breaks_labels(breaks, labels, call = call)
+ 6.           └─cli::cli_abort(...)
+ 7.             └─rlang::abort(...)
+Execution halted

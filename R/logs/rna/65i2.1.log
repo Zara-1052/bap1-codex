@@ -1,0 +1,66 @@
+Sun Dec 27 12:50:15 UTC 2026
+ Rscript 65_histones/02_crossmark/section_65i2_dropped_peaks.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+                       analysis dropped blacklist_dropped canonical_remaining
+ATAC_inK27ac       ATAC_inK27ac     373               363                   6
+ATAC_inK27me3     ATAC_inK27me3     254               244                  10
+K27ac_inK27ac     K27ac_inK27ac     373               363                   6
+K27ac_inK27me3   K27ac_inK27me3     255               244                  11
+K27me3_inK27ac   K27me3_inK27ac     522               363                 152
+K27me3_inK27me3 K27me3_inK27me3     255               244                  11
+                sign_conflict significant
+ATAC_inK27ac              219           0
+ATAC_inK27me3             344           0
+K27ac_inK27ac              73           0
+K27ac_inK27me3            259           0
+K27me3_inK27ac            799           0
+K27me3_inK27me3            87           0
+                         coordinate                  peak_id in_lab    w
+chr1:36902868-36903531          lab   chr1:36902868-36903531  FALSE  664
+chr1:59224100-59224920          lab   chr1:59224100-59224920  FALSE  821
+chr1:93868703-93870249          lab   chr1:93868703-93870249  FALSE 1547
+chr1:152992205-152993294        lab chr1:152992205-152993294  FALSE 1090
+chr1:153005227-153007510        lab chr1:153005227-153007510  FALSE 2284
+chr1:153048121-153048827        lab chr1:153048121-153048827  FALSE  707
+                         max_me3 max_me3_per_kb    rank_max max_raw_q0
+chr1:36902868-36903531         1      1.5060241 0.004231155          1
+chr1:59224100-59224920         1      1.2180268 0.004231155          1
+chr1:93868703-93870249         1      0.6464124 0.004231155          8
+chr1:152992205-152993294       1      0.9174312 0.004231155          1
+chr1:153005227-153007510       1      0.4378284 0.004231155          1
+chr1:153048121-153048827       1      1.4144272 0.004231155          1
+                         max_norm_q0
+chr1:36902868-36903531      1.571282
+chr1:59224100-59224920      1.640548
+chr1:93868703-93870249      5.067440
+chr1:152992205-152993294    1.640548
+chr1:153005227-153007510    1.174690
+chr1:153048121-153048827    1.174690
+      coordinate       field limit inclusive dropped flag_dropped  kept
+bed.1        bed  max_raw_q0   1.0     FALSE     145            0 17817
+bed.2        bed  max_raw_q0   2.0     FALSE     145          134 17817
+bed.3        bed  max_raw_q0   3.0     FALSE     145          138 17817
+bed.4        bed max_norm_q0   1.0     FALSE     145           21 17817
+bed.5        bed max_norm_q0   1.5     FALSE     145           70 17817
+bed.6        bed     max_me3   2.0      TRUE     145          145 17817
+lab.1        lab  max_raw_q0   1.0     FALSE     145            0 17817
+lab.2        lab  max_raw_q0   2.0     FALSE     145          134 17817
+lab.3        lab  max_raw_q0   3.0     FALSE     145          138 17817
+lab.4        lab max_norm_q0   1.0     FALSE     145           21 17817
+lab.5        lab max_norm_q0   1.5     FALSE     145           70 17817
+lab.6        lab     max_me3   2.0      TRUE     145          145 17817
+      flag_kept
+bed.1         0
+bed.2         3
+bed.3       598
+bed.4         0
+bed.5        53
+bed.6       612
+lab.1         0
+lab.2         3
+lab.3       598
+lab.4         0
+lab.5        53
+lab.6       612
+Saved all filter comparisons in 65_histones/02_crossmark/tables 
+Sun Dec 27 12:50:19 UTC 2026

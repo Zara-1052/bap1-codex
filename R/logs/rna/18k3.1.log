@@ -1,0 +1,81 @@
+Sat Dec 26 13:27:43 UTC 2026
+Rscript 18_local_rna/section_18k3_exact_ties.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+   split direction                             subset                     flag
+1     21      loss                  distal_intergenic ac_loss_minus_no_ac_loss
+2     12      loss              distal_intergenic_2kb ac_loss_minus_no_ac_loss
+3     11      loss               distal_unique_intron       both_minus_neither
+4     11      loss               distal_unique_intron       both_minus_neither
+5     11      loss               distal_unique_intron       both_minus_neither
+6     11      gain                  distal_intergenic    both_minus_ring_alone
+7     12      gain                  distal_intergenic    both_minus_ring_alone
+8     12      gain                  distal_intergenic    both_minus_ring_alone
+9     22      gain                  distal_intergenic    both_minus_ring_alone
+10    12      gain distal_outside_ring_intergenic_2kb    both_minus_ring_alone
+11    22      loss                  distal_intergenic   k4_alone_minus_neither
+12    11      loss              distal_intergenic_2kb ring_alone_minus_neither
+13    11      loss              distal_intergenic_2kb ring_alone_minus_neither
+14    11      loss              distal_intergenic_2kb ring_alone_minus_neither
+             metric normalization pair first_ctrl first_mut second_ctrl
+1  junction_logmean   size_factor    2         11        15          11
+2  junction_logmean   size_factor    2          9         6           6
+3  junction_logmean   size_factor    5          1         1         213
+4  junction_logmean  depth_factor    5          1         1         213
+5  junction_logmean unique_factor    5          1         1         213
+6  junction_logmean   size_factor    7          1         2           5
+7  junction_logmean   size_factor    4          3         3          10
+8  junction_logmean   size_factor    7          1         2           5
+9  junction_logmean   size_factor    5          1         1           3
+10 junction_logmean   size_factor    4          3         3           9
+11 junction_logmean   size_factor    6          4         2          12
+12 junction_logmean   size_factor    1          1         1          14
+13 junction_logmean  depth_factor    1          1         1          14
+14 junction_logmean unique_factor    1          1         1          14
+   second_mut product historical_delta corrected_delta old_positive
+1          15     165     0.000000e+00               0            2
+2           4      36     8.881784e-16               0            2
+3         213     213    -1.776357e-15               0            3
+4         213     213     3.552714e-15               0            4
+5         213     213    -1.776357e-15               0            3
+6          10      10     0.000000e+00               0            2
+7          10      30     0.000000e+00               0            1
+8          10      10     0.000000e+00               0            1
+9           3       3    -1.776357e-15               0            1
+10          9      27     0.000000e+00               0            0
+11          6      24     8.881784e-16               0            4
+12         14      14     8.881784e-16               0            1
+13         14      14    -8.881784e-16               0            0
+14         14      14    -8.881784e-16               0            0
+   native_positive exact_positive effect_difference low_difference
+1                2              2      0.000000e+00   0.000000e+00
+2                1              1     -1.110223e-16   0.000000e+00
+3                4              3      3.330669e-16   6.661338e-16
+4                3              3     -7.216450e-16  -1.332268e-15
+5                3              3      3.330669e-16   5.551115e-16
+6                2              2      0.000000e+00   0.000000e+00
+7                1              1      0.000000e+00   0.000000e+00
+8                1              1      0.000000e+00   0.000000e+00
+9                1              1      3.330669e-16  -4.440892e-16
+10               0              0      0.000000e+00   0.000000e+00
+11               4              3     -2.220446e-16  -6.661338e-16
+12               0              0                NA             NA
+13               0              0                NA             NA
+14               0              0                NA             NA
+   high_difference
+1     0.000000e+00
+2    -1.110223e-16
+3     2.220446e-16
+4     0.000000e+00
+5     2.220446e-16
+6     0.000000e+00
+7     0.000000e+00
+8     0.000000e+00
+9     7.771561e-16
+10    0.000000e+00
+11    4.440892e-16
+12              NA
+13              NA
+14              NA
+4 positive-pair counts corrected in 78624 rows
+Saved historical and corrected counts to 18_local_rna/historical and 18_local_rna/tables 
+Sat Dec 26 13:27:59 UTC 2026

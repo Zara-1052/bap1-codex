@@ -1,0 +1,72 @@
+Tue Dec 29 03:51:22 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript verification/contacts/check_97d1314.R
+b83c6ad6347634025c82f415c7d234130960aadb74499a8c2da54feddf1c2656  verification/contacts/check_97d1314.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                       stage fields      largest failures
+                      <char>  <int>        <num>    <int>
+ 1:     matching diagnostics      9 3.901405e-07        0
+ 2:         selected regions      6 4.976797e-12        0
+ 3:        midpoint calipers      7 1.776357e-15        0
+ 4: DNA coverage eligibility      2 0.000000e+00        0
+ 5:           library values      5 4.929461e-08        0
+ 6:           track identity      3 0.000000e+00        0
+ 7:           pc group means     11 4.333311e-11        0
+ 8:     u10_near group means     11 4.666667e-11        0
+ 9:          hmc group means     11 5.000000e-10        0
+10:           mc group means     11 5.000018e-10        0
+11:      transAB group means     11 5.000000e-11        0
+12:    raw_color group means     11 5.000002e-07        0
+13:    u10_trans group means     11 4.999978e-11        0
+14:   trans_near group means     11 5.000000e-11        0
+15:        share group means     11 3.333440e-10        0
+16:     fraction group means     11 5.000000e-10        0
+17:        total group means     11 5.000018e-10        0
+18: eleven Fieller intervals      6 3.333412e-09        0
+19:  without the TSV handoff      6 6.838832e-09        0
+All checked fields met the specified criteria. See verification/contacts/97d1314.tsv
+	Command being timed: "Rscript verification/contacts/check_97d1314.R"
+	User time (seconds): 0.78
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 110636
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 33409
+	Voluntary context switches: 31
+	Involuntary context switches: 6
+	Swaps: 0
+	File system inputs: 792
+	File system outputs: 10528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 03:51:23 UTC 2026

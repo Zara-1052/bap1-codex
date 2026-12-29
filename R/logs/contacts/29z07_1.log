@@ -1,0 +1,119 @@
+Sun Dec 27 14:34:35 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29z07_promoter_views.R
+27dd8936185988b2d6f16f4b8df9c84a7768168f9779843fe329c32bada188d7  29_contacts/section_29z07_promoter_views.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+         Tag strand top_100bp reads  ties
+      <char> <char>     <int> <int> <int>
+1: CNhs11135      +  91362100    36     2
+       sample  days   gene top_100bp reads        tpm
+       <char> <int> <char>     <int> <int>      <num>
+ 1: CNhs12819     6   Zic4  91368300   177   6.524269
+ 2: CNhs12819     6   Zic1  91365700  4511 166.276710
+ 3: CNhs13012     6   Zic4  91368300   148   5.929858
+ 4: CNhs13012     6   Zic1  91365700  3848 154.176315
+ 5: CNhs13025     6   Zic4  91368300    44   2.518851
+ 6: CNhs13025     6   Zic1  91365700  1003  57.418364
+ 7: CNhs12820     9   Zic4  91368300    81   2.663222
+ 8: CNhs12820     9   Zic1  91365700  2413  79.337711
+ 9: CNhs13013     9   Zic4  91368300   106   6.748614
+10: CNhs13013     9   Zic1  91365700  3726 237.220131
+11: CNhs13026     9   Zic4  91368300    86   4.930723
+12: CNhs13026     9   Zic1  91365700  2676 153.425746
+13: CNhs11135    30   Zic4  91362100    36   2.361553
+14: CNhs11135    30   Zic1  91365700  3255 213.523706
+Key: <age, sample>
+       age  sample P7_90698  P7_91957  preference
+    <char>  <char>    <num>     <num>       <num>
+ 1:    P13 ctrl_M1 14.79544  7.972984  0.89196093
+ 2:    P13 ctrl_M2 13.58436  8.492889  0.67761967
+ 3:    P13 ctrl_M3 11.58203  8.139772  0.50882789
+ 4:    P13  mut_M1 12.39957  8.793527  0.49577625
+ 5:    P13  mut_M2 13.78657 10.428451  0.40273868
+ 6:    P13  mut_M3 13.33415  8.404802  0.66583972
+ 7:  adult ctrl_M1 18.98288 13.454266  0.49663513
+ 8:  adult ctrl_M2 17.19923 12.723004  0.43490500
+ 9:  adult ctrl_M3 19.13908 12.449685  0.62041252
+10:  adult  mut_M1 12.81309 12.939949 -0.01421327
+11:  adult  mut_M2 13.86034 13.355271  0.05355383
+12:  adult  mut_M3 12.74896 13.582373 -0.09135638
+  early_control    early_mutant    early_effect       early_low      early_high 
+     0.69280283      0.52145155     -0.17135128     -0.56484634      0.22214379 
+       early_gt        early_lt        early_se    early_rank_p   adult_control 
+     1.00000000      8.00000000      0.13499455      0.20000000      0.51731755 
+   adult_mutant    adult_effect       adult_low      adult_high        adult_gt 
+    -0.01733861     -0.53465616     -0.73068739     -0.33862493      0.00000000 
+       adult_lt        adult_se    adult_rank_p      difference  difference_low 
+     9.00000000      0.06875355      0.10000000     -0.36330488     -0.74587616 
+difference_high 
+     0.01926640 
+      view           a        b early_effect adult_effect  adult_low
+    <char>      <char>   <char>        <num>        <num>      <num>
+ 1:   both    P7_90698 P7_91957   -0.1713513   -0.5346562 -0.7306874
+ 2:   both    P7_91130 P7_91957   -0.3938461   -0.5424991 -0.9072467
+ 3:   both    P7_90827 P7_91957   -0.6331258   -1.8095022 -3.1504422
+ 4:   both    P7_91548 P7_91957   -0.3158561   -0.4192046 -0.7953066
+ 5:   both Gm29478_TSS P7_91957   -0.7170661   -0.3558353 -0.5764093
+ 6:   both     summits P7_91957   -0.5810779   -0.4167138 -0.6302622
+ 7:   Zic4    P7_90698 P7_91957   -0.2274089   -0.5987674 -0.8736379
+ 8:   Zic4    P7_91130 P7_91957   -0.3721781   -0.6558298 -1.0211032
+ 9:   Zic1    P7_90698 P7_91957   -0.1767477   -0.4582240 -0.7155330
+10:   Zic1    P7_91130 P7_91957   -0.4722718   -0.3998589 -0.8640382
+     adult_high  difference difference_low difference_high
+          <num>       <num>          <num>           <num>
+ 1: -0.33862493 -0.36330488   -0.745876162      0.01926640
+ 2: -0.17775148 -0.14865300   -0.524150486      0.22684450
+ 3: -0.46856233 -1.17637645   -2.427093210      0.07434030
+ 4: -0.04310256 -0.10334846   -0.417905313      0.21120839
+ 5: -0.13526140  0.36123074   -0.001821683      0.72428316
+ 6: -0.20316532  0.16436416   -0.185968860      0.51469718
+ 7: -0.32389678 -0.37135851   -0.805410866      0.06269385
+ 8: -0.29055637 -0.28365168   -0.671120031      0.10381667
+ 9: -0.20091505 -0.28147635   -0.666679270      0.10372657
+10:  0.06432037  0.07241285   -0.393702871      0.53852857
+Saved CAGE peaks, paired contact estimates and preferences in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29z07_promoter_views.R"
+	User time (seconds): 0.99
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.04
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 91476
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 29635
+	Voluntary context switches: 32
+	Involuntary context switches: 4
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 4848
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:34:36 UTC 2026

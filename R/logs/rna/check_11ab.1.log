@@ -1,0 +1,24 @@
+Sat Dec 26 09:51:56 UTC 2026
+Rscript verification/rna/check_11ab.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+
+FALSE  TRUE 
+    4   249 
+                                           table               field rows
+246 adult_workbook_high_expression_missing_genes         gene_symbol  621
+247 adult_workbook_high_expression_missing_genes             gene_id  621
+248 adult_workbook_high_expression_missing_genes gene_id_unversioned  621
+250 adult_workbook_high_expression_missing_genes             biotype  621
+    checked missing_disagreement outside decision max_abs largest_key
+246     621                    0       2        0      NA        <NA>
+247     621                    0       2        0      NA        <NA>
+248     621                    0       2        0      NA        <NA>
+250     621                    0       2        0      NA        <NA>
+    example_key              current            reference  pass
+246         111             Scarna10              Gm28967 FALSE
+247         111 ENSMUSG00000089617.1 ENSMUSG00000099587.1 FALSE
+248         111   ENSMUSG00000089617   ENSMUSG00000099587 FALSE
+250         111               snoRNA       sense_intronic FALSE
+Error in write_checks(checks, "verification/rna/11ab.tsv") : 
+  Inspect differences in verification/rna/11ab.tsv
+Execution halted

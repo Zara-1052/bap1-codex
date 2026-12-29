@@ -1,0 +1,112 @@
+Sun Dec 27 12:17:59 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_contact_reviews/section_39i2_genotype_contrasts.R
+c07520722aeb26f4d1c8a47ee16c37004a966120834f9f0e4bba9e353614e09c  39_contact_reviews/section_39i2_genotype_contrasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   adult_ctrl_M1 adult_ctrl_M2 adult_ctrl_M3 adult_mut_M1 adult_mut_M2
+           <num>         <num>         <num>        <num>        <num>
+1:      1.336633      1.337648      1.407657    0.9111349      1.03418
+   adult_mut_M3 P13_ctrl_M1 P13_ctrl_M2 P13_ctrl_M3 P13_mut_M1 P13_mut_M2
+          <num>       <num>       <num>       <num>      <num>      <num>
+1:    0.8874122    2.297938    2.074248    1.991425   1.681398   1.911142
+   P13_mut_M3
+        <num>
+1:   1.656046
+                [,1] [,2] [,3] [,4]
+adult             -1    1    0    0
+P13                0    0   -1    1
+adult_minus_P13   -1    1    1   -1
+         comparison   band         pct     pct_lo      pct_hi
+             <char> <char>       <num>      <num>       <num>
+ 1:           adult   long -23.7484791 -30.472806 -16.3738086
+ 2:           adult middle -18.1925610 -24.848440 -10.9471967
+ 3:           adult  short  -4.1242646  -6.386374  -1.8074926
+ 4:           adult  trans -25.0710063 -33.077638 -16.1064566
+ 5:             P13   long -20.6424351 -33.024654  -5.9710249
+ 6:             P13 middle -12.1163131 -20.365873  -3.0121547
+ 7:             P13  short  -5.0231901 -10.175680   0.4248559
+ 8:             P13  trans -22.7115361 -39.005420  -2.0649595
+ 9: adult_minus_P13   long  -3.9139860 -18.681280  13.5350148
+10: adult_minus_P13 middle  -6.9139656 -16.391035   3.6373291
+11: adult_minus_P13  short   0.9464684  -3.966064   6.1102971
+12: adult_minus_P13  trans  -3.0528104 -23.213271  22.4008070
+    two_sided_fraction
+                 <num>
+ 1:                0.1
+ 2:                0.1
+ 3:                0.1
+ 4:                0.1
+ 5:                0.1
+ 6:                0.1
+ 7:                0.1
+ 8:                0.1
+ 9:                 NA
+10:                 NA
+11:                 NA
+12:                 NA
+    panel   band comparison  control   mutant        pct     pct_lo      pct_hi
+   <char> <char>     <char>    <num>    <num>      <num>      <num>       <num>
+1:    hub   long      adult 2.399439 1.829608 -23.748479 -30.472806 -16.3738086
+2:    hub middle      adult 2.060116 1.685328 -18.192561 -24.848440 -10.9471967
+3:    hub  short      adult 1.189956 1.140879  -4.124265  -6.386374  -1.8074926
+4:    hub  trans      adult 2.568002 1.924178 -25.071006 -33.077638 -16.1064566
+5:    hub   long        P13 5.233320 4.153035 -20.642435 -33.024654  -5.9710249
+6:    hub middle        P13 2.682917 2.357846 -12.116313 -20.365873  -3.0121547
+7:    hub  short        P13 1.463171 1.389674  -5.023190 -10.175680   0.4248559
+8:    hub  trans        P13 4.350568 3.362487 -22.711536 -39.005420  -2.0649595
+   two_sided_fraction
+                <num>
+1:                0.1
+2:                0.1
+3:                0.1
+4:                0.1
+5:                0.1
+6:                0.1
+7:                0.1
+8:                0.1
+Saved 1692 contact effects and every chromosome omission in 39_contact_reviews/tables 
+	Command being timed: "Rscript 39_contact_reviews/section_39i2_genotype_contrasts.R"
+	User time (seconds): 0.75
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 115604
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 34141
+	Voluntary context switches: 26
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 3824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 12:18:00 UTC 2026

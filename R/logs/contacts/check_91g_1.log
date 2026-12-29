@@ -1,0 +1,85 @@
+Mon Dec 28 22:01:23 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript verification/contacts/check_91g.R
+b689ba6c5ab565d3c2b94627fb6ff2e76b07464f923e5eeeb33cce3a3f4694ce  verification/contacts/check_91g.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+            test displayed_size
+          <char>          <int>
+1: mut3_reads_15              0
+            test displayed_size
+          <char>          <num>
+1: mut3_reads_15       21816622
+            test constant_fraction
+          <char>             <num>
+1: mut3_reads_15            0.9184
+            test constant_fraction
+          <char>             <num>
+1: mut3_reads_15            0.9183
+            test correlation
+          <char>       <num>
+1: mut3_reads_15    0.983418
+            test correlation
+          <char>       <num>
+1: mut3_reads_15           1
+               stage fields  largest failures
+              <char>  <int>    <num>    <int>
+1: summarizeOverlaps      6 21816622       16
+               stage             field     n missing abs_tol rel_tol
+              <char>            <char> <int>   <int>   <num>   <num>
+1: summarizeOverlaps    displayed_size     9       0       0       0
+2: summarizeOverlaps constant_fraction     9       0       0       0
+3: summarizeOverlaps       correlation     9       0       0       0
+        max_abs different failures   row        record
+          <num>     <int>    <int> <int>        <char>
+1: 2.181662e+07         9        9     1 mut3_reads_15
+2: 8.000000e-04         3        3     1 mut3_reads_15
+3: 8.343000e-02         4        4     1 mut3_reads_15
+Error in write_comparisons(list(check_columns(a, b, "summarizeOverlaps",  : 
+  Unresolved comparison in 91g.tsv
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_91g.R"
+	User time (seconds): 0.36
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.42
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 76088
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24167
+	Voluntary context switches: 28
+	Involuntary context switches: 5
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Mon Dec 28 22:01:24 UTC 2026

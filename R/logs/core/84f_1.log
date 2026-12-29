@@ -1,0 +1,74 @@
+Sun Dec 27 15:12:00 UTC 2026
+Rscript 84_spatial_recount/section_84f_four_arm_fit.R
+bd38cec23b2258a78afdfbfceac9f6bd2357a4cd7b6bb3eb7b6d01b43496b35b  84_spatial_recount/section_84f_four_arm_fit.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  split     cal_ub     cal_ac    test_ub    test_ac
+1     0 2024-07-25 2024-08-12 2025-05-14 2025-04-01
+   row group core_early_T core_adult_T core_adult_H  ub_full  ac_full
+8    8  both     18.26531    7.8947368     5.263158 1.762488 4.731199
+11  16     U      0.00000    0.0000000     0.000000 2.207744 4.789564
+14  19     U      0.00000    0.1792115     0.000000 2.243861 3.106797
+25  32  both     15.09058   12.3817835     8.079570 2.087819 2.933914
+27  34     U      0.00000    0.0000000     0.000000 2.170463 4.747437
+30  37  both     17.71709    0.0000000     0.000000 2.642152 4.220088
+             1          2          3          4
+[1,] 0.7071068 -0.7071068  0.0000000  0.0000000
+[2,] 0.4082483  0.4082483 -0.8164966  0.0000000
+[3,] 0.2886751  0.2886751  0.2886751 -0.8660254
+  iteration     loss     gradient fraction
+1         0 25.81437 8.387018e-01        1
+2         1 23.27456 6.298900e-01        1
+3         2 22.86395 5.123246e-02        1
+4         3 22.85306 1.991137e-03        1
+5         4 22.85305 4.770982e-06        1
+6         5 22.85305 3.284650e-11       NA
+# A tibble: 4 × 4
+  group       n effective largest
+  <chr>   <int>     <dbl>   <dbl>
+1 A         265      101.  0.0330
+2 U         625      186.  0.0210
+3 both     2028      317.  0.0163
+4 neither   484      182.  0.0210
+   row   group          w
+1 2169       A 0.03296052
+2 2983       A 0.03211517
+3 4364       A 0.02227618
+4 7337       A 0.02150838
+5 2027 neither 0.02104085
+6 5926       U 0.02099895
+# A tibble: 6 × 2
+  term                 gap
+  <chr>              <dbl>
+1 outer_gc         0.00568
+2 mid_early_T      0.00535
+3 ac_full          0.00505
+4 outer_adult_T_sq 0.00487
+5 k36me2_outer     0.00482
+6 mid_adult_T      0.00471
+3402 peaks and 50 control measurements in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84f_four_arm_fit.R"
+	User time (seconds): 4.68
+	System time (seconds): 0.50
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 367212
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 265525
+	Voluntary context switches: 1929
+	Involuntary context switches: 26
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1920
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:12:05 UTC 2026

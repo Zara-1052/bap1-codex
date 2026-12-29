@@ -1,0 +1,40 @@
+"""Read every original pilot position and keep ordered membership hashes by chromosome."""
+from pathlib import Path
+import sys,os,hashlib,inspect
+import numpy as np
+import pandas as pd
+root=Path('..').resolve()
+work=Path(os.getenv("BAP1_WORK","/data2/codex/work"))
+os.environ.update(RESEARCH=str(root),WORK=str(work),REPOS=os.getenv("BAP1_REPOS","/data2/codex/repos"),
+                   JOBLIB_MULTIPROCESSING="0")
+study=root/'investigations/discordance'
+code=study/'code'
+tab=study/'results'
+sys.path[:0]=[str(code),str(root/'code/core')]
+
+import pilot_ch
+dest=Path("verification/external/iterations/81")
+dest.mkdir(parents=True,exist_ok=True)
+records=[]
+def keep(chrom,context,method,pair,positions):
+    digest=hashlib.sha256(positions.astype("<i4").tobytes()).hexdigest()
+    records.append(dict(chrom=chrom,context=context,method=method,pair="".join(map(str,pair)),
+                   n=len(positions),sha256=digest))
+def compare(chrom,data):
+    f=pilot_ch.DEST/(chrom+'.parquet')
+    assert pilot_ch.hash_file(f)==source.loc[chrom,'sha256']
+    pd.testing.assert_frame_equal(data,pd.read_parquet(f,use_threads=False),check_exact=True)
+    pd.DataFrame([r for r in records if r['chrom']==chrom]).to_csv(dest/(chrom+'.tsv'),sep='\t',index=False)
+source=pilot_ch.read(tab/'pilot_files.tsv').set_index('chrom')
+text=inspect.getsource(pilot_ch.matched)
+assert text.count('ix,n=array_index')==text.count('f.to_parquet')==1
+text=text.replace("                    ix,n=array_index",
+    "                    keep(chrom,context,method,pair,pp[mask])\n                    ix,n=array_index")
+text=text.replace("f.to_parquet(DEST/f'{chrom}.parquet',compression='zstd',index=False)","compare(chrom,f)")
+assert 'to_parquet' not in text
+ns=dict(vars(pilot_ch),keep=keep,compare=compare)
+exec(compile(text,"replay_pilot.py","exec"),ns)
+for chrom in pilot_ch.AUTO:
+    assert pilot_ch.hash_file(pilot_ch.PILOT/(chrom+'.h5'))==source.loc[chrom,'input']
+    ns['matched'](chrom)
+pd.DataFrame(records).to_csv(dest/'members.tsv',sep='\t',index=False)

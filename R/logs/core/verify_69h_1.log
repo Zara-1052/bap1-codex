@@ -1,0 +1,48 @@
+Sun Dec 27 10:18:09 UTC 2026
+Rscript verification/external/check_69h.R
+b5be065d41196444d775e160c70cfdcbf80080d7462b7c9d4fe568c16b02e249  verification/external/check_69h.R
+           run chrom         mode highest initial_ok storage_bits
+68 SRR13665297  chr2 r1_allpaired   86953      FALSE           32
+ [1] "    if __name__=='__main__':main(sys.argv[1])"                                                      
+ [2] "                            ^^^^^^^^^^^^^^^^^"                                                      
+ [3] "  File \"/data2/codex/research/investigations/tet_reference/code/full_counts.py\", line 47, in main"
+ [4] "    rows,stats,lengths=zip(*[pack(ch,run) for ch in AUTO])"                                         
+ [5] "                             ^^^^^^^^^^^^"                                                          
+ [6] "  File \"/data2/codex/research/investigations/tet_reference/code/full_counts.py\", line 31, in pack"
+ [7] "    assert counts.max()<65535 and counts.sum()==use.sum()"                                          
+ [8] "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^"                                          
+ [9] "AssertionError"                                                                                     
+[10] "exit 1 at 2026-12-18T20:28:04Z"                                                                     
+                           table changed failed
+1 alignment and endpoint support       0      0
+2                 count matrices       0      0
+3                  grid identity       0      0
+4             insert percentiles       0      0
+5                 masked pileups       0      0
+6             strand assignments    1436      0
+Checked 55 fields. Largest absolute difference 8.770762e-15 
+	Command being timed: "Rscript verification/external/check_69h.R"
+	User time (seconds): 0.44
+	System time (seconds): 0.05
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78488
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24991
+	Voluntary context switches: 28
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 1064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 10:18:09 UTC 2026

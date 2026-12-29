@@ -1,0 +1,61 @@
+Sun Dec 27 15:46:20 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript verification/contacts/check_31q9.R
+9e31b4f2a937d1b584fbf19298419c1b30ca938a2c3bf84474f768b834416c26  verification/contacts/check_31q9.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+patching file investigations/contacts/code/loops.R
+patching file investigations/contacts/code/raw_maps.py
+patching file investigations/nuclear/panels.py
+Hunk #1 FAILED at 4.
+1 out of 1 hunk FAILED -- saving rejects to file investigations/nuclear/panels.py.rej
+patching file investigations/contacts/code/panel_direction.py
+Error in apply_private_patch(patches[[name]], TRUE) : 
+  system2("patch", options) == 0L is not TRUE
+Calls: apply_private_patch -> stopifnot
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript verification/contacts/check_31q9.R"
+	User time (seconds): 0.22
+	System time (seconds): 0.04
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.27
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 74556
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 24181
+	Voluntary context switches: 43
+	Involuntary context switches: 1
+	Swaps: 0
+	File system inputs: 496
+	File system outputs: 400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Sun Dec 27 15:46:21 UTC 2026

@@ -1,0 +1,90 @@
+Sat Dec 26 13:51:26 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 34_regional/section_34e_region_contrasts.R
+f583f36020a98a103c8277c869088b53b2e786b9b7f5e5ba8e10624e95fb6d63  34_regional/section_34e_region_contrasts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   subset  stage   mark       unit                track condition  batch
+   <char> <char> <char>     <char>               <char>    <char> <char>
+1: higher    P12     ac log2_ratio P12_ac_ctrl_230815_1      ctrl 230815
+2: higher    P12     ac log2_ratio P12_ac_ctrl_230815_2      ctrl 230815
+3: higher    P12     ac log2_ratio P12_ac_ctrl_241206_1      ctrl 241206
+4: higher    P12     ac log2_ratio P12_ac_ctrl_241206_2      ctrl 241206
+5: higher    P12     ac log2_ratio  P12_ac_mut_230815_1       mut 230815
+6: higher    P12     ac log2_ratio  P12_ac_mut_230815_2       mut 230815
+7: higher    P12     ac log2_ratio  P12_ac_mut_241206_1       mut 241206
+8: higher    P12     ac log2_ratio  P12_ac_mut_241206_2       mut 241206
+       sex case_mean other_mean difference
+    <char>     <num>      <num>      <num>
+1: unknown  1.003364  0.9008656  0.1554619
+2: unknown  1.071029  0.9732990  0.1380418
+3: unknown  1.169512  1.0664666  0.1330679
+4: unknown  1.032637  0.9197071  0.1670862
+5: unknown  1.076746  0.9057633  0.2494723
+6: unknown  1.404247  1.1994097  0.2274722
+7: unknown  1.254326  1.0897102  0.2029678
+8: unknown  1.167881  0.9804339  0.2524009
+   subset  stage   mark       unit n_case n_other n_ctrl n_mut ctrl_case
+   <char> <char> <char>     <char>  <int>   <int>  <int> <int>     <num>
+1: higher    P12     ac log2_ratio    589     787      4     4  1.069135
+   mut_case ctrl_other mut_other ctrl_diff  mut_diff   contrast         se
+      <num>      <num>     <num>     <num>     <num>      <num>      <num>
+1:   1.2258  0.9650846  1.043829 0.1484144 0.2330783 0.08466384 0.01514517
+           lo        hi           p    df min_leave1 max_leave1 separated
+        <num>     <num>       <num> <int>      <num>      <num>    <lgcl>
+1: 0.04573195 0.1235957 0.002527732     5 0.07822298 0.09470068      TRUE
+     higher     still_A shared_mark    unmarked    stable_A 
+          0           0           0           0           0 
+               measurement        score     n       rho
+                    <char>       <char> <int>     <num>
+1: adult_fraction_response   P13_change  1366 0.3084526
+2: adult_fraction_response adult_change  1366 0.5040830
+3: adult_fraction_response          did  1366 0.3142533
+4:    adult_total_response   P13_change  1366 0.3167901
+5:    adult_total_response adult_change  1366 0.5067377
+6:    adult_total_response          did  1366 0.3208082
+Saved full regional measurements and both PC1 assignment versions in 34_regional/tables 
+	Command being timed: "Rscript 34_regional/section_34e_region_contrasts.R"
+	User time (seconds): 12.56
+	System time (seconds): 0.57
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:13.13
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 903148
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 250108
+	Voluntary context switches: 26
+	Involuntary context switches: 38
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 74240
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 13:51:39 UTC 2026

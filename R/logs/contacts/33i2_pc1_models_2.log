@@ -1,0 +1,137 @@
+Sat Dec 26 15:17:22 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33i2_pc1_prediction.R
+8a6ce7f5fa58cbed19a51cefe4eb431de68c8293460bf6f0e8b09c2906feb330  33_compartments/section_33i2_pc1_prediction.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+ [1] "start_PC1"          "start_gene"         "earlyPC_shift"     
+ [4] "earlyState_ubbp"    "earlyState_ubn"     "earlyState_ubctrl" 
+ [7] "earlyDelta_ub"      "earlyState_me3bp"   "earlyState_me3n"   
+[10] "earlyState_me3ctrl" "earlyDelta_me3"     "earlyState_acbp"   
+[13] "earlyState_acn"     "earlyState_acctrl"  "earlyDelta_ac"     
+    bins large_shift positive_mutant
+   <int>       <int>           <int>
+1:  1376         589             419
+switch_ridge 1376 individually held-out predictions per model
+   cohort        model  bins     p   chr         q2       rho auc_higher
+   <char>       <char> <int> <int> <int>      <num>     <num>      <num>
+1: switch   early_ctrl  1376    11    19 0.07435353 0.2881740  0.6482678
+2: switch        early  1376    15    19 0.15167075 0.4025182  0.6977540
+3: switch early_region  1376    45    19 0.24875393 0.5142327  0.7573623
+4: switch  both_region  1376    84    19 0.48137401 0.6649255  0.8376030
+    auc_in_A auc_higher_ticks auc_in_A_ticks
+       <num>            <num>          <num>
+1: 0.6650257        0.6482678      0.6650257
+2: 0.6537260        0.6977540      0.6537260
+3: 0.6913236        0.7573623      0.6913236
+4: 0.7762100        0.8376030      0.7762100
+pooled_ridge 1281 individually held-out predictions per model
+   cohort        model  bins     p   chr         q2       rho auc_higher
+   <char>       <char> <int> <int> <int>      <num>     <num>      <num>
+1: pooled   early_ctrl  1281    11    19 0.03314065 0.1998220  0.6154112
+2: pooled        early  1281    15    19 0.10513910 0.3526416  0.6820364
+3: pooled early_region  1281    45    19 0.20196829 0.4683019  0.7479260
+4: pooled  both_region  1281    84    19 0.40167521 0.6160569  0.8103755
+    auc_in_A auc_higher_ticks auc_in_A_ticks
+       <num>            <num>          <num>
+1: 0.6260191        0.6154112      0.6260191
+2: 0.6117561        0.6820364      0.6117561
+3: 0.6646887        0.7479260      0.6646887
+4: 0.7188738        0.8103755      0.7188738
+early_ridge 7467 individually held-out predictions per model
+   cohort        model  bins     p   chr        q2       rho auc_higher
+   <char>       <char> <int> <int> <int>     <num>     <num>      <num>
+1:  early   early_ctrl  7467    11    19 0.1169688 0.3737113  0.6969940
+2:  early        early  7467    15    19 0.2737344 0.5697491  0.7977017
+3:  early early_region  7467    45    19 0.3213560 0.6055970  0.8199161
+4:  early  both_region  7467    84    19 0.5101616 0.7075617  0.8882498
+    auc_in_A auc_higher_ticks auc_in_A_ticks
+       <num>            <num>          <num>
+1: 0.4080312        0.6969698      0.4080312
+2: 0.3183140        0.7978178      0.3183140
+3: 0.3522164        0.8200445      0.3522164
+4: 0.3253065        0.8883417      0.3253065
+switch_tree 1376 individually held-out predictions per model
+   cohort        model  bins     p   chr          q2       rho auc_higher
+   <char>       <char> <int> <int> <int>       <num>     <num>      <num>
+1: switch   early_ctrl  1376    11    19 0.001948273 0.2089307  0.6013121
+2: switch        early  1376    15    19 0.097452425 0.3491819  0.6621327
+3: switch early_region  1376    45    19 0.177857032 0.4776850  0.7337895
+4: switch  both_region  1376    84    19 0.382996379 0.6206265  0.7997359
+    auc_in_A auc_higher_ticks auc_in_A_ticks
+       <num>            <num>          <num>
+1: 0.5979830        0.6013121      0.5979830
+2: 0.6173778        0.6621327      0.6173778
+3: 0.6669285        0.7337895      0.6669285
+4: 0.7377370        0.7997359      0.7377370
+pooled_tree 1281 individually held-out predictions per model
+   cohort        model  bins     p   chr           q2       rho auc_higher
+   <char>       <char> <int> <int> <int>        <num>     <num>      <num>
+1: pooled   early_ctrl  1281    11    19 -0.003931491 0.1872974  0.5910541
+2: pooled        early  1281    15    19  0.089930163 0.3368172  0.6716470
+3: pooled early_region  1281    45    19  0.192168797 0.4624444  0.7241386
+4: pooled  both_region  1281    84    19  0.337697522 0.6186235  0.7993225
+    auc_in_A auc_higher_ticks auc_in_A_ticks
+       <num>            <num>          <num>
+1: 0.6142039        0.5910541      0.6142039
+2: 0.6020744        0.6716470      0.6020744
+3: 0.6548118        0.7241386      0.6548118
+4: 0.6786850        0.7993225      0.6786850
+early_tree 7467 individually held-out predictions per model
+   cohort        model  bins     p   chr        q2       rho auc_higher
+   <char>       <char> <int> <int> <int>     <num>     <num>      <num>
+1:  early   early_ctrl  7467    11    19 0.1283390 0.3920825  0.7072364
+2:  early        early  7467    15    19 0.2934845 0.5737156  0.8031736
+3:  early early_region  7467    45    19 0.3118498 0.5975134  0.8171932
+4:  early  both_region  7467    84    19 0.5328141 0.7225384  0.8964998
+    auc_in_A auc_higher_ticks auc_in_A_ticks
+       <num>            <num>          <num>
+1: 0.4329679        0.7071821      0.4329679
+2: 0.3496154        0.8032381      0.3496154
+3: 0.3680069        0.8173294      0.3680069
+4: 0.3920507        0.8965515      0.3920507
+Saved out-of-chromosome forecasts, models and threshold comparisons in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33i2_pc1_prediction.R"
+	User time (seconds): 154.10
+	System time (seconds): 3.36
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:37.33
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 653272
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 427378
+	Voluntary context switches: 2191
+	Involuntary context switches: 292
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 7824
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 15:20:00 UTC 2026

@@ -1,0 +1,107 @@
+Sat Dec 26 14:48:51 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33c2_compartment_bins.R
+cfe73b416e27fefded90244eca1f2b570cbf097f52dd50f1d537e20f7c98643c  33_compartments/section_33c2_compartment_bins.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   timepoint     reference     n         min       max
+      <char>        <char> <int>       <num>     <num>
+1:       P13 control K27ac   114  0.28900981 0.5082386
+2:       P13      gene TSS   114 -0.02042811 0.3725242
+3:     adult control K27ac   114  0.37838905 0.5434318
+4:     adult      gene TSS   114  0.15437318 0.3548858
+    chrom timepoint sample reference n_bins    spearman median_diff
+   <char>    <char> <char>    <char>  <int>       <num>       <num>
+1:   chr7       P13 mut_M1  gene TSS   5084 -0.01525150      0.0980
+2:   chr7       P13 mut_M2  gene TSS   5084 -0.02042811      0.0655
+3:   chr7       P13 mut_M3  gene TSS   5084 -0.01898289      0.0785
+b25 17312 significant peaks, 0 without PC1
+b25_bed 17312 significant peaks, 0 without PC1
+   timepoint  chrom source_row     b25 b25_bed       Fold PC1_ctrl
+      <char> <char>      <int>   <num>   <num>      <num>    <num>
+1:     adult  chr18       2876 4775000 4750000 -0.8150662   -0.823
+      age coordinate direction  bins n_positive     median
+   <char>     <char>    <char> <int>      <int>      <num>
+1:    P13        b25      loss  2733       1956  0.6343333
+2:    P13        b25      gain  2645       1948  0.7813333
+3:  adult        b25      gain  1877       1174  0.3366667
+4:  adult        b25      loss  2978       1320 -0.1488333
+5:    P13    b25_bed      loss  2733       1956  0.6343333
+6:    P13    b25_bed      gain  2645       1948  0.7813333
+7:  adult    b25_bed      gain  1877       1174  0.3366667
+8:  adult    b25_bed      loss  2978       1320 -0.1488333
+   timepoint     population corrected_direction source_direction
+      <char>         <char>              <char>           <char>
+1:       P13   exact_source                loss               up
+2:       P13   exact_source                gain             down
+3:     adult   exact_source                gain             down
+4:     adult   exact_source                loss               up
+5:       P13 clean_nonmixed                loss               up
+6:       P13 clean_nonmixed                gain             down
+7:     adult clean_nonmixed                gain             down
+8:     adult clean_nonmixed                loss               up
+   revised_direction n_bins n_peaks n_mixed n_positive_PC1 positive_fraction
+              <char>  <int>   <int>   <int>          <int>             <num>
+1:              down   2733    7066       9           1956         0.7156970
+2:                up   2645    3183      10           1948         0.7364839
+3:                up   1877    2295       9           1174         0.6254662
+4:              down   2978    4768       1           1320         0.4432505
+5:              down   2659    6907       0           1913         0.7194434
+6:                up   2564    3073       0           1894         0.7386895
+7:                up   1814    2212       0           1136         0.6262404
+8:              down   2887    4635       0           1292         0.4475234
+   median_PC1     q25_PC1   q75_PC1
+        <num>       <num>     <num>
+1:  0.6343333 -0.12666667 1.1423333
+2:  0.7813333 -0.03266667 1.3286667
+3:  0.3366667 -0.36000000 0.9716667
+4: -0.1488333 -0.79066667 0.5567500
+5:  0.6423333 -0.11316667 1.1450000
+6:  0.7861667 -0.02858333 1.3314167
+7:  0.3388333 -0.35391667 0.9776667
+8: -0.1383333 -0.77550000 0.5670000
+Saved the historical and revised side assignments and the BED sensitivity in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33c2_compartment_bins.R"
+	User time (seconds): 5.36
+	System time (seconds): 0.22
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.61
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 357156
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 14
+	Minor (reclaiming a frame) page faults: 95444
+	Voluntary context switches: 46
+	Involuntary context switches: 7
+	Swaps: 0
+	File system inputs: 3720
+	File system outputs: 13512
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 14:48:57 UTC 2026

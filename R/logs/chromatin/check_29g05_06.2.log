@@ -1,0 +1,61 @@
+Sun Dec 27 12:50:35 UTC 2026
+Rscript verification/chromatin/check_29g05_06.R
+29g05_training 6081 rows, 43 fields, maximum error 0 beyond 0 threshold changes 0 
+29g06_training 2040 rows, 16 fields, maximum error 1.865175e-14 beyond 0 threshold changes 0 
+29g06_training_self 48 rows, 16 fields, maximum error 3.108624e-15 beyond 0 threshold changes 0 
+      field     n        error
+     <char> <int>        <num>
+1:    slope    20 1.569208e-16
+2: omit_low     6 1.599596e-16
+29g05_holdout 1295 rows, 43 fields, maximum error 0 beyond 0 threshold changes 0 
+29g06_holdout 2040 rows, 16 fields, maximum error 3.552714e-14 beyond 0 threshold changes 0 
+29g06_holdout_self 48 rows, 16 fields, maximum error 1.021405e-14 beyond 0 threshold changes 0 
+       field     n        error
+      <char> <int>        <num>
+1:     slope    26 2.750359e-16
+2:  omit_low     2 1.111946e-16
+3: omit_high     8 1.971625e-15
+29g05_all 7376 rows, 43 fields, maximum error 0 beyond 0 threshold changes 0 
+29g06_all 2040 rows, 16 fields, maximum error 2.176037e-14 beyond 0 threshold changes 0 
+29g06_all_self 48 rows, 16 fields, maximum error 2.220446e-15 beyond 0 threshold changes 0 
+    field     n        error
+   <char> <int>        <num>
+1:  slope    32 1.314213e-16
+      definition      target     effect     n      slope         lo
+          <char>      <char>     <char> <int>      <num>      <num>
+ 1: neighborhood       me3_d broad_corr  4752 -0.6956937 -0.8456778
+ 2: neighborhood rna_outcome broad_corr  4752 -0.6344656 -0.7876550
+ 3: neighborhood       me3_d extra_corr  4752 -0.8237137 -0.9920194
+ 4: neighborhood rna_outcome extra_corr  4752 -0.3113439 -0.4395109
+ 5:     disjoint       me3_d broad_corr  1011 -0.4712617 -0.7243568
+ 6:     disjoint rna_outcome broad_corr  1011 -0.7496404 -1.0381680
+ 7:     disjoint       me3_d extra_corr  1011 -0.7372759 -1.0910150
+ 8:     disjoint rna_outcome extra_corr  1011 -0.2508771 -0.5279648
+ 9:       inside       me3_d broad_corr   677 -0.3965889 -0.6573700
+10:       inside rna_outcome broad_corr   677 -0.8171984 -1.0903942
+11:       inside       me3_d extra_corr   677 -0.3663168 -0.6008993
+12:       inside rna_outcome extra_corr   677 -0.4871989 -0.8293675
+13:      distant       me3_d broad_corr   936 -0.5598120 -0.8946036
+14:      distant rna_outcome broad_corr   936 -0.7438303 -1.0867844
+15:      distant       me3_d extra_corr   936 -0.6767061 -1.0324766
+16:      distant rna_outcome extra_corr   936 -0.2816905 -0.5732842
+              hi
+           <num>
+ 1: -0.545709579
+ 2: -0.481276141
+ 3: -0.655407871
+ 4: -0.183176944
+ 5: -0.218166667
+ 6: -0.461112786
+ 7: -0.383536836
+ 8:  0.026210617
+ 9: -0.135807826
+10: -0.544002489
+11: -0.131734338
+12: -0.145030337
+13: -0.225020343
+14: -0.400876305
+15: -0.320935507
+16:  0.009903237
+Sun Dec 27 12:50:37 UTC 2026
+status=0

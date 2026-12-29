@@ -1,0 +1,57 @@
+Tue Dec 29 02:50:14 UTC 2026
+ Rscript 97_rna_discussion/section_97r11_repeated_rna_changes.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+  stage      group  used control      mutant age_days    sex
+1   p12 P11_female FALSE         SRR37101589       11 female
+           birth_date collection_date
+1 2025-08-26T00:00:00      2025-09-06
+  stage       group used                 control                  mutant
+2   p12    P11_male TRUE SRR37101595,SRR37101596             SRR37101590
+3   p12  P12_female TRUE             SRR37101598 SRR37101591,SRR37101592
+4   p12    P12_male TRUE SRR37101597,SRR37101599             SRR37101594
+5 adult    P50_male TRUE SRR37101549,SRR37101560 SRR37101600,SRR37101601
+6 adult    P82_male TRUE SRR37101593,SRR37101609 SRR37101516,SRR37101527
+7 adult P113_female TRUE             SRR37101571             SRR37101602
+8 adult   P122_male TRUE             SRR37101610             SRR37101538
+9 adult P126_female TRUE             SRR37101582             SRR37101608
+  age_days    sex          birth_date collection_date
+2       11   male 2025-08-26T00:00:00      2025-09-06
+3       12 female 2025-08-18T00:00:00      2025-08-30
+4       12   male 2025-08-18T00:00:00      2025-08-30
+5       50   male 2024-06-05T00:00:00      2024-07-25
+6       82   male 2024-10-17T00:00:00      2025-01-07
+7      113 female 2024-09-16T00:00:00      2025-01-07
+8      122   male 2024-09-07T00:00:00      2025-01-07
+9      126 female 2024-09-03T00:00:00      2025-01-07
+   source               gene_id chrom early_product adult_product   difference
+1   DESeq  ENSMUSG00000000001.4  chr3  0.0239686584   0.030529237  0.006560579
+7   DESeq  ENSMUSG00000000056.7 chr11 -0.0010502073  -0.008124517 -0.007074310
+9   DESeq  ENSMUSG00000000078.6 chr13 -0.0011751651   0.227161986  0.228337151
+10  DESeq ENSMUSG00000000085.16  chr4 -0.0005352686  -0.003224665 -0.002689397
+11  DESeq  ENSMUSG00000000088.6  chr9 -0.0177063884  -0.016229397  0.001476991
+16  DESeq  ENSMUSG00000000125.5 chr11 -0.0303555060  -0.024345693  0.006009813
+     source               gene_id chrom early_product adult_product
+1  workbook  ENSMUSG00000000001.4  chr3   0.010570808  -0.001067238
+7  workbook  ENSMUSG00000000056.7 chr11  -0.001390189   0.009373558
+9  workbook  ENSMUSG00000000078.6 chr13  -0.006311223   0.184458801
+10 workbook ENSMUSG00000000085.16  chr4   0.005704918  -0.004017285
+11 workbook  ENSMUSG00000000088.6  chr9  -0.029741781  -0.002273784
+16 workbook  ENSMUSG00000000125.5 chr11  -0.008072831  -0.002148680
+     difference
+1  -0.011638046
+7   0.010763747
+9   0.190770024
+10 -0.009722203
+11  0.027467996
+16  0.005924151
+             source     n      metric       mean  genome_lo  genome_hi
+DESeq.1       DESeq 10333   p12_cross 0.02986122 0.01643786 0.04328457
+DESeq.2       DESeq 10333 adult_cross 0.06847215 0.05816049 0.07878380
+DESeq.3       DESeq 10333        diff 0.03861093 0.02484389 0.05237797
+workbook.1 workbook  8768   p12_cross 0.04024731 0.03100228 0.04949233
+workbook.2 workbook  8768 adult_cross 0.07862305 0.06812345 0.08912265
+workbook.3 workbook  8768        diff 0.03837574 0.03290181 0.04384967
+  modeled tested called larger_adult larger_early opposite
+1   23654  17692    398          279          119      212
+Saved the age-group products and gene-level interaction counts in 97_rna_discussion/tables 
+Tue Dec 29 02:50:16 UTC 2026

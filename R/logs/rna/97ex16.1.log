@@ -1,0 +1,53 @@
+Tue Dec 29 03:26:48 UTC 2026
+ Rscript 97_explanations/section_97ex16_h3k36me2_context.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+      ub5
+level5    1    2    3    4    5
+     1 1623 2701 7126 4362 1748
+     2 3183 4418 3157 3280 3521
+     3 5214 4142 2020 2576 3607
+     4 5465 3454 2143 2741 3756
+     5 2075 2844 3113 4600 4928
+  n_quantiles  balance              status    ESS_HH     ESS_LL
+1           5 sequence                  ok  112.2105   76.69941
+2           5  history insufficientOverlap    0.0000    0.00000
+3           5  changes insufficientOverlap    0.0000    0.00000
+4           5 extended insufficientOverlap    0.0000    0.00000
+5           3 sequence                  ok 1340.9208 1198.45486
+6           3  history                  ok  383.6426  284.55450
+7           3  changes                  ok  255.7830  205.81936
+8           3 extended                  ok  121.3006  104.11548
+# A tibble: 28 × 8
+   analysis     arm   assigned positive observed  mass effective  points
+   <chr>        <chr>    <int>    <int>    <int> <dbl>     <dbl>   <dbl>
+ 1 CAC_changes  HH       12159      433    12159 1.00       256.  0.0454
+ 2 CAC_changes  HL        8993      499     8993 1          277. -0.874 
+ 3 CAC_changes  LH        7843      349     7843 1          186. -0.181 
+ 4 CAC_changes  LL        6860      400     6860 1          206. -1.08  
+ 5 CAC_extended HH       12159      215    12159 1          121. -0.111 
+ 6 CAC_extended HL        8993      243     8993 1          134. -0.957 
+ 7 CAC_extended LH        7843      179     7843 1          103. -0.215 
+ 8 CAC_extended LL        6860      201     6860 1          104. -1.19  
+ 9 CAC_history  HH       12159      665    12159 1.000      384.  0.400 
+10 CAC_history  HL        8993      902     8993 1          512. -0.900 
+# ℹ 18 more rows
+       analysis          HH         HL          LH         LL    high_K
+1   CAC_changes  0.04540086 -0.8739469 -0.18090807 -1.0753508 0.9193477
+2  CAC_extended -0.11088338 -0.9567133 -0.21469037 -1.1928004 0.8458299
+3   CAC_history  0.39995293 -0.8997026 -0.02478383 -1.1786672 1.2996556
+4  CAC_sequence  0.43905086 -0.8881636  0.07292480 -0.7958305 1.3272145
+5    CAC_thirds  1.95657726 -1.0109720 -0.09326547 -0.5138534 2.9675493
+6 change_fifths  0.94983401 -0.4586001  0.56072628 -0.8860050 1.4084342
+7  level_fifths  2.34142294 -0.9082111  0.06906236 -0.6192454 3.2496340
+      low_K interaction
+1 0.8944427  0.02490503
+2 0.9781100 -0.13228007
+3 1.1538834  0.14577220
+4 0.8687553  0.45845918
+5 0.4205880  2.54696134
+6 1.4467312 -0.03829708
+7 0.6883078  2.56132622
+Saved the level, change and supported CAC contrasts in 97_explanations/tables 
+Tue Dec 29 03:26:53 UTC 2026

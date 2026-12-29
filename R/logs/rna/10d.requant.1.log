@@ -1,0 +1,510 @@
+Sat Dec 26 11:49:11 UTC 2026
+RNA_ADULT_QUANT=10_rna/quantified RNA_MODEL_DIR=10_rna/requantified/models RNA_EQUAL_DIR=10_rna/requantified/equal_samples RNA_ISOFORM_DIR=10_rna/requantified/isoforms Rscript 10_rna/section_10d_genotype.R
+/home/ubuntu/miniconda3/envs/cleave/bin/Rscript
+                                           condition
+stratum                                     ctrl mut
+  50.male.2024-06-05T00:00:00.2024-07-25       2   2
+  126.female.2024-09-03T00:00:00.2025-01-07    1   1
+  122.male.2024-09-07T00:00:00.2025-01-07      1   1
+  113.female.2024-09-16T00:00:00.2025-01-07    1   1
+  82.male.2024-10-17T00:00:00.2025-01-07       2   2
+  12.female.2025-08-18T00:00:00.2025-08-30     1   2
+  12.male.2025-08-18T00:00:00.2025-08-30       2   1
+  11.female.2025-08-26T00:00:00.2025-09-06     0   1
+  11.male.2025-08-26T00:00:00.2025-09-06       2   1
+Annotated transcripts outside the index 1519 
+reading in files with read_tsv
+1 2 3 4 5 6 7 8 9 10 
+summarizing abundance
+summarizing counts
+summarizing length
+  10_rna/requantified/models/salmon_p12_estimated_gene_fragments.tsv   47403 rows
+  10_rna/requantified/models/salmon_p12_gene_tpm.tsv   47403 rows
+  10_rna/requantified/models/salmon_p12_gene_effective_lengths.tsv   47403 rows
+reading in files with read_tsv
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 
+summarizing abundance
+summarizing counts
+summarizing length
+  10_rna/requantified/models/salmon_all_estimated_gene_fragments.tsv   47403 rows
+  10_rna/requantified/models/salmon_all_gene_tpm.tsv   47403 rows
+  10_rna/requantified/models/salmon_all_gene_effective_lengths.tsv   47403 rows
+
+ salmon_adult_adjusted ~stratum + condition 
+  10_rna/requantified/models/salmon_adult_adjusted_design.tsv   14 rows
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+21398 eligible, 26005 below count filter
+estimating size factors
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_adult_adjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE         padj
+6481       Dnmt3b   20.24896   -0.925126078 0.44024576 2.210771e-01
+9470         Gclm  278.03634   -0.599962622 0.18807445 2.019298e-02
+9692         Tet2 1141.97308    0.029067459 0.08452975 9.342617e-01
+17831        Tet3 1514.37701    0.003471492 0.06922377 9.909075e-01
+18612      Slc2a3  521.89951   -0.633623600 0.11077123 5.170002e-07
+26589       Dnmt1  520.62929    0.317746724 0.08455823 3.350376e-03
+29149        Tet1  635.79732    0.129405998 0.10130194 5.978079e-01
+33212      Dnmt3a 1314.75134    0.143639166 0.08801599 4.289085e-01
+  10_rna/requantified/models/salmon_adult_adjusted_normalized_counts.tsv   21398 rows
+SRR37101516 SRR37101527 SRR37101538 SRR37101549 SRR37101560 SRR37101571 
+   581.5509    640.1221    694.9323    495.9353    440.0421    449.2281 
+SRR37101582 SRR37101593 SRR37101600 SRR37101601 SRR37101602 SRR37101608 
+   452.3765    481.6843    563.5642    555.7219    450.6469    569.2245 
+SRR37101609 SRR37101610 
+   468.3676    445.4134 
+
+ salmon_p12_adjusted ~age + sex + condition 
+  10_rna/requantified/models/salmon_p12_adjusted_design.tsv   10 rows
+using counts and average transcript lengths from tximport
+22196 eligible, 25207 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_adjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE        padj
+6481       Dnmt3b   40.61663    -0.64030343 0.34520409 0.377174957
+9470         Gclm  588.53276    -0.49966769 0.12835317 0.003332510
+9692         Tet2 1334.55458    -0.30177598 0.14348480 0.264336064
+17831        Tet3 4056.73296     0.04746889 0.09460074 0.928956334
+18612      Slc2a3  888.51957    -0.30725772 0.12294096 0.134992688
+26589       Dnmt1 1239.12404     0.36066695 0.09354633 0.003798167
+29149        Tet1 2887.26396     0.26498571 0.09073512 0.053825317
+33212      Dnmt3a 4115.28351     0.12389447 0.07605289 0.494510903
+  10_rna/requantified/models/salmon_p12_adjusted_normalized_counts.tsv   22196 rows
+  10_rna/requantified/models/salmon_age_candidate_intervals.tsv   16 rows
+
+ salmon_joint_adjusted ~stratum + condition + adult_mutant 
+  10_rna/requantified/models/salmon_joint_adjusted_design.tsv   24 rows
+  the design formula contains one or more numeric variables with integer values,
+  specifying a model with increasing fold change for higher values.
+  did you mean for this to be a factor? if so, first convert
+  this variable to a factor using the factor() function
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+23654 eligible, 23749 below count filter
+estimating size factors
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+final dispersion estimates
+fitting model and testing
+ [1] "Intercept"                                                                                  
+ [2] "stratum_126.female.2024.09.03T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"
+ [3] "stratum_122.male.2024.09.07T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"  
+ [4] "stratum_113.female.2024.09.16T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"
+ [5] "stratum_82.male.2024.10.17T00.00.00.2025.01.07_vs_50.male.2024.06.05T00.00.00.2024.07.25"   
+ [6] "stratum_12.female.2025.08.18T00.00.00.2025.08.30_vs_50.male.2024.06.05T00.00.00.2024.07.25" 
+ [7] "stratum_12.male.2025.08.18T00.00.00.2025.08.30_vs_50.male.2024.06.05T00.00.00.2024.07.25"   
+ [8] "stratum_11.female.2025.08.26T00.00.00.2025.09.06_vs_50.male.2024.06.05T00.00.00.2024.07.25" 
+ [9] "stratum_11.male.2025.08.26T00.00.00.2025.09.06_vs_50.male.2024.06.05T00.00.00.2024.07.25"   
+[10] "condition_mut_vs_ctrl"                                                                      
+[11] "adult_mutant"                                                                               
+  10_rna/requantified/models/salmon_joint_adjusted_genotype_age_interaction.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange     lfcSE      padj
+6481       Dnmt3b   27.06365    -0.35717050 0.6346093 0.9848826
+9470         Gclm  379.81255    -0.12072208 0.2872904 0.9903520
+9692         Tet2 1259.01194     0.34981640 0.1678365 0.4451250
+17831        Tet3 2283.67283    -0.02616796 0.1022047 0.9958919
+18612      Slc2a3  653.33230    -0.36834287 0.1623736 0.3508195
+26589       Dnmt1  751.43839    -0.02818652 0.1140029 0.9958919
+29149        Tet1 1272.93997    -0.12658885 0.1462516 0.9494385
+33212      Dnmt3a 2118.73300     0.01848918 0.1255168 0.9965046
+  10_rna/requantified/models/salmon_joint_adjusted_early_genotype.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE        padj
+6481       Dnmt3b   27.06365    -0.57669683 0.49243908 0.803776600
+9470         Gclm  379.81255    -0.47732494 0.22753603 0.336651293
+9692         Tet2 1259.01194    -0.31740433 0.13383098 0.216749353
+17831        Tet3 2283.67283     0.03279816 0.08055221 0.981180027
+18612      Slc2a3  653.33230    -0.26100029 0.12840900 0.367870193
+26589       Dnmt1  751.43839     0.34957647 0.08855213 0.003930142
+29149        Tet1 1272.93997     0.25965939 0.11461805 0.260114004
+33212      Dnmt3a 2118.73300     0.12856003 0.09910994 0.752348222
+  10_rna/requantified/models/salmon_joint_adjusted_adult_genotype.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE         padj
+6481       Dnmt3b   27.06365   -0.933867327 0.40029113 1.290266e-01
+9470         Gclm  379.81255   -0.598047024 0.17539422 9.181252e-03
+9692         Tet2 1259.01194    0.032412073 0.10128352 9.217224e-01
+17831        Tet3 2283.67283    0.006630198 0.06290590 9.759561e-01
+18612      Slc2a3  653.33230   -0.629343156 0.09937971 1.288128e-08
+26589       Dnmt1  751.43839    0.321389951 0.07179954 1.867762e-04
+29149        Tet1 1272.93997    0.133070541 0.09084175 4.539510e-01
+33212      Dnmt3a 2118.73300    0.147049211 0.07701739 2.621559e-01
+
+ salmon_joint_common ~stratum + condition 
+  10_rna/requantified/models/salmon_joint_common_design.tsv   24 rows
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using counts and average transcript lengths from tximport
+23654 eligible, 23749 below count filter
+estimating size factors
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+  Note: levels of factors in the design contain characters other than
+  letters, numbers, '_' and '.'. It is recommended (but not required) to use
+  only letters, numbers, and delimiters '_' or '.', as these are safe characters
+  for column names in R. [This is a message, not a warning or an error]
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_joint_adjusted_common_genotype.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE         padj
+6481       Dnmt3b   27.06365    -0.78354280 0.30392162 7.555926e-02
+9470         Gclm  379.81255    -0.55322354 0.13707944 1.082525e-03
+9692         Tet2 1259.01194    -0.09984784 0.08884297 6.089198e-01
+17831        Tet3 2283.67283     0.01645364 0.04871361 9.189534e-01
+18612      Slc2a3  653.33230    -0.49189689 0.08762396 9.392462e-07
+26589       Dnmt1  751.43839     0.33251649 0.05450398 6.577579e-08
+29149        Tet1 1272.93997     0.18139182 0.07145454 8.281068e-02
+33212      Dnmt3a 2118.73300     0.14020689 0.05978942 1.248871e-01
+
+ salmon_joint_unadjusted ~stage * condition 
+  10_rna/requantified/models/salmon_joint_unadjusted_design.tsv   24 rows
+using counts and average transcript lengths from tximport
+23654 eligible, 23749 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+-- replacing outliers and refitting for 22 genes
+-- DESeq argument 'minReplicatesForReplace' = 7 
+-- original counts are preserved in counts(dds)
+estimating dispersions
+fitting model and testing
+  10_rna/requantified/models/salmon_joint_unadjusted_normalized_counts.tsv   23654 rows
+[1] "Intercept"               "stage_adult_vs_p12"     
+[3] "condition_mut_vs_ctrl"   "stageadult.conditionmut"
+  10_rna/requantified/models/salmon_joint_unadjusted_genotype_age_interaction.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange     lfcSE      padj
+6481       Dnmt3b   27.06365    -0.48762663 0.6742151 0.9343565
+9470         Gclm  379.81255    -0.12627597 0.2872399 0.9658222
+9692         Tet2 1259.01194     0.34712787 0.1696935 0.4726481
+17831        Tet3 2283.67283    -0.03124273 0.1151524 0.9791742
+18612      Slc2a3  653.33230    -0.26277824 0.2126975 0.8301655
+26589       Dnmt1  751.43839    -0.07276244 0.1371110 0.9538959
+29149        Tet1 1272.93997    -0.21331813 0.1510963 0.7719330
+33212      Dnmt3a 2118.73300     0.01561447 0.1506849 0.9929692
+  10_rna/requantified/models/salmon_joint_unadjusted_early_genotype.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE       padj
+6481       Dnmt3b   27.06365    -0.59002218 0.50393281 0.70186639
+9470         Gclm  379.81255    -0.45050465 0.21772395 0.32909245
+9692         Tet2 1259.01194    -0.31285321 0.12946924 0.20578291
+17831        Tet3 2283.67283     0.03675597 0.08712059 0.93073316
+18612      Slc2a3  653.33230    -0.36109591 0.16160001 0.27021644
+26589       Dnmt1  751.43839     0.40293905 0.10280840 0.00480186
+29149        Tet1 1272.93997     0.33728729 0.11350188 0.07221597
+33212      Dnmt3a 2118.73300     0.13790736 0.11427135 0.68859505
+  10_rna/requantified/models/salmon_joint_unadjusted_adult_genotype.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE       padj
+6481       Dnmt3b   27.06365    -1.07764881 0.44790397 0.13171050
+9470         Gclm  379.81255    -0.57678062 0.18735804 0.02883923
+9692         Tet2 1259.01194     0.03427466 0.10969770 0.93557235
+17831        Tet3 2283.67283     0.00551325 0.07529999 0.98668378
+18612      Slc2a3  653.33230    -0.62387416 0.13829551 0.00021712
+26589       Dnmt1  751.43839     0.33017661 0.09071852 0.00568274
+29149        Tet1 1272.93997     0.12396916 0.09973673 0.59602169
+33212      Dnmt3a 2118.73300     0.15352183 0.09822420 0.44711287
+  10_rna/requantified/models/salmon_joint_unadjusted_ctrl_adult_vs_early.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE         padj
+6481       Dnmt3b   27.06365    0.208509781 0.47375091 7.451685e-01
+9470         Gclm  379.81255    0.003182822 0.20225743 9.920807e-01
+9692         Tet2 1259.01194    0.598245360 0.11999865 2.851102e-06
+17831        Tet3 2283.67283    0.033414700 0.08157134 7.635252e-01
+18612      Slc2a3  653.33230    0.368335503 0.15005171 2.961397e-02
+26589       Dnmt1  751.43839   -0.246747021 0.09789630 2.517297e-02
+29149        Tet1 1272.93997   -0.919442462 0.10728281 1.577613e-16
+33212      Dnmt3a 2118.73300    0.164735607 0.10676322 1.935749e-01
+
+ salmon_adult_unadjusted ~condition 
+  10_rna/requantified/models/salmon_adult_unadjusted_design.tsv   14 rows
+using counts and average transcript lengths from tximport
+21398 eligible, 26005 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+-- replacing outliers and refitting for 32 genes
+-- DESeq argument 'minReplicatesForReplace' = 7 
+-- original counts are preserved in counts(dds)
+estimating dispersions
+fitting model and testing
+  10_rna/requantified/models/salmon_adult_unadjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE         padj
+6481       Dnmt3b   20.24896    -1.08240324 0.49522238 0.2177733406
+9470         Gclm  278.03634    -0.57737326 0.20280322 0.0586236447
+9692         Tet2 1141.97308     0.03128941 0.08949498 0.9438228986
+17831        Tet3 1514.37701     0.00220966 0.07375150 0.9969717584
+18612      Slc2a3  521.89951    -0.62757028 0.13300968 0.0000970839
+26589       Dnmt1  520.62929     0.32654853 0.08890763 0.0054828011
+29149        Tet1  635.79732     0.12022838 0.10892802 0.7055956217
+33212      Dnmt3a 1314.75134     0.14983057 0.11185432 0.6008344766
+  10_rna/requantified/models/salmon_adult_unadjusted_normalized_counts.tsv   21398 rows
+
+ salmon_p12_unadjusted ~condition 
+  10_rna/requantified/models/salmon_p12_unadjusted_design.tsv   10 rows
+using counts and average transcript lengths from tximport
+22196 eligible, 25207 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_unadjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE        padj
+6481       Dnmt3b   40.61663    -0.62401874 0.34423064 0.384072779
+9470         Gclm  588.53276    -0.46161474 0.16600172 0.084368983
+9692         Tet2 1334.55458    -0.32457493 0.15217857 0.257260409
+17831        Tet3 4056.73296     0.02347035 0.09678548 0.951496464
+18612      Slc2a3  888.51957    -0.37189069 0.16711965 0.227688895
+26589       Dnmt1 1239.12404     0.38981319 0.10785753 0.009663846
+29149        Tet1 2887.26396     0.32511053 0.10279703 0.034506254
+33212      Dnmt3a 4115.28351     0.12607688 0.09470548 0.586913762
+  10_rna/requantified/models/salmon_p12_unadjusted_normalized_counts.tsv   22196 rows
+
+ salmon_p12_all_import_adjusted ~age + sex + condition 
+  10_rna/requantified/models/salmon_p12_all_import_adjusted_design.tsv   10 rows
+using counts and average transcript lengths from tximport
+22196 eligible, 25207 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_all_import_adjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE        padj
+6481       Dnmt3b   40.61663    -0.64030992 0.34508587 0.377222716
+9470         Gclm  588.53276    -0.49966769 0.12835258 0.003332266
+9692         Tet2 1334.55458    -0.30177638 0.14346538 0.264566613
+17831        Tet3 4056.73296     0.04746862 0.09462516 0.928844939
+18612      Slc2a3  888.51957    -0.30725771 0.12294234 0.135087276
+26589       Dnmt1 1239.12404     0.36066619 0.09357767 0.003818395
+29149        Tet1 2887.26396     0.26498551 0.09076481 0.053943354
+33212      Dnmt3a 4115.28351     0.12389379 0.07609969 0.494633852
+  10_rna/requantified/models/salmon_p12_all_import_adjusted_normalized_counts.tsv   22196 rows
+
+ salmon_p12_all_import_unadjusted ~condition 
+  10_rna/requantified/models/salmon_p12_all_import_unadjusted_design.tsv   10 rows
+using counts and average transcript lengths from tximport
+22196 eligible, 25207 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_all_import_unadjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE        padj
+6481       Dnmt3b   40.61663     -0.6240087 0.34427742 0.384020131
+9470         Gclm  588.53276     -0.4616155 0.16602293 0.084460165
+9692         Tet2 1334.55458     -0.3245743 0.15219640 0.257143617
+17831        Tet3 4056.73296      0.0234703 0.09676080 0.951411496
+18612      Slc2a3  888.51957     -0.3718910 0.16714673 0.227491141
+26589       Dnmt1 1239.12404      0.3898131 0.10783601 0.009637019
+29149        Tet1 2887.26396      0.3251106 0.10277648 0.034448397
+33212      Dnmt3a 4115.28351      0.1260773 0.09467887 0.586515205
+  10_rna/requantified/models/salmon_p12_all_import_unadjusted_normalized_counts.tsv   22196 rows
+reading in files with read_tsv
+1 2 3 4 5 6 7 8 
+summarizing abundance
+summarizing counts
+summarizing length
+  10_rna/requantified/models/salmon_p12_original_only_estimated_gene_fragments.tsv   47403 rows
+  10_rna/requantified/models/salmon_p12_original_only_gene_tpm.tsv   47403 rows
+  10_rna/requantified/models/salmon_p12_original_only_gene_effective_lengths.tsv   47403 rows
+
+ salmon_p12_original_only_adjusted ~age + sex + condition 
+  10_rna/requantified/models/salmon_p12_original_only_adjusted_design.tsv   8 rows
+using counts and average transcript lengths from tximport
+21344 eligible, 26059 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_original_only_adjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange     lfcSE       padj
+6481       Dnmt3b   39.47984    -0.99978722 0.4316013 0.30807474
+9470         Gclm  569.29710    -0.56842774 0.1710753 0.03613552
+9692         Tet2 1241.18935    -0.33620249 0.1763429 0.54055774
+17831        Tet3 3646.41437     0.05329986 0.1335760 0.99776375
+18612      Slc2a3  844.24149    -0.42553031 0.1558549 0.14681979
+26589       Dnmt1 1091.43906     0.40159316 0.1374090 0.09755735
+29149        Tet1 2567.87005     0.32188139 0.1270065 0.21537034
+33212      Dnmt3a 3693.29295     0.13672968 0.1188813 0.92530469
+  10_rna/requantified/models/salmon_p12_original_only_adjusted_normalized_counts.tsv   21344 rows
+
+ salmon_p12_original_only_unadjusted ~condition 
+  10_rna/requantified/models/salmon_p12_original_only_unadjusted_design.tsv   8 rows
+using counts and average transcript lengths from tximport
+21344 eligible, 26059 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_original_only_unadjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange     lfcSE       padj
+6481       Dnmt3b   39.47984    -1.01917916 0.3818158 0.15899354
+9470         Gclm  569.29710    -0.45981544 0.2031220 0.31264278
+9692         Tet2 1241.18935    -0.35463541 0.1705261 0.39793639
+17831        Tet3 3646.41437     0.01209467 0.1276347 0.99126374
+18612      Slc2a3  844.24149    -0.42993533 0.2041709 0.38700251
+26589       Dnmt1 1091.43906     0.40574215 0.1427752 0.11371162
+29149        Tet1 2567.87005     0.36894859 0.1154122 0.05222084
+33212      Dnmt3a 3693.29295     0.14572618 0.1201466 0.75030582
+  10_rna/requantified/models/salmon_p12_original_only_unadjusted_normalized_counts.tsv   21344 rows
+reading in files with read_tsv
+1 2 3 4 5 6 7 8 9 
+summarizing abundance
+summarizing counts
+summarizing length
+  10_rna/requantified/models/salmon_p12_no_largest_estimated_gene_fragments.tsv   47403 rows
+  10_rna/requantified/models/salmon_p12_no_largest_gene_tpm.tsv   47403 rows
+  10_rna/requantified/models/salmon_p12_no_largest_gene_effective_lengths.tsv   47403 rows
+
+ salmon_p12_no_largest_adjusted ~age + sex + condition 
+  10_rna/requantified/models/salmon_p12_no_largest_adjusted_design.tsv   9 rows
+using counts and average transcript lengths from tximport
+21600 eligible, 25803 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_no_largest_adjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange      lfcSE       padj
+6481       Dnmt3b   38.50215     -0.7789365 0.36317870 0.30383326
+9470         Gclm  539.16687     -0.4941868 0.14273050 0.01726490
+9692         Tet2 1218.23571     -0.2761266 0.14835843 0.44981162
+17831        Tet3 3637.84979      0.0430381 0.10632001 0.98063977
+18612      Slc2a3  804.47876     -0.3291195 0.13322014 0.17776429
+26589       Dnmt1 1103.82705      0.3582864 0.10946531 0.02973545
+29149        Tet1 2551.17920      0.2625831 0.10400281 0.15966003
+33212      Dnmt3a 3632.41712      0.1226225 0.09192296 0.73662385
+  10_rna/requantified/models/salmon_p12_no_largest_adjusted_normalized_counts.tsv   21600 rows
+
+ salmon_p12_no_largest_unadjusted ~condition 
+  10_rna/requantified/models/salmon_p12_no_largest_unadjusted_design.tsv   9 rows
+using counts and average transcript lengths from tximport
+21600 eligible, 25803 below count filter
+estimating size factors
+using 'avgTxLength' from assays(dds), correcting for library size
+estimating dispersions
+gene-wise dispersion estimates
+mean-dispersion relationship
+final dispersion estimates
+fitting model and testing
+  10_rna/requantified/models/salmon_p12_no_largest_unadjusted_genes.tsv   48440 rows
+      gene_symbol   baseMean log2FoldChange     lfcSE       padj
+6481       Dnmt3b   38.50215     -0.6664633 0.3835788 0.48419654
+9470         Gclm  539.16687     -0.5034711 0.1812267 0.10619020
+9692         Tet2 1218.23571     -0.2642763 0.1592841 0.52016610
+17831        Tet3 3637.84979      0.0377704 0.1099212 0.95217311
+18612      Slc2a3  804.47876     -0.4221036 0.1800482 0.23237367
+26589       Dnmt1 1103.82705      0.4066600 0.1222430 0.02876422
+29149        Tet1 2551.17920      0.2961496 0.1137182 0.14957451
+33212      Dnmt3a 3632.41712      0.1045356 0.1063249 0.79566328
+  10_rna/requantified/models/salmon_p12_no_largest_unadjusted_normalized_counts.tsv   21600 rows
+R version 4.5.3 (2026-03-11)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /home/ubuntu/miniconda3/envs/cleave/lib/libopenblasp-r0.3.32.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods  
+[8] base     
+
+other attached packages:
+ [1] ggplot2_4.0.3               DESeq2_1.50.2              
+ [3] SummarizedExperiment_1.40.0 Biobase_2.70.0             
+ [5] MatrixGenerics_1.22.0       matrixStats_1.5.0          
+ [7] GenomicRanges_1.62.1        Seqinfo_1.0.0              
+ [9] IRanges_2.44.0              S4Vectors_0.48.0           
+[11] BiocGenerics_0.56.0         generics_0.1.4             
+[13] tximport_1.38.2            
+
+loaded via a namespace (and not attached):
+ [1] SparseArray_1.10.8  lattice_0.22-9      hms_1.1.4          
+ [4] magrittr_2.0.4      grid_4.5.3          RColorBrewer_1.1-3 
+ [7] jsonlite_2.0.0      Matrix_1.7-5        scales_1.4.0       
+[10] codetools_0.2-20    abind_1.4-8         cli_3.6.5          
+[13] rlang_1.1.7         crayon_1.5.3        XVector_0.50.0     
+[16] bit64_4.6.0-1       withr_3.0.2         DelayedArray_0.36.0
+[19] S4Arrays_1.10.1     tools_4.5.3         parallel_4.5.3     
+[22] tzdb_0.5.0          BiocParallel_1.44.0 dplyr_1.2.0        
+[25] locfit_1.5-9.12     vctrs_0.7.2         R6_2.6.1           
+[28] lifecycle_1.0.5     bit_4.6.0           vroom_1.7.0        
+[31] pkgconfig_2.0.3     pillar_1.11.1       gtable_0.3.6       
+[34] glue_1.8.0          data.table_1.17.8   Rcpp_1.1.1         
+[37] tibble_3.3.1        tidyselect_1.2.1    farver_2.1.2       
+[40] labeling_0.4.3      readr_2.2.0         compiler_4.5.3     
+[43] S7_0.2.1           
+Sat Dec 26 11:53:04 UTC 2026

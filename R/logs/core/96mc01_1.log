@@ -1,0 +1,75 @@
+Tue Dec 29 02:25:57 UTC 2026
+Rscript 96_matched_centers/section_96mc01_center_contrasts.R
+8e5333b2ec815f9768c98ef4b668e779a301917993ec14c01ce109f301f44061  96_matched_centers/section_96mc01_center_contrasts.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  assignment group    adult_control    adult_mutant    n      mass adult_T_c
+1       w12F    Ac evoC-Bap1-ctrl-F evoC-Bap1-mut-F 1486 0.9710635  64.20071
+2       w12F    KR evoC-Bap1-ctrl-F evoC-Bap1-mut-F  548 0.9601775  63.57848
+3       w22F    Ac evoC-Bap1-ctrl-F evoC-Bap1-mut-F 1536 0.9700167  64.36490
+4       w22F    KR evoC-Bap1-ctrl-F evoC-Bap1-mut-F  559 0.9689529  63.88751
+  adult_T_m
+1  71.66387
+2  55.90584
+3  71.54782
+4  56.29332
+# A tibble: 8 × 9
+  group stage code      H     M     T condition typed untyped
+  <chr> <chr> <chr> <dbl> <dbl> <dbl> <chr>     <dbl>   <dbl>
+1 Ac    P12   c      7.07  22.3  29.5 control    29.4  0.109 
+2 Ac    P12   m      7.64  24.7  32.5 mutant     32.4  0.111 
+3 Ac    adult c     23.7   40.4  64.2 control    64.1  0.158 
+4 Ac    adult m     22.3   49.1  71.5 mutant     71.4  0.158 
+5 KR    P12   c      7.37  22.4  29.9 control    29.8  0.103 
+6 KR    P12   m      7.36  22.5  30.0 mutant     29.9  0.0907
+7 KR    adult c     22.8   40.7  63.6 control    63.5  0.169 
+8 KR    adult m     20.5   35.4  56.1 mutant     56.0  0.140 
+# A tibble: 2 × 6
+  group     M     H     T    CAC   untyped
+  <chr> <dbl> <dbl> <dbl>  <dbl>     <dbl>
+1 Ac     8.75 -1.46  7.29  4.27   0.000156
+2 KR    -5.26 -2.24 -7.52 -0.947 -0.0285  
+# A tibble: 6 × 7
+  group zone  estimate pairs     se pool_lo pool_hi
+  <chr> <chr>    <dbl> <int>  <dbl>   <dbl>   <dbl>
+1 Ac    core     7.29      4 0.425    5.94    8.64 
+2 Ac    mid      3.78      4 0.254    2.97    4.59 
+3 Ac    outer    2.88      4 0.116    2.51    3.24 
+4 KR    core    -7.52      4 0.182   -8.10   -6.95 
+5 KR    mid      0.254     4 0.113   -0.107   0.614
+6 KR    outer    1.24      4 0.0594   1.05    1.43 
+# A tibble: 6 × 4
+  group field               assignments  value
+  <chr> <chr>                     <int>  <dbl>
+1 Ac    Ub_size                       8  0.754
+2 Ac    center1k_adult_ac_D           8 -1.01 
+3 Ac    center1k_adult_ub_D           8  0.754
+4 KR    Ub_size                       8  0.753
+5 KR    center1k_adult_ac_D           8  0.207
+6 KR    center1k_adult_ub_D           8  0.754
+Saved all developmental groups, pool changes and mark means in 96_matched_centers/tables 
+	Command being timed: "Rscript 96_matched_centers/section_96mc01_center_contrasts.R"
+	User time (seconds): 0.83
+	System time (seconds): 0.08
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.92
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 120180
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 35870
+	Voluntary context switches: 25
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 72
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:25:58 UTC 2026

@@ -1,0 +1,11 @@
+Sun Dec 27 10:49:26 UTC 2026
+/data2/codex/work/environments/astra/bin/python -B verification/rna/check_67_connected.py
+720 products, 3 differences
+tables/atac_mixture_windows.tsv.gz uncompressed 4aac562c4c5540c57d0dea072690780500d95a06cd221e86472949ebfc35a603 ff58c3571bfbae500a4cb653594c0d3afe962f3dd0d6c528eaa2231086c574e2 False
+tables/ring_dosage.tsv exact d6e39f6550fa71861ab28bca99e7a975fe7ff5af297c9a7fb7826a6dc40a410e 06a6ba2ad405db8a6dcb4c63ce71302130ca8b2222414f89a0167b628f9c63ea False
+tables/ring_exceptions.tsv exact 04b5be18211e302c31f351fa010798b68d14ee24938d48dd3aa4617cc70dd9c9 9543bcde4b6d7f995888947fa041ed69cee6209b9ca6ce23062d9f6222ec61ee False
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/rna/check_67_connected.py", line 44, in <module>
+    if fail:raise ValueError("See "+str(dest))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: See verification/rna/67_connected.tsv

@@ -1,0 +1,82 @@
+Mon Dec 28 21:52:47 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90j_rna_counts.R
+5478500eec84fbb600969af56223afbc1d99b99d85dc021943a331ea58652846  90_genotype/section_90j_rna_counts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   record  mate               spot read_length
+    <int> <int>             <char>       <int>
+1:   2280     1 SRR37101560.208532         101
+2:   2281     1 SRR37101560.237144         101
+3:   2282     1 SRR37101560.366467         101
+            library  bap1 cre25 cre22 other
+             <char> <int> <int> <int> <int>
+ 1: RNAseqLateCtrl1   356     0     0     0
+ 2: RNAseqLateCtrl2   560     0     0     0
+ 3: RNAseqLateCtrl3   503     0     0     0
+ 4: RNAseqLateCtrl4   353     0     0     0
+ 5: RNAseqLateCtrl5   507     0     0     0
+ 6: RNAseqLateCtrl6   531    40    40     0
+ 7: RNAseqLateCtrl7   582     0     0     0
+ 8:  RNAseqLateMut1   341     4     4     0
+ 9:  RNAseqLateMut2   740    10    10     0
+10:  RNAseqLateMut3   756     6     6     0
+11:  RNAseqLateMut4   466     1     2     0
+12:  RNAseqLateMut5   419     2     2     0
+13:  RNAseqLateMut6   546     8     8     0
+14:  RNAseqLateMut7   389    10    10     0
+   record        library offset   feature                      kmer
+    <int>         <char>  <int>    <char>                    <char>
+1:   3535 RNAseqLateMut1     43 junc_5_13 TCCCCTTCCGCTTGTATCTCAGGAC
+2:   3535 RNAseqLateMut1     44 junc_5_13 CCCCTTCCGCTTGTATCTCAGGACT
+3:   3535 RNAseqLateMut1     45 junc_5_13 CCCTTCCGCTTGTATCTCAGGACTG
+4:   3535 RNAseqLateMut1     46 junc_5_13 CCTTCCGCTTGTATCTCAGGACTGA
+Error in colnamesInt(x, names(on), check_dups = FALSE) : 
+  argument specifying columns received non-existing column(s): cols[2]='feature'
+Calls: [ -> [.data.table -> colnamesInt
+Execution halted
+Command exited with non-zero status 1
+	Command being timed: "Rscript 90_genotype/section_90j_rna_counts.R"
+	User time (seconds): 2.17
+	System time (seconds): 0.08
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.25
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 154304
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 4
+	Minor (reclaiming a frame) page faults: 47426
+	Voluntary context switches: 34
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 528
+	File system outputs: 5504
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 1
+status=1
+Mon Dec 28 21:52:49 UTC 2026

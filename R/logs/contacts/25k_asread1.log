@@ -1,0 +1,115 @@
+Mon Dec 28 23:17:52 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep PWD=/data2/bap1-r/work/contacts/sweep/as_read/project
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25k_repairing.R
+59e3c39e276b405e5a8fd5f2966db3462a338a5efed22dec3e3a4f6cf6ed237c  25_assays/section_25k_repairing.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       pairing              ctrl              mut active_up active_none
+        <char>            <char>           <char>     <num>       <num>
+1:    original H3K27me3LateCtrl1 H3K27me3LateMut1 1.0815074   0.3122190
+2:    original H3K27me3LateCtrl2 H3K27me3LateMut2 1.3317113   0.9438854
+3:    original H3K27me3LateCtrl3 H3K27me3LateMut3 1.1375321   0.2531953
+4:    original H3K27me3LateCtrl4 H3K27me3LateMut4 0.9912304   0.3967872
+5: alternative H3K27me3LateCtrl1 H3K27me3LateMut1 1.0815074   0.3122190
+6: alternative H3K27me3LateCtrl2 H3K27me3LateMut2 1.3317113   0.9438854
+7: alternative H3K27me3LateCtrl3 H3K27me3LateMut4 1.1868768   0.7320876
+8: alternative H3K27me3LateCtrl4 H3K27me3LateMut3 0.9418858  -0.0821051
+   up_minus_none    me3_only me3_minus_quiet    direct
+           <num>       <num>           <num>     <num>
+1:     0.7692884 -0.25284573    -0.292878517 0.7692884
+2:     0.3878259 -0.29427001    -0.456631857 0.3878259
+3:     0.8843368 -0.08637234    -0.008980707 0.8843368
+4:     0.5944432 -0.31595553    -0.409670755 0.5944432
+5:     0.7692884 -0.25284573    -0.292878517 0.7692884
+6:     0.3878259 -0.29427001    -0.456631857 0.3878259
+7:     0.4547892 -0.44430795    -0.628760368 0.4547892
+8:     1.0239909  0.04198008     0.210108907 1.0239909
+           assay  cohort         quantity n_pairings original_adj original_neg
+          <char>  <char>           <char>      <int>        <num>       <char>
+ 1: RING1B_adult primary   bivalent__down          6  -0.53903837          3/3
+ 2: RING1B_adult primary     me3_only__up          6   0.83444289          0/3
+ 3: RING1B_adult primary   me3_only__down          6  -0.21712672          3/3
+ 4: RING1B_adult primary           active          6   0.02100761          1/3
+ 5: RING1B_adult primary         bivalent          6  -0.13633620          3/3
+ 6: RING1B_adult primary         me3_only          6  -0.08454834          2/3
+ 7: RING1B_adult primary            ov_up          6   0.41701449          0/3
+ 8: RING1B_adult primary          ov_down          6  -0.24155603          3/3
+ 9: RING1B_adult primary   ov_up_readable          6   0.41641503          0/3
+10: RING1B_adult primary ov_down_readable          6  -0.23907969          3/3
+11: RING1B_adult primary              hox          6  -0.42549333          3/3
+        adj_min     adj_max  neg_counts original_raw raw_neg_counts
+          <num>       <num>      <char>        <num>         <char>
+ 1: -0.53903837 -0.53903837         3/3   -0.7876128            3/3
+ 2:  0.83444289  0.83444289         0/3    0.4066393        0/3,1/3
+ 3: -0.21712672 -0.21712672         3/3   -0.4667086        1/3,2/3
+ 4:  0.02100761  0.02100761     1/3,2/3   -0.1966326        2/3,3/3
+ 5: -0.13633620 -0.13633620         3/3   -0.3910521        1/3,2/3
+ 6: -0.08454834 -0.08454834 1/3,2/3,3/3   -0.2997966        1/3,2/3
+ 7:  0.41701449  0.41701449         0/3    0.1086209            1/3
+ 8: -0.24155603 -0.24155603         3/3   -0.4689210        2/3,3/3
+ 9:  0.41641503  0.41641503         0/3    0.1089571            1/3
+10: -0.23907969 -0.23907969         3/3   -0.4680843        2/3,3/3
+11: -0.42549333 -0.42549333         3/3   -0.6819277            3/3
+          assay                  kind   R_quiet raw::me3_only raw::quiet
+         <char>                <char>     <num>         <num>      <num>
+1: RING1B_adult   deleted mut vs ctrl 0.5841729     0.7827575  0.5005700
+2: RING1B_adult     same label (ctrl) 1.0149998     0.2623095  0.2680719
+3: RING1B_adult      same label (mut) 1.1352880     0.6350620  0.4509231
+4: RING1B_adult undeleted mut vs ctrl 1.0196627     0.1794566  0.1686109
+   adj::ov_up adj::ov_down  adj::hox adj::me3_only adj::bivalent__down
+        <num>        <num>     <num>         <num>               <num>
+1: 0.39561443    0.3165332 0.5125048    0.20041774          0.64113763
+2: 0.12742057    0.1261789 0.2466046    0.11479810          0.07972779
+3: 0.01673037    0.1705494 0.2516839    0.18687154          0.12201532
+4: 0.41813294    0.1657211 0.3123929    0.06774246          0.49162880
+   adj::me3_only__up
+               <num>
+1:         0.6899613
+2:         0.1242662
+3:         0.1681045
+4:         0.9170832
+Saved assignments and same-label controls in 25_assays/tables/reassignment 
+	Command being timed: "Rscript 25_assays/section_25k_repairing.R"
+	User time (seconds): 1.29
+	System time (seconds): 0.07
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 96424
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 30338
+	Voluntary context switches: 27
+	Involuntary context switches: 3
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 304
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:17:54 UTC 2026

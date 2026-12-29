@@ -1,0 +1,95 @@
+Sun Dec 27 14:28:41 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29z01_transcribed_enhancers.R
+41cd613e38abd1733d277c2869a3488a13f7a2f7d29f43580e3d63fb5b77da57  29_contacts/section_29z01_transcribed_enhancers.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘rtracklayer’ was built under R version 4.4.3 
+
+Attaching package: ‘data.table’
+
+The following object is masked from ‘package:GenomicRanges’:
+
+    shift
+
+The following object is masked from ‘package:IRanges’:
+
+    shift
+
+The following objects are masked from ‘package:S4Vectors’:
+
+    first, second
+
+                              name   bytes
+                            <char>   <num>
+1:  12864_2023_9368_MOESM8_ESM.txt    4272
+2:  12864_2023_9368_MOESM9_ESM.txt   85033
+3: 12864_2023_9368_MOESM10_ESM.txt 8827647
+4: 12864_2023_9368_MOESM11_ESM.txt  423935
+5:            mm9ToMm10.over.chain 1326806
+6:            mm10ToMm9.over.chain 2478455
+10 of 1664 robust transcribed enhancers meet the mm9 region
+Key: <TE>
+Empty data.table (0 rows and 11 cols): TE,mm9_chrom,mm9_start,mm9_end,cluster,chrom...
+       n    max_error max_eight_error
+   <int>        <num>           <num>
+1:    28 8.779064e-10       0.1266786
+   target     n nominal
+   <char> <int>   <int>
+1:   Zic1     9       6
+2:   Zic4     9       6
+Key: <TE>
+                       TE mm9_chrom mm9_start  mm9_end cluster  chrom    start
+                   <char>    <char>     <int>    <int>   <int> <char>    <int>
+1: chr9:90587922-90588212      chr9  90587922 90588212       1   chr9 90693084
+2: chr9:90587922-90588212      chr9  90587922 90588212       1   chr9 90693084
+        end target         r           p nominal
+      <int> <char>     <num>       <num>  <lgcl>
+1: 90693374   Zic1 0.8252587 0.000949224    TRUE
+2: 90693374   Zic4 0.7682353 0.003515039    TRUE
+Saved developmental enhancer coordinates and target assignments in 29_contacts/tables 
+	Command being timed: "Rscript 29_contacts/section_29z01_transcribed_enhancers.R"
+	User time (seconds): 7.68
+	System time (seconds): 0.45
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.14
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 747164
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 200354
+	Voluntary context switches: 51
+	Involuntary context switches: 15
+	Swaps: 0
+	File system inputs: 25592
+	File system outputs: 40
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:28:50 UTC 2026

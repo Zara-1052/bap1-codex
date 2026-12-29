@@ -1,0 +1,63 @@
+Sun Dec 27 10:07:23 UTC 2026
+Rscript 48_inside_genes/section_48a_gene_regions.R
+51c447089edc893227fb066a0d9feacb1239a3a509761bfbcdfb670a879fc8c7  48_inside_genes/section_48a_gene_regions.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+
+FALSE  TRUE 
+ 1081  3671 
+29 gene assignments have no unambiguous distant region
+  landmark            ensembl          gene
+1  ub_1287 ENSMUSG00000036972          Zic4
+2 ub_14150 ENSMUSG00000048540         Nhlh2
+3 ub_12734 ENSMUSG00000045174         Amer3
+4  ub_8255 ENSMUSG00000049295        Zfp219
+5  ub_6018 ENSMUSG00000037071          Scd1
+6 ub_16446 ENSMUSG00000037977 6430571L13Rik
+# A tibble: 7 × 7
+  part         landmarks pieces     bases   cre artifact   gap
+  <chr>            <int>  <int>     <int> <int>    <int> <int>
+1 core              4752   4752   1905552     0        0     0
+2 distant_body       731   1973 160363018     0        0     0
+3 flank             4752   9504  76032000     0       11     0
+4 gene               760    760 196143487     0      120     4
+5 promoter           760    760   1520760     0        5     0
+6 shoulder          4752   9504  17107200     0        0     0
+7 window            4752   4752  19012752     0        0     0
+   landmark chrom     start       end   cre artifact   gap     bp         part
+1    ub_127  chr1 176813659 176815660 FALSE    FALSE FALSE   2001     promoter
+2    ub_127  chr1 176814659 176919964 FALSE    FALSE FALSE 105305 distant_body
+3    ub_127  chr1 176814659 177020437 FALSE    FALSE FALSE 205778         gene
+4    ub_127  chr1 176919964 176927964 FALSE    FALSE FALSE   8000        flank
+5    ub_127  chr1 176927964 176929764 FALSE    FALSE FALSE   1800     shoulder
+6    ub_127  chr1 176927964 176931965 FALSE    FALSE FALSE   4001       window
+7    ub_127  chr1 176929764 176930165 FALSE    FALSE FALSE    401         core
+8    ub_127  chr1 176930165 176931965 FALSE    FALSE FALSE   1800     shoulder
+9    ub_127  chr1 176931965 176939965 FALSE    FALSE FALSE   8000        flank
+10   ub_127  chr1 176956752 177020072 FALSE    FALSE FALSE  63320 distant_body
+Saved the seven interval definitions in 48_inside_genes/connected_regions 
+	Command being timed: "Rscript 48_inside_genes/section_48a_gene_regions.R"
+	User time (seconds): 10.71
+	System time (seconds): 0.61
+	Percent of CPU this job got: 98%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1040940
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 6
+	Minor (reclaiming a frame) page faults: 277238
+	Voluntary context switches: 289
+	Involuntary context switches: 44
+	Swaps: 0
+	File system inputs: 6152
+	File system outputs: 50528
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 10:07:35 UTC 2026

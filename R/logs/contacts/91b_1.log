@@ -1,0 +1,88 @@
+Mon Dec 28 21:27:05 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs; export AUDIT_BAM_IDS=RING1B_260430_9_ctrl,MeCP2adult_S48mut1;  Rscript 91_alignment/section_91b_mate_qualities.R
+33a90488382a9838a3957c52275d7420c760cf7c4c39633a130c1d0f4951d69c  91_alignment/section_91b_mate_qualities.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+                                       name    ch  flag     pos mate_pos    mq
+                                     <char> <int> <int>   <int>    <int> <int>
+1: LH00444:523:23F7LGLT3:2:1196:27838:10528     1   163 3010812  3010837    24
+2: LH00444:523:23F7LGLT3:2:1225:41096:27821     1    99 3010812  3010837    42
+3: LH00444:523:23F7LGLT3:2:2168:17826:10127     1    99 3010812  3010840    42
+4: LH00444:523:23F7LGLT3:2:1196:27838:10528     1    83 3010837  3010812    24
+    tlen length
+   <int>  <int>
+1:   115     94
+2:   115    101
+3:   115    101
+4:  -115     90
+      ch    left  span   mq1   mq2 dupflag r1fwd tlen_pos equal_start width1
+   <int>   <int> <int> <int> <int>   <int> <int>    <int>       <int>  <int>
+1:     1 3010811   115    24    24       0     0        0           0     90
+2:     1 3010811   115    42    42       0     1        1           0    101
+   width2
+    <int>
+1:     94
+2:     90
+0 records still waiting for a mate at this block boundary
+             mark libraries      bytes
+           <char>     <int>      <i64>
+1:   RING1B_adult         1  485840180
+2: MeCP2GST_adult         1 1678944076
+2026-12-28 21:27:08 reading RING1B_260430_9_ctrl 
+2026-12-28 21:27:08 reading MeCP2adult_S48mut1 
+2026-12-28 21:27:33 RING1B_260430_9_ctrl 25 blocks
+2026-12-28 21:27:35 MeCP2adult_S48mut1 25 blocks
+2026-12-28 21:27:53 RING1B_260430_9_ctrl 6907595 pairs and 0 unmapped records
+2026-12-28 21:27:56 MeCP2adult_S48mut1 50 blocks
+2026-12-28 21:28:13 MeCP2adult_S48mut1 75 blocks
+2026-12-28 21:28:35 MeCP2adult_S48mut1 6938189 pairs and 21217205 unmapped records
+                    lib   pairs unmapped q15_primary q15_proper all_r1_positive
+                 <char>   <int>    <num>       <num>      <num>           <int>
+1: RING1B_260430_9_ctrl 6907595        0    12480648   12480648         3294493
+2:   MeCP2adult_S48mut1 6938189 21217205    14293669   12511754         3145691
+Saved 2 pair tables under /data2/bap1-r/work/contacts/sweep/pairs and QC under 91_alignment/tables/bam 
+	Command being timed: "Rscript 91_alignment/section_91b_mate_qualities.R"
+	User time (seconds): 130.42
+	System time (seconds): 5.98
+	Percent of CPU this job got: 150%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:30.48
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1766728
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 3
+	Minor (reclaiming a frame) page faults: 2429714
+	Voluntary context switches: 3515
+	Involuntary context switches: 356
+	Swaps: 0
+	File system inputs: 949264
+	File system outputs: 125392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:28:35 UTC 2026

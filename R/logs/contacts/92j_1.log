@@ -1,0 +1,84 @@
+Mon Dec 28 22:41:02 UTC 2026
+TMPDIR=/data2/bap1-r/work/contacts/sweep PATH=/data2/codex/work/environments/mariner_env/bin:/home/ubuntu/bap1-r-codex/packages/app-server-daemon/releases/0.180.0-x86_64-unknown-linux-musl/codex-path:/home/ubuntu/miniconda3/envs/picard_env/bin:/home/ubuntu/.local/bin:/home/ubuntu/miniconda3/condabin:/home/ubuntu/rnaseq/RSEM-1.3.3:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/bin:/data2/cleave/homer//bin/
+ Rscript 92_provenance/section_92j_pc1_orientation.R
+aa02c209b254653dc5e13c4f2812b25207f3f02fcbf80ac92264ba111afb5c9a  92_provenance/section_92j_pc1_orientation.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+      age  rows matched  ctrl   mut change        homer
+   <char> <int>   <int> <num> <num>  <num>        <num>
+1:    P13 95394   95394     0     0      0 3.333339e-10
+2:  adult 95394   95394     0     0      0 3.333339e-10
+There were 38 warnings (use warnings() to see them)
+   tested ntss_nonpositive ac_nonpositive me3_nonnegative
+    <int>            <int>          <int>           <int>
+1:    304                4              0             263
+                 age   minimum
+              <char>     <num>
+1:               P13 0.9563454
+2:             adult 0.9636774
+3: P13_vs_adult_ctrl 0.8235321
+      age  chrom    lib n_bins     rho_ntss rho_adult_ac_bp rho_adult_me3_bp
+   <char> <char> <char>  <int>        <num>           <num>            <num>
+1:    P13   chr7 mut_M1   5501 -0.008410157       0.2646232        0.2218949
+2:    P13   chr7 mut_M2   5501 -0.013210762       0.2582299        0.2234384
+3:    P13   chr7 mut_M3   5501 -0.011652925       0.2611775        0.2222706
+4:    P13   chr7    mut   5501 -0.011087522       0.2615074        0.2227929
+   rho_adult_ub_bp
+             <num>
+1:       0.3743486
+2:       0.3725913
+3:       0.3740049
+4:       0.3740366
+            col    minimum     median    maximum positive     n
+         <char>      <num>      <num>      <num>    <int> <int>
+1:     P13_ctrl  0.2956309  0.3533320  0.4851444       19    19
+2:      P13_mut  0.2539856  0.3325583  0.4536728       19    19
+3:   P13_change -0.3457380 -0.2546973 -0.1344466        0    19
+4:   adult_ctrl  0.4003098  0.4727509  0.5414705       19    19
+5:    adult_mut  0.3846504  0.4566967  0.5283773       19    19
+6: adult_change -0.2612333 -0.1576686 -0.0700543        0    19
+Saved 703 separate 50 bp orientation checks under 92_provenance/tables/pc1 
+	Command being timed: "Rscript 92_provenance/section_92j_pc1_orientation.R"
+	User time (seconds): 5.25
+	System time (seconds): 0.31
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:05.90
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 409892
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 222
+	Minor (reclaiming a frame) page faults: 142286
+	Voluntary context switches: 475
+	Involuntary context switches: 27
+	Swaps: 0
+	File system inputs: 119904
+	File system outputs: 9392
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:41:08 UTC 2026

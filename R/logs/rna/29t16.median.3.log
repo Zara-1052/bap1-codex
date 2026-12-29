@@ -1,0 +1,54 @@
+Sun Dec 27 15:51:38 UTC 2026
+BAP1_WORKERS=2 BAP1_TAKEI_PROFILES=median Rscript 29_takei/section_29t16_image_prediction.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+     bin_id     observed   baseline with_images
+     <char>        <num>      <num>       <num>
+1: chr1-g15 -0.004309783 0.01386572  0.03283590
+2: chr1-g16 -0.042267876 0.09314805  0.06921577
+3: chr1-g17 -0.025928437 0.14482144  0.10699220
+4: chr1-g18 -0.104575899 0.10848695  0.07569062
+5: chr1-g19 -0.044323285 0.04077281  0.01087722
+6: chr1-g20 -0.082565088 0.07467824  0.02590244
+Chr1 regional H3K27me3 squared error 47.6583 before and 44.13089 after adding granule channels
+median regional minimal 10873 rows, 42 models
+median regional context 10873 rows, 42 models
+median regional normal 10873 rows, 42 models
+median regional joint 10873 rows, 42 models
+median sites minimal 4541 rows, 42 models
+median sites context 4541 rows, 42 models
+median sites normal 4541 rows, 42 models
+median sites joint 4541 rows, 42 models
+median single minimal 2476 rows, 42 models
+median single context 2476 rows, 42 models
+median single normal 2476 rows, 42 models
+median single joint 2476 rows, 42 models
+    population  adjust     n n_held   baseline        q2         delta
+        <char>  <char> <int>  <int>      <num>     <num>         <num>
+ 1:   regional minimal 10873   2569 0.06275435 0.1664738  0.1037194069
+ 2:   regional context 10873   2569 0.28461222 0.3022744  0.0176621686
+ 3:   regional  normal 10873   2569 0.40556654 0.4129322  0.0073656223
+ 4:   regional   joint 10873   2569 0.63644210 0.6585318  0.0220897077
+ 5:      sites minimal  4541    793 0.08818646 0.1243349  0.0361484696
+ 6:      sites context  4541    793 0.20576587 0.2160759  0.0103100446
+ 7:      sites  normal  4541    793 0.21446890 0.2224957  0.0080267827
+ 8:      sites   joint  4541    793 0.42812705 0.4254001 -0.0027269172
+ 9:     single minimal  2476    479 0.08734915 0.1249079  0.0375587460
+10:     single context  2476    479 0.19616723 0.2026143  0.0064471209
+11:     single  normal  2476    479 0.20256041 0.2077072  0.0051467607
+12:     single   joint  2476    479 0.41762151 0.4167292 -0.0008922917
+              low         high improved   held_delta
+            <num>        <num>    <num>        <num>
+ 1:  0.0770608690 1.249950e-01       18  0.054737712
+ 2:  0.0055452502 3.040412e-02       14 -0.003593549
+ 3:  0.0024963639 1.401289e-02       16  0.015403635
+ 4:  0.0150451797 3.265416e-02       19  0.043426327
+ 5:  0.0261250554 4.792421e-02       16  0.041465539
+ 6:  0.0008186236 1.769076e-02       11 -0.016559983
+ 7: -0.0006612742 1.482177e-02       11 -0.008440017
+ 8: -0.0058177663 1.361372e-05        5 -0.004924402
+ 9:  0.0233183892 5.076878e-02       16  0.028789164
+10: -0.0057973079 1.692990e-02        9 -0.025135777
+11: -0.0058352194 1.386818e-02       11 -0.015888723
+12: -0.0059432030 3.472451e-03       10 -0.004964216
+Saved 4828 Q² increments and individual chromosome errors in 29_takei/tables/transfer 
+Sun Dec 27 15:52:25 UTC 2026

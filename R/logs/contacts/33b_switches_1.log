@@ -1,0 +1,102 @@
+Sat Dec 26 13:49:51 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 33_compartments/section_33b_switches.R
+126d7947ddf78eb5dd737b4596647e6a09b937394b66a285ed5214af48d5c721  33_compartments/section_33b_switches.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       reconstructed
+        flips held mid
+  flips   217    0   0
+  held      0  329   0
+  mid       0    0 270
+   records RNA_rows genes
+     <int>    <int> <int>
+1:     816      472   325
+            field     n        rho             p
+           <char> <int>      <num>         <num>
+1: log2FoldChange   472  0.2342549  2.638094e-07
+2:     dTransA_KO   816  0.8958826 4.959312e-289
+3:         dK27ac    86  0.5750554  7.006279e-09
+4:        dK27me3   805 -0.2609440  5.359555e-14
+5:        dK119ub   700  0.4534888  8.407873e-37
+                 group trajectory candidate_bins n_bins n_100kb n_5Mb
+                <char>     <char>          <int>  <int>   <int> <int>
+1:            original         AB           7128   1414     816   196
+2:           half_open         AB           7128   1414     816   196
+3:               clean         AB           6872   1376     802   195
+4:             overlap         AB           6753   1348     790   195
+5: different_intervals         AB            119     28      27    25
+6:            unmarked         AB          76228   4316    1910   270
+7:          all_usable         AB          88448   6387    2316   281
+   n_shared_bp n_dpc_over_0.2 n_mutant_A n_mutant_A_and_dpc_over_0.2
+         <int>          <int>      <int>                       <int>
+1:        1385            604        430                         373
+2:        1385            604        430                         373
+3:        1348            589        419                         363
+4:        1348            583        416                         362
+5:           0              6          3                           1
+6:           0           1120        806                         623
+7:        1348           1968       1408                        1136
+   early_control early_mutant adult_control adult_mutant early_shift
+           <num>        <num>         <num>        <num>       <num>
+1:     0.4941429    0.7026106    -0.4464361   -0.2453472   0.2084677
+2:     0.4941429    0.7026106    -0.4464361   -0.2453472   0.2084677
+3:     0.4934734    0.7018551    -0.4457522   -0.2436989   0.2083818
+4:     0.4951140    0.7023969    -0.4426761   -0.2385831   0.2072829
+5:     0.4144881    0.6757738    -0.5938452   -0.4899881   0.2612857
+6:     0.4505371    0.6439326    -0.4690748   -0.3702062   0.1933954
+7:     0.4693511    0.6678307    -0.4622868   -0.3335489   0.1984797
+   adult_shift  interaction median_interaction
+         <num>        <num>              <num>
+1:  0.20108887 -0.007378831        -0.04000000
+2:  0.20108887 -0.007378831        -0.04000000
+3:  0.20205329 -0.006328488        -0.03733333
+4:  0.20409298 -0.003189911        -0.03400000
+5:  0.10385714 -0.157428571        -0.18166667
+6:  0.09886855 -0.094526877        -0.10583333
+7:  0.12873791 -0.069741767        -0.08800000
+Saved switch counts and original 100 kb group checks in 33_compartments/tables 
+	Command being timed: "Rscript 33_compartments/section_33b_switches.R"
+	User time (seconds): 3.84
+	System time (seconds): 0.63
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.36
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 450464
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 297567
+	Voluntary context switches: 1896
+	Involuntary context switches: 33
+	Swaps: 0
+	File system inputs: 256
+	File system outputs: 15176
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 13:49:56 UTC 2026

@@ -1,0 +1,94 @@
+Sat Dec 26 12:18:43 UTC 2026
+Rscript 19_long_genes/section_19f_matched_responses.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  n1 n0     ess1     ess0   largest1   largest0
+1 65 33 47.73403 26.05417 0.04812688 0.06853936
+             name                gid panel       weight
+10  A830018L16Rik ENSMUSG00000057715   Brd  0.010438487
+122         Cdh20 ENSMUSG00000050840   Etv -0.043209317
+129          Cdh7 ENSMUSG00000026312   Brd  0.004907878
+140       Tmem163 ENSMUSG00000026347   Etv -0.033494106
+147        Atp2b4 ENSMUSG00000026463   Brd  0.034581356
+160        Brinp3 ENSMUSG00000035131   Brd  0.003046471
+                 sample mutant brd_score etv_score difference
+SRR37101516 SRR37101516   TRUE  8.809627  8.310697  0.4989303
+SRR37101527 SRR37101527   TRUE  8.651421  8.328125  0.3232958
+SRR37101538 SRR37101538   TRUE  8.706758  8.298271  0.4084867
+SRR37101549 SRR37101549  FALSE  9.036787  8.464289  0.5724973
+SRR37101560 SRR37101560  FALSE  8.974104  8.369133  0.6049709
+SRR37101571 SRR37101571  FALSE  9.009851  8.399995  0.6098565
+SRR37101582 SRR37101582  FALSE  9.033389  8.283648  0.7497413
+SRR37101593 SRR37101593  FALSE  9.013101  8.473765  0.5393359
+SRR37101600 SRR37101600   TRUE  8.717519  8.468118  0.2494016
+SRR37101601 SRR37101601   TRUE  8.764759  8.358032  0.4067268
+SRR37101602 SRR37101602   TRUE  8.746668  8.354766  0.3919016
+SRR37101608 SRR37101608   TRUE  8.748418  8.448137  0.3002813
+SRR37101609 SRR37101609  FALSE  9.024015  8.324849  0.6991653
+SRR37101610 SRR37101610  FALSE  9.020114  8.371597  0.6485173
+    estimate         se df         lo         hi      ctrl      mut n_ctrl
+1 -0.2635801 0.04734956  8 -0.3727683 -0.1543918 0.6320121 0.368432      7
+  n_mut smallest_pair largest_pair
+1     7    -0.5003397  -0.04040556
+     summary n_chr   min_drop   max_drop     chr_lo      chr_hi
+1 -0.2635801    19 -0.3168429 -0.2149069 -0.4930739 -0.03408616
+19_long_genes/tables/lab100_weights.tsv.gz 2594 rows, 27 columns
+19_long_genes/tables/lab100_balance.tsv.gz 594 rows, 9 columns
+                      covariate       mean1       mean0 std_difference
+1                    log_length 18.06982483 18.06982483  -1.311208e-09
+2                       density  9.85759173  9.85759173  -9.375551e-10
+3                     normal_ex  7.44089438  7.44089438  -2.420194e-09
+4                        P14_ex  7.27450860  7.27450860  -1.276077e-09
+5                         P7_ex  6.34775193  6.34775193   2.594307e-09
+6  adult_GC_defined_specificity  0.30916853  0.30916853   2.776049e-09
+7                        d8_enh  0.23027201  0.23027201   3.086388e-09
+8                       d14_enh  0.29910438  0.29910438  -8.324153e-10
+9                      d14_gene  0.06276181  0.06276181  -3.851343e-10
+10                    d4_signal -3.80634041 -3.80634041  -5.031690e-10
+11                    d8_signal -3.57351016 -3.57351016  -2.867141e-09
+12                   d14_signal -3.48193872 -3.48193872  -1.208539e-09
+13                wt_brd_signal -3.80703792 -3.80703792  -1.327992e-10
+14                    enh_touch  0.16894374  0.16894374   1.589649e-09
+19_long_genes/tables/lab100_contrasts.tsv.gz 2178 rows, 34 columns
+19_long_genes/tables/lab100_libraries.tsv.gz 11220 rows, 10 columns
+19_long_genes/tables/lab100_groups.tsv.gz 680 rows, 22 columns
+  metric     estimate          lo          hi      chr_lo      chr_hi
+1    enh -0.097726845 -0.15179699 -0.04365670 -0.21491762  0.01946393
+2   gene -0.010770373 -0.06435294  0.04281219 -0.09705411  0.07551337
+3     ac -0.237856250 -0.29237945 -0.18333305 -0.45706248 -0.01865002
+4     ub  0.001560537 -0.03381778  0.03693886 -0.12911502  0.13223609
+5     mc  1.686115544  1.47318113  1.89904995  0.31420822  3.05802287
+6    hmc -1.595638621 -1.76790386 -1.42337338 -2.47387722 -0.71740002
+7  share -1.898448868 -2.09318269 -1.70371505 -3.12070341 -0.67619432
+8  exons -0.263580055 -0.37276833 -0.15439178 -0.49307395 -0.03408616
+19_long_genes/tables/lab25_weights.tsv.gz 2594 rows, 27 columns
+19_long_genes/tables/lab25_balance.tsv.gz 594 rows, 9 columns
+                      covariate       mean1       mean0 std_difference
+1                    log_length 18.05805613 18.05805613   5.669059e-10
+2                       density  9.88122861  9.88122861   2.956645e-10
+3                     normal_ex  7.34385833  7.34385833   5.320188e-10
+4                        P14_ex  7.18196715  7.18196715  -9.826821e-10
+5                         P7_ex  6.38557505  6.38557505  -6.053151e-11
+6  adult_GC_defined_specificity  0.24478747  0.24478747  -4.759219e-10
+7                        d8_enh  0.22484959  0.22484959  -1.080896e-09
+8                       d14_enh  0.28883278  0.28883278  -3.322561e-10
+9                      d14_gene  0.04675753  0.04675753  -4.948582e-10
+10                    d4_signal -3.82389112 -3.82389112  -1.067834e-09
+11                    d8_signal -3.60493518 -3.60493518   1.240913e-09
+12                   d14_signal -3.51762361 -3.51762361  -1.270251e-09
+13                wt_brd_signal -3.81890252 -3.81890252   5.100475e-10
+14                    enh_touch  0.16058060  0.16058060   5.787647e-10
+19_long_genes/tables/lab25_contrasts.tsv.gz 2178 rows, 34 columns
+19_long_genes/tables/lab25_libraries.tsv.gz 11220 rows, 10 columns
+19_long_genes/tables/lab25_groups.tsv.gz 680 rows, 22 columns
+  metric      estimate          lo          hi      chr_lo      chr_hi
+1    enh -0.1309724047 -0.15209583 -0.10984898 -0.26359325  0.00164844
+2   gene  0.0009609481 -0.06374276  0.06566466 -0.09053789  0.09245979
+3     ac -0.2437147321 -0.29562490 -0.19180457 -0.46678860 -0.02064086
+4     ub  0.0039068337 -0.02728864  0.03510231 -0.12554534  0.13335901
+5     mc  1.6073543219  1.40461906  1.81008959  0.21619575  2.99851289
+6    hmc -1.5945079986 -1.76693584 -1.42208016 -2.45660787 -0.73240813
+7  share -1.8877874510 -2.07380375 -1.70177116 -3.07109828 -0.70447662
+8  exons -0.2926135278 -0.40828371 -0.17694335 -0.52124766 -0.06397939
+Sat Dec 26 12:19:13 UTC 2026

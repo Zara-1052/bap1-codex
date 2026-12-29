@@ -1,0 +1,58 @@
+Tue Dec 29 03:21:09 UTC 2026
+Rscript 97_chromatin_discussion/section_97c21_three_marks.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  landmark                  id10   gene_symbol                  id25    name
+1 ub_17454 ENSMUSG00000034156.16        Bzrap1 ENSMUSG00000034156.16 Tspoap1
+2   ub_120 ENSMUSG00000036242.14 3632451O06Rik ENSMUSG00000036242.15   Armh4
+3   ub_174 ENSMUSG00000061859.16         Inadl ENSMUSG00000061859.17    Patj
+4  ub_6366 ENSMUSG00000037172.14 E330009J07Rik ENSMUSG00000037172.14 Dennd11
+5 ub_10389 ENSMUSG00000009569.14          Mkl2 ENSMUSG00000009569.14   Mrtfb
+6  ub_9746 ENSMUSG00000034575.11         Papd7 ENSMUSG00000034575.13  Tent4a
+  sites same_gene displaced selected outside_model below_minimum eligible
+1  4752      2024      1075      949            11           178      760
+  minimum_base_mean fdr_below me1_min_decline k36_min_change
+1               100      0.05            0.25            0.1
+$me1
+[1] 1 3
+
+$me1_hold
+[1] 2 4
+
+$di
+[1] 1 4
+
+$tri
+[1] 2 5
+
+$k36_hold
+[1] 3 6
+
+  landmark chrom   center                 id10                 id25  gene
+1   ub_153 chr14 93826421 ENSMUSG00000055421.8 ENSMUSG00000055421.8 Pcdh9
+  rna_symbol   use_me1  held_me1 use_tri   held_tri     use_k    held_k  me1
+1      Pcdh9 -1.118432 -1.449549 -0.3429 -0.4539254 0.4011188 0.3280211 TRUE
+   tri   di code confirmed baseMean log2FoldChange         padj down
+1 TRUE TRUE    7      TRUE 3166.146     -0.6621009 4.303508e-34 TRUE
+# A tibble: 2 × 7
+  confirmed     n  down low_gain   low  gain percent
+  <lgl>     <int> <int>    <int> <int> <int>   <dbl>
+1 FALSE       716   213      141   676   158    29.7
+2 TRUE         44    35       21    44    21    79.5
+35 of 248 supported decreases
+# A tibble: 4 × 6
+  sample              batch condition sex    mice registered
+  <chr>               <int> <chr>     <chr> <int>      <int>
+1 evoC-Bap1-ctrl-F-B2     2 ctrl      F         3          3
+2 evoC-Bap1-ctrl-M-B2     2 ctrl      M         3          3
+3 evoC-Bap1-mut-F-B2      2 mut       F         3          3
+4 evoC-Bap1-mut-M-B2      2 mut       M         3          3
+   tag sex condition rep        dob             sample batch
+1 3193   F       mut   4 2025-09-11 evoC-Bap1-mut-F-B2     2
+                track_me2               track_me3 mismatch_me2 mismatch_me3
+1 adult_k36me2_mut_main_4 adult_k36me3_mut_main_4         TRUE        FALSE
+       source selection
+1 F0AGSQS8HLL       me2
+Saved the selected genes, RNA event rates and donor labels in 97_chromatin_discussion/tables 
+Tue Dec 29 03:21:11 UTC 2026
+status=0

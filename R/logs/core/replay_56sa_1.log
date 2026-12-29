@@ -1,0 +1,259 @@
+Tue Dec 29 01:24:04 UTC 2026
+
+/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_56sa.py
+2232fb0555290f6adc5868fc15c6ed96da4f009544142282186057f1bed6abc3  verification/external/replay_56sa.py
+run.sh initial exact da0864e316afd764bd44c4f8509e9656b3a472378edaf2877c316affc0ff715d
+run.sh reuse exact 1bd6e83a9f833b614c99f7a3ddb537cc0a4aa71617079ee85de37f60c690e120
+run.sh restart exact b82a8e2e1c06fb64de96d95c83919741568afe6beb4003edf392ce09178aed32
+collect.py first_columns reconstruction bc2275b84aeb68d692b77b299089c5304bca9389ef3af5e765a7abbcaf59a893
+collect.py {} status 1 /u totals 2381673 538331 2381673 538331
+mut_3201 autosomal records 2360230
+/data2/codex/work/retained/sequence/profiles.npz 5d44b215b9a60f45a65045f0aa58f7cf8868a72fe1fb3b02cacdabf6dec80740
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/retained/sequence/chr1.npz c172b0ad343078ac4c3717b76d3ec018e7de2d9de7d8ad28e54fb9cdcbaf5260
+/data2/codex/work/retained/acquisition/tiles/chr1.parquet 7bf9eb51eeb56741bc51e82c09add14dafe2da7a8b659cf0989b7f9259a6077c
+ int32
+pooled1: float
+cov2: int32
+pooled2: float
+cov3: int32
+pooled3: float
+cov4: int32
+pooled4: float
+cov5: int32
+pooled5: float
+cov6: int32
+pooled6: float
+cov7: int32
+pooled7: float
+cov8: int32
+pooled8: float
+cov9: int32
+pooled9: float
+cov10: int32
+pooled10: float
+cov11: int32
+pooled11: float
+cov12: int32
+pooled12: float
+cov13: int32
+pooled13: float
+cov14: int32
+pooled14: float
+cov15: int32
+pooled15: float
+__fragment_index: int32
+__batch_index: int32
+__last_in_fragment: bool
+__filename: string
+
+Recovered stop No match for FieldRef.Name(repeats)
+collect.py before_wide reconstruction c8c50f5ab4a6ebf2de5942e18d6042a1c4075e56a66b9c7fa43e582f899ab499
+collect.py {'STRAND_REUSE': '1'} status 1 12.16 (main, Oct 26 2026, 11:37:43) [GCC 15.3.0] 2.3.5 2.3.3 0.24.1 20.0.0
+/data2/codex/work/retained/sequence/profiles.npz 5d44b215b9a60f45a65045f0aa58f7cf8868a72fe1fb3b02cacdabf6dec80740
+/data2/codex/research/investigations/acquisition/results/windows.parquet 1f3a30205ef85bd32682f9b5e53d6e45334dbf088ee885d6e09c06c16335cba5
+/data2/codex/work/retained/sequence/chr1.npz c172b0ad343078ac4c3717b76d3ec018e7de2d9de7d8ad28e54fb9cdcbaf5260
+/data2/codex/work/retained/acquisition/tiles/chr1.parquet 7bf9eb51eeb56741bc51e82c09add14dafe2da7a8b659cf0989b7f9259a6077c
+ r_msg,
+  File "/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/testing/_private/utils.py", line 806, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+(shapes (5636,), (5639,) mismatch)
+ ACTUAL: array([  3400000,   5017500,   5021000, ..., 194683500, 194763000,
+       194781000], shape=(5636,), dtype=int32)
+ DESIRED: array([  3400000,   5017500,   5021000, ..., 194683500, 194763000,
+       194781000], shape=(5639,), dtype=int32)
+
+Recovered stop (shapes (5636,), (5639,) mismatch)
+collect.py with_wide exact 2f4b1983a801e8371697f547954df31daac483f64efbfad020276f226a3c1cc4
+collect.py {'STRAND_REUSE': '1'} status 0 ned/acquisition/tiles/chr19.parquet db05c64e171e70407fc675107cdf01509cbbcf23687398e177c146ca4fa2bbea
+chr19 ok
+           windows        cg  covered     plus    minus    both  max_depth
+sample                                                                    
+ctrl_3139  1478795  11779965  5389970  2693601  2696369  544113        166
+ctrl_3200  1478795  11779965  4085537  2041642  2043895  299131        160
+mut_3201   1478795  11779965  1410897   705691   705206   34508         94
+mut_3391   1478795  11779965  5614145  2806751  2807394  617521        171
+ 
+collect.py last exact 51454b31173e9e82c4208a663c75bdaf37ddf98917336e77cb8abbdb9c2946e6
+collect.py {'AUDIT_OUT': '/data2/bap1-r/work/core/strand_review_y5cbk0wv/resumed', 'STRAND_REUSE': '1', 'STRAND_COMPLETED': '18'} status 0 7816d4cf364e03e67d42e6dadcc3526d0e1f059a2d
+/data2/codex/work/retained/acquisition/tiles/chr19.parquet db05c64e171e70407fc675107cdf01509cbbcf23687398e177c146ca4fa2bbea
+chr19 ok
+           windows        cg  covered     plus    minus    both
+sample                                                         
+ctrl_3139  1478795  11779965  5389970  2693601  2696369  544113
+ctrl_3200  1478795  11779965  4085537  2041642  2043895  299131
+mut_3201   1478795  11779965  1410897   705691   705206   34508
+mut_3391   1478795  11779965  5614145  2806751  2807394  617521
+ 
+summarize.py release exact 866e6f1e9b9633384135b0eaa14f747e060ee473242d1776845d7ce7fae3b308
+summarize.py {} status 0 chr1
+chr2
+chr3
+chr4
+chr5
+chr6
+chr7
+chr8
+chr9
+chr10
+chr11
+chr12
+chr13
+chr14
+chr15
+chr16
+chr17
+chr18
+chr19
+ 
+models.py release exact 0c5b5d079e6b0251756de288a9c416789a4b7062f30f7778173903c3db36a8f0
+models.py {} status 0 8.1
+scaling from standardized strand differences ['A', 'B', 'TM', 'D1'] [1.65492503 1.67588186 0.66530516 1.23945492]
+1_gain 26416.5 31554.0
+1_loss 4547.0 6569.0
+1_stable 355357.0 398469.5
+1_gain1 26217.0 31328.0
+1_gain2 26616.0 31780.0
+1_intersection 22457.0 26749.0
+1_no_repeat 13501.5 16178.0
+1_matched 29132.028278824757 34178.87586873173
+2_gain 15357.5 1895.0
+2_loss 2475.5 320.0
+2_stable 188086.0 21666.0
+2_gain1 15260.0 1894.0
+2_gain2 15455.0 1896.0
+2_intersection 13121.0 1624.0
+2_no_repeat 7489.0 918.0
+2_matched 16910.356744096913 1905.8196199909958
+ 
+audit.py release exact 14aa8f038accfb4e55219757ef7784c7cc074b79f1819e660cf96cea73fd5ee6
+audit.py {} status 0 Chr1 c [ 6.89284036  0.23763319 -1.11510695  2.13399958] [ 6.89284036  0.23763319 -1.11510695  2.13399958]
+Chr1 m [ 4.85107399 -0.1491481  -1.11885427  1.01734936] [ 4.85107399 -0.1491481  -1.11885427  1.01734936]
+Chr1 shared single strand [ 0.15466474 -2.64249821 -1.23840382 -3.45736066] [ 0.15466474 -2.64249821 -1.23840382 -3.45736066]
+uniform shift -1.0 [ 0.1   0.03 -0.05  0.2 ]
+uniform shift 0.0 [ 0.1   0.03 -0.05  0.2 ]
+uniform shift 1.0 [ 0.1   0.03 -0.05  0.2 ]
+ 
+asymmetry.py release exact 3f92217b82d69173909da8e93c1f47374f4f5231a583933a25bafb834a938ad2
+asymmetry.py {} status 0  
+cycles.py release exact 0d5576f36c95c832c74adb3830715081383e14a2bea56a12c6f694e1e342b8d9
+cycles.py {} status 0  first   interior       late
+mouse     mate                                            
+ctrl_3139 (R1)  86.694117  90.542648  80.536144  80.275133
+          (R2)  80.509259  83.087470  80.501247  80.436080
+ctrl_3200 (R1)  86.869108  90.807617  80.870202  80.711167
+          (R2)  80.759425  83.444172  80.624315  80.780285
+mut_3201  (R1)  86.799313  89.083145  81.175104  80.834218
+          (R2)  82.728339  86.591767  80.646353  80.348876
+mut_3391  (R1)  85.565495  89.758565  78.554068  78.497068
+          (R2)  79.154003  82.619601  78.741787  78.936818
+ 
+ordinal.py release exact a2818efebaec0ba0c8aa49210e77ca347bdd2f2d4a86b8dddf5863096979ffae
+ordinal.py {} status 0 3.1.5
+/data2/codex/work/downloads/sequence/PMC7381644_41467_2020_17531_MOESM4_ESM.xlsx 27a57bcda73f5ea24de97d85614ea934271db254add9904a10a0048aa1ea3049
+row-order vs ordinal 0.8410204961331879
+ 
+reconcile.py release exact 7b9f17551e5b519a4bcd48070087141cd97fd0e2eb29adba611650a6a56d12a9
+reconcile.py {} status 0 e-10
+9      2     B         pp  ...   0.529147            0.502268  3.381007e-11
+10     2    TM         pp  ...   0.077180            0.069429  1.614528e-12
+11     2    D1         pp  ...  -2.028986           -2.046434  2.429625e-10
+12     2     A  log2_odds  ...  -0.140015           -0.138088 -1.687259e-10
+13     2     B  log2_odds  ...   0.027139            0.027417  4.707144e-11
+14     2    TM  log2_odds  ...   0.010721            0.009838  6.207992e-11
+15     2    D1  log2_odds  ...  -0.223530           -0.224627  1.164677e-11
+
+[16 rows x 7 columns]
+ 
+matching.py release exact 4fc5f06cfe82c67cf7c56f9b622f917d623df05885f7964aef527df0b5f429a6
+matching.py {} status 0  
+context.py unweighted exact 4758886d8c6fdd1c84f7dbca4abff3c973341c2495e705a22b1b740099f1241a
+context.py {} status 0  
+context.py weighted exact 176e59a7a020ecb64822fe882d4bca0550b8caa9a80ec1234ce7765dfeeeb817
+context.py {} status 0  
+context.py uniform exact 19052fa968f3128b0cd84ea6f5c162c014406e23d717898592dab6e400db4c73
+context.py {} status 0  
+bias_correlations.tsv same bytes True
+components.tsv same bytes True
+context.tsv same bytes True
+contrasts.tsv same bytes True
+correlations.tsv same bytes True
+counts.tsv same bytes True
+coverage.tsv same bytes True
+cycles.tsv same bytes True
+delete_chromosome.tsv same bytes True
+effects.tsv same bytes True
+matching.tsv same bytes True
+ordinal.tsv same bytes True
+reconciliation.tsv same bytes True
+selection.tsv same bytes True
+signs.tsv same bytes True
+support.tsv same bytes True
+verify.py sum_maxima exact 348e754b501aaa99b1d3b6007ba84a4158455464e95cf8f85338d688f854db04
+reported.py {} status 0 795  11779965  1410897   705691   705206   34508         94
+mut_3391   1478795  11779965  5614145  2806751  2807394  617521        171
+Agreement with primary analyst 3.5591507518972776e-10
+1 both -3.1209238467586005 -4.255479999973673 -1.986367693543528
+1 single -3.151596276128646 -4.411657639720389 -1.891534912536903
+2 both -2.815956575643577 -6.253092699455542 0.6211795481683877
+2 single -1.4274312105865334 -3.9422662540634783 1.0874038328904114
+effects 664
+contrasts 244
+context 54
+matching 260
+ordinal 24
+signs 72
+coverage 162
+Retained bytes 217250104
+ 
+verify.py omit_maxima exact 6c2c21d599bbb9099d8e73dcb7808dbe550fa4a67f995ef008a14bea0e46716c
+reported.py {} status 0 299131
+mut_3201   1478795  11779965  1410897   705691   705206   34508
+mut_3391   1478795  11779965  5614145  2806751  2807394  617521
+Agreement with primary analyst 3.5591507518972776e-10
+1 both -3.1209238467586005 -4.255479999973673 -1.986367693543528
+1 single -3.151596276128646 -4.411657639720389 -1.891534912536903
+2 both -2.815956575643577 -6.253092699455542 0.6211795481683877
+2 single -1.4274312105865334 -3.9422662540634783 1.0874038328904114
+effects 664
+contrasts 244
+context 54
+matching 260
+ordinal 24
+signs 72
+coverage 162
+Retained bytes 217250104
+ 
+README.md 24 local links exist
+initial.md 1 local links exist
+methods.md 51 local links exist
+plan.md 0 local links exist
+Verified 16 tables and 20 source responsibilities
+	Command being timed: "/data2/codex/work/environments/astra/bin/python -B -u verification/external/replay_56sa.py"
+	User time (seconds): 149.01
+	System time (seconds): 15.42
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:44.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1411120
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 15
+	Minor (reclaiming a frame) page faults: 4965597
+	Voluntary context switches: 877
+	Involuntary context switches: 486
+	Swaps: 0
+	File system inputs: 8496
+	File system outputs: 807040
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 01:26:49 UTC 2026

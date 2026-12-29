@@ -1,0 +1,58 @@
+Tue Dec 29 03:10:18 UTC 2026
+Rscript 97_chromatin_discussion/section_97c18b_common_support.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  n_quantiles  balance              status minimum_effective maximum_effective
+1           5 sequence                  ok          25.85753          112.2105
+2           5  history insufficientOverlap           0.00000            0.0000
+3           5  changes insufficientOverlap           0.00000            0.0000
+4           5 extended insufficientOverlap           0.00000            0.0000
+5           3 sequence                  ok         500.70681         1340.9208
+6           3  history                  ok         280.55413          512.0962
+7           3  changes                  ok         185.57189          277.3484
+8           3 extended                  ok         102.51566          133.9090
+  arm     n
+1  HH 12159
+2  HL  8993
+3  LH  7843
+4  LL  6860
+# A tibble: 4 × 5
+  arm       n positive effective weighted_CAC
+  <chr> <int>    <int>     <dbl>        <dbl>
+1 HH    12159      215      121.       -0.111
+2 HL     8993      243      134.       -0.957
+3 LH     7843      179      103.       -0.215
+4 LL     6860      201      104.       -1.19 
+   n_quantiles    balance              outcome  difference  chrom_low
+1            5 unweighted adult_total_response  2.56132622  2.3738891
+2            5 unweighted         all_CAC_diff  4.01589171  3.7385039
+3            3 unweighted adult_total_response  1.70529385  1.5907555
+4            3 unweighted         all_CAC_diff  2.54696134  2.3729689
+5            5   sequence adult_total_response  0.69738636 -0.2451250
+6            5   sequence         all_CAC_diff  0.44695361 -0.4880775
+7            3   sequence adult_total_response  0.58546724  0.2843132
+8            3   sequence         all_CAC_diff  0.45845918  0.2847754
+9            3    history adult_total_response  0.59630452  0.3087955
+10           3    history         all_CAC_diff  0.14577220 -0.1571206
+11           3    changes adult_total_response  0.58889222  0.2707218
+12           3    changes         all_CAC_diff  0.02490503 -0.2963641
+13           3   extended adult_total_response  0.28138704 -0.1641495
+14           3   extended         all_CAC_diff -0.13228007 -0.4808080
+   chrom_high
+1   2.7711981
+2   4.3026439
+3   1.8334217
+4   2.7308507
+5   1.8592070
+6   1.6739712
+7   0.8724769
+8   0.6201401
+9   0.9115016
+10  0.4487004
+11  0.8986737
+12  0.3160171
+13  0.6857725
+14  0.1838509
+Saved matching feasibility and interaction estimates in 97_chromatin_discussion/tables 
+Tue Dec 29 03:10:22 UTC 2026
+status=0

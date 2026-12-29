@@ -1,0 +1,111 @@
+Mon Dec 28 21:11:22 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90b_contact_controls.R
+72126c032340f0f3e874df8ef0ecdf100c5440afccc25dc2c5c82636efcac7d1  90_genotype/section_90b_contact_controls.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    stage genotype bap1_block_ends chr14_1Mb_total         source
+   <char>   <char>           <num>           <num>         <char>
+1:  adult     ctrl           17140        53352410 adult_reps_sum
+2:  adult      mut           14216        50207700 adult_reps_sum
+3:    P13     ctrl           20894        56764187   P13_reps_sum
+4:    P13      mut           20504        61239636   P13_reps_sum
+5:  adult     ctrl           17140        53352410  merged_250402
+6:  adult      mut           14216        50207700  merged_250402
+7:    P13     ctrl           20894        56764187  merged_250831
+8:    P13      mut           20504        61239636  merged_250831
+    stage library condition   bin bin_start distant pair_distance trans
+   <char>  <char>    <char> <int>     <int>   <num>         <num> <num>
+1:  adult  mut_M1    mutant    11  31253000     191           176   111
+2:  adult  mut_M1    mutant    12  31254000      54            43    40
+3:  adult  mut_M1    mutant    13  31255000      10             6    12
+4:  adult  mut_M1    mutant    14  31256000      19            14    19
+5:  adult  mut_M1    mutant    15  31257000     203           171    94
+Key: <stage, library>
+     stage library cis_retention trans_retention literal_retention
+    <char>  <char>         <num>           <num>             <num>
+ 1:    P13 ctrl_M1     0.9441355       1.0086952         0.9769994
+ 2:    P13 ctrl_M2     0.9956525       0.9519361         0.9765440
+ 3:    P13 ctrl_M3     1.0550843       1.0389939         1.0434789
+ 4:    P13  mut_M1     0.2134267       0.3059853         0.2162149
+ 5:    P13  mut_M2     0.1727208       0.3242571         0.2004718
+ 6:    P13  mut_M3     0.2250392       0.4790955         0.2455516
+ 7:  adult ctrl_M1     0.9255928       0.8783232         0.8977406
+ 8:  adult ctrl_M2     1.0071313       1.0708225         1.0698012
+ 9:  adult ctrl_M3     1.0562734       1.0292021         1.0177254
+10:  adult  mut_M1     0.1804777       0.3070372         0.1687288
+11:  adult  mut_M2     0.2150259       0.3472236         0.2212895
+12:  adult  mut_M3     0.2060084       0.3523559         0.2120022
+    atoh1_x_chr8ins
+              <num>
+ 1:               0
+ 2:               1
+ 3:               0
+ 4:             626
+ 5:             645
+ 6:             673
+ 7:               0
+ 8:               0
+ 9:               0
+10:             168
+11:             224
+12:             184
+     stage library atoh1_ratio trans_ctrlwindow_x_chr8ins same_width_ctrl
+    <char>  <char>       <num>                      <num>           <num>
+ 1:  adult ctrl_M1    1.298207                          1               1
+ 2:  adult ctrl_M2    1.226952                          0               0
+ 3:  adult ctrl_M3    1.216961                          0               0
+ 4:  adult  mut_M1    1.282304                          1               1
+ 5:  adult  mut_M2    1.301387                          0               0
+ 6:  adult  mut_M3    1.319498                          0               0
+ 7:    P13 ctrl_M1    1.509592                          0               0
+ 8:    P13 ctrl_M2    1.543094                          1               0
+ 9:    P13 ctrl_M3    1.599248                          0               0
+10:    P13  mut_M1    1.645664                          0               0
+11:    P13  mut_M2    1.603796                          0               0
+12:    P13  mut_M3    1.533735                          1               1
+Saved batch, distance and insertion checks in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90b_contact_controls.R"
+	User time (seconds): 34.31
+	System time (seconds): 2.42
+	Percent of CPU this job got: 101%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:36.16
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 473864
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 805091
+	Voluntary context switches: 28033
+	Involuntary context switches: 133
+	Swaps: 0
+	File system inputs: 540752
+	File system outputs: 312
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:11:59 UTC 2026

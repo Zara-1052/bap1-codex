@@ -1,0 +1,98 @@
+Sun Dec 27 14:26:40 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export BAP1_WORKERS=1;  Rscript 29_contacts/section_29p04_event_frequencies.R
+ee8f20cc438d88b52c5e97e9179f9d397294c08050bc7aa5e54193ef21424b69  29_contacts/section_29p04_event_frequencies.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   active_pif events     n        rate
+       <lgcl>  <int> <int>       <num>
+1:      FALSE     48  4070 0.011793612
+2:       TRUE      6   682 0.008797654
+  subset   endpoint events_case n_case events_other n_other   case_rate
+1    all active_pif           6    682           48    4070 0.008797654
+  other_rate         diff     diff_lo     diff_hi        rr     rr_lo    rr_hi
+1 0.01179361 -0.002995958 -0.01194041 0.006437883 0.7459677 0.1843652 1.715686
+  nchrom eligible_boot nonzero_boot fraction_events_captured n_case_chr
+1     19         10000        10000                0.1111111          5
+  n_other_chr
+1          16
+             endpoint events_case n_case events_other n_other        rr
+               <char>       <num>  <num>        <num>   <num>     <num>
+ 1:            coding          34   2960           20    1792 1.0291892
+ 2:    noncoding_only           7    330           47    4422 1.9957447
+ 3:           outside          13   1462           41    3290 0.7135231
+ 4:               lnc           5    196           49    4556 2.3719284
+ 5:          promoter          22   1509           32    3243 1.4775099
+ 6:            nc_tss           6    378           48    4374 1.4464286
+ 7:           lnc_tss           1    104           53    4648 0.8432511
+ 8:              bait          16   1074           38    3678 1.4419288
+ 9:               pif          11   1170           43    3582 0.7831843
+10:        active_pif           6    682           48    4070 0.7459677
+11:       pif_or_bait          27   2244           27    2508 1.1176471
+12:        pif_window          21   1721           33    3031 1.1207543
+13: active_pif_window          10    840           44    3912 1.0584416
+        rr_lo    rr_hi
+        <num>    <num>
+ 1: 0.5652516 1.971570
+ 2: 0.6421203 4.049370
+ 3: 0.3760199 1.242598
+ 4: 0.4207873 5.395173
+ 5: 0.8868740 2.577731
+ 6: 0.3660166 3.446113
+ 7: 0.0000000 3.175472
+ 8: 0.8396856 2.406427
+ 9: 0.3820454 1.352496
+10: 0.1843652 1.715686
+11: 0.7105447 1.875158
+12: 0.6750589 1.962442
+13: 0.3719457 2.361799
+   subset endpoint     n n_case
+   <char>   <char> <int>  <int>
+1: distal promoter  3152      0
+2: distal   nc_tss  3152      0
+3: distal  lnc_tss  3152      0
+Saved 36 rate comparisons in 29_contacts/tables/events_annotations_summary.tsv
+	Command being timed: "Rscript 29_contacts/section_29p04_event_frequencies.R"
+	User time (seconds): 3.19
+	System time (seconds): 0.42
+	Percent of CPU this job got: 103%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.49
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 312944
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 245204
+	Voluntary context switches: 1912
+	Involuntary context switches: 12
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 2232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sun Dec 27 14:26:43 UTC 2026

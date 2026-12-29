@@ -1,0 +1,123 @@
+Mon Dec 28 22:06:38 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup;  Rscript 91_alignment/section_91f_site_filters.R
+86a2699345b8298b34c5234c0e8d86dc94453d0716f8816d868f46715f7762ac  91_alignment/section_91f_site_filters.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+   setting libsize_reads_div2 pairs_both_pass pairs_total outside ambiguous
+    <char>              <num>           <int>       <int>   <int>     <int>
+1:      Q0            6945148         6945148     6945148 5451571       156
+2:     Q10            6544598         6544598     6945148 5058788       155
+3:     Q15            6532244         6532244     6945148 5046955       155
+4:     Q30            6500622         6500622     6945148 5019026       153
+5:     Q0D            5271810         5271810     6945148 4148456       100
+6:    Q15D            4966589         4966589     6945148 3850095        99
+7:    Q30D            4942972         4942972     6945148 3829406        98
+   assigned
+      <int>
+1:  1493421
+2:  1485655
+3:  1485134
+4:  1481443
+5:  1123254
+6:  1116395
+7:  1113468
+    site    Q0   Q10   Q15   Q30   Q0D  Q15D  Q30D
+   <int> <int> <int> <int> <int> <int> <int> <int>
+1:     0    16    16    16    16    14    14    14
+2:     1    27    27    27    27    16    16    16
+3:     2    26    26    26    26    21    21    21
+4:     3   332   332   332   331   250   250   250
+5:     4    43    43    43    43    28    28    28
+6:     5    23    23    23    23    16    16    16
+                 run      call sites low_ctrl      low_mut high_low  dup_ctrl
+              <char>    <char> <int>    <num>        <num>    <int>     <num>
+ 1:      mecp2_adult        ns 28556        0 0.0000000000       30 0.1240876
+ 2:      mecp2_adult      down  1765        0 0.0000000000        4 0.1397059
+ 3:      mecp2_adult        up  6483        0 0.0000000000        3 0.1180124
+ 4:      ring1b_3rep        ns 15304        0 0.0000000000       23 0.6330729
+ 5:      ring1b_3rep      down  1060        0 0.0000000000        0 0.6420982
+ 6:      ring1b_3rep        up   789        0 0.0000000000        0 0.6333333
+ 7:     p12ub_250823        ns 36478        0 0.0000000000       91 0.1596639
+ 8:     p12ub_250823        up  2568        0 0.0000000000        2 0.1481481
+ 9:     p12ub_250823      down   269        0 0.0000000000        0 0.1614350
+10: adultub_fullpeak        up 16560        0 0.0008401597       14 0.1563275
+11: adultub_fullpeak invariant 19283        0 0.0000000000       21 0.1632184
+12: adultub_fullpeak      down  5008        0 0.0000000000        1 0.1654979
+      dup_mut high_dup
+        <num>    <int>
+ 1: 0.1256831        0
+ 2: 0.1218569        0
+ 3: 0.1436620        0
+ 4: 0.7243049    15303
+ 5: 0.6981818     1060
+ 6: 0.7450199      789
+ 7: 0.1323529        0
+ 8: 0.1368621        0
+ 9: 0.1229050        0
+10: 0.1578666        0
+11: 0.1678397        0
+12: 0.1662616        0
+            run setting n_pairs mean_shift_vs_Q15           min           max
+         <char>  <char>   <int>             <num>         <num>         <num>
+1: p12ub_250823      Q0       4     -0.0183905173 -0.0335450245 -6.770178e-03
+2: p12ub_250823     Q0D       4     -0.0101683442 -0.0309479581  2.297843e-02
+3: p12ub_250823     Q10       4     -0.0005413916 -0.0009147571 -9.789096e-05
+4: p12ub_250823     Q15       4      0.0000000000  0.0000000000  0.000000e+00
+5: p12ub_250823    Q15D       4      0.0056661212 -0.0082050952  3.339515e-02
+6: p12ub_250823     Q30       4      0.0004184811 -0.0015150855  1.849752e-03
+7: p12ub_250823    Q30D       4      0.0058796237 -0.0076940562  3.368614e-02
+       ctrl      mut mean_frac_pairs_removed_ctrl mean_frac_pairs_removed_mut
+      <num>    <num>                        <num>                       <num>
+1: 55706040 53049027                   0.00000000                  0.00000000
+2: 46761784 45964487                   0.16056169                  0.13354703
+3: 52005719 50122580                   0.06642585                  0.05516495
+4: 51895817 50035706                   0.06839874                  0.05680257
+5: 43957259 43710925                   0.21090677                  0.17602777
+6: 51645999 49812113                   0.07288332                  0.06101741
+7: 43771086 43536244                   0.21424883                  0.17932059
+Saved site and depth comparisons in 91_alignment/tables 
+	Command being timed: "Rscript 91_alignment/section_91f_site_filters.R"
+	User time (seconds): 11.47
+	System time (seconds): 0.18
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.66
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 220092
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 69206
+	Voluntary context switches: 29
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 63128
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 22:06:50 UTC 2026

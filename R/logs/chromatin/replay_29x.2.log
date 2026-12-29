@@ -1,0 +1,711 @@
+Sun Dec 27 17:32:01 UTC 2026
+astra/bin/python verification/chromatin/replay_29x.py
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/joblib/_multiprocessing_helpers.py:44: UserWarning: [Errno 30] Read-only file system.  joblib will operate in serial mode
+  warnings.warn("%s.  joblib will operate in serial mode" % (e,))
+source /data2/codex/research/code/core/common.py acce928f60894d96d9657ebca2033b836560a5ed5ac7531df27de2d22f060464
+source /data2/codex/research/code/core/measure.py 9e6c2b2607f434632bc12600a081e8f4143afd8201b2d80dab3612928495265c
+source /data2/codex/research/code/core/regions.py 6635ec1165ad1e32e128d4f584fed95306e8bba25463163bca534c912888debd
+source /data2/codex/research/code/core/track_catalog.py 77157617a4a8c163bab92fc716b20f6dc834fc2fff0e320770127aa7d4e1ac4e
+source /data2/codex/research/investigations/polycomb/code/helpers.py 1368062335bc5bb90e6d28d81a32857d66b1bd13d5f3e71409c63c1fe79ef0f7
+source /data2/codex/research/investigations/polycomb/code/anchors.py 1bc9d0df7222b5ab4ee718f87ec74913a623e3b24fa215073af66c872f08fe76
+source /data2/codex/research/investigations/polycomb/code/neighborhood.py e4eba13d076c8da9533a59dd1b78d174e8a1decaf6c8df6d72ccacc7985eec80
+source /data2/codex/research/investigations/polycomb/code/screen.py 44816eb53bd9d00d1710c15dd6c6ef1c87274d6e69705106cad4596611c03f08
+source /data2/codex/research/investigations/polycomb/code/models.py 844480838fee5110faafb303fd6526ea92eb687fa045fbe655d2d9114afaf910
+source /data2/codex/research/investigations/polycomb/code/branches.py dcea0bb855b89ea6b25ebd9eb8de90dfa10ba26cc5753fdc844b34ebbff9b997
+source /data2/codex/research/investigations/polycomb/code/forecast.py e871b4a4892c99e2de9c2fc7400bf1960d3f2a56fa0e6141a32a26456dee97b3
+source /data2/codex/research/investigations/polycomb/code/k36split.py e08ebc81329b1287e9e26e1d7d23b8c9d32d97ae8f97205b883fb00f6b6f2b4d
+source /data2/codex/research/investigations/polycomb/code/gene_units.py f80348944543b0a483b2c6d200f38a030bf886919d2d2775b0929a2d411ff8e8
+source /data2/codex/research/investigations/polycomb/code/genes_link.py de156c8288e11e1d425089775c56325e8a4873a8882745587c9e9898f3af684e
+source /data2/codex/research/investigations/polycomb/code/external_response.py ca0156991ed0e4b0f6e6c59238e68f573bf290cbf9d08447b33f02716153b344
+source /data2/codex/research/investigations/polycomb/code/joint.py 4bec552371675fb3587b855d80d2b8f4f420aa393fdfff7758cb2de4980fa636
+source /data2/codex/research/investigations/polycomb/code/regional_grid.py 63f857e9bce0edea73ea8d343bc6af6d67c9055b072a382d82ce9fb79b91eb03
+source /data2/codex/research/investigations/polycomb/code/regional_measures.py 3431dfa193df22bcda9d1349b10f197e97f3fa7a791710101dbbef8d2874bf5f
+source /data2/codex/research/investigations/polycomb/code/events.py 7b534ab3a855ac88bd261829a759ea6240d00673adfa89cb3f9c7211f3d409ac
+source /data2/codex/research/investigations/polycomb/code/fragment_quant.py 526dcb3e72e2d80b497d4e1312502582fc33703ca7e6229a7c7e3b38296c3c42
+source /data2/codex/research/investigations/polycomb/code/raw_stats.py 6742aa278f6332a0ed135bc7f38c4ef3683fc2f2ac88735e97be46cc7067602d
+source /data2/codex/research/investigations/polycomb/code/age_scores.py 8cfd68c62a4115979fbc4e13e78a084787a0ab5e4d86dc17667bda59a09c4081
+source /data2/codex/research/investigations/polycomb/code/age_interaction.py b21e00f1b3ef71123b49155166c1eb96856a520c6926d75a9a1b11ff46f49fd9
+source /data2/codex/research/investigations/polycomb/code/k36_six.py 8e810e50c47a024addf3dacf99ee6c75203c865dae99fb58d601d7eb360366f2
+source /data2/codex/research/investigations/polycomb/code/side_response.py e0d4aafabe078822cf1f014e40def59d863ee3755ca315c15770730cf4f6c100
+source /data2/codex/research/investigations/polycomb/code/side_evidence.py a1a966afae5e74c50ee6db2bfad635f43041a7e197295562e6354aba2a4b8c07
+source /data2/codex/research/investigations/polycomb/code/side_inference.py 182686ae2bcab5fb731dce96d782823ba8a3da524ca9df9bdef5e92f6c9d00b0
+source /data2/codex/research/investigations/polycomb/code/side_counts.py b56ff94355460352ef12bd4ef0e2efefa4b2486f80efb2a2ce53a0e96a1a8b74
+source /data2/codex/research/investigations/polycomb/code/coding_counts.py e3aa3bf700e5b8bd9b67e70d9e29e941c791bff6c919e37af9e7776b43e069ba
+source /data2/codex/research/investigations/polycomb/code/coding_contrasts.py 3fe2d5e06ba4bb339365db1afc9ee35b31cd7a94442ab8963a6ac03fe26319c6
+source /data2/codex/research/investigations/polycomb/code/gene_sets_masks.py 412feb9eb31465dd571c378396bcf1da7b3e57b74dd3c51395010894fb37f086
+source /data2/codex/research/investigations/polycomb/code/mask_intervals.py e1da19d85b1bb5f80480a2cc87c70d4fe8f5894be53c5d5af25fcd6526b95260
+source /data2/codex/research/investigations/polycomb/code/cross_design.py 6f75a5a9835f1f0e6ca5ee7d3b13d7738e866dd4884c6635a76c4ac5d2179cec
+source /data2/codex/research/investigations/polycomb/code/cross_groups.py dbadf8ef4e6955dfa6d0bd331579a224eeae741125953a68cb3a2ace94508018
+source /data2/codex/research/investigations/polycomb/code/cross_outcomes.py 55633cb65fc5ac83ee9957a42d7128c440bc65c8c9ff0e82ee972056100d2dc8
+source /data2/codex/research/investigations/polycomb/code/flat_groups.py f95304d2ddece991f274ac5e4fc44ad64a4797627694aad90ebf53dfd9997c5c
+primary active eligible 9094 complete 9094 higher 5025 comparison 3481 ambiguous or excluded 588
+binary entropy check [0.8452381  0.91555556 0.61619348 0.66249255] target 0.7870531143235023 estimated [0.78705311 0.78705311 0.78705311 0.78705311]
+primary all 0 completed fits 3
+primary split 5 completed fits 21
+primary split 11 completed fits 39
+primary split 17 completed fits 57
+primary split 23 completed fits 75
+primary split 29 completed fits 93
+primary split 35 completed fits 111
+                      n     min_ess  gap   largest  success
+definition method                                          
+all        baseline   1  177.752528  0.0  0.030647        1
+           matched    1  142.620845  0.0  0.042849        1
+           raw        1  450.000000  0.0  0.002222        1
+split      baseline  36  158.318570  0.0  0.042905       36
+           matched   36  139.144643  0.0  0.042900       36
+           raw       36  371.000000  0.0  0.002695       36
+                                lowU_lowK  lowU_highK  highU_lowK  highU_highK   cross
+definition method   variable                                                          
+all        baseline ac_d          -0.3393     -0.0067     -0.5471      -0.3674 -0.1529
+                    hidden         0.1565      0.1565      0.1565       0.1565 -0.0000
+                    score         -0.3457      0.2401     -0.3457       0.2401 -0.0000
+                    ub_d          -0.0895     -0.0895      0.3355       0.3355  0.0000
+           matched  ac_d          -0.3125     -0.3125     -0.3125      -0.3125  0.0000
+                    hidden         0.1566      0.1566      0.1566       0.1566 -0.0000
+                    score         -0.3366      0.2340     -0.3366       0.2340  0.0000
+                    ub_d          -0.0753     -0.0753      0.3091       0.3091 -0.0000
+           raw      ac_d           0.0896     -0.0533     -0.3990      -0.7997 -0.2578
+                    hidden         0.1407      0.1478      0.1620       0.1881  0.0190
+                    score         -0.3351      0.2337     -0.3489       0.3202  0.1004
+                    ub_d          -0.1570     -0.1103      0.3884       0.6099  0.1748
+split      baseline ac_d          -0.1847     -0.0017     -0.4049      -0.3280 -0.1061
+                    hidden         0.1577      0.1577      0.1577       0.1577 -0.0000
+                    score         -0.3913      0.2842     -0.3913       0.2842  0.0000
+                    ub_d          -0.0830     -0.0830      0.3356       0.3356 -0.0000
+                    validation    -0.2533      0.0758     -0.2334       0.1294  0.0337
+           matched  ac_d          -0.2316     -0.2316     -0.2316      -0.2316  0.0000
+                    hidden         0.1574      0.1574      0.1574       0.1574 -0.0000
+                    score         -0.3884      0.2800     -0.3884       0.2800 -0.0000
+                    ub_d          -0.0713     -0.0713      0.3124       0.3124  0.0000
+                    validation    -0.2519      0.0747     -0.2217       0.1181  0.0132
+           raw      ac_d           0.0839     -0.0058     -0.3871      -0.7579 -0.2811
+                    hidden         0.1410      0.1482      0.1621       0.1864  0.0170
+                    score         -0.3983      0.2819     -0.3986       0.3614  0.0799
+                    ub_d          -0.1527     -0.1230      0.3876       0.5975  0.1801
+                    validation    -0.2457      0.0982     -0.2485       0.2691  0.1737
+isolated cross_primary_support.tsv (111, 35)
+isolated cross_primary_means.tsv.gz (2106, 12)
+isolated cross_primary_balance.tsv.gz (3478, 9)
+isolated cross_primary_weights.tsv.gz (51036, 12)
+isolated cross_primary_unsupported.tsv (0, 5)
+isolated cross_primary_positions.tsv.gz (8506, 23)
+external active eligible 11820 complete 11820 higher 5852 comparison 5168 ambiguous or excluded 800
+binary entropy check [0.74952441 0.86283705 0.54244482 0.6256572 ] target 0.711922249335126 estimated [0.71192225 0.71192225 0.71192225 0.71192225]
+external all 0 completed fits 3
+                     n     min_ess  gap   largest  success
+definition method                                         
+all        baseline  1  331.050352  0.0  0.021016        1
+           matched   1  274.575830  0.0  0.024588        1
+           raw       1  853.000000  0.0  0.001172        1
+                              lowU_lowK  lowU_highK  highU_lowK  highU_highK   cross
+definition method   variable                                                        
+all        baseline ac_d        -0.2314      0.0747     -0.4091      -0.1898 -0.0868
+                    hidden       0.1816      0.1816      0.1816       0.1816 -0.0000
+                    score       -0.3631      0.2265     -0.3631       0.2265 -0.0000
+                    ub_d        -0.1009     -0.1009      0.3075       0.3075  0.0000
+           matched  ac_d        -0.1958     -0.1958     -0.1958      -0.1958  0.0000
+                    hidden       0.1807      0.1807      0.1807       0.1807 -0.0000
+                    score       -0.3544      0.2213     -0.3544       0.2213 -0.0000
+                    ub_d        -0.0877     -0.0877      0.2890       0.2890 -0.0000
+           raw      ac_d         0.0569      0.0842     -0.3708      -0.7044 -0.3609
+                    hidden       0.1647      0.1729      0.1901       0.1992  0.0010
+                    score       -0.3522      0.2243     -0.3711       0.2963  0.0909
+                    ub_d        -0.1617     -0.1413      0.3625       0.5702  0.1873
+isolated cross_external_support.tsv (3, 33)
+isolated cross_external_means.tsv.gz (54, 12)
+isolated cross_external_balance.tsv.gz (94, 9)
+isolated cross_external_weights.tsv.gz (33060, 12)
+isolated cross_external_unsupported.tsv (0, 5)
+isolated cross_external_positions.tsv.gz (11020, 23)
+acetyl active eligible 18384 complete 18384 higher 4782 comparison 12729 ambiguous or excluded 873
+binary entropy check [0.83343109 0.85325265 0.64772727 0.65974625] target 0.7614105150927368 estimated [0.76141052 0.76141052 0.76141052 0.76141052]
+acetyl all 0 completed fits 3
+                     n     min_ess  gap   largest  success
+definition method                                         
+all        baseline  1  341.620474  0.0  0.020798        1
+           matched   1  305.664601  0.0  0.021533        1
+           raw       1  968.000000  0.0  0.001033        1
+                              lowU_lowK  lowU_highK  highU_lowK  highU_highK   cross
+definition method   variable                                                        
+all        baseline ac_d        -0.3328     -0.0533     -0.6394      -0.4178 -0.0579
+                    hidden       0.1944      0.1944      0.1944       0.1944 -0.0000
+                    score       -0.3273      0.2289     -0.3273       0.2289 -0.0000
+                    ub_d         0.0114      0.0114      0.4095       0.4095 -0.0000
+           matched  ac_d        -0.3673     -0.3673     -0.3673      -0.3673  0.0000
+                    hidden       0.1944      0.1944      0.1944       0.1944  0.0000
+                    score       -0.3189      0.2255     -0.3189       0.2255  0.0000
+                    ub_d         0.0409      0.0409      0.3778       0.3778  0.0000
+           raw      ac_d         0.0748     -0.1844     -0.3754      -0.7657 -0.1311
+                    hidden       0.2027      0.2398      0.1619       0.1940 -0.0050
+                    score       -0.3123      0.2367     -0.3395       0.2942  0.0847
+                    ub_d        -0.0787      0.0857      0.3797       0.5884  0.0442
+isolated cross_acetyl_support.tsv (3, 33)
+isolated cross_acetyl_means.tsv.gz (54, 12)
+isolated cross_acetyl_balance.tsv.gz (94, 9)
+isolated cross_acetyl_weights.tsv.gz (52533, 12)
+isolated cross_acetyl_unsupported.tsv (0, 5)
+isolated cross_acetyl_positions.tsv.gz (17511, 23)
+access active eligible 20966 complete 20966 higher 5781 comparison 14039 ambiguous or excluded 1146
+binary entropy check [0.86250647 0.86536412 0.67795059 0.68971963] target 0.7875140154018985 estimated [0.78751402 0.78751402 0.78751402 0.78751402]
+access all 0 completed fits 3
+                     n      min_ess  gap   largest  success
+definition method                                          
+all        baseline  1   468.079919  0.0  0.020510        1
+           matched   1   416.286934  0.0  0.032761        1
+           raw       1  1093.000000  0.0  0.000915        1
+                              lowU_lowK  lowU_highK  highU_lowK  highU_highK   cross
+definition method   variable                                                        
+all        baseline ac_d        -0.2976     -0.0441     -0.5240      -0.3650 -0.0944
+                    hidden       0.1793      0.1793      0.1793       0.1793  0.0000
+                    score       -0.3442      0.2000     -0.3442       0.2000  0.0000
+                    ub_d        -0.0041     -0.0041      0.3728       0.3728 -0.0000
+           matched  ac_d        -0.3173     -0.3173     -0.3173      -0.3173  0.0000
+                    hidden       0.1788      0.1788      0.1788       0.1788 -0.0000
+                    score       -0.3381      0.1955     -0.3381       0.1955 -0.0000
+                    ub_d         0.0208      0.0208      0.3466       0.3466 -0.0000
+           raw      ac_d         0.1051     -0.1301     -0.3492      -0.6957 -0.1113
+                    hidden       0.1791      0.2241      0.1505       0.1789 -0.0166
+                    score       -0.3261      0.2008     -0.3522       0.2639  0.0892
+                    ub_d        -0.1051      0.0437      0.3569       0.5472  0.0416
+isolated cross_access_support.tsv (3, 33)
+isolated cross_access_means.tsv.gz (54, 12)
+isolated cross_access_balance.tsv.gz (94, 9)
+isolated cross_access_weights.tsv.gz (59460, 12)
+isolated cross_access_unsupported.tsv (0, 5)
+isolated cross_access_positions.tsv.gz (19820, 23)
+amount active eligible 9094 complete 9094 higher 2274 comparison 2274 ambiguous or excluded 4546
+binary entropy check [0.90575275 0.96407186 0.53125    0.57525773] target 0.8168645283637412 estimated [0.81686453 0.81686453 0.81686453 0.81686453]
+unsupported amount all matched 0 Concentrated fit, minimum ESS 7.8215, largest weight 0.2017
+amount all 0 completed fits 2
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1474: RuntimeWarning: invalid value encountered in scalar multiply
+  if (alpha_k*vecnorm(pk) <= xrtol*(xrtol + vecnorm(xk))):
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1497: RuntimeWarning: overflow encountered in multiply
+  Hk = np.dot(A1, np.dot(Hk, A2)) + (rhok * sk[:, np.newaxis] *
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1440: RuntimeWarning: invalid value encountered in dot
+  pk = -np.dot(Hk, gfk)
+unsupported amount split matched 4 Unbounded or nonfinite dual objective
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1474: RuntimeWarning: invalid value encountered in scalar multiply
+  if (alpha_k*vecnorm(pk) <= xrtol*(xrtol + vecnorm(xk))):
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1497: RuntimeWarning: overflow encountered in multiply
+  Hk = np.dot(A1, np.dot(Hk, A2)) + (rhok * sk[:, np.newaxis] *
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1440: RuntimeWarning: invalid value encountered in dot
+  pk = -np.dot(Hk, gfk)
+unsupported amount split matched 5 Unbounded or nonfinite dual objective
+amount split 5 completed fits 18
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/numpy/_core/fromnumeric.py:86: RuntimeWarning: overflow encountered in reduce
+  return ufunc.reduce(obj, axis, dtype, out, **passkwargs)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1474: RuntimeWarning: invalid value encountered in scalar multiply
+  if (alpha_k*vecnorm(pk) <= xrtol*(xrtol + vecnorm(xk))):
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1497: RuntimeWarning: overflow encountered in multiply
+  Hk = np.dot(A1, np.dot(Hk, A2)) + (rhok * sk[:, np.newaxis] *
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1440: RuntimeWarning: invalid value encountered in dot
+  pk = -np.dot(Hk, gfk)
+unsupported amount split matched 10 Unbounded or nonfinite dual objective
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:201: RuntimeWarning: overflow encountered in square
+  return np.sum(np.abs(x)**ord, axis=0)**(1.0 / ord)
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1474: RuntimeWarning: invalid value encountered in scalar multiply
+  if (alpha_k*vecnorm(pk) <= xrtol*(xrtol + vecnorm(xk))):
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1497: RuntimeWarning: overflow encountered in multiply
+  Hk = np.dot(A1, np.dot(Hk, A2)) + (rhok * sk[:, np.newaxis] *
+/data2/codex/work/environments/astra/lib/python3.12/site-packages/scipy/optimize/_optimize.py:1440: RuntimeWarning: invalid value encountered in dot
+  pk = -np.dot(Hk, gfk)
+unsupported amount split matched 11 Unbounded or nonfinite dual objective
+amount split 11 completed fits 34
+unsupported amount split matched 16 Concentrated fit, minimum ESS 8.4331, largest weight 0.2617
+unsupported amount split matched 17 Concentrated fit, minimum ESS 7.8718, largest weight 0.2716
+amount split 17 completed fits 50
+unsupported amount split matched 22 Concentrated fit, minimum ESS 8.7542, largest weight 0.2533
+unsupported amount split matched 23 Concentrated fit, minimum ESS 8.1644, largest weight 0.2623
+amount split 23 completed fits 66
+unsupported amount split baseline 28 Concentrated fit, minimum ESS 9.6412, largest weight 0.1847
+unsupported amount split matched 28 Concentrated fit, minimum ESS 6.9866, largest weight 0.2271
+unsupported amount split baseline 29 Concentrated fit, minimum ESS 9.6207, largest weight 0.1655
+unsupported amount split matched 29 Concentrated fit, minimum ESS 5.8123, largest weight 0.2515
+amount split 29 completed fits 80
+unsupported amount split baseline 34 Concentrated fit, minimum ESS 9.3833, largest weight 0.1833
+unsupported amount split matched 34 Concentrated fit, minimum ESS 7.4619, largest weight 0.2241
+unsupported amount split baseline 35 Concentrated fit, minimum ESS 7.6414, largest weight 0.1946
+unsupported amount split matched 35 Concentrated fit, minimum ESS 5.7797, largest weight 0.2480
+amount split 35 completed fits 94
+                      n     min_ess  gap   largest  success
+definition method                                          
+all        baseline   1   14.223911  0.0  0.166747        1
+           raw        1  167.000000  0.0  0.005988        1
+split      baseline  32   11.321953  0.0  0.254256       32
+           matched   24   11.918913  0.0  0.227386       24
+           raw       36  126.000000  0.0  0.007937       36
+                                lowU_lowK  lowU_highK  highU_lowK  highU_highK   cross
+definition method   variable                                                          
+all        baseline ac_d          -0.4074      0.4420     -0.6924      -0.4957 -0.6527
+                    hidden         0.1512      0.1512      0.1512       0.1512  0.0000
+                    score         -0.3628      0.2504     -0.3628       0.2504  0.0000
+                    ub_d          -0.2445     -0.2445      0.5971       0.5971  0.0000
+           raw      ac_d           0.2038      0.2435     -0.7457      -1.0188 -0.3128
+                    hidden         0.1152      0.1189      0.1707       0.2039  0.0295
+                    score         -0.3405      0.2506     -0.3752       0.3673  0.1515
+                    ub_d          -0.3631     -0.2994      0.6606       0.8216  0.0973
+split      baseline ac_d          -0.2147      0.2538     -0.5751      -0.5028 -0.3963
+                    hidden         0.1462      0.1462      0.1462       0.1462  0.0000
+                    score         -0.3966      0.2933     -0.3966       0.2933 -0.0000
+                    ub_d          -0.2554     -0.2554      0.6039       0.6039  0.0000
+                    validation    -0.3030      0.0496     -0.2360       0.1722  0.0555
+           matched  ac_d          -0.2127     -0.2127     -0.2127      -0.2127 -0.0000
+                    hidden         0.1424      0.1424      0.1424       0.1424  0.0000
+                    score         -0.3888      0.2734     -0.3888       0.2734 -0.0000
+                    ub_d          -0.2329     -0.2329      0.5743       0.5743 -0.0000
+                    validation    -0.2910      0.0450     -0.2029       0.1562  0.0231
+           raw      ac_d           0.2152      0.2737     -0.7184      -0.9986 -0.3387
+                    hidden         0.1152      0.1218      0.1697       0.2023  0.0260
+                    score         -0.4015      0.2976     -0.4172       0.4088  0.1270
+                    ub_d          -0.3644     -0.3200      0.6589       0.8184  0.1151
+                    validation    -0.2521      0.0722     -0.2777       0.3388  0.2921
+isolated cross_amount_support.tsv (94, 35)
+isolated cross_amount_means.tsv.gz (1784, 12)
+isolated cross_amount_balance.tsv.gz (2652, 9)
+isolated cross_amount_weights.tsv.gz (22740, 12)
+isolated cross_amount_unsupported.tsv (17, 12)
+isolated cross_amount_positions.tsv.gz (4548, 23)
+eligible 18384 available 18384 excluded 0
+{'fold': 0, 'method': 'raw', 'assignment': '1,3,5', 'verification': '2,4,6'} {'eligible': 18384, 'gain': 6055, 'flat': 2177, 'excluded': 10152, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 0, 'method': 'matched', 'assignment': '1,3,5', 'verification': '2,4,6'} {'eligible': 18384, 'gain': 6055, 'flat': 2177, 'excluded': 10152, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 0, 'method': 'narrow', 'assignment': '1,3,5', 'verification': '2,4,6'} {'eligible': 18384, 'gain': 6055, 'flat': 1101, 'excluded': 11228, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 0, 'method': 'pooled', 'assignment': '1,3,5', 'verification': '2,4,6'} {'eligible': 18384, 'gain': 6055, 'flat': 2177, 'excluded': 10152, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+{'fold': 1, 'method': 'raw', 'assignment': '1,3,6', 'verification': '2,4,5'} {'eligible': 18384, 'gain': 6085, 'flat': 2133, 'excluded': 10166, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 1, 'method': 'matched', 'assignment': '1,3,6', 'verification': '2,4,5'} {'eligible': 18384, 'gain': 6085, 'flat': 2133, 'excluded': 10166, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 1, 'method': 'narrow', 'assignment': '1,3,6', 'verification': '2,4,5'} {'eligible': 18384, 'gain': 6085, 'flat': 1069, 'excluded': 11230, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 1, 'method': 'pooled', 'assignment': '1,3,6', 'verification': '2,4,5'} {'eligible': 18384, 'gain': 6085, 'flat': 2133, 'excluded': 10166, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+{'fold': 2, 'method': 'raw', 'assignment': '1,4,5', 'verification': '2,3,6'} {'eligible': 18384, 'gain': 6525, 'flat': 2107, 'excluded': 9752, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 2, 'method': 'matched', 'assignment': '1,4,5', 'verification': '2,3,6'} {'eligible': 18384, 'gain': 6525, 'flat': 2107, 'excluded': 9752, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 2, 'method': 'narrow', 'assignment': '1,4,5', 'verification': '2,3,6'} {'eligible': 18384, 'gain': 6525, 'flat': 1086, 'excluded': 10773, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 2, 'method': 'pooled', 'assignment': '1,4,5', 'verification': '2,3,6'} {'eligible': 18384, 'gain': 6525, 'flat': 2107, 'excluded': 9752, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+{'fold': 3, 'method': 'raw', 'assignment': '1,4,6', 'verification': '2,3,5'} {'eligible': 18384, 'gain': 6560, 'flat': 1977, 'excluded': 9847, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 3, 'method': 'matched', 'assignment': '1,4,6', 'verification': '2,3,5'} {'eligible': 18384, 'gain': 6560, 'flat': 1977, 'excluded': 9847, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 3, 'method': 'narrow', 'assignment': '1,4,6', 'verification': '2,3,5'} {'eligible': 18384, 'gain': 6560, 'flat': 1024, 'excluded': 10800, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 3, 'method': 'pooled', 'assignment': '1,4,6', 'verification': '2,3,5'} {'eligible': 18384, 'gain': 6560, 'flat': 1977, 'excluded': 9847, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+{'fold': 4, 'method': 'raw', 'assignment': '2,3,5', 'verification': '1,4,6'} {'eligible': 18384, 'gain': 6778, 'flat': 2143, 'excluded': 9463, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 4, 'method': 'matched', 'assignment': '2,3,5', 'verification': '1,4,6'} {'eligible': 18384, 'gain': 6778, 'flat': 2143, 'excluded': 9463, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 4, 'method': 'narrow', 'assignment': '2,3,5', 'verification': '1,4,6'} {'eligible': 18384, 'gain': 6778, 'flat': 1079, 'excluded': 10527, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 4, 'method': 'pooled', 'assignment': '2,3,5', 'verification': '1,4,6'} {'eligible': 18384, 'gain': 6778, 'flat': 2143, 'excluded': 9463, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+{'fold': 5, 'method': 'raw', 'assignment': '2,3,6', 'verification': '1,4,5'} {'eligible': 18384, 'gain': 6796, 'flat': 2018, 'excluded': 9570, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 5, 'method': 'matched', 'assignment': '2,3,6', 'verification': '1,4,5'} {'eligible': 18384, 'gain': 6796, 'flat': 2018, 'excluded': 9570, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 5, 'method': 'narrow', 'assignment': '2,3,6', 'verification': '1,4,5'} {'eligible': 18384, 'gain': 6796, 'flat': 986, 'excluded': 10602, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 5, 'method': 'pooled', 'assignment': '2,3,6', 'verification': '1,4,5'} {'eligible': 18384, 'gain': 6796, 'flat': 2018, 'excluded': 9570, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+{'fold': 6, 'method': 'raw', 'assignment': '2,4,5', 'verification': '1,3,6'} {'eligible': 18384, 'gain': 7267, 'flat': 1993, 'excluded': 9124, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 6, 'method': 'matched', 'assignment': '2,4,5', 'verification': '1,3,6'} {'eligible': 18384, 'gain': 7267, 'flat': 1993, 'excluded': 9124, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 6, 'method': 'narrow', 'assignment': '2,4,5', 'verification': '1,3,6'} {'eligible': 18384, 'gain': 7267, 'flat': 998, 'excluded': 10119, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 6, 'method': 'pooled', 'assignment': '2,4,5', 'verification': '1,3,6'} {'eligible': 18384, 'gain': 7267, 'flat': 1993, 'excluded': 9124, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+{'fold': 7, 'method': 'raw', 'assignment': '2,4,6', 'verification': '1,3,5'} {'eligible': 18384, 'gain': 7335, 'flat': 1962, 'excluded': 9087, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 7, 'method': 'matched', 'assignment': '2,4,6', 'verification': '1,3,5'} {'eligible': 18384, 'gain': 7335, 'flat': 1962, 'excluded': 9087, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 7, 'method': 'narrow', 'assignment': '2,4,6', 'verification': '1,3,5'} {'eligible': 18384, 'gain': 7335, 'flat': 1007, 'excluded': 10042, 'halfwidth': 0.025, 'minimum_gain': 0.2, 'pooled': False} usable 1 of 1
+{'fold': 7, 'method': 'pooled', 'assignment': '2,4,6', 'verification': '1,3,5'} {'eligible': 18384, 'gain': 7335, 'flat': 1962, 'excluded': 9087, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': True} usable 1 of 1
+isolated flat_all_unsupported.tsv (0, 4)
+         n         worst         ess
+method                              
+matched  8  1.979048e-15   42.707531
+narrow   8  1.577623e-15   23.733932
+pooled   8  1.621370e-15   46.485603
+raw      8  0.000000e+00  237.000000
+                  lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method  variable                                                
+matched checked      0.0171      0.0318      0.3648       0.3908
+        score       -0.2855      0.2733     -0.2855       0.2733
+        ub_d         0.0022      0.0022      0.4156       0.4156
+narrow  checked      0.0144      0.0233      0.3567       0.3802
+        score       -0.2826      0.2882     -0.2826       0.2882
+        ub_d        -0.0003     -0.0003      0.4088       0.4088
+pooled  checked      0.0189      0.0296      0.3540       0.3819
+        score       -0.2846      0.2746     -0.2846       0.2746
+        ub_d         0.0021      0.0021      0.4102       0.4102
+raw     checked     -0.0010      0.0028      0.3936       0.6240
+        score       -0.2894      0.2828     -0.2978       0.3520
+        ub_d        -0.0004      0.0007      0.4305       0.6365
+isolated flat_all_support.tsv (32, 42)
+isolated flat_all_means.tsv.gz (480, 14)
+isolated flat_all_validation.tsv (384, 12)
+isolated flat_all_balance.tsv.gz (1200, 10)
+isolated flat_all_weights.tsv.gz (135768, 13)
+isolated flat_positions.tsv.gz (18384, 27)
+eligible 18384 available 18384 excluded 0
+{'fold': 0, 'method': 'split', 'assignment': '1,3,5', 'verification': '2,4,6'} {'eligible': 18384, 'gain': 6055, 'flat': 2177, 'excluded': 10152, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_0_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  1.828399e-15  76.046909
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked        0.0676      0.0825      0.4185       0.4432
+       score         -0.3382      0.3294     -0.3382       0.3294
+       ub_d           0.0028      0.0028      0.3999       0.3999
+       validation    -0.1959      0.0954     -0.1621       0.1509
+isolated flat_0_support.tsv (36, 42)
+isolated flat_0_means.tsv.gz (576, 14)
+isolated flat_0_validation.tsv (12, 12)
+isolated flat_0_balance.tsv.gz (1800, 10)
+isolated flat_0_weights.tsv.gz (7617, 13)
+eligible 18384 available 18384 excluded 0
+{'fold': 1, 'method': 'split', 'assignment': '1,3,6', 'verification': '2,4,5'} {'eligible': 18384, 'gain': 6085, 'flat': 2133, 'excluded': 10166, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_1_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  2.469921e-15  67.204504
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked        0.0686      0.0830      0.4068       0.4385
+       score         -0.3408      0.3233     -0.3408       0.3233
+       ub_d           0.0020      0.0020      0.4046       0.4046
+       validation    -0.1910      0.0907     -0.1638       0.1421
+isolated flat_1_support.tsv (36, 42)
+isolated flat_1_means.tsv.gz (576, 14)
+isolated flat_1_validation.tsv (12, 12)
+isolated flat_1_balance.tsv.gz (1800, 10)
+isolated flat_1_weights.tsv.gz (7611, 13)
+eligible 18384 available 18384 excluded 0
+{'fold': 2, 'method': 'split', 'assignment': '1,4,5', 'verification': '2,3,6'} {'eligible': 18384, 'gain': 6525, 'flat': 2107, 'excluded': 9752, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_2_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  2.112893e-15  64.062732
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked        0.0230      0.0257      0.3748       0.3868
+       score         -0.3401      0.3194     -0.3401       0.3194
+       ub_d           0.0029      0.0029      0.4009       0.4009
+       validation    -0.1925      0.0837     -0.1625       0.1337
+isolated flat_2_support.tsv (36, 42)
+isolated flat_2_means.tsv.gz (576, 14)
+isolated flat_2_validation.tsv (12, 12)
+isolated flat_2_balance.tsv.gz (1800, 10)
+isolated flat_2_weights.tsv.gz (8001, 13)
+eligible 18384 available 18384 excluded 0
+{'fold': 3, 'method': 'split', 'assignment': '1,4,6', 'verification': '2,3,5'} {'eligible': 18384, 'gain': 6560, 'flat': 1977, 'excluded': 9847, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_3_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  2.305881e-15  61.380779
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked        0.0206      0.0466      0.3691       0.3840
+       score         -0.3379      0.3178     -0.3379       0.3178
+       ub_d           0.0015      0.0015      0.4085       0.4085
+       validation    -0.1797      0.0742     -0.1608       0.1305
+isolated flat_3_support.tsv (36, 42)
+isolated flat_3_means.tsv.gz (576, 14)
+isolated flat_3_validation.tsv (12, 12)
+isolated flat_3_balance.tsv.gz (1800, 10)
+isolated flat_3_weights.tsv.gz (7918, 13)
+eligible 18384 available 18384 excluded 0
+{'fold': 4, 'method': 'split', 'assignment': '2,3,5', 'verification': '1,4,6'} {'eligible': 18384, 'gain': 6778, 'flat': 2143, 'excluded': 9463, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_4_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  2.740863e-15  70.436208
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked        0.0002      0.0171      0.3556       0.3720
+       score         -0.3492      0.3093     -0.3492       0.3093
+       ub_d           0.0017      0.0017      0.4085       0.4085
+       validation    -0.2039      0.0759     -0.1702       0.1262
+isolated flat_4_support.tsv (36, 42)
+isolated flat_4_means.tsv.gz (576, 14)
+isolated flat_4_validation.tsv (12, 12)
+isolated flat_4_balance.tsv.gz (1800, 10)
+isolated flat_4_weights.tsv.gz (8287, 13)
+eligible 18384 available 18384 excluded 0
+{'fold': 5, 'method': 'split', 'assignment': '2,3,6', 'verification': '1,4,5'} {'eligible': 18384, 'gain': 6796, 'flat': 2018, 'excluded': 9570, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_5_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  4.204970e-15  66.035719
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked        0.0002      0.0249      0.3511       0.3785
+       score         -0.3560      0.3105     -0.3560       0.3105
+       ub_d           0.0019      0.0019      0.4161       0.4161
+       validation    -0.2124      0.0803     -0.1741       0.1255
+isolated flat_5_support.tsv (36, 42)
+isolated flat_5_means.tsv.gz (576, 14)
+isolated flat_5_validation.tsv (12, 12)
+isolated flat_5_balance.tsv.gz (1800, 10)
+isolated flat_5_weights.tsv.gz (8201, 13)
+eligible 18384 available 18384 excluded 0
+{'fold': 6, 'method': 'split', 'assignment': '2,4,5', 'verification': '1,3,6'} {'eligible': 18384, 'gain': 7267, 'flat': 1993, 'excluded': 9124, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_6_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  2.442491e-15  61.717046
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked       -0.0402     -0.0219      0.3205       0.3298
+       score         -0.3523      0.3116     -0.3523       0.3116
+       ub_d           0.0027      0.0027      0.4213       0.4213
+       validation    -0.2100      0.1051     -0.1713       0.1226
+isolated flat_6_support.tsv (36, 42)
+isolated flat_6_means.tsv.gz (576, 14)
+isolated flat_6_validation.tsv (12, 12)
+isolated flat_6_balance.tsv.gz (1800, 10)
+isolated flat_6_weights.tsv.gz (8609, 13)
+eligible 18384 available 18384 excluded 0
+{'fold': 7, 'method': 'split', 'assignment': '2,4,6', 'verification': '1,3,5'} {'eligible': 18384, 'gain': 7335, 'flat': 1962, 'excluded': 9087, 'halfwidth': 0.05, 'minimum_gain': 0.2, 'pooled': False} usable 36 of 36
+isolated flat_7_unsupported.tsv (0, 4)
+         n         worst        ess
+method                             
+split   36  2.019543e-15  65.626465
+                   lowU_lowK  lowU_highK  highU_lowK  highU_highK
+method variable                                                  
+split  checked       -0.0474     -0.0022      0.3063       0.3266
+       score         -0.3553      0.3044     -0.3553       0.3044
+       ub_d           0.0031      0.0031      0.4226       0.4226
+       validation    -0.2073      0.0762     -0.1764       0.1167
+isolated flat_7_support.tsv (36, 42)
+isolated flat_7_means.tsv.gz (576, 14)
+isolated flat_7_validation.tsv (12, 12)
+isolated flat_7_balance.tsv.gz (1800, 10)
+isolated flat_7_weights.tsv.gz (8641, 13)
+source /data2/codex/research/investigations/polycomb/earlier/cross_first/cross_design.py 17451fa966b026c8fd1765ae45cca0813c5d459487bfee17af4c154752b25a2a
+source /data2/codex/research/investigations/polycomb/earlier/cross_first/cross_groups.py dbadf8ef4e6955dfa6d0bd331579a224eeae741125953a68cb3a2ace94508018
+source /data2/codex/research/investigations/polycomb/earlier/cross_first/cross_outcomes.py 5ad272caabd25ad072d1775615c85f81692ec81dc493881f466294d05644f6a9
+primary active eligible 9094 complete 9094 higher 5025 comparison 3481 ambiguous or excluded 588
+binary entropy check [0.8452381  0.91555556 0.61619348 0.66249255] target 0.7870531143235023 estimated [0.78705311 0.78705311 0.78705311 0.78705311]
+primary all 0 completed fits 3
+primary split 5 completed fits 21
+primary split 11 completed fits 39
+primary split 17 completed fits 57
+primary split 23 completed fits 75
+primary split 29 completed fits 93
+primary split 35 completed fits 111
+                      n     min_ess  gap   largest  success
+definition method                                          
+all        baseline   1  177.752528  0.0  0.030647        1
+           matched    1  142.620845  0.0  0.042849        0
+           raw        1  450.000000  0.0  0.002222        1
+split      baseline  36  158.318570  0.0  0.042905       18
+           matched   36  139.144643  0.0  0.042900       13
+           raw       36  371.000000  0.0  0.002695       36
+                                lowU_lowK  lowU_highK  highU_lowK  highU_highK   cross
+definition method   variable                                                          
+all        baseline ac_d          -0.3393     -0.0067     -0.5471      -0.3674 -0.1529
+                    hidden         0.1565      0.1565      0.1565       0.1565  0.0000
+                    score         -0.3457      0.2401     -0.3457       0.2401 -0.0000
+                    ub_d          -0.0895     -0.0895      0.3355       0.3355 -0.0000
+           matched  ac_d          -0.3125     -0.3125     -0.3125      -0.3125  0.0000
+                    hidden         0.1566      0.1566      0.1566       0.1566 -0.0000
+                    score         -0.3366      0.2340     -0.3366       0.2340  0.0000
+                    ub_d          -0.0753     -0.0753      0.3091       0.3091 -0.0000
+           raw      ac_d           0.0896     -0.0533     -0.3990      -0.7997 -0.2578
+                    hidden         0.1407      0.1478      0.1620       0.1881  0.0190
+                    score         -0.3351      0.2337     -0.3489       0.3202  0.1004
+                    ub_d          -0.1570     -0.1103      0.3884       0.6099  0.1748
+split      baseline ac_d          -0.1847     -0.0017     -0.4049      -0.3280 -0.1061
+                    hidden         0.1577      0.1577      0.1577       0.1577  0.0000
+                    score         -0.3913      0.2842     -0.3913       0.2842  0.0000
+                    ub_d          -0.0830     -0.0830      0.3356       0.3356  0.0000
+                    validation    -0.2533      0.0758     -0.2334       0.1294  0.0337
+           matched  ac_d          -0.2316     -0.2316     -0.2316      -0.2316 -0.0000
+                    hidden         0.1574      0.1574      0.1574       0.1574 -0.0000
+                    score         -0.3884      0.2800     -0.3884       0.2800  0.0000
+                    ub_d          -0.0713     -0.0713      0.3124       0.3124  0.0000
+                    validation    -0.2519      0.0747     -0.2217       0.1181  0.0132
+           raw      ac_d           0.0839     -0.0058     -0.3871      -0.7579 -0.2811
+                    hidden         0.1410      0.1482      0.1621       0.1864  0.0170
+                    score         -0.3983      0.2819     -0.3986       0.3614  0.0799
+                    ub_d          -0.1527     -0.1230      0.3876       0.5975  0.1801
+                    validation    -0.2457      0.0982     -0.2485       0.2691  0.1737
+isolated cross_primary_support.tsv (111, 29)
+isolated cross_primary_means.tsv.gz (2106, 12)
+isolated cross_primary_balance.tsv.gz (3478, 9)
+isolated cross_primary_weights.tsv.gz (51036, 12)
+isolated cross_primary_unsupported.tsv (0, 5)
+isolated cross_primary_positions.tsv.gz (8506, 23)
+Traceback (most recent call last):
+  File "/data2/codex/research/R/verification/chromatin/replay_29x.py", line 76, in <module>
+    outcomes.run("primary")
+  File "/data2/bap1-r/work/chromatin/panel29_bh_zf81z/cross_outcomes.py", line 88, in run
+    assert weights.landmark.equals(d.landmark) and weights.chrom.equals(d.chrom)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+Earlier unreset-index failure reproduced.
+Sun Dec 27 17:33:21 UTC 2026
+status=0

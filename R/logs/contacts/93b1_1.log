@@ -1,0 +1,123 @@
+Tue Dec 29 00:09:26 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms;  Rscript 93_rechecks/section_93b1_individual_cytosines.R
+0d15dfaaaaea6b5244231873a35a6610c987b40648d5ccaaf2b2f3049a46538f  93_rechecks/section_93b1_individual_cytosines.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+                sample_id stage batch    sex condition offset
+1  evoC-Bap1-P12-ctrl-F-1   P12     3 female   control      0
+2  evoC-Bap1-P12-ctrl-F-2   P12     3 female   control      1
+3  evoC-Bap1-P12-ctrl-M-1   P12     3   male   control      2
+4  evoC-Bap1-P12-ctrl-M-2   P12     3   male   control      3
+5   evoC-Bap1-P12-mut-F-1   P12     3 female    mutant      4
+6   evoC-Bap1-P12-mut-F-2   P12     3 female    mutant      5
+7   evoC-Bap1-P12-mut-M-1   P12     3   male    mutant      6
+8   evoC-Bap1-P12-mut-M-2   P12     3   male    mutant      7
+9        evoC-Bap1-ctrl-F adult     1 female   control      8
+10    evoC-Bap1-ctrl-F-B2 adult     2 female   control      9
+11       evoC-Bap1-ctrl-M adult     1   male   control     10
+12    evoC-Bap1-ctrl-M-B2 adult     2   male   control     11
+13        evoC-Bap1-mut-F adult     1 female    mutant     12
+14     evoC-Bap1-mut-F-B2 adult     2 female    mutant     13
+15        evoC-Bap1-mut-M adult     1   male    mutant     14
+16     evoC-Bap1-mut-M-B2 adult     2   male    mutant     15
+  landmark position          library H depth percent_H
+1     ub_0 51849830 evoC-Bap1-ctrl-F 0     8  0.000000
+2     ub_0 51849834 evoC-Bap1-ctrl-F 1     9 11.111111
+3     ub_0 51849852 evoC-Bap1-ctrl-F 1    12  8.333333
+4     ub_0 51849854 evoC-Bap1-ctrl-F 1    13  7.692308
+5     ub_0 51849863 evoC-Bap1-ctrl-F 0    14  0.000000
+6     ub_0 51849867 evoC-Bap1-ctrl-F 0    14  0.000000
+Mean 5hmCG at ub_0 is 19.67411 %
+chr1 444 landmarks, 1362579 eligible sites
+chr2 395 landmarks, 1407371 eligible sites
+chr3 352 landmarks, 1097190 eligible sites
+chr4 330 landmarks, 1191131 eligible sites
+chr5 250 landmarks, 1236918 eligible sites
+chr6 315 landmarks, 1079087 eligible sites
+chr7 106 landmarks, 1088827 eligible sites
+chr8 231 landmarks, 1050193 eligible sites
+chr9 129 landmarks, 1002088 eligible sites
+chr10 336 landmarks, 1021825 eligible sites
+chr11 84 landmarks, 1083036 eligible sites
+chr12 272 landmarks, 874407 eligible sites
+chr13 316 landmarks, 912924 eligible sites
+chr14 254 landmarks, 841884 eligible sites
+chr15 196 landmarks, 800357 eligible sites
+chr16 245 landmarks, 696645 eligible sites
+chr17 109 landmarks, 773352 eligible sites
+chr18 281 landmarks, 667246 eligible sites
+chr19 107 landmarks, 511697 eligible sites
+  change_after_shift landmark chrom position
+1            removed   ub_976 chr18  4351219
+2            removed  ub_6760 chr18 84088156
+3            removed  ub_7308 chr18 82910280
+4            removed ub_14954 chr18 75557593
+5              added  ub_2789 chr18 30750890
+   chrom landmarks  common excluded counts_only track_only
+1   chr1       444 1362579   114982           2          2
+2   chr2       395 1407371   114066           2          0
+3   chr3       352 1097190    94026           2          1
+4   chr4       330 1191131   141843           0          4
+5   chr5       250 1236918   115707           1          1
+6   chr6       315 1079087    86911           2          4
+7   chr7       106 1088827   136112           1          4
+8   chr8       231 1050193    83778           4          0
+9   chr9       129 1002088    68619           5          1
+10 chr10       336 1021825    84880           1          1
+11 chr11        84 1083036    80507           3          0
+12 chr12       272  874407    82108           1          4
+13 chr13       316  912924    70860           0          1
+14 chr14       254  841884    99485           1          3
+15 chr15       196  800357    70577           1          0
+16 chr16       245  696645    58646           1          0
+17 chr17       109  773352    81105           2          0
+18 chr18       281  667246    54295           0          1
+19 chr19       107  511697    46359           0          0
+Saved window, block and one-base checks in 93_rechecks/tables/sites 
+	Command being timed: "Rscript 93_rechecks/section_93b1_individual_cytosines.R"
+	User time (seconds): 105.68
+	System time (seconds): 8.42
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:54.10
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 3140960
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 4215162
+	Voluntary context switches: 66
+	Involuntary context switches: 130
+	Swaps: 0
+	File system inputs: 1256
+	File system outputs: 14624
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Tue Dec 29 00:11:20 UTC 2026

@@ -1,0 +1,36 @@
+Sat Dec 26 17:23:47 UTC 2026
+Rscript 63_chromatin_identity/section_63t_historical_pairs.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+  pair genotype read1_records unique_fragments core flank
+1   p1     ctrl           295              172    7   155
+2   p1      mut           263               58    4    51
+3   p2     ctrl           252               90    7    79
+4   p2      mut           128               42    2    35
+5   p3     ctrl           288               44    4    37
+6   p3      mut           179               73    2    65
+7   p4     ctrl            84               36    4    31
+8   p4      mut            87               35    1    34
+                                             pair mut_core mut_flank ctrl_core
+1     RING1B p1 (260810 idx1 vs idx2, Ring1Bmut1)       22       458        20
+2            RING1B p2 (idx3 vs idx4, Ring1Bmut2)       12       210        30
+3            RING1B p3 (idx5 vs idx6, Ring1Bmut3)        6       334        40
+4    RING1B p4 (260430 idx9 vs idx10, Ring1Bmut4)        6       168        18
+5 H2AK119ub Ctrl3 vs Ctrl4 (same date 2024-07-25)       15       239        15
+6          H2AK119ub Ctrl3 vs other five controls       15       239       104
+7       H2AK119ub Mut3+Mut4 vs Ctrl4 (2024-07-25)       10       390        15
+  ctrl_flank odds_ratio         lo        hi
+1        544  1.3062138 0.67069284 2.5580071
+2        445  0.8478146 0.38721792 1.7462378
+3        517  0.2324780 0.07966814 0.5600865
+4        146  0.2906830 0.09194824 0.7900498
+5        132  0.5531626 0.24346383 1.2564327
+6        840  0.5071628 0.26885603 0.8962029
+7        132  0.2263908 0.08863368 0.5536675
+  pair mut_core mut_flank ctrl_core ctrl_flank odds_ratio         lo       hi
+1   p1        4        51         7        155  1.7317739 0.35693303 7.143745
+2   p2        2        35         7         79  0.6470185 0.06256965 3.633294
+3   p3        2        65         4         37  0.2881030 0.02493632 2.119927
+4   p4        1        34         4         31  0.2322885 0.00449892 2.514237
+5  all        9       185        22        302  0.6683072 0.26493096 1.549700
+Saved initial and revised conditional odds in 63_chromatin_identity/initial 
+Sat Dec 26 17:23:51 UTC 2026

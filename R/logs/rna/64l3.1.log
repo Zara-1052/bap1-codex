@@ -1,0 +1,77 @@
+Sun Dec 27 11:15:56 UTC 2026
+ Rscript 64_atac/section_64l3_fragment_definition.R
+/home/ubuntu/miniconda3/envs/R_env/bin/Rscript
+     library geometric arithmetic
+1  ATACctrl1 1.6474671  1.4932287
+2  ATACctrl2 1.9553821  1.7723163
+3  ATACctrl3 0.8280263  0.7505052
+4  ATACctrl4 0.7619030  0.6905725
+5  ATACctrl5 0.7158729  0.6488518
+6  ATACctrl6 0.7796510  0.7066589
+7   ATACmut1 2.3737207  2.1514893
+8   ATACmut2 1.1750486  1.0650387
+9   ATACmut3 0.7926984  0.7184848
+10  ATACmut4 0.7538925  0.6833119
+11  ATACmut5 0.6967217  0.6314935
+12  ATACmut6 0.7591182  0.6880484
+            library    outer   proper   either proper_lower proper_higher
+ATACctrl1 ATACctrl1 10631541 10631118 10842776          360             0
+ATACctrl2 ATACctrl2 20127956 20126995 20612425          747             0
+ATACctrl3 ATACctrl3  5280592  5280273  5407555          271             0
+ATACctrl4 ATACctrl4  6788173  6787827  7137093          172             0
+ATACctrl5 ATACctrl5  5923280  5922982  6255136          128             0
+ATACctrl6 ATACctrl6  7603093  7602823  7960108          138             0
+ATACmut1   ATACmut1 17016898 17014467 17630544         1849             0
+ATACmut2   ATACmut2 11750067 11749495 12037481          478             0
+ATACmut3   ATACmut3  7817855  7817535  7997309          271             0
+ATACmut4   ATACmut4  6719138  6718779  7085411          168             0
+ATACmut5   ATACmut5  6012255  6011821  6468335          211             0
+ATACmut6   ATACmut6  6496115  6495741  6871023          153             0
+           extra
+ATACctrl1 211658
+ATACctrl2 485430
+ATACctrl3 127282
+ATACctrl4 349266
+ATACctrl5 332154
+ATACctrl6 357285
+ATACmut1  616077
+ATACmut2  287986
+ATACmut3  179774
+ATACmut4  366632
+ATACmut5  456514
+ATACmut6  375282
+geometric_outer 11778 calls
+geometric_proper_end 11779 calls
+geometric_either_end 12323 calls
+arithmetic_outer 11916 calls
+arithmetic_proper_end 11920 calls
+arithmetic_either_end 12443 calls
+                           scale       unit   sig   up down
+geometric_outer        geometric      outer 11778 7933 3845
+geometric_proper_end   geometric proper_end 11779 7928 3851
+geometric_either_end   geometric either_end 12323 8546 3777
+arithmetic_outer      arithmetic      outer 11916 8029 3887
+arithmetic_proper_end arithmetic proper_end 11920 8025 3895
+arithmetic_either_end arithmetic either_end 12443 8628 3815
+                 before                 after starting ended retained added
+1      outer_historical       geometric_outer    11778 11778    11778     0
+2       geometric_outer      arithmetic_outer    11778 11916    11768   148
+3      arithmetic_outer arithmetic_proper_end    11916 11920    11899    21
+4 arithmetic_proper_end arithmetic_either_end    11920 12443    11465   978
+5 arithmetic_either_end      pairs_historical    12443 12443    12443     0
+6       geometric_outer  geometric_proper_end    11778 11779    11764    15
+7  geometric_proper_end  geometric_either_end    11779 12323    11335   988
+8  geometric_either_end arithmetic_either_end    12323 12443    12316   127
+9      outer_historical      pairs_historical    11778 12443    11367  1076
+  lost reversals effect_missing_changed maximum_lfc_change median_lfc_change
+1    0         0                      0         0.00000000      0.000000e+00
+2   10         0                      0         0.14805004     -2.938482e-05
+3   17         0                      0         1.33019592      8.714602e-08
+4  455         0                      0         3.44401004      7.937779e-03
+5    0         0                      0         0.00000000      0.000000e+00
+6   14         0                      0         1.32905159      8.638289e-10
+7  444         0                      0         3.44401006      7.946928e-03
+8    7         0                      0         0.06986346     -1.175142e-05
+9  411         0                      0         2.97356920      7.770417e-03
+Saved contrast, scaling and template comparisons in 64_atac/read_models/definitions 
+Sun Dec 27 11:18:42 UTC 2026

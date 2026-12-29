@@ -1,0 +1,98 @@
+Sun Dec 27 15:06:02 UTC 2026
+Rscript 84_spatial_recount/section_84c_direct_queries.R
+bf7dcdc822f23ff85d991c6fc1cef0d0f72a9ad5133dd99cc699f7d6b329d908  84_spatial_recount/section_84c_direct_queries.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+# A tibble: 12 × 3
+   reason  group       n
+   <chr>   <chr>   <int>
+ 1 highest A          19
+ 2 highest Ac         19
+ 3 highest KR         19
+ 4 highest U          19
+ 5 highest both       19
+ 6 highest neither    19
+ 7 random  A           2
+ 8 random  Ac          6
+ 9 random  KR          7
+10 random  U           6
+11 random  both       12
+12 random  neither     5
+                                                                                    path
+1     /data2/codex/repos/bigwig/quant_CG/evoC-Bap1-P12-ctrl-F-1.genome.modc_quant.tsv.gz
+2 /data2/codex/repos/bigwig/quant_CG/evoC-Bap1-P12-ctrl-F-1.genome.modc_quant.tsv.gz.tbi
+3              /data2/codex/repos/bigwig/mc/evoC-Bap1-P12-ctrl-F-1.genome.mc_bedgraph.bw
+4            /data2/codex/repos/bigwig/hmc/evoC-Bap1-P12-ctrl-F-1.genome.hmc_bedgraph.bw
+5     /data2/codex/repos/bigwig/quant_CG/evoC-Bap1-P12-ctrl-F-2.genome.modc_quant.tsv.gz
+6 /data2/codex/repos/bigwig/quant_CG/evoC-Bap1-P12-ctrl-F-2.genome.modc_quant.tsv.gz.tbi
+      bytes               mtime
+1 124137323 1795582641000000000
+2   1435361 1795582644000000000
+3 221912301 1791534079000000000
+4 193113335 1791534140000000000
+5 129187920 1795582099000000000
+6   1436366 1795582103000000000
+# A tibble: 1 × 10
+    row chrom    start      end   center group reason        w        a        b
+  <int> <chr>    <int>    <int>    <int> <chr> <chr>     <dbl>    <int>    <int>
+1   392 chr1  66210823 66212644 66211594 both  random 0.000112 66199094 66224094
+First retained CG at 66199153 
+                   sample  M H  T depth
+1  evoC-Bap1-P12-ctrl-F-1 31 0 31    33
+2  evoC-Bap1-P12-ctrl-F-2 30 4 34    35
+3  evoC-Bap1-P12-ctrl-M-1 45 2 47    49
+4  evoC-Bap1-P12-ctrl-M-2 21 0 21    23
+5   evoC-Bap1-P12-mut-F-1 21 1 22    24
+6   evoC-Bap1-P12-mut-F-2 30 0 30    32
+7   evoC-Bap1-P12-mut-M-1 21 0 21    23
+8   evoC-Bap1-P12-mut-M-2 29 2 31    32
+9        evoC-Bap1-ctrl-F 10 7 17    17
+10    evoC-Bap1-ctrl-F-B2 19 7 26    28
+11       evoC-Bap1-ctrl-M 19 5 24    25
+12    evoC-Bap1-ctrl-M-B2 17 6 23    24
+13        evoC-Bap1-mut-F 25 9 34    34
+14     evoC-Bap1-mut-F-B2 14 6 20    20
+15        evoC-Bap1-mut-M 17 3 20    21
+16     evoC-Bap1-mut-M-B2 19 6 25    25
+
+              CAC       CC      CTC other_CA 
+   18682      705     2023      719     2871 
+Reading locus 1 of 152 
+Reading locus 21 of 152 
+Reading locus 41 of 152 
+Reading locus 61 of 152 
+Reading locus 81 of 152 
+Reading locus 101 of 152 
+Reading locus 121 of 152 
+Reading locus 141 of 152 
+   zone   nCG  nCG5  nCAC    nCC extra_CGs_without_legacy
+1  core  1830   830  2599  11231                        0
+2  full  4661  2779  9593  38765                        0
+3   mid  3241  2653 10583  35441                        0
+4 outer 30433 24711 99610 329864                        0
+608 band summaries and ordered positions saved in 84_spatial_recount/tables 
+	Command being timed: "Rscript 84_spatial_recount/section_84c_direct_queries.R"
+	User time (seconds): 19.09
+	System time (seconds): 0.78
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:19.74
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 645492
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 391349
+	Voluntary context switches: 1979
+	Involuntary context switches: 65
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 6400
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Sun Dec 27 15:06:22 UTC 2026

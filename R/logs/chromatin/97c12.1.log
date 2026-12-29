@@ -1,0 +1,58 @@
+Tue Dec 29 02:56:24 UTC 2026
+Rscript 97_chromatin_discussion/section_97c12_peak_evidence.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+            (Intercept) date2024-07-25 date2025-04-01 conditionmut
+SRR37101551           1              0              0            0
+SRR37101546           1              0              0            1
+SRR37101550           1              1              0            0
+SRR37101545           1              1              0            1
+SRR37101548           1              0              1            0
+SRR37101544           1              0              1            1
+SRR37101547           1              0              1            0
+SRR37101543           1              0              1            1
+attr(,"assign")
+[1] 0 1 1 2
+attr(,"contrasts")
+attr(,"contrasts")$date
+[1] "contr.treatment"
+
+attr(,"contrasts")$condition
+[1] "contr.treatment"
+
+  fitted  more    n
+1  FALSE FALSE  161
+2   TRUE FALSE 6563
+3   TRUE  TRUE 2408
+  fitted  more   new summits
+1  FALSE FALSE FALSE      82
+2   TRUE FALSE FALSE    2772
+3   TRUE FALSE  TRUE       1
+4   TRUE  TRUE FALSE    1844
+5   TRUE  TRUE  TRUE      53
+  landmark chrom  center peak_start peak_end  new ctrl_total mut_total below
+1  ub_6656 chr18 5162044    5157273  5164039 TRUE        410       403 FALSE
+       logFC    PValue         q fitted  more
+1 0.03878968 0.8410764 0.9281824   TRUE FALSE
+# A tibble: 10 × 9
+   version  preparation antibody          tracks controls min_ctrl_me3_only
+   <chr>    <chr>       <chr>              <int>    <int>             <dbl>
+ 1 reported 260522      EZH2                   4        2              1.06
+ 2 reported 260522      JARID2                 4        2              1.02
+ 3 reported 260522      RING1B                 4        2              1.03
+ 4 reported 260522      SUZ12                  4        2              1.03
+ 5 reported 260810      POS_RING1B_260810      3        3              7.60
+ 6 workbook 260522      EZH2                   4        2              1.06
+ 7 workbook 260522      JARID2                 4        2              1.02
+ 8 workbook 260522      RING1B                 4        2              1.03
+ 9 workbook 260522      SUZ12                  4        2              1.03
+10 workbook 260810      POS_RING1B_260810      3        3              7.60
+# ℹ 3 more variables: min_ctrl_bivalent <dbl>, pass <lgl>, retained <int>
+# A tibble: 2 × 5
+  version  passed total retained_tracks tracks
+  <chr>     <int> <int>           <int>  <int>
+1 reported      0     4               0     16
+2 workbook      0     4               0     16
+Saved per-site decisions, overlap counts and pilot antibody decisions in 97_chromatin_discussion/tables 
+Tue Dec 29 02:56:26 UTC 2026
+status=0

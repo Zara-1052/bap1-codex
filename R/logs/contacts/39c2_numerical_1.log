@@ -1,0 +1,105 @@
+Sat Dec 26 12:38:48 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 39_contact_reviews/section_39c2_thresholds.R
+2efd4aabbaaea7c473dc9f8d0ca9b99ff3061239ccfc68d0089ca62472cf9f04  39_contact_reviews/section_39c2_thresholds.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+       age   side cutoff   mark normalized direct changed original_gap
+    <char> <char>  <num> <char>      <int>  <int>   <int>        <num>
+ 1:    P13   same    1.5      F     161568 161563       5   0.41493930
+ 2:    P13   same    1.5      T     161568 161563       5   0.10266275
+ 3:    P13   same    2.0      F     121723 121603     120   0.44143677
+ 4:    P13   same    2.0      T     121723 121603     120   0.11513290
+ 5:    P13  other    1.5      F      46945  46943       2   0.26903051
+ 6:    P13  other    1.5      T      46945  46943       2  -0.01110569
+ 7:    P13  other    2.0      F      28545  28486      59   0.25551922
+ 8:    P13  other    2.0      T      28545  28486      59  -0.01635635
+ 9:  adult   same    1.5      F     162122 162114       8   0.40354705
+10:  adult   same    1.5      T     162122 162114       8   0.09557906
+11:  adult   same    2.0      F     125448 125201     247   0.43225720
+12:  adult   same    2.0      T     125448 125201     247   0.11147531
+13:  adult  other    1.5      F      49495  49492       3   0.23986707
+14:  adult  other    1.5      T      49495  49492       3  -0.03354723
+15:  adult  other    2.0      F      31251  31090     161   0.23212957
+16:  adult  other    2.0      T      31251  31090     161  -0.03491351
+    original_lower original_upper  direct_gap direct_lower direct_upper
+             <num>          <num>       <num>        <num>        <num>
+ 1:     0.38568342   0.4441951855  0.41493702   0.38568160 0.4441924427
+ 2:     0.07266989   0.1326556021  0.10263366   0.07263777 0.1326295439
+ 3:     0.41254661   0.4703269361  0.44145809   0.41255967 0.4703565053
+ 4:     0.08036010   0.1499056973  0.11521754   0.08045156 0.1499835160
+ 5:     0.22777352   0.3102875026  0.26903225   0.22777385 0.3102906450
+ 6:    -0.05320899   0.0309976020 -0.01110758  -0.05320978 0.0309946266
+ 7:     0.21086095   0.3001774979  0.25565377   0.21074544 0.3005620992
+ 8:    -0.05706583   0.0243531236 -0.01772514  -0.05912467 0.0236743897
+ 9:     0.37096595   0.4361281575  0.40356838   0.37099729 0.4361394740
+10:     0.06622711   0.1249310141  0.09556018   0.06619216 0.1249282042
+11:     0.39569641   0.4688179938  0.43224868   0.39566667 0.4688306897
+12:     0.07536779   0.1475828204  0.11177887   0.07595897 0.1475987572
+13:     0.19906816   0.2806659733  0.23986222   0.19906110 0.2806633473
+14:    -0.06791325   0.0008187807 -0.03355244  -0.06792056 0.0008156915
+15:     0.17228539   0.2919737521  0.23220767   0.17253769 0.2918776406
+16:    -0.07960848   0.0097814549 -0.03480063  -0.07955546 0.0099541881
+            delta sign_changed decision_changed
+            <num>       <lgcl>           <lgcl>
+ 1: -2.279226e-06        FALSE            FALSE
+ 2: -2.909042e-05        FALSE            FALSE
+ 3:  2.131352e-05        FALSE            FALSE
+ 4:  8.463801e-05        FALSE            FALSE
+ 5:  1.735499e-06        FALSE            FALSE
+ 6: -1.882903e-06        FALSE            FALSE
+ 7:  1.345482e-04        FALSE            FALSE
+ 8: -1.368787e-03        FALSE            FALSE
+ 9:  2.133044e-05        FALSE            FALSE
+10: -1.888039e-05        FALSE            FALSE
+11: -8.521674e-06        FALSE            FALSE
+12:  3.035601e-04        FALSE            FALSE
+13: -4.844304e-06        FALSE            FALSE
+14: -5.201003e-06        FALSE            FALSE
+15:  7.809643e-05        FALSE            FALSE
+16:  1.128797e-04        FALSE            FALSE
+Saved strict and normalized single-pixel thresholds in 39_contact_reviews/tables 
+	Command being timed: "Rscript 39_contact_reviews/section_39c2_thresholds.R"
+	User time (seconds): 9.72
+	System time (seconds): 0.67
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:10.40
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 599628
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 319437
+	Voluntary context switches: 29
+	Involuntary context switches: 24
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 13000
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:38:59 UTC 2026

@@ -1,0 +1,145 @@
+Mon Dec 28 21:12:34 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+ Rscript 90_genotype/section_90c_dna_counts.R
+cf2444c3f7344bc9d27afd449543e6a6a55a086530bb4d7f5b63884798493660  90_genotype/section_90c_dna_counts.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    locus  chrom   part    start      end
+   <char> <char> <char>    <int>    <int>
+1:   Bap1  chr14   left 31243400 31253400
+2:   Bap1  chr14   core 31254032 31256791
+3:   Bap1  chr14  right 31257400 31267400
+     stage                library condition batch    sex
+    <char>                 <char>    <char> <int> <char>
+ 1:    P12 evoC-Bap1-P12-ctrl-F-1   control     3 female
+ 2:    P12 evoC-Bap1-P12-ctrl-F-2   control     3 female
+ 3:    P12 evoC-Bap1-P12-ctrl-M-1   control     3   male
+ 4:    P12 evoC-Bap1-P12-ctrl-M-2   control     3   male
+ 5:    P12  evoC-Bap1-P12-mut-F-1    mutant     3 female
+ 6:    P12  evoC-Bap1-P12-mut-F-2    mutant     3 female
+ 7:    P12  evoC-Bap1-P12-mut-M-1    mutant     3   male
+ 8:    P12  evoC-Bap1-P12-mut-M-2    mutant     3   male
+ 9:  adult       evoC-Bap1-ctrl-F   control     1 female
+10:  adult    evoC-Bap1-ctrl-F-B2   control     2 female
+11:  adult       evoC-Bap1-ctrl-M   control     1   male
+12:  adult    evoC-Bap1-ctrl-M-B2   control     2   male
+13:  adult        evoC-Bap1-mut-F    mutant     1 female
+14:  adult     evoC-Bap1-mut-F-B2    mutant     2 female
+15:  adult        evoC-Bap1-mut-M    mutant     1   male
+16:  adult     evoC-Bap1-mut-M-B2    mutant     2   male
+   ambiguous suitable selected     N
+      <lgcl>   <lgcl>   <lgcl> <int>
+1:     FALSE     TRUE     TRUE  1501
+2:     FALSE    FALSE    FALSE  3874
+3:      TRUE    FALSE    FALSE   139
+4:     FALSE     TRUE    FALSE   487
+evoC-Bap1-P12-ctrl-F-1 423431 observed rows
+   index  chrom      pos num_total     pos0  locus   part window  stage
+   <int> <char>    <int>     <int>    <int> <char> <char> <char> <char>
+1:  1502  chr14 31254127        11 31254126   Bap1   core   core    P12
+2:  1502  chr14 31254177        11 31254176   Bap1   core   core    P12
+3:  1502  chr14 31254216         7 31254215   Bap1   core   core    P12
+4:  1502  chr14 31254229         7 31254228   Bap1   core   core    P12
+                  library condition
+                   <char>    <char>
+1: evoC-Bap1-P12-ctrl-F-1   control
+2: evoC-Bap1-P12-ctrl-F-1   control
+3: evoC-Bap1-P12-ctrl-F-1   control
+4: evoC-Bap1-P12-ctrl-F-1   control
+evoC-Bap1-P12-ctrl-F-2 424525 observed rows
+evoC-Bap1-P12-ctrl-M-2 423478 observed rows
+evoC-Bap1-P12-ctrl-M-1 426289 observed rows
+evoC-Bap1-P12-mut-F-1 424710 observed rows
+evoC-Bap1-P12-mut-M-1 424541 observed rows
+evoC-Bap1-P12-mut-F-2 424801 observed rows
+evoC-Bap1-ctrl-F-B2 425032 observed rows
+evoC-Bap1-ctrl-F 424847 observed rows
+evoC-Bap1-P12-mut-M-2 423881 observed rows
+evoC-Bap1-mut-F 425560 observed rows
+evoC-Bap1-ctrl-M-B2 425496 observed rows
+evoC-Bap1-ctrl-M 424027 observed rows
+evoC-Bap1-mut-M-B2 425635 observed rows
+evoC-Bap1-mut-M 425229 observed rows
+evoC-Bap1-mut-F-B2 425157 observed rows
+Key: <stage, library>
+     stage                library atoh1_ratio  locus  core flank core_cpg_rows
+    <char>                 <char>       <num> <char> <int> <int>         <int>
+ 1:    P12 evoC-Bap1-P12-ctrl-F-1   0.4967572   Bap1   448  4229            38
+ 2:    P12 evoC-Bap1-P12-ctrl-F-2   0.5226193   Bap1   606  4987            38
+ 3:    P12 evoC-Bap1-P12-ctrl-M-1   0.5113768   Bap1   821  8149            38
+ 4:    P12 evoC-Bap1-P12-ctrl-M-2   0.5166699   Bap1   471  4373            38
+ 5:    P12  evoC-Bap1-P12-mut-F-1   1.2318761   Bap1   125  5316            36
+ 6:    P12  evoC-Bap1-P12-mut-F-2   1.2154933   Bap1   177  5154            38
+ 7:    P12  evoC-Bap1-P12-mut-M-1   1.2833487   Bap1   156  5227            37
+ 8:    P12  evoC-Bap1-P12-mut-M-2   1.2689308   Bap1   144  4674            37
+ 9:  adult       evoC-Bap1-ctrl-F   0.5750139   Bap1   450  4457            38
+10:  adult    evoC-Bap1-ctrl-F-B2   0.5552720   Bap1   444  5011            38
+11:  adult       evoC-Bap1-ctrl-M   0.5682695   Bap1   410  3959            38
+12:  adult    evoC-Bap1-ctrl-M-B2   0.5835821   Bap1   574  5520            38
+13:  adult        evoC-Bap1-mut-F   1.5344746   Bap1   103  5580            33
+14:  adult     evoC-Bap1-mut-F-B2   1.5599148   Bap1   132  4552            36
+15:  adult        evoC-Bap1-mut-M   1.5768140   Bap1    94  5119            35
+16:  adult     evoC-Bap1-mut-M-B2   1.4940632   Bap1   118  5453            38
+    flank_cpg_rows condition
+             <int>    <char>
+ 1:            336   control
+ 2:            339   control
+ 3:            339   control
+ 4:            338   control
+ 5:            339    mutant
+ 6:            331    mutant
+ 7:            339    mutant
+ 8:            336    mutant
+ 9:            339   control
+10:            339   control
+11:            336   control
+12:            339   control
+13:            339    mutant
+14:            339    mutant
+15:            339    mutant
+16:            339    mutant
+Saved CpG counts, reference matches and Cre measurements in 90_genotype/tables 
+	Command being timed: "Rscript 90_genotype/section_90c_dna_counts.R"
+	User time (seconds): 67.24
+	System time (seconds): 3.35
+	Percent of CPU this job got: 155%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:45.41
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1008724
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 2
+	Minor (reclaiming a frame) page faults: 1257497
+	Voluntary context switches: 19524
+	Involuntary context switches: 194
+	Swaps: 0
+	File system inputs: 849176
+	File system outputs: 4232
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 21:13:20 UTC 2026

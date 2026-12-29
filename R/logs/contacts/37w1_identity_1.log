@@ -1,0 +1,121 @@
+Sat Dec 26 17:15:38 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+ Rscript 37_nuclear/section_37w1_early_library_means.R
+5d9fb15c9198a0cfc33f33026831ae64398ba3ee7b50dd7b5f6e50f8e7b85dd9  37_nuclear/section_37w1_early_library_means.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+     version condition   mark     N
+      <char>    <char> <char> <int>
+ 1: recorded      ctrl    zac     4
+ 2: recorded       mut    zac     4
+ 3: recorded      ctrl    zub     4
+ 4: recorded       mut    zub     4
+ 5: exchange      ctrl    zac     4
+ 6: exchange       mut    zac     4
+ 7: exchange       mut    zub     4
+ 8: exchange      ctrl    zub     4
+ 9:  exclude      ctrl    zac     4
+10:  exclude       mut    zac     3
+11:  exclude      ctrl    zub     4
+12:  exclude       mut    zub     3
+     version measurement    group     n positive negative          mean
+      <char>      <char>   <char> <int>    <int>    <int>         <num>
+ 1: recorded   early_zac etv_loss   559      255      303 -0.0053854938
+ 2: recorded   early_zac etv_gain   496      208      288 -0.0492130251
+ 3: recorded   early_zac      enh   177      153       24  0.1780108068
+ 4: recorded   early_zac     gene   238      190       48  0.1629216717
+ 5: recorded   early_zub etv_loss   559      360      198  0.2031805156
+ 6: recorded   early_zub etv_gain   496      439       57  0.4931983133
+ 7: recorded   early_zub      enh   177       34      143 -0.1219346100
+ 8: recorded   early_zub     gene   238       45      193 -0.1096700486
+ 9: exchange   early_zac etv_loss   559      107      451 -0.2339638934
+10: exchange   early_zac etv_gain   496      174      322 -0.0932923771
+11: exchange   early_zac      enh   177        1      176 -0.3159681213
+12: exchange   early_zac     gene   238        1      237 -0.3017188251
+13: exchange   early_zub etv_loss   559      531       27  0.4050703819
+14: exchange   early_zub etv_gain   496      479       17  0.5203619789
+15: exchange   early_zub      enh   177      177        0  0.3141600190
+16: exchange   early_zub     gene   238      238        0  0.3276340349
+17:  exclude   early_zac etv_loss   559      193      365 -0.1023084940
+18:  exclude   early_zac etv_gain   496      294      202  0.0502352343
+19:  exclude   early_zac      enh   177       16      161 -0.2046666896
+20:  exclude   early_zac     gene   238        4      234 -0.1806275525
+21:  exclude   early_zub etv_loss   559      383      175  0.1786328155
+22:  exclude   early_zub etv_gain   496      428       68  0.3885489065
+23:  exclude   early_zub      enh   177       75      102  0.0007335374
+24:  exclude   early_zub     gene   238      123      115  0.0068992105
+     version measurement    group     n positive negative          mean
+          median         p25         p75
+           <num>       <num>       <num>
+ 1: -0.024530721 -0.19290592  0.17295475
+ 2: -0.067124749 -0.21327251  0.10280060
+ 3:  0.175192313  0.07016983  0.28328779
+ 4:  0.133412837  0.01819048  0.28616019
+ 5:  0.170514477 -0.11510865  0.48511129
+ 6:  0.509400137  0.22588490  0.75686905
+ 7: -0.172382702 -0.24137534 -0.05021754
+ 8: -0.115242276 -0.20650255 -0.02679090
+ 9: -0.231238594 -0.39998621 -0.05605408
+10: -0.090146097 -0.24427579  0.07408531
+11: -0.321264453 -0.40497126 -0.23704631
+12: -0.302452533 -0.35601229 -0.25842940
+13:  0.386575336  0.24001831  0.54678886
+14:  0.528680924  0.35369782  0.66993894
+15:  0.318312968  0.27141054  0.36039268
+16:  0.328390979  0.28186790  0.37830161
+17: -0.092446313 -0.27789120  0.09802315
+18:  0.050337360 -0.12295049  0.22685073
+19: -0.216760593 -0.30604974 -0.10907987
+20: -0.178926711 -0.23202334 -0.12792013
+21:  0.131105077 -0.04441114  0.37343094
+22:  0.389877824  0.15585064  0.60145170
+23: -0.016205279 -0.06798625  0.04608401
+24:  0.002042598 -0.04160904  0.04897217
+          median         p25         p75
+lineage 168911 eligible centers of 258052 
+frank 82223 eligible centers of 111795 
+Saved the recorded and alternative assignments, locus values and all pre-fit contrasts in 37_nuclear/identity 
+	Command being timed: "Rscript 37_nuclear/section_37w1_early_library_means.R"
+	User time (seconds): 24.15
+	System time (seconds): 1.36
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:25.69
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 1780928
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 537291
+	Voluntary context switches: 350
+	Involuntary context switches: 35
+	Swaps: 0
+	File system inputs: 670344
+	File system outputs: 40480
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 17:16:04 UTC 2026

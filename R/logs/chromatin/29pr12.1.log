@@ -1,0 +1,26 @@
+Tue Dec 29 03:46:34 UTC 2026
+Rscript 29_protocol/section_29pr12_window_support.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+4752 summits, 315 without complete outer support
+  landmark chrom    start      end  panel region    bp masked
+1     ub_0  chr6 51849679 51853680 summit center  4001    105
+2     ub_0  chr6 51849000 51851000   left  inner  2000     41
+3     ub_0  chr6 51852000 51854000  right  inner  2000     29
+4     ub_0  chr6 51841000 51849000   left   near  8000    409
+5     ub_0  chr6 51854000 51862000  right   near  8000    510
+6     ub_0  chr6 51801000 51841000   left  outer 40000  12422
+7     ub_0  chr6 51862000 51902000  right  outer 40000   5523
+# A tibble: 7 × 5
+  panel  region  size minimum maximum
+  <chr>  <chr>  <int>   <int>   <int>
+1 left   inner   4437    2000    2000
+2 left   near    4437    8000    8000
+3 left   outer   4437   40000   40000
+4 right  inner   4437    2000    2000
+5 right  near    4437    8000    8000
+6 right  outer   4437   40000   40000
+7 summit center  4752    4001    4001
+Saved the comparison population in 29_protocol/tables 
+Tue Dec 29 03:46:36 UTC 2026
+status=0

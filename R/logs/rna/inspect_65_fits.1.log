@@ -1,0 +1,748 @@
+Sun Dec 27 12:02:12 UTC 2026
+ Rscript verification/rna/inspect_65_fits.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+## pv.DEinit 
+function (pv, mask1, mask2, group1 = 1, group2 = 2, method = "edgeR", 
+    bSubControl = FALSE, bFullLibrarySize = FALSE, removeComps = 0, 
+    bRawCounts = FALSE, targets = NULL, filter = 0, filterFun = max) 
+{
+    fdebug("enter pv.DEinit")
+    edgeR <- FALSE
+    DESeq2 <- FALSE
+    if (method == "edgeR") {
+        edgeR <- TRUE
+    }
+    else if (method == "DESeq2") {
+        if (requireNamespace("DESeq2", quietly = TRUE)) {
+            DESeq2 <- TRUE
+        }
+        else {
+            stop("Package DESeq2 not installed", call. = FALSE)
+        }
+    }
+    else {
+        warning("Invalid method: ", method, call. = FALSE)
+        return(NULL)
+    }
+    srcmask <- pv.mask(pv, PV_CALLER, "source") | pv.mask(pv, 
+        PV_CALLER, "counts")
+    fdebug(sprintf("pv.DEinit: %s %2.0f %s %2.0f srcmask %2.0f", 
+        group1, sum(mask1), group2, sum(mask2), sum(srcmask)))
+    g1 <- which(mask1 & srcmask)
+    g2 <- which(mask2 & srcmask)
+    s1 <- pv.get_reads(pv, g1, bSubControl = bSubControl)
+    s2 <- pv.get_reads(pv, g2, bSubControl = bSubControl)
+    counts <- cbind(s1, s2)
+    if (is.null(filter)) {
+        filter <- 0
+    }
+    if (filter > 0) {
+        scores <- apply(counts, 1, filterFun)
+        keep <- scores > filter
+        counts <- counts[keep, ]
+        rownames(counts) <- which(keep)
+    }
+    else {
+        rownames(counts) <- as.character(1:nrow(counts))
+    }
+    colnames(counts) <- c(pv$class[PV_ID, mask1], pv$class[PV_ID, 
+        mask2])
+    if (bRawCounts) {
+        return(counts)
+    }
+    groups <- factor(c(rep(group1, length(g1)), rep(group2, length(g2))))
+    if (bFullLibrarySize) {
+        libsize <- as.numeric(pv$class[PV_READS, c(g1, g2)])
+    }
+    else {
+        libsize <- colSums(counts)
+    }
+    if (!bRawCounts) {
+        if (edgeR) {
+            normfacs <- NULL
+            res <- edgeR::DGEList(counts, lib.size = libsize, 
+                norm.factors = normfacs, group = groups, genes = as.character(1:nrow(counts)))
+            rownames(res$counts) <- 1:nrow(res$counts)
+            fdebug(sprintf("DGEList counts: %f", res$counts[7, 
+                1]))
+        }
+        if (DESeq2) {
+            colnames(counts) <- NULL
+            if (is.null(targets)) {
+                res <- DESeq2::DESeqDataSetFromMatrix(counts, 
+                  data.frame(groups), formula(~groups))
+            }
+            else {
+                res <- DESeq2::DESeqDataSetFromMatrix(counts, 
+                  data.frame(targets), formula(~group))
+            }
+            if (bFullLibrarySize) {
+                DESeq2::sizeFactors(res) <- libsize/min(libsize)
+            }
+            else {
+                res <- DESeq2::estimateSizeFactors(res)
+            }
+        }
+    }
+    return(res)
+}
+## pv.DEinitDESeq2 
+function (pv, bSubControl = FALSE, bFullLibrarySize = FALSE, 
+    bRawCounts = FALSE, filter = 0, filterFun = max, numReads) 
+{
+    if (requireNamespace("DESeq2", quietly = TRUE)) {
+        DESeq2 <- TRUE
+    }
+    else {
+        stop("Package DESeq2 not installed", call. = FALSE)
+    }
+    srcmask <- pv.mask(pv, PV_CALLER, "source") | pv.mask(pv, 
+        PV_CALLER, "counts")
+    if (sum(srcmask) == 0) {
+        stop("No samples present with read counts", call. = FALSE)
+    }
+    counts <- pv.get_reads(pv, srcmask, bSubControl = bSubControl, 
+        numReads = numReads)
+    if (is.null(filter)) {
+        filter <- 0
+    }
+    if (filter > 0) {
+        scores <- apply(counts, 1, filterFun)
+        keep <- scores > filter
+        counts <- counts[keep, ]
+        rownames(counts) <- which(keep)
+    }
+    else {
+        rownames(counts) <- as.character(1:nrow(counts))
+    }
+    colnames(counts) <- pv$class[PV_ID, ]
+    if (bRawCounts) {
+        return(counts)
+    }
+    if (is(bFullLibrarySize, "logical")) {
+        if (bFullLibrarySize) {
+            libsize <- as.numeric(pv$class[PV_READS, ])
+        }
+        else {
+            libsize <- colSums(counts)
+        }
+    }
+    else {
+        libsize <- bFullLibrarySize
+        bFullLibrarySize <- TRUE
+    }
+    meta <- pv.getMeta(pv)
+    if (!pv.isDesign(pv$design)) {
+        designstr <- "~ 1"
+    }
+    else {
+        designstr <- pv$design
+    }
+    res <- suppressMessages(DESeq2::DESeqDataSetFromMatrix(counts, 
+        meta, formula(designstr)))
+    if (!is.null(pv$norm$DESeq2)) {
+        if (!is.null(pv$norm$DESeq2$norm.facs)) {
+            DESeq2::sizeFactors(res) <- pv$norm$DESeq2$norm.facs
+        }
+        if (pv$norm$DESeq2$norm.method == PV_NORM_OFFSETS || 
+            pv$norm$DESeq2$norm.method == PV_NORM_OFFSETS_ADJUST) {
+            if (!is.null(pv$norm$offsets$offsets)) {
+                offsets <- assay(pv$norm$offsets$offsets, "offsets")
+                if (pv$norm$offsets$offset.method == PV_OFFSETS_LOESS || 
+                  pv$norm$DESeq2$norm.method == PV_NORM_OFFSETS_ADJUST) {
+                  offsets <- pv.offsetsAdjust(pv, offsets, res)
+                }
+                offsets <- offsets[1:nrow(res), ]
+                DESeq2::normalizationFactors(res) <- offsets
+            }
+            else {
+                stop("Internal error: no offsets available.", 
+                  call. = FALSE)
+            }
+        }
+    }
+    else {
+        if (!bFullLibrarySize) {
+            res <- DESeq2::estimateSizeFactors(res)
+        }
+        else {
+            DESeq2::sizeFactors(res) <- libsize/min(libsize)
+        }
+    }
+    return(res)
+}
+## pv.DESeq2 
+function (pv, group1, group2, label1 = "Group 1", label2 = "Group 2", 
+    bSubControl = TRUE, bFullLibrarySize = FALSE, bTagwise = TRUE, 
+    bGLM = TRUE, blockList = NULL, filter = 0, filterFun = max) 
+{
+    if (!requireNamespace("DESeq2", quietly = TRUE)) {
+        stop("Package DESeq2 not installed", call. = FALSE)
+    }
+    res <- NULL
+    targets <- NULL
+    if (!is.null(blockList)) {
+        targets <- pv.blockFactors(pv, group1, group2, label1, 
+            label2, blockList)
+        if (is.null(targets)) {
+            return(res)
+        }
+    }
+    res$DEdata <- pv.DEinit(pv, group1, group2, label1, label2, 
+        method = "DESeq2", bSubControl = bSubControl, bFullLibrarySize = bFullLibrarySize, 
+        targets = targets, filter = filter, filterFun = filterFun)
+    res$counts <- DESeq2::counts(res$DEdata)
+    if (!is.null(blockList)) {
+        message("DESeq2 multi-factor analysis")
+        attr <- blockList[[1]]$attribute
+        if (attr == "Replicate") {
+            DESeq2::design(res$DEdata) <- formula(~Replicate + 
+                group)
+        }
+        else if (attr == "Tissue") {
+            DESeq2::design(res$DEdata) <- formula(~Tissue + group)
+        }
+        else if (attr == "Factor") {
+            DESeq2::design(res$DEdata) <- formula(~Factor + group)
+        }
+        else if (attr == "Condition") {
+            DESeq2::design(res$DEdata) <- formula(~Condition + 
+                group)
+        }
+        else if (attr == "Caller") {
+            DESeq2::design(res$DEdata) <- formula(~Caller + group)
+        }
+        else if (attr == "Treatment") {
+            DESeq2::design(res$DEdata) <- formula(~Treatment + 
+                group)
+        }
+        else if (attr == "Block") {
+            DESeq2::design(res$DEdata) <- formula(~Block + group)
+        }
+        else {
+            warning("Unsupported blocking attribute: ", attr, 
+                call. = FALSE)
+            return(NULL)
+        }
+        fdebug(sprintf("pv.DESeq blocking analysis: %d db (%s/%s)", 
+            sum(res$de$padj < 0.05), label1, label2))
+    }
+    if (!bFullLibrarySize) {
+        res$DEdata <- DESeq2::estimateSizeFactors(res$DEdata)
+    }
+    res$facs <- DESeq2::sizeFactors(res$DEdata)
+    res$DEdata <- DESeq2::estimateDispersions(res$DEdata, fitType = "local")
+    res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+    res$de <- DESeq2::results(res$DEdata)
+    res$de$pvalue[is.na(res$de$pvalue)] = 1
+    res$de$padj[is.na(res$de$padj)] = 1
+    res$de <- res$de[order(res$de$padj), ]
+    res$de <- cbind(as.numeric(rownames(res$de)), res$de$pvalue, 
+        res$de$padj)
+    colnames(res$de) <- c("id", "pval", "padj")
+    rownames(res$de) <- res$de[, 1]
+    res$de <- data.frame(res$de)
+    res$bSubControl <- bSubControl
+    res$bFullLibrarySize <- bFullLibrarySize
+    return(res)
+}
+## pv.DESeq2ContrastResults 
+function (pv, contrast, shrink = TRUE, lfc = 0) 
+{
+    if (is.null(pv$DESeq2)) {
+        stop("Can not test contrast: model has not been run", 
+            call. = FALSE)
+    }
+    res <- NULL
+    if (contrast$contrastType != "byname") {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, contrast = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    else {
+        res$de <- DESeq2::results(pv$DESeq2$DEdata, name = contrast$contrast, 
+            lfcThreshold = lfc)
+    }
+    if (shrink) {
+        if (contrast$contrastType == "byname") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else if (contrast$contrastType == "results1") {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                coef = contrast$contrast[[1]], lfcThreshold = lfc, 
+                res = res$de, type = "apeglm"))
+        }
+        else {
+            res$de <- suppressMessages(DESeq2::lfcShrink(pv$DESeq2$DEdata, 
+                contrast = contrast$contrast, lfcThreshold = lfc, 
+                res = res$de, type = "ashr"))
+        }
+    }
+    res$de$pvalue[is.na(res$de$pvalue)] = 1
+    res$de$padj[is.na(res$de$padj)] = 1
+    res$de <- res$de[order(res$de$padj), ]
+    res$de <- cbind(as.numeric(rownames(res$de)), res$de$pvalue, 
+        res$de$padj, res$de$log2FoldChange)
+    colnames(res$de) <- c("id", "pval", "padj", "fold")
+    rownames(res$de) <- res$de[, 1]
+    res$de <- data.frame(res$de)
+    return(res)
+}
+## pv.DESeq2design 
+function (pv, bSubControl = TRUE, bFullLibrarySize = TRUE, existing = NULL, 
+    filter = 0, filterFun = max) 
+{
+    if (!requireNamespace("DESeq2", quietly = TRUE)) {
+        stop("Package DESeq2 not installed", call. = FALSE)
+    }
+    res <- NULL
+    res$design <- pv$design
+    res$DEdata <- pv.DEinitDESeq2(pv, bSubControl = bSubControl, 
+        bFullLibrarySize = bFullLibrarySize, filter = filter, 
+        filterFun = filterFun)
+    res$facs <- DESeq2::sizeFactors(res$DEdata)
+    if (!is.null(existing$DEdata)) {
+        if (!identical(existing$facs, res$facs)) {
+            existing <- NULL
+        }
+        else if (bSubControl != existing$bSubControl) {
+            existing <- NULL
+        }
+        else if (!is.null(pv$config$DESeq2$fitType)) {
+            if (pv$config$DESeq2$fitType != existing$fitType) {
+                existing <- NULL
+            }
+        }
+    }
+    if (is.null(existing$DEdata)) {
+        if (!is.null(pv$config$DESeq2$fitType)) {
+            fittype <- pv$config$DESeq2$fitType
+        }
+        else {
+            fittype <- "local"
+        }
+        res$DEdata <- DESeq2::estimateDispersions(res$DEdata, 
+            fitType = fittype)
+        res$DEdata <- DESeq2::nbinomWaldTest(res$DEdata)
+        res$bSubControl <- bSubControl
+        res$bFullLibrarySize <- bFullLibrarySize
+        res$fitType <- fittype
+    }
+    else {
+        res <- existing
+    }
+    res$names <- DESeq2::resultsNames(res$DEdata)
+    return(res)
+}
+## pv.DESeq2ResultsNames 
+function (pv) 
+{
+    if (is.null(pv$design)) {
+        stop("No design specified", call. = FALSE)
+    }
+    if (is.null(pv$DESeq2$names)) {
+        message("Computing results names...")
+        res <- suppressMessages(pv.DEinitDESeq2(pv, numReads = 10))
+        DESeq2::sizeFactors(res) <- rep(1, ncol(res))
+        res <- suppressWarnings(suppressMessages(DESeq2::estimateDispersionsGeneEst(res, 
+            quiet = TRUE, maxit = 10)))
+        DESeq2::dispersions(res) <- S4Vectors::mcols(res)$dispGeneEst
+        res <- suppressWarnings(suppressMessages(DESeq2::nbinomWaldTest(res, 
+            maxit = 10, quiet = TRUE, useOptim = FALSE)))
+        names <- DESeq2::resultsNames(res)
+    }
+    else {
+        names <- pv$DESeq2$names
+    }
+    return(names)
+}
+## pv.formatNorm 
+function (norm) 
+{
+    res <- NULL
+    if (!is.null(norm)) {
+        if (norm$background) {
+            res$background <- norm$background
+        }
+        res$norm.method <- norm$norm.method
+        res$norm.factors <- norm$norm.facs
+        res$lib.method <- norm$lib.method
+        res$lib.sizes <- norm$lib.sizes
+        if (norm$bSubControl) {
+            res$control.subtract <- norm$bSubControl
+        }
+        if (norm$filter.val > 0) {
+            res$filter.value <- norm$filter.val
+        }
+    }
+    return(res)
+}
+## pv.normalize 
+function (pv, method = DBA_ALL_METHODS, libSizes = PV_LIBSIZE_FULL, 
+    normalize = PV_NORM_DEFAULT, filter = 0, filterFun = max, 
+    background = FALSE, offsets = FALSE, spikein = FALSE, libFun = PV_NORM_LIBFUN, 
+    bRetrieve = FALSE, ...) 
+{
+    if (bRetrieve == TRUE) {
+        res <- pv.normalizeRetrieve(pv, method)
+        return(res)
+    }
+    if (is.null(pv$score)) {
+        pv$score <- DBA_SCORE_NORMALIZED
+    }
+    dospikein <- TRUE
+    back.calc <- ""
+    if (is(spikein, "logical")) {
+        if (spikein[1] == FALSE) {
+            dospikein <- FALSE
+        }
+    }
+    else if (is(spikein, "GRanges")) {
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+    }
+    else if (is(spikein, "list")) {
+        if (!is.null(spikein$back.calc)) {
+            if (spikein$back.calc == "Spike-in bins" || spikein$back.calc == 
+                "Spike-in chromosomes" || spikein$back.calc == 
+                "Parallel factor") {
+                background <- spikein
+                spikein <- TRUE
+            }
+            else {
+                stop("spikein: invalid background record.", call. = FALSE)
+            }
+        }
+        else {
+            stop("spikein: invalid background record.", call. = FALSE)
+        }
+    }
+    if (dospikein) {
+        libSizes <- DBA_LIBSIZE_BACKGROUND
+    }
+    dobackground <- TRUE
+    if (is(background, "logical")) {
+        if (background[1] == FALSE) {
+            if (dospikein) {
+                background <- TRUE
+                libSizes <- DBA_LIBSIZE_BACKGROUND
+            }
+            else {
+                dobackground <- FALSE
+            }
+        }
+        else {
+            libSizes <- DBA_LIBSIZE_BACKGROUND
+        }
+    }
+    else if (is(background, "list")) {
+        if (!is.null(background$binned)) {
+            pv$norm$background <- background
+            background <- TRUE
+        }
+        else {
+            stop("Invalid background record.", call. = FALSE)
+        }
+    }
+    if (all(method == DBA_ALL_METHODS)) {
+        if (dobackground) {
+            pv$norm$background <- pv.getBackground(pv, background, 
+                spikein)
+        }
+        for (method in c(DBA_DESEQ2, DBA_EDGER)) {
+            pv <- pv.normalize(pv, method = method, libSizes = libSizes, 
+                normalize = normalize, filter = filter, filterFun = filterFun, 
+                background = background, offsets = offsets, spikein = spikein, 
+                libFun = libFun, bRetrieve = FALSE)
+        }
+        return(pv)
+    }
+    else if (method == DBA_DESEQ2) {
+        pv$norm$DESeq2 <- NULL
+    }
+    else if (method == DBA_EDGER) {
+        pv$norm$edgeR <- NULL
+    }
+    else {
+        stop("Invalid method.", call. = FALSE)
+    }
+    norm <- NULL
+    if (is.null(pv$bSubControl)) {
+        norm$bSubControl <- is.null(pv$greylist)
+    }
+    else {
+        norm$bSubControl <- pv$bSubControl
+    }
+    bSubControl <- norm$bSubControl
+    if (is.null(pv$maxFilter)) {
+        norm$filter.val <- PV_DEFAULT_FILTER
+    }
+    else {
+        norm$filter.val <- pv$maxFilter
+    }
+    filter <- norm$filter.val
+    if (filter > 0) {
+        if (is.null(pv$filterFun)) {
+            norm$filter.fun <- max
+        }
+        else {
+            norm$filter.fun <- pv$filterFun
+        }
+        filterFun <- norm$filter.fun
+    }
+    norm$lib.method <- libSizes
+    norm$background <- FALSE
+    doOffsets <- FALSE
+    if (is(offsets, "logical")) {
+        if (offsets) {
+            doOffsets <- TRUE
+        }
+    }
+    else if (is(offsets, "matrix")) {
+        doOffsets <- TRUE
+    }
+    else if (is(offsets, "SummarizedExperiment")) {
+        if ("offsets" %in% names(assays(offsets))) {
+            offsets <- assay(offsets, "offsets")
+            doOffsets <- TRUE
+        }
+        else {
+            stop("No assay named offsets in passes SummarizedExperiment", 
+                call. = FALSE)
+        }
+    }
+    else {
+        stop("offsets must be a logical, matrix, or SummarizedExperiment", 
+            call. = FALSE)
+    }
+    if (dobackground) {
+        norm.background <- pv.getBackground(pv, background, spikein)
+        binned <- norm.background$binned
+        bin.size <- norm.background$bin.size
+        back.calc <- norm.background$back.calc
+    }
+    else {
+        binned <- pv$norm$background$binned
+        bin.size <- pv$norm$background$bin.size
+        back.calc <- pv$norm.background$back.calc
+    }
+    if (length(normalize) == 1) {
+        if (normalize == PV_NORM_DEFAULT) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                if (norm$lib.method != "Reads in peaks") {
+                  normalize <- PV_NORM_LIB
+                }
+                else {
+                  normalize <- PV_NORM_RLE
+                }
+            }
+        }
+        else if (normalize == PV_NORM_NATIVE) {
+            if (method == DBA_EDGER) {
+                normalize <- PV_NORM_TMM
+            }
+            else if (method == DBA_DESEQ2) {
+                normalize <- PV_NORM_RLE
+            }
+        }
+        if (normalize == DBA_NORM_TMM || normalize == DBA_NORM_RLE || 
+            doOffsets == TRUE) {
+            if (is(libSizes, "character")) {
+                if (libSizes == DBA_LIBSIZE_FULL) {
+                  libSizes <- DBA_LIBSIZE_PEAKREADS
+                }
+            }
+        }
+        norm$lib.method <- libSizes
+        norm$background <- FALSE
+    }
+    if (is.null(back.calc)) {
+        back.calc <- ""
+    }
+    if (length(libSizes) == ncol(pv$class)) {
+        norm$lib.calc <- "User supplied"
+        norm$lib.sizes <- libSizes
+        norm$lib.method <- PV_LIBSIZE_USER
+    }
+    else if (length(libSizes) == 1) {
+        if (libSizes == PV_LIBSIZE_FULL) {
+            norm$lib.calc <- "Full library"
+            norm$lib.sizes <- as.numeric(pv$class[PV_READS, ])
+        }
+        else if (libSizes == PV_LIBSIZE_PEAKREADS) {
+            norm$lib.calc <- "Reads in peaks"
+            norm$lib.sizes <- pv.readsInPeaks(pv, bSubControl = bSubControl, 
+                filter = filter, filterFun = filterFun)
+        }
+        else if (libSizes == PV_LIBSIZE_CHRREADS) {
+            norm$lib.calc <- "Reads in Background"
+            if (back.calc == "Spike-in bins") {
+                norm$lib.sizes <- binned$totals + as.numeric(pv$class[PV_READS, 
+                  ])
+            }
+            else if (back.calc == "Spike-in chromosomes") {
+                norm$lib.sizes <- as.numeric(pv$class[PV_READS, 
+                  ])
+            }
+            else {
+                norm$lib.sizes <- binned$totals
+            }
+        }
+        else {
+            stop("Invalid libSizes", call. = FALSE)
+        }
+    }
+    else {
+        stop("libSizes invalid length", call. = FALSE)
+    }
+    if (doOffsets) {
+        if (normalize != DBA_NORM_OFFSETS_ADJUST) {
+            norm$norm.method <- DBA_NORM_OFFSETS
+        }
+        else {
+            norm$norm.method <- DBA_NORM_OFFSETS_ADJUST
+        }
+        pv <- pv.normalizeOffsets(pv, offsets = offsets, norm, 
+            method = method, bSubControl = bSubControl, filter = filter, 
+            filterFun = filterFun, libFun = libFun)
+        return(pv)
+    }
+    if (length(normalize) == ncol(pv$class)) {
+        norm$norm.calc <- "User supplied"
+        norm$norm.facs <- normalize
+        norm$norm.method <- PV_NORM_USER
+    }
+    else if (length(normalize) == 1) {
+        norm$norm.method <- normalize
+        if (normalize == PV_NORM_LIB) {
+            norm$norm.calc <- "Library size"
+            if (back.calc == "Spike-in bins" || back.calc == 
+                "Spike-in chromosomes") {
+                spikelibs <- binned$totals
+            }
+            else {
+                spikelibs <- NULL
+            }
+            norm <- pv.normfacsLIB(pv, norm = norm, method = method, 
+                libFun = libFun, background = background, spikes = spikelibs)
+        }
+        else if (normalize == PV_NORM_TMM) {
+            norm$norm.calc <- "edgeR/TMM"
+            norm <- pv.normfacsTMM(pv, norm = norm, method = method, 
+                bSubControl = bSubControl, filter = filter, filterFun = filterFun, 
+                libFun = libFun, binned = binned, background = background)
+        }
+        else if (normalize == PV_NORM_RLE) {
+            norm$norm.calc <- "DESeq2/RLE"
+            norm <- pv.normfacsRLE(pv, norm = norm, method = method, 
+                bSubControl = bSubControl, filter = filter, filterFun = filterFun, 
+                libFun = libFun, binned = binned, background = background)
+        }
+        else {
+            stop("Invalid normalization", call. = FALSE)
+        }
+    }
+    else {
+        stop("normalize invalid length", call. = FALSE)
+    }
+    if (method == DBA_DESEQ2) {
+        pv$norm$DESeq2 <- norm
+        pv <- pv.removeResults(pv, DBA_DESEQ2)
+    }
+    else if (method == DBA_EDGER) {
+        pv$norm$edgeR <- norm
+        pv <- pv.removeResults(pv, DBA_EDGER)
+    }
+    if (!is.null(binned)) {
+        pv$norm$background$binned <- binned
+        pv$norm$background$bin.size <- bin.size
+        pv$norm$background$back.calc <- back.calc
+    }
+    return(pv)
+}
+class: DESeqDataSet 
+dim: 39337 8 
+metadata(1): version
+assays(4): counts mu H cooks
+rownames(39337): 1 2 ... 39337 39338
+rowData names(22): baseMean baseVar ... deviance maxCooks
+colnames(8): ctrl1 mut1 ... ctrl4 mut4
+colData names(7): Tissue Factor ... Replicate sizeFactor
+~Condition
+<environment: 0x5610a5958348>
+  ctrl1 mut1 ctrl2 mut2 ctrl3 mut3 ctrl4 mut4
+1   101  149   139   95    56   48    74   32
+2   122  174   122  104    36   69    90   54
+3    86  140    74   66    50   82    66   52
+4  1506 1986  1628 1124   610  934  1250  664
+5   114  201   114  109    42  102   134   86
+6    90  105    35   56    20   27    55   46
+DataFrame with 8 rows and 7 columns
+        Tissue    Factor Condition Treatment Peak.caller Replicate sizeFactor
+      <factor>  <factor>  <factor>  <factor>    <factor>  <factor>  <numeric>
+ctrl1          H2AK119ub      ctrl                counts         1   1.048785
+mut1           H2AK119ub      mut                 counts         1   1.713551
+ctrl2          H2AK119ub      ctrl                counts         2   1.155006
+mut2           H2AK119ub      mut                 counts         2   0.969584
+ctrl3          H2AK119ub      ctrl                counts         3   0.702381
+mut3           H2AK119ub      mut                 counts         3   0.731193
+ctrl4          H2AK119ub      ctrl                counts         4   1.166823
+mut4           H2AK119ub      mut                 counts         4   0.512677
+[1] "1" "2" "3" "4" "5" "6"
+[1] "39333" "39334" "39335" "39336" "39337" "39338"
+[1] 30257
+         id         pval         padj      fold
+25016 25016 1.387257e-22 5.456913e-18 1.8036998
+33715 33715 9.567579e-15 1.881751e-10 1.1948319
+16274 16274 2.197900e-13 2.881887e-09 1.4061378
+10154 10154 1.424417e-12 1.400772e-08 0.8130224
+3372   3372 2.676276e-12 1.547018e-08 1.0105944
+8298   8298 2.752981e-12 1.547018e-08 0.9092718
+
+FALSE  TRUE 
+    1 39337 
+class: DESeqDataSet 
+dim: 39456 8 
+metadata(1): version
+assays(4): counts mu H cooks
+rownames(39456): 1 2 ... 39455 39456
+rowData names(22): baseMean baseVar ... deviance maxCooks
+colnames(8): ctrl1 mut1 ... ctrl4 mut4
+colData names(7): Tissue Factor ... Replicate sizeFactor
+~Condition
+<environment: 0x5610a83779c8>
+  ctrl1 mut1 ctrl2 mut2 ctrl3 mut3 ctrl4 mut4
+1    16   27    25   16     8   10    20    5
+2     9   15    15   11     3    9     8    2
+3    20   41    27   24    18   30    20   19
+4    29   26    45   24    13   11    18    9
+5    12   24     5   14     6   22    24   27
+6    45   51    16   27    10   12    28   23
+DataFrame with 8 rows and 7 columns
+        Tissue    Factor Condition Treatment Peak.caller Replicate sizeFactor
+      <factor>  <factor>  <factor>  <factor>    <factor>  <factor>  <numeric>
+ctrl1          H2AK119ub      ctrl                counts         1   1.048785
+mut1           H2AK119ub      mut                 counts         1   1.713551
+ctrl2          H2AK119ub      ctrl                counts         2   1.155006
+mut2           H2AK119ub      mut                 counts         2   0.969584
+ctrl3          H2AK119ub      ctrl                counts         3   0.702381
+mut3           H2AK119ub      mut                 counts         3   0.731193
+ctrl4          H2AK119ub      ctrl                counts         4   1.166823
+mut4           H2AK119ub      mut                 counts         4   0.512677
+[1] "1" "2" "3" "4" "5" "6"
+[1] "39451" "39452" "39453" "39454" "39455" "39456"
+integer(0)
+         id         pval       padj      fold
+9178   9178 6.493326e-07 0.01717485 0.5829698
+12887 12887 3.160349e-06 0.02786375 0.5917232
+26121 26121 2.678671e-06 0.02786375 0.5870879
+16324 16324 6.170425e-06 0.03785445 0.5714421
+21460 21460 7.155850e-06 0.03785445 0.5380891
+12847 12847 8.747708e-06 0.03856281 0.5343312
+
+ TRUE 
+39456 
+Sun Dec 27 12:02:27 UTC 2026

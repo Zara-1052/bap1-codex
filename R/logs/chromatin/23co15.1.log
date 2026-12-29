@@ -1,0 +1,67 @@
+Mon Dec 28 23:53:34 UTC 2026
+Rscript 23_peak_coordinates/section_23co15_held_out_effects.R
+   universe        subset  tmin          cre      ref   rank  tail direction
+     <char>        <char> <int>       <char>   <char> <char> <num>    <char>
+1:      me3 me3_no_active    10 cre_excluded local250    raw  0.05      loss
+2:      me3 me3_no_active    10 cre_excluded      q01    raw  0.05      loss
+         measure     as_read    workbook change changed_missing changed_sign
+          <char>       <num>       <num>  <num>          <lgcl>       <lgcl>
+1: diff_vs_quiet  0.13686522  0.13686522      0           FALSE        FALSE
+2: diff_vs_quiet -0.06637839 -0.06637839      0           FALSE        FALSE
+   universe          subset  tmin          cre      ref   rank  tail direction
+     <char>          <char> <int>       <char>   <char> <char> <num>    <char>
+1:       ub ub_down_literal    10 cre_excluded local250    raw   0.2      loss
+2:       ub ub_down_literal    10 cre_included local250    raw   0.2      loss
+         measure    as_read      workbook       change changed_missing
+          <char>      <num>         <num>        <num>          <lgcl>
+1: diff_vs_quiet 0.00050804 -0.0006281307 -0.001136171           FALSE
+2: diff_vs_quiet 0.00050804 -0.0006281307 -0.001136171           FALSE
+   changed_sign
+         <lgcl>
+1:         TRUE
+2:         TRUE
+       release universe tail_tests changed signs    max_abs
+        <char>   <char>      <int>   <int> <int>      <num>
+ 1:    float32      me3        432       0     0 0.00000000
+ 2:    float32       ub        288     288     4 0.03111702
+ 3: width_only      me3        432       0     0 0.00000000
+ 4: width_only       ub        288     288     0 0.01554215
+ 5:     global      me3        432       0     0 0.00000000
+ 6:     global       ub        288     288     0 0.03516307
+ 7:      local      me3        288       0     0 0.00000000
+ 8:      local       ub        384     384     0 0.02210174
+ 9:      fixed      me3        288       0     0 0.00000000
+10:      fixed       ub        384     384     0 0.02210174
+11:  corrected      me3        288       0     0 0.00000000
+12:  corrected       ub        384     384     2 0.02751764
+       release universe band_tests changed signs     max_abs
+        <char>   <char>      <int>   <int> <int>       <num>
+ 1:    float32      me3         72       0     0 0.000000000
+ 2:    float32       ub         48      48     0 0.002711013
+ 3: width_only      me3         72       0     0 0.000000000
+ 4: width_only       ub         48      48     0 0.001701463
+ 5:     global      me3         72       0     0 0.000000000
+ 6:     global       ub         48      48     0 0.003640045
+ 7:      local      me3        144       0     0 0.000000000
+ 8:      local       ub        192     192     2 0.003361619
+ 9:      fixed      me3        144       0     0 0.000000000
+10:      fixed       ub        192     192     2 0.003204507
+11:  corrected      me3        144       0     0 0.000000000
+12:  corrected       ub        192     192     0 0.003204507
+      release             null tests changed_direction      max_abs
+       <char>           <char> <int>             <int>        <num>
+ 1:    global         binomial    96                25 1.771973e-03
+ 2:    global            peaks    96                 0 9.918087e-05
+ 3:    global primary_Tmatched    96                 0 1.280735e-03
+ 4:     local         binomial   192                72 2.516197e-03
+ 5:     local            peaks   192                 0 3.285039e-04
+ 6:     local primary_Tmatched   192                 0 1.964925e-03
+ 7:     fixed         binomial   192                60 2.200682e-03
+ 8:     fixed            peaks   192                 0 3.285039e-04
+ 9:     fixed primary_Tmatched   192                 0 1.964925e-03
+10: corrected         binomial   192                60 2.200682e-03
+11: corrected            peaks   192                 0 3.285039e-04
+12: corrected primary_Tmatched   192                 0 1.960093e-03
+Saved all six releases and call-sized contrasts in 23_peak_coordinates/tables/differences 
+Mon Dec 28 23:53:37 UTC 2026
+status=0

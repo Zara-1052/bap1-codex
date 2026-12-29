@@ -1,0 +1,76 @@
+Tue Dec 29 02:49:36 UTC 2026
+ Rscript 97_rna_discussion/section_97r10_equal_sample_counts.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+             
+              ctrl mut
+  adult          7   7
+  adult_12345    5   5
+  adult_12346    5   5
+  adult_12347    5   5
+  adult_12356    5   5
+  adult_12357    5   5
+  adult_12367    5   5
+  adult_12456    5   5
+  adult_12457    5   5
+  adult_12467    5   5
+  adult_12567    5   5
+  adult_13456    5   5
+  adult_13457    5   5
+  adult_13467    5   5
+  adult_13567    5   5
+  adult_14567    5   5
+  adult_23456    5   5
+  adult_23457    5   5
+  adult_23467    5   5
+  adult_23567    5   5
+  adult_24567    5   5
+  adult_34567    5   5
+  early          5   5
+       
+        FALSE  TRUE
+  FALSE 37070     0
+  TRUE      0 10333
+                  gene_id      logFC        SE            p            q
+77  ENSMUSG00000000486.13  1.0104596 0.3028014 8.467666e-04 0.0186995474
+123 ENSMUSG00000000805.18 -0.5887898 0.1234702 1.854362e-06 0.0001068675
+256 ENSMUSG00000001663.10 -0.7932146 0.2571407 2.037240e-03 0.0361527202
+291 ENSMUSG00000001901.15 -1.7309819 0.4639142 1.905290e-04 0.0058574254
+294 ENSMUSG00000001911.16  0.6408929 0.1341613 1.779002e-06 0.0001035498
+329 ENSMUSG00000002083.13  1.2061830 0.3465138 4.997158e-04 0.0124836007
+      bounded_p bounded_q
+77  0.079980723 1.0000000
+123 0.487635607 1.0000000
+256 0.209005782 1.0000000
+291 0.006749799 0.9512776
+294 0.338379660 1.0000000
+329 0.036504762 1.0000000
+      route    scope      criterion early adult minimum median maximum higher
+1     fresh   common q_and_1.5_fold   288   451     409    448     470     21
+2     fresh   common         q_only   766  1280     748    837     940     20
+3     fresh   common  test_1.5_fold    47   148      84     99     114     21
+4     fresh standard q_and_1.5_fold   567   775     567    614     653     20
+5     fresh standard         q_only  1099  1550     889    988    1091      0
+6     fresh standard  test_1.5_fold    79   206     104    117     142     21
+7  retained   common q_and_1.5_fold   288   450     407    448     470     21
+8  retained   common         q_only   766  1275     751    831     942     19
+9  retained   common  test_1.5_fold    47   148      85     99     115     21
+10 retained standard q_and_1.5_fold   567   776     565    614     650     20
+11 retained standard         q_only  1099  1543     884    984    1091      0
+12 retained standard  test_1.5_fold    79   204     104    117     142     21
+   same lower
+1     0     0
+2     0     1
+3     0     0
+4     1     0
+5     0    21
+6     0     0
+7     0     0
+8     1     1
+9     0     0
+10    0     1
+11    0    21
+12    0     0
+Saved 276 adjusted discovery counts in 97_rna_discussion/tables 
+Tue Dec 29 02:49:48 UTC 2026

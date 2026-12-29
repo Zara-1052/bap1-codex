@@ -1,0 +1,128 @@
+Sat Dec 26 12:50:33 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts
+export HIC_NUCLEAR_STUDIES=lab100,public_unmasked,public_extended,public_common;  Rscript 37_nuclear/section_37d2_masks.R
+3fa54be676b4d372bfd8d3ba579f0a36c482374ff1eb4ef04aab2a138d05cb96  37_nuclear/section_37d2_masks.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+    chrom    start      end   enh  clean retained
+   <char>    <int>    <int> <num> <lgcl>   <lgcl>
+1:  chr10  5400000  5500000  0.75   TRUE     TRUE
+2:  chr10  5500000  5600000  0.30  FALSE    FALSE
+3:  chr10  7100000  7200000  1.00   TRUE     TRUE
+4:  chr10  7200000  7300000  0.05   TRUE     TRUE
+5:  chr10 10800000 10900000  0.75   TRUE     TRUE
+           sample normalization divisive autosomal_valid within_scale common
+           <char>        <char>   <lgcl>           <int>        <int>  <int>
+ 1:   P13_ctrl_M1        weight    FALSE           23300        23299  19606
+ 2:   P13_ctrl_M2        weight    FALSE           23579        23578  19606
+ 3:   P13_ctrl_M3        weight    FALSE           23608        23607  19606
+ 4:    P13_mut_M1        weight    FALSE           23551        23550  19606
+ 5:    P13_mut_M2        weight    FALSE           23442        23441  19606
+ 6:    P13_mut_M3        weight    FALSE           23540        23539  19606
+ 7: adult_ctrl_M1        weight    FALSE           23490        23489  19606
+ 8: adult_ctrl_M2        weight    FALSE           23525        23524  19606
+ 9: adult_ctrl_M3        weight    FALSE           23512        23511  19606
+10:  adult_mut_M1        weight    FALSE           23359        23358  19606
+11:  adult_mut_M2        weight    FALSE           23504        23503  19606
+12:  adult_mut_M3        weight    FALSE           23497        23496  19606
+    study  panel       bp valid_bp occupied usable
+   <char> <char>    <num>    <num>    <num>  <num>
+1: lab100    enh 20475000 18355000      388    350
+2: lab100   gene 26100000 23800000      261    238
+                   sample normalization divisive autosomal_valid within_scale
+                   <char>        <char>   <lgcl>           <int>        <int>
+1:             d8_ctrl_m6            KR     TRUE           95489        94269
+2:              d8_etv1KD            KR     TRUE           95504        94292
+3:   d14_ctrl_NovaXP_setA            KR     TRUE           95656        94989
+4: d14_etv1KD_NovaXP_setA            KR     TRUE           95659        95011
+   common
+    <int>
+1:  88035
+2:  88035
+3:  88035
+4:  88035
+             study  panel       bp valid_bp occupied usable
+            <char> <char>    <num>    <num>    <num>  <num>
+1: public_unmasked    enh 20475000 19790000      975    943
+2: public_unmasked   gene 26100000 25275000     1044   1011
+                   sample normalization divisive autosomal_valid within_scale
+                   <char>        <char>   <lgcl>           <int>        <int>
+1:              d8_brd4KD            KR     TRUE           95497        94308
+2:           d8_top1-2bKD            KR     TRUE           95495        94293
+3: d14_brd4KD_NovaXP_setB            KR     TRUE           95637        94933
+   common
+    <int>
+1:  88038
+2:  88038
+3:  88038
+             study  panel       bp valid_bp occupied usable
+            <char> <char>    <num>    <num>    <num>  <num>
+1: public_extended    enh 20475000 19790000      975    943
+2: public_extended   gene 26100000 25275000     1044   1011
+                   sample normalization divisive autosomal_valid within_scale
+                   <char>        <char>   <lgcl>           <int>        <int>
+1:             d8_ctrl_m6            KR     TRUE           95489        94269
+2:              d8_etv1KD            KR     TRUE           95504        94292
+3:   d14_ctrl_NovaXP_setA            KR     TRUE           95656        94989
+4: d14_etv1KD_NovaXP_setA            KR     TRUE           95659        95011
+5:              d8_brd4KD            KR     TRUE           95497        94308
+6:           d8_top1-2bKD            KR     TRUE           95495        94293
+7: d14_brd4KD_NovaXP_setB            KR     TRUE           95637        94933
+   common
+    <int>
+1:  88023
+2:  88023
+3:  88023
+4:  88023
+5:  88023
+6:  88023
+7:  88023
+           study  panel       bp valid_bp occupied usable
+          <char> <char>    <num>    <num>    <num>  <num>
+1: public_common    enh 20475000 19790000      975    943
+2: public_common   gene 26100000 25275000     1044   1011
+Saved the exact map order, balancing factors, masks and fractions in 37_nuclear/tables 
+	Command being timed: "Rscript 37_nuclear/section_37d2_masks.R"
+	User time (seconds): 11.39
+	System time (seconds): 0.74
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:12.06
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 624316
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 410694
+	Voluntary context switches: 2015
+	Involuntary context switches: 25
+	Swaps: 0
+	File system inputs: 16352
+	File system outputs: 30064
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Sat Dec 26 12:50:45 UTC 2026

@@ -1,0 +1,59 @@
+Sat Dec 26 12:09:37 UTC 2026
+Rscript 25_assays/section_25e2_route_effects.R
+              library              lab                    public
+               <char>           <char>                    <char>
+1: H3K27me3EarlyCtrl1 fresh_BAM_subset supplied_realigner_shares
+2:  H3K27me3EarlyMut1 fresh_BAM_subset supplied_realigner_shares
+   paired_spot_check
+              <lgcl>
+1:             FALSE
+2:             FALSE
+Warning messages:
+1: In `[.data.table`(x, 2, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+2: In `[.data.table`(x, 1, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+3: In `[.data.table`(x, 2, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+4: In `[.data.table`(x, 1, ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+Warning messages:
+1: In `[.data.table`(.SD, route == scales[2], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+2: In `[.data.table`(.SD, route == scales[1], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+3: In `[.data.table`(.SD, route == scales[2], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+4: In `[.data.table`(.SD, route == scales[1], ..fields) :
+  Both 'fields' and '..fields' exist in calling scope. Please remove the '..fields' variable in calling scope for clarity.
+                   class lab_trimmomatic_bt2.4.2 realigned_fastp_bt2.5.4
+                  <char>                   <num>                   <num>
+ 1:          quiet_inter            0.0384016302            0.0379928253
+ 2:          quiet_genic            0.0007903934            0.0009168187
+ 3:                flank            0.0368280558            0.0371750742
+ 4:             ub_other            0.1356648196            0.1369768242
+ 5:               active            0.1121950896            0.1107559450
+ 6:             bivalent            0.0126567844            0.0072949058
+ 7:             me3_only           -0.1519623632           -0.1520141526
+ 8:                quiet            0.0224990706            0.0223153842
+ 9:                ov_up            0.2310199461            0.2336555960
+10:              ov_down           -0.1432949983           -0.1450930446
+11:                  hox           -0.1264487328           -0.1338395473
+12: me3_only_minus_quiet           -0.1744614337           -0.1743295368
+    realigned_minus_lab
+                  <num>
+ 1:       -4.088049e-04
+ 2:        1.264254e-04
+ 3:        3.470183e-04
+ 4:        1.312005e-03
+ 5:       -1.439145e-03
+ 6:       -5.361879e-03
+ 7:       -5.178942e-05
+ 8:       -1.836864e-04
+ 9:        2.635650e-03
+10:       -1.798046e-03
+11:       -7.390814e-03
+12:        1.318970e-04
+Saved processing comparison in 25_assays/tables/routes 
+Sat Dec 26 12:09:38 UTC 2026
+status=0

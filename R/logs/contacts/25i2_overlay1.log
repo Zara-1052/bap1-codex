@@ -1,0 +1,114 @@
+Mon Dec 28 23:18:33 UTC 2026
+PATH=/data2/codex/work/environments/mariner_env/bin TMPDIR=/data2/bap1-r/work/contacts/sweep
+export BAP1_AUDIT_PAIRS=/data2/bap1-r/work/contacts/sweep/pairs AUDIT_DEDUP_DIR=/data2/bap1-r/work/contacts/sweep/ring_dedup; export BAP1_BINS=/data2/bap1-r/work/core/signal_full BAP1_ARM_DIR=/data2/bap1-r/work/chromatin/arms; export BAP1_PEAK_START=workbook BAP1_PAIR_DIR=/data2/bap1-r/work/chromatin/pairs;  Rscript 25_assays/section_25i2_orientation_bias.R
+45a65dd597c71b7fa8c206156da0adb0601e3ba403af389f4f2b0daa72203809  25_assays/section_25i2_orientation_bias.R
+R version 4.4.2 (2024-10-31)
+Platform: x86_64-conda-linux-gnu
+Running under: Ubuntu 18.04.6 LTS
+
+Matrix products: default
+BLAS/LAPACK: /data2/codex/work/environments/mariner_env/lib/libopenblasp-r0.3.30.so;  LAPACK version 3.12.0
+
+locale:
+ [1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8       
+ [4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8   
+ [7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C          
+[10] LC_TELEPHONE=C         LC_MEASUREMENT=C.UTF-8 LC_IDENTIFICATION=C   
+
+time zone: Etc/UTC
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+[1] compiler_4.4.2
+          date start   end templates different     fraction
+        <char> <int> <int>     <int>     <int>        <num>
+ 1: 2023-08-15     0    50  10385623   9581690 9.225917e-01
+ 2: 2023-08-15    50   100  45543592  40656140 8.926863e-01
+ 3: 2023-08-15   100   150  43635897   1905072 4.365837e-02
+ 4: 2023-08-15   150   200  49457179     13711 2.772297e-04
+ 5: 2023-08-15   200   300  15668277       212 1.353052e-05
+ 6: 2023-08-15   300 65535   8631109         0 0.000000e+00
+ 7: 2024-12-06     0    50   3156100     65416 2.072685e-02
+ 8: 2024-12-06    50   100   9544331    207779 2.176989e-02
+ 9: 2024-12-06   100   150  18309723    518341 2.830960e-02
+10: 2024-12-06   150   200  41935118     17460 4.163575e-04
+11: 2024-12-06   200   300  29517989       427 1.446576e-05
+12: 2024-12-06   300 65535  23191807         0 0.000000e+00
+13:     260430     0    50    110604      1341 1.212434e-02
+14:     260430    50   100   2110806     23256 1.101759e-02
+15:     260430   100   150   4929901    249854 5.068134e-02
+16:     260430   150   200   3959232      1733 4.377112e-04
+17:     260430   200   300   1971269        55 2.790081e-05
+18:     260430   300 65535    875544         0 0.000000e+00
+19:     260810     0    50   1193610     33816 2.833086e-02
+20:     260810    50   100   9534197    207572 2.177131e-02
+21:     260810   100   150  21770382    325444 1.494893e-02
+22:     260810   150   200  50072150   2403202 4.799478e-02
+23:     260810   200   300  18950378      5650 2.981471e-04
+24:     260810   300 65535  12354714       120 9.712892e-06
+          date start   end templates different     fraction
+            assay    class   mean_full mean_historical        change
+           <char>   <fctr>       <num>           <num>         <num>
+ 1: H2AK119ub_P12   active  0.19181297     0.193034171  0.0012212046
+ 2: H2AK119ub_P12 me3_only -0.08274758    -0.083397716 -0.0006501404
+ 3: H2AK119ub_P12    quiet -0.06402611    -0.064676401 -0.0006502950
+ 4: H2AK119ub_P12      hox -0.44479331    -0.441871037  0.0029222710
+ 5:   H3K27ac_P12   active -0.08716119    -0.089018843 -0.0018576516
+ 6:   H3K27ac_P12 me3_only  0.07443599     0.074609778  0.0001737891
+ 7:   H3K27ac_P12    quiet  0.06329470     0.064312844  0.0010181417
+ 8:   H3K27ac_P12      hox -0.05142665    -0.003085367  0.0483412798
+ 9:  H3K27me3_P12   active  0.22984141     0.234637269  0.0047958551
+10:  H3K27me3_P12 me3_only -0.33925718    -0.342341540 -0.0030843553
+11:  H3K27me3_P12    quiet  0.19649546     0.200268742  0.0037732839
+12:  H3K27me3_P12      hox -0.42388491    -0.434458533 -0.0105736201
+13:  RING1B_adult   active -0.23708983    -0.230147343  0.0069424849
+14:  RING1B_adult me3_only -0.31063127    -0.317818368 -0.0071870997
+15:  RING1B_adult    quiet  0.18618169     0.190570957  0.0043892643
+16:  RING1B_adult      hox -0.65540065    -0.656319318 -0.0009186635
+        largest changes largest_strand_substitution
+          <num>   <int>                       <num>
+ 1: 0.005253194       0                0.0022237181
+ 2: 0.001738269       0                0.0013313231
+ 3: 0.001856522       0                0.0009371970
+ 4: 0.018501681       0                0.0181430740
+ 5: 0.005094502       0                0.0008491345
+ 6: 0.001522231       0                0.0031175368
+ 7: 0.002982032       0                0.0012107472
+ 8: 0.110866061       1                0.0175101003
+ 9: 0.006781204       0                0.0073488634
+10: 0.005898259       0                0.0021262402
+11: 0.008219436       0                0.0032552687
+12: 0.012546688       0                0.0081394506
+13: 0.028118211       0                0.0021435286
+14: 0.015948854       0                0.0023067999
+15: 0.013673149       0                0.0013451695
+16: 0.025054386       0                0.0032317400
+Saved positive-TLEN and forward-strand consequences separately in 92_provenance/tables/overlay/assays/direction 
+	Command being timed: "Rscript 25_assays/section_25i2_orientation_bias.R"
+	User time (seconds): 0.38
+	System time (seconds): 0.07
+	Percent of CPU this job got: 100%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:00.46
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 78128
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 24686
+	Voluntary context switches: 28
+	Involuntary context switches: 2
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 560
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+status=0
+Mon Dec 28 23:18:33 UTC 2026

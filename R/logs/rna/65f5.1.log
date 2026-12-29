@@ -1,0 +1,43 @@
+Sun Dec 27 12:23:47 UTC 2026
+ Rscript 65_histones/01_runs/section_65f5_may_grouping.R
+/home/ubuntu/miniconda3/envs/diffbind/bin/Rscript
+               library sex_call  may august core      retA     stateA
+4   H2AK119ubEarlyMut2        F ctrl    mut    1 0.1215686    deleted
+5  H2AK119ubEarlyCtrl3        M  mut   ctrl    9 0.8425325 unresolved
+20   H3K27me3EarlyMut2        F ctrl    mut    0 0.0000000 unresolved
+21  H3K27me3EarlyCtrl3        M  mut   ctrl   11 1.9494787     intact
+, , sex_call = F
+
+           may
+mark        ctrl mut
+  H2AK119ub    4   2
+  H3K27me3     4   2
+
+, , sex_call = M
+
+           may
+mark        ctrl mut
+  H2AK119ub    0   2
+  H3K27me3     0   2
+
+    august  may omitted
+4  P12mut2 <NA>    TRUE
+5 P12ctrl3 <NA>    TRUE
+                                                                                                 peak
+4              230815index15P12mut2H3K27ac_S18_L004_aligned_reads_treat.stringent.sort_subtracted.bed
+5 _241206_index_29_Bap1_P12_ctrl_1_H3K27ac_S29_L004_aligned_reads_treat.stringent.sort_subtracted.bed
+                     id x_up x_down other_up other_down
+1   p12_me3_08052025_CT    4     19     1590       1894
+2 p12_me3_early_2025-05    0      3        0          0
+3         adult_me3_401    2      9     1371       1554
+using 'ashr' for LFC shrinkage. If used in published research, please cite:
+    Stephens, M. (2016) False discovery rates: a new deal. Biostatistics, 18:2.
+    https://doi.org/10.1093/biostatistics/kxw041
+using 'ashr' for LFC shrinkage. If used in published research, please cite:
+    Stephens, M. (2016) False discovery rates: a new deal. Biostatistics, 18:2.
+    https://doi.org/10.1093/biostatistics/kxw041
+  assignment     n calls up down  minimum_q
+1        may 39456     0  0    0 0.79694526
+2     august 39456     6  6    0 0.01717485
+Saved both labelings, sex counts and every affected peak in 65_histones/01_runs/partitions 
+Sun Dec 27 12:24:29 UTC 2026

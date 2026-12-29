@@ -1,0 +1,75 @@
+Tue Dec 29 02:05:41 UTC 2026
+Rscript 95_lab_review/section_95lr02_peak_populations.R
+5fb05e4e6d73ae4ca7ce9d9b404e8cf9fe00c00db9222ada788c8ec5d325877e  95_lab_review/section_95lr02_peak_populations.R
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+  region eligible     n
+1   full    FALSE    13
+2   full     TRUE 40270
+3 summit    FALSE    45
+4 summit     TRUE 40203
+           mutant_loss
+normal_loss FALSE  TRUE
+      FALSE 21748  5559
+      TRUE   8885  4078
+# A tibble: 4 × 5
+  region normal_loss     n losses   pct
+  <chr>  <lgl>       <int>  <int> <dbl>
+1 full   FALSE       27307   5559 20.4 
+2 full   TRUE        12963   4078 31.5 
+3 summit FALSE       27283   2286  8.38
+4 summit TRUE        12920   1057  8.18
+  version  gain  in_A     n
+1     cap FALSE FALSE  4216
+2     cap FALSE  TRUE 20017
+3     cap  TRUE FALSE  3833
+4     cap  TRUE  TRUE 12582
+5    full FALSE FALSE  4211
+6    full FALSE  TRUE 20010
+7    full  TRUE FALSE  3832
+8    full  TRUE  TRUE 12579
+# A tibble: 2 × 6
+  version  hits     n comparison_hits comparison_n log2OR
+  <chr>   <int> <int>           <int>        <int>  <dbl>
+1 cap     12582 16415           20017        24233 -0.532
+2 full    12579 16411           20010        24221 -0.534
+      query target n_query observed log2OR
+1 K119ub_up A_cmpt   16412    10959  0.406
+# A tibble: 3 × 4
+  Annotation           n higher lower
+  <chr>            <int>  <int> <int>
+1 K119ub_Down       4941    275   784
+2 K119ub_Invariant 19085   2243  2420
+3 K119ub_Up        16471   4967  1291
+   collection edge_added n
+1   P12_genes       TRUE 2
+2 adult_genes      FALSE 1
+3 adult_genes       TRUE 6
+4 adult_peaks       TRUE 2
+11 changed decisions in 9 regions
+Saved all reference populations and decision changes under 95_lab_review/tables 
+	Command being timed: "Rscript 95_lab_review/section_95lr02_peak_populations.R"
+	User time (seconds): 4.44
+	System time (seconds): 0.35
+	Percent of CPU this job got: 105%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:04.57
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 245324
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 103849
+	Voluntary context switches: 41
+	Involuntary context switches: 11
+	Swaps: 0
+	File system inputs: 83072
+	File system outputs: 394120
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
+exit 0
+Tue Dec 29 02:05:45 UTC 2026

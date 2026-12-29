@@ -1,0 +1,59 @@
+Mon Dec 28 23:18:38 UTC 2026
+ Rscript 65_gst_genes/section_65gg06_joint_assays.R
+/data2/codex/work/environments/mariner_env/bin/Rscript
+Warning message:
+package ‘dplyr’ was built under R version 4.4.3 
+, , unique_pair = FALSE
+
+        both
+old_gate FALSE TRUE
+   FALSE  6247    7
+   TRUE      0   10
+
+, , unique_pair = TRUE
+
+        both
+old_gate FALSE TRUE
+   FALSE     0 7074
+   TRUE      0 9812
+
+            gene coordinated     classes_any same_interval
+1          Zfp91        TRUE below_threshold         FALSE
+2          Aldoa        TRUE below_threshold          TRUE
+3        Pcdha11       FALSE below_threshold         FALSE
+4          Ddit3        TRUE below_threshold         FALSE
+5            Nnt       FALSE below_threshold         FALSE
+6         Ptp4a1       FALSE below_threshold          TRUE
+7     St6galnac2       FALSE below_threshold          TRUE
+8           Lim2       FALSE below_threshold          TRUE
+9           Gcat       FALSE below_threshold         FALSE
+10         Dpep2       FALSE below_threshold          TRUE
+11       Fam220a        TRUE below_threshold          TRUE
+12         Pakap       FALSE below_threshold         FALSE
+13        Tmigd3       FALSE below_threshold         FALSE
+14      Arhgap26        TRUE         up_only         FALSE
+15       Jakmip1       FALSE below_threshold          TRUE
+16         Ndor1        TRUE below_threshold         FALSE
+17 4933434E20Rik        TRUE below_threshold         FALSE
+             population  GST_definition coord_definition GST_up_coord
+1 unique_paired_nearest classes_nearest      coordinated           48
+  GST_up_other GST_other_coord GST_other_other     n       OR   CI_low  CI_high
+1           48            6014           10776 16886 1.791754 1.174025 2.734509
+     Fisher_p
+1 0.005272304
+                      population     n GST_up_coord GST_up_other       OR
+1                  legacy_master 23150           51           28 5.160875
+2 both_assays_original_GST_table  9822           48           27 1.100139
+3    both_assays_all_GST_current 16903           48           48 1.791331
+4     both_assays_all_GST_any_up 16903          791          769 1.961445
+5          unique_paired_nearest 16886           48           48 1.791754
+6              unique_paired_any 16886          790          769 1.959246
+     CI_low  CI_high
+1 3.1901611 8.508395
+2 0.6714773 1.837128
+3 1.1737504 2.733861
+4 1.7639957 2.181086
+5 1.1740254 2.734509
+6 1.7619535 2.178718
+Saved six gene populations and 17 ambiguous symbols in 65_gst_genes/tables 
+Mon Dec 28 23:18:41 UTC 2026

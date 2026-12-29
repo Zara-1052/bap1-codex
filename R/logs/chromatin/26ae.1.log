@@ -1,0 +1,45 @@
+Sat Dec 26 16:08:34 UTC 2026
+Rscript 26_igg/section_26ae_megabase_limits.R
+                             variant       shape     n        min        p1
+                              <char>      <char> <int>      <num>     <num>
+ 1:                         uncapped IgGnegCtrl1  1468 0.03749231 0.4031900
+ 2:                       capped10kb IgGnegCtrl1  1468 0.03462809 0.4702071
+ 3:          capped10kb_no_blacklist IgGnegCtrl1  1419 0.03462809 0.4730925
+ 4: capped10kb_no_blacklist_mappable IgGnegCtrl1  1414 0.37177770 0.4992858
+ 5:                         uncapped IgGnegCtrl2  1468 0.03760540 0.3932694
+ 6:                       capped10kb IgGnegCtrl2  1468 0.03470950 0.4640549
+ 7:          capped10kb_no_blacklist IgGnegCtrl2  1419 0.03470950 0.4659339
+ 8: capped10kb_no_blacklist_mappable IgGnegCtrl2  1414 0.34635986 0.4893678
+ 9:                         uncapped   territory  1468 0.03911071 0.4694030
+10:                       capped10kb   territory  1468 0.03911071 0.4694030
+11:          capped10kb_no_blacklist   territory  1419 0.03911071 0.4667111
+12: capped10kb_no_blacklist_mappable   territory  1414 0.35200134 0.4788487
+           p5
+        <num>
+ 1: 0.6164616
+ 2: 0.6074414
+ 3: 0.6117449
+ 4: 0.6192321
+ 5: 0.6128190
+ 6: 0.6050588
+ 7: 0.6104573
+ 8: 0.6211563
+ 9: 0.6015675
+10: 0.6015675
+11: 0.6035194
+12: 0.6119224
+     rule n_windows IgG1_enrich_median IgG2_enrich_median
+   <char>     <int>              <num>              <num>
+1:    cre         5           1.081606            1.04558
+2:    bed         5           1.081606            1.04558
+   ub_cov_ctrl_enrich_median ub_frag_ctrl_enrich_median
+                       <num>                      <num>
+1:                 0.6245447                 0.08827592
+2:                 0.6245447                 0.08827589
+     rule control_vs_IgG coverage_vs_fragments
+   <char>          <num>                 <num>
+1:    cre       0.107147             0.9046438
+2:    bed       0.107147             0.9046438
+Saved full joins and regional sensitivity estimates in 26_igg/tables/bounds 
+Sat Dec 26 16:08:36 UTC 2026
+status=0
