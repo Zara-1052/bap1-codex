@@ -1,11 +1,13 @@
 <!-- codex-research/discussion/README.md -->
 # Questions for lab meeting
 
-[Research notebook](../START.md) · [Original goal](../astra-bap1/GOAL.md) · [Latest status](../research/STATUS.md)
+[Research notebook](../START.md) · [Original goal](../astra-bap1/GOAL.md) · [Original investigation status](../STATUS.md)
 
 ## Where we left off
 
-[Launch the BAP1 R translation](r-translation/README.md) · Full folder transfer, dedicated CLI, Remote Control, private Slack reports and return instructions. Launch materials prepared locally. Execution belongs to the separate EC2 session.
+[Part A · Understanding the BAP1 investigation](onboarding/PART-A.md) · Local review brief and launch prompt. Start with the breadth of the biology, then choose what to study in depth. [Agreed approach for Parts A–D](r-translation/understanding-the-investigation.md)
+
+The R reproduction is back as a [Mac reading edition](../R/MAC.md). [Assessment of the returned work](r-translation/r-translation-assessment.md) · [EC2 handoff](../R/HANDOFF.md) · [Earlier launch instructions](r-translation/README.md)
 
 Keep the current question, any change in interpretation and the next
 figure to inspect here. Read this section when switching assistants.
